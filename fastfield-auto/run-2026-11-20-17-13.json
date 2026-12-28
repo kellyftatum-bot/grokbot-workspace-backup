@@ -1,0 +1,47 @@
+{
+  "run": "2026-11-20T17:13-07:00",
+  "account": "kelly@bec1.com",
+  "query": "from:noreply@fastfieldforms.com in:inbox has:attachment",
+  "result": "filed",
+  "inbox_found": 2,
+  "filed": [
+    {
+      "messageId": "1a1fb67375de411f",
+      "subject": "Machine Movement",
+      "date": "2026-11-21T00:00:07Z",
+      "filename": "St. George,svl75 ,50891,na.pdf",
+      "uploaded_as": "St. George,svl75 ,50891,na_2026-11-20.pdf",
+      "size": 675842,
+      "driveId": "1v9r3ZjaJE3jCOCGdpHetyJhHOJWeblnh",
+      "driveLink": "https://drive.google.com/file/d/1v9r3ZjaJE3jCOCGdpHetyJhHOJWeblnh/view?usp=drivesdk",
+      "reason": "same name different size"
+    },
+    {
+      "messageId": "1a1fb5b596765865",
+      "subject": "Machine Movement",
+      "date": "2026-11-20T23:47:09Z",
+      "filename": "St. George,,,2430054.pdf",
+      "uploaded_as": "St. George,,,2430054.pdf",
+      "size": 219701,
+      "driveId": "1jIlYJRYJupLZz5PQIfh8GFmxgYlp5nkr",
+      "driveLink": "https://drive.google.com/file/d/1jIlYJRYJupLZz5PQIfh8GFmxgYlp5nkr/view?usp=drivesdk",
+      "reason": "new"
+    }
+  ],
+  "archived": [
+    "1a1fb67375de411f",
+    "1a1fb5b596765865"
+  ],
+  "labelsAfter": {
+    "1a1fb67375de411f": [
+      "CATEGORY_PERSONAL",
+      "Label_1566026761478409666"
+    ],
+    "1a1fb5b596765865": [
+      "CATEGORY_PERSONAL",
+      "Label_1566026761478409666"
+    ]
+  },
+  "remaining_inbox": 0,
+  "notify_user": false
+}

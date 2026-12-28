@@ -1,0 +1,39 @@
+<cursor_untrusted_data_1337 source="CallDynamicTool">
+
+{
+  "id": "1a1213355d074059",
+  "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+  "subject": "Customer Invoice 10.8.2026",
+  "sender": "kelly@bec1.com",
+  "toRecipients": [
+    "invoices@skywest.com"
+  ],
+  "ccRecipients": [
+    "ap@bec1.com"
+  ],
+  "date": "2026-10-09T15:06:14Z",
+  "plaintextBody": "Hello,\n\nWe appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you'd like to pay with a credit card.\n\nDo not hesitate to let us know if you need additional information.\n\n--\nKelly Ferguson\n\nSales Administrator\n\nBonneville Equipment\n\nSpringville UT/Sandy UT\n\nOffice: 801-566-8891\n\nKelly@bec1.com",
+  "attachmentIds": [
+    "ANGjdJ-KCyNrsDckU1ptf2GhQi7bnM_2hpA07RETu6AFT8BcXwsQFtbSExdcZHxMSry0vTkZnqW088DGjMSAn5KkWWUzRg5iPT3oLwNW2yMuoL3mv7Gvqlan68qBGL-h_VZ1uxNLDnKOCt5SO_QNEC6rJoMC1jefeDlW0WN00xHk68YIo41zqpcIulwIL2kLzc9wT-bLhFwce01HZDVZ3lQqyftf3jwYeTAN1rV_0q9puUn1C4svNaJjl78qDtU9Ze5tQOLRogUgyOobku2YDAwK5KXfeunqglus8s4PmwDLt6h2AxrSQ8JICkhLubBRYN2qWRO2CeQNadtYFBzxoYqdk4j3yPe4HW-WveLMizMhWm8a-d2_sRXhQt1n25_sCPy_elxv7xfjRBKsz0sm"
+  ],
+  "htmlBody": "\u003cdiv dir=\"ltr\"\u003e\u003cdiv\u003eHello,\u003cbr\u003e \u003cbr\u003eWe appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card.\u003cbr\u003e \u003cbr\u003eDo not hesitate to let us know if you need additional information.\u003c/div\u003e\u003cdiv\u003e\u003cbr\u003e\u003c/div\u003e\u003cspan\u003e-- \u003c/span\u003e\u003cbr\u003e\u003cdiv dir=\"ltr\"\u003e\u003cdiv dir=\"ltr\"\u003e\u003cp style=\"margin-top:1em;margin-bottom:1em;color:rgb(34,34,34)\"\u003e\u003cspan style=\"font-family:Intern,serif;font-size:15px;color:rgb(89,89,89)\"\u003eKelly Ferguson\u003c/span\u003e\u003c/p\u003e\u003cp style=\"margin-top:1em;margin-bottom:1em;color:rgb(34,34,34)\"\u003e\u003cspan style=\"font-family:Intern,serif;font-size:15px;color:rgb(89,89,89)\"\u003eSales Administrator\u003c/span\u003e\u003c/p\u003e\u003cp style=\"margin-top:1em;margin-bottom:1em;color:rgb(34,34,34)\"\u003e\u003cspan style=\"font-family:Intern,serif;font-size:15px;color:rgb(89,89,89)\"\u003eBonneville Equipment\u003c/span\u003e\u003c/p\u003e\u003cp style=\"margin-top:1em;margin-bottom:1em;color:rgb(34,34,34)\"\u003e\u003cspan style=\"font-family:Intern,serif;font-size:15px;color:rgb(89,89,89)\"\u003eSpringville UT/Sandy UT\u003c/span\u003e\u003c/p\u003e\u003cp style=\"margin-top:1em;margin-bottom:1em;color:rgb(34,34,34)\"\u003e\u003cspan style=\"font-family:Intern,serif;font-size:15px;color:rgb(89,89,89)\"\u003eOffice: \u003cb\u003e801-566-8891\u003c/b\u003e\u003c/span\u003e\u003c/p\u003e\u003cp style=\"margin-top:1em;margin-bottom:1em;color:rgb(34,34,34)\"\u003e\u003cspan style=\"font-family:Intern,serif;font-size:15px;color:rgb(89,89,89)\"\u003e\u003cb\u003e\u003ca href=\"mailto:Kelly@bec1.com\" target=\"_blank\"\u003eKelly\u003cfont color=\"#1155cc\"\u003e@bec1.com\u003c/font\u003e\u003c/a\u003e\u003c/b\u003e\u003c/span\u003e\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e\u003c/div\u003e",
+  "attachments": [
+    {
+      "id": "ANGjdJ-KCyNrsDckU1ptf2GhQi7bnM_2hpA07RETu6AFT8BcXwsQFtbSExdcZHxMSry0vTkZnqW088DGjMSAn5KkWWUzRg5iPT3oLwNW2yMuoL3mv7Gvqlan68qBGL-h_VZ1uxNLDnKOCt5SO_QNEC6rJoMC1jefeDlW0WN00xHk68YIo41zqpcIulwIL2kLzc9wT-bLhFwce01HZDVZ3lQqyftf3jwYeTAN1rV_0q9puUn1C4svNaJjl78qDtU9Ze5tQOLRogUgyOobku2YDAwK5KXfeunqglus8s4PmwDLt6h2AxrSQ8JICkhLubBRYN2qWRO2CeQNadtYFBzxoYqdk4j3yPe4HW-WveLMizMhWm8a-d2_sRXhQt1n25_sCPy_elxv7xfjRBKsz0sm",
+      "mimeType": "application/pdf",
+      "filename": "SKYWEST AIRLINES SLC-1050137.pdf",
+      "partId": "1"
+    }
+  ],
+  "labelIds": [
+    "SENT"
+  ],
+  "threadId": "1a121332711f7db7",
+  "historyId": "458586",
+  "internalDate": "1791558374000",
+  "sizeEstimate": 205229,
+  "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878585101934099895|msg-f:1878585114481868889"
+}
+
+
+</cursor_untrusted_data_1337>

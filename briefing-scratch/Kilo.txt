@@ -1,0 +1,18 @@
+[10-23 16:49] assistant: Hi Kelly! I'm getting a couple of things set up, so give me just a moment.
+
+[10-23 16:49] assistant: All set. I've got a weekly check ready that runs Mondays and Thursdays around 7:04 AM Mountain time. It clears leftover files from your bots, but only the ones you approve, and it backs everything up first. Then it asks you before moving any bot that's still over 10 MB to a fresh chat. It's paused for now. Want me to turn it on? I can also do a first pass across your bots right now if you'd like. Do you want to make the call on every cleanup yourself, or would you rather have one of your bots decide?
+
+[10-23 16:50] user: run a scan now please
+
+[10-23 16:50] assistant: On it. I'm measuring every bot and looking for leftover files now, and I won't delete anything without your yes.
+
+[10-23 16:50] assistant: The scan is still running. When it's done I'll send you each bot's size and a numbered list of files that could be cleaned up.
+
+[10-23 16:51] assistant: The scan didn't work, Kelly. Nothing was deleted, moved, or changed. From my computer I can only see my own storage, which is empty, and I can't get into any of your other bots' files. That means I can't measure them or find leftover files yet. The weekly check would hit the same wall, so you might want to pause it for now. I'll look into how other bots check each other's sizes and let you know what I find. If you can see your bots' sizes in the app, send me the list and I'll tell you which ones are over 10 MB and should move to a fresh chat.
+
+[10-26 07:26] assistant: This morning's bot check found five bots over 10 MB. Nothing was changed or deleted. TikTok, 669 MB, mostly saved .mp4 videos (the biggest are 150 MB, 104 MB, and 60 MB) Henry, 273 MB, mostly saved attachments Marley, 89 MB, mostly .mp4 videos of 8 to 11 MB each Blake, 35 MB, split between saved assets and attachments Cillian, 25 MB, all attachments Every other bot is 8 MB or less. In all five, the chat history itself is only about 1 MB, so moving them to fresh chats wouldn't help much. The space is taken up by files they've saved. The real fix is to back up the old attachments and then remove only the ones you approve. Also, the cleanup steps this routine relies on are missing, so for now it can only measure sizes.
+
+[10-26 07:34] assistant: On it. I'm rebuilding the cleanup steps now so the weekly check can measure, back up, and remove only the files you approve.
+
+[10-26 07:34] assistant: The cleanup steps are rebuilt as a new skill, Bot cleanup pass, and your weekly check now uses it. Each run measures every bot and sends you a numbered list of old or oversized files to pick from. Before it removes anything you pick, it saves a backup to /home/box/agent-data/kilo-backups/ and checks that the backup is good. It leaves settings, chat history, and anything changed in the last 3 days alone. The next run is Thursday around 7:15 AM MT. I can also put together the list for TikTok, Henry, Marley, Blake, and Cillian right now if you'd like.
+

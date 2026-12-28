@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+    
+    <!-- OPTIMIZED ICON SOLUTION -->
+    <!-- Primary Favicon -->
+    <link rel="icon" href="/logo-32.png" type="image/png" sizes="32x32">
+    <link rel="shortcut icon" href="/logo-16.png" type="image/png">
+    
+    <!-- Apple Touch Icons -->
+    <link rel="apple-touch-icon" href="/logo-180.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/logo-180.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/logo-180.png">
+    <link rel="apple-touch-icon" sizes="167x167" href="/logo-180.png">
+    
+    <!-- Android/Chrome Icons -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/logo-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/logo.png">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- Theme Colors -->
+    <meta name="theme-color" content="#000000">
+    <meta name="msapplication-TileColor" content="#000000">
+    
+    <!-- iOS Specific -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Bearister">
+    
+    <!-- Android Specific -->
+    <meta name="mobile-web-app-capable" content="yes">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&family=Outfit:wght@100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <title>Bearister</title>
+
+    <!--
+      Paints the saved theme onto <html> before the first frame.
+
+      The module bundle is deferred, so without this a Light (or System-on-a-
+      light-OS) user sees one frame of the dark app on every hard load. The
+      route list and storage keys below mirror src/contexts/ThemeContext.jsx,
+      which stays the authority: it re-applies the same classes on mount, so
+      the worst a drift here can cause is the flash coming back on one route.
+    -->
+    <script>
+      (function () {
+        var POST_LOGIN = [
+          '/dashboard', '/demo-dashboard', '/profile', '/settings', '/appearance',
+          '/account-and-billing', '/pricing-plans', '/team', '/subscription',
+          '/payment-success', '/payment-cancel', '/set-password', '/admin',
+          '/toast-test'
+        ];
+        var path = window.location.pathname;
+        var postLogin = POST_LOGIN.some(function (p) {
+          return path === p || path.indexOf(p + '/') === 0;
+        });
+        if (!postLogin) return;
+
+        var mode = 'light'; // must match readStoredMode() in ThemeContext.jsx
+        try {
+          var saved = localStorage.getItem('appearance');
+          if (saved === 'light' || saved === 'dark' || saved === 'system') {
+            mode = saved;
+          } else {
+            var legacy = localStorage.getItem('theme');
+            if (legacy === 'light' || legacy === 'dark') mode = legacy;
+          }
+        } catch (e) { /* storage blocked — keep the default */ }
+
+        var theme = mode === 'system'
+          ? (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+          : mode;
+
+        document.documentElement.classList.add(theme === 'light' ? 'app-light' : 'app-dark');
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-CbWT33R3.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-ze35c3PY.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

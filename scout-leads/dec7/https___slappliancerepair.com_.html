@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17921438741"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17921438741');
+  </script>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Salt Lake Appliance Repair — trusted in-home appliance repair in Salt Lake City, UT. Same-day service on washers, dryers, refrigerators, dishwashers, ovens & more."/>
+  <title>Salt Lake Appliance Repair | In-Home Service You Can Trust</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:    #0d1f3c;
+      --navy2:   #162a4f;
+      --blue:    #1a56a8;
+      --blue-lt: #2e72cc;
+      --gold:    #e8a020;
+      --gold-lt: #f5b43a;
+      --white:   #ffffff;
+      --off:     #f4f6fa;
+      --gray:    #6b7280;
+      --dark:    #1c1c2e;
+      --text:    #1e2535;
+      --serif:   'Playfair Display', Georgia, serif;
+      --sans:    'DM Sans', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body  { font-family: var(--sans); color: var(--text); background: var(--white); overflow-x: hidden; }
+    img   { display: block; max-width: 100%; }
+    a     { text-decoration: none; color: inherit; }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--navy);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%;
+      height: 72px;
+      box-shadow: 0 2px 16px rgba(0,0,0,.35);
+    }
+    .nav-logo {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      color: var(--white);
+      line-height: 1.2;
+      display: flex; flex-direction: column;
+    }
+    .nav-logo span { color: var(--gold); font-size: .75rem; font-family: var(--sans); font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
+    .nav-links { display: flex; gap: 2rem; align-items: center; }
+    .nav-links a { color: rgba(255,255,255,.82); font-size: .92rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold);
+      color: var(--navy) !important;
+      padding: .55rem 1.3rem;
+      border-radius: 6px;
+      font-weight: 600 !important;
+      transition: background .2s, transform .15s !important;
+    }
+    .nav-cta:hover { background: var(--gold-lt) !important; transform: translateY(-1px); }
+
+    /* hamburger */
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: .3s; }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .mobile-menu { display: none; flex-direction: column; gap: 0; background: var(--navy2); position: absolute; top: 72px; left: 0; right: 0; z-index: 99; border-top: 2px solid var(--gold); }
+    .mobile-menu a { color: rgba(255,255,255,.9); padding: 1rem 5%; font-weight: 500; border-bottom: 1px solid rgba(255,255,255,.07); transition: background .2s; }
+    .mobile-menu a:hover { background: rgba(255,255,255,.06); }
+    .mobile-menu .nav-cta { margin: 1rem 5%; border-radius: 6px; text-align: center; background: var(--gold); color: var(--navy); }
+    .mobile-menu.open { display: flex; }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      min-height: 90vh;
+      display: flex; align-items: center;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 60%, #1a3a6e 100%);
+      overflow: hidden;
+    }
+    .hero-bg-pattern {
+      position: absolute; inset: 0; pointer-events: none;
+      background-image: radial-gradient(circle at 70% 50%, rgba(26,86,168,.18) 0%, transparent 60%),
+        repeating-linear-gradient(45deg, rgba(255,255,255,.015) 0px, rgba(255,255,255,.015) 1px, transparent 1px, transparent 40px);
+    }
+    .hero-img {
+      position: absolute; right: 0; top: 0; bottom: 0; width: 50%;
+      background: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80') center/cover no-repeat;
+      opacity: .18;
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      max-width: 680px;
+      padding: 6rem 5% 6rem;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: rgba(232,160,32,.15);
+      border: 1px solid rgba(232,160,32,.4);
+      color: var(--gold);
+      font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
+      padding: .4rem .9rem; border-radius: 100px; margin-bottom: 1.4rem;
+    }
+    .hero-badge::before { content: '★'; font-size: .7rem; }
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      line-height: 1.12;
+      color: var(--white);
+      margin-bottom: 1.2rem;
+    }
+    .hero h1 em { color: var(--gold); font-style: normal; }
+    .hero p {
+      color: rgba(255,255,255,.75);
+      font-size: 1.08rem; line-height: 1.75;
+      max-width: 520px; margin-bottom: 2.2rem;
+    }
+    .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--gold); color: var(--navy);
+      padding: .85rem 2rem; border-radius: 8px;
+      font-weight: 700; font-size: 1rem;
+      transition: background .2s, transform .15s, box-shadow .2s;
+      box-shadow: 0 4px 20px rgba(232,160,32,.35);
+      display: inline-flex; align-items: center; gap: .5rem;
+    }
+    .btn-primary:hover { background: var(--gold-lt); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(232,160,32,.45); }
+    .btn-secondary {
+      background: transparent; color: var(--white);
+      padding: .85rem 2rem; border-radius: 8px;
+      font-weight: 600; font-size: 1rem;
+      border: 2px solid rgba(255,255,255,.3);
+      transition: border-color .2s, background .2s;
+    }
+    .btn-secondary:hover { border-color: rgba(255,255,255,.7); background: rgba(255,255,255,.07); }
+    .hero-stats {
+      display: flex; gap: 2.5rem; margin-top: 3rem; flex-wrap: wrap;
+      padding-top: 2.5rem; border-top: 1px solid rgba(255,255,255,.12);
+    }
+    .stat-item { color: var(--white); }
+    .stat-item strong { display: block; font-family: var(--serif); font-size: 2rem; color: var(--gold); line-height: 1; }
+    .stat-item span { font-size: .8rem; color: rgba(255,255,255,.6); letter-spacing: .05em; text-transform: uppercase; }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--off);
+      border-bottom: 1px solid #e2e8f0;
+      padding: 1.1rem 5%;
+      display: flex; align-items: center; justify-content: center;
+      gap: 2.5rem; flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex; align-items: center; gap: .5rem;
+      font-size: .85rem; font-weight: 500; color: var(--gray);
+    }
+    .trust-item .icon { font-size: 1rem; }
+
+    /* ── SECTION COMMON ── */
+    section { padding: 5rem 5%; }
+    .section-label {
+      font-size: .75rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase;
+      color: var(--blue); margin-bottom: .6rem;
+    }
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      color: var(--navy); line-height: 1.2; margin-bottom: 1rem;
+    }
+    .section-sub { color: var(--gray); font-size: 1.05rem; line-height: 1.7; max-width: 580px; }
+
+    /* ── WHAT WE DO ── */
+    .what-we-do { background: var(--white); }
+    .wwd-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .wwd-text .section-sub { margin-bottom: 1.8rem; }
+    .brands-list {
+      display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem;
+    }
+    .brand-chip {
+      background: var(--off); border: 1px solid #dde3ee;
+      padding: .35rem .85rem; border-radius: 100px;
+      font-size: .8rem; font-weight: 600; color: var(--navy2);
+      letter-spacing: .02em;
+    }
+    .appliance-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+    }
+    .appliance-card {
+      background: var(--off); border: 1px solid #e2e8f0;
+      border-radius: 12px; padding: 1.4rem;
+      transition: border-color .2s, box-shadow .2s, transform .2s;
+      cursor: default;
+    }
+    .appliance-card:hover { border-color: var(--blue-lt); box-shadow: 0 4px 20px rgba(26,86,168,.1); transform: translateY(-2px); }
+    .appliance-card .ac-icon { font-size: 1.8rem; margin-bottom: .6rem; }
+    .appliance-card h4 { font-size: .95rem; font-weight: 600; color: var(--navy); margin-bottom: .3rem; }
+    .appliance-card p { font-size: .8rem; color: var(--gray); line-height: 1.5; }
+
+
+    /* ── CTA BANNER ── */
+    .cta-banner {
+      background: var(--navy);
+      padding: 3.5rem 5%;
+      overflow: hidden; position: relative;
+    }
+    .cta-banner::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background: repeating-linear-gradient(45deg, rgba(255,255,255,.015) 0px, rgba(255,255,255,.015) 1px, transparent 1px, transparent 40px);
+    }
+    .cta-inner {
+      position: relative; z-index: 1;
+      max-width: 1100px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;
+    }
+    .cta-text h2 {
+      font-family: var(--serif); font-size: clamp(1.6rem, 3vw, 2.2rem);
+      color: var(--white); margin-bottom: .5rem;
+    }
+    .cta-text p { color: rgba(255,255,255,.7); font-size: 1rem; }
+    .cta-scroll {
+      white-space: nowrap;
+      overflow: hidden;
+      border-top: 1px solid rgba(255,255,255,.12);
+      padding-top: 1.2rem; margin-top: 1.5rem;
+    }
+    .scroll-track {
+      display: inline-flex; gap: 3rem; white-space: nowrap;
+      animation: marquee 18s linear infinite;
+      font-size: .8rem; letter-spacing: .08em; text-transform: uppercase;
+      color: rgba(255,255,255,.45); font-weight: 600;
+    }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* ── ABOUT ── */
+    .about { background: var(--white); }
+    .about-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .about-visual {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+      border-radius: 20px; padding: 3rem;
+      display: flex; flex-direction: column; gap: 1.5rem;
+    }
+    .about-feat {
+      display: flex; gap: 1rem; align-items: flex-start;
+      color: rgba(255,255,255,.9);
+    }
+    .feat-icon {
+      width: 44px; height: 44px; flex-shrink: 0;
+      background: rgba(255,255,255,.1); border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem;
+    }
+    .feat-body h4 { font-weight: 600; font-size: .95rem; margin-bottom: .2rem; }
+    .feat-body p { font-size: .82rem; color: rgba(255,255,255,.6); line-height: 1.5; }
+    .about-text .section-sub { margin-bottom: 1.8rem; }
+
+    /* ── REVIEWS ── */
+    .reviews { background: var(--white); }
+    .reviews-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: start; }
+    .google-card {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+      border-radius: 16px; padding: 2.5rem 2rem; color: var(--white);
+      display: flex; flex-direction: column; gap: 1rem; align-items: flex-start;
+    }
+    .google-stars { font-size: 1.3rem; letter-spacing: .15em; color: var(--gold); }
+    .google-card h3 { font-family: var(--serif); font-size: 1.4rem; }
+    .google-card p { font-size: .92rem; color: rgba(255,255,255,.75); line-height: 1.6; }
+    .google-btn {
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: var(--white); color: var(--navy) !important;
+      padding: .8rem 1.4rem; border-radius: 8px; font-weight: 700; font-size: .92rem;
+      margin-top: .5rem; transition: transform .15s, box-shadow .2s;
+    }
+    .google-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+    .star-select { display: flex; flex-direction: row-reverse; justify-content: flex-end; gap: .4rem; }
+    .star-select input { display: none; }
+    .star-select label {
+      font-size: 1.6rem; color: #dde3ee; cursor: pointer; transition: color .15s;
+    }
+    .star-select input:checked ~ label,
+    .star-select label:hover,
+    .star-select label:hover ~ label { color: var(--gold); }
+
+    /* ── CONTACT ── */
+    .contact { background: var(--off); }
+    .contact-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+    .contact-info h3 { font-family: var(--serif); font-size: 1.6rem; color: var(--navy); margin-bottom: 1.5rem; }
+    .contact-detail {
+      display: flex; gap: 1rem; align-items: flex-start; margin-bottom: 1.2rem;
+    }
+    .contact-icon { font-size: 1.2rem; margin-top: .1rem; }
+    .contact-detail h4 { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--blue); margin-bottom: .2rem; }
+    .contact-detail p, .contact-detail a { font-size: .95rem; color: var(--text); }
+    .contact-detail a:hover { color: var(--blue); }
+    .contact-form { background: var(--white); border: 1px solid #e2e8f0; border-radius: 16px; padding: 2rem; }
+    .contact-form h3 { font-family: var(--serif); font-size: 1.4rem; color: var(--navy); margin-bottom: 1.5rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+    .form-group { display: flex; flex-direction: column; gap: .4rem; margin-bottom: 1rem; }
+    .form-group label { font-size: .8rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--navy); }
+    .form-group input, .form-group select, .form-group textarea {
+      padding: .75rem 1rem; border: 1.5px solid #dde3ee; border-radius: 8px;
+      font-family: var(--sans); font-size: .92rem; color: var(--text);
+      background: var(--white); transition: border-color .2s, box-shadow .2s;
+      outline: none;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--blue-lt); box-shadow: 0 0 0 3px rgba(46,114,204,.12);
+    }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .form-submit {
+      width: 100%; padding: .9rem; background: var(--navy); color: var(--white);
+      border: none; border-radius: 8px; font-family: var(--sans);
+      font-size: 1rem; font-weight: 600; cursor: pointer;
+      transition: background .2s, transform .15s;
+    }
+    .form-submit:hover { background: var(--blue); transform: translateY(-1px); }
+    .form-note { font-size: .78rem; color: var(--gray); text-align: center; margin-top: .8rem; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark); color: rgba(255,255,255,.7);
+      padding: 3rem 5% 2rem;
+    }
+    .footer-inner { max-width: 1100px; margin: 0 auto; }
+    .footer-top { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 3rem; margin-bottom: 2.5rem; }
+    .footer-brand { }
+    .footer-logo { font-family: var(--serif); font-size: 1.3rem; color: var(--white); margin-bottom: .5rem; }
+    .footer-logo span { color: var(--gold); }
+    .footer-brand p { font-size: .85rem; line-height: 1.7; color: rgba(255,255,255,.5); margin-bottom: 1.2rem; }
+    .social-links { display: flex; gap: .7rem; }
+    .social-link {
+      width: 36px; height: 36px; border-radius: 8px;
+      background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12);
+      display: flex; align-items: center; justify-content: center;
+      font-size: .85rem; color: rgba(255,255,255,.7);
+      transition: background .2s, color .2s;
+    }
+    .social-link:hover { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+    .footer-col h4 { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: .55rem; }
+    .footer-col ul li a { font-size: .88rem; color: rgba(255,255,255,.55); transition: color .2s; }
+    .footer-col ul li a:hover { color: var(--white); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.08);
+      padding-top: 1.5rem;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem;
+      font-size: .8rem; color: rgba(255,255,255,.35);
+    }
+
+    /* ── PHONE STICKY ── */
+    .phone-sticky {
+      position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 200;
+      background: var(--gold); color: var(--navy);
+      padding: .8rem 1.4rem; border-radius: 100px;
+      font-weight: 700; font-size: .95rem;
+      box-shadow: 0 6px 24px rgba(232,160,32,.5);
+      display: flex; align-items: center; gap: .5rem;
+      transition: transform .2s, box-shadow .2s;
+      animation: popIn .4s ease .5s both;
+    }
+    .phone-sticky:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(232,160,32,.6); }
+    @keyframes popIn { from { transform: scale(.7) translateY(20px); opacity: 0; } to { transform: scale(1) translateY(0); opacity: 1; } }
+
+    /* ── ANIMATIONS ── */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .wwd-inner, .about-inner, .contact-inner, .reviews-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+      .hero-img { width: 100%; opacity: .08; }
+    }
+    @media (max-width: 600px) {
+      .appliance-grid { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .hero-stats { gap: 1.5rem; }
+      .phone-sticky { bottom: 1rem; right: 1rem; font-size: .85rem; padding: .7rem 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- STICKY PHONE -->
+<a class="phone-sticky" href="tel:3856125476">📞 (385) 612-5476</a>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    Salt Lake Appliance Repair
+    <span>Serving Salt Lake City, UT</span>
+  </a>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#about">About Us</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:3856125476" class="nav-cta">📞 Call Now!</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services">Services</a>
+  <a href="#about">About Us</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#contact">Contact</a>
+  <a href="tel:3856125476" class="nav-cta">📞 Call Now!</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-img"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Salt Lake City's Trusted Repair Experts</div>
+    <h1>Keeping Salt Lake Running,<br/><em>One Appliance at a Time!</em></h1>
+    <p>Locally owned and operated — serving Salt Lake City families with professional in-home appliance repair and installation you can count on.</p>
+    <div class="hero-btns">
+      <a href="tel:3856125476" class="btn-primary">📞 Schedule Service</a>
+      <a href="#services" class="btn-secondary">See What We Fix</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <strong>Same Day</strong>
+        <span>Service Available</span>
+      </div>
+      <div class="stat-item">
+        <strong>All Major</strong>
+        <span>Brands Repaired</span>
+      </div>
+      <div class="stat-item">
+        <strong>5 ★</strong>
+        <span>Rated in Salt Lake</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><span class="icon">✅</span> Licensed & Insured</div>
+  <div class="trust-item"><span class="icon">⚡</span> Same-Day Available</div>
+  <div class="trust-item"><span class="icon">🔧</span> All Major Brands</div>
+  <div class="trust-item"><span class="icon">🏡</span> In-Home Service</div>
+  <div class="trust-item"><span class="icon">💳</span> Upfront Pricing</div>
+  <div class="trust-item"><span class="icon">📍</span> Salt Lake City, UT</div>
+</div>
+
+<!-- WHAT WE DO -->
+<section class="what-we-do" id="services">
+  <div class="wwd-inner">
+    <div class="wwd-text reveal">
+      <p class="section-label">What We Do</p>
+      <h2 class="section-title">Expert Repair for Every Appliance in Your Home</h2>
+      <p class="section-sub">At Salt Lake Appliance Repair, our mission is to provide top-notch in-home repair for all your major appliances. We pride ourselves on reliable, efficient service that gets your home back to normal — fast.</p>
+      <div class="brands-list">
+        <span class="brand-chip">GE</span>
+        <span class="brand-chip">LG</span>
+        <span class="brand-chip">Whirlpool</span>
+        <span class="brand-chip">Kenmore</span>
+        <span class="brand-chip">Maytag</span>
+        <span class="brand-chip">Bosch</span>
+        <span class="brand-chip">Samsung</span>
+        <span class="brand-chip">KitchenAid</span>
+        <span class="brand-chip">Frigidaire</span>
+        <span class="brand-chip">Sub-Zero</span>
+        <span class="brand-chip">Wolf</span>
+        <span class="brand-chip">+ More</span>
+      </div>
+    </div>
+    <div class="appliance-grid reveal">
+      <div class="appliance-card">
+        <div class="ac-icon">🧊</div>
+        <h4>Refrigerators</h4>
+        <p>Cooling issues, ice makers, compressors, water dispensers & more.</p>
+      </div>
+      <div class="appliance-card">
+        <div class="ac-icon">👕</div>
+        <h4>Washers & Dryers</h4>
+        <p>Front-load, top-load, stackable — all makes and models.</p>
+      </div>
+      <div class="appliance-card">
+        <div class="ac-icon">🍽️</div>
+        <h4>Dishwashers</h4>
+        <p>Drain faults, door latches, leaks, poor cleaning & more.</p>
+      </div>
+      <div class="appliance-card">
+        <div class="ac-icon">🔥</div>
+        <h4>Ovens & Ranges</h4>
+        <p>Gas & electric — heating elements, ignitors, control boards.</p>
+      </div>
+      <div class="appliance-card">
+        <div class="ac-icon">🌬️</div>
+        <h4>Microwaves</h4>
+        <p>Over-the-range and countertop units repaired on-site.</p>
+      </div>
+      <div class="appliance-card">
+        <div class="ac-icon">🍳</div>
+        <h4>Cooktops</h4>
+        <p>Gas, electric, and induction cooktop diagnosis & repair.</p>
+      </div>
+      <div class="appliance-card">
+        <div class="ac-icon">🥣</div>
+        <h4>Stand Mixers</h4>
+        <p>KitchenAid & major brand mixers — motors, brushes, gears & more.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CTA BANNER -->
+<div class="cta-banner">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <h2>Need It Fixed Fast? Call the Family Salt Lake Trusts.</h2>
+      <p>In-home appliance repair service — same day appointments available.</p>
+    </div>
+    <a href="tel:3856125476" class="btn-primary" style="font-size:1.1rem; padding:1rem 2.2rem;">📞 (385) 612-5476</a>
+  </div>
+  <div class="cta-scroll">
+    <div class="scroll-track" aria-hidden="true">
+      <span>Refrigerator Repair</span><span>·</span>
+      <span>Washer Repair</span><span>·</span>
+      <span>Dryer Repair</span><span>·</span>
+      <span>Dishwasher Repair</span><span>·</span>
+      <span>Oven &amp; Range Repair</span><span>·</span>
+      <span>Microwave Repair</span><span>·</span>
+      <span>Stand Mixer Repair</span><span>·</span>
+      <span>Same-Day Service</span><span>·</span>
+      <span>Salt Lake City, UT</span><span>·</span>
+      <span>Refrigerator Repair</span><span>·</span>
+      <span>Washer Repair</span><span>·</span>
+      <span>Dryer Repair</span><span>·</span>
+      <span>Dishwasher Repair</span><span>·</span>
+      <span>Oven &amp; Range Repair</span><span>·</span>
+      <span>Microwave Repair</span><span>·</span>
+      <span>Stand Mixer Repair</span><span>·</span>
+      <span>Same-Day Service</span><span>·</span>
+      <span>Salt Lake City, UT</span><span>·</span>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="about-visual reveal">
+      <div class="about-feat">
+        <div class="feat-icon">🏡</div>
+        <div class="feat-body">
+          <h4>In-Home Service</h4>
+          <p>We come to you — no hauling appliances anywhere. Diagnosed and repaired right in your home.</p>
+        </div>
+      </div>
+      <div class="about-feat">
+        <div class="feat-icon">⚡</div>
+        <div class="feat-body">
+          <h4>Same-Day Availability</h4>
+          <p>A broken appliance can't wait. We offer same-day appointments for urgent repair needs.</p>
+        </div>
+      </div>
+      <div class="about-feat">
+        <div class="feat-icon">💰</div>
+        <div class="feat-body">
+          <h4>Upfront, Fair Pricing</h4>
+          <p>No surprise fees. We give you a clear quote before any work begins.</p>
+        </div>
+      </div>
+      <div class="about-feat">
+        <div class="feat-icon">🔧</div>
+        <div class="feat-body">
+          <h4>All Major Brands</h4>
+          <p>GE, LG, Whirlpool, Maytag, Bosch, Samsung, Sub-Zero, Wolf — we repair them all.</p>
+        </div>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <p class="section-label">About Us</p>
+      <h2 class="section-title">Salt Lake Appliance Repair — Where Family Service Still Matters!</h2>
+      <p class="section-sub">We're a locally owned and operated appliance repair company serving Salt Lake City and the surrounding communities. We bring professional-grade diagnostics and repair directly to your home, treating every job — and every customer — with the care and honesty your family deserves.</p>
+      <p class="section-sub" style="margin-top:1rem;">From a dripping fridge to a washer that won't spin, we've seen it all and fixed it all. Our technicians are trained on the full range of modern residential appliances and carry the most common parts — with specialized parts ordered quickly when needed.</p>
+      <div style="margin-top:2rem; display:flex; gap:1rem; flex-wrap:wrap;">
+        <a href="tel:3856125476" class="btn-primary">📞 Call Now</a>
+        <a href="#contact" class="btn-secondary" style="color:var(--navy); border-color:rgba(13,31,60,.25);">Get a Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="reviews-inner">
+    <div class="google-card reveal">
+      <div class="google-stars">★★★★★</div>
+      <h3>Loved your service?</h3>
+      <p>The single biggest help to our small business is a quick Google review — it takes about 60 seconds and helps other Salt Lake City families find us.</p>
+      <a class="google-btn" href="https://g.page/r/CQfCw1Tccn2YEBM/review" target="_blank" rel="noopener">⭐ Leave a Google Review</a>
+    </div>
+    <div class="contact-form reveal">
+      <h3>Or Tell Us About Your Experience</h3>
+      <form id='reviewForm' method='POST' name='review-submission' onsubmit='handleReviewSubmit(event)'>
+        <input type="hidden" name="form-name" value="review-submission"/>
+        <p style="display:none;"><label>Don't fill this out: <input name="bot-field"/></label></p>
+        <div class="form-group">
+          <label>Your Rating</label>
+          <div class="star-select">
+            <input type="radio" id="star5" name="rating" value="5" required/><label for="star5">★</label>
+            <input type="radio" id="star4" name="rating" value="4"/><label for="star4">★</label>
+            <input type="radio" id="star3" name="rating" value="3"/><label for="star3">★</label>
+            <input type="radio" id="star2" name="rating" value="2"/><label for="star2">★</label>
+            <input type="radio" id="star1" name="rating" value="1"/><label for="star1">★</label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="revName">Your Name</label>
+          <input type="text" id="revName" name="name" placeholder="Jenny Smith" required/>
+        </div>
+        <div class="form-group">
+          <label for="revText">Your Review</label>
+          <textarea id="revText" name="review" placeholder="Tell us how your repair went..." required></textarea>
+        </div>
+        <button type="submit" class="form-submit" id="reviewSubmitBtn">Submit Review →</button>
+        <p class="form-note">Reviews are sent directly to us and may be featured on our site.</p>
+      </form>
+      <div id="reviewSuccess" style="display:none; text-align:center; padding:2rem 0;">
+        <div style="font-size:2.5rem; margin-bottom:1rem;">🙏</div>
+        <h4 style="color:var(--navy); font-family:var(--serif); font-size:1.3rem; margin-bottom:.5rem;">Thank You!</h4>
+        <p style="color:var(--gray); font-size:.9rem;">We really appreciate you taking the time to share your experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="contact-info reveal">
+      <p class="section-label">Get in Touch</p>
+      <h3>We'd Love to Help You</h3>
+      <div class="contact-detail">
+        <span class="contact-icon">📞</span>
+        <div>
+          <h4>Phone</h4>
+          <a href="tel:3856125476">(385) 612-5476</a>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <span class="contact-icon">✉️</span>
+        <div>
+          <h4>Email</h4>
+          <a href="mailto:slappliancerepairservices@gmail.com">slappliancerepairservices@gmail.com</a>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <span class="contact-icon">📍</span>
+        <div>
+          <h4>Service Area</h4>
+          <p>Salt Lake City, UT &amp; Surrounding Areas</p>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <span class="contact-icon">🕐</span>
+        <div>
+          <h4>Hours</h4>
+          <p>Mon – Fri: 8:00 AM – 9:00 PM<br/>Saturday: By Appointment<br/>Sunday: By Appointment</p>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form reveal">
+      <h3>Request Service</h3>
+      <form id='contactForm' method='POST' name='service-request' onsubmit='handleSubmit(event)'>
+        <input type="hidden" name="form-name" value="service-request"/>
+        <p style="display:none;"><label>Don't fill this out: <input name="bot-field"/></label></p>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="fname" placeholder="Jenny" required/>
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lname" placeholder="Smith" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="(801) 555-0000" required/>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com"/>
+        </div>
+        <div class="form-group">
+          <label for="model">Model Number <span style="font-weight:400; color:var(--gray); text-transform:none; letter-spacing:0;">(if known)</span></label>
+          <input type="text" id="model" name="model" placeholder="e.g. WTW5000DW1"/>
+        </div>
+        <div class="form-group">
+          <label for="appliance">Appliance Type</label>
+          <select id="appliance" name="appliance" required>
+            <option value="" disabled selected>Select appliance...</option>
+            <option>Refrigerator</option>
+            <option>Washer</option>
+            <option>Dryer</option>
+            <option>Dishwasher</option>
+            <option>Oven / Range</option>
+            <option>Microwave</option>
+            <option>Cooktop</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Describe the Problem</label>
+          <textarea id="message" name="message" placeholder="Tell us what's happening with your appliance..."></textarea>
+        </div>
+        <button type="submit" class="form-submit" id="submitBtn">Send Request →</button>
+        <p class="form-note">We'll respond during business hours.</p>
+      </form>
+      <div id="formSuccess" style="display:none; text-align:center; padding:2rem 0;">
+        <div style="font-size:2.5rem; margin-bottom:1rem;">✅</div>
+        <h4 style="color:var(--navy); font-family:var(--serif); font-size:1.3rem; margin-bottom:.5rem;">Request Received!</h4>
+        <p style="color:var(--gray); font-size:.9rem;">We'll be in touch within 1 business hour to confirm your appointment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">Salt Lake <span>Appliance Repair</span></div>
+        <p>In-home appliance repair serving Salt Lake City and surrounding communities. Locally owned and operated — honest, reliable, and here when you need us.</p>
+        <div class="social-links">
+          <a class="social-link" href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          <a class="social-link" href="https://www.yelp.com" target="_blank" rel="noopener" aria-label="Yelp">y</a>
+          <a class="social-link" href="https://www.google.com" target="_blank" rel="noopener" aria-label="Google">G</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Refrigerator Repair</a></li>
+          <li><a href="#services">Washer &amp; Dryer Repair</a></li>
+          <li><a href="#services">Dishwasher Repair</a></li>
+          <li><a href="#services">Oven &amp; Range Repair</a></li>
+          <li><a href="#services">Microwave Repair</a></li>
+          <li><a href="#services">Cooktop Repair</a></li>
+          <li><a href="#services">Stand Mixer Repair</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:3856125476">(385) 612-5476</a></li>
+          <li><a href="mailto:slappliancerepairservices@gmail.com">slappliancerepairservices@gmail.com</a></li>
+          <li><a href="#contact">Request Service</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Salt Lake Appliance Repair. All rights reserved.</span>
+      <span>Salt Lake City, UT</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    });
+  });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // Form submit — POST to Netlify then show success
+  async function handleSubmit(e) {
+    e.preventDefault();
+    const form = document.getElementById('contactForm');
+    const btn = document.getElementById('submitBtn');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+    const data = new FormData(form);
+    try {
+      await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(data).toString()
+      });
+      form.style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+      // Google Ads conversion tracking — Contact form submitted
+      gtag('event', 'conversion', {'send_to': 'AW-17921438741/EwZfCMqijNUcEJXozeFC'});
+    } catch(err) {
+      btn.textContent = 'Send Request →';
+      btn.disabled = false;
+      alert('Something went wrong. Please call us directly at (385) 612-5476.');
+    }
+  }
+
+  // Review form submit — POST to Netlify then show thank-you
+  async function handleReviewSubmit(e) {
+    e.preventDefault();
+    const form = document.getElementById('reviewForm');
+    const btn = document.getElementById('reviewSubmitBtn');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+    const data = new FormData(form);
+    try {
+      await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(data).toString()
+      });
+      form.style.display = 'none';
+      document.getElementById('reviewSuccess').style.display = 'block';
+    } catch(err) {
+      btn.textContent = 'Submit Review →';
+      btn.disabled = false;
+      alert('Something went wrong. Please call us directly at (385) 612-5476.');
+    }
+  }
+</script>
+</body>
+</html>

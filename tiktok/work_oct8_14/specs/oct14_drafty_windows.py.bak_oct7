@@ -1,0 +1,32 @@
+W = '/workspace/tiktok/work_oct8_14'
+SPEC = dict(
+    name='oct14_drafty_windows',
+    render=f'{W}/heygen/oct14_drafty_windows_raw.mp4',
+    words=f'{W}/heygen/oct14_drafty_windows_words.json',
+    face_y=520,
+    hook=(["Your house has a window", "open RIGHT NOW"], '🪟', (21, 101, 192, 255)),
+    inserts={'Every day. All': 0.6, 'The Department': 1.0, 'If the smoke': 0.5, "It's a cheap": 1.2, 'So go close': 0.9},
+    segs=[
+        dict(at=0, kind='A', zoom=1.0),
+        dict(at='Even if every', kind='A', zoom=1.10),
+        dict(at='Energy Star says', kind='B', src='dog', ss=0.6, speed=1.0, crop=(1.0, 0.5, 0.45)),
+        dict(at="it's like leaving", kind='A', zoom=1.10),
+        dict(at='Every day. All', kind='B', src='ck', ss=0.2, speed=0.9, crop=(0.85, 0.5, 0.40)),
+        dict(at='My dog would', kind='B', src='dogphoto', kb=((0.52, 0.42, 0.62), (0.48, 0.40, 0.52))),
+        dict(at='The Department', kind='A', zoom=1.0),
+        dict(at='And the usual', kind='A', zoom=1.10),
+        dict(at='On a windy', kind='B', src='dog', ss=9.5, speed=0.95, mirror=True, crop=(0.95, 0.5, 0.45)),
+        dict(at='If the smoke', kind='A', zoom=1.0),
+        dict(at="Gaps that don't", kind='A', zoom=1.10),
+        dict(at='Parts that open', kind='B', src='ck', ss=33.5, speed=1.0, crop=(0.80, 0.55, 0.38)),
+        dict(at="It's a cheap", kind='A', zoom=1.0),
+        dict(at='And a lot less', kind='A', zoom=1.10),
+        dict(at='Your dog stays', kind='B', src='dogphoto', kb=((0.40, 0.55, 0.85), (0.45, 0.52, 0.72)), mirror=True),
+        dict(at='So go close', kind='A', zoom=1.0),
+    ],
+    pops=[
+        dict(at="leaving a window", lines=["= 1 window open", "every day of the year"], color=(20, 20, 20, 230), dur=2.4),
+        dict(at='ten to twenty', lines=["Seal the leaks:", "save 10–20%"], emoji='💸', color=(46, 125, 50, 255), dur=2.6),
+        dict(at='Parts that open', lines=["Doesn’t move? Caulk.", "Moves? Weatherstrip."], color=(20, 20, 20, 230), dur=3.6),
+    ],
+)

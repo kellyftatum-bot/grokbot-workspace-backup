@@ -1,0 +1,2 @@
+# /help/get-found-on-google-maps — How do I show up on Google Maps?
+Claim your free Google Business Profile at google.com/business. Use your real business name, the right category, your hours, and photos of your actual work. If you go to customers instead of them coming to you, set a service area and hide your address. Make sure the name, phone, and hours match your website exactly. Then ask happy customers for honest reviews. [Tell us the shop]

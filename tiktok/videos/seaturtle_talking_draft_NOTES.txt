@@ -1,0 +1,15 @@
+Sea turtle talking TikTok - DRAFT ONLY (not posted/scheduled/uploaded anywhere). Built 2026-10-03.
+Files: seaturtle_talking_draft.mp4 (master, 15.0s, 1080x1920) / seaturtle_talking_draft_phone.mp4 (H.264 High 4.1, ~2.2 Mbps, AAC 128k, faststart)
+Build: /workspace/tiktok/seaturtle/build_seaturtle.sh (assets via make_st_assets.py)
+HeyGen: avatar group/look 9df4c9f60f4d71d21a1dbc5707c1814c "Sea Turtle Narrator" (prompt avatar)
+  - Avatar IV voice render bea93923517d2c6c19543bfddb78e4b0 (Tabitha a6752292cd204ac4a80a25fb575b1327, speed 0.9, expressiveness low, no motion prompt) -> used for VOICE only; beak did not lip-sync
+  - Turtle swim image_to_video 1bd874772e08478c82017a5e9d289c4e (10s, 768p) -> on-screen turtle (0-6.3s, 12.8-15s)
+  - Plastic bag text_to_video 84c3d0e15f4d404fb8a9fc106dcb03dd (5s, 9:16, 768p) -> 6.3-9.5s
+Credits: 392 before -> 381 after (11 used)
+Real footage (9.5-12.8s): Supplementary Movie S5 (green turtle encountering/biting a drifting plastic bag, animal-borne Crittercam), source clip 12.3-15.5s
+  Fukuoka T, Yamane M, Kinoshita C, Narazaki T, Marshall GJ, Abernathy KJ, Miyazaki N, Sato K (2016)
+  "The feeding habit of sea turtles influences their reaction to artificial marine debris." Scientific Reports 6:28015. doi:10.1038/srep28015
+  Article page: https://pmc.ncbi.nlm.nih.gov/articles/PMC4910051/  (license: CC BY 4.0 - "This work is licensed under a Creative Commons Attribution 4.0 International License")
+  Sister clips S1-S4 hosted on Wikimedia Commons as CC BY 4.0.
+  ATTRIBUTION REQUIRED: on-screen credit is burned in; also put in the TikTok caption:
+  "Real footage: Fukuoka et al. 2016, Scientific Reports (CC BY 4.0)"

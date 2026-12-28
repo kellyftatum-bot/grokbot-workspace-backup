@@ -1,0 +1,4841 @@
+[
+[
+{
+"page": "1",
+"n": "1",
+"loc": "Sandy",
+"wgid": "23430",
+"stock": "44336A",
+"sales_status": "AFS",
+"model": "SSV75PHRC",
+"serial": "KBCZ141CVSGJ44336",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+2126,
+2
+]
+]
+],
+[
+{
+"page": "1",
+"n": "2",
+"loc": "Sandy",
+"wgid": "19488",
+"stock": "55016",
+"sales_status": "Sales Order",
+"model": "KX040-4R1A",
+"serial": "KBCDZ15CHR3G55016",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+1663,
+2
+]
+]
+],
+[
+{
+"page": "1",
+"n": "3",
+"loc": "Springville",
+"wgid": "18161",
+"stock": "33693",
+"sales_status": "AFS",
+"model": "SSV75HRC",
+"serial": "KBCZ141CHPJK33693",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+2127,
+2
+]
+]
+],
+[
+{
+"page": "1",
+"n": "4",
+"loc": "Sandy",
+"wgid": "21831",
+"stock": "55669",
+"sales_status": "AFS",
+"model": "L6060HSTC",
+"serial": "KBUL5FHCJR8B55669",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+251,
+6
+]
+]
+],
+[
+{
+"page": "1",
+"n": "5",
+"loc": "Sandy",
+"wgid": "19481",
+"stock": "42164",
+"sales_status": "AFS",
+"model": "SSV75P",
+"serial": "KBCZ141CHRGJ42164",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+88,
+6
+]
+]
+],
+[
+{
+"page": "1",
+"n": "6",
+"loc": "Sandy",
+"wgid": "20691",
+"stock": "29193",
+"sales_status": "AFS",
+"model": "MX6000HSTC",
+"serial": "KBUL3CHCKS8B29193",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+266,
+6
+]
+]
+],
+[
+{
+"page": "1",
+"n": "7",
+"loc": "Springville",
+"wgid": "16413",
+"stock": "70184",
+"sales_status": "AFS",
+"model": "SVL75-2HC",
+"serial": "KBCZ052CEN1H70184",
+"new_used": "Used"
+},
+[
+[
+"Used Equipment",
+3,
+3
+]
+]
+],
+[
+{
+"page": "1",
+"n": "8",
+"loc": "St George",
+"wgid": "23201",
+"stock": "12751",
+"sales_status": "AFS",
+"model": "S770",
+"serial": "AT5A12751",
+"new_used": "Used"
+},
+[
+[
+"Used Equipment",
+4,
+3
+]
+]
+],
+[
+{
+"page": "1",
+"n": "9",
+"loc": "St George",
+"wgid": "24575",
+"stock": "44408",
+"sales_status": "Sales Order",
+"model": "U27-4R1",
+"serial": "KBCGH12CKPZA44408",
+"new_used": "Used"
+},
+[
+[
+"Sold Sheet ",
+1065,
+1
+]
+]
+],
+[
+{
+"page": "1",
+"n": "10",
+"loc": "Sandy",
+"wgid": "23732",
+"stock": "20088",
+"sales_status": "AFS",
+"model": "F3710",
+"serial": "KBGKDCD0PS6K20088",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+279,
+6
+]
+]
+],
+[
+{
+"page": "1",
+"n": "11",
+"loc": "Sandy",
+"wgid": "23410",
+"stock": "29328",
+"sales_status": "Sales Order",
+"model": "L3902HST",
+"serial": "KBULM8HRTTGD29328",
+"new_used": "New"
+},
+[
+[
+"St. George Equipment",
+137,
+6
+]
+]
+],
+[
+{
+"page": "1",
+"n": "12",
+"loc": "Sandy",
+"wgid": "23693",
+"stock": "C7810",
+"sales_status": "AFS",
+"model": "L3302 HST",
+"serial": "KBULMAHRAPJKC7810",
+"new_used": "Used"
+},
+[
+[
+"Used Equipment",
+5,
+3
+]
+]
+],
+[
+{
+"page": "1",
+"n": "13",
+"loc": "Sandy",
+"wgid": "21732",
+"stock": "1170542K",
+"sales_status": "AFS",
+"model": "BB1248",
+"serial": "1170542K",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+131,
+9
+],
+[
+"Sandy Loose Attachments",
+758,
+5
+]
+]
+],
+[
+{
+"page": "1",
+"n": "14",
+"loc": "Sandy",
+"wgid": "22133",
+"stock": "14364",
+"sales_status": "AFS",
+"model": "RTVX4-SKLH-1",
+"serial": "A5KD2HDBJSG014364",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+191,
+6
+]
+]
+],
+[
+{
+"page": "1",
+"n": "15",
+"loc": "Sandy",
+"wgid": "21752",
+"stock": "28997",
+"sales_status": "Sales Order",
+"model": "L2502HST",
+"serial": "KBULMDHRLSGJ28997",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+237,
+6
+]
+]
+],
+[
+{
+"page": "1",
+"n": "16",
+"loc": "Sandy",
+"wgid": "17374",
+"stock": "50735",
+"sales_status": "AFS",
+"model": "RTVXG850SLAS23",
+"serial": "A5KH1RGNCPG050735",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+137,
+6
+]
+]
+],
+[
+{
+"page": "1",
+"n": "17",
+"loc": "Sandy",
+"wgid": "18203",
+"stock": "54737",
+"sales_status": "AFS",
+"model": "RTVXG850RLA24",
+"serial": "A5KH1RGNERG054737",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+138,
+6
+],
+[
+"Sold Sheet ",
+1941,
+2
+]
+]
+],
+[
+{
+"page": "1",
+"n": "18",
+"loc": "St George",
+"wgid": "24499",
+"stock": "C5185",
+"sales_status": "Sales Order",
+"model": "BH92",
+"serial": "C5185",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+221,
+5
+]
+]
+],
+[
+{
+"page": "1",
+"n": "19",
+"loc": "Sandy",
+"wgid": "20801",
+"stock": "H5946",
+"sales_status": "AFS",
+"model": "BX1880V-1",
+"serial": "KBUC1AHRLS6CH5946",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+212,
+6
+]
+]
+],
+[
+{
+"page": "1",
+"n": "20",
+"loc": "Sandy",
+"wgid": "18251",
+"stock": "1159657K",
+"sales_status": "AFS",
+"model": "AP-SBL2574",
+"serial": "1159657K",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "21",
+"loc": "Sandy",
+"wgid": "21712",
+"stock": "07PA0589",
+"sales_status": "AFS",
+"model": "R02P",
+"serial": "07PA0589",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+762,
+5
+]
+]
+],
+[
+{
+"page": "1",
+"n": "22",
+"loc": "Sandy",
+"wgid": "20430",
+"stock": "11219",
+"sales_status": "AFS",
+"model": "Z452KWTI-60",
+"serial": "KBGHGCN0HSGC11219",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+288,
+6
+],
+[
+"Sold Sheet ",
+6,
+2
+]
+]
+],
+[
+{
+"page": "1",
+"n": "23",
+"loc": "Sandy",
+"wgid": "22436",
+"stock": "G1492",
+"sales_status": "AFS",
+"model": "LA1065A",
+"serial": "G1492",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+266,
+9
+]
+]
+],
+[
+{
+"page": "1",
+"n": "24",
+"loc": "Sandy",
+"wgid": "21832",
+"stock": "C4266",
+"sales_status": "AFS",
+"model": "LA1055",
+"serial": "C4266",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+251,
+9
+]
+]
+],
+[
+{
+"page": "1",
+"n": "25",
+"loc": "Sandy",
+"wgid": "23094",
+"stock": "22210704",
+"sales_status": "AFS",
+"model": "V5291",
+"serial": "22210704",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+742,
+5
+]
+]
+],
+[
+{
+"page": "1",
+"n": "26",
+"loc": "Sandy",
+"wgid": "21922",
+"stock": "G1836",
+"sales_status": "Sales Order",
+"model": "LA526",
+"serial": "G1836",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+237,
+9
+]
+]
+],
+[
+{
+"page": "1",
+"n": "27",
+"loc": "Sandy",
+"wgid": "23409",
+"stock": "G8464",
+"sales_status": "Sales Order",
+"model": "LA526",
+"serial": "G8464",
+"new_used": "New"
+},
+[
+[
+"St. George Equipment",
+137,
+9
+]
+]
+],
+[
+{
+"page": "1",
+"n": "28",
+"loc": "Sandy",
+"wgid": "22457",
+"stock": "246487",
+"sales_status": "Sales Order",
+"model": "V5008",
+"serial": "246487",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+150,
+9
+],
+[
+"Sandy Loose Attachments",
+729,
+5
+]
+]
+],
+[
+{
+"page": "1",
+"n": "29",
+"loc": "Sandy",
+"wgid": "23652",
+"stock": "14474",
+"sales_status": "AFS",
+"model": "RCK72R-F36",
+"serial": "14474",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+1949,
+2
+]
+]
+],
+[
+{
+"page": "1",
+"n": "30",
+"loc": "Sandy",
+"wgid": "23718",
+"stock": "811440",
+"sales_status": "Sales Order",
+"model": "10615",
+"serial": "811440",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "31",
+"loc": "Sandy",
+"wgid": "23503",
+"stock": "V5005-1925115-3",
+"sales_status": "AFS",
+"model": "V5005",
+"serial": "V5005-1925115-3",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "32",
+"loc": "Sandy",
+"wgid": "23502",
+"stock": "V5005-1925115-2",
+"sales_status": "AFS",
+"model": "V5005",
+"serial": "V5005-1925115-2",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "33",
+"loc": "Sandy",
+"wgid": "22959",
+"stock": "03258A",
+"sales_status": "AFS",
+"model": "77765",
+"serial": "2.50722E+11",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "34",
+"loc": "Sandy",
+"wgid": "20272",
+"stock": "I4397",
+"sales_status": "Sales Order",
+"model": "LA344S",
+"serial": "I4397",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+212,
+9
+]
+]
+],
+[
+{
+"page": "1",
+"n": "35",
+"loc": "Sandy",
+"wgid": "24772",
+"stock": "77765",
+"sales_status": "AFS",
+"model": "77765",
+"serial": "2.50717E+16",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+769,
+3
+],
+[
+"Sold Sheet ",
+499,
+7
+],
+[
+"Sold Sheet ",
+500,
+7
+],
+[
+"Sold Sheet ",
+1444,
+7
+],
+[
+"Sold Sheet ",
+1537,
+7
+]
+]
+],
+[
+{
+"page": "1",
+"n": "36",
+"loc": "Sandy",
+"wgid": "21869",
+"stock": "V5004-192586",
+"sales_status": "AFS",
+"model": "V5004",
+"serial": "V5004-192586",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "37",
+"loc": "Sandy",
+"wgid": "23635",
+"stock": "22603916",
+"sales_status": "AFS",
+"model": "V5291",
+"serial": "22603916",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+744,
+5
+]
+]
+],
+[
+{
+"page": "1",
+"n": "38",
+"loc": "Sandy",
+"wgid": "24517",
+"stock": "22606529",
+"sales_status": "Sales Order",
+"model": "BX2814A",
+"serial": "22606529",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+113,
+9
+],
+[
+"Sandy Loose Attachments",
+551,
+5
+]
+]
+],
+[
+{
+"page": "1",
+"n": "39",
+"loc": "Sandy",
+"wgid": "19687",
+"stock": "1174643",
+"sales_status": "AFS",
+"model": "901611",
+"serial": "1174643",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "40",
+"loc": "Sandy",
+"wgid": "22474",
+"stock": "22102737",
+"sales_status": "AFS",
+"model": "F2535D",
+"serial": "22102737",
+"new_used": "Used"
+},
+[
+[
+"Sandy Loose Attachments",
+570,
+5
+]
+]
+],
+[
+{
+"page": "1",
+"n": "41",
+"loc": "Sandy",
+"wgid": "23098",
+"stock": "22210711",
+"sales_status": "AFS",
+"model": "V5291",
+"serial": "22210711",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+1820,
+8
+]
+]
+],
+[
+{
+"page": "1",
+"n": "42",
+"loc": "Sandy",
+"wgid": "23097",
+"stock": "22210710",
+"sales_status": "AFS",
+"model": "V5291",
+"serial": "22210710",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+743,
+5
+]
+]
+],
+[
+{
+"page": "1",
+"n": "43",
+"loc": "Sandy",
+"wgid": "24556",
+"stock": "K7S45A-1001",
+"sales_status": "Sales Order",
+"model": "K7545",
+"serial": "K7545A-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "44",
+"loc": "Sandy",
+"wgid": "21759",
+"stock": "K7545-104",
+"sales_status": "AFS",
+"model": "K7545",
+"serial": "K7545-104",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "45",
+"loc": "Sandy",
+"wgid": "20027",
+"stock": "K7545-103",
+"sales_status": "AFS",
+"model": "K7545",
+"serial": "K7545-103",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "46",
+"loc": "Sandy",
+"wgid": "20026",
+"stock": "K7545-102",
+"sales_status": "AFS",
+"model": "K7545",
+"serial": "K7545-102",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "47",
+"loc": "Sandy",
+"wgid": "20025",
+"stock": "K7545-101",
+"sales_status": "AFS",
+"model": "K7545",
+"serial": "K7545-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "1",
+"n": "48",
+"loc": "Sandy",
+"wgid": "19981",
+"stock": "K7262-110",
+"sales_status": "AFS",
+"model": "K7262",
+"serial": "K7262-110",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "49",
+"loc": "Sandy",
+"wgid": "19980",
+"stock": "K7262-109",
+"sales_status": "AFS",
+"model": "K7262",
+"serial": "K7262-109",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "50",
+"loc": "Sandy",
+"wgid": "19979",
+"stock": "K7262-108",
+"sales_status": "AFS",
+"model": "K7262",
+"serial": "K7262-108",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "51",
+"loc": "Sandy",
+"wgid": "19794",
+"stock": "K7262-107",
+"sales_status": "AFS",
+"model": "K7262",
+"serial": "K7262-107",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "52",
+"loc": "Sandy",
+"wgid": "19793",
+"stock": "K7262-106",
+"sales_status": "AFS",
+"model": "K7262",
+"serial": "K7262-106",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "53",
+"loc": "Sandy",
+"wgid": "19792",
+"stock": "K7262-105",
+"sales_status": "AFS",
+"model": "K7262",
+"serial": "K7262-105",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "54",
+"loc": "Sandy",
+"wgid": "19791",
+"stock": "K7262-104",
+"sales_status": "AFS",
+"model": "K7262",
+"serial": "K7262-104",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "55",
+"loc": "Sandy",
+"wgid": "19790",
+"stock": "K7262-103",
+"sales_status": "AFS",
+"model": "K7262",
+"serial": "K7262-103",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+233,
+5
+],
+[
+"Sandy Loose Attachments",
+234,
+5
+],
+[
+"Sold Sheet ",
+2030,
+13
+]
+]
+],
+[
+{
+"page": "2",
+"n": "56",
+"loc": "Sandy",
+"wgid": "21736",
+"stock": "1192854K",
+"sales_status": "AFS",
+"model": "AP-SSP1596",
+"serial": "1192854K",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+483,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "57",
+"loc": "Sandy",
+"wgid": "21735",
+"stock": "1192656K",
+"sales_status": "AFS",
+"model": "AP-SSP1596",
+"serial": "1192656K",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+482,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "58",
+"loc": "Springville",
+"wgid": "22421",
+"stock": "K7902-102",
+"sales_status": "AFS",
+"model": "K7902",
+"serial": "K7902-102",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "59",
+"loc": "Sandy",
+"wgid": "23733",
+"stock": "K7921-202694",
+"sales_status": "AFS",
+"model": "K7921",
+"serial": "K7921-202694",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+1858,
+2
+]
+]
+],
+[
+{
+"page": "2",
+"n": "60",
+"loc": "Springville",
+"wgid": "24806",
+"stock": "K7937B-14413",
+"sales_status": "AFS",
+"model": "K7937B",
+"serial": "K7937B-14413",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "61",
+"loc": "Sandy",
+"wgid": "23647",
+"stock": "V5232-12",
+"sales_status": "AFS",
+"model": "V5232A",
+"serial": "V5232-12",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "62",
+"loc": "Sandy",
+"wgid": "21718",
+"stock": "1185669",
+"sales_status": "AFS",
+"model": "900338",
+"serial": "1185669",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+362,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "63",
+"loc": "Sandy",
+"wgid": "21717",
+"stock": "1185670",
+"sales_status": "AFS",
+"model": "900338",
+"serial": "1185670",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+361,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "64",
+"loc": "Sandy",
+"wgid": "23480",
+"stock": "AP-HD74LT-1002",
+"sales_status": "AFS",
+"model": "AP-HD74LT",
+"serial": "AP-HD74LT-1002",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "65",
+"loc": "Sandy",
+"wgid": "19713",
+"stock": "1176016",
+"sales_status": "AFS",
+"model": "300168",
+"serial": "1176016",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+590,
+2
+],
+[
+"Sold Sheet ",
+2179,
+2
+]
+]
+],
+[
+{
+"page": "2",
+"n": "66",
+"loc": "Sandy",
+"wgid": "19712",
+"stock": "75229",
+"sales_status": "AFS",
+"model": "300168",
+"serial": "1175229",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+487,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "67",
+"loc": "Sandy",
+"wgid": "19221",
+"stock": "2266870",
+"sales_status": "AFS",
+"model": "RTR1242",
+"serial": "2266870",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+1707,
+2
+]
+]
+],
+[
+{
+"page": "2",
+"n": "68",
+"loc": "Sandy",
+"wgid": "19796",
+"stock": "K7428-102",
+"sales_status": "AFS",
+"model": "K7428",
+"serial": "K7428-102",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "69",
+"loc": "Sandy",
+"wgid": "19795",
+"stock": "K7428-101",
+"sales_status": "AFS",
+"model": "K7428",
+"serial": "K7428-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "70",
+"loc": "Sandy",
+"wgid": "21976",
+"stock": "AP-HD80HC-1002",
+"sales_status": "AFS",
+"model": "AP-HD80HC",
+"serial": "AP-HD80HC-1002",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+495,
+7
+]
+]
+],
+[
+{
+"page": "2",
+"n": "71",
+"loc": "Sandy",
+"wgid": "24019",
+"stock": "105400",
+"sales_status": "AFS",
+"model": "77860",
+"serial": "2.60505E+11",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "72",
+"loc": "Sandy",
+"wgid": "24018",
+"stock": "105399",
+"sales_status": "AFS",
+"model": "77860",
+"serial": "2.60505E+11",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "73",
+"loc": "Sandy",
+"wgid": "24017",
+"stock": "106834",
+"sales_status": "Sales Order",
+"model": "77860",
+"serial": "2.50605E+11",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "74",
+"loc": "Sandy",
+"wgid": "24016",
+"stock": "106833",
+"sales_status": "AFS",
+"model": "77860",
+"serial": "2.50605E+11",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "75",
+"loc": "Sandy",
+"wgid": "22104",
+"stock": "2461665",
+"sales_status": "AFS",
+"model": "RTA1258",
+"serial": "2461665",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+204,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "76",
+"loc": "Sandy",
+"wgid": "22430",
+"stock": "6433",
+"sales_status": "AFS",
+"model": "77765",
+"serial": "2.50806E+11",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "77",
+"loc": "Sandy",
+"wgid": "22166",
+"stock": "1187494",
+"sales_status": "AFS",
+"model": "900338",
+"serial": "1187494",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+365,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "78",
+"loc": "Sandy",
+"wgid": "22165",
+"stock": "1187508",
+"sales_status": "AFS",
+"model": "900338",
+"serial": "1187508",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+366,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "79",
+"loc": "Sandy",
+"wgid": "22164",
+"stock": "1187493",
+"sales_status": "AFS",
+"model": "900338",
+"serial": "1187493",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+367,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "80",
+"loc": "Sandy",
+"wgid": "22162",
+"stock": "1187507",
+"sales_status": "AFS",
+"model": "900338",
+"serial": "1187507",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+69,
+9
+],
+[
+"Sandy Loose Attachments",
+364,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "81",
+"loc": "Sandy",
+"wgid": "22161",
+"stock": "1187495",
+"sales_status": "AFS",
+"model": "900338",
+"serial": "1187495",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+363,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "82",
+"loc": "Sandy",
+"wgid": "22180",
+"stock": "S6606-1002",
+"sales_status": "AFS",
+"model": "S6606",
+"serial": "S6606-1002",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "83",
+"loc": "Sandy",
+"wgid": "18077",
+"stock": "2224368",
+"sales_status": "AFS",
+"model": "RCR1272",
+"serial": "2224368",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "84",
+"loc": "Sandy",
+"wgid": "22102",
+"stock": "2451794",
+"sales_status": "AFS",
+"model": "RTA1250",
+"serial": "2451794",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+381,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "85",
+"loc": "Sandy",
+"wgid": "22100",
+"stock": "2451938",
+"sales_status": "AFS",
+"model": "RTA1250",
+"serial": "2451938",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+380,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "86",
+"loc": "Sandy",
+"wgid": "21890",
+"stock": "2444006",
+"sales_status": "AFS",
+"model": "BB2584",
+"serial": "2444006",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+519,
+5
+]
+]
+],
+[
+{
+"page": "2",
+"n": "87",
+"loc": "Sandy",
+"wgid": "22945",
+"stock": "ALR6802-1001",
+"sales_status": "AFS",
+"model": "ALR6802",
+"serial": "ALR6802-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "88",
+"loc": "Sandy",
+"wgid": "21371",
+"stock": "2381049",
+"sales_status": "AFS",
+"model": "APHD80LC",
+"serial": "2381049",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+127,
+9
+]
+]
+],
+[
+{
+"page": "2",
+"n": "89",
+"loc": "Sandy",
+"wgid": "21370",
+"stock": "2381051",
+"sales_status": "AFS",
+"model": "APHD80LC",
+"serial": "2381051",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+503,
+9
+],
+[
+"St. George Equipment",
+90,
+9
+]
+]
+],
+[
+{
+"page": "2",
+"n": "90",
+"loc": "Sandy",
+"wgid": "21369",
+"stock": "2381036",
+"sales_status": "AFS",
+"model": "APHD80LC",
+"serial": "2381036",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+431,
+5
+],
+[
+"Sold Sheet ",
+1846,
+8
+]
+]
+],
+[
+{
+"page": "2",
+"n": "91",
+"loc": "Sandy",
+"wgid": "24215",
+"stock": "1140456K",
+"sales_status": "Sales Order",
+"model": "AP-HD84LC",
+"serial": "1140456K",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+2051,
+2
+]
+]
+],
+[
+{
+"page": "2",
+"n": "92",
+"loc": "Sandy",
+"wgid": "24215",
+"stock": "1140457K",
+"sales_status": "Sales Order",
+"model": "AP-HD84LC",
+"serial": "1140457K",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+2050,
+2
+]
+]
+],
+[
+{
+"page": "2",
+"n": "93",
+"loc": "Sandy",
+"wgid": "22340",
+"stock": "2397935",
+"sales_status": "Sales Order",
+"model": "AP-HD80LC",
+"serial": "2397935",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+2123,
+8
+]
+]
+],
+[
+{
+"page": "2",
+"n": "94",
+"loc": "Sandy",
+"wgid": "22336",
+"stock": "2397936",
+"sales_status": "AFS",
+"model": "AP-HD80LC",
+"serial": "2397936",
+"new_used": "New"
+},
+[
+[
+"Springville Equipment",
+100,
+9
+]
+]
+],
+[
+{
+"page": "2",
+"n": "95",
+"loc": "St George",
+"wgid": "22998",
+"stock": "AMXR6897-1001",
+"sales_status": "AFS",
+"model": "AMXR6897",
+"serial": "AMXR6897-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "2",
+"n": "96",
+"loc": "Sandy",
+"wgid": "24810",
+"stock": "2260084",
+"sales_status": "Sales Order",
+"model": "AP-HD80LLT",
+"serial": "2260084",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "97",
+"loc": "Sandy",
+"wgid": "23017",
+"stock": "6926",
+"sales_status": "AFS",
+"model": "SP-225-1",
+"serial": "2.60203E+11",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "98",
+"loc": "Sandy",
+"wgid": "20043",
+"stock": "2166294",
+"sales_status": "AFS",
+"model": "APHD80LC",
+"serial": "2166294",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+1674,
+7
+],
+[
+"St. George Equipment",
+85,
+9
+]
+]
+],
+[
+{
+"page": "3",
+"n": "99",
+"loc": "Sandy",
+"wgid": "20040",
+"stock": "2166288",
+"sales_status": "AFS",
+"model": "APHD80LC",
+"serial": "2166288",
+"new_used": "New"
+},
+[
+[
+"St. George Equipment",
+86,
+9
+],
+[
+"St. George Loose Attachments",
+227,
+5
+]
+]
+],
+[
+{
+"page": "3",
+"n": "100",
+"loc": "Sandy",
+"wgid": "20215",
+"stock": "K6164-1000",
+"sales_status": "AFS",
+"model": "K6164",
+"serial": "K6164-1000",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "101",
+"loc": "Sandy",
+"wgid": "17442",
+"stock": "2186592",
+"sales_status": "AFS",
+"model": "PFL6448",
+"serial": "2186592",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+464,
+5
+]
+]
+],
+[
+{
+"page": "3",
+"n": "102",
+"loc": "Sandy",
+"wgid": "17016",
+"stock": "2095071",
+"sales_status": "Sales Order",
+"model": "PFL6448",
+"serial": "2095071",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+462,
+5
+]
+]
+],
+[
+{
+"page": "3",
+"n": "103",
+"loc": "Sandy",
+"wgid": "17015",
+"stock": "2095072",
+"sales_status": "AFS",
+"model": "PFL6448",
+"serial": "2095072",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+463,
+5
+],
+[
+"Sold Sheet ",
+775,
+1
+]
+]
+],
+[
+{
+"page": "3",
+"n": "104",
+"loc": "Sandy",
+"wgid": "20957",
+"stock": "2373880",
+"sales_status": "AFS",
+"model": "RCR1260",
+"serial": "2373880",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+387,
+5
+]
+]
+],
+[
+{
+"page": "3",
+"n": "105",
+"loc": "Sandy",
+"wgid": "22025",
+"stock": "K7426-2001",
+"sales_status": "AFS",
+"model": "K7426",
+"serial": "K7426-2001",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+1351,
+9
+]
+]
+],
+[
+{
+"page": "3",
+"n": "106",
+"loc": "Sandy",
+"wgid": "19982",
+"stock": "K7255-102",
+"sales_status": "AFS",
+"model": "K7255",
+"serial": "K7255-102",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "107",
+"loc": "Sandy",
+"wgid": "19817",
+"stock": "K7255-101",
+"sales_status": "AFS",
+"model": "K7255",
+"serial": "K7255-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "108",
+"loc": "Sandy",
+"wgid": "22158",
+"stock": "2379124",
+"sales_status": "AFS",
+"model": "RCR1248",
+"serial": "2379124",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "109",
+"loc": "Sandy",
+"wgid": "23155",
+"stock": "K7875A-5026",
+"sales_status": "AFS",
+"model": "K7875",
+"serial": "K7875A-5026",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "110",
+"loc": "St George",
+"wgid": "22631",
+"stock": "K7876-1002",
+"sales_status": "AFS",
+"model": "K7876",
+"serial": "K7876-1002",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+80,
+5
+]
+]
+],
+[
+{
+"page": "3",
+"n": "111",
+"loc": "Sandy",
+"wgid": "21761",
+"stock": "TL1810-101",
+"sales_status": "AFS",
+"model": "",
+"serial": "TL1810-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "112",
+"loc": "Sandy",
+"wgid": "23431",
+"stock": "2380382A",
+"sales_status": "AFS",
+"model": "AP-HD74LC",
+"serial": "2380382",
+"new_used": "New"
+},
+[
+[
+"Sandy Equipment",
+133,
+9
+]
+]
+],
+[
+{
+"page": "3",
+"n": "113",
+"loc": "Sandy",
+"wgid": "21471",
+"stock": "2380393",
+"sales_status": "Sales Order",
+"model": "APHD74LC",
+"serial": "2380393",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+2173,
+7
+]
+]
+],
+[
+{
+"page": "3",
+"n": "114",
+"loc": "Sandy",
+"wgid": "22378",
+"stock": "2442229",
+"sales_status": "AFS",
+"model": "AP-HD74LC",
+"serial": "2442229",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+1506,
+9
+]
+]
+],
+[
+{
+"page": "3",
+"n": "115",
+"loc": "Sandy",
+"wgid": "22367",
+"stock": "2458542",
+"sales_status": "AFS",
+"model": "AP-HD74LC",
+"serial": "2458542",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+2135,
+8
+]
+]
+],
+[
+{
+"page": "3",
+"n": "116",
+"loc": "Sandy",
+"wgid": "22347",
+"stock": "2460094",
+"sales_status": "Sales Order",
+"model": "AP-HD68LC",
+"serial": "2460094",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+2004,
+8
+]
+]
+],
+[
+{
+"page": "3",
+"n": "117",
+"loc": "Sandy",
+"wgid": "24561",
+"stock": "K7875A-6008",
+"sales_status": "AFS",
+"model": "K7875A",
+"serial": "K7875A-6008",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "118",
+"loc": "Springville",
+"wgid": "24805",
+"stock": "K7919-14413",
+"sales_status": "AFS",
+"model": "K7919",
+"serial": "K7919-14413",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "119",
+"loc": "St George",
+"wgid": "22964",
+"stock": "205249",
+"sales_status": "AFS",
+"model": "108015-25",
+"serial": "205249",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "120",
+"loc": "Sandy",
+"wgid": "21795",
+"stock": "K7254-112",
+"sales_status": "AFS",
+"model": "K7254",
+"serial": "K7254-112",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "121",
+"loc": "Sandy",
+"wgid": "22065",
+"stock": "2455307",
+"sales_status": "AFS",
+"model": "LR1672",
+"serial": "2455307",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+675,
+5
+],
+[
+"Sold Sheet ",
+908,
+2
+]
+]
+],
+[
+{
+"page": "3",
+"n": "122",
+"loc": "St George",
+"wgid": "19640",
+"stock": "L2296-101",
+"sales_status": "AFS",
+"model": "L2296",
+"serial": "L2296-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "123",
+"loc": "Sandy",
+"wgid": "24218",
+"stock": "K7874A-17482",
+"sales_status": "AFS",
+"model": "K7874",
+"serial": "K7874A-17482",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "124",
+"loc": "Springville",
+"wgid": "22422",
+"stock": "K7874-2002",
+"sales_status": "AFS",
+"model": "K7874",
+"serial": "K7874-2002",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "125",
+"loc": "Sandy",
+"wgid": "23433",
+"stock": "K7968-1001",
+"sales_status": "AFS",
+"model": "K7968",
+"serial": "K7968-1001",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+653,
+2
+]
+]
+],
+[
+{
+"page": "3",
+"n": "126",
+"loc": "Sandy",
+"wgid": "24753",
+"stock": "L3951-1001",
+"sales_status": "Sales Order",
+"model": "L3951",
+"serial": "L3951-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "127",
+"loc": "St George",
+"wgid": "23274",
+"stock": "K7917-22621",
+"sales_status": "AFS",
+"model": "K7917",
+"serial": "K7917-22621",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "128",
+"loc": "Sandy",
+"wgid": "19945",
+"stock": "K7254-111",
+"sales_status": "AFS",
+"model": "K7254",
+"serial": "K7254-111",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "129",
+"loc": "Sandy",
+"wgid": "19944",
+"stock": "K7254-110",
+"sales_status": "AFS",
+"model": "K7254",
+"serial": "K7254-110",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "130",
+"loc": "Sandy",
+"wgid": "19943",
+"stock": "K7254-109",
+"sales_status": "AFS",
+"model": "K7254",
+"serial": "K7254-109",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "131",
+"loc": "Sandy",
+"wgid": "19942",
+"stock": "K7254-108",
+"sales_status": "AFS",
+"model": "K7254",
+"serial": "K7254-108",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "132",
+"loc": "Sandy",
+"wgid": "19941",
+"stock": "K7254-107",
+"sales_status": "AFS",
+"model": "K7254",
+"serial": "K7254-107",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "133",
+"loc": "Sandy",
+"wgid": "19940",
+"stock": "K7254-106",
+"sales_status": "AFS",
+"model": "K7254",
+"serial": "K7254-106",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "134",
+"loc": "Sandy",
+"wgid": "19939",
+"stock": "K7254-105",
+"sales_status": "AFS",
+"model": "K7254",
+"serial": "K7254-105",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "135",
+"loc": "Sandy",
+"wgid": "19816",
+"stock": "K7254-104",
+"sales_status": "AFS",
+"model": "K7254",
+"serial": "K7254-104",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+252,
+5
+]
+]
+],
+[
+{
+"page": "3",
+"n": "136",
+"loc": "Sandy",
+"wgid": "24217",
+"stock": "K7872A-17482",
+"sales_status": "AFS",
+"model": "K7872A",
+"serial": "K7872A-17482",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "137",
+"loc": "St George",
+"wgid": "24231",
+"stock": "K7873A-1002",
+"sales_status": "AFS",
+"model": "K7873A",
+"serial": "K7873A-1002",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "138",
+"loc": "St George",
+"wgid": "23488",
+"stock": "K7979-1003",
+"sales_status": "AFS",
+"model": "K7979",
+"serial": "K7979-1003",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "139",
+"loc": "Sandy",
+"wgid": "15487",
+"stock": "2204-08325",
+"sales_status": "AFS",
+"model": "SBX-6",
+"serial": "2204-08325",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "140",
+"loc": "Sandy",
+"wgid": "16482",
+"stock": "2094536",
+"sales_status": "AFS",
+"model": "PD10",
+"serial": "2094536",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "3",
+"n": "141",
+"loc": "Sandy",
+"wgid": "16476",
+"stock": "2012102",
+"sales_status": "AFS",
+"model": "PD15",
+"serial": "2012102",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+403,
+5
+]
+]
+],
+[
+{
+"page": "3",
+"n": "142",
+"loc": "Sandy",
+"wgid": "16473",
+"stock": "2011747",
+"sales_status": "AFS",
+"model": "PD15",
+"serial": "2011747",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+214,
+5
+]
+]
+],
+[
+{
+"page": "3",
+"n": "143",
+"loc": "Springville",
+"wgid": "22696",
+"stock": "1201579K",
+"sales_status": "AFS",
+"model": "AP-PFL4648",
+"serial": "1201579K",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+285,
+5
+]
+]
+],
+[
+{
+"page": "3",
+"n": "144",
+"loc": "Sandy",
+"wgid": "22327",
+"stock": "1190643K",
+"sales_status": "AFS",
+"model": "AP-PFL4648",
+"serial": "1190643K",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "145",
+"loc": "Sandy",
+"wgid": "22963",
+"stock": "32079",
+"sales_status": "AFS",
+"model": "HK01-3",
+"serial": "32079",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+20,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "146",
+"loc": "Sandy",
+"wgid": "22961",
+"stock": "32077",
+"sales_status": "AFS",
+"model": "HK01-3",
+"serial": "32077",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+21,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "147",
+"loc": "Sandy",
+"wgid": "21794",
+"stock": "K7252-1002",
+"sales_status": "AFS",
+"model": "K7252",
+"serial": "K7252-1002",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "148",
+"loc": "Sandy",
+"wgid": "19812",
+"stock": "K7253-102",
+"sales_status": "AFS",
+"model": "K7253",
+"serial": "K7253-102",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "149",
+"loc": "Sandy",
+"wgid": "19811",
+"stock": "K7253-101",
+"sales_status": "AFS",
+"model": "K7253",
+"serial": "K7253-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "150",
+"loc": "Sandy",
+"wgid": "21340",
+"stock": "1194161K",
+"sales_status": "AFS",
+"model": "AP-PFL4648",
+"serial": "1194161K",
+"new_used": "New"
+},
+[
+[
+"Springville Loose Attachments",
+190,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "151",
+"loc": "Sandy",
+"wgid": "21339",
+"stock": "1194160K",
+"sales_status": "AFS",
+"model": "AP-PFL4648",
+"serial": "1194160K",
+"new_used": "New"
+},
+[
+[
+"Springville Loose Attachments",
+189,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "152",
+"loc": "Sandy",
+"wgid": "21338",
+"stock": "1194159K",
+"sales_status": "AFS",
+"model": "AP-PFL4648",
+"serial": "1194159K",
+"new_used": "New"
+},
+[
+[
+"Springville Loose Attachments",
+188,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "153",
+"loc": "Sandy",
+"wgid": "16641",
+"stock": "2067628",
+"sales_status": "AFS",
+"model": "FSP700",
+"serial": "2067628",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+406,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "154",
+"loc": "Springville",
+"wgid": "24804",
+"stock": "K7915-14413",
+"sales_status": "AFS",
+"model": "K7915",
+"serial": "K7915-14413",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "155",
+"loc": "St George",
+"wgid": "23909",
+"stock": "K7976-202688",
+"sales_status": "AFS",
+"model": "K7976",
+"serial": "K7976-202688",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "156",
+"loc": "Sandy",
+"wgid": "22949",
+"stock": "32071",
+"sales_status": "AFS",
+"model": "HK01-3",
+"serial": "32071",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+1574,
+9
+]
+]
+],
+[
+{
+"page": "4",
+"n": "157",
+"loc": "Sandy",
+"wgid": "23689",
+"stock": "V5289-12",
+"sales_status": "AFS",
+"model": "V5289",
+"serial": "V5289-12",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "158",
+"loc": "Sandy",
+"wgid": "19465",
+"stock": "B3709",
+"sales_status": "AFS",
+"model": "FCM-59",
+"serial": "B3709",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "159",
+"loc": "Sandy",
+"wgid": "19426",
+"stock": "B3883",
+"sales_status": "AFS",
+"model": "FCM-59",
+"serial": "B3883",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "160",
+"loc": "Sandy",
+"wgid": "18860",
+"stock": "2252788",
+"sales_status": "AFS",
+"model": "PD10",
+"serial": "2252788",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+400,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "161",
+"loc": "Sandy",
+"wgid": "18859",
+"stock": "2252787",
+"sales_status": "AFS",
+"model": "PD10",
+"serial": "2252787",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+401,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "162",
+"loc": "Sandy",
+"wgid": "19378",
+"stock": "2295553",
+"sales_status": "AFS",
+"model": "RB1660",
+"serial": "2295553",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+415,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "163",
+"loc": "Sandy",
+"wgid": "23640",
+"stock": "V5289-11",
+"sales_status": "AFS",
+"model": "V5289",
+"serial": "V5289-11",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "164",
+"loc": "Sandy",
+"wgid": "23639",
+"stock": "V5289-10",
+"sales_status": "AFS",
+"model": "V5289",
+"serial": "V5289-10",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "165",
+"loc": "Sandy",
+"wgid": "23638",
+"stock": "V5289-09",
+"sales_status": "AFS",
+"model": "V5289",
+"serial": "V5289-09",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "166",
+"loc": "Sandy",
+"wgid": "22960",
+"stock": "02588A",
+"sales_status": "AFS",
+"model": "SP-225",
+"serial": "2.51202E+11",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "167",
+"loc": "Sandy",
+"wgid": "21602",
+"stock": "31778",
+"sales_status": "AFS",
+"model": "ST01-2",
+"serial": "31778",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+5,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "168",
+"loc": "Sandy",
+"wgid": "21601",
+"stock": "31777",
+"sales_status": "AFS",
+"model": "ST01-2",
+"serial": "31777",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+4,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "169",
+"loc": "Sandy",
+"wgid": "19938",
+"stock": "K7252-1001",
+"sales_status": "AFS",
+"model": "K7252",
+"serial": "K7252-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "170",
+"loc": "Sandy",
+"wgid": "19937",
+"stock": "K7252-108",
+"sales_status": "AFS",
+"model": "K7252",
+"serial": "K7252-108",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "171",
+"loc": "Sandy",
+"wgid": "19936",
+"stock": "K7252-107",
+"sales_status": "AFS",
+"model": "K7252",
+"serial": "K7252-107",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+243,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "172",
+"loc": "Sandy",
+"wgid": "19935",
+"stock": "K7252-106",
+"sales_status": "AFS",
+"model": "K7252",
+"serial": "K7252-106",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+242,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "173",
+"loc": "Sandy",
+"wgid": "19934",
+"stock": "K7252-105",
+"sales_status": "AFS",
+"model": "K7252",
+"serial": "K7252-105",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+241,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "174",
+"loc": "Sandy",
+"wgid": "19933",
+"stock": "K7252-104",
+"sales_status": "AFS",
+"model": "K7252",
+"serial": "K7252-104",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "175",
+"loc": "Sandy",
+"wgid": "19932",
+"stock": "K7252-103",
+"sales_status": "AFS",
+"model": "K7252",
+"serial": "K7252-103",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+240,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "176",
+"loc": "St George",
+"wgid": "21403",
+"stock": "TL2381-101",
+"sales_status": "AFS",
+"model": "TL2381",
+"serial": "TL2381-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "177",
+"loc": "Sandy",
+"wgid": "22276",
+"stock": "2446969",
+"sales_status": "AFS",
+"model": "FSP500",
+"serial": "2446969",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+407,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "178",
+"loc": "Sandy",
+"wgid": "20456",
+"stock": "2338112",
+"sales_status": "AFS",
+"model": "RB1672",
+"serial": "2338112",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+205,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "179",
+"loc": "Sandy",
+"wgid": "22117",
+"stock": "2451099",
+"sales_status": "AFS",
+"model": "PFL2042",
+"serial": "2451099",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+467,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "180",
+"loc": "Sandy",
+"wgid": "22116",
+"stock": "2451100",
+"sales_status": "AFS",
+"model": "PFL2042",
+"serial": "2451100",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+466,
+5
+],
+[
+"Sold Sheet ",
+1975,
+8
+]
+]
+],
+[
+{
+"page": "4",
+"n": "181",
+"loc": "Sandy",
+"wgid": "20453",
+"stock": "MX2132-101",
+"sales_status": "AFS",
+"model": "MX2132",
+"serial": "MX2132-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "182",
+"loc": "Sandy",
+"wgid": "23827",
+"stock": "2520926",
+"sales_status": "AFS",
+"model": "K7872A",
+"serial": "2520926",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+1922,
+1
+]
+]
+],
+[
+{
+"page": "4",
+"n": "183",
+"loc": "Sandy",
+"wgid": "20495",
+"stock": "31570",
+"sales_status": "AFS",
+"model": "ST01-2",
+"serial": "31570",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+7,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "184",
+"loc": "Sandy",
+"wgid": "23015",
+"stock": "06008-1",
+"sales_status": "AFS",
+"model": "SP-225-1",
+"serial": "260129306008-1",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "185",
+"loc": "Sandy",
+"wgid": "22142",
+"stock": "31901",
+"sales_status": "AFS",
+"model": "ST01-2",
+"serial": "31901",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+6,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "186",
+"loc": "Sandy",
+"wgid": "22137",
+"stock": "31900-STG",
+"sales_status": "AFS",
+"model": "ST01-2",
+"serial": "31900",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+1639,
+5
+],
+[
+"Sold Sheet ",
+1639,
+6
+],
+[
+"St. George Loose Attachments",
+4,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "187",
+"loc": "Sandy",
+"wgid": "22478",
+"stock": "2447024",
+"sales_status": "AFS",
+"model": "FSP500",
+"serial": "2447024",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+410,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "188",
+"loc": "Sandy",
+"wgid": "22477",
+"stock": "2447023",
+"sales_status": "AFS",
+"model": "FSP500",
+"serial": "2447023",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+409,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "189",
+"loc": "Sandy",
+"wgid": "22476",
+"stock": "2447022",
+"sales_status": "AFS",
+"model": "FSP500",
+"serial": "2447022",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+408,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "190",
+"loc": "St George",
+"wgid": "24299",
+"stock": "E1134-2026124",
+"sales_status": "AFS",
+"model": "E1134",
+"serial": "E1134-2026124",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "4",
+"n": "191",
+"loc": "Sandy",
+"wgid": "23364",
+"stock": "2505379",
+"sales_status": "AFS",
+"model": "BB1254",
+"serial": "2505379",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+180,
+5
+]
+]
+],
+[
+{
+"page": "4",
+"n": "192",
+"loc": "Sandy",
+"wgid": "22944",
+"stock": "ALR8708A-1001",
+"sales_status": "AFS",
+"model": "ALR8708A",
+"serial": "ALR8708A-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "193",
+"loc": "Sandy",
+"wgid": "21730",
+"stock": "2435086",
+"sales_status": "AFS",
+"model": "BS30",
+"serial": "2435086",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+378,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "194",
+"loc": "Sandy",
+"wgid": "20000",
+"stock": "L3951-01",
+"sales_status": "AFS",
+"model": "L3951",
+"serial": "L3951-01",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "195",
+"loc": "St George",
+"wgid": "22921",
+"stock": "E1134-1001",
+"sales_status": "AFS",
+"model": "E1134",
+"serial": "E1134-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "196",
+"loc": "St George",
+"wgid": "24228",
+"stock": "AP-CL142LC-20262",
+"sales_status": "AFS",
+"model": "AP-CL142LC",
+"serial": "AP-CL142LC-2026243",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "197",
+"loc": "St George",
+"wgid": "24227",
+"stock": "AP-CL142LC-20262",
+"sales_status": "AFS",
+"model": "AP-CL142LC",
+"serial": "AP-CL142LC-2026242",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "198",
+"loc": "St George",
+"wgid": "24226",
+"stock": "AP-CL142LC-20262",
+"sales_status": "AFS",
+"model": "AP-CL142LC",
+"serial": "AP-CL142LC-2026241",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "199",
+"loc": "Springville",
+"wgid": "22684",
+"stock": "2479384",
+"sales_status": "AFS",
+"model": "BS20",
+"serial": "2479384",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+168,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "200",
+"loc": "Sandy",
+"wgid": "21453",
+"stock": "2378412",
+"sales_status": "AFS",
+"model": "BB1248",
+"serial": "2378412",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+514,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "201",
+"loc": "St George",
+"wgid": "22997",
+"stock": "AMXR6896-1001",
+"sales_status": "AFS",
+"model": "AMXR6896",
+"serial": "AMXR6896-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "202",
+"loc": "Sandy",
+"wgid": "21892",
+"stock": "2450045",
+"sales_status": "AFS",
+"model": "RB0560",
+"serial": "2450045",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+189,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "203",
+"loc": "Sandy",
+"wgid": "24256",
+"stock": "1220971K",
+"sales_status": "Sales Order",
+"model": "AP-CPF1236",
+"serial": "1220971K",
+"new_used": "New"
+},
+[
+[
+"Sold Sheet ",
+2097,
+7
+],
+[
+"St. George Loose Attachments",
+158,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "204",
+"loc": "St George",
+"wgid": "24434",
+"stock": "BT1952-1001",
+"sales_status": "AFS",
+"model": "BT1952A",
+"serial": "BT1952-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "205",
+"loc": "Sandy",
+"wgid": "22203",
+"stock": "2457324",
+"sales_status": "AFS",
+"model": "RB0560",
+"serial": "2457324",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+192,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "206",
+"loc": "Sandy",
+"wgid": "24762",
+"stock": "APCL136LC-1009",
+"sales_status": "AFS",
+"model": "AP-CL136LC",
+"serial": "APCL136LC-1009",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "207",
+"loc": "Sandy",
+"wgid": "24391",
+"stock": "AP-CL136LC-2009",
+"sales_status": "AFS",
+"model": "AP-CL136LC",
+"serial": "AP-CL136LC-2009",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "208",
+"loc": "St George",
+"wgid": "24225",
+"stock": "AP-CL136LC-20262",
+"sales_status": "AFS",
+"model": "AP-CL136LC",
+"serial": "AP-CL136LC-2026246",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "209",
+"loc": "St George",
+"wgid": "24224",
+"stock": "AP-CL136LC-20262",
+"sales_status": "AFS",
+"model": "AP-CL136LC",
+"serial": "AP-CL136LC-2026245",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "210",
+"loc": "St George",
+"wgid": "24223",
+"stock": "AP-CL136LC-20262",
+"sales_status": "AFS",
+"model": "AP-CL136LC",
+"serial": "AP-CL136LC-2026244",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "211",
+"loc": "St George",
+"wgid": "24222",
+"stock": "AP-CL136LC-20262",
+"sales_status": "AFS",
+"model": "AP-CL136LC",
+"serial": "AP-CL136LC-2026243",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "212",
+"loc": "St George",
+"wgid": "24221",
+"stock": "AP-CL136LC-20262",
+"sales_status": "AFS",
+"model": "AP-CL136LC",
+"serial": "AP-CL136LC-2026242",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "213",
+"loc": "Sandy",
+"wgid": "17265",
+"stock": "L2248-3",
+"sales_status": "AFS",
+"model": "L2248",
+"serial": "L2248-3",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "214",
+"loc": "Sandy",
+"wgid": "24384",
+"stock": "TL1811-2026129",
+"sales_status": "AFS",
+"model": "TL1800",
+"serial": "TL1811-2026129",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "215",
+"loc": "Sandy",
+"wgid": "20024",
+"stock": "K7130-110",
+"sales_status": "AFS",
+"model": "K7130",
+"serial": "K7130-110",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "216",
+"loc": "Sandy",
+"wgid": "20595",
+"stock": "L2236-101",
+"sales_status": "AFS",
+"model": "L2236",
+"serial": "L2236-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "217",
+"loc": "Sandy",
+"wgid": "22112",
+"stock": "2449974",
+"sales_status": "AFS",
+"model": "PFL1242",
+"serial": "2449974",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+260,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "218",
+"loc": "Sandy",
+"wgid": "22111",
+"stock": "2449973",
+"sales_status": "AFS",
+"model": "PFL1242",
+"serial": "2449973",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+259,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "219",
+"loc": "Sandy",
+"wgid": "22110",
+"stock": "2449972",
+"sales_status": "AFS",
+"model": "PFL1242",
+"serial": "2449972",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+256,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "220",
+"loc": "St George",
+"wgid": "24447",
+"stock": "B2372-007",
+"sales_status": "AFS",
+"model": "B2372",
+"serial": "B2372-007",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "221",
+"loc": "Sandy",
+"wgid": "23907",
+"stock": "E1133-05",
+"sales_status": "AFS",
+"model": "E1133",
+"serial": "E1133-05",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "222",
+"loc": "Sandy",
+"wgid": "19289",
+"stock": "2103667",
+"sales_status": "AFS",
+"model": "WB10",
+"serial": "2103667",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+756,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "223",
+"loc": "Sandy",
+"wgid": "19290",
+"stock": "2103666",
+"sales_status": "AFS",
+"model": "WB10",
+"serial": "2103666",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+757,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "224",
+"loc": "Sandy",
+"wgid": "21891",
+"stock": "2450046",
+"sales_status": "AFS",
+"model": "RB0560",
+"serial": "2450046",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "225",
+"loc": "Sandy",
+"wgid": "20455",
+"stock": "M9129-101",
+"sales_status": "AFS",
+"model": "M9129",
+"serial": "M9129-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "226",
+"loc": "Sandy",
+"wgid": "21324",
+"stock": "V5272-05",
+"sales_status": "AFS",
+"model": "V5272",
+"serial": "V5272-05",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "227",
+"loc": "Sandy",
+"wgid": "22483",
+"stock": "2475033",
+"sales_status": "AFS",
+"model": "RB1672",
+"serial": "2475033",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+421,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "228",
+"loc": "Sandy",
+"wgid": "24479",
+"stock": "BH1951A-1001",
+"sales_status": "AFS",
+"model": "BT1951",
+"serial": "BH1951A-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "229",
+"loc": "Sandy",
+"wgid": "22496",
+"stock": "BX2448-1001",
+"sales_status": "AFS",
+"model": "BX2448",
+"serial": "BX2448-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "230",
+"loc": "Sandy",
+"wgid": "21958",
+"stock": "FH2510-192585",
+"sales_status": "AFS",
+"model": "FH2510",
+"serial": "FH2510-192585",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "231",
+"loc": "Sandy",
+"wgid": "19843",
+"stock": "BT2416-101",
+"sales_status": "AFS",
+"model": "BT2416",
+"serial": "BT2416-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "232",
+"loc": "Sandy",
+"wgid": "22168",
+"stock": "F5311-1925105",
+"sales_status": "AFS",
+"model": "F5311",
+"serial": "F5311-1925105",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "233",
+"loc": "Sandy",
+"wgid": "22426",
+"stock": "85219",
+"sales_status": "AFS",
+"model": "85219",
+"serial": "85219",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+774,
+3
+]
+]
+],
+[
+{
+"page": "5",
+"n": "234",
+"loc": "Sandy",
+"wgid": "20869",
+"stock": "S6651-01",
+"sales_status": "AFS",
+"model": "S6651",
+"serial": "S6651-01",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "235",
+"loc": "Sandy",
+"wgid": "20019",
+"stock": "K7759-101",
+"sales_status": "AFS",
+"model": "K7759",
+"serial": "K7759-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "236",
+"loc": "Sandy",
+"wgid": "16459",
+"stock": "2019140",
+"sales_status": "AFS",
+"model": "QH16",
+"serial": "2019140",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+399,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "237",
+"loc": "Sandy",
+"wgid": "16458",
+"stock": "2019141",
+"sales_status": "AFS",
+"model": "QH16",
+"serial": "2019141",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+398,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "238",
+"loc": "Sandy",
+"wgid": "16457",
+"stock": "2019142",
+"sales_status": "AFS",
+"model": "QH16",
+"serial": "2019142",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+397,
+5
+]
+]
+],
+[
+{
+"page": "5",
+"n": "239",
+"loc": "Sandy",
+"wgid": "22996",
+"stock": "BR510-1002",
+"sales_status": "AFS",
+"model": "BR510",
+"serial": "BR510-1002",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "5",
+"n": "240",
+"loc": "Sandy",
+"wgid": "22995",
+"stock": "BR510-1001",
+"sales_status": "AFS",
+"model": "BR510",
+"serial": "BR510-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "241",
+"loc": "Sandy",
+"wgid": "24190",
+"stock": "V5272-113",
+"sales_status": "AFS",
+"model": "V5272",
+"serial": "V5272-113",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "242",
+"loc": "Sandy",
+"wgid": "23643",
+"stock": "V5272-112",
+"sales_status": "AFS",
+"model": "V5272",
+"serial": "V5272-112",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "243",
+"loc": "Sandy",
+"wgid": "23642",
+"stock": "V5272-111",
+"sales_status": "AFS",
+"model": "V5272",
+"serial": "V5272-111",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "244",
+"loc": "Sandy",
+"wgid": "23641",
+"stock": "V5272-110",
+"sales_status": "AFS",
+"model": "V5272",
+"serial": "V5272-110",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "245",
+"loc": "Sandy",
+"wgid": "24609",
+"stock": "M1808-2026136",
+"sales_status": "Sales Order",
+"model": "M1808",
+"serial": "M1808-2026136",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "246",
+"loc": "Sandy",
+"wgid": "23650",
+"stock": "V5233-08",
+"sales_status": "AFS",
+"model": "V5233A",
+"serial": "V5233-08",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "247",
+"loc": "Sandy",
+"wgid": "23649",
+"stock": "V5233-07",
+"sales_status": "AFS",
+"model": "V5233A",
+"serial": "V5233-07",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "248",
+"loc": "Sandy",
+"wgid": "23651",
+"stock": "V5233-09",
+"sales_status": "AFS",
+"model": "V5233A",
+"serial": "V5233-09",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "249",
+"loc": "Sandy",
+"wgid": "24631",
+"stock": "10901",
+"sales_status": "Sales Order",
+"model": "10615",
+"serial": "10901",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "250",
+"loc": "Sandy",
+"wgid": "21943",
+"stock": "K6748-1925877",
+"sales_status": "AFS",
+"model": "K6748",
+"serial": "K6748-1925877",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "251",
+"loc": "Sandy",
+"wgid": "21942",
+"stock": "K6748-1925876",
+"sales_status": "AFS",
+"model": "K6748",
+"serial": "K6748-1925876",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "252",
+"loc": "Sandy",
+"wgid": "21941",
+"stock": "K6748-1925875",
+"sales_status": "AFS",
+"model": "K6748",
+"serial": "K6748-1925875",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "253",
+"loc": "Sandy",
+"wgid": "23698",
+"stock": "BX6315-1001",
+"sales_status": "AFS",
+"model": "BX6315",
+"serial": "BX6315-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "254",
+"loc": "Springville",
+"wgid": "22420",
+"stock": "K9784-102",
+"sales_status": "AFS",
+"model": "K9784",
+"serial": "K9784-102",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "255",
+"loc": "Sandy",
+"wgid": "20156",
+"stock": "K9784-101",
+"sales_status": "AFS",
+"model": "K9784",
+"serial": "K9784-101",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "256",
+"loc": "Sandy",
+"wgid": "23925",
+"stock": "M6909-1002",
+"sales_status": "AFS",
+"model": "M6909",
+"serial": "M6909-1002",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "257",
+"loc": "Sandy",
+"wgid": "23924",
+"stock": "M6909-1001",
+"sales_status": "AFS",
+"model": "M6909",
+"serial": "M6909-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "258",
+"loc": "Sandy",
+"wgid": "23905",
+"stock": "TL1748-E7450",
+"sales_status": "AFS",
+"model": "TL1748",
+"serial": "TL1748-E7450",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "259",
+"loc": "Sandy",
+"wgid": "22189",
+"stock": "B7345-1925104",
+"sales_status": "AFS",
+"model": "B7345",
+"serial": "B7345-1925104",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "260",
+"loc": "Sandy",
+"wgid": "23906",
+"stock": "TL1748-E7451",
+"sales_status": "AFS",
+"model": "TL1748",
+"serial": "TL1748-E7451",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "261",
+"loc": "Sandy",
+"wgid": "21024",
+"stock": "2363989",
+"sales_status": "AFS",
+"model": "QH05",
+"serial": "2363989",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+173,
+5
+]
+]
+],
+[
+{
+"page": "6",
+"n": "262",
+"loc": "Sandy",
+"wgid": "20507",
+"stock": "2363996",
+"sales_status": "AFS",
+"model": "QH05",
+"serial": "2363996",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+391,
+5
+]
+]
+],
+[
+{
+"page": "6",
+"n": "263",
+"loc": "Sandy",
+"wgid": "20506",
+"stock": "2364000",
+"sales_status": "AFS",
+"model": "QH05",
+"serial": "2364000",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+395,
+5
+]
+]
+],
+[
+{
+"page": "6",
+"n": "264",
+"loc": "Sandy",
+"wgid": "20505",
+"stock": "2363998",
+"sales_status": "AFS",
+"model": "QH05",
+"serial": "2363998",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+393,
+5
+]
+]
+],
+[
+{
+"page": "6",
+"n": "265",
+"loc": "Sandy",
+"wgid": "20504",
+"stock": "2363997",
+"sales_status": "AFS",
+"model": "QH05",
+"serial": "2363997",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+392,
+5
+]
+]
+],
+[
+{
+"page": "6",
+"n": "266",
+"loc": "Sandy",
+"wgid": "20503",
+"stock": "2363999",
+"sales_status": "AFS",
+"model": "QH05",
+"serial": "2363999",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+394,
+5
+]
+]
+],
+[
+{
+"page": "6",
+"n": "267",
+"loc": "Sandy",
+"wgid": "20502",
+"stock": "2363995",
+"sales_status": "AFS",
+"model": "QH05",
+"serial": "2363995",
+"new_used": "New"
+},
+[
+[
+"Sandy Loose Attachments",
+390,
+5
+]
+]
+],
+[
+{
+"page": "6",
+"n": "268",
+"loc": "Sandy",
+"wgid": "20500",
+"stock": "2363991",
+"sales_status": "AFS",
+"model": "QH05",
+"serial": "2363991",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+171,
+5
+]
+]
+],
+[
+{
+"page": "6",
+"n": "269",
+"loc": "Sandy",
+"wgid": "20497",
+"stock": "2363992",
+"sales_status": "AFS",
+"model": "QH05",
+"serial": "2363992",
+"new_used": "New"
+},
+[
+[
+"St. George Loose Attachments",
+172,
+5
+]
+]
+],
+[
+{
+"page": "6",
+"n": "270",
+"loc": "St George",
+"wgid": "24234",
+"stock": "BX2506-1002",
+"sales_status": "AFS",
+"model": "BX2506",
+"serial": "BX2506-1002",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "271",
+"loc": "St George",
+"wgid": "24371",
+"stock": "L2130-2026124",
+"sales_status": "AFS",
+"model": "L2130",
+"serial": "L2130-2026124",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "272",
+"loc": "St George",
+"wgid": "24151",
+"stock": "B2373-1000",
+"sales_status": "AFS",
+"model": "B2373",
+"serial": "B2373-1000",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "273",
+"loc": "Springville",
+"wgid": "22657",
+"stock": "173363",
+"sales_status": "AFS",
+"model": "123070",
+"serial": "173363",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "274",
+"loc": "Sandy",
+"wgid": "22899",
+"stock": "60267-5",
+"sales_status": "AFS",
+"model": "",
+"serial": "60267-5",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "275",
+"loc": "Sandy",
+"wgid": "22898",
+"stock": "60267-4",
+"sales_status": "AFS",
+"model": "",
+"serial": "60267-4",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "276",
+"loc": "Sandy",
+"wgid": "22897",
+"stock": "60267-3",
+"sales_status": "AFS",
+"model": "",
+"serial": "60267-3",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "277",
+"loc": "Sandy",
+"wgid": "22896",
+"stock": "60267-2",
+"sales_status": "AFS",
+"model": "",
+"serial": "60267-2",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "278",
+"loc": "Sandy",
+"wgid": "22895",
+"stock": "60267-1",
+"sales_status": "AFS",
+"model": "",
+"serial": "60267-1",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "279",
+"loc": "Sandy",
+"wgid": "22527",
+"stock": "L8067A-1001",
+"sales_status": "AFS",
+"model": "L8067A",
+"serial": "L8067A-1001",
+"new_used": "New"
+},
+[]
+],
+[
+{
+"page": "6",
+"n": "280",
+"loc": "Sandy",
+"wgid": "24203",
+"stock": "26174",
+"sales_status": "AFS",
+"model": "RTVX2-SKLH-1",
+"serial": "A5KP1HDBKTG026174",
+"new_used": "New"
+},
+[
+[
+"St. George Equipment",
+98,
+6
+]
+]
+]
+]

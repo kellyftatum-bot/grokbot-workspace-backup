@@ -1,0 +1,38 @@
+== 1. totals from rows
+machines by loc {'Sandy': 198, 'Springville': 100, 'St. George': 98} 396
+attachment units by loc {'Sandy': 661.0, 'Springville': 105.0, 'St. George': 201.0}
+attachment available by loc {'Sandy': 645.0, 'Springville': 104.0, 'St. George': 183.0}
+ family check mismatches: 0  families in rows not in summary: set()
+ by category: [(('Compact Excavator', 'Sandy'), 42), (('Compact Excavator', 'Springville'), 37), (('Compact Excavator', 'St. George'), 21), (('Compact Loader (SCL)', 'Sandy'), 17), (('Compact Loader (SCL)', 'Springville'), 7), (('Compact Loader (SCL)', 'St. George'), 8), (('Compact Track Loader', 'Sandy'), 42), (('Compact Track Loader', 'Springville'), 45), (('Compact Track Loader', 'St. George'), 22), (('Front Mower', 'Sandy'), 3), (('Skid Steer', 'Sandy'), 4), (('Skid Steer', 'Springville'), 9), (('Skid Steer', 'St. George'), 11), (('Sub-Compact Tractor', 'Sandy'), 5), (('Sub-Compact Tractor', 'St. George'), 8), (('Tractor', 'Sandy'), 30), (('Tractor', 'St. George'), 23), (('Utility Vehicle', 'Sandy'), 53), (('Utility Vehicle', 'St. George'), 2), (('Wheel Loader', 'Springville'), 2), (('Wheel Loader', 'St. George'), 2), (('Zero-Turn Mower', 'Sandy'), 2), (('Zero-Turn Mower', 'St. George'), 1)]
+== 2. sold sheet independent token match
+ EQ on Sold Sheet: Sandy SSV65PHFRC KBCZ131CPSGL28454 rows [2146] Sandy Equipment 80 Sale in progress
+ EQ on Sold Sheet: Sandy RTV520-H A5KA1DGACTG032559 rows [2148] Sandy Equipment 134 Available
+ EQ on Sold Sheet: St. George KX040 12147 rows [2020] St George  Equipment 18 Available
+ AT on Sold Sheet: Sandy K7769 K7769-1000 rows [624] Sandy Loose Attachments 53 qty 1
+ AT on Sold Sheet: Sandy AP-HD80LC 2397927 rows [1930] Physical count 10/21/2026 (PDF page) 5 qty 1
+ AT on Sold Sheet: Sandy AP-PFL4648 1210526K rows [2069] Physical count 10/21/2026 (PDF page) 6 qty 1
+ AT on Sold Sheet: Sandy AP-EA20 1217456K rows [2067] Physical count 10/21/2026 (PDF page) 1 qty 1
+ AT on Sold Sheet: Sandy AP-HD84LC 1140456K rows [2051] Physical count 10/21/2026 (PDF page) 5 qty 1
+ AT on Sold Sheet: Sandy AP-HD84LC 1140457K rows [2050] Physical count 10/21/2026 (PDF page) 5 qty 1
+ AT on Sold Sheet: Sandy AP-SC2560 1217148K rows [2084, 2089] Physical count 10/21/2026 (PDF page) 7 qty 1
+== 3. duplicates
+ DUP EQ serial KBCGF15CATZD48873 [('Sandy', 'KX018-4R1', 'Sandy Equipment', 8), ('Springville', 'KX018-4R1', 'Springville Equipment', 12)]
+ DUP EQ serial KBCZ053CCT1D54665 [('Springville', 'SVL75-3HCC', 'Springville Equipment', 95), ('St. George', 'SVL75-3HCC', 'St George  Equipment', 65)]
+ DUP EQ serial KBCZ021CKSLJ39891 [('Springville', 'SVL65-2HC', 'Springville Equipment', 84), ('St. George', 'SVL65-2HC', 'St George  Equipment', 78)]
+ NEAR-DUP serial KBCDZ18CCT3B16277 Sandy KX040-5R3A 21 | KBCDZ18CCT3B16577 Springville KX040-5R3A 30
+ NEAR-DUP serial KBCAZ05CJT3A11884 Sandy K008-5 3 | KBCAZ05CJR3A11884 Springville K008-5 4
+ NEAR-DUP serial A5KC2HDBCTG024021 Sandy RTVX2C-SKLH-1 169 | A5KC2HDBCTG024027 Sandy RTVX2C-SKLH-1 180
+ NEAR-DUP serial A5KC2HDBCTG023855 Sandy RTVX2C-SKLH-1 171 | A5KC2HDBCTG023850 Sandy RTVX2C-SKLH-1 183
+ NEAR-DUP serial KBCZ141CCSGF43807 St. George SSV75PHRC 71 | KBCZ141CCSGF43877 St. George SSV75P 69
+ DUP AT ('K7870', 'K7870-6005') [('Sandy', 'K7870', 'K7870-6005', 'Sandy Loose Attachments', 160, 1), ('Springville', 'K7870', 'K7870-6005', 'Springville Loose Attachments', 62, 1)]
+ DUP AT ('K7870', 'K7870-6006') [('Sandy', 'K7870', 'K7870-6006', 'Sandy Loose Attachments', 161, 1), ('Springville', 'K7870', 'K7870-6006', 'Springville Loose Attachments', 63, 1)]
+ DUP AT ('90033', '1187506') [('Sandy', '900338', '1187506', 'Sandy Loose Attachments', 375, 1), ('Springville', '900338', 'SN 1187506', 'Springville Loose Attachments', 191, 1)]
+ DUP AT ('K7926', 'K7926-???') [('Springville', 'K7926', 'K7926-???', 'Springville Loose Attachments', 39, 1), ('Springville', 'K7926', 'K7926-???', 'Springville Loose Attachments', 40, 1)]
+ DUP AT ('K7253', 'K7253-????') [('Springville', 'K7253', 'K7253-????', 'Springville Loose Attachments', 94, 1), ('Springville', 'K7253', 'K7253-????', 'Springville Loose Attachments', 95, 1)]
+ DUP AT ('K7254', 'K7254-????') [('Springville', 'K7254', 'K7254-????', 'Springville Loose Attachments', 97, 1), ('Springville', 'K7254', 'K7254-????', 'Springville Loose Attachments', 98, 1)]
+ DUP AT ('K7545', 'K7545A-????') [('Springville', 'K7545A', 'K7545A-????', 'Springville Loose Attachments', 207, 1), ('Springville', 'K7545A', 'K7545A-????', 'Springville Loose Attachments', 208, 1)]
+ DUP AT ('K7875', 'K7875A-2493752') [('St. George', 'K7875A', 'K7875A-2493752', 'St. George  Loose Attachments', 88, 1), ('St. George', 'K7875A', 'K7875A-2493752', 'St. George  Loose Attachments', 94, 1)]
+ EQ blank serial: []
+ EQ blank model: []
+ EQ malformed serial (not 11-20 alnum): [('St. George', 'U35-4R3A', '27791', 32), ('St. George', 'KX040-5R3T', '16233', 23), ('St. George', 'KX040-5R3T', '16111', 24), ('St. George', 'KX080-5R3A', '13834', 43), ('St. George', 'KX040-53A', '17915', 25), ('St. George', 'KX040-53A', '17985', 26), ('St. George', 'KX040', '12147', 18), ('St. George', 'KX040-4', '54458', 28), ('St. George', 'KX040-4', '54696', 29), ('St. George', 'SCL1000', '21577', 53), ('St. George', 'SCL1000', '21985', 55), ('St. George', 'SCL1000', '21757', 56), ('St. George', 'SSV75PHRC', '45383', 66), ('St. George', 'SSV75PHRC', '45396', 67), ('St. George', 'SSV75PHRC', '45451', 68), ('St. George', 'SVL75', '52460', 87), ('St. George', 'BX23s', 'c3606', 114), ('St. George', 'BX23S', 'C3671', 115), ('St. George', 'M5-111', '74432', 172), ('St. George', 'Z452KWTI-60', '10958', 182)]
+ EQ missing Date-In: Counter({'St. George': 24, 'Sandy': 14, 'Springville': 3})

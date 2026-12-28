@@ -1,0 +1,19 @@
+Replacement for the home-route form handler in the Grok project (currently onSubmit: e => e.preventDefault(), Send disabled):
+- remove disabled from the Send button; replace "Form coming soon. Email us for now." with "Or email us:" (keep the mailto backup)
+- add field: label "Website URL", input name="website" (type text, autocomplete url)
+- keep Email, the "What do you need?" topic picker, and the label "What's going on with the site?"
+
+onSubmit = async (e) => {
+  e.preventDefault();
+  const f = e.currentTarget; const ok = f.querySelector('.ok'); const btn = f.querySelector('button[type=submit]');
+  const data = Object.fromEntries(new FormData(f));
+  btn.disabled = true;
+  try {
+    const r = await fetch('https://patchwork-form.kelly-f-tatum.workers.dev/submit', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok && j.ok) { ok.hidden = false; f.reset(); /* fire GA generate_lead HERE, not on raw submit */ }
+    else { alert("That didn't send. Please email us instead."); }
+  } catch { alert("That didn't send. Please email us instead."); }
+  finally { btn.disabled = false; }
+};
+Note: the root GA snippet currently fires generate_lead on every submit event; move it to the success branch.

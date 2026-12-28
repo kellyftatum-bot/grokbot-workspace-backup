@@ -1,0 +1,513 @@
+LOG7 #9 | Unit listed on another store's tab | St. George Equipment | src=89.0 | model=SVL75-3HCC | serial=KBCZ053CES1H45246 | liverow=79
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SVL75-3HCC || Serial Number=KBCZ053CES1H45246 || Branch=Sandy || Location=Overflow || Wholegood Attachments=DCU6770-86622606648011 || Customer / Sales Order=stg transfer || Intake Date=2026-05-20 00:00:00 || Status Group=On Hand || Model Group=SVL75 || Row Type=Unit || Source Row=89.0 || Inventory Check History=2026-07-15: No;
+   HITS: [('St. George Equipment', 79, 'Serial Number')]
+LOG8 #10 | Unit listed on another store's tab | St. George Equipment | src=170.0 | model=MX5400HST | serial=KBUL3BHRPR8F35014 | liverow=153
+   LIVE: Status=On Hand || Machine Model=MX5400HST || Serial Number=KBUL3BHRPR8F35014 || Branch=Sandy || Location=Front Lot || Wholegood Attachments=LA1065A SN: E1949, L22 || Customer / Sales Order=Age discount john nels || Intake Date=2025-11-07 00:00:00 || Status Group=On Hand || PDI Done=Yes || Model Group=MX5400 || Row Type=Unit || Source Row=170.0 || Inventory Check History=2026-07-15: No; 2026-0
+   HITS: [('St. George Equipment', 153, 'Serial Number')]
+LOG11 #19 | Possible duplicate serial (one character different) | St. George Equipment | src=69.0 | model=SSV75P | serial=KBCZ141CCSGF43877 | liverow=60
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SSV75P || Serial Number=KBCZ141CCSGF43877 || Branch=St. George || Location=Yard || Wholegood Attachments=AP-HD74LC-2441834 || Notes=Oil Leak || Status Group=On Hand || Model Group=SSV75 || Row Type=Unit || Source Row=69.0 || Inventory Check History=2026-07-15: Yes; 2026-
+   HITS: [('St. George Equipment', 60, 'Serial Number')]
+LOG12 #20 | Possible duplicate serial (one character different) | St. George Equipment | src=71.0 | model=SSV75PHRC | serial=KBCZ141CCSGF43807 | liverow=62
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SSV75PHRC || Serial Number=KBCZ141CCSGF43807 || Branch=St. George || Location=Yard || Wholegood Attachments=AP-HD74LC-2398597 || Salesman=SEAVER || Customer / Sales Order=DEALER TRANSFER || Intake Date=2025-09-29 00:00:00 || Status Group=On Hand || Model Group=SSV75 || Row Type=Unit || Source Row=71.0 || Inventory Check Histor
+   HITS: [('St. George Equipment', 62, 'Serial Number')]
+LOG13 #21 | Unit also on Sold Sheet | Sandy Equipment | src=9.0 | model=KX018-4R1 | serial=KBCZ053CVS1L48918 | liverow=9
+   LIVE: Inventoried Date=2026-11-20 00:00:00 || Status=On Hand || Machine Model=KX018-4R1 || Serial Number=KBCZ053CVS1L48918 || Branch=Sandy || Location=Front Lot || Wholegood Attachments=K7966-2013 || Intake Date=2026-09-22 00:00:00 || Status Group=On Hand || PDI Done=Yes || Model Group=KX018 || Row Type=Unit || Source Row=9.0 || Inventory Check History=2026-11-16: Yes; 2026-
+   HITS: [('Sandy Equipment', 9, 'Serial Number')]
+LOG14 #22 | Unit also on Sold Sheet | Sandy Equipment | src=142.0 | model=RTVX2C-PKLH-1 | serial=A5KC2HDBKSG014617 | liverow=142
+   LIVE: Inventoried Date=2026-11-20 00:00:00 || Status=On Hand || Machine Model=RTVX2C-PKLH-1 || Serial Number=A5KC2HDBKSG014617 || Branch=Sandy || Location=Front Display || Wholegood Attachments=Vblade - 77765 || Status Group=On Hand || PDI Done=Yes || Model Group=RTVX2C || Row Type=Unit || Source Row=142.0 || Inventory Check History=2026-11-16: Yes; 2026-
+   HITS: [('Sandy Equipment', 142, 'Serial Number')]
+LOG15 #23 | Unit also on Sold Sheet | St. George Equipment | src=18.0 | model=KX040 | serial=12147 | liverow=14
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=KX040 || Serial Number=12147 || Branch=St. George || Location=Yard || Wholegood Attachments=Bucket, Coupler and Th || Status Group=On Hand || KEY=RTG || Model Group=KX040 || Row Type=Unit || Source Row=18.0 || Inventory Check History=2026-07-15: No; 2026-0
+   HITS: [('St. George Equipment', 14, 'Serial Number'), ('St. George Loose Attachments', 50, 'Customer / Sales Order')]
+LOG17 #25 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=18.0 | model=K7769 | serial=K7769-1000 | liverow=18
+   LIVE: Inventoried Date=2026-11-18 00:00:00 || Status=On Hand || Part Number=K7769 || Description=16'' Pin on Bucket || Serial=K7769-1000 || Qty=1.0 || Branch=Sandy || Fits (Machine Group)=K008 / U10 || Inventory History=2026-11-13: Yes; 2026- || Status Group=On Hand || Row Type=Unit || Source Row=18.0
+   HITS: [('Sandy Loose Attachments', 17, 'Notes'), ('Sandy Loose Attachments', 18, 'Serial')]
+LOG18 #26 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=83.0 | model=K7130 | serial=K7130-1001 | liverow=83
+   LIVE: Inventoried Date=2026-12-09 00:00:00 || Status=On Hand || Part Number=K7130 || Description=U27 Coupler || Serial=K7130-1001 || Qty=1.0 || Branch=Sandy || Fits (Machine Group)=U27 || Inventory History=2026-11-13: Yes; 2026- || Status Group=On Hand || Row Type=Unit || Source Row=83.0
+   HITS: [('Sandy Loose Attachments', 83, 'Serial')]
+LOG19 #27 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=107.0 | model=K7976 | serial=K7976-2000 | liverow=107
+   LIVE: Inventoried Date=2026-11-18 00:00:00 || Status=On Hand || Part Number=K7976 || Description=12" Trenching || Serial=K7976-2000 || Qty=1.0 || Branch=Sandy || Fits (Machine Group)=U27 || Inventory History=2026-11-13: Yes; 2026- || Status Group=On Hand || Row Type=Unit || Source Row=107.0
+   HITS: [('Sandy Loose Attachments', 107, 'Serial')]
+LOG20 #28 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=108.0 | model=K7976 | serial=K7976-2001 | liverow=108
+   LIVE: Inventoried Date=2026-11-18 00:00:00 || Status=On Hand || Part Number=K7976 || Description=12" Trenching || Serial=K7976-2001 || Qty=1.0 || Branch=Sandy || Fits (Machine Group)=U27 || Inventory History=2026-11-13: Yes; 2026- || Status Group=On Hand || Row Type=Unit || Source Row=108.0
+   HITS: [('Sandy Loose Attachments', 108, 'Serial')]
+LOG21 #29 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=152.0 | model=K7910 | serial=K7910-1102 | liverow=152
+   LIVE: Inventoried Date=2026-12-09 00:00:00 || Status=On Hand || Part Number=K7910 || Description=Thumb Kit || Serial=K7910-1102 || Qty=1.0 || Branch=Sandy || Fits (Machine Group)=KX30 / KX33 / U35 / KX || Inventory History=2026-11-13: No; 2026-1 || Status Group=On Hand || Row Type=Unit || Source Row=152.0
+   HITS: [('Sandy Loose Attachments', 152, 'Serial'), ('Springville Loose Attachments', 53, 'Serial')]
+LOG23 #31 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=205.0 | model=K7873 | serial=K7873-2000 | liverow=204
+   LIVE: Inventoried Date=2026-11-18 00:00:00 || Status=On Hand || Part Number=K7873 || Description=16'' Trenching Bucket || Serial=K7873-2000 || Branch=Sandy || Fits (Machine Group)=KX030 / KX033 / U35 /  || Inventory History=2026-11-13: No; 2026-1 || Status Group=On Hand || Row Type=Unit || Source Row=205.0
+   HITS: [('Sandy Loose Attachments', 204, 'Serial')]
+LOG24 #32 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=259.0 | model=K7255 | serial=K7255-100 | liverow=257
+   LIVE: Inventoried Date=2026-11-18 00:00:00 || Status=On Hand || Part Number=K7255 || Description=30'' Bucket U48 || Serial=K7255-100 || Qty=1.0 || Branch=Sandy || Fits (Machine Group)=U48 || Inventory History=2026-11-13: Yes; 2026- || Status Group=On Hand || Row Type=Unit || Source Row=259.0
+   HITS: [('Sandy Loose Attachments', 257, 'Serial')]
+LOG25 #33 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=272.0 | model=K7917 | serial=K7917-4000 | liverow=270
+   LIVE: Inventoried Date=2026-11-18 00:00:00 || Status=On Hand || Part Number=K7917 || Description=12'' KX057, U55 || Serial=K7917-4000 || Qty=1.0 || Branch=Sandy || Fits (Machine Group)=KX057 / U55 || Inventory History=2026-11-13: No; 2026-1 || Status Group=On Hand || Row Type=Unit || Source Row=272.0
+   HITS: [('Sandy Loose Attachments', 270, 'Serial')]
+LOG26 #34 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=274.0 | model=K7918 | serial=K7918-2000 | liverow=272
+   LIVE: Inventoried Date=2026-11-18 00:00:00 || Status=On Hand || Part Number=K7918 || Description=18" Trenching Bucket U || Serial=K7918-2000 || Qty=1.0 || Branch=Sandy || Fits (Machine Group)=KX057 / U55 || Inventory History=2026-11-13: Yes; 2026- || Status Group=On Hand || Row Type=Unit || Source Row=274.0
+   HITS: [('Sandy Loose Attachments', 272, 'Serial'), ('Springville Loose Attachments', 139, 'Serial')]
+LOG27 #35 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=308.0 | model=K7937 | serial=K7937-2000 | liverow=306
+   LIVE: Inventoried Date=2026-12-09 00:00:00 || Status=On Hand || Part Number=K7937 || Description=Curved Thumb Kit U55,  || Serial=K7937-2000 || Qty=1.0 || Branch=Sandy || Fits (Machine Group)=KX057 / U55 || Inventory History=2026-11-13: No; 2026-1 || Status Group=On Hand || Row Type=Unit || Source Row=308.0
+   HITS: [('Sandy Loose Attachments', 306, 'Serial'), ('Springville Loose Attachments', 170, 'Serial')]
+LOG28 #36 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=471.0 | model=PFL6448 | serial=2095072 | liverow=468
+   LIVE: Inventoried Date=2026-12-03 00:00:00 || Status=On Hand || Part Number=PFL6448 || Serial=2095072 || Qty=1.0 || Branch=Sandy || Fits (Machine Group)=SSV65 / SSV75 / SVL65  || Inventory History=2026-11-13: Yes; 2026- || Status Group=On Hand || Row Type=Unit || Source Row=471.0
+   HITS: [('Sandy Loose Attachments', 468, 'Serial')]
+LOG29 #37 | Attachment on Sold Sheet but listed on hand | Sandy Loose Attachments | src=500.0 | model=AP-EA20 | serial=1217461K | liverow=495
+   LIVE: Inventoried Date=2026-11-18 00:00:00 || Status=On Hand || Part Number=AP-EA20 || Serial=1217461K || Branch=Sandy || Fits (Machine Group)=SSV65 / SSV75 / SVL65  || Inventory History=2026-11-13: Yes; 2026- || Status Group=On Hand || Customer / Sales Order=DAN FARMER - SO 18006 || Row Type=Unit || Source Row=500.0
+   HITS: [('Sandy Loose Attachments', 495, 'Serial')]
+LOG31 #39 | Attachment on Sold Sheet but listed on hand | Springville Loose Attachments | src=80.0 | model=K7875 | serial=K7875-6007 | liverow=99
+   LIVE: Status=Unclear - See Original || Part Number=K7875 || Description=24" bucket for KX033,  || Serial=K7875-6007 || Branch=Springville || Location=TENT || Fits (Machine Group)=KX033 / KX040 / U35 || Status Group=Review || Row Type=Unit || Source Row=80.0 || Original Status Text=springville
+   HITS: [('Springville Loose Attachments', 99, 'Serial')]
+LOG32 #40 | Attachment on Sold Sheet but listed on hand | Springville Loose Attachments | src=122.0 | model=K7919 | serial=K7919-110 | liverow=151
+   LIVE: Inventoried Date=2026-10-05 00:00:00 || Status=On Hand || Part Number=K7919 || Description=24" BUCKET || Serial=K7919-110 || Branch=Springville || Location=TENT || Fits (Machine Group)=KX057 / U55 || Inventory History=2026-09-17: No; 2026-1 || Status Group=On Hand || Row Type=Unit || Source Row=122.0
+   HITS: [('Springville Loose Attachments', 151, 'Serial')]
+LOG33 #41 | Attachment on Sold Sheet but listed on hand | Springville Loose Attachments | src=187.0 | model=ERSKIN | serial=SN# 1176016 | liverow=228
+   LIVE: Inventoried Date=2026-10-05 00:00:00 || Status=On Hand || Part Number=ERSKIN || Description=SNOW BOX || Serial=SN# 1176016 || Branch=Springville || Location=TENT || Fits (Machine Group)=SSV65 / SSV75 / SVL65  || Inventory History=2026-09-17: No; 2026-1 || Status Group=On Hand || Row Type=Unit || Source Row=187.0
+   HITS: [('Springville Loose Attachments', 228, 'Serial')]
+LOG34 #42 | Attachment on Sold Sheet but listed on hand | St. George Loose Attachments | src=165.0 | model=K7441 | serial=K7441-100 | liverow=142
+   LIVE: Status=On Hand || Part Number=K7441 || Description=48'' Grading Bucket KX || Serial=K7441-100 || Branch=St. George || Fits (Machine Group)=KX080 || Status Group=On Hand || Customer / Sales Order=MISSING?? || Highlight in Source=Yellow || Row Type=Unit || Source Row=165.0
+   HITS: [('St. George Loose Attachments', 142, 'Serial')]
+LOG38 #46 | Same attachment ID listed more than once | Sandy Loose Attachments | src=157.0 | model=K7870 | serial=K7870-6002 | liverow=157
+   LIVE: Inventoried Date=2026-12-09 00:00:00 || Status=On Hand || Part Number=K7870 || Description=Quick Attach Coupler || Serial=K7870-6002 || Qty=1.0 || Branch=Sandy || Fits (Machine Group)=KX030 / KX033 / U35 /  || Inventory History=2026-11-13: Yes; 2026- || Status Group=On Hand || Row Type=Unit || Source Row=157.0
+   HITS: [('Sandy Loose Attachments', 157, 'Serial'), ('Springville Loose Attachments', 67, 'Serial')]
+LOG42 #50 | Same attachment ID listed more than once | Springville Loose Attachments | src=43.0 | model=K7130 | serial=K7130-108 | liverow=42
+   LIVE: Status=On Hand || Part Number=K7130 || Description=U27 COUPLER || Serial=K7130-108 || Branch=Springville || Location=TENT || Fits (Machine Group)=U27 || Status Group=On Hand || Row Type=Unit || Source Row=43.0
+   HITS: [('Springville Loose Attachments', 42, 'Serial'), ('St. George Loose Attachments', 40, 'Serial')]
+LOG43 #51 | Same attachment ID listed more than once | Springville Loose Attachments | src=61.0 | model=K7870 | serial=K7870-6002 | liverow=67
+   LIVE: Status=On Hand || Part Number=K7870 || Description=QUICK COUPLER || Serial=K7870-6002 || Branch=Springville || Location=TENT || Fits (Machine Group)=KX033 / KX040 / U35 || Inventory History=2026-09-17: No; 2026-1 || Status Group=On Hand || Row Type=Unit || Source Row=61.0
+   HITS: [('Sandy Loose Attachments', 157, 'Serial'), ('Springville Loose Attachments', 67, 'Serial')]
+LOG44 #52 | Same attachment ID listed more than once | Springville Loose Attachments | src=141.0 | model=K7426 | serial=K7426-2000 | liverow=175
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=On Hand || Part Number=K7426 || Description=18" BUCKET || Serial=K7426-2000 || Qty=1.0 || Branch=Springville || Location=TENT || Fits (Machine Group)=KX057 / U55 || Inventory History=2026-09-17: No; 2026-1 || Status Group=On Hand || Row Type=Unit || Source Row=141.0
+   HITS: [('Springville Loose Attachments', 175, 'Serial'), ('St. George Loose Attachments', 140, 'Serial')]
+LOG55 #63 | Same attachment ID listed more than once | St. George Loose Attachments | src=51.0 | model=K7130 | serial=K7130-108 | liverow=40
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=Needs Review / Missing || Part Number=K7130 || Description=U27 Coupler || Serial=K7130-108 || Branch=St. George || Fits (Machine Group)=U27 || Inventory History=2026-07-15: Yes; 2026- || Status Group=Review || Notes=RIMSS shows sold 2026- || Row Type=Unit || Source Row=51.0
+   HITS: [('Springville Loose Attachments', 42, 'Serial'), ('St. George Loose Attachments', 40, 'Serial')]
+LOG56 #64 | Same attachment ID listed more than once | St. George Loose Attachments | src=88.0 | model=K7875A | serial=K7875A-2493752 | liverow=72
+   LIVE: Inventoried Date=2026-08-27 00:00:00 || Status=On Hand || Part Number=K7875A || Description=24" Bucket for KX033,  || Serial=K7875A-2493752 || Branch=St. George || Fits (Machine Group)=KX033 / KX040 / U35 || Inventory History=2026-07-15: Yes; 2026- || Status Group=On Hand || Row Type=Unit || Source Row=88.0
+   HITS: [('St. George Loose Attachments', 72, 'Serial'), ('St. George Loose Attachments', 78, 'Serial')]
+LOG57 #65 | Same attachment ID listed more than once | St. George Loose Attachments | src=94.0 | model=K7875A | serial=K7875A-2493752 | liverow=78
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=On Hand || Part Number=K7875A || Description=24" Bucket for KX033,  || Serial=K7875A-2493752 || Branch=St. George || Fits (Machine Group)=KX033 / KX040 / U35 || Inventory History=2026-11-11: Yes || Status Group=On Hand || Row Type=Unit || Source Row=94.0
+   HITS: [('St. George Loose Attachments', 72, 'Serial'), ('St. George Loose Attachments', 78, 'Serial')]
+LOG58 #66 | Same attachment ID listed more than once | St. George Loose Attachments | src=163.0 | model=K7428A | serial=K7426-2000 | liverow=140
+   LIVE: Status=On Hand || Part Number=K7428A || Serial=K7426-2000 || Branch=St. George || Fits (Machine Group)=KX080 || Status Group=On Hand || Row Type=Unit || Source Row=163.0
+   HITS: [('Springville Loose Attachments', 175, 'Serial'), ('St. George Loose Attachments', 140, 'Serial')]
+LOG59 #67 | Status unclear | Springville Equipment | src=71.0 | model=SSV75PHRC | serial=KBCZ141CCSGJ44375 | liverow=68
+   LIVE: Inventoried Date=2026-11-10 00:00:00 || Status=Unclear - See Original || Machine Model=SSV75PHRC || Serial Number=KBCZ141CCSGJ44375 || Branch=Springville || Location=NORTH LOT || Wholegood Attachments=AP-HD74LC 2380392 || Salesman=Kaden || Customer / Sales Order=Jesse Memmot || Intake Date=2025-10-06 00:00:00 || Hours at Last Inventory=3.2 || Status Group=Review || Model Group=SSV75 || Row Type=Un
+   HITS: [('Springville Equipment', 68, 'Serial Number')]
+LOG62 #70 | Status unclear | Springville Loose Attachments | src=80.0 | model=K7875 | serial=K7875-6007 | liverow=99
+   LIVE: Status=Unclear - See Original || Part Number=K7875 || Description=24" bucket for KX033,  || Serial=K7875-6007 || Branch=Springville || Location=TENT || Fits (Machine Group)=KX033 / KX040 / U35 || Status Group=Review || Row Type=Unit || Source Row=80.0 || Original Status Text=springville
+   HITS: [('Springville Loose Attachments', 99, 'Serial')]
+LOG63 #71 | Status unclear | St. George Equipment | src=57.0 | model=SCL1000 | serial=21782 | liverow=48
+   LIVE: Inventoried Date=2026-08-14 00:00:00 || Status=Needs Review / Missing || Machine Model=SCL1000 || Serial Number=21782 || Branch=St. George || Location=Yard || Wholegood Attachments=No Bucket- C6720 SS Co || Salesman=Kenny || Customer / Sales Order=SOLD || Intake Date=2026-07-13 00:00:00 || Status Group=Review || Model Group=SCL1000 || Row Type=Unit || Source Row=57.0 || Inventory Check History=202
+   HITS: [('St. George Equipment', 48, 'Serial Number')]
+LOG64 #72 | Status unclear | St. George Loose Attachments | src=81.0 | model=K7872A | serial=K7872A-2494074 | liverow=66
+   LIVE: Status=Unclear - Date in Stat || Part Number=K7872A || Serial=K7872A-2494074 || Branch=St. George || Fits (Machine Group)=KX033 / KX040 / U35 || Status Group=Review || Salesman=David || Customer / Sales Order=RS Restoration || Row Type=Unit || Source Row=81.0 || Original Status Text=2026-06-24
+   HITS: [('St. George Loose Attachments', 66, 'Serial')]
+LOG65 #73 | Status unclear | St. George Loose Attachments | src=159.0 | model=K7429 | serial=K74293A-2522431 | liverow=136
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=Unclear - Date in Stat || Part Number=K7429 || Description=36'' trenching Bucket  || Serial=K74293A-2522431 || Branch=St. George || Fits (Machine Group)=KX080 || Inventory History=2026-07-15: Yes; 2026- || Status Group=Review || Row Type=Unit || Source Row=159.0 || Original Status Text=2026-07-28
+   HITS: [('St. George Loose Attachments', 136, 'Serial')]
+LOG66 #74 | Status unclear | St. George Loose Attachments | src=160.0 | model=K7429 | serial=K7429A-2522422 | liverow=137
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=Unclear - Date in Stat || Part Number=K7429 || Description=36'' trenching Bucket  || Serial=K7429A-2522422 || Branch=St. George || Fits (Machine Group)=KX080 || Inventory History=2026-07-15: Yes; 2026- || Status Group=Review || Row Type=Unit || Source Row=160.0 || Original Status Text=2026-07-28
+   HITS: [('St. George Loose Attachments', 137, 'Serial')]
+LOG67 #75 | Status unclear | St. George Loose Attachments | src=180.0 | model=AP-CPF1242 | serial=None | liverow=156
+   LIVE: Status=Needs Review / Missing || Part Number=AP-CPF1242 || Serial=1189587K || Branch=St. George || Fits (Machine Group)=SCL1000 || Status Group=Review || Salesman=Kenny || Customer / Sales Order=SOLD Ramirez Brother || Notes=Cory to TJ in Fillmore || Row Type=Single-Line Item || Source Row=180.0
+   HITS: []
+LOG68 #76 | Status unclear | St. George Loose Attachments | src=198.0 | model=QH16 | serial=None | liverow=174
+   LIVE: Inventoried Date=2026-08-27 00:00:00 || Status=Needs Review / Missing || Part Number=QH16 || Serial=2019143 || Branch=St. George || Fits (Machine Group)=Tractor B, BX, L, LX S || Inventory History=2026-07-15: Yes; 2026- || Status Group=Review || Salesman=Cory || Customer / Sales Order=Sold: Floyd Walch || Row Type=Single-Line Item || Source Row=198.0
+   HITS: []
+LOG69 #77 | Status unclear | St. George Loose Attachments | src=201.0 | model=BB1248 | serial=None | liverow=177
+   LIVE: Inventoried Date=2026-07-15 00:00:00 || Status=Needs Review / Missing || Part Number=BB1248 || Serial=2478346 || Branch=St. George || Fits (Machine Group)=Tractor B, BX, L, LX S || Inventory History=2026-07-15: Yes || Status Group=Review || Salesman=Cory || Customer / Sales Order=Sold to: Fred and Kath || Row Type=Single-Line Item || Source Row=201.0
+   HITS: []
+LOG70 #78 | Status unclear | St. George Loose Attachments | src=202.0 | model=BB1248 | serial=None | liverow=178
+   LIVE: Inventoried Date=2026-07-15 00:00:00 || Status=Needs Review / Missing || Part Number=BB1248 || Serial=2378486 || Branch=St. George || Fits (Machine Group)=Tractor B, BX, L, LX S || Inventory History=2026-07-15: Yes || Status Group=Review || Customer / Sales Order=Sold to: Greg McCallon || Row Type=Single-Line Item || Source Row=202.0
+   HITS: []
+LOG71 #79 | Status unclear | St. George Loose Attachments | src=227.0 | model=RCR1272 | serial=None | liverow=202
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=Unclear - See Original || Part Number=RCR1272 || Serial=2224368 || Branch=St. George || Fits (Machine Group)=Tractor B, BX, L, LX S || Inventory History=2026-08-27: Yes; 2026- || Status Group=Review || Row Type=Single-Line Item || Source Row=227.0 || Original Status Text=Trans from Sandy
+   HITS: []
+LOG72 #80 | Status unclear | St. George Loose Attachments | src=285.0 | model=AP-HD68LC | serial=None | liverow=259
+   LIVE: Status=Unclear - See Original || Part Number=AP-HD68LC || Serial=2381597 || Branch=St. George || Fits (Machine Group)=SSV65 / SSV75 / SVL65  || Inventory History=2026-08-27: x || Status Group=Review || Customer / Sales Order=INTERMOUNTAIN HEALTHCA || Row Type=Single-Line Item || Source Row=285.0 || Original Status Text=REC 9/4/2025
+   HITS: []
+LOG73 #81 | Transfer note on unit | Sandy Equipment | src=182.0 | model=RTVX2C-SKLH-1 | serial=A5KC2HDBJTG023983 | liverow=182
+   LIVE: Inventoried Date=2026-11-20 00:00:00 || Status=On Hand || Machine Model=RTVX2C-SKLH-1 || Serial Number=A5KC2HDBJTG023983 || Branch=Sandy || Location=Overflow || Customer / Sales Order=TRANSFER || Status Group=On Hand || PDI Done=Yes || Model Group=RTVX2C || Row Type=Unit || Source Row=182.0 || Inventory Check History=2026-11-16: Yes; 2026-
+   HITS: [('Sandy Equipment', 182, 'Serial Number')]
+LOG74 #82 | Transfer note on unit | Sandy Equipment | src=203.0 | model=B2601HSD | serial=95127 | liverow=205
+   LIVE: Inventoried Date=2026-11-20 00:00:00 || Status=On Hand || Machine Model=B2601HSD || Serial Number=95127 || Branch=Sandy || Location=Crate || Customer / Sales Order=dealer transfer in || Notes=Crate || Out Date=2026-08-20 00:00:00 || Intake Date=2026-07-15 00:00:00 || Status Group=On Hand || KEY=R-4, LA435 Loader sn F || Model Group=B2601 || Row Type=Unit || Source Row=203.0 || Inventory Check Hist
+   HITS: [('Sandy Equipment', 205, 'Serial Number')]
+LOG75 #83 | Transfer note on unit | Springville Equipment | src=89.0 | model=SVL75-3HFCC | serial=KBCZ053CLS1M50920 | liverow=85
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=Dealer transfer || Machine Model=SVL75-3HFCC || Serial Number=KBCZ053CLS1M50920 || Branch=Springville || Location=NORTH LOT || Salesman=SEAVER || Customer / Sales Order=DEALER TRANSFER || Intake Date=2026-05-20 00:00:00 || Hours at Last Inventory=2.1 || Status Group=On Hand || Model Group=SVL75 || Row Type=Unit || Source Row=89.0 || Inventory Check Hi
+   HITS: [('Springville Equipment', 85, 'Serial Number')]
+LOG76 #84 | Transfer note on unit | St. George Equipment | src=66.0 | model=SSV75PHRC | serial=45383 | liverow=57
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SSV75PHRC || Serial Number=45383 || Branch=St. George || Location=Yard || Wholegood Attachments=AP-HD80LC-216688 || Salesman=SEAVER || Customer / Sales Order=DEALER TRANSFER || Intake Date=2026-03-31 00:00:00 || Status Group=On Hand || Model Group=SSV75 || Row Type=Unit || Source Row=66.0 || Inventory Check History=2026-07-15:
+   HITS: [('St. George Equipment', 57, 'Serial Number')]
+LOG77 #85 | Transfer note on unit | St. George Equipment | src=67.0 | model=SSV75PHRC | serial=45396 | liverow=58
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SSV75PHRC || Serial Number=45396 || Branch=St. George || Location=Yard || Wholegood Attachments=AP-HD74LC-2398588 || Salesman=SEAVER || Customer / Sales Order=DEALER TRANSFER || Intake Date=2026-03-31 00:00:00 || Status Group=On Hand || Highlight in Source=Yellow || Model Group=SSV75 || Row Type=Unit || Source Row=67.0 || Inve
+   HITS: [('St. George Equipment', 58, 'Serial Number')]
+LOG78 #86 | Transfer note on unit | St. George Equipment | src=70.0 | model=SSV75PHRC | serial=KBCZ141CCSGF43894 | liverow=61
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SSV75PHRC || Serial Number=KBCZ141CCSGF43894 || Branch=St. George || Location=Yard || Wholegood Attachments=AP-HD74LC-2398598 || Salesman=SEAVER || Customer / Sales Order=DEALER TRANSFER || Intake Date=2025-08-25 00:00:00 || Status Group=On Hand || Model Group=SSV75 || Row Type=Unit || Source Row=70.0 || Inventory Check Histor
+   HITS: [('St. George Equipment', 61, 'Serial Number')]
+LOG79 #87 | Transfer note on unit | St. George Equipment | src=71.0 | model=SSV75PHRC | serial=KBCZ141CCSGF43807 | liverow=62
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SSV75PHRC || Serial Number=KBCZ141CCSGF43807 || Branch=St. George || Location=Yard || Wholegood Attachments=AP-HD74LC-2398597 || Salesman=SEAVER || Customer / Sales Order=DEALER TRANSFER || Intake Date=2025-09-29 00:00:00 || Status Group=On Hand || Model Group=SSV75 || Row Type=Unit || Source Row=71.0 || Inventory Check Histor
+   HITS: [('St. George Equipment', 62, 'Serial Number')]
+LOG80 #88 | Transfer note on unit | St. George Equipment | src=87.0 | model=SVL75 | serial=52460 | liverow=78
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SVL75 || Serial Number=52460 || Branch=St. George || Location=Yard || Wholegood Attachments=AP-HD74LC-2495558 || Customer / Sales Order=Transfer || Status Group=On Hand || Model Group=SVL75 || Row Type=Unit || Source Row=87.0 || Inventory Check History=2026-07-15: No; 2026-0
+   HITS: [('St. George Equipment', 78, 'Serial Number')]
+LOG82 #90 | Transfer note on unit | St. George Equipment | src=89.0 | model=SVL75-3HCC | serial=KBCZ053CES1H45246 | liverow=79
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SVL75-3HCC || Serial Number=KBCZ053CES1H45246 || Branch=Sandy || Location=Overflow || Wholegood Attachments=DCU6770-86622606648011 || Customer / Sales Order=stg transfer || Intake Date=2026-05-20 00:00:00 || Status Group=On Hand || Model Group=SVL75 || Row Type=Unit || Source Row=89.0 || Inventory Check History=2026-07-15: No;
+   HITS: [('St. George Equipment', 79, 'Serial Number')]
+LOG83 #91 | Transfer note on unit | St. George Equipment | src=155.0 | model=L4802HST | serial=KBULMCHRTTGB16224 | liverow=140
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=Pending - Waiting on C || Machine Model=L4802HST || Serial Number=KBULMCHRTTGB16224 || Branch=St. George || Location=Front Lot || Wholegood Attachments=LA766: B0119, L2291: A || Customer / Sales Order=TRANSFER TO STG- NOLAN || Intake Date=2026-03-06 00:00:00 || Status Group=Pending || Model Group=L4802 || Row Type=Unit || Source Row=155.0 || Original 
+   HITS: [('St. George Equipment', 140, 'Serial Number')]
+LOG85 #93 | Hold / do-not-sell note | Sandy Equipment | src=22.0 | model=KX040-5R3A | serial=KBCDZ18CTT3A16206 | liverow=22
+   LIVE: Inventoried Date=2026-11-20 00:00:00 || Status=Hold - do not sell || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CTT3A16206 || Branch=Sandy || Location=Overflow || Customer / Sales Order=MISSING DCU (ON ORDER) || Intake Date=2026-05-04 00:00:00 || Status Group=On Hand || PDI Done=Yes || Highlight in Source=Red || Model Group=KX040 || Row Type=Unit || Source Row=22.0 || Inventory Check History
+   HITS: [('Sandy Equipment', 22, 'Serial Number')]
+LOG86 #94 | Hold / do-not-sell note | Sandy Equipment | src=57.0 | model=KX080-5R3A | serial=KBCDZ85CCT3B13806 | liverow=58
+   LIVE: Inventoried Date=2026-11-20 00:00:00 || Status=On Hand || Machine Model=KX080-5R3A || Serial Number=KBCDZ85CCT3B13806 || Branch=Sandy || Location=Front Lot || Wholegood Attachments=NO DCU DONT SELL K7405 || Intake Date=2026-06-30 00:00:00 || Status Group=On Hand || PDI Done=Yes || Model Group=KX080 || Row Type=Unit || Source Row=57.0 || Inventory Check History=2026-11-16: Yes; 2026-
+   HITS: [('Sandy Equipment', 58, 'Serial Number')]
+LOG87 #95 | Unit missing serial number | St. George Equipment | src=54.0 | model=SCL1000 | serial=None | liverow=45
+   LIVE: Status=On Hand || Machine Model=SCL1000 || Branch=St. George || Status Group=On Hand || Model Group=SCL1000 || Row Type=Unit || Source Row=54.0 || Inventory Check History=2026-07-15: No; 2026-0
+   HITS: []
+LOG88 #96 | Branch blank in source | St. George Equipment | src=44.0 | model=R630/R640 | serial=\ | liverow=35
+   LIVE: Status=On Hand || Machine Model=R630/R640 || Serial Number=\ || Branch=St. George || Status Group=On Hand || Model Group=KX080 || Row Type=Unit || Source Row=44.0
+   HITS: []
+LOG89 #97 | Branch blank in source | St. George Equipment | src=54.0 | model=SCL1000 | serial=None | liverow=45
+   LIVE: Status=On Hand || Machine Model=SCL1000 || Branch=St. George || Status Group=On Hand || Model Group=SCL1000 || Row Type=Unit || Source Row=54.0 || Inventory Check History=2026-07-15: No; 2026-0
+   HITS: []
+LOG90 #98 | Branch blank in source | St. George Equipment | src=116.0 | model=BX2680V-1 | serial=KBUC1CHRVS6AH9563 | liverow=103
+   LIVE: Status=On Hand || Machine Model=BX2680V-1 || Serial Number=KBUC1CHRVS6AH9563 || Branch=St. George || Location=Front Lot || Wholegood Attachments=LA344-J2377 || Status Group=On Hand || Model Group=BX23S || Row Type=Unit || Source Row=116.0 || Inventory Check History=2026-07-15: No; 2026-0
+   HITS: [('St. George Equipment', 103, 'Serial Number')]
+LOG92 #100 | Spot entered in Branch column | St. George Equipment | src=114.0 | model=BX23s | serial=c3606 | liverow=101
+   LIVE: Inventoried Date=2026-09-29 00:00:00 || Status=On Hand || Machine Model=BX23S || Serial Number=c3606 || Branch=St. George || Location=Yard || Status Group=On Hand || KEY=RTG || Model Group=BX23S || Row Type=Unit || Source Row=114.0 || Inventory Check History=2026-07-15: Yes; 2026-
+   HITS: [('St. George Equipment', 101, 'Serial Number')]
+LOG93 #101 | Spot entered in Branch column | St. George Equipment | src=115.0 | model=BX23S | serial=C3671 | liverow=102
+   LIVE: Inventoried Date=2026-09-29 00:00:00 || Status=On Hand || Machine Model=BX23S || Serial Number=C3671 || Branch=St. George || Location=Yard || Status Group=On Hand || KEY=RTG || Model Group=BX23S || Row Type=Unit || Source Row=115.0 || Inventory Check History=2026-07-15: Yes; 2026-
+   HITS: [('St. George Equipment', 102, 'Serial Number')]
+LOG94 #102 | Row without model or serial | Sandy Equipment | src=16.0 | model=None | serial=None | liverow=16
+   LIVE: PDI Done=Yes || Row Type=Incomplete Row || Source Row=16.0 || Other Data (unlabeled columns)=Q: TRUE || Inventory Check History=2026-11-16: No; 2026-1
+   HITS: []
+LOG95 #103 | Row without model or serial | Sandy Equipment | src=60.0 | model=None | serial=None | liverow=61
+   LIVE: Intake Date=2026-08-04 00:00:00 || Row Type=Incomplete Row || Source Row=60.0 || Inventory Check History=2026-11-16: No; 2026-1
+   HITS: []
+LOG96 #104 | Row without model or serial | Sandy Equipment | src=205.0 | model=None | serial=None | liverow=207
+   LIVE: Row Type=Incomplete Row || Source Row=205.0 || Inventory Check History=2026-11-16: No; 2026-1
+   HITS: []
+LOG97 #105 | Row without model or serial | Sandy Equipment | src=238.0 | model=None | serial=None | liverow=240
+   LIVE: Row Type=Incomplete Row || Source Row=238.0 || Inventory Check History=2026-11-16: No; 2026-1
+   HITS: []
+LOG98 #106 | Row without model or serial | St. George Equipment | src=16.0 | model=None | serial=None | liverow=12
+   LIVE: Row Type=Incomplete Row || Source Row=16.0
+   HITS: []
+LOG99 #107 | Row without model or serial | St. George Equipment | src=104.0 | model=None | serial=None | liverow=92
+   LIVE: Wholegood Attachments=Xfer to SPV || Notes=2025-07-08 || Out Date=TRUE || Row Type=Incomplete Row || Source Row=104.0
+   HITS: []
+LOG100 #108 | Row without model or serial | St. George Equipment | src=118.0 | model=None | serial=None | liverow=105
+   LIVE: Inventoried Date=2026-09-29 00:00:00 || Row Type=Incomplete Row || Source Row=118.0 || Inventory Check History=2026-07-15: Yes; 2026-
+   HITS: []
+LOG102 #110 | Row without model or serial | St. George Equipment | src=183.0 | model=None | serial=None | liverow=162
+   LIVE: Row Type=Incomplete Row || Source Row=183.0
+   HITS: []
+LOG103 #111 | Row without model or serial | St. George Equipment | src=184.0 | model=None | serial=None | liverow=163
+   LIVE: Row Type=Incomplete Row || Source Row=184.0
+   HITS: []
+LOG104 #112 | Row without model or serial | St. George Equipment | src=185.0 | model=None | serial=None | liverow=164
+   LIVE: Row Type=Incomplete Row || Source Row=185.0
+   HITS: []
+LOG105 #113 | Row without part number or serial | Sandy Loose Attachments | src=43.0 | model=None | serial=None | liverow=43
+   LIVE: Fits (Machine Group)=KX018 / U17 || Inventory History=2026-11-13: No; 2026-1 || Row Type=Incomplete Row || Source Row=43.0
+   HITS: []
+LOG106 #114 | Row without part number or serial | Sandy Loose Attachments | src=46.0 | model=None | serial=None | liverow=46
+   LIVE: Fits (Machine Group)=KX018 / U17 || Inventory History=2026-11-13: No; 2026-1 || Row Type=Incomplete Row || Source Row=46.0
+   HITS: []
+LOG107 #115 | Row without part number or serial | Sandy Loose Attachments | src=57.0 | model=None | serial=None | liverow=57
+   LIVE: Fits (Machine Group)=KX018 / U17 || Inventory History=2026-11-13: No; 2026-1 || Row Type=Incomplete Row || Source Row=57.0
+   HITS: []
+LOG108 #116 | Row without part number or serial | Sandy Loose Attachments | src=233.0 | model=None | serial=None | liverow=232
+   LIVE: Fits (Machine Group)=KX030 / KX033 / U35 /  || Inventory History=2026-11-13: No; 2026-1 || Row Type=Incomplete Row || Source Row=233.0
+   HITS: []
+LOG109 #117 | Row without part number or serial | Sandy Loose Attachments | src=235.0 | model=None | serial=None | liverow=234
+   LIVE: Fits (Machine Group)=KX030 / KX033 / U35 /  || Inventory History=2026-11-13: No; 2026-1 || Row Type=Incomplete Row || Source Row=235.0
+   HITS: []
+LOG110 #118 | Row without part number or serial | Sandy Loose Attachments | src=238.0 | model=None | serial=None | liverow=237
+   LIVE: Fits (Machine Group)=U48 || Inventory History=2026-11-13: No; 2026-1 || Row Type=Incomplete Row || Source Row=238.0
+   HITS: []
+LOG111 #119 | Row without part number or serial | Sandy Loose Attachments | src=292.0 | model=None | serial=None | liverow=290
+   LIVE: Fits (Machine Group)=KX057 / U55 || Inventory History=2026-11-13: No; 2026-1 || Row Type=Incomplete Row || Source Row=292.0
+   HITS: []
+LOG112 #120 | Row without part number or serial | Sandy Loose Attachments | src=298.0 | model=None | serial=None | liverow=296
+   LIVE: Fits (Machine Group)=KX057 / U55 || Inventory History=2026-11-13: No; 2026-1 || Row Type=Incomplete Row || Source Row=298.0
+   HITS: []
+LOG113 #121 | Row without part number or serial | Sandy Loose Attachments | src=343.0 | model=None | serial=None | liverow=341
+   LIVE: Fits (Machine Group)=KX080 || Inventory History=2026-11-13: No; 2026-1 || Row Type=Incomplete Row || Source Row=343.0
+   HITS: []
+LOG114 #122 | Row without part number or serial | Sandy Loose Attachments | src=356.0 | model=None | serial=None | liverow=354
+   LIVE: Fits (Machine Group)=SCL1000 || Inventory History=2026-11-13: No; 2026-1 || Row Type=Incomplete Row || Source Row=356.0
+   HITS: []
+LOG115 #123 | Row without part number or serial | Sandy Loose Attachments | src=442.0 | model=None | serial=None | liverow=439
+   LIVE: Fits (Machine Group)=SSV65 / SSV75 / SVL65  || Inventory History=2026-11-13: No; 2026-1 || Row Type=Incomplete Row || Source Row=442.0
+   HITS: []
+LOG116 #124 | Non-date value in date column | Springville Equipment | src=7.0 | model=U17-5 | serial=KBCAZ26CCT3G12636 | liverow=5
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=U17-5 || Serial Number=KBCAZ26CCT3G12636 || Branch=Springville || Location=HILL || Out Date=FALSE || Intake Date=2026-09-21 00:00:00 || Hours at Last Inventory=1.4 || Status Group=On Hand || Model Group=U17 || Row Type=Unit || Source Row=7.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 5, 'Serial Number')]
+LOG117 #125 | Non-date value in date column | Springville Equipment | src=8.0 | model=U17-5 | serial=KBCAZ26CPT3G12624 | liverow=6
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=U17-5 || Serial Number=KBCAZ26CPT3G12624 || Branch=Springville || Location=HILL || Out Date=FALSE || Intake Date=2026-09-21 00:00:00 || Hours at Last Inventory=1.1 || Status Group=On Hand || Model Group=U17 || Row Type=Unit || Source Row=8.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 6, 'Serial Number')]
+LOG118 #126 | Non-date value in date column | Springville Equipment | src=10.0 | model=KX018-4R1 | serial=KBCGF15CJTZD48870 | liverow=8
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX018-4R1 || Serial Number=KBCGF15CJTZD48870 || Branch=Springville || Location=HILL || Wholegood Attachments=K7966, || Out Date=FALSE || Intake Date=2026-07-08 00:00:00 || Hours at Last Inventory=1.7 || Status Group=On Hand || Model Group=KX018 || Row Type=Unit || Source Row=10.0 || Inventory Check History=2026-10-16: Yes; 202
+   HITS: [('Springville Equipment', 8, 'Serial Number')]
+LOG119 #127 | Non-date value in date column | Springville Equipment | src=11.0 | model=KX018-4R1 | serial=KBCGF15CVTZD48869 | liverow=9
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX018-4R1 || Serial Number=KBCGF15CVTZD48869 || Branch=Springville || Location=HILL || Wholegood Attachments=K7966, || Out Date=FALSE || Intake Date=2026-07-08 00:00:00 || Hours at Last Inventory=1.6 || Status Group=On Hand || Model Group=KX018 || Row Type=Unit || Source Row=11.0 || Inventory Check History=2026-10-16: Yes; 202
+   HITS: [('Springville Equipment', 9, 'Serial Number')]
+LOG120 #129 | Non-date value in date column | Springville Equipment | src=14.0 | model=U27-4R2 | serial=KBCGH12CAPZG45047 | liverow=11
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=U27-4R2 || Serial Number=KBCGH12CAPZG45047 || Branch=Springville || Location=HILL || Out Date=FALSE || Intake Date=2026-06-30 00:00:00 || Hours at Last Inventory=4.2 || Status Group=On Hand || Model Group=U27 || Row Type=Unit || Source Row=14.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 11, 'Serial Number')]
+LOG121 #130 | Non-date value in date column | Springville Equipment | src=16.0 | model=KX030-4R2 | serial=KBCGN12CTTZF42155 | liverow=13
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX030-4R2 || Serial Number=KBCGN12CTTZF42155 || Branch=Springville || Location=HILL || Out Date=FALSE || Intake Date=2026-09-04 00:00:00 || Hours at Last Inventory=1.2 || Status Group=On Hand || Model Group=KX030 || Row Type=Unit || Source Row=16.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 13, 'Serial Number')]
+LOG122 #131 | Non-date value in date column | Springville Equipment | src=18.0 | model=KX033-4R3A | serial=KBCCZ48CET3G24575 | liverow=15
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=Pending - Waiting on C || Machine Model=KX033-4R3A || Serial Number=KBCCZ48CET3G24575 || Branch=Springville || Location=NORTH LOT || Salesman=Kenny || Customer / Sales Order=Super Natural Impala L || Out Date=FALSE || Intake Date=2026-10-12 00:00:00 || Hours at Last Inventory=1.7 || Status Group=Pending || Model Group=KX033-4R3A || Row Type=Unit || So
+   HITS: [('Springville Equipment', 15, 'Serial Number')]
+LOG123 #132 | Non-date value in date column | Springville Equipment | src=20.0 | model=U35-4R3A | serial=KBCCZ78CHT3F29577 | liverow=17
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=U35-4R3A || Serial Number=KBCCZ78CHT3F29577 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-10-02 00:00:00 || Hours at Last Inventory=1.6 || Status Group=On Hand || Model Group=U35 || Row Type=Unit || Source Row=20.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 17, 'Serial Number')]
+LOG124 #133 | Non-date value in date column | Springville Equipment | src=21.0 | model=U35-4R3A | serial=KBCCZ78CTT3H29914 | liverow=18
+   LIVE: Status=On Hand || Machine Model=U35-4R3A || Serial Number=KBCCZ78CTT3H29914 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-12-01 00:00:00 || Hours at Last Inventory=0.9 || Status Group=On Hand || Model Group=U35 || Row Type=Unit || Source Row=21.0 || Inventory Check History=2026-10-16: No; 2026-1
+   HITS: [('Springville Equipment', 18, 'Serial Number')]
+LOG125 #134 | Non-date value in date column | Springville Equipment | src=23.0 | model=KX040-5R3A | serial=KBCDZ18CPS3J14813 | liverow=20
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=Pending - Submitted to || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CPS3J14813 || Branch=Springville || Location=ALLEY || Salesman=Kenny || Customer / Sales Order=Dan Farmer || Out Date=FALSE || Intake Date=2026-02-25 00:00:00 || Hours at Last Inventory=2.4 || Status Group=Pending || Model Group=KX040 || Row Type=Unit || Source Row=23.0 || Orig
+   HITS: [('Springville Equipment', 20, 'Serial Number')]
+LOG126 #135 | Non-date value in date column | Springville Equipment | src=24.0 | model=KX040-5R3A | serial=KBCDZ18CHR3A15990 | liverow=21
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CHR3A15990 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-03-02 00:00:00 || Hours at Last Inventory=2.0 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=24.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 21, 'Serial Number')]
+LOG127 #136 | Non-date value in date column | Springville Equipment | src=25.0 | model=KX040-5R3A | serial=KBCDZ18CCT3A15935 | liverow=22
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CCT3A15935 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-03-02 00:00:00 || Hours at Last Inventory=2.0 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=25.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 22, 'Serial Number')]
+LOG128 #137 | Non-date value in date column | Springville Equipment | src=26.0 | model=KX040-5R3T | serial=KBCDZ18CPS3M15758 | liverow=23
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=Quoted || Machine Model=KX040-5R3T || Serial Number=KBCDZ18CPS3M15758 || Branch=Springville || Location=Showroom || Wholegood Attachments=K7910B-1001SP / 7870-1 || Salesman=Jordan || Customer / Sales Order=ASSET MANAGMENT || Out Date=FALSE || Intake Date=2026-05-21 00:00:00 || Hours at Last Inventory=2.4 || Status Group=On Hand || Model Group=KX040 ||
+   HITS: [('Springville Equipment', 23, 'Serial Number')]
+LOG129 #138 | Non-date value in date column | Springville Equipment | src=27.0 | model=KX040-5R3A | serial=KBCDZ18CTT3C16891 | liverow=24
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CTT3C16891 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-06-03 00:00:00 || Hours at Last Inventory=1.8 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=27.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 24, 'Serial Number')]
+LOG130 #139 | Non-date value in date column | Springville Equipment | src=28.0 | model=KX040-5R3A | serial=KBCDZ18CTT3B16712 | liverow=25
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CTT3B16712 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-06-09 00:00:00 || Hours at Last Inventory=1.6 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=28.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 25, 'Serial Number')]
+LOG131 #140 | Non-date value in date column | Springville Equipment | src=29.0 | model=KX040-5R3A | serial=KBCDZ18CLT3B16607 | liverow=26
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CLT3B16607 || Branch=Springville || Location=NORTH LOT || Wholegood Attachments=K7910-7012 / K7870-501 || Salesman=David || Customer / Sales Order=MITCHELL X || Out Date=FALSE || Intake Date=2026-06-05 00:00:00 || Hours at Last Inventory=2.8 || Status Group=On Hand || Model Group=KX040 || Row
+   HITS: [('Springville Equipment', 26, 'Serial Number')]
+LOG132 #141 | Non-date value in date column | Springville Equipment | src=30.0 | model=KX040-5R3A | serial=KBCDZ18CET3B16528 | liverow=27
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CET3B16528 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-06-05 00:00:00 || Hours at Last Inventory=2.4 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=30.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 27, 'Serial Number')]
+LOG133 #142 | Non-date value in date column | Springville Equipment | src=31.0 | model=KX040-5R3A | serial=KBCDZ18CCT3B16577 | liverow=28
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CCT3B16577 || Branch=Springville || Location=NORTH LOT || Wholegood Attachments=K7910-1005SP / K7870-5 || Out Date=FALSE || Intake Date=2026-06-05 00:00:00 || Hours at Last Inventory=3.3 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=31.0 || Inventory Check Histor
+   HITS: [('Springville Equipment', 28, 'Serial Number')]
+LOG134 #143 | Non-date value in date column | Springville Equipment | src=32.0 | model=KX040-5R3A | serial=KBCDZ18CTT3B16628 | liverow=29
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CTT3B16628 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-06-15 00:00:00 || Hours at Last Inventory=2.4 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=32.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 29, 'Serial Number')]
+LOG135 #144 | Non-date value in date column | Springville Equipment | src=33.0 | model=KX040-5R3A | serial=KBCDZ18CKT3B16681 | liverow=30
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CKT3B16681 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-06-15 00:00:00 || Hours at Last Inventory=2.2 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=33.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 30, 'Serial Number')]
+LOG136 #145 | Non-date value in date column | Springville Equipment | src=34.0 | model=KX040-5R3A | serial=KBCDZ18CCT3B16661 | liverow=31
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CCT3B16661 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-06-16 00:00:00 || Hours at Last Inventory=2.0 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=34.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 31, 'Serial Number')]
+LOG137 #146 | Non-date value in date column | Springville Equipment | src=35.0 | model=KX040-5R3A | serial=KBCDZ18CTT3C17099 | liverow=32
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CTT3C17099 || Branch=Springville || Location=NORTH LOT || Wholegood Attachments=K7910-7013 / K7870-500 || Out Date=FALSE || Intake Date=2026-06-29 00:00:00 || Hours at Last Inventory=2.8 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=35.0 || Inventory Check Histor
+   HITS: [('Springville Equipment', 32, 'Serial Number')]
+LOG138 #147 | Non-date value in date column | Springville Equipment | src=36.0 | model=KX040-5R3A | serial=KBCDZ18CET3D17300 | liverow=33
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R3A || Serial Number=KBCDZ18CET3D17300 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-07-08 00:00:00 || Hours at Last Inventory=1.7 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=36.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 33, 'Serial Number')]
+LOG139 #148 | Non-date value in date column | Springville Equipment | src=37.0 | model=KX040-5R1A | serial=KBCDZ18CAT3B16704 | liverow=34
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R1A || Serial Number=KBCDZ18CAT3B16704 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-09-24 00:00:00 || Hours at Last Inventory=1.6 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=37.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 34, 'Serial Number')]
+LOG140 #149 | Non-date value in date column | Springville Equipment | src=38.0 | model=KX040-5R1A | serial=KBCDZ18CJT3D17191 | liverow=35
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R1A || Serial Number=KBCDZ18CJT3D17191 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-09-24 00:00:00 || Hours at Last Inventory=2.0 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=38.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 35, 'Serial Number')]
+LOG141 #150 | Non-date value in date column | Springville Equipment | src=39.0 | model=KX040-5R1A | serial=KBCDZ18CKT3G18834 | liverow=36
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX040-5R1A || Serial Number=KBCDZ18CKT3G18834 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-09-24 00:00:00 || Hours at Last Inventory=1.2 || Status Group=On Hand || Model Group=KX040 || Row Type=Unit || Source Row=39.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 36, 'Serial Number')]
+LOG142 #151 | Non-date value in date column | Springville Equipment | src=43.0 | model=U55-5R3A | serial=KBCDZ57CPT3D16144 | liverow=40
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=U55-5R3A || Serial Number=KBCDZ57CPT3D16144 || Branch=Springville || Location=NORTH LOT || Wholegood Attachments=k7937-1000SP / K7937-2 || Out Date=FALSE || Intake Date=2026-09-21 00:00:00 || Hours at Last Inventory=3.5 || Status Group=On Hand || Model Group=U55 || Row Type=Unit || Source Row=43.0 || Inventory Check History=20
+   HITS: [('Springville Equipment', 40, 'Serial Number')]
+LOG143 #152 | Non-date value in date column | Springville Equipment | src=44.0 | model=U55-5R3A | serial=KBCDZ57CCT3D16147 | liverow=41
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=U55-5R3A || Serial Number=KBCDZ57CCT3D16147 || Branch=Springville || Location=HILL || Out Date=FALSE || Intake Date=2026-09-21 00:00:00 || Hours at Last Inventory=1.4 || Status Group=On Hand || Model Group=U55 || Row Type=Unit || Source Row=44.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 41, 'Serial Number')]
+LOG144 #153 | Non-date value in date column | Springville Equipment | src=45.0 | model=U55-5R3A | serial=KBCDZ57CHT3C16118 | liverow=42
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=U55-5R3A || Serial Number=KBCDZ57CHT3C16118 || Branch=Springville || Location=HILL || Out Date=FALSE || Intake Date=2026-11-03 00:00:00 || Hours at Last Inventory=2.2 || Status Group=On Hand || Model Group=U55 || Row Type=Unit || Source Row=45.0 || Inventory Check History=2026-10-16: No; 2026-1
+   HITS: [('Springville Equipment', 42, 'Serial Number')]
+LOG145 #154 | Non-date value in date column | Springville Equipment | src=48.0 | model=KX057-5R3A | serial=KBCDZ37CPT3F25906 | liverow=45
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX057-5R3A || Serial Number=KBCDZ37CPT3F25906 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-08-03 00:00:00 || Hours at Last Inventory=1.4 || Status Group=On Hand || Model Group=KX057 || Row Type=Unit || Source Row=48.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 45, 'Serial Number')]
+LOG146 #155 | Non-date value in date column | Springville Equipment | src=49.0 | model=KX057-5R3A | serial=KBCDZ37CET3F25948 | liverow=46
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX057-5R3A || Serial Number=KBCDZ37CET3F25948 || Branch=Springville || Location=HILL || Out Date=FALSE || Intake Date=2026-08-27 00:00:00 || Hours at Last Inventory=1.7 || Status Group=On Hand || Model Group=KX057 || Row Type=Unit || Source Row=49.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 46, 'Serial Number')]
+LOG147 #156 | Non-date value in date column | Springville Equipment | src=50.0 | model=KX057-5R3A | serial=KBCDZ37CCT3F26056 | liverow=47
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX057-5R3A || Serial Number=KBCDZ37CCT3F26056 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-08-27 00:00:00 || Hours at Last Inventory=1.1 || Status Group=On Hand || Model Group=KX057 || Row Type=Unit || Source Row=50.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 47, 'Serial Number')]
+LOG148 #157 | Non-date value in date column | Springville Equipment | src=52.0 | model=KX080-5R3A | serial=KBCDZ85CKT3C13957 | liverow=49
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=Pending - Waiting on C || Machine Model=KX080-5R3A || Serial Number=KBCDZ85CKT3C13957 || Branch=Springville || Location=HILL || Wholegood Attachments=K7429-3002 / K7402-300 || Out Date=FALSE || Intake Date=2026-05-14 00:00:00 || Hours at Last Inventory=4.1 || Status Group=Pending || Model Group=KX080 || Row Type=Unit || Source Row=52.0 || Original Sta
+   HITS: [('Springville Equipment', 49, 'Serial Number')]
+LOG149 #158 | Non-date value in date column | Springville Equipment | src=53.0 | model=KX080-5R3A | serial=KBCDZ85CCT3B13764 | liverow=50
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=KX080-5R3A || Serial Number=KBCDZ85CCT3B13764 || Branch=Springville || Location=NORTH LOT || Wholegood Attachments=K7429-23340 / K7402-50 || Out Date=FALSE || Intake Date=2026-05-18 00:00:00 || Hours at Last Inventory=4.7 || Status Group=On Hand || Model Group=KX080 || Row Type=Unit || Source Row=53.0 || Inventory Check Histor
+   HITS: [('Springville Equipment', 50, 'Serial Number')]
+LOG150 #159 | Non-date value in date column | Springville Equipment | src=55.0 | model=R640R43 | serial=KBC5Z63CVTZC13048 | liverow=52
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=R640R43 || Serial Number=KBC5Z63CVTZC13048 || Branch=Springville || Location=DISPLAY PAD || Wholegood Attachments=K7175-172324-100000-5  || Out Date=FALSE || Intake Date=2026-08-03 00:00:00 || Hours at Last Inventory=2.4 || Status Group=On Hand || Model Group=R630/R640 || Row Type=Unit || Source Row=55.0 || Inventory Check His
+   HITS: [('Springville Equipment', 52, 'Serial Number')]
+LOG151 #160 | Non-date value in date column | Springville Equipment | src=56.0 | model=R640R43 | serial=KBC5Z63CCTZD13092 | liverow=53
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=Quoted || Machine Model=R640R43 || Serial Number=KBC5Z63CCTZD13092 || Branch=Springville || Location=HILL || Salesman=Jordan || Customer / Sales Order=ASSET MANAGMENT || Out Date=FALSE || Intake Date=2026-08-03 00:00:00 || Hours at Last Inventory=1.3 || Status Group=On Hand || Model Group=R630/R640 || Row Type=Unit || Source Row=56.0 || Original Statu
+   HITS: [('Springville Equipment', 53, 'Serial Number')]
+LOG152 #161 | Non-date value in date column | Springville Equipment | src=58.0 | model=SCL1000 | serial=KBXLCA1UATLH24091 | liverow=55
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=SCL1000 || Serial Number=KBXLCA1UATLH24091 || Branch=Springville || Location=DISPLAY PAD || Wholegood Attachments=AP-CL-136LC || Salesman=Kaden || Customer / Sales Order=JARED COLLEDGE || Out Date=FALSE || Intake Date=2026-09-29 00:00:00 || Hours at Last Inventory=1.0 || Status Group=On Hand || Model Group=SCL1000 || Row Type=
+   HITS: [('Springville Equipment', 55, 'Serial Number')]
+LOG153 #162 | Non-date value in date column | Springville Equipment | src=59.0 | model=SCL1000 | serial=KBXLCA1UATLJ24376 | liverow=56
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=SCL1000 || Serial Number=KBXLCA1UATLJ24376 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-09-29 00:00:00 || Hours at Last Inventory=1.3 || Status Group=On Hand || Model Group=SCL1000 || Row Type=Unit || Source Row=59.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 56, 'Serial Number')]
+LOG154 #163 | Non-date value in date column | Springville Equipment | src=60.0 | model=SCL1000 | serial=KBXLCA1UETLK24515 | liverow=57
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=SCL1000 || Serial Number=KBXLCA1UETLK24515 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-10-23 00:00:00 || Hours at Last Inventory=1.6 || Status Group=On Hand || Model Group=SCL1000 || Row Type=Unit || Source Row=60.0 || Inventory Check History=2026-10-16: No; 2026-1
+   HITS: [('Springville Equipment', 57, 'Serial Number')]
+LOG155 #164 | Non-date value in date column | Springville Equipment | src=61.0 | model=SCL1000 | serial=KBXLCA1UPTLK24521 | liverow=58
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=SCL1000 || Serial Number=KBXLCA1UPTLK24521 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-10-23 00:00:00 || Hours at Last Inventory=1.4 || Status Group=On Hand || Model Group=SCL1000 || Row Type=Unit || Source Row=61.0 || Inventory Check History=2026-10-16: No; 2026-1
+   HITS: [('Springville Equipment', 58, 'Serial Number')]
+LOG156 #165 | Non-date value in date column | Springville Equipment | src=62.0 | model=SCL1000 | serial=KBXLCA1UHTLK24514 | liverow=59
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=SCL1000 || Serial Number=KBXLCA1UHTLK24514 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-10-23 00:00:00 || Hours at Last Inventory=1.4 || Status Group=On Hand || Model Group=SCL1000 || Row Type=Unit || Source Row=62.0 || Inventory Check History=2026-10-16: No; 2026-1
+   HITS: [('Springville Equipment', 59, 'Serial Number')]
+LOG157 #166 | Non-date value in date column | Springville Equipment | src=63.0 | model=SCL1000 | serial=KBXLCA1UHTLK24528 | liverow=60
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=SCL1000 || Serial Number=KBXLCA1UHTLK24528 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-10-23 00:00:00 || Hours at Last Inventory=1.5 || Status Group=On Hand || Model Group=SCL1000 || Row Type=Unit || Source Row=63.0 || Inventory Check History=2026-10-16: No; 2026-1
+   HITS: [('Springville Equipment', 60, 'Serial Number')]
+LOG158 #167 | Non-date value in date column | Springville Equipment | src=64.0 | model=SCL1000 | serial=KBXLCA1UCTLH24095 | liverow=61
+   LIVE: Inventoried Date=2026-11-19 00:00:00 || Status=On Hand || Machine Model=SCL1000 || Serial Number=KBXLCA1UCTLH24095 || Branch=Springville || Location=NORTH LOT || Out Date=FALSE || Intake Date=2026-09-29 00:00:00 || Hours at Last Inventory=1.1 || Status Group=On Hand || Model Group=SCL1000 || Row Type=Unit || Source Row=64.0 || Inventory Check History=2026-10-16: Yes; 2026-
+   HITS: [('Springville Equipment', 61, 'Serial Number')]
+LOG159 #168 | Non-date value in date column | St. George Equipment | src=60.0 | model=SSV65PHRC | serial=KBCZ131CJTGB28777 | liverow=51
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SSV65PHRC || Serial Number=KBCZ131CJTGB28777 || Branch=St. George || Location=Yard || Wholegood Attachments=AP-HD68LC-2529952 || Customer / Sales Order=Picked up by TJ for Da || FastField=Moved 2026-12-08: out  || Out Date=Nov 18th || Intake Date=2026-07-15 00:00:00 || Status Group=On Hand || Model Group=SSV65 || Row Type=Unit
+   HITS: [('St. George Equipment', 51, 'Serial Number')]
+LOG160 #169 | Non-date value in date column | St. George Equipment | src=104.0 | model=None | serial=None | liverow=92
+   LIVE: Wholegood Attachments=Xfer to SPV || Notes=2025-07-08 || Out Date=TRUE || Row Type=Incomplete Row || Source Row=104.0
+   HITS: []
+LOG162 #171 | Non-checkbox mark in inventory column | Springville Loose Attachments | src=67.0 | model=K7872 | serial=None | liverow=79
+   LIVE: Part Number=K7872 || Description=12" trenching bucket K || Branch=Springville || Location=TENT || Fits (Machine Group)=KX033 / KX040 / U35 || Inventory History=2026-10-05: || Row Type=Part || Source Row=67.0
+   HITS: []
+LOG163 #172 | Non-checkbox mark in inventory column | St. George Equipment | src=42.0 | model=KX080-5R3A | serial=KBCDZ85CCT3B13828 | liverow=33
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=KX080-5R3A || Serial Number=KBCDZ85CCT3B13828 || Branch=St. George || Location=Yard || Wholegood Attachments=K7402-1000, K7405-1000 || Intake Date=2026-06-22 00:00:00 || Status Group=On Hand || Model Group=KX080 || Row Type=Unit || Source Row=42.0 || Inventory Check History=2026-07-15: Yes; 2026-
+   HITS: [('St. George Equipment', 33, 'Serial Number')]
+LOG164 #173 | Non-checkbox mark in inventory column | St. George Equipment | src=45.0 | model=R640R43 | serial=KBC5Z63CPTZE13115 | liverow=36
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=R640R43 || Serial Number=KBC5Z63CPTZE13115 || Branch=St. George || Location=Yard || Wholegood Attachments=K7164 Coupler, K7175 B || Intake Date=2026-08-05 00:00:00 || Status Group=On Hand || Model Group=KX080 || Row Type=Unit || Source Row=45.0 || Inventory Check History=2026-07-15: x; 2026-08
+   HITS: [('St. George Equipment', 36, 'Serial Number')]
+LOG165 #174 | Non-checkbox mark in inventory column | St. George Equipment | src=46.0 | model=R640R43 | serial=KBC5Z63CVTZC13017 | liverow=37
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=R640R43 || Serial Number=KBC5Z63CVTZC13017 || Branch=St. George || Location=Yard || Wholegood Attachments=K7164 Coupler, K7175 B || Intake Date=2026-08-05 00:00:00 || Status Group=On Hand || Model Group=KX080 || Row Type=Unit || Source Row=46.0 || Inventory Check History=2026-07-15: x; 2026-08
+   HITS: [('St. George Equipment', 37, 'Serial Number')]
+LOG166 #175 | Non-checkbox mark in inventory column | St. George Equipment | src=61.0 | model=SSV65PHRC | serial=KBCZ131CTTGB28807 | liverow=52
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SSV65PHRC || Serial Number=KBCZ131CTTGB28807 || Branch=St. George || Location=Yard || Wholegood Attachments=AP-HD74LC-2495542 || Intake Date=2026-08-05 00:00:00 || Status Group=On Hand || Model Group=SSV65 || Row Type=Unit || Source Row=61.0 || Inventory Check History=2026-07-15: x; 2026-08
+   HITS: [('St. George Equipment', 52, 'Serial Number')]
+LOG167 #176 | Non-checkbox mark in inventory column | St. George Equipment | src=96.0 | model=SVL97-3HFTCC | serial=KBCZ065CJT1B20843 | liverow=86
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=SVL97-3HFTCC || Serial Number=KBCZ065CJT1B20843 || Branch=St. George || Location=Yard || Wholegood Attachments=AP-HD80LC-2381051 || Status Group=On Hand || Model Group=SVL97 || Row Type=Unit || Source Row=96.0 || Inventory Check History=2026-07-15: Yes; 2026-
+   HITS: [('St. George Equipment', 86, 'Serial Number')]
+LOG168 #177 | Non-checkbox mark in inventory column | St. George Equipment | src=107.0 | model=RTVX2C-PDLHS-1 | serial=A5KC2HDBTTG025065 | liverow=95
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=RTVX2C-PDLHS-1 || Serial Number=A5KC2HDBTTG025065 || Branch=St. George || Location=Yard || Intake Date=2026-09-18 00:00:00 || Status Group=On Hand || Model Group=RTVX2 || Row Type=Unit || Source Row=107.0 || Inventory Check History=2026-08-14: x; 2026-10
+   HITS: [('St. George Equipment', 95, 'Serial Number')]
+LOG169 #178 | Non-checkbox mark in inventory column | St. George Equipment | src=130.0 | model=LX2620HSD | serial=KBUBFAHRCT1H21878 | liverow=113
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=LX2620HSD || Serial Number=KBUBFAHRCT1H21878 || Branch=St. George || Location=Yard-Crated || Wholegood Attachments=LA535-F4008 B2372BU || Salesman=Cory || Customer / Sales Order=NANCY WALSH || Intake Date=2026-09-23 00:00:00 || Status Group=On Hand || Model Group=LX2620 || Row Type=Unit || Source Row=130.0 || Inventory Check H
+   HITS: [('St. George Equipment', 113, 'Serial Number')]
+LOG170 #179 | Non-checkbox mark in inventory column | St. George Equipment | src=159.0 | model=L4470PRMC | serial=KBULSBHCVT8D10426 | liverow=143
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=L4470PRMC || Serial Number=KBULSBHCVT8D10426 || Branch=St. George || Location=Yard-Crated || Wholegood Attachments=LA806-A2185 L2290 BU || Intake Date=2026-09-23 00:00:00 || Status Group=On Hand || Model Group=L4470 || Row Type=Unit || Source Row=159.0 || Inventory Check History=2026-08-14: x; 2026-10
+   HITS: [('St. George Equipment', 143, 'Serial Number')]
+LOG171 #180 | Non-checkbox mark in inventory column | St. George Equipment | src=172.0 | model=M5-111 | serial=74432 | liverow=155
+   LIVE: Status=On Hand || Machine Model=M5-111 || Serial Number=74432 || Branch=St. George || Location=Yard || Wholegood Attachments=LA1854 sn D0836 || Salesman=Cory || Customer / Sales Order=Seamus Egan || Status Group=On Hand || Model Group=M-Series || Row Type=Unit || Source Row=172.0 || Inventory Check History=2026-10-26: x
+   HITS: [('St. George Equipment', 155, 'Serial Number')]
+LOG172 #181 | Non-checkbox mark in inventory column | St. George Equipment | src=173.0 | model=M7040HSD12 | serial=KBUMFCDCJT8BA6920 | liverow=156
+   LIVE: Inventoried Date=2026-10-26 00:00:00 || Status=On Hand || Machine Model=M7040HSD12 || Serial Number=KBUMFCDCJT8BA6920 || Branch=St. George || Location=Yard || Wholegood Attachments=LA1154A-F4722 || Intake Date=2026-09-28 00:00:00 || Status Group=On Hand || Model Group=M-Series || Row Type=Unit || Source Row=173.0 || Inventory Check History=2026-08-14: x; 2026-10
+   HITS: [('St. George Equipment', 156, 'Serial Number')]
+LOG173 #182 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=17.0 | model=BT1952 | serial=None | liverow=12
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=On Hand || Part Number=BT1952 || Description=16" Backhoe Bucket || Serial=1001 || Branch=St. George || Fits (Machine Group)=K008 / U10 || Inventory History=2026-07-15: x; 2026-11 || Status Group=On Hand || Row Type=Single-Line Item || Source Row=17.0
+   HITS: []
+LOG174 #183 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=83.0 | model=K7873 | serial=K7873A-24231 | liverow=68
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=On Hand || Part Number=K7873 || Description=16'' Trenching Bucket || Serial=K7873A-24231 || Branch=St. George || Fits (Machine Group)=KX033 / KX040 / U35 || Inventory History=2026-08-27: x; 2026-11 || Status Group=On Hand || Customer / Sales Order=This is a take off fro || Row Type=Unit || Source Row=83.0
+   HITS: [('St. George Loose Attachments', 68, 'Serial')]
+LOG175 #184 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=177.0 | model=AP-CL142LC | serial=None | liverow=153
+   LIVE: Status=Unclear - Date in Stat || Part Number=AP-CL142LC || Description=42" SCL-Series Blade B || Qty=1.0 || Branch=St. George || Fits (Machine Group)=SCL1000 || Inventory History=2026-08-27: X || Status Group=Review || Salesman=David || Customer / Sales Order=G&R Body  Corporation  || Notes=(2) Two buckets Delive || Row Type=Single-Line Item || Source Row=177.0 || Original Status Text=2026-10-02
+   HITS: []
+LOG176 #185 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=178.0 | model=AP-CL136LC | serial=None | liverow=154
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=On Hand || Part Number=AP-CL136LC || Description=36" SCL-Series Blade B || Qty=10.0 || Branch=St. George || Fits (Machine Group)=SCL1000 || Inventory History=2026-08-27: X; 2026-11 || Status Group=On Hand || Row Type=Single-Line Item || Source Row=178.0
+   HITS: []
+LOG177 #186 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=183.0 | model=C6720 | serial=None | liverow=159
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=On Hand || Part Number=C6720 || Description=SCL-Series Coupling Pl || Qty=5.0 || Branch=St. George || Fits (Machine Group)=SCL1000 || Inventory History=2026-07-15: Yes; 2026- || Status Group=On Hand || Customer / Sales Order=No SN || Row Type=Single-Line Item || Source Row=183.0
+   HITS: []
+LOG178 #187 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=221.0 | model=sA10 | serial=None | liverow=197
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=Unclear - Date in Stat || Part Number=sA10 || Serial=2497299 || Branch=St. George || Fits (Machine Group)=Tractor B, BX, L, LX S || Inventory History=2026-07-15: No; 2026-0 || Status Group=Review || Row Type=Single-Line Item || Source Row=221.0 || Original Status Text=2026-09-23
+   HITS: []
+LOG179 #188 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=231.0 | model=RB2684 | serial=None | liverow=206
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=On Hand || Part Number=RB2684 || Serial=2552464 || Branch=St. George || Fits (Machine Group)=Tractor B, BX, L, LX S || Inventory History=2026-08-27: x; 2026-11 || Status Group=On Hand || Row Type=Single-Line Item || Source Row=231.0 || Other Data (unlabeled columns)=N: 2026-10-05
+   HITS: []
+LOG180 #189 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=232.0 | model=RB2684 | serial=None | liverow=207
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=On Hand || Part Number=RB2684 || Serial=2552463 || Branch=St. George || Fits (Machine Group)=Tractor B, BX, L, LX S || Inventory History=2026-08-27: x; 2026-11 || Status Group=On Hand || Row Type=Single-Line Item || Source Row=232.0 || Other Data (unlabeled columns)=N: 2026-10-05
+   HITS: []
+LOG181 #190 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=249.0 | model=BH4988 | serial=None | liverow=223
+   LIVE: Status=On Hand || Part Number=BH4988 || Description=subframe-E1891 || Branch=St. George || Fits (Machine Group)=Tractor B, BX, L, LX S || Inventory History=2026-08-27: x || Status Group=On Hand || Row Type=Single-Line Item || Source Row=249.0 || Other Data (unlabeled columns)=N: 2026-09-25
+   HITS: []
+LOG182 #191 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=284.0 | model=AP-68LC | serial=None | liverow=258
+   LIVE: Status=Unclear - Date in Stat || Part Number=AP-68LC || Serial=2529952 || Branch=St. George || Fits (Machine Group)=SSV65 / SSV75 / SVL65  || Inventory History=2026-08-27: x || Status Group=Review || Row Type=Single-Line Item || Source Row=284.0 || Original Status Text=2026-09-23
+   HITS: []
+LOG183 #192 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=285.0 | model=AP-HD68LC | serial=None | liverow=259
+   LIVE: Status=Unclear - See Original || Part Number=AP-HD68LC || Serial=2381597 || Branch=St. George || Fits (Machine Group)=SSV65 / SSV75 / SVL65  || Inventory History=2026-08-27: x || Status Group=Review || Customer / Sales Order=INTERMOUNTAIN HEALTHCA || Row Type=Single-Line Item || Source Row=285.0 || Original Status Text=REC 9/4/2025
+   HITS: []
+LOG184 #193 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=329.0 | model=AP-SRB1572 | serial=None | liverow=303
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=Unclear - Date in Stat || Part Number=AP-SRB1572 || Serial=1140541K || Branch=St. George || Fits (Machine Group)=SSV65 / SSV75 / SVL65  || Inventory History=2026-08-27: x; 2026-11 || Status Group=Review || Row Type=Single-Line Item || Source Row=329.0 || Original Status Text=2026-09-23
+   HITS: []
+LOG185 #194 | Non-checkbox mark in inventory column | St. George Loose Attachments | src=330.0 | model=AP-SRB1572 | serial=None | liverow=304
+   LIVE: Inventoried Date=2026-11-11 00:00:00 || Status=Unclear - Date in Stat || Part Number=AP-SRB1572 || Serial=1140542K || Branch=St. George || Fits (Machine Group)=SSV65 / SSV75 / SVL65  || Inventory History=2026-08-27: x; 2026-11 || Status Group=Review || Row Type=Single-Line Item || Source Row=330.0 || Original Status Text=2026-09-23
+   HITS: []
+LOG186 #195 | Unlabeled column in source | Sandy Equipment | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG187 #196 | Out Date column | Sandy Equipment | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG188 #197 | Unlabeled column in source | Sandy Equipment | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG189 #198 | Notes in Salesman / Customer columns | Sandy Equipment | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG190 #199 | Year assumed for inventory headers | Sandy Equipment / Sandy Loose Attachments | src=1.0 | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG191 #200 | Inventory header dated after today | Sandy Equipment / Sandy Loose Attachments | src=1.0 | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG192 #201 | Empty rows not carried over | Sandy Loose Attachments | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG193 #202 | Unlabeled column in source | Springville Equipment | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG194 #203 | Unlabeled column in source | Springville Loose Attachments | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG195 #204 | Serial kept in Customer column | Springville Loose Attachments | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG196 #205 | Empty rows not carried over | Springville Loose Attachments | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG197 #206 | Unlabeled column in source | St. George Equipment | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG198 #207 | Empty rows not carried over | St. George Equipment | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG199 #208 | Header was a number | St. George Equipment | src=1.0 | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG200 #209 | Inventory columns were dates | St. George Equipment | src=1.0 | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG201 #210 | Unlabeled column in source | St. George Loose Attachments | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG202 #211 | Dates in Sale Status column | St. George Loose Attachments | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG203 #212 | Description and serial in mixed positions | St. George Loose Attachments | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG204 #213 | Empty rows not carried over | St. George Loose Attachments | src=None | model=None | serial=None | liverow=None
+   LIVE: 
+   HITS: []
+LOG205 #214 | Value not on dropdown list | Sandy Equipment | src=229.0 | model=L6060HSTC-1 | serial=KBUL5FHCJR8B55669 | liverow=231
+   LIVE: Inventoried Date=2026-12-04 00:00:00 || Status=On Hand || Machine Model=L6060HSTC-1 || Serial Number=KBUL5FHCJR8B55669 || Branch=Sandy || Location=Overflow || Wholegood Attachments=LA1055-C4266, L2296-F1 || Status Group=On Hand || Model Group=L6060 || Row Type=Unit || Source Row=229.0 || Inventory Check History=2026-11-16: Yes; 2026-
+   HITS: [('Sandy Equipment', 231, 'Serial Number')]

@@ -1,0 +1,11 @@
+
+ ⛅️ wrangler 4.166.0 (update available 4.176.1)
+───────────────────────────────────────────────
+✨ Read 201 files from the assets directory /workspace/ds-dec21/repo/.open-next/assets
+Total Upload: 3359.18 KiB / gzip: 924.98 KiB
+Your Worker has access to the following bindings:
+Binding                                                 Resource      
+env.WORKER_SELF_REFERENCE (defensestackhq-preview)      Worker        
+env.ASSETS                                              Assets        
+
+--dry-run: exiting now.

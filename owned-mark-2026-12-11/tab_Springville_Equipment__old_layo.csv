@@ -1,0 +1,127 @@
+1,Date Inventoried 11/10/26,Date Inventoried 11/19/26,Date Inventoried 10/16/26,Hours at last Inventory,Model,Serial #,Location,,Salesman,Customer and Sale Order Number,Sale Status ,Mounted Attachments,KEY,Notes ,Date-In,Date-Out,PDI'd,,,,,,,,,,,,,,,,,
+2,Excavators ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3,,,,,K008,,,,,,,K7759,,,,,,,,,,,,,,,,,,,,,,
+4,False,False,False,1.7,K008-5,KBCAZ05CJR3A11884,Springville,HILL,,,,K7769-C0172,,,2026-05-19 00:00:00,,,,,,,,,,,,,,,,,,,
+5,,,,,U10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+6,,,,,U17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+7,True,True,True,1.4,U17-5,KBCAZ26CCT3G12636,Springville,HILL,,,,,,,2026-09-21 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+8,True,True,True,1.1,U17-5,KBCAZ26CPT3G12624,Springville,HILL,,,,,,,2026-09-21 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+9,,,,,KX018,,,,,,,"K7966, ",,,,,,,,,,,,,,,,,,,,,,
+10,True,True,True,1.7,KX018-4R1,KBCGF15CJTZD48870,Springville,HILL,,,,"K7966, ",,,2026-07-08 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+11,True,True,True,1.6,KX018-4R1,KBCGF15CVTZD48869,Springville,HILL,,,,"K7966, ",,,2026-07-08 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+12,False,False,False,0.9,KX018-4R1,KBCGF15CATZD48873,Springville,HILL,,,,,,,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+13,,,,,U27,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+14,True,True,True,4.2,U27-4R2,KBCGH12CAPZG45047,Springville,HILL,,,,,,,2026-06-30 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+15,,,,,KX030,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+16,True,True,True,1.2,KX030-4R2,KBCGN12CTTZF42155,Springville,HILL,,,,,,,2026-09-04 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+17,,,,,KX033-4R3A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+18,True,True,True,1.7,KX033-4R3A,KBCCZ48CET3G24575,Springville,NORTH LOT,KENNY,Super Natural Impala LLC.,Waiting Cust Docs ,,,,2026-10-12 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+19,,,,,U35,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+20,True,True,True,1.6,U35-4R3A,KBCCZ78CHT3F29577,Springville,NORTH LOT,,,,,,,2026-10-02 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+21,False,False,False,0.9,U35-4R3A,KBCCZ78CTT3H29914,Springville,NORTH LOT,,,,,,,2026-12-01 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+22,,,,,KX040,,,,,,,"K7870, K7910, K7875",,,,,,,,,,,,,,,,,,,,,,
+23,True,True,True,2.4,KX040-5R3A,KBCDZ18CPS3J14813,Springville,ALLEY,KENNY,Dan Farmer,Submitted to KTC,,,,2026-02-25 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+24,True,True,True,2.0,KX040-5R3A,KBCDZ18CHR3A15990,Springville,NORTH LOT,,,,,,,2026-03-02 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+25,True,True,True,2.0,KX040-5R3A,KBCDZ18CCT3A15935,Springville,NORTH LOT,,,,,,,2026-03-02 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+26,True,True,True,2.4,KX040-5R3T,KBCDZ18CPS3M15758,Springville,SHOWROOM,JORDAN,ASSET MANAGMENT,Quoted ,K7910B-1001SP / 7870-1000SP,,,2026-05-21 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+27,True,True,True,1.8,KX040-5R3A,KBCDZ18CTT3C16891,Springville,NORTH LOT,,,,,,,2026-06-03 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+28,True,True,True,1.6,KX040-5R3A,KBCDZ18CTT3B16712,Springville,NORTH LOT,,,,,,,2026-06-09 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+29,True,True,True,2.8,KX040-5R3A,KBCDZ18CLT3B16607,Springville,NORTH LOT,DAVE,MITCHELL X,,K7910-7012 / K7870-5016 / K7875 - 6003,,,2026-06-05 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+30,True,True,True,2.4,KX040-5R3A,KBCDZ18CET3B16528,Springville,NORTH LOT,,,,,,,2026-06-05 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+31,True,True,True,3.3,KX040-5R3A,KBCDZ18CCT3B16577,Springville,NORTH LOT,,,,K7910-1005SP / K7870-5015 / K7875-6005,,,2026-06-05 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+32,True,True,True,2.4,KX040-5R3A,KBCDZ18CTT3B16628,Springville,NORTH LOT,,,,,,,2026-06-15 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+33,True,True,True,2.2,KX040-5R3A,KBCDZ18CKT3B16681,Springville,NORTH LOT,,,,,,,2026-06-15 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+34,True,True,True,2.0,KX040-5R3A,KBCDZ18CCT3B16661,Springville,NORTH LOT,,,,,,,2026-06-16 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+35,True,True,True,2.8,KX040-5R3A,KBCDZ18CTT3C17099,Springville,NORTH LOT,,,,K7910-7013 / K7870-5007,,,2026-06-29 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+36,True,True,True,1.7,KX040-5R3A,KBCDZ18CET3D17300,Springville,NORTH LOT,,,,,,,2026-07-08 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+37,True,True,True,1.6,KX040-5R1A,KBCDZ18CAT3B16704,Springville,NORTH LOT,,,,,,,2026-09-24 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+38,True,True,True,2.0,KX040-5R1A,KBCDZ18CJT3D17191,Springville,NORTH LOT,,,,,,,2026-09-24 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+39,True,True,True,1.2,KX040-5R1A,KBCDZ18CKT3G18834,Springville,NORTH LOT,,,,,,,2026-09-24 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+40,,,,,U48,,,,,,,"K7915, K7262, K7254",,,,,,,,,,,,,,,,,,,,,,
+41,True,True,True,2.7,U48-5R3A,KBCDZ47CHS3M12663,Springville,HILL,,,,,,,2026-07-30 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+42,,,,,U55,,,,,,,"K7915, K7905 K7919",,,,,,,,,,,,,,,,,,,,,,
+43,True,True,True,3.5,U55-5R3A,KBCDZ57CPT3D16144,Springville,NORTH LOT,,,,k7937-1000SP / K7937-2001SP,,,2026-09-21 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+44,True,True,True,1.4,U55-5R3A,KBCDZ57CCT3D16147,Springville,HILL,,,,,,,2026-09-21 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+45,True,True,False,2.2,U55-5R3A,KBCDZ57CHT3C16118,Springville,HILL,,,,,,,2026-11-03 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+46,False,False,False,5.2,U55-5R3A,KBCDZ57CHR3E14576,Springville,SHOWROOM,,,Doc sent to Customer,"K7937-102, K7915-104",,,2025-03-05 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+47,,,,,KX057,,,,,,,"K7915, K7937B, K7919", ,,,,,,,,,,,,,,,,,,,,,
+48,True,True,True,1.4,KX057-5R3A,KBCDZ37CPT3F25906,Springville,NORTH LOT,,,,,,,2026-08-03 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+49,True,True,True,1.7,KX057-5R3A,KBCDZ37CET3F25948,Springville,HILL,,,,,,,2026-08-27 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+50,True,True,True,1.1,KX057-5R3A,KBCDZ37CCT3F26056,Springville,NORTH LOT,,,,,,,2026-08-27 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+51,,,,,KX080,,,,,,,"K7402, K7405, K7429",,,,,,,,,,,,,,,,,,,,,,
+52,True,True,True,4.1,KX080-5R3A,KBCDZ85CKT3C13957,Springville,HILL,,,Waiting Cust Docs ,K7429-3002 / K7402-3002 / K7405B-3003,,,2026-05-14 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+53,True,True,True,4.7,KX080-5R3A,KBCDZ85CCT3B13764,Springville,NORTH LOT,,,,K7429-23340 / K7402-5001 / K7405B-4000,,,2026-05-18 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+54,,,,,R630/R640,,,,,,,"K7164, K7175, K7176",,,,,,,,,,,,,,,,,,,,,,
+55,True,True,True,2.4,R640R43,KBC5Z63CVTZC13048,Springville,DISPLAY PAD,,,,K7175-172324-100000-5 / K7164-125690,,,2026-08-03 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+56,True,True,True,1.3,R640R43,KBC5Z63CCTZD13092,Springville,HILL,JORDAN,ASSET MANAGMENT,Quoted ,,,,2026-08-03 00:00:00,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+57,,,,,SCL1000,,,,,,,AP-CL136LC,,,,,,,,,,,,,,,,,,,,,,
+58,True,True,True,1.0,SCL1000,KBXLCA1UATLH24091,Springville,DISPLAY PAD,,AP-CL-136LC,,,,,2026-09-29 00:00:00,False,False,,,,,,,,,,,,,,,,,
+59,True,True,True,1.3,SCL1000,KBXLCA1UATLJ24376,Springville,NORTH LOT,,,,,,,2026-09-29 00:00:00,False,False,,,,,,,,,,,,,,,,,
+60,True,True,False,1.6,SCL1000,KBXLCA1UETLK24515,Springville,NORTH LOT,,,,,,,2026-10-23 00:00:00,False,False,,,,,,,,,,,,,,,,,
+61,True,True,False,1.4,SCL1000,KBXLCA1UPTLK24521,Springville,NORTH LOT,,,,,,,2026-10-23 00:00:00,False,False,,,,,,,,,,,,,,,,,
+62,True,True,False,1.4,SCL1000,KBXLCA1UHTLK24514,Springville,NORTH LOT,,,,,,,2026-10-23 00:00:00,False,False,,,,,,,,,,,,,,,,,
+63,True,True,False,1.5,SCL1000,KBXLCA1UHTLK24528,Springville,NORTH LOT,,,,,,,2026-10-23 00:00:00,False,False,,,,,,,,,,,,,,,,,
+64,True,True,True,1.1,SCL1000,KBXLCA1UCTLH24095,Springville,NORTH LOT,,,,,,,2026-09-29 00:00:00,False,False,,,,,,,,,,,,,,,,,
+65,,,,,SSV,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+66,,,,,SSV65,,,,,,,AP-HD68LC,,,,,,,,,,,,,,,,,,,,,,
+67,True,True,True,1.3,SSV65P,KBCZ131CCTGF29126,Springville,HILL,,,,AP-HD74LC - 2396935,,,2026-08-11 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+68,True,True,True,1.2,SSV65,KBCZ131CPTGB28758,Springville,NORTH LOT,,,,,,,2026-08-27 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+69,,,,,SSV75,,,,,,,AP-HD74LC,,,,,,,,,,,,,,,,,,,,,,
+70,True,False,True,2.2,SSV75PHRC,KBCZ141CLSGH44148,Springville,SHOWROOM,,RENTAL FLEET,,AP-HD74LC 2380386,,,2025-09-03 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+71,True,False,True,3.2,SSV75PHRC,KBCZ141CCSGJ44375,Springville,NORTH LOT,Kaden,Jesse Memmot,SHIPPED,AP-HD74LC 2380392,,,2025-10-06 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+72,True,True,True,1.2,SSV75PHRC,KBCZ141CETGA45137,Springville,NORTH LOT,,,,AP-HD74LC 2442226,,,2026-03-23 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+73,True,True,True,1.0,SSV75PHRC,KBCZ141CLTGB45316,Springville,NORTH LOT,,,,AP-HD74LC 2442224,,,2026-03-23 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+74,True,True,True,1.0,SSV75PHRC,KBCZ141CATGA45134,Springville,NORTH LOT,JORDAN,ASSET MANAGMENT,Quoted ,AP-HD74LC 2441589,,,2026-03-23 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+75,True,True,True,0.6,SSV75PHRC,KBCZ141CCTGB45367,Springville,NORTH LOT,,,,AP-HD74LC 2441600,,,2026-03-26 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+76,True,True,True,0.8,SSV75PHRC,KBCZ141CTTGB45435,Springville,HILL,,,,AP-HD74LC 2441599,,,2026-03-26 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+77,True,True,True,1.3,SSV75P,KBCZ141CJTGC45507,Springville,NORTH LOT,,,,AP-HD74LC 2441590,,,2026-05-01 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+78,,,,,SVL65,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+79,True,True,True,2.5,SVL65-2SHWCC,KBCZ022CCTLD51566,Springville,NORTH LOT,,,,,,,2026-06-01 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+80,True,True,True,1.6,SVL65-2SHFCC,KBCZ022CPTLC51334,Springville,NORTH LOT,,,,,,,2026-06-01 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+81,True,True,True,1.6,SVL65-2SHWCC,KBCZ022CCTLC51399,Springville,NORTH LOT,,,,,,,2026-06-01 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+82,True,True,True,1.0,SVL65-2SHCC,KBCZ022CCTLE51711,Springville,HILL,,CEDAR HAVEN RANCH,,AP-HD74LC 2442225,,,2026-06-03 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+83,True,True,True,2.2,SVL65-2SHCC,KBCZ022CPTLC51429,Springville,NORTH LOT,,,,,,,2026-06-03 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+84,True,True,True,17.1,SVL65-2HC,KBCZ021CKSLJ39891,Springville,ALLEY,DAVE ,WASATCH EQUIP RENTAL,Doc sent to Customer,AP-HD68LC - 2440410,,,,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+85,True,True,True,1.4,SVL65-2SHFCC,KBCZ022CCTLK52422,Springville,NORTH LOT,,,,,,,2026-10-29 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+86,,,,,SVL75,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+87,True,False,True,1.5,SVL75-3HFCC,KBCZ053CKS1L48798,Springville,NORTH LOT,RANDY,SILVER ROCK CONSTRUCTION,SHIPPED,AP-HD74LLC (2498726),,,2026-05-20 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+88,True,True,True,1.6,SVL75-3HFCC,KBCZ053CTS1K47810,Springville,NORTH LOT,KADEN,JAMES CLARKE,Final Signature,AP-HD74LC (2495549),,,2026-05-20 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+89,True,True,True,2.1,SVL75-3HFCC,KBCZ053CLS1M50920,Springville,NORTH LOT,RANDY,DEALER TRANSFER,,AP-HD74LC 2495552,,,2026-05-20 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+90,True,True,True,1.7,SVL75-3HFCC,KBCZ053CLS1K48580,Springville,NORTH LOT,,,,AP-HD74LC (2495551),,,2026-05-21 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+91,True,True,True,1.6,SVL75-3HFCC,KBCZ053CHS1L48955,Springville,NORTH LOT,,,,AP-HD74LC (2363597),,,2026-06-03 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+92,False,True,True,1.6,SVL75-3HFCC,KBCZ053CET1B52178,Springville,NORTH LOT,,MITCHELL X,,AP-HD74LC (2495560),,,2026-06-03 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+93,True,True,True,0.8,SVL75-3HCC,KBCZ053CKT1D54699,Springville,HILL,DAVID,JL CONCRETE,Quoted ,AP-HD74LC (2441591),,,2026-06-15 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+94,True,True,True,2.1,SVL75-3HCC,KBCZ053CVS1M50297,Springville,NORTH LOT,KADEN,Cody Johnston ,Quoted ,AP-HD74LC (2503165),,,2026-06-15 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+95,False,False,False,1.6,SVL75-3HCC,KBCZ053CCT1D54665,Springville,SHOWROOM,,,,AP-HD74LC (2396796),,,2026-06-15 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+96,True,True,False,1.0,SVL75-3HCC,KBCZ053CJS1M50877,Springville,NORTH LOT,,,,,,,2026-10-30 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+97,True,True,False,1.7,SVL75-3HCC,KBCZ053CCS1K48560,Springville,NORTH LOT,,,,,,,2026-10-30 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+98,True,True,False,1.2,SVL75-3HCC,KBCZ053CES1M49916,Springville,NORTH LOT,,,,,,,2026-10-30 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+99,True,True,False,0.8,SVL75-3HCC,KBCZ053CHS1M50921,Springville,NORTH LOT,,,,,,,2026-10-30 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+100,True,True,False,1.1,SVL75-3HCC,KBCZ053CLT1A51333,Springville,NORTH LOT,,,,,,,2026-11-03 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+101,True,True,False,1.0,SVL75-3HCC,KBCZ053CJT1A51035,Springville,NORTH LOT,,,,,,,2026-11-03 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+102,True,True,False,1.5,SVL75-3HCC,KBCZ053CET1A51027,Springville,NORTH LOT,,,,,,,2026-11-03 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+103,True,True,False,1.1,SVL75-3HCC,KBCZ053CVS1M50882,Springville,NORTH LOT,,,,,,,2026-11-03 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+104,True,True,False,1.9,SVL75-3HCC,KBCZ053CTS1M50258,Springville,NORTH LOT,,,,,,,2026-11-03 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+105,False,True,False,0.3,SVL75-3HFWVRCC,KBCZ053CHT1K60960,Springville,NORTH LOT,,,,,,,2026-11-12 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+106,False,True,False,1.4,SVL75-3HCC,KBCZ053CKS1M49856,Springville,NORTH LOT,,,,,,,2026-11-12 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+107,False,True,False,0.3,SVL75-3HFWVRCC,KBCZ053CPT1H59217,Springville,NORTH LOT,,,,,,,,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+108,,,,,SVL97,,,,,,,"AP-HD80LC, DCU6700, S6780",,,,,,,,,,,,,,,,,,,,,,
+109,True,True,True,1.6,SVL97-3HFTCC,KBCZ065CKT1C21590,Springville,HILL,,,,AP-HD80LC (2397933),,,2026-06-15 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+110,True,True,True,1.9,SVL97-3HFCC,KBCZ065CES1M19012,Springville,SHOWROOM,,,,AP-HD80LC (2397936),,,2026-06-23 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+111,True,True,True,1.5,SVL97-3HCC,KBCZ065CKT1E23653,Springville,NORTH LOT,,,,,,,2026-09-04 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+112,True,True,True,1.6,SVL97-3HTCC,KBCZ065CLT1F23842,Springville,NORTH LOT,,,,,,,2026-10-02 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+113,True,True,False,2.2,SVL97-3HCC,KBCZ065CHT1H25145,Springville,NORTH LOT,,,,,,,2026-10-19 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+114,True,True,False,1.6,SVL97-3HCC,KBCZ065CCT1H25365,Springville,NORTH LOT,,,,,,,2026-10-19 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+115,True,True,False,1.0,SVL97-3HCC,KBCZ065CAT1C21725,Springville,NORTH LOT,,,,,,,2026-10-21 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+116,True,True,False,1.3,SVL97-3HCC,KBCZ065CKT1G24937,Springville,NORTH LOT,,,,,,,2026-10-21 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+117,True,True,False,1.2,SVL97-3HCC,KBCZ065CCT1G24925,Springville,NORTH LOT,,,,,,,2026-10-21 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+118,True,True,False,1.2,SVL97-3HCC,KBCZ065CKT1G25084,Springville,NORTH LOT,,,,,,,2026-10-21 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+119,True,True,False,1.0,SVL97-3HCC,KBCZ065CJT1H25249,Springville,NORTH LOT,,,,,,,2026-10-21 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+120,True,True,False,1.0,SVL97-3HTCC,KBCZ065CCT1G24987,Springville,NORTH LOT,,,,,,,2026-10-28 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+121,True,True,False,1.0,SVL97-3HTCC,KBCZ065CPT1H25197,Springville,NORTH LOT,,,,,,,2026-10-28 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+122,True,True,False,1.0,SVL97-3HCC,KBCZ065CCT1H25317,Springville,NORTH LOT,,,,,,,2026-10-28 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+123,True,True,False,1.6,SVL97-3HCC,KBCZ065CJT1H25297,Springville,NORTH LOT,,,,,,,2026-10-28 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+124,True,True,False,0.5,SVL97-3HFCC,KBCZ065CLT1J25852,Springville,NORTH LOT,,,,,,,2026-11-04 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+125,False,True,False,0.4,SVL97-3HFCC,KBCZ065CCT1J25810,Springville,NORTH LOT,,,,,,,2026-11-12 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+126,False,True,False,0.4,SVL97-3HFCC,KBCZ065CTT1J26103,Springville,NORTH LOT,,,,,,,2026-11-12 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+127,False,False,False,0.4,SVL97-3HFCC,KBCZ065CCT1K26420,Springville,NORTH LOT,,,,,,,2026-12-01 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False

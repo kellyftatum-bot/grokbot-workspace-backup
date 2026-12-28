@@ -1,0 +1,69 @@
+function createConsentForm() {
+  var form = FormApp.create("Bonneville Equipment - Employee Photo, Likeness & AI Use Consent");
+  form.setDescription(
+    "Bonneville Equipment (Kubota dealer: Sandy, Springville, and Washington, Utah) loves showing the people behind our business. " +
+    "This form asks whether we may use your photo, image, or likeness in company social media and marketing. It also asks, as separate " +
+    "questions, whether you are comfortable with those images being enhanced or altered using artificial intelligence (AI) tools. " +
+    "Each choice is separate, and participation is completely voluntary. Declining will have no effect on your employment. " +
+    "Questions? Contact Kelly Ferguson, Sales Administrator, kelly@bec1.com.\n\n" +
+    "Likeness means your photo, video, image, or any other recognizable depiction of you. Company channels means Bonneville " +
+    "Equipment's Facebook, Instagram, YouTube, TikTok, company website, and other marketing and advertising materials, whether online or in print.\n\n" +
+    "Draft template: have HR and legal counsel review it before use.");
+  form.setCollectEmail(true);
+  form.setAllowResponseEdits(false);
+  form.setProgressBar(true);
+  var YN = ["Yes, I consent", "No, I do not consent"];
+
+  form.addPageBreakItem().setTitle("Section 1 - Employee Information");
+  form.addTextItem().setTitle("Employee full name").setRequired(true);
+  form.addTextItem().setTitle("Department").setRequired(true);
+  form.addMultipleChoiceItem().setTitle("Store location")
+    .setChoiceValues(["Sandy", "Springville", "Washington"]).showOtherOption(true).setRequired(true);
+  form.addMultipleChoiceItem().setTitle("Are you under 18 years of age?")
+    .setChoiceValues(["No, I am 18 or older",
+      "Yes, I am under 18 (a parent or legal guardian must also sign a paper copy of this form, which HR will provide)"])
+    .setRequired(true);
+
+  form.addPageBreakItem().setTitle("Section 2 - Your Choices");
+  form.addMultipleChoiceItem().setTitle("Photo & likeness use on social media and marketing")
+    .setHelpText("May Bonneville Equipment take and use photos or video that include your likeness on company channels (Facebook, Instagram, YouTube, TikTok, the website, and other marketing)?")
+    .setChoiceValues(YN).setRequired(true);
+  form.addMultipleChoiceItem().setTitle("Basic AI enhancement")
+    .setHelpText("May the company use AI-assisted editing tools to make basic improvements to images of you? This covers lighting and color correction, sharpening, cropping, background cleanup or removal of distractions, and light retouching. Basic enhancement does not change who you are, how you look in any significant way, or what you are shown doing. (If you answered No above, choose No here.)")
+    .setChoiceValues(YN).setRequired(true);
+  form.addMultipleChoiceItem().setTitle("Significant AI alteration or AI-generated content using my likeness")
+    .setHelpText("May the company use AI to make more significant changes or to create new content using your likeness? Examples: placing you in a different setting or scene, changing your clothing, pose, or expression, combining your image with other images, or generating new images or video that depict you (including AI avatars). Consenting to basic enhancement does not mean consenting to this. (If you answered No to photo use, choose No here.)")
+    .setChoiceValues(YN).setRequired(true);
+  form.addMultipleChoiceItem().setTitle("Name & tagging preference")
+    .setChoiceValues(["You may use my first and last name and may tag my personal social media accounts",
+      "You may use my first name only. Please do not tag my personal accounts",
+      "Please do not name or tag me"]).setRequired(true);
+  form.addTextItem().setTitle("Personal social media handle(s), if tagging is OK").setRequired(false);
+
+  form.addPageBreakItem().setTitle("Section 3 - Terms of This Consent");
+  form.addSectionHeaderItem().setTitle("Please read before signing").setHelpText(
+    "VOLUNTARY: Participation is completely voluntary. Saying no, choosing only some options, or later revoking your consent will have no effect on your employment. That includes pay, hours, scheduling, evaluations, and opportunities for promotion.\n\n" +
+    "NO COMPENSATION: You will not receive payment, royalties, or other compensation for the use of your likeness. Photos and videos created by or for the company are company property, subject to the choices you make on this form.\n\n" +
+    "HOW LONG CONSENT LASTS: Your consent begins on the date you submit this form. It stays in effect until you revoke it in writing or your employment ends. You may submit a new form at any time to change your choices.\n\n" +
+    "HOW TO REVOKE OR CHANGE CONSENT: Give written notice to HR (a signed letter or an email to HR stating what you are revoking). Revocation applies to future posts and materials only. For content already published, the company will remove or stop using it where reasonably possible, such as by deleting or archiving posts on company-controlled accounts. The company cannot recall printed materials already distributed or control copies that others have shared or saved.\n\n" +
+    "LEAVING THE COMPANY: When your employment ends, the company will stop creating new content featuring you and will not use your likeness in new AI-altered or AI-generated content. Content published before your last day may remain on company channels unless you ask HR in writing to remove it. If you do, the revocation terms above apply.\n\n" +
+    "SAFEGUARDS: We will not use AI to make you appear to say or do something you did not say or do, to endorse a product or position you have not agreed to, or to depict you in a misleading, embarrassing, or offensive way. We will not create an AI copy of your voice without separate written consent.\n\n" +
+    "RESPECT AND PRIVACY: Images of you will be used in a professional and respectful manner. We will not publish your home address, personal phone number, or other private information, and we will not sell your likeness to third parties.");
+
+  form.addPageBreakItem().setTitle("Section 4 - Acknowledgment & Electronic Signature");
+  form.addCheckboxItem().setTitle("Acknowledgment")
+    .setChoiceValues(["I have read and understand this form. I made my choices voluntarily, and I understand I may change or revoke my consent at any time by giving written notice to HR."])
+    .setRequired(true);
+  form.addTextItem().setTitle("Electronic signature: type your full legal name")
+    .setHelpText("Typing your name here serves as your electronic signature and has the same effect as signing a paper copy of this form.")
+    .setRequired(true);
+  form.addDateItem().setTitle("Date").setRequired(true);
+
+  form.addPageBreakItem().setTitle("Section 5 - For HR Use Only (employees, please leave blank)");
+  form.addTextItem().setTitle("HR received by (name and title)").setRequired(false);
+  form.addDateItem().setTitle("Date received by HR").setRequired(false);
+
+  DriveApp.getFileById(form.getId()).moveTo(DriveApp.getFolderById("1XReYm6tZooXVIi9BiaPVklLZIOWX6u2I"));
+  Logger.log("Edit the form: " + form.getEditUrl());
+  Logger.log("Respondent link (not shared yet): " + form.getPublishedUrl());
+}

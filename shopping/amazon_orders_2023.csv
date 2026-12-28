@@ -1,0 +1,2 @@
+order_date,order_id,order_total,status,items,is_digital
+SUMMARY_ONLY,316_orders,11502.85,cancelled=11;returned_or_replaced=43,per-order rows not saved (volume),false

@@ -1,0 +1,2040 @@
+{
+  "threads": [
+    {
+      "id": "1a137515d032caca",
+      "messages": [
+        {
+          "id": "1a137515d032caca",
+          "snippet": "Hello Team, Sales progress Updates: · KX040-5R3A– KENNY – Customer: DANIEL FARMER · Approved · Waiting on Insurance · U17-5– KENNY – Customer: INNOVATION LANDSCAPING, LLC · Approved · Waiting on",
+          "subject": "SALES PROGRESS UPDATES: 10/13/2026",
+          "sender": "seaver@bec1.com",
+          "toRecipients": [
+            "ADAM@bec1.com",
+            "chrisw@bec1.com",
+            "CORY@bec1.com",
+            "davida@bec1.com",
+            "jess@bec1.com",
+            "jordan@bec1.com",
+            "kaden@bec1.com",
+            "KELLY@bec1.com",
+            "Kenny@bec1.com",
+            "bonneville1@bec1.com",
+            "RANDY@bec1.com",
+            "SCOTTP@bec1.com",
+            "SKIPF@bec1.com",
+            "VICTOR@bec1.com"
+          ],
+          "date": "2026-10-13T22:10:29Z",
+          "labelIds": [
+            "Label_6274084636898180918",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a137515d032caca",
+          "historyId": "466639",
+          "internalDate": "1791929429000",
+          "sizeEstimate": 95029,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878974206091381450|msg-f:1878974206091381450"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878974206091381450",
+      "messageCount": 1
+    },
+    {
+      "id": "1a13710f97224e02",
+      "messages": [
+        {
+          "id": "1a13710f97224e02",
+          "snippet": "-- Have a wonderful day! Thank you, Laura Dickson Parts Manager Laura@BEC1.com 801-566-8543 Bonneville Equipment Company 9330 South 300 West Sandy, UT 84070 801-566-8891",
+          "subject": "MATRIX REPORT FROM TJ",
+          "sender": "laura@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-13T20:59:53Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a13710f97224e02",
+          "historyId": "466825",
+          "internalDate": "1791925193000",
+          "sizeEstimate": 6463609,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878969781317684738|msg-f:1878969781317684738"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878969781317684738",
+      "messageCount": 1
+    },
+    {
+      "id": "1a136d495605ddb7",
+      "messages": [
+        {
+          "id": "1a136d4e622d8da2",
+          "snippet": "Here is the scan you requested! -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Scan",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "scottp@bec1.com"
+          ],
+          "date": "2026-10-13T19:54:44Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a136d495605ddb7",
+          "historyId": "466842",
+          "internalDate": "1791921284000",
+          "sizeEstimate": 80794,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r5519580297321014041|msg-a:r8394681713123617438"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r5519580297321014041",
+      "messageCount": 1
+    },
+    {
+      "id": "1a13685bd013f3db",
+      "messages": [
+        {
+          "id": "1a1368628e646dba",
+          "snippet": "Tiffany - Team Nash - 385-234-6754 -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Missed Call",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "bonneville1@bec1.com"
+          ],
+          "date": "2026-10-13T18:28:45Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a13685bd013f3db",
+          "historyId": "466839",
+          "internalDate": "1791916125000",
+          "sizeEstimate": 2187,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r4538360018830440775|msg-a:r-3993453788628328301"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r4538360018830440775",
+      "messageCount": 1
+    },
+    {
+      "id": "1a1367a43847499e",
+      "messages": [
+        {
+          "id": "1a1367a7d065fa2f",
+          "snippet": "-- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Dance Dance Dance",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "randy@bec1.com"
+          ],
+          "date": "2026-10-13T18:16:00Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a1367a43847499e",
+          "historyId": "465945",
+          "internalDate": "1791915360000",
+          "sizeEstimate": 16163604,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-3889341783348290729|msg-a:r629731440696354983"
+        },
+        {
+          "id": "1a136c8ef17dc023",
+          "snippet": "That is awesome!!! My knees started to hurt watching that! On Tue, Oct 13, 2026 at 12:16 PM KELLY FERGUSON &lt;kelly@bec1.com&gt; wrote: -- Kelly Ferguson Sales Administrator Bonneville Equipment",
+          "subject": "Re: Dance Dance Dance",
+          "sender": "randy@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-13T19:41:03Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a1367a43847499e",
+          "historyId": "465945",
+          "internalDate": "1791920463000",
+          "sizeEstimate": 10274,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-3889341783348290729|msg-f:1878964830736334883"
+        },
+        {
+          "id": "1a136c9565927f86",
+          "snippet": "💜 KELLY FERGUSON reacted via Gmail On Tue, Oct 13, 2026 at 1:41 PM Randy Adams &lt;randy@bec1.com&gt; wrote: That is awesome!!! My knees started to hurt watching that! On Tue, Oct 13, 2026 at 12:16 PM",
+          "subject": "Re: Dance Dance Dance",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "randy@bec1.com"
+          ],
+          "date": "2026-10-13T19:42:07Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a1367a43847499e",
+          "historyId": "466836",
+          "internalDate": "1791920527000",
+          "sizeEstimate": 6615,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-3889341783348290729|msg-a:r-4025335855891546609"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-3889341783348290729",
+      "messageCount": 3
+    },
+    {
+      "id": "1a136542b30b18a5",
+      "messages": [
+        {
+          "id": "1a1365465eba62d4",
+          "snippet": "-- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Group Video",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "seaver@bec1.com"
+          ],
+          "date": "2026-10-13T17:34:23Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a136542b30b18a5",
+          "historyId": "463265",
+          "internalDate": "1791912863000",
+          "sizeEstimate": 17185502,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r4918464988430049299|msg-a:r-1814397942197378023"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r4918464988430049299",
+      "messageCount": 1
+    },
+    {
+      "id": "1a13652cbec47893",
+      "messages": [
+        {
+          "id": "1a13653f299f650d",
+          "snippet": "What do ya&#39;ll think? -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Look What I made",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "skipf@bec1.com",
+            "davea@bec1.com",
+            "victor@bec1.com",
+            "randy@bec1.com",
+            "kenny@bec1.com"
+          ],
+          "date": "2026-10-13T17:33:54Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a13652cbec47893",
+          "historyId": "466043",
+          "internalDate": "1791912834000",
+          "sizeEstimate": 17185661,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-4373054263393034962|msg-a:r4191246376137474991"
+        },
+        {
+          "id": "1a136570d2244f92",
+          "snippet": "That is hilarious! On Tue, Oct 13, 2026 at 11:34 AM KELLY FERGUSON &lt;kelly@bec1.com&gt; wrote: What do ya&#39;ll think? -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy",
+          "subject": "Re: Look What I made",
+          "sender": "kenny@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "ccRecipients": [
+            "skipf@bec1.com",
+            "davea@bec1.com",
+            "victor@bec1.com",
+            "randy@bec1.com"
+          ],
+          "date": "2026-10-13T17:36:41Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a13652cbec47893",
+          "historyId": "466043",
+          "internalDate": "1791913001000",
+          "sizeEstimate": 10853,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-4373054263393034962|msg-f:1878957004779966354"
+        },
+        {
+          "id": "1a13682858167ead",
+          "snippet": "There now it is appropriate for work lol On Tue, Oct 13, 2026 at 11:37 AM Kenny Owens &lt;kenny@bec1.com&gt; wrote: That is hilarious! On Tue, Oct 13, 2026 at 11:34 AM KELLY FERGUSON &lt;kelly@bec1.com",
+          "subject": "Re: Look What I made",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "kenny@bec1.com"
+          ],
+          "ccRecipients": [
+            "skipf@bec1.com",
+            "davea@bec1.com",
+            "victor@bec1.com",
+            "randy@bec1.com"
+          ],
+          "date": "2026-10-13T18:24:46Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a13652cbec47893",
+          "historyId": "466043",
+          "internalDate": "1791915886000",
+          "sizeEstimate": 12370411,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-4373054263393034962|msg-a:r8985653693514972807"
+        },
+        {
+          "id": "1a1368ce31210803",
+          "snippet": "That ground looks pristine! Lol! And man we can move for some old dudes! (Not Victor, he is young.) 😂 On Tue, Oct 13, 2026 at 12:24 PM KELLY FERGUSON &lt;kelly@bec1.com&gt; wrote: There now it is",
+          "subject": "Re: Look What I made",
+          "sender": "kenny@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "ccRecipients": [
+            "skipf@bec1.com",
+            "davea@bec1.com",
+            "victor@bec1.com",
+            "randy@bec1.com"
+          ],
+          "date": "2026-10-13T18:35:26Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a13652cbec47893",
+          "historyId": "466047",
+          "internalDate": "1791916526000",
+          "sizeEstimate": 15451,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-4373054263393034962|msg-f:1878960704340428803"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-4373054263393034962",
+      "messageCount": 4
+    },
+    {
+      "id": "1a13645e0d3be9c8",
+      "messages": [
+        {
+          "id": "1a13645feaf1d612",
+          "snippet": "-- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Jordan",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "seaver@bec1.com"
+          ],
+          "date": "2026-10-13T17:18:39Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a13645e0d3be9c8",
+          "historyId": "463565",
+          "internalDate": "1791911919000",
+          "sizeEstimate": 4371203,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-6040723522456616032|msg-a:r7100262524564447444"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-6040723522456616032",
+      "messageCount": 1
+    },
+    {
+      "id": "1a1364547690c5d1",
+      "messages": [
+        {
+          "id": "1a13645cd76d8793",
+          "snippet": "Hope you like it!!! HAHAHAHAHAHAHAHA!!!! -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Made you something special",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "jordan@bec1.com"
+          ],
+          "date": "2026-10-13T17:18:27Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a1364547690c5d1",
+          "historyId": "463909",
+          "internalDate": "1791911907000",
+          "sizeEstimate": 4371334,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-6646489117216613747|msg-a:r1029407232147507586"
+        },
+        {
+          "id": "1a1364f025616cc9",
+          "snippet": "UMM MY DANCE MOVES AREN&#39;T EVEN THIS GOOD...CLEARLY AI On Tue, Oct 13, 2026 at 11:18 AM KELLY FERGUSON &lt;kelly@bec1.com&gt; wrote: Hope you like it!!! HAHAHAHAHAHAHAHA!!!! -- Kelly Ferguson Sales",
+          "subject": "Re: Made you something special",
+          "sender": "jordan@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-13T17:28:17Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a1364547690c5d1",
+          "historyId": "463909",
+          "internalDate": "1791912497000",
+          "sizeEstimate": 10296,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-6646489117216613747|msg-f:1878956452125699273"
+        },
+        {
+          "id": "1a1364f6f6a63822",
+          "snippet": "Lmao I love AI On Tue, Oct 13, 2026 at 11:28 AM JORDAN MCANARNEY &lt;jordan@bec1.com&gt; wrote: UMM MY DANCE MOVES AREN&#39;T EVEN THIS GOOD...CLEARLY AI On Tue, Oct 13, 2026 at 11:18 AM KELLY FERGUSON",
+          "subject": "Re: Made you something special",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "jordan@bec1.com"
+          ],
+          "date": "2026-10-13T17:28:57Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a1364547690c5d1",
+          "historyId": "466835",
+          "internalDate": "1791912537000",
+          "sizeEstimate": 6046,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-6646489117216613747|msg-a:r4308891605633750827"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-6646489117216613747",
+      "messageCount": 3
+    },
+    {
+      "id": "1a1364050ce83cce",
+      "messages": [
+        {
+          "id": "1a13640c6f4b00b3",
+          "snippet": "Hope you like it! HAHAHAHAHAHAHAHA!!!!!! -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Made you something",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "jason@bec1.com"
+          ],
+          "date": "2026-10-13T17:12:57Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a1364050ce83cce",
+          "historyId": "465515",
+          "internalDate": "1791911577000",
+          "sizeEstimate": 13059266,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r2190113297118179639|msg-a:r3351485637582493552"
+        },
+        {
+          "id": "1a136bae0c5562e4",
+          "snippet": "WTF 😆 On Tue, Oct 13, 2026 at 11:13 AM KELLY FERGUSON &lt;kelly@bec1.com&gt; wrote: Hope you like it! HAHAHAHAHAHAHAHA!!!!!! -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/",
+          "subject": "Re: Made you something",
+          "sender": "jason@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-13T19:26:09Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a1364050ce83cce",
+          "historyId": "465515",
+          "internalDate": "1791919569000",
+          "sizeEstimate": 10400,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r2190113297118179639|msg-f:1878963864819032804"
+        },
+        {
+          "id": "1a136bc152febf94",
+          "snippet": "Hahahahaha Look at what I did for Jordan. On Tue, Oct 13, 2026 at 1:26 PM JASON DUCHOW &lt;jason@bec1.com&gt; wrote: WTF 😆 On Tue, Oct 13, 2026 at 11:13 AM KELLY FERGUSON &lt;kelly@bec1.com&gt; wrote:",
+          "subject": "Re: Made you something",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "jason@bec1.com"
+          ],
+          "date": "2026-10-13T19:27:38Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a1364050ce83cce",
+          "historyId": "465515",
+          "internalDate": "1791919658000",
+          "sizeEstimate": 4375267,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r2190113297118179639|msg-a:r4310903233207035149"
+        },
+        {
+          "id": "1a136bdd567bf00f",
+          "snippet": "YOU DIDNT MAKE THAT I SAW HIM DOING THAT 20MINUTES AGO HAHAHA On Tue, Oct 13, 2026 at 1:27 PM KELLY FERGUSON &lt;kelly@bec1.com&gt; wrote: Hahahahaha Look at what I did for Jordan. On Tue, Oct 13, 2026",
+          "subject": "Re: Made you something",
+          "sender": "jason@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-13T19:29:22Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a1364050ce83cce",
+          "historyId": "465515",
+          "internalDate": "1791919762000",
+          "sizeEstimate": 14375,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r2190113297118179639|msg-f:1878964067926536207"
+        },
+        {
+          "id": "1a136be998b1d461",
+          "snippet": "That&#39;s right!!!! Oops! I have a bunch I have been making. On Tue, Oct 13, 2026 at 1:29 PM JASON DUCHOW &lt;jason@bec1.com&gt; wrote: YOU DIDNT MAKE THAT I SAW HIM DOING THAT 20MINUTES AGO HAHAHA On",
+          "subject": "Re: Made you something",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "jason@bec1.com"
+          ],
+          "date": "2026-10-13T19:30:22Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a1364050ce83cce",
+          "historyId": "466834",
+          "internalDate": "1791919822000",
+          "sizeEstimate": 10227,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r2190113297118179639|msg-a:r4395902128051645442"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r2190113297118179639",
+      "messageCount": 5
+    },
+    {
+      "id": "1a1363ed48b2bb3a",
+      "messages": [
+        {
+          "id": "1a136403b7f76bab",
+          "snippet": "-- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Jason",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "seaver@bec1.com"
+          ],
+          "date": "2026-10-13T17:12:21Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a1363ed48b2bb3a",
+          "historyId": "463578",
+          "internalDate": "1791911541000",
+          "sizeEstimate": 13059168,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r35286205297044765|msg-a:r-6378053904131584401"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r35286205297044765",
+      "messageCount": 1
+    },
+    {
+      "id": "1a13304286c82986",
+      "messages": [
+        {
+          "id": "1a13304286c82986",
+          "snippet": "2 posts published, plus a peek at what&#39;s ahead. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+          "subject": "📊 Your daily recap: See how today's posts performed",
+          "sender": "hello@buffermail.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-13T02:07:52Z",
+          "labelIds": [
+            "CATEGORY_PROMOTIONS",
+            "TRASH"
+          ],
+          "threadId": "1a13304286c82986",
+          "historyId": "464440",
+          "internalDate": "1791857272000",
+          "sizeEstimate": 74459,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878898531830868358|msg-f:1878898531830868358"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878898531830868358",
+      "messageCount": 1
+    },
+    {
+      "id": "1a131fa04d24f994",
+      "messages": [
+        {
+          "id": "1a131fb03acf975e",
+          "snippet": "ADP - Ben 862-451-4758 ben.robinson.1@adp.com -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "ADP Call",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "bonneville1@bec1.com"
+          ],
+          "date": "2026-10-12T21:18:16Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a131fa04d24f994",
+          "historyId": "462181",
+          "internalDate": "1791839896000",
+          "sizeEstimate": 2266,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-4275281777111786601|msg-a:r783636658079884082"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-4275281777111786601",
+      "messageCount": 1
+    },
+    {
+      "id": "1a12fd7b473b6d9d",
+      "messages": [
+        {
+          "id": "1a12fd7b473b6d9d",
+          "snippet": "A recap of your engagement last week. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+          "subject": "📊 Weekly Report: See how your 4 posts performed",
+          "sender": "hello@buffer.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-12T11:20:27Z",
+          "labelIds": [
+            "UNREAD",
+            "TRASH",
+            "CATEGORY_UPDATES"
+          ],
+          "threadId": "1a12fd7b473b6d9d",
+          "historyId": "460450",
+          "internalDate": "1791804027000",
+          "sizeEstimate": 83259,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878842700484799901|msg-f:1878842700484799901"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878842700484799901",
+      "messageCount": 1
+    },
+    {
+      "id": "1a122876e6649f8c",
+      "messages": [
+        {
+          "id": "1a12287b5201050e",
+          "snippet": "-- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Kris King Sales Order",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "jordan@bec1.com"
+          ],
+          "date": "2026-10-09T21:18:01Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a122876e6649f8c",
+          "historyId": "458152",
+          "internalDate": "1791580681000",
+          "sizeEstimate": 315017,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r2307834487631450184|msg-a:r2113784201485995472"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r2307834487631450184",
+      "messageCount": 1
+    },
+    {
+      "id": "1a12192d8da24870",
+      "messages": [
+        {
+          "id": "1a12192d8da24870",
+          "snippet": "---------- Forwarded message --------- From: Seaver Mounarath &lt;seaver@bec1.com&gt; Date: Fri, Oct 9, 2026 at 10:43 AM Subject: Re: Bonneville Aged CE inventory List To: Tom Postma (Postma Tom) &lt;",
+          "subject": "Fwd: Bonneville Aged CE inventory List",
+          "sender": "seaver@bec1.com",
+          "toRecipients": [
+            "KELLY@bec1.com"
+          ],
+          "date": "2026-10-09T16:50:23Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a12192d8da24870",
+          "historyId": "457871",
+          "internalDate": "1791564623000",
+          "sizeEstimate": 68640,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878591678007363696|msg-f:1878591678007363696"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878591678007363696",
+      "messageCount": 1
+    },
+    {
+      "id": "1a1213e10194a21b",
+      "messages": [
+        {
+          "id": "1a1213e10194a21b",
+          "snippet": "Hello Team, The following units qualify for aged inventory discounts and have been marked on the Wholegoods Inventory report as &quot;Aged Discount.&quot; Sandy U10-5 | Serial #11193 | $3500 Discount",
+          "subject": "Fwd: 2026 CE Aged Inventory Program",
+          "sender": "seaver@bec1.com",
+          "toRecipients": [
+            "ADAM@bec1.com",
+            "chrisw@bec1.com",
+            "CORY@bec1.com",
+            "davida@bec1.com",
+            "jess@bec1.com",
+            "jordan@bec1.com",
+            "kaden@bec1.com",
+            "KELLY@bec1.com",
+            "Kenny@bec1.com",
+            "bonneville1@bec1.com",
+            "RANDY@bec1.com",
+            "SCOTTP@bec1.com",
+            "SKIPF@bec1.com",
+            "VICTOR@bec1.com"
+          ],
+          "date": "2026-10-09T15:17:45Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a1213e10194a21b",
+          "historyId": "460431",
+          "internalDate": "1791559065000",
+          "sizeEstimate": 675121,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878585851682005531|msg-f:1878585851682005531"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878585851682005531",
+      "messageCount": 1
+    },
+    {
+      "id": "1a121332711f7db7",
+      "messages": [
+        {
+          "id": "1a1213355d074059",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Customer Invoice 10.8.2026",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "invoices@skywest.com"
+          ],
+          "ccRecipients": [
+            "ap@bec1.com"
+          ],
+          "date": "2026-10-09T15:06:14Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a121332711f7db7",
+          "historyId": "458586",
+          "internalDate": "1791558374000",
+          "sizeEstimate": 205229,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878585101934099895|msg-f:1878585114481868889"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878585101934099895",
+      "messageCount": 1
+    },
+    {
+      "id": "1a12133319c746f0",
+      "messages": [
+        {
+          "id": "1a121334f1d2b28f",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Customer Invoice 10.8.2026",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "ap@hadcoconstruction.com"
+          ],
+          "ccRecipients": [
+            "ap@bec1.com"
+          ],
+          "date": "2026-10-09T15:06:12Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a12133319c746f0",
+          "historyId": "461625",
+          "internalDate": "1791558372000",
+          "sizeEstimate": 212273,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878585104763668208|msg-f:1878585112683262607"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878585104763668208",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11be424d31f680",
+      "messages": [
+        {
+          "id": "1a11be424d31f680",
+          "snippet": "I assume this was intentional? ---------- Forwarded message --------- From: Scott Pruyt &lt;scottp@bec1.com&gt; Date: Wed, Oct 7, 2026 at 3:11 PM Subject: Fw: [Kenect] Lead Notification To: JESSICA",
+          "subject": "Fwd: Fw: [Kenect] Lead Notification",
+          "sender": "jess@bec1.com",
+          "toRecipients": [
+            "bonneville1@bec1.com",
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-08T14:20:59Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "Label_4414525570411347643"
+          ],
+          "threadId": "1a11be424d31f680",
+          "historyId": "455122",
+          "internalDate": "1791469259000",
+          "sizeEstimate": 13422,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878491711562446464|msg-f:1878491711562446464"
+        },
+        {
+          "id": "1a11d9f48a2b53df",
+          "snippet": "Yeah, I set Bonneville up a Tiktok. I told Monika. On Thu, Oct 8, 2026 at 8:21 AM JESSICA HAMPTON &lt;jess@bec1.com&gt; wrote: I assume this was intentional? ---------- Forwarded message --------- From",
+          "subject": "Re: Fw: [Kenect] Lead Notification",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "jess@bec1.com"
+          ],
+          "ccRecipients": [
+            "bonneville1@bec1.com"
+          ],
+          "date": "2026-10-08T22:25:41Z",
+          "labelIds": [
+            "Label_4414525570411347643",
+            "SENT"
+          ],
+          "threadId": "1a11be424d31f680",
+          "historyId": "456238",
+          "internalDate": "1791498341000",
+          "sizeEstimate": 8700,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878491711562446464|msg-a:r3503099930605412118"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878491711562446464",
+      "messageCount": 2
+    },
+    {
+      "id": "1a0da7b82b0f70af",
+      "messages": [
+        {
+          "id": "1a0da7b82b0f70af",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Invoice SLC-1049836  Customer: SOUTH VALLEY EQUIPMENT",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "ACCOUNTING@southvalleyequipment.com"
+          ],
+          "date": "2026-09-25T21:32:02Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "SENT"
+          ],
+          "threadId": "1a0da7b82b0f70af",
+          "historyId": "458379",
+          "internalDate": "1790371922000",
+          "sizeEstimate": 212056,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877341029121618095|msg-f:1877341029121618095"
+        },
+        {
+          "id": "1a0da7cbcada0989",
+          "snippet": "No action required Invoice received We received the email you forwarded and created a draft bill. $593.26 for Bonneville Equipment Compa… Ramp logo Ramp logo No action required Invoice received We",
+          "subject": "Re: Invoice SLC-1049836  Customer: SOUTH VALLEY EQUIPMENT",
+          "sender": "southvalleyequipment@ap.ramp.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-09-25T21:33:22Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0da7b82b0f70af",
+          "historyId": "458379",
+          "internalDate": "1790372002000",
+          "sizeEstimate": 62057,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877341029121618095|msg-f:1877341113406851465"
+        },
+        {
+          "id": "1a0e8addc130433a",
+          "snippet": "Hi, Kelly! Will you provide me with an account statement? I believe we had a credit on our account and I want to ensure that I address this invoice correctly. Thanks so very much! On Fri, Sep 25, 2026",
+          "subject": "Re: Invoice SLC-1049836 Customer: SOUTH VALLEY EQUIPMENT",
+          "sender": "accounting@southvalleyequipment.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-09-28T15:41:25Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0da7b82b0f70af",
+          "historyId": "458379",
+          "internalDate": "1790610085000",
+          "sizeEstimate": 10411,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877341029121618095|msg-f:1877590779693646650"
+        },
+        {
+          "id": "1a11d99e6a1edc93",
+          "snippet": "Hi Marti, Sure thing, I can get that for you. On Mon, Sep 28, 2026 at 9:41 AM Marti Wood &lt;accounting@southvalleyequipment.com&gt; wrote: Hi, Kelly! Will you provide me with an account statement? I",
+          "subject": "Re: Invoice SLC-1049836 Customer: SOUTH VALLEY EQUIPMENT",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "accounting@southvalleyequipment.com"
+          ],
+          "date": "2026-10-08T22:19:48Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "SENT"
+          ],
+          "threadId": "1a0da7b82b0f70af",
+          "historyId": "458379",
+          "internalDate": "1791497988000",
+          "sizeEstimate": 411693,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877341029121618095|msg-a:r-4898136595042473116"
+        },
+        {
+          "id": "1a11d9b4c82ccc7b",
+          "snippet": "No action required Invoices received We received the email you forwarded and created draft bills. Draft bills (2) -$1579.40 total · 1 v… Ramp logo Ramp logo No action required Invoices received We",
+          "subject": "Re: Re: Invoice SLC-1049836 Customer: SOUTH VALLEY EQUIPMENT",
+          "sender": "southvalleyequipment@ap.ramp.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-08T22:21:17Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0da7b82b0f70af",
+          "historyId": "458379",
+          "internalDate": "1791498077000",
+          "sizeEstimate": 71674,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877341029121618095|msg-f:1878521890065927291"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877341029121618095",
+      "messageCount": 5
+    },
+    {
+      "id": "1a0ea30b84d72aed",
+      "messages": [
+        {
+          "id": "1a0ea30b84d72aed",
+          "snippet": "Good Afternoon Kelly, Can you email me a copy of Inv# 1049416 for $87.57. I went thru me emails &amp; and can&#39;t find this one. Thank You!! Crystal Huntsman Accounts Payable Finance Dept /Tooele",
+          "subject": "Invoice",
+          "sender": "CrystalH@tooelecity.gov",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-09-28T22:44:08Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0ea30b84d72aed",
+          "historyId": "458387",
+          "internalDate": "1790635448000",
+          "sizeEstimate": 173387,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877617364528737005|msg-f:1877617364528737005"
+        },
+        {
+          "id": "1a11d93fefe87bed",
+          "snippet": "Hi Crystal, Here is a copy of that invoice. Please let me know if you need anything else! On Mon, Sep 28, 2026 at 4:44 PM Crystal Huntsman &lt;CrystalH@tooelecity.gov&gt; wrote: Good Afternoon Kelly,",
+          "subject": "Re: Invoice",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "CrystalH@tooelecity.gov"
+          ],
+          "date": "2026-10-08T22:13:21Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "SENT"
+          ],
+          "threadId": "1a0ea30b84d72aed",
+          "historyId": "458387",
+          "internalDate": "1791497601000",
+          "sizeEstimate": 368033,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877617364528737005|msg-a:r6696870012431451909"
+        },
+        {
+          "id": "1a11d99d2af08180",
+          "snippet": "Thank You!! From: KELLY FERGUSON &lt;kelly@bec1.com&gt; Sent: Thursday, October 8, 2026 4:13 PM To: Crystal Huntsman &lt;CrystalH@tooelecity.gov&gt; Subject: Re: Invoice [External Email] Hi Crystal,",
+          "subject": "RE: Invoice",
+          "sender": "CrystalH@tooelecity.gov",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-08T22:19:34Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0ea30b84d72aed",
+          "historyId": "458387",
+          "internalDate": "1791497974000",
+          "sizeEstimate": 186505,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877617364528737005|msg-f:1878521788643705216"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877617364528737005",
+      "messageCount": 3
+    },
+    {
+      "id": "1a11d8bf8f3e2634",
+      "messages": [
+        {
+          "id": "1a11d8bf8f3e2634",
+          "snippet": "Hello Team, Sales progress Updates: · U55-5R3A– Kaden – Customer: KEYSTONE · SOLD · KX040-5R3A– KENNY – Customer: DANIEL FARMER · Approved · Waiting on Insurance · U17-5– KENNY – Customer: INNOVATION",
+          "subject": "Sales Progress Update: 10/08/2026",
+          "sender": "seaver@bec1.com",
+          "toRecipients": [
+            "ADAM@bec1.com",
+            "chrisw@bec1.com",
+            "CORY@bec1.com",
+            "davida@bec1.com",
+            "jess@bec1.com",
+            "jordan@bec1.com",
+            "kaden@bec1.com",
+            "KELLY@bec1.com",
+            "Kenny@bec1.com",
+            "bonneville1@bec1.com",
+            "RANDY@bec1.com",
+            "SCOTTP@bec1.com",
+            "SKIPF@bec1.com",
+            "VICTOR@bec1.com"
+          ],
+          "date": "2026-10-08T22:04:20Z",
+          "labelIds": [
+            "Label_6274084636898180918",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a11d8bf8f3e2634",
+          "historyId": "455464",
+          "internalDate": "1791497060000",
+          "sizeEstimate": 91655,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878520836843775540|msg-f:1878520836843775540"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878520836843775540",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11d4969b7b9ee7",
+      "messages": [
+        {
+          "id": "1a11d49cf441928b",
+          "snippet": "Travis Clayburn - 435-823-1495 -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Missed Call",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "jess@bec1.com"
+          ],
+          "date": "2026-10-08T20:52:19Z",
+          "labelIds": [
+            "Label_4414525570411347643",
+            "SENT"
+          ],
+          "threadId": "1a11d4969b7b9ee7",
+          "historyId": "456256",
+          "internalDate": "1791492739000",
+          "sizeEstimate": 2174,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-2228648581107040787|msg-a:r-8425457340801175680"
+        },
+        {
+          "id": "1a11d58814725f7f",
+          "snippet": "Thank you! Got him called back. On Thu, Oct 8, 2026 at 2:52 PM KELLY FERGUSON &lt;kelly@bec1.com&gt; wrote: Travis Clayburn - 435-823-1495 -- Kelly Ferguson Sales Administrator Bonneville Equipment",
+          "subject": "Re: Missed Call",
+          "sender": "jess@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-08T21:07:43Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "Label_4414525570411347643"
+          ],
+          "threadId": "1a11d4969b7b9ee7",
+          "historyId": "455341",
+          "internalDate": "1791493663000",
+          "sizeEstimate": 11241,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-2228648581107040787|msg-f:1878517300025515903"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-2228648581107040787",
+      "messageCount": 2
+    },
+    {
+      "id": "1a11cf29a60336e3",
+      "messages": [
+        {
+          "id": "1a11cf383074aee4",
+          "snippet": "Copay - Fuel Card - Patrick 205-601-5026 -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Missed Call",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "scottp@bec1.com"
+          ],
+          "date": "2026-10-08T19:18:03Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a11cf29a60336e3",
+          "historyId": "456253",
+          "internalDate": "1791487083000",
+          "sizeEstimate": 2203,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r4105178396124728487|msg-a:r-7620963839558757580"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r4105178396124728487",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11cdaf3693b23b",
+      "messages": [
+        {
+          "id": "1a11cdb52dc87d6e",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Customer Invoice 10.7.2026",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "sbenson@cazierexcavating.com"
+          ],
+          "ccRecipients": [
+            "ap@bec1.com"
+          ],
+          "date": "2026-10-08T18:51:37Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a11cdaf3693b23b",
+          "historyId": "458226",
+          "internalDate": "1791485497000",
+          "sizeEstimate": 207024,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508672008827451|msg-f:1878508697631096174"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508672008827451",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11cdac7683a068",
+      "messages": [
+        {
+          "id": "1a11cdb51b148332",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Customer Invoice 10.6.2026",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "invoices@skywest.com"
+          ],
+          "ccRecipients": [
+            "ap@bec1.com"
+          ],
+          "date": "2026-10-08T18:51:37Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a11cdac7683a068",
+          "historyId": "458235",
+          "internalDate": "1791485497000",
+          "sizeEstimate": 204008,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508660196614248|msg-f:1878508697317311282"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508660196614248",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11cdaac3771e4b",
+      "messages": [
+        {
+          "id": "1a11cdb4fc4ef48a",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Customer Invoice 10.6.2026",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "invoices@skywest.com"
+          ],
+          "ccRecipients": [
+            "ap@bec1.com"
+          ],
+          "date": "2026-10-08T18:51:36Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a11cdaac3771e4b",
+          "historyId": "458246",
+          "internalDate": "1791485496000",
+          "sizeEstimate": 204326,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508652897705547|msg-f:1878508696801047690"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508652897705547",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11cda8d5b3437c",
+      "messages": [
+        {
+          "id": "1a11cdb3a76d3b70",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Customer Invoice 10.6.2026",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "ap@hadcoconstruction.com"
+          ],
+          "ccRecipients": [
+            "ap@bec1.com"
+          ],
+          "date": "2026-10-08T18:51:31Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a11cda8d5b3437c",
+          "historyId": "458257",
+          "internalDate": "1791485491000",
+          "sizeEstimate": 204074,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508644613702524|msg-f:1878508691082001264"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508644613702524",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11cda76a93d616",
+      "messages": [
+        {
+          "id": "1a11cdb368247bd2",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Customer Invoice 10.6.2026",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "acct@raseq.com"
+          ],
+          "ccRecipients": [
+            "ap@bec1.com"
+          ],
+          "date": "2026-10-08T18:51:30Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a11cda76a93d616",
+          "historyId": "458268",
+          "internalDate": "1791485490000",
+          "sizeEstimate": 204312,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508638521513494|msg-f:1878508690020269010"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508638521513494",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11cda09ad15274",
+      "messages": [
+        {
+          "id": "1a11cda323cfbe8c",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Customer Invoice 10.5.2026",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "ap@hadcoconstruction.com"
+          ],
+          "ccRecipients": [
+            "ap@bec1.com"
+          ],
+          "date": "2026-10-08T18:50:24Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a11cda09ad15274",
+          "historyId": "458279",
+          "internalDate": "1791485424000",
+          "sizeEstimate": 206940,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508609266078324|msg-f:1878508620154388108"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878508609266078324",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11c46707197d8c",
+      "messages": [
+        {
+          "id": "1a11c47ec3bc7145",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Customer Invoice 10.5.2026",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "KLANE@skywest.com",
+            "ap@bec1.com"
+          ],
+          "date": "2026-10-08T16:10:38Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a11c46707197d8c",
+          "historyId": "458290",
+          "internalDate": "1791475838000",
+          "sizeEstimate": 205450,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-8101990001960862014|msg-a:r-6045391942563986973"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-8101990001960862014",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11c43ef979a9c8",
+      "messages": [
+        {
+          "id": "1a11c461161d441a",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Customer Invoice 10.5.2026",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "INFO@tetonrental.com"
+          ],
+          "ccRecipients": [
+            "ap@bec1.com"
+          ],
+          "date": "2026-10-08T16:08:36Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a11c43ef979a9c8",
+          "historyId": "458302",
+          "internalDate": "1791475716000",
+          "sizeEstimate": 206346,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-3738355452497445670|msg-a:r58225084743883251"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-3738355452497445670",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11bd2ad845418f",
+      "messages": [
+        {
+          "id": "1a11bd2ad845418f",
+          "snippet": "---------- Forwarded message --------- From: &lt;lporderack@landpride.com&gt; Date: Wed, Oct 7, 2026 at 4:03 PM Subject: LP ACK #0338214900 To: &lt;MONIKA@bec1.com&gt; The attached document originated",
+          "subject": "Fwd: LP ACK #0338214900",
+          "sender": "monika@bec1.com",
+          "toRecipients": [
+            "tj@bec1.com",
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-08T14:01:55Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "Label_1836494952632944938"
+          ],
+          "threadId": "1a11bd2ad845418f",
+          "historyId": "454761",
+          "internalDate": "1791468115000",
+          "sizeEstimate": 168482,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878490511304901007|msg-f:1878490511304901007"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878490511304901007",
+      "messageCount": 1
+    },
+    {
+      "id": "1a1187a480eb0c3b",
+      "messages": [
+        {
+          "id": "1a1187a480eb0c3b",
+          "snippet": "Hello Team, Sales progress Updates: · U55-5R3A– Kaden – Customer: KEYSTONE · Approved · Waiting on insurance · B2301HSD-1– VICTOR – Customer: BROOKSTONE HOA · SOLD · KX040-5R3A– KENNY – Customer:",
+          "subject": "Sales Progress update: 10/07/2026",
+          "sender": "seaver@bec1.com",
+          "toRecipients": [
+            "ADAM@bec1.com",
+            "chrisw@bec1.com",
+            "CORY@bec1.com",
+            "davida@bec1.com",
+            "jess@bec1.com",
+            "jordan@bec1.com",
+            "kaden@bec1.com",
+            "KELLY@bec1.com",
+            "Kenny@bec1.com",
+            "bonneville1@bec1.com",
+            "RANDY@bec1.com",
+            "SCOTTP@bec1.com",
+            "SKIPF@bec1.com",
+            "VICTOR@bec1.com"
+          ],
+          "date": "2026-10-07T22:26:58Z",
+          "labelIds": [
+            "Label_6274084636898180918",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a1187a480eb0c3b",
+          "historyId": "454651",
+          "internalDate": "1791412018000",
+          "sizeEstimate": 93143,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878431660197481531|msg-f:1878431660197481531"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878431660197481531",
+      "messageCount": 1
+    },
+    {
+      "id": "1a117e6dc1af7b47",
+      "messages": [
+        {
+          "id": "1a117e71cdd30946",
+          "snippet": "Brace Hacking called you back. -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Missed Call",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "scottp@bec1.com"
+          ],
+          "date": "2026-10-07T19:46:24Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a117e6dc1af7b47",
+          "historyId": "444401",
+          "internalDate": "1791402384000",
+          "sizeEstimate": 2177,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-6123856396143109526|msg-a:r639846925247024355"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-6123856396143109526",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11760241f3c911",
+      "messages": [
+        {
+          "id": "1a117609974be36e",
+          "snippet": "Cory - Ag equipment Svl65-2s transfer 435-823-1000 -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Missed Call",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "seaver@bec1.com"
+          ],
+          "date": "2026-10-07T17:19:29Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a11760241f3c911",
+          "historyId": "444398",
+          "internalDate": "1791393569000",
+          "sizeEstimate": 2239,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r2430826357361038986|msg-a:r2200221539953551975"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r2430826357361038986",
+      "messageCount": 1
+    },
+    {
+      "id": "1a1134df7ff1e8c2",
+      "messages": [
+        {
+          "id": "1a1134df7ff1e8c2",
+          "snippet": "Hello Team, Sales progress Updates: · U35-5R3A– Kaden – Customer: KEYSTONE · Approved · Waiting on insurance · BX2680V-1– CORY – Customer: LARRY BALLARD · SOLD · RTVX2C-SKLH-1– VICTOR – Customer: LMCC",
+          "subject": "SALES PROGRES UPDATE: 10/06/2026",
+          "sender": "seaver@bec1.com",
+          "toRecipients": [
+            "ADAM@bec1.com",
+            "chrisw@bec1.com",
+            "CORY@bec1.com",
+            "davida@bec1.com",
+            "jess@bec1.com",
+            "jordan@bec1.com",
+            "kaden@bec1.com",
+            "KELLY@bec1.com",
+            "Kenny@bec1.com",
+            "bonneville1@bec1.com",
+            "RANDY@bec1.com",
+            "SCOTTP@bec1.com",
+            "SKIPF@bec1.com",
+            "VICTOR@bec1.com"
+          ],
+          "date": "2026-10-06T22:20:27Z",
+          "labelIds": [
+            "Label_6274084636898180918",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a1134df7ff1e8c2",
+          "historyId": "454425",
+          "internalDate": "1791325227000",
+          "sizeEstimate": 94103,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878340654119119042|msg-f:1878340654119119042"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1878340654119119042",
+      "messageCount": 1
+    },
+    {
+      "id": "1a11294fd72ba76e",
+      "messages": [
+        {
+          "id": "1a11296aad655fc0",
+          "snippet": "Tory - Peak Solutions 714-421-7931 Will be in town tomorrow and wants to sit with you, thank you for your business and said his sales manager will be in town with him. -- Kelly Ferguson Sales",
+          "subject": "Missed Call",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "scottp@bec1.com"
+          ],
+          "date": "2026-10-06T19:00:27Z",
+          "labelIds": [
+            "Label_5086391624310072642",
+            "SENT"
+          ],
+          "threadId": "1a11294fd72ba76e",
+          "historyId": "447718",
+          "internalDate": "1791313227000",
+          "sizeEstimate": 2469,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-6637124477886893686|msg-a:r6931320452996335644"
+        },
+        {
+          "id": "1a112cdcf045af21",
+          "snippet": "I have no idea who they are. From: KELLY FERGUSON &lt;kelly@bec1.com&gt; Sent: Tuesday, October 6, 2026 1:00 PM To: Scott Pruyt &lt;scottp@bec1.com&gt; Subject: Missed Call Tory - Peak Solutions 714-",
+          "subject": "Re: Missed Call",
+          "sender": "scottp@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-06T20:00:36Z",
+          "labelIds": [
+            "Label_5086391624310072642",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a11294fd72ba76e",
+          "historyId": "447721",
+          "internalDate": "1791316836000",
+          "sizeEstimate": 10208,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-6637124477886893686|msg-f:1878331847025733409"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-6637124477886893686",
+      "messageCount": 2
+    },
+    {
+      "id": "1a112874ecb9aa9b",
+      "messages": [
+        {
+          "id": "1a11287d4642d8b7",
+          "snippet": "Confirming meeting at 10am tomorrow. Amy 801-960-3334 -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Meeting with Kenect",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "scottp@bec1.com"
+          ],
+          "date": "2026-10-06T18:44:14Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a112874ecb9aa9b",
+          "historyId": "440859",
+          "internalDate": "1791312254000",
+          "sizeEstimate": 2254,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r761887162676567450|msg-a:r1106774091818317039"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r761887162676567450",
+      "messageCount": 1
+    },
+    {
+      "id": "1a0fea65c18c57af",
+      "messages": [
+        {
+          "id": "1a0fea65c18c57af",
+          "snippet": "Hello Team, Sales progress Updates: · U35-5R3A– Kaden – Customer: KEYSTONE · Approved · Waiting on insurance · BX2680V-1– CORY – Customer: LARRY BALLARD · Approved · Waiting on insurance Sold list:",
+          "subject": "SALE PROGRESS UPDATE: 10/02/2026",
+          "sender": "seaver@bec1.com",
+          "toRecipients": [
+            "ADAM@bec1.com",
+            "chrisw@bec1.com",
+            "CORY@bec1.com",
+            "davida@bec1.com",
+            "jess@bec1.com",
+            "jordan@bec1.com",
+            "kaden@bec1.com",
+            "KELLY@bec1.com",
+            "Kenny@bec1.com",
+            "bonneville1@bec1.com",
+            "RANDY@bec1.com",
+            "SCOTTP@bec1.com",
+            "SKIPF@bec1.com",
+            "VICTOR@bec1.com"
+          ],
+          "date": "2026-10-02T22:04:59Z",
+          "labelIds": [
+            "Label_6274084636898180918",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0fea65c18c57af",
+          "historyId": "453922",
+          "internalDate": "1790978699000",
+          "sizeEstimate": 88343,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877977292396582831|msg-f:1877977292396582831"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877977292396582831",
+      "messageCount": 1
+    },
+    {
+      "id": "1a0da84503a01130",
+      "messages": [
+        {
+          "id": "1a0da84503a01130",
+          "snippet": "Hello, We appreciate your business. Please send your payment within 30 days of receiving this invoice or call the number below if you&#39;d like to pay with a credit card. Do not hesitate to let us",
+          "subject": "Invoice SLC-1049688  Customer: MASON CONSTRUCTION dba Mason Landscaping",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "office@masonlandscapingut.com"
+          ],
+          "date": "2026-09-25T21:41:39Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "SENT"
+          ],
+          "threadId": "1a0da84503a01130",
+          "historyId": "462428",
+          "internalDate": "1790372499000",
+          "sizeEstimate": 205913,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877341634050396464|msg-f:1877341634050396464"
+        },
+        {
+          "id": "1a0fe3d5f752b9af",
+          "snippet": "Kelly, Just looking over the statement sent to us, and I have never seen a copy of the invoices listed. 1047718 6/12/26 114206 9/2/26 I did receive invoice 1049688 for 10/16/26 via email. Could you",
+          "subject": "Re: Invoice SLC-1049688 Customer: MASON CONSTRUCTION dba Mason Landscaping",
+          "sender": "office@masonlandscapingut.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-02T20:10:18Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0da84503a01130",
+          "historyId": "462428",
+          "internalDate": "1790971818000",
+          "sizeEstimate": 10547,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877341634050396464|msg-f:1877970077753719215"
+        },
+        {
+          "id": "1a11d8e4df4dc327",
+          "snippet": "Hi Bonnie, I got those invoices you requested. Please let me me know if there is anything else I can help with. Thanks! On Fri, Oct 2, 2026 at 2:10 PM Bonnie Mason &lt;office@masonlandscapingut.com&gt;",
+          "subject": "Re: Invoice SLC-1049688 Customer: MASON CONSTRUCTION dba Mason Landscaping",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "office@masonlandscapingut.com"
+          ],
+          "date": "2026-10-08T22:07:07Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "SENT"
+          ],
+          "threadId": "1a0da84503a01130",
+          "historyId": "462428",
+          "internalDate": "1791497227000",
+          "sizeEstimate": 391461,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877341634050396464|msg-a:r1368245852271597841"
+        },
+        {
+          "id": "1a122a5de49d1802",
+          "snippet": "---------- Forwarded message --------- From: KELLY FERGUSON &lt;kelly@bec1.com&gt; Date: Thu, Oct 8, 2026 at 4:07 PM Subject: Re: Invoice SLC-1049688 Customer: MASON CONSTRUCTION dba Mason Landscaping",
+          "subject": "Fwd: Invoice SLC-1049688 Customer: MASON CONSTRUCTION dba Mason Landscaping",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "kara@bec1.com"
+          ],
+          "date": "2026-10-09T21:50:58Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a0da84503a01130",
+          "historyId": "462428",
+          "internalDate": "1791582658000",
+          "sizeEstimate": 394047,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877341634050396464|msg-a:r1341282750215236721"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877341634050396464",
+      "messageCount": 4
+    },
+    {
+      "id": "1a0fe229f2b3d6ab",
+      "messages": [
+        {
+          "id": "1a0fe24e7aec4118",
+          "snippet": "801-960-3334 Amy - Kenect It&#39;s about their partnership with KUBOTA... 99% sure it is a sales call... -- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-",
+          "subject": "Missed Call",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "scottp@bec1.com"
+          ],
+          "date": "2026-10-02T19:43:47Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a0fe229f2b3d6ab",
+          "historyId": "436888",
+          "internalDate": "1790970227000",
+          "sizeEstimate": 2341,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-7357755498993295673|msg-a:r-959684655534440106"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-7357755498993295673",
+      "messageCount": 1
+    },
+    {
+      "id": "1a0fde1f9f17580d",
+      "messages": [
+        {
+          "id": "1a0fde253eaddb67",
+          "snippet": "-- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Inventory Order",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "scottp@bec1.com"
+          ],
+          "date": "2026-10-02T18:31:03Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a0fde1f9f17580d",
+          "historyId": "436885",
+          "internalDate": "1790965863000",
+          "sizeEstimate": 55312,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-4739842830164057463|msg-a:r8373804837797493932"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-4739842830164057463",
+      "messageCount": 1
+    },
+    {
+      "id": "1a0fdceac23ec5c3",
+      "messages": [
+        {
+          "id": "1a0fdcedbae43a36",
+          "snippet": "-- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "Sales Meeting",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "scottp@bec1.com"
+          ],
+          "date": "2026-10-02T18:09:48Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a0fdceac23ec5c3",
+          "historyId": "435832",
+          "internalDate": "1790964588000",
+          "sizeEstimate": 346554,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-1781838493203835420|msg-a:r7600787767327813727"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-1781838493203835420",
+      "messageCount": 1
+    },
+    {
+      "id": "1a0f9aaeeb460566",
+      "messages": [
+        {
+          "id": "1a0f9ab1b786eefb",
+          "snippet": "-- Kelly Ferguson Sales Administrator Bonneville Equipment Springville UT/Sandy UT Office: 801-566-8891 Kelly@bec1.com",
+          "subject": "September Adobe",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "kara@bec1.com"
+          ],
+          "date": "2026-10-01T22:52:15Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a0f9aaeeb460566",
+          "historyId": "434864",
+          "internalDate": "1790895135000",
+          "sizeEstimate": 76030,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-2603377932217700612|msg-a:r-2608335386162720292"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-2603377932217700612",
+      "messageCount": 1
+    },
+    {
+      "id": "1a0f955c34a7132b",
+      "messages": [
+        {
+          "id": "1a0f956b8d227cd2",
+          "snippet": "Hey I am not sure which one of you to ask, I need more access granted so I can link Instagram to Facebook and streamline posting... -- Kelly Ferguson Sales Administrator Bonneville Equipment",
+          "subject": "Facebook Instagram Access",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "bonneville1@bec1.com",
+            "jess@bec1.com"
+          ],
+          "date": "2026-10-01T21:20:06Z",
+          "labelIds": [
+            "SENT",
+            "Label_1836494952632944938"
+          ],
+          "threadId": "1a0f955c34a7132b",
+          "historyId": "448164",
+          "internalDate": "1790889606000",
+          "sizeEstimate": 51529,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r4649339060167808294|msg-a:r7032886893268580686"
+        },
+        {
+          "id": "1a0f9a2b56db12cc",
+          "snippet": "it is the monika. On Thu, Oct 1, 2026 at 3:20 PM KELLY FERGUSON &lt;kelly@bec1.com&gt; wrote: Hey I am not sure which one of you to ask, I need more access granted so I can link Instagram to Facebook",
+          "subject": "Re: Facebook Instagram Access",
+          "sender": "jess@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-01T22:42:28Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "Label_1836494952632944938"
+          ],
+          "threadId": "1a0f955c34a7132b",
+          "historyId": "448164",
+          "internalDate": "1790894548000",
+          "sizeEstimate": 60439,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r4649339060167808294|msg-f:1877889080568255180"
+        },
+        {
+          "id": "1a0fded675cf273f",
+          "snippet": "Hi Kelly, I will have to consult with my IT personnel (read: Google search) on how to grant you access to do that:) I will get back to you. Monika Griff Controller Bonneville Equipment of Sandy 9330 S.",
+          "subject": "Re: Facebook Instagram Access",
+          "sender": "bonneville1@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "ccRecipients": [
+            "jess@bec1.com"
+          ],
+          "date": "2026-10-02T18:42:31Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "Label_1836494952632944938"
+          ],
+          "threadId": "1a0f955c34a7132b",
+          "historyId": "448164",
+          "internalDate": "1790966551000",
+          "sizeEstimate": 61135,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r4649339060167808294|msg-f:1877964582317664063"
+        },
+        {
+          "id": "1a117e96e8a5e40a",
+          "snippet": "Sounds good, thank you! On Fri, Oct 2, 2026 at 12:43 PM bonneville@bec1.com &lt;bonneville1@bec1.com&gt; wrote: Hi Kelly, I will have to consult with my IT personnel (read: Google search) on how to",
+          "subject": "Re: Facebook Instagram Access",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "bonneville1@bec1.com"
+          ],
+          "ccRecipients": [
+            "jess@bec1.com"
+          ],
+          "date": "2026-10-07T19:48:56Z",
+          "labelIds": [
+            "SENT",
+            "Label_1836494952632944938"
+          ],
+          "threadId": "1a0f955c34a7132b",
+          "historyId": "448164",
+          "internalDate": "1791402536000",
+          "sizeEstimate": 56986,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r4649339060167808294|msg-a:r8360175373031518363"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r4649339060167808294",
+      "messageCount": 4
+    },
+    {
+      "id": "1a0f7e4a5d0cac69",
+      "messages": [
+        {
+          "id": "1a0f7e5ee21300a6",
+          "snippet": "Hey So I am not sure what I am missing, however, there isn&#39;t a 24&quot; bucket on here.... Please help me look for the photo you took, am I looking in the wrong place? -- Kelly Ferguson Sales",
+          "subject": "Jonsson KX040",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "chrisw@bec1.com",
+            "adam@bec1.com"
+          ],
+          "date": "2026-10-01T14:37:16Z",
+          "labelIds": [
+            "Label_958472346980334817",
+            "SENT"
+          ],
+          "threadId": "1a0f7e4a5d0cac69",
+          "historyId": "453208",
+          "internalDate": "1790865436000",
+          "sizeEstimate": 856059,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-3852574906992717837|msg-a:r-5959491931682949729"
+        },
+        {
+          "id": "1a0f7e918bf3bc5e",
+          "snippet": "It was on the fast field for the original the rental one that I delivered here it is On Thu, Oct 1, 2026, 8:37 AM KELLY FERGUSON &lt;kelly@bec1.com&gt; wrote: Hey So I am not sure what I am missing,",
+          "subject": "Re: Jonsson KX040",
+          "sender": "chrisw@bec1.com",
+          "toRecipients": [
+            "kelly@bec1.com"
+          ],
+          "ccRecipients": [
+            "adam@bec1.com"
+          ],
+          "date": "2026-10-01T14:40:19Z",
+          "labelIds": [
+            "IMPORTANT",
+            "Label_958472346980334817",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0f7e4a5d0cac69",
+          "historyId": "453208",
+          "internalDate": "1790865619000",
+          "sizeEstimate": 2539928,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-3852574906992717837|msg-f:1877858733220150366"
+        },
+        {
+          "id": "1a0f82fe43462fcf",
+          "snippet": "Chris, The customer profile is missing an email and phone number for the customer Jody Jonsson. I need this to register the unit for warranty. Can you please send these over if you have them? Thanks,",
+          "subject": "Re: Jonsson KX040",
+          "sender": "adam@bec1.com",
+          "toRecipients": [
+            "chrisw@bec1.com"
+          ],
+          "ccRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-10-01T15:57:51Z",
+          "labelIds": [
+            "IMPORTANT",
+            "Label_958472346980334817",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0f7e4a5d0cac69",
+          "historyId": "453208",
+          "internalDate": "1790870271000",
+          "sizeEstimate": 204453,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-3852574906992717837|msg-f:1877863598198763471"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-a:r-3852574906992717837",
+      "messageCount": 3
+    },
+    {
+      "id": "1a0f48509f188d96",
+      "messages": [
+        {
+          "id": "1a0f48509f188d96",
+          "snippet": "Hello Team, Sales progress Updates: · SVL75-3HCC– Chris – Customer: JMBUILDERS, LLC · Approved · Waiting on insurance · SVL75-3HCC– David – Customer: Native harvest Seed · DONE · U17-5– David –",
+          "subject": "END OF THE MONTHS SALES: 09/30/2026",
+          "sender": "seaver@bec1.com",
+          "toRecipients": [
+            "ADAM@bec1.com",
+            "chrisw@bec1.com",
+            "CORY@bec1.com",
+            "davida@bec1.com",
+            "jess@bec1.com",
+            "jordan@bec1.com",
+            "kaden@bec1.com",
+            "KELLY@bec1.com",
+            "Kenny@bec1.com",
+            "bonneville1@bec1.com",
+            "RANDY@bec1.com",
+            "SCOTTP@bec1.com",
+            "SKIPF@bec1.com",
+            "VICTOR@bec1.com"
+          ],
+          "date": "2026-09-30T22:52:24Z",
+          "labelIds": [
+            "Label_6274084636898180918",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0f48509f188d96",
+          "historyId": "466808",
+          "internalDate": "1790808744000",
+          "sizeEstimate": 97079,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877799080740556182|msg-f:1877799080740556182"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877799080740556182",
+      "messageCount": 1
+    },
+    {
+      "id": "1a0f303b52dd2b46",
+      "messages": [
+        {
+          "id": "1a0f303b52dd2b46",
+          "snippet": "Hi Desirea, Can you please add Kelly and Myself to Open Orders that would be great. I appreciate your help, Thank you, Kara Lamb Accounting Assistant , Bonneville Equipment 801.566.8891| kara@bec1.com",
+          "subject": "Open Orders",
+          "sender": "kara@bec1.com",
+          "toRecipients": [
+            "dstevenson@werk-brau.com"
+          ],
+          "ccRecipients": [
+            "kelly@bec1.com"
+          ],
+          "date": "2026-09-30T15:51:38Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0f303b52dd2b46",
+          "historyId": "448791",
+          "internalDate": "1790783498000",
+          "sizeEstimate": 12303,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877772600988216134|msg-f:1877772600988216134"
+        },
+        {
+          "id": "1a0f405822ddb589",
+          "snippet": "Good afternoon, Sorry if I miss understand this, just want to clarify, can I get a copy of what we have on order currently? On Wed, Sep 30, 2026 at 9:51 AM KARA LAMB &lt;kara@bec1.com&gt; wrote: Hi",
+          "subject": "Re: Open Orders",
+          "sender": "kelly@bec1.com",
+          "toRecipients": [
+            "kara@bec1.com"
+          ],
+          "ccRecipients": [
+            "dstevenson@werk-brau.com"
+          ],
+          "date": "2026-09-30T20:33:17Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "SENT"
+          ],
+          "threadId": "1a0f303b52dd2b46",
+          "historyId": "448791",
+          "internalDate": "1790800397000",
+          "sizeEstimate": 7814,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877772600988216134|msg-a:r6580101005489354056"
+        },
+        {
+          "id": "1a0f41490ee30d25",
+          "snippet": "Hi Kelly, All good. Please reach out to me directly any time you need help with an open order report. In the future we will have a portal for you but still in the works. Currently nothing is on order.",
+          "subject": "Re: Open Orders",
+          "sender": "dstevenson@werk-brau.com",
+          "toRecipients": [
+            "kelly@bec1.com",
+            "kara@bec1.com"
+          ],
+          "date": "2026-09-30T20:49:30Z",
+          "labelIds": [
+            "Label_6434055881971005332",
+            "IMPORTANT",
+            "CATEGORY_PERSONAL"
+          ],
+          "threadId": "1a0f303b52dd2b46",
+          "historyId": "448791",
+          "internalDate": "1790801370000",
+          "sizeEstimate": 33165,
+          "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877772600988216134|msg-f:1877791351674965285"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=kelly@bec1.com#all/thread-f:1877772600988216134",
+      "messageCount": 3
+    }
+  ],
+  "nextPageToken": "17087896604644985257",
+  "resultCountEstimate": "53"
+}

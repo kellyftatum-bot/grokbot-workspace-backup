@@ -1,0 +1,128 @@
+===== St__George_Equipment.csv
+48 Unit | Dealer transfer | SSV65PHRC | KBCZ131CJTGB28777 | St. George | Yard | cust: Picked up by TJ for David-Door was not taken | notes:  | sg: On Hand
+69 Unit | Quoted | SVL75-3HCC | KBCZ053CAS1M50933 | St. George | Yard | cust: TRIPLE S | notes:  | sg: On Hand
+82 Unit | Pending - Docs Sent to Customer | SVL97-3HTCC | KBCZ065CHT1H25209 | St. George | Yard | cust: Sold to: | notes:  | sg: Pending
+112  | Pending - Waiting on Attachments | LX2620HSD | 21925 | St. George | Yard | cust: Kelly Walker | notes:  | sg: 
+116 Unit | Pending - Waiting on Customer Docs | LX2620HSDC | KBUBFAHCVT1C20034 | St. George | Yard-Crated | cust: Joshua Dewey | notes:  | sg: Pending
+131 Incomplete Row | Pending - Waiting on Attachments | L3902HST-1 | 29328 | St. George | Yard | cust: Allan Staker | notes: Need BH4988 Subframe-on order | sg: 
+135  | Pending - Waiting on Attachments | L3970PRMC | 10322 | St. George | Yard | cust: Robert Stinson | notes:  | sg: 
+140 Unit | On Hand | L4802HST | KBULMCHRHTGL17498 | St. George | Yard | cust:  | notes:  | sg: Sold
+===== Sandy_Loose_Attachments.csv
+12 Unit | Needs Review / Missing | K7768 | 12'' Pin on Bucket | k7768-2002 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+15 Unit | Needs Review / Missing | K7769 | 16'' Pin on Bucket | K7769-1000 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+16 Unit | Needs Review / Missing | K7769 | 16'' Pin on Bucket | 1001 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+18 Unit | Needs Review / Missing | BT1950A | 10" Backhoe Bucket | B1037 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+22 Count Line | QTY 0 - Not On Hand | BT1952 | 16" Backhoe Bucket |  | qty 0 | Sandy |  | cust:  | notes: missing 8/12 | sg: Not On Hand
+24 Unit | QTY 0 - Not On Hand | BT2931 | 12" BackHoe Bucket | O4347 | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+25 Unit | QTY 0 - Not On Hand | BT2931 | 12" BackHoe Bucket | O4348 | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+26 Unit | QTY 0 - Not On Hand | BT2931 | 12" BackHoe Bucket | N0659 | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+27 Unit | QTY 0 - Not On Hand | BT2931 | 12" BackHoe Bucket | O3503 | qty 1 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+28 Single-Line Item | QTY 0 - Not On Hand | BT2937 |  |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+30 Unit | Needs Review / Missing | BT4554 | 18" Backhoe bucket | B0472 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+48 Unit | QTY 0 - Not On Hand | K7968 | 12'' Trenching  Bucket | 19764 | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+50 Unit | Needs Review / Missing | K7969 | 16" Trenching Bucket | K7969-1000 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+52 Count Line | Needs Review / Missing | K7970 | 18'' Trenching Bucket |  | qty  | Sandy |  | cust:  | notes:  | sg: 
+58 Count Line | QTY 0 - Not On Hand | K7785 | 18" Pin on Bucket |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+107 Unit | Needs Review / Missing | K7976 | 12" Trenching | K7976-2003 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+109 Unit | Needs Review / Missing | K7977 | K7977 | K7977-1000 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+110 Unit | Needs Review / Missing | K7977 | K7977 | K7977-1001 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+185 Unit | QTY 0 - Not On Hand | K7872 | 12" Trenching Bucket | K7872-2494284 | qty 0 | Sandy |  | cust: missing 10/29 | notes:  | sg: Not On Hand
+210 Unit | QTY 0 - Not On Hand | K7875 | 24" Trenching Bucket | K7875-5016 | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+226 Unit | Branch Transfer | K7262 | Thumb Kit U48 | K7262-103920-51-3 | qty  | Springville | TENT | cust:  | notes:  | sg: On Hand
+227 Unit | Branch Transfer | K7262 | Thumb Kit U48 | K7262-103920-51-4 | qty  | Springville | TENT | cust:  | notes:  | sg: On Hand
+228 Unit | Branch Transfer | K7262 | Thumb Kit U48 | K7262-??? | qty  | Springville | TENT | cust:  | notes:  | sg: On Hand
+239 Count Line | QTY 0 - Not On Hand | K7253 | 18'' Trenching Bucket |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+255 Count Line | QTY 0 - Not On Hand | K6124 | Hydraulic Thumb Pin Grabber |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+257 Count Line | QTY 0 - Not On Hand | K6131 | Pin Grabber Coupler |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+259 Unit | Needs Review / Missing | K7917 | 12'' KX057, U55 | K7917-4000 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+295 Unit | Needs Review / Missing | K7405 | Hydraulic Thumb | K7405-3001 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+300 Unit | Needs Review / Missing | K7402 | Quick Attach Coupler KX080 | K7402-4003 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+302 Unit | Needs Review / Missing | K7402 | Quick Attach Coupler KX080 | K7402-4006 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+316 Unit | Needs Review / Missing | K7248 | 30" Trenching Bucket | K7248-2001 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+327 Unit | Needs Review / Missing | K7429 | 36'' trenching Bucket KX080 | K7429-5002 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+337 Single-Line Item | QTY 0 - Not On Hand | K7164 | Hydraulic Coupler |  | qty 0 | Sandy |  | cust:  | notes: Dealer transfer with 13049 for temecula kubota | sg: Not On Hand
+338 Single-Line Item | QTY 0 - Not On Hand | K7175 | 74" Light Meterial Bucket R640 |  | qty 0 | Sandy |  | cust:  | notes: Dealer transfer with 13049 for temecula kubota | sg: Not On Hand
+339 Single-Line Item | QTY 0 - Not On Hand | K7176 | BOCE FOR 74" BUCKET |  | qty 0 | Sandy |  | cust:  | notes: Dealer transfer with 13049 for temecula kubota | sg: Not On Hand
+341 Single-Line Item | Needs Review / Missing | AP-CL142LC | 42" SCL-Series Blade Bucket |  | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+364 Unit | QTY 0 - Not On Hand | PFL1242 |  | 2514789 | qty 0 | Sandy |  | cust:  | notes: missing 9/9 | sg: Not On Hand
+372 Single-Line Item | QTY 0 - Not On Hand | RTA1258 |  | 2461657 | qty 0 | Sandy |  | cust:  | notes: Victor sold | sg: Not On Hand
+375 Single-Line Item | QTY 0 - Not On Hand | RGA1250 |  |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+376 Single-Line Item | QTY 0 - Not On Hand | RCR1248 |  |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+378 Single-Line Item | QTY 0 - Not On Hand | RCR1272 | 72" Rotary Cutter |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+392 Unit | QTY 0 - Not On Hand | PD15 |  | 2012101 | qty 0 | Sandy |  | cust: missing 10/7 | notes:  | sg: Not On Hand
+408 Unit | QTY 0 - Not On Hand | RB0560 |  | 2475034 | qty 0 | Sandy |  | cust:  | notes: LP ORDER 021001 6-27-26 | sg: Not On Hand
+410  | Hold - do not sell | SBP1684 | SBP16 Series Pull-Behind Snow  | 2533723 | qty 1 | Sandy |  | cust: Post Malone  | notes: Kubota Promotion Invoice | sg: Sold
+439 Unit | Needs Review / Missing | AP-PFL4648 | 48" Pallet Forks | 1190653K | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+444 Single-Line Item | Needs Review / Missing | AP-PFL4648 | 48" Pallet Forks | 1210525K | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+471 Single-Line Item | QTY 0 - Not On Hand | AP-CSA10 |  |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+482 Unit | QTY 0 - Not On Hand | B2372 | Tractor Buckets | E8445 | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+485 Single-Line Item | QTY 0 - Not On Hand | B2373 | BOLT ON CUTTING EDGE |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+493 Unit | QTY 0 - Not On Hand | BB1248 | 48" Box Scraper | 2378411 | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+494 Single-Line Item | Needs Review / Missing | BB1260 |  | 2394522 | qty 1 | Sandy |  | cust:  | notes:  | sg: On Hand
+495 Single-Line Item | QTY 0 - Not On Hand | BB1272 |  |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+547 Single-Line Item | QTY 0 - Not On Hand | K7878A | 48" BOLT ON CUTTING EDGE |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+548 Single-Line Item | QTY 0 - Not On Hand | K7916 | BUCKET HANGERS U55/KX057-4 |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+572 Single-Line Item | Sold | L3951 | 3-Point Hitch Link |  | qty 2 | Sandy | SC24 | cust: LEMON GROVE - 18049 | notes: MISSING SECOND BOX ONLY HAS 1 OF 2 BOXES - VB | sg: Sold
+600 Single-Line Item | Needs Review / Missing | LA806 |  |  | qty  | Sandy |  | cust:  | notes:  | sg: On Hand
+607 Single-Line Item | QTY 0 - Not On Hand | LX2945 | SKID SHOES & CUTTING EDGE |  | qty 0 | Sandy | F1 | cust:  | notes:  | sg: Not On Hand
+610 Single-Line Item | QTY 0 - Not On Hand | LX2980 | 64" snowblower |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+611 Single-Line Item | QTY 0 - Not On Hand | LX6971 | 4-POINT HITCH & SUBFRAME |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+612 Single-Line Item | QTY 0 - Not On Hand | LX6972 | MID PTO DRIVELINE KIT |  | qty 0 | Sandy | canopy stack | cust:  | notes:  | sg: Not On Hand
+614 Single-Line Item | QTY 0 - Not On Hand | M4029 | m5 backhoe mounting kit |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+616 Single-Line Item | QTY 0 - Not On Hand | M7649 | Rear Wiper Kit |  | qty 0 | Sandy | Vidmar/Parts | cust:  | notes:  | sg: Not On Hand
+622 Single-Line Item | QTY 0 - Not On Hand | M6906 | 3RD FUNCTION VALVE |  | qty 0 | Sandy |  | cust:  | notes: all 3 installed on M5s | sg: Not On Hand
+623 Single-Line Item | QTY 0 - Not On Hand | M6909 | GRILLE GUARD |  | qty 0 | Sandy | Dock | cust:  | notes: all 3 installed on M5s | sg: Not On Hand
+627 Single-Line Item | QTY 0 - Not On Hand | M9270 | Suspension Set |  | qty 0 | Sandy | Vidmar/Parts | cust:  | notes:  | sg: Not On Hand
+628 Single-Line Item | QTY 0 - Not On Hand | B1673 | QUICK COUPLER |  | qty 0 | Sandy | Bucket Area | cust:  | notes:  | sg: Not On Hand
+629 Single-Line Item | QTY 0 - Not On Hand | S6619C | forestry radiator guard |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+637 Single-Line Item | Needs Review / Missing | S6966 |  |  | qty 1 | Sandy | SC7 | cust:  | notes:  | sg: On Hand
+641 Single-Line Item | QTY 0 - Not On Hand | SD-600-1 | DROP SPREADER |  | qty 0 | Sandy | Canopy | cust:  | notes:  | sg: Not On Hand
+646 Single-Line Item | QTY 0 - Not On Hand | TL3431A | Bolt On Cutting Edge |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+647 Single-Line Item | QTY 0 - Not On Hand | TPR-020-1 | 3-PT RECEIVER HITCH |  | qty 0 | Sandy | Canopy | cust:  | notes:  | sg: Not On Hand
+653 Single-Line Item | QTY 0 - Not On Hand | V5003-1 |  |  | qty 0 | Sandy |  | cust:  | notes: missing 2/4 - INSTALLED ON RTV FOR SKIP | sg: Not On Hand
+656 Single-Line Item | On Hand | V5007 | Blade-Hyd. Angulation Kit |  | qty 3 | Sandy | SC17 | cust: SUNPRO - 18196 | notes:  | sg: Sold
+661 Single-Line Item | QTY 0 - Not On Hand | V5250 | Broom & Blade edge poles |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+664 Single-Line Item | On Hand | V5272 | Auxiliary Hydraulic Pump D1105 |  | qty 5 | Sandy | SC16/17 | cust: SUNPRO - 18196 | notes:  | sg: Sold
+665 Single-Line Item | On Hand | V5273 |  |  | qty 2 | Sandy | SC18/14 | cust: SUNPRO - 18196 | notes:  | sg: Sold
+668 Count Line | QTY 0 - Not On Hand | V5290 | 72" COMMERCIAL BLADE |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+673 Single-Line Item | QTY 0 - Not On Hand | V5292A |  |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+675 Count Line | QTY 0 - Not On Hand | V5295A | 72" v blade |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+679 Single-Line Item | QTY 0 - Not On Hand | V5296 | 66" SNOW BLOWER |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+693 Single-Line Item | QTY 0 - Not On Hand | 77860 | UTV STRAIGHT BIG BOX |  | qty 0 | Sandy | Canopy | cust:  | notes:  | sg: Not On Hand
+694 Single-Line Item | QTY 0 - Not On Hand | 77865 | RTV V- PLOW |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+696 Single-Line Item | QTY 0 - Not On Hand | 84988 | Shoe Assembly Kit |  | qty 0 | Sandy | Vidmar/Parts | cust:  | notes:  | sg: Not On Hand
+698 Single-Line Item | QTY 0 - Not On Hand | 85800 | POWER GRIP CONTROL |  | qty 0 | Sandy | Vidmar/Parts | cust:  | notes:  | sg: Not On Hand
+703 Single-Line Item | QTY 0 - Not On Hand | 317-098A | 12X2 AUGER BIT |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+704 Single-Line Item | QTY 0 - Not On Hand | 317-266A | 18x2 Hex Hub Rock Auger |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+705 Single-Line Item | QTY 0 - Not On Hand | 317-264A | 12X2 ROCK AUGER ASSY |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+706 Single-Line Item | QTY 0 - Not On Hand | M4029 | BACKHOE MOUNTING KIT - M5 |  | qty 0 | Sandy |  | cust:  | notes:  | sg: Not On Hand
+===== Springville_Loose_Attachments.csv
+166 Unit | Pending - Sales Order | AP-HD74LC | 74" Skid Steer blade Bucket | 2441589 | qty 1 | Springville | TENT | cust:  | notes:  | sg: On Hand
+184 Unit | Pending - Sales Order | AP-PFL4648 48" | 48" FORKS | 1190666K | qty 1 | Springville | TENT | cust:  | notes:  | sg: On Hand
+===== St__George_Loose_Attachments.csv
+40 Unit | Needs Review / Missing | K7130 | U27 Coupler | K7130-108 | qty  | St. George |  | cust:  | notes: RIMSS shows sold 2026-03-30 | sg: Review
+66 Unit | Unclear - Date in Status Column | K7872A |  | K7872A-2494074 | qty  | St. George |  | cust: RS Restoration | notes:  | sg: Review
+151 Single-Line Item | Unclear - Date in Status Column | AP-CL142LC | 42" SCL-Series Blade Bucket |  | qty 1 | St. George |  | cust: G&R Body  Corporation and Modern Utah La | notes: (2) Two buckets Deliver to Sandy store | sg: Review
+154 Single-Line Item | Needs Review / Missing | AP-CPF1242 |  | 1189587K | qty  | St. George |  | cust: SOLD Ramirez Brother | notes: Cory to TJ in Fillmore to delivery 6/17 | sg: Review
+171 Single-Line Item | Needs Review / Missing | QH16 |  | 2019143 | qty  | St. George |  | cust: Sold: Floyd Walch | notes:  | sg: Review
+174 Single-Line Item | Needs Review / Missing | BB1248 |  | 2478346 | qty  | St. George |  | cust: Sold to: Fred and Kathy Sorensen | notes:  | sg: Review
+175 Single-Line Item | Needs Review / Missing | BB1248 |  | 2378486 | qty  | St. George |  | cust: Sold to: Greg McCallon | notes:  | sg: Review
+179 Single-Line Item | Unclear - Date in Status Column | BB1260 |  | 2456061 | qty  | St. George |  | cust:  | notes:  | sg: Review
+180 Single-Line Item | Unclear - Date in Status Column | BB1260 |  | 2456062 | qty  | St. George |  | cust:  | notes:  | sg: Review
+181 Single-Line Item | Unclear - Date in Status Column | BB1260 |  | 2032134 | qty  | St. George |  | cust: Sold to Brandon Stiles | notes: SEND TO ST GEORGE NEXT TRUCK | sg: Review
+193 Single-Line Item | Unclear - Date in Status Column | GS0548 |  | 2531935 | qty  | St. George |  | cust: Sold to: Steve Biggs | notes: 2026-07-13 | sg: Review
+194 Single-Line Item | Unclear - Date in Status Column | STB1596 |  | 2516676 | qty  | St. George |  | cust: Snow Blade | notes:  | sg: Review
+218 Single-Line Item | Pending - Sales Order | BH92 |  | C5185 | qty  | St. George |  | cust: BD BULLOCK PROPERTY | notes: BH4982, BT300A | sg: On Hand
+222 Single-Line Item | Unclear - Date in Status Column | AP-HD80LC |  | 2382276 | qty  | St. George |  | cust: Sold to Hurricane City | notes: On Used SVL95 sn 33351 | sg: Review
+227 Single-Line Item | Unclear - Date in Status Column | AP-HD80LC |  |  | qty  | St. George |  | cust: Trans for Sandy 6/3/2026 | notes: Installed on SVL110-10609 | sg: Review
+239 Part | Unclear - See Original Status | AP-HD74LLC |  | 2380371 | qty  | St. George |  | cust:  | notes:  | sg: Review
+241 Single-Line Item | Unclear - See Original Status | AP-HD68LC |  | 2381597 | qty  | St. George |  | cust: INTERMOUNTAIN HEALTHCARE | notes:  | sg: Review
+242 Part | Unclear - See Original Status | AP-HD68LC |  | 2397470 | qty  | St. George |  | cust: SOLD WAYNE MULLEN | notes:  | sg: Review
+245 Single-Line Item | Unclear - Date in Status Column | AP-CL142LC | 42" SCL-Series Blade Bucket |  | qty  | St. George |  | cust: SUMMERHAYS LANDSCAPE & FARMS | notes: PLEASE TRANSFER TO SANDY - JORDAN | sg: Review
+247 Single-Line Item | Unclear - Date in Status Column | AP-CL236LC | No SN |  | qty  | St. George |  | cust: SS Coupler | notes:  | sg: Review
+257 Single-Line Item | Unclear - Date in Status Column | PFL2042 |  | 2455268 | qty  | St. George |  | cust: Sold to Brandon stiles | notes:  | sg: Review
+260 Single-Line Item | Unclear - Date in Status Column | PFL3048 |  | 2450077 | qty  | St. George |  | cust:  | notes:  | sg: Review
+261 Single-Line Item | Unclear - Date in Status Column | PFL3048 |  | 2450078 | qty  | St. George |  | cust: Sold to Tripple L Ranch | notes:  | sg: Review
+268 Single-Line Item | Unclear - Date in Status Column | AP-PFL4648 |  | 1189547K | qty  | St. George |  | cust: Sold to Hurricane City | notes:  | sg: Review
+282 Single-Line Item | Unclear - Date in Status Column | AP-SC6072 |  | 1208409K | qty  | St. George |  | cust: Sale Pending: Kolob Canyon | notes:  | sg: Review
+283 Single-Line Item | Unclear - Date in Status Column | AP-SRB1574 | Rock Bucket | 1139758K | qty  | St. George |  | cust: Provident Agriculture, LLC | notes: Transferred to Sandy | sg: Review

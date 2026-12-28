@@ -1,0 +1,1616 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head> <script type="text/javascript">
+/* <![CDATA[ */
+ var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,initializeOnLoaded:function(o){gform.domLoaded&&gform.scriptsLoaded?o():!gform.domLoaded&&gform.scriptsLoaded?window.addEventListener("DOMContentLoaded",o):document.addEventListener("gform_main_scripts_loaded",o)},hooks:{action:{},filter:{}},addAction:function(o,n,r,t){gform.addHook("action",o,n,r,t)},addFilter:function(o,n,r,t){gform.addHook("filter",o,n,r,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,n){gform.removeHook("action",o,n)},removeFilter:function(o,n,r){gform.removeHook("filter",o,n,r)},addHook:function(o,n,r,t,i){null==gform.hooks[o][n]&&(gform.hooks[o][n]=[]);var e=gform.hooks[o][n];null==i&&(i=n+"_"+e.length),gform.hooks[o][n].push({tag:i,callable:r,priority:t=null==t?10:t})},doHook:function(n,o,r){var t;if(r=Array.prototype.slice.call(r,1),null!=gform.hooks[n][o]&&((o=gform.hooks[n][o]).sort(function(o,n){return o.priority-n.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==n?t.apply(null,r):r[0]=t.apply(null,r)})),"filter"==n)return r[0]},removeHook:function(o,n,t,i){var r;null!=gform.hooks[o][n]&&(r=(r=gform.hooks[o][n]).filter(function(o,n,r){return!!(null!=i&&i!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][n]=r)}}); 
+/* ]]> */
+</script>
+<meta charset="utf-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>(()=>{class RocketLazyLoadScripts{constructor(){this.v="1.2.6",this.triggerEvents=["keydown","mousedown","mousemove","touchmove","touchstart","touchend","wheel"],this.userEventHandler=this.t.bind(this),this.touchStartHandler=this.i.bind(this),this.touchMoveHandler=this.o.bind(this),this.touchEndHandler=this.h.bind(this),this.clickHandler=this.u.bind(this),this.interceptedClicks=[],this.interceptedClickListeners=[],this.l(this),window.addEventListener("pageshow",(t=>{this.persisted=t.persisted,this.everythingLoaded&&this.m()})),this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",(t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))})),document.addEventListener("DOMContentLoaded",(()=>{this.k()})),this.delayedScripts={normal:[],async:[],defer:[]},this.trash=[],this.allJQueries=[]}p(t){document.hidden?t.t():(this.triggerEvents.forEach((e=>window.addEventListener(e,t.userEventHandler,{passive:!0}))),window.addEventListener("touchstart",t.touchStartHandler,{passive:!0}),window.addEventListener("mousedown",t.touchStartHandler),document.addEventListener("visibilitychange",t.userEventHandler))}_(){this.triggerEvents.forEach((t=>window.removeEventListener(t,this.userEventHandler,{passive:!0}))),document.removeEventListener("visibilitychange",this.userEventHandler)}i(t){"HTML"!==t.target.tagName&&(window.addEventListener("touchend",this.touchEndHandler),window.addEventListener("mouseup",this.touchEndHandler),window.addEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.addEventListener("mousemove",this.touchMoveHandler),t.target.addEventListener("click",this.clickHandler),this.L(t.target,!0),this.S(t.target,"onclick","rocket-onclick"),this.C())}o(t){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler),t.target.removeEventListener("click",this.clickHandler),this.L(t.target,!1),this.S(t.target,"rocket-onclick","onclick"),this.M()}h(){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler)}u(t){t.target.removeEventListener("click",this.clickHandler),this.L(t.target,!1),this.S(t.target,"rocket-onclick","onclick"),this.interceptedClicks.push(t),t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),this.M()}O(){window.removeEventListener("touchstart",this.touchStartHandler,{passive:!0}),window.removeEventListener("mousedown",this.touchStartHandler),this.interceptedClicks.forEach((t=>{t.target.dispatchEvent(new MouseEvent("click",{view:t.view,bubbles:!0,cancelable:!0}))}))}l(t){EventTarget.prototype.addEventListenerWPRocketBase=EventTarget.prototype.addEventListener,EventTarget.prototype.addEventListener=function(e,i,o){"click"!==e||t.windowLoaded||i===t.clickHandler||t.interceptedClickListeners.push({target:this,func:i,options:o}),(this||window).addEventListenerWPRocketBase(e,i,o)}}L(t,e){this.interceptedClickListeners.forEach((i=>{i.target===t&&(e?t.removeEventListener("click",i.func,i.options):t.addEventListener("click",i.func,i.options))})),t.parentNode!==document.documentElement&&this.L(t.parentNode,e)}D(){return new Promise((t=>{this.P?this.M=t:t()}))}C(){this.P=!0}M(){this.P=!1}S(t,e,i){t.hasAttribute&&t.hasAttribute(e)&&(event.target.setAttribute(i,event.target.getAttribute(e)),event.target.removeAttribute(e))}t(){this._(this),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",this.R.bind(this)):this.R()}k(){let t=[];document.querySelectorAll("script[type=rocketlazyloadscript][data-rocket-src]").forEach((e=>{let i=e.getAttribute("data-rocket-src");if(i&&!i.startsWith("data:")){0===i.indexOf("//")&&(i=location.protocol+i);try{const o=new URL(i).origin;o!==location.origin&&t.push({src:o,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(t){}}})),t=[...new Map(t.map((t=>[JSON.stringify(t),t]))).values()],this.T(t,"preconnect")}async R(){this.lastBreath=Date.now(),this.j(this),this.F(this),this.I(),this.W(),this.q(),await this.A(this.delayedScripts.normal),await this.A(this.delayedScripts.defer),await this.A(this.delayedScripts.async);try{await this.U(),await this.H(this),await this.J()}catch(t){console.error(t)}window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.D().then((()=>{this.O()})),this.N()}W(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach((t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)}))}async B(t){if(await this.G(),!0!==t.noModule||!("noModule"in HTMLScriptElement.prototype))return new Promise((e=>{let i;function o(){(i||t).setAttribute("data-rocket-status","executed"),e()}try{if(navigator.userAgent.indexOf("Firefox/")>0||""===navigator.vendor||this.CSPIssue)i=document.createElement("script"),[...t.attributes].forEach((t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),i.setAttribute(e,t.nodeValue))})),t.text&&(i.text=t.text),i.hasAttribute("src")?(i.addEventListener("load",o),i.addEventListener("error",(function(){i.setAttribute("data-rocket-status","failed-network"),e()})),setTimeout((()=>{i.isConnected||e()}),1)):(i.text=t.text,o()),t.parentNode.replaceChild(i,t);else{const i=t.getAttribute("data-rocket-type"),s=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",o),t.addEventListener("error",(i=>{this.CSPIssue&&i.target.src.startsWith("data:")?(console.log("WPRocket: data-uri blocked by CSP -> fallback"),t.removeAttribute("src"),this.B(t).then(e)):(t.setAttribute("data-rocket-status","failed-network"),e())})),s?(t.removeAttribute("data-rocket-src"),t.src=s):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}}catch(i){t.setAttribute("data-rocket-status","failed-transform"),e()}}));t.setAttribute("data-rocket-status","skipped")}async A(t){const e=t.shift();return e&&e.isConnected?(await this.B(e),this.A(t)):Promise.resolve()}q(){this.T([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}T(t,e){var i=document.createDocumentFragment();t.forEach((t=>{const o=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(o&&!o.startsWith("data:")){const s=document.createElement("link");s.href=o,s.rel=e,"preconnect"!==e&&(s.as="script"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(s.crossOrigin=!0),t.crossOrigin&&(s.crossOrigin=t.crossOrigin),t.integrity&&(s.integrity=t.integrity),i.appendChild(s),this.trash.push(s)}})),document.head.appendChild(i)}j(t){let e={};function i(i,o){return e[o].eventsToRewrite.indexOf(i)>=0&&!t.everythingLoaded?"rocket-"+i:i}function o(t,o){!function(t){e[t]||(e[t]={originalFunctions:{add:t.addEventListener,remove:t.removeEventListener},eventsToRewrite:[]},t.addEventListener=function(){arguments[0]=i(arguments[0],t),e[t].originalFunctions.add.apply(t,arguments)},t.removeEventListener=function(){arguments[0]=i(arguments[0],t),e[t].originalFunctions.remove.apply(t,arguments)})}(t),e[t].eventsToRewrite.push(o)}function s(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o||function(){},set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}o(document,"DOMContentLoaded"),o(window,"DOMContentLoaded"),o(window,"load"),o(window,"pageshow"),o(document,"readystatechange"),s(document,"onreadystatechange"),s(window,"onload"),s(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}F(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map((t=>"load"===t||0===t.indexOf("load.")?"rocket-jquery-load":t)).join(" ")}function o(o){function s(t){const e=o.fn[t];o.fn[t]=o.fn.init.prototype[t]=function(){return this[0]===window&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach((t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e}))),e.apply(this,arguments),this}}o&&o.fn&&!t.allJQueries.includes(o)&&(o.fn.ready=o.fn.init.prototype.ready=function(e){return t.domReadyFired?e.bind(document)(o):document.addEventListener("rocket-DOMContentLoaded",(()=>e.bind(document)(o))),o([])},s("on"),s("one"),t.allJQueries.push(o)),e=o}o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}async H(t){const e=document.querySelector("script[data-webpack]");e&&(await async function(){return new Promise((t=>{e.addEventListener("load",t),e.addEventListener("error",t)}))}(),await t.K(),await t.H(t))}async U(){this.domReadyFired=!0;try{document.readyState="interactive"}catch(t){}await this.G(),document.dispatchEvent(new Event("rocket-readystatechange")),await this.G(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.G(),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this.G(),window.dispatchEvent(new Event("rocket-DOMContentLoaded"))}async J(){try{document.readyState="complete"}catch(t){}await this.G(),document.dispatchEvent(new Event("rocket-readystatechange")),await this.G(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.G(),window.dispatchEvent(new Event("rocket-load")),await this.G(),window.rocketonload&&window.rocketonload(),await this.G(),this.allJQueries.forEach((t=>t(window).trigger("rocket-jquery-load"))),await this.G();const t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this.G(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted}),this.windowLoaded=!0}m(){document.onreadystatechange&&document.onreadystatechange(),window.onload&&window.onload(),window.onpageshow&&window.onpageshow({persisted:this.persisted})}I(){const t=new Map;document.write=document.writeln=function(e){const i=document.currentScript;i||console.error("WPRocket unable to document.write this: "+e);const o=document.createRange(),s=i.parentElement;let n=t.get(i);void 0===n&&(n=i.nextSibling,t.set(i,n));const c=document.createDocumentFragment();o.setStart(c,0),c.appendChild(o.createContextualFragment(e)),s.insertBefore(c,n)}}async G(){Date.now()-this.lastBreath>45&&(await this.K(),this.lastBreath=Date.now())}async K(){return document.hidden?new Promise((t=>setTimeout(t))):new Promise((t=>requestAnimationFrame(t)))}N(){this.trash.forEach((t=>t.remove()))}static run(){const t=new RocketLazyLoadScripts;t.p(t)}}RocketLazyLoadScripts.run()})();</script>
+
+
+<meta name="google-site-verification" content="UX2F4XMBOOARyWf6KErl-mNOp94pDFDiuvvqNWoYdq4" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="Webflow">
+	
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v21.8 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>All Hour Locksmith Salt Lake City, UT Locksmith Services</title><link rel="preload" data-rocket-preload as="style" href="https://fonts.googleapis.com/css?family=Open%20Sans%3A400&#038;display=swap" /><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open%20Sans%3A400&#038;display=swap" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open%20Sans%3A400&#038;display=swap" /></noscript><link rel="preload" data-rocket-preload as="image" href="https://allhourlocksmith.com/wp-content/uploads/all-hour-locksmith-transparent-logo.png" fetchpriority="high">
+	<meta name="description" content="Quick &amp; affordable residential, commercial and automotive 24hr locksmith in Salt Lake City, UT and the surrounding areas. Call (801) 833-3220" />
+	<link rel="canonical" href="http://allhourlocksmith.com" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="All Hour Locksmith Salt Lake City, UT Locksmith Services" />
+	<meta property="og:description" content="Quick &amp; affordable residential, commercial and automotive 24hr locksmith in Salt Lake City, UT and the surrounding areas. Call (801) 833-3220" />
+	<meta property="og:url" content="http://allhourlocksmith.com" />
+	<meta property="og:site_name" content="All Hour Locksmith - Salt Lake City UT Locksmith Services" />
+	<meta property="article:modified_time" content="2025-09-18T19:05:22+00:00" />
+	<meta property="og:image" content="https://allhourlocksmith.com/wp-content/uploads/allhourlocksmith-salt-lake-city-utah-e1701629798707.jpg" />
+	<meta property="og:image:width" content="57" />
+	<meta property="og:image:height" content="107" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content="Salt Lake City Locksmith" />
+	<meta name="twitter:image" content="https://allhourlocksmith.com/wp-content/uploads/AllHourLocksmith-Satisfaction-Guaranteed-icon.png" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://allhourlocksmith.com/","url":"http://allhourlocksmith.com","name":"All Hour Locksmith Salt Lake City, UT Locksmith Services","isPartOf":{"@id":"https://allhourlocksmith.com/#website"},"about":{"@id":"https://allhourlocksmith.com/#organization"},"primaryImageOfPage":{"@id":"http://allhourlocksmith.com#primaryimage"},"image":{"@id":"http://allhourlocksmith.com#primaryimage"},"thumbnailUrl":"https://allhourlocksmith.com/wp-content/uploads/AllHourLocksmith-Satisfaction-Guaranteed-icon.png","datePublished":"2015-04-09T12:06:46+00:00","dateModified":"2025-09-18T19:05:22+00:00","description":"Quick & affordable residential, commercial and automotive 24hr locksmith in Salt Lake City, UT and the surrounding areas. Call (801) 833-3220","breadcrumb":{"@id":"http://allhourlocksmith.com#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["http://allhourlocksmith.com"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"http://allhourlocksmith.com#primaryimage","url":"https://allhourlocksmith.com/wp-content/uploads/AllHourLocksmith-Satisfaction-Guaranteed-icon.png","contentUrl":"https://allhourlocksmith.com/wp-content/uploads/AllHourLocksmith-Satisfaction-Guaranteed-icon.png","width":200,"height":203},{"@type":"BreadcrumbList","@id":"http://allhourlocksmith.com#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://allhourlocksmith.com/#website","url":"https://allhourlocksmith.com/","name":"All Hour Locksmith - Salt Lake City UT Locksmith Services","description":"All Hour Locksmith in Salt Lake City, Utah","publisher":{"@id":"https://allhourlocksmith.com/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://allhourlocksmith.com/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://allhourlocksmith.com/#organization","name":"All Hour Locksmith","url":"https://allhourlocksmith.com/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://allhourlocksmith.com/#/schema/logo/image/","url":"http://allhourlocksmith.com/wp-content/uploads/2015/04/home-slide2.png","contentUrl":"http://allhourlocksmith.com/wp-content/uploads/2015/04/home-slide2.png","width":630,"height":281,"caption":"All Hour Locksmith"},"image":{"@id":"https://allhourlocksmith.com/#/schema/logo/image/"}}]}</script>
+	<meta name="msvalidate.01" content="FB2D06905F5A458158474ED2BB56C10B" />
+	<!-- / Yoast SEO plugin. -->
+
+
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="All Hour Locksmith - Salt Lake City UT Locksmith Services &raquo; Feed" href="https://allhourlocksmith.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="All Hour Locksmith - Salt Lake City UT Locksmith Services &raquo; Comments Feed" href="https://allhourlocksmith.com/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="All Hour Locksmith - Salt Lake City UT Locksmith Services &raquo; Home Comments Feed" href="https://allhourlocksmith.com/sample-page/feed/" />
+		<!-- This site uses the Google Analytics by MonsterInsights plugin v8.23.1 - Using Analytics tracking - https://www.monsterinsights.com/ -->
+		<!-- Note: MonsterInsights is not currently configured on this site. The site owner needs to authenticate with Google Analytics in the MonsterInsights settings panel. -->
+					<!-- No tracking code set -->
+				<!-- / Google Analytics by MonsterInsights -->
+		<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://allhourlocksmith.com/wp-includes/css/dist/block-library/style.min.css?ver=6.6.12' type='text/css' media='all' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link data-minify="1" rel='stylesheet' id='rs-plugin-settings-css' href='https://allhourlocksmith.com/wp-content/cache/background-css/allhourlocksmith.com/wp-content/cache/min/1/wp-content/plugins/revslider/public/assets/css/settings.css?ver=1790983388&wpr_t=1796007532' type='text/css' media='all' />
+<style id='rs-plugin-settings-inline-css' type='text/css'>
+#rs-demo-id {}
+</style>
+<link data-minify="1" rel='stylesheet' id='rt-fontawsome-css' href='https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/plugins/the-post-grid/assets/vendor/font-awesome/css/font-awesome.min.css?ver=1790983388' type='text/css' media='all' />
+<link rel='stylesheet' id='rt-tpg-css' href='https://allhourlocksmith.com/wp-content/cache/background-css/allhourlocksmith.com/wp-content/plugins/the-post-grid/assets/css/thepostgrid.min.css?ver=7.7.12&wpr_t=1796007532' type='text/css' media='all' />
+<link rel='stylesheet' id='wpcf7-redirect-script-frontend-css' href='https://allhourlocksmith.com/wp-content/plugins/wpcf7-redirect/build/css/wpcf7-redirect-frontend.min.css?ver=1.1' type='text/css' media='all' />
+<link data-minify="1" rel='stylesheet' id='brb-public-main-css-css' href='https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/plugins/business-reviews-bundle/assets/css/public-main.css?ver=1790983388' type='text/css' media='all' />
+<link data-minify="1" rel='stylesheet' id='site-style-css' href='https://allhourlocksmith.com/wp-content/cache/background-css/allhourlocksmith.com/wp-content/cache/min/1/wp-content/themes/allhour/style.css?ver=1790983388&wpr_t=1796007532' type='text/css' media='all' />
+<link data-minify="1" rel='stylesheet' id='responsive-css' href='https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/themes/allhour/css/responsive.css?ver=1790983388' type='text/css' media='all' />
+<style id='rocket-lazyload-inline-css' type='text/css'>
+.rll-youtube-player{position:relative;padding-bottom:56.23%;height:0;overflow:hidden;max-width:100%;}.rll-youtube-player:focus-within{outline: 2px solid currentColor;outline-offset: 5px;}.rll-youtube-player iframe{position:absolute;top:0;left:0;width:100%;height:100%;z-index:100;background:0 0}.rll-youtube-player img{bottom:0;display:block;left:0;margin:auto;max-width:100%;width:100%;position:absolute;right:0;top:0;border:none;height:auto;-webkit-transition:.4s all;-moz-transition:.4s all;transition:.4s all}.rll-youtube-player img:hover{-webkit-filter:brightness(75%)}.rll-youtube-player .play{height:100%;width:100%;left:0;top:0;position:absolute;background:var(--wpr-bg-9695ac30-bdda-44c9-bc51-af3ef7cabf05) no-repeat center;background-color: transparent !important;cursor:pointer;border:none;}
+</style>
+<script type="text/javascript" src="https://allhourlocksmith.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js" data-rocket-defer defer></script>
+<script type="text/javascript" src="https://allhourlocksmith.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js" data-rocket-defer defer></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/themes/allhour/js/cufon-yui.js?ver=1790983388" id="cufon-yui-js" data-rocket-defer defer></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/themes/allhour/js/Anivers_400.font.js?ver=1790983388" id="anivers_font-js" data-rocket-defer defer></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/themes/allhour/js/jqueryslidemenu.js?ver=1790983388" id="jquery-slidemenu-js" data-rocket-defer defer></script>
+<script data-minify="1" type="text/javascript" src="https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/themes/allhour/js/jquery.cycle.js?ver=1790983388" id="jquery-cycle-js" data-rocket-defer defer></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/themes/allhour/js/slimbox2.js?ver=1790983388" id="slimbox-js" data-rocket-defer defer></script>
+<script data-minify="1" type="text/javascript" src="https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/themes/allhour/js/jquery.flexslider.js?ver=1790983388" id="flexslider-js" data-rocket-defer defer></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/themes/allhour/js/custom.js?ver=1790983388" id="custom-js" data-rocket-defer defer></script>
+<script type="text/javascript" src="https://allhourlocksmith.com/wp-content/plugins/revslider/public/assets/js/jquery.themepunch.tools.min.js?ver=5.4.8.3" id="tp-tools-js" data-rocket-defer defer></script>
+<script type="text/javascript" src="https://allhourlocksmith.com/wp-content/plugins/revslider/public/assets/js/jquery.themepunch.revolution.min.js?ver=5.4.8.3" id="revmin-js" data-rocket-defer defer></script>
+<script type="text/javascript" id="brb-public-main-js-js-extra">
+/* <![CDATA[ */
+var brb_vars = {"ajaxurl":"https:\/\/allhourlocksmith.com\/wp-admin\/admin-ajax.php","gavatar":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/business-reviews-bundle\/assets\/img\/google_avatar.png"};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" defer="defer" data-rocket-src="https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/plugins/business-reviews-bundle/assets/js/public-main.js?ver=1790983388" id="brb-public-main-js-js"></script>
+<link rel="https://api.w.org/" href="https://allhourlocksmith.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://allhourlocksmith.com/wp-json/wp/v2/pages/2" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://allhourlocksmith.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.6.12" />
+<link rel='shortlink' href='https://allhourlocksmith.com/' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://allhourlocksmith.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fallhourlocksmith.com%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://allhourlocksmith.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fallhourlocksmith.com%2F&#038;format=xml" />
+<!-- HFCM by 99 Robots - Snippet # 1: Organization Schema -->
+<script type="application/ld+json">
+{
+        "@context": "http://schema.org",
+        "@type": "Organization",
+        "name": "All Hour Locksmith ",
+        "description": "All Hour Locksmith is a locally owned and operated, 24/7 mobile emergency locksmith company, serving people across the valley and Salt Lake City area. We are a full service 24/7 mobile locksmith company providing fast, emergency, same-day locksmith services to customers in Salt Lake City and the Surrounding Area. Our professional technicians are friendly, reliable and honest! We believe in affordable services and high quality workmanship. When you call All Hour Locksmith you can rest easy knowing that you will get the best price and a true final quote for what you will be charged.  All Hour Locksmith is a name you can trust. Dedication to customer satisfaction is our top priority. Whether you’re locked out of your car, home, or business, whether you lost your keys at three o’clock in the morning or at three o’clock in the afternoon, All Hour Locksmith will be there for you! We strive to be the only mobile locksmith service you’ll ever need again. Let us prove it to you!",
+        "url": "http://allhourlocksmith.com/",
+        "telephone": "(801) 833-3220",
+        "sameAs": ["https://www.youtube.com/@AllHourLocksmithSaltLakeCity/"],
+        "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "USA"
+        }
+}
+</script>
+
+<!-- /end HFCM by 99 Robots -->
+<!-- HFCM by 99 Robots - Snippet # 3: Google Analytics -->
+<!-- Google Tag Manager -->
+<script type="rocketlazyloadscript">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TMVFWGG');</script>
+<!-- End Google Tag Manager -->
+<!-- /end HFCM by 99 Robots -->
+<!-- HFCM by 99 Robots - Snippet # 5: GSC -->
+<meta name="google-site-verification" content="TUrUNZ0WnrXZ9P2DXlOgDfiNxOw_cBqlU5o5zVeZu4s" />
+<!-- /end HFCM by 99 Robots -->
+<!-- HFCM by 99 Robots - Snippet # 7: custom_css -->
+<style>
+.rttpg-fullwidth-page {
+    width: 960px;
+    margin: auto;
+		padding-top:60px;
+}
+	.post-title{
+		font-size:35px;
+		line-height:1.3em;
+	}
+	.mobile-phone{
+			display:none;
+		}
+	.grecaptcha-badge{
+		display:none;
+	}
+	@media (max-width:980px){
+		.post-title{
+		font-size:20px;
+		line-height:1.3em;
+	}
+		.rttpg-fullwidth-page {
+    width: 90%;
+    margin: auto;
+		padding-top:60px;
+}
+/* 		.mobile-phone{
+			display:block;
+			position: fixed;
+			bottom: 10px;
+			background: #febc1f;
+			border-radius: 50px;
+			left: 20px;
+			padding: 7px 10px;
+			z-index: 9999;
+		}
+		.mobile-phone>img{
+			width:40px;
+		} */
+	}
+	@media only screen and (max-width: 768px) {
+    .rttpg-fullwidth-page {
+        width: 80% !important;
+        margin: auto;
+        padding: 0 20px !important;
+    }
+		
+}
+</style>
+<!-- /end HFCM by 99 Robots -->
+
+		<script type="rocketlazyloadscript">window.addEventListener('DOMContentLoaded', function() {
+
+			jQuery(window).on('elementor/frontend/init', function () {
+				var previewIframe = jQuery('#elementor-preview-iframe').get(0);
+
+				// Attach a load event listener to the preview iframe
+				jQuery(previewIframe).on('load', function () {
+					var tpg_selector = tpg_str_rev("nottub-tropmi-gpttr nottub-aera-noitces-dda-rotnemele");
+
+					var logo = "https://allhourlocksmith.com/wp-content/plugins/the-post-grid";
+					var log_path = "/assets/images/icon-40x40.svg"; //tpg_str_rev("gvs.04x04-noci/segami/stessa/");
+
+					jQuery('<div class="' + tpg_selector + '" style="vertical-align: bottom;margin-left: 5px;"><img src="' + logo + log_path + '" alt="TPG"/></div>').insertBefore(".elementor-add-section-drag-title");
+				});
+
+			});
+		});</script>
+		<style>
+			:root {
+				--tpg-primary-color: #0d6efd;
+				--tpg-secondary-color: #0654c4;
+				--tpg-primary-light: #c4d0ff
+			}
+
+					</style>
+
+		<meta name="generator" content="Powered by Slider Revolution 5.4.8.3 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface." />
+<link rel="icon" href="https://allhourlocksmith.com/wp-content/uploads/cropped-fav-150x150.png" sizes="32x32" />
+<link rel="icon" href="https://allhourlocksmith.com/wp-content/uploads/cropped-fav-300x300.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://allhourlocksmith.com/wp-content/uploads/cropped-fav-300x300.png" />
+<meta name="msapplication-TileImage" content="https://allhourlocksmith.com/wp-content/uploads/cropped-fav-300x300.png" />
+<script type="text/javascript">function setREVStartSize(e){									
+						try{ e.c=jQuery(e.c);var i=jQuery(window).width(),t=9999,r=0,n=0,l=0,f=0,s=0,h=0;
+							if(e.responsiveLevels&&(jQuery.each(e.responsiveLevels,function(e,f){f>i&&(t=r=f,l=e),i>f&&f>r&&(r=f,n=e)}),t>r&&(l=n)),f=e.gridheight[l]||e.gridheight[0]||e.gridheight,s=e.gridwidth[l]||e.gridwidth[0]||e.gridwidth,h=i/s,h=h>1?1:h,f=Math.round(h*f),"fullscreen"==e.sliderLayout){var u=(e.c.width(),jQuery(window).height());if(void 0!=e.fullScreenOffsetContainer){var c=e.fullScreenOffsetContainer.split(",");if (c) jQuery.each(c,function(e,i){u=jQuery(i).length>0?u-jQuery(i).outerHeight(!0):u}),e.fullScreenOffset.split("%").length>1&&void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0?u-=jQuery(window).height()*parseInt(e.fullScreenOffset,0)/100:void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0&&(u-=parseInt(e.fullScreenOffset,0))}f=u}else void 0!=e.minHeight&&f<e.minHeight&&(f=e.minHeight);e.c.closest(".rev_slider_wrapper").css({height:f})					
+						}catch(d){console.log("Failure at Presize of Slider:"+d)}						
+					};</script>
+		<style type="text/css" id="wp-custom-css">
+			.MkAAMwicgNNj4NNMzYGYWwj3TNTNzuj MkAAMwicgNNj4NNMzYGYWwj3TNTNzujtheme--light,
+.npf{display: none !important}
+
+
+
+.videoWrapper {
+	position: relative;
+	padding-bottom: 56.25%; /* 16:9 */
+	padding-top: 25px;
+	height: 0;
+}
+.videoWrapper iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
+
+
+
+
+.one_third li {font-size: 15px!important;}
+
+
+.wpcf7 form .wpcf7-response-output {
+    /* display:none; */
+    border: 2px solid #00a0d200!important;
+}
+
+
+
+/* Review Stream 
+
+div#reviewstream {
+    padding-left: 10px!important;
+    padding-right: 10px!important;
+}
+*/
+
+.reviewmgr-stream {
+    padding-right: 10px!important;
+    padding-left: 10px!important;
+}
+
+
+.review, .review a {font-size: 16px!important;}
+
+
+div.review .review-link {font-size: 16px!important;}
+
+.minimal div.review .review-link a {font-size: 16px!important;}
+
+.minimal div.review .review-text .review-text-inner {font-size: 16px!important;}
+
+
+/* HTML Sitemap */
+
+.wsp-container {margin-top: 50px;}
+h2.wsp-pages-title {display: none;}
+
+/* Privacy and Terms pages */
+
+.page-id-65 .header-contact, .page-id-62 .header-contact {display: none;}
+
+
+
+/* Services page - related services section */
+
+.page-id-71 h2#rs, .page-id-71 div#nftsp {display: none;}
+
+
+/* Menu Font Size */
+
+.jqueryslidemenu ul li a {
+    font-size: 16px;
+}
+
+
+.jqueryslidemenu ul li a {
+    padding: 0 8px 15px 8px!important;
+}
+
+/* View more reviews */
+a#fullstream {color: #ffbd20!important;}
+
+.page-id-90 div#youreviewsection {display: none;}
+
+.page-id-90 .bd-line {display: none;}
+
+
+/* Related Services */
+
+#related {
+display:inline-block;width:48%;vertical-align:top;
+}
+
+/* Reviews in footer */
+
+div#youreviewtitle {
+    text-align: center;
+    padding: 30px 0px 30px 0px;
+}
+
+div#youreviewtitle h3 {
+    font-size: 24px;
+    font-weight: 300;
+    color: #ffbd20;
+}
+
+div#youreviewrow {
+    display: inline-block;
+    width: 48%;
+	  vertical-align:top;
+}
+
+
+div#youreviewsection {text-align: center;}
+
+body {font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 16px!important;
+    line-height: 20px!important;
+}
+
+
+#phone {
+    margin: 20px 0 0 0;
+   /* background-image: none!important; */
+  
+}
+
+
+#phone a {
+	margin-top: 20px!important;
+    display: block;
+    height: auto!important;
+    text-indent: 0px;
+    font-size: 32px;
+    color: #ffbd20;
+    width: auto!important;
+    border-bottom: none;
+}
+
+
+/*
+p {
+    font-size: 15px;
+    line-height: 19px;
+}
+
+*/
+
+a#locked:hover {opacity: .7;}
+
+a:hover {opacity: .7;}
+
+.videoWrapper {
+	position: relative;
+	padding-bottom: 56.25%; /* 16:9 */
+	padding-top: 25px;
+	height: 0;
+}
+.videoWrapper iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
+
+
+
+/* Slider css */ 
+body.home #hheader {
+	max-width: initial;
+}
+
+a.sliderbutton {
+    display: block;
+    margin-top: 20px!important;
+    color: #fff;
+    font-style: italic;
+    text-decoration: none;
+}
+
+a.sliderbutton:hover {text-decoration: underline;}
+
+
+#sliderbg {
+    background-color: rgba(66, 67, 68, 0.85);
+    padding: 24px 34px;
+    /* border-radius: 7px; */
+    color: #ffffff;
+/*     font-family: 'Roboto',Arial,sans-serif!important; */
+    text-align:center!important;
+/*     margin-top:45px!important; */
+
+}
+
+
+h1.slider {
+    color: #fff!important;
+    text-shadow: 3px 3px 0px rgba(0, 0, 0, 0.39);
+    font-size:40px;
+}
+
+
+
+div#sliderbg i {
+    font-style: normal;
+    font-weight: 400!important;
+    font-size: 1.4em!important;
+}
+
+
+
+div#sliderbg span {
+    font-size:1.7em!important;
+    margin-top: 5px!important;
+    line-height: 1.4em!important;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.39);
+    font-weight: 300!important;
+    display: block!important;
+}
+
+
+
+strong.slider {
+    color: #fff!important;
+    text-shadow: 3px 3px 0px rgba(0, 0, 0, 0.39);
+    font-size:2.6em!important;
+    font-weight: 500!important;
+    margin-bottom: 0px!important;
+    display: block;
+   /* line-height:2em!important; */
+	    line-height: 1.2em!important;
+	 text-transform: uppercase;
+}
+
+h1.slider {
+    color: #fff!important;
+    text-shadow: 3px 3px 0px rgba(0, 0, 0, 0.39);
+    font-size: 40px;
+	    font-family: 'Roboto',Arial,sans-serif!important;
+    font-weight: 500!important;
+    color: #f79021!important;
+}
+
+
+/* Footer City links */
+
+
+div#footer .one_fourth li a {font-size:15px!important;}
+
+
+
+/* Sidebar links on sub pages */
+
+
+.box-list {
+    font-size: 16px!important;
+}
+.box-list li a {font-size: 16px!important;}
+	
+
+
+/* End slider css */ 
+
+
+@media only screen and  (max-width: 1050px) {
+    
+	
+strong.slider {font-size: 3.5em!important;} 
+	
+div#sliderbg span {font-size: 2.5em!important;}
+
+
+div#sliderbg i {
+    font-size: 2em!important;
+    display: block;
+    margin-top: 10px!important;
+    margin-bottom: 10px!Important;
+}
+
+#sliderbg {margin-top: 0px!important;}
+	
+}
+
+
+@media only screen and  (max-width: 768px) {
+
+li#menu-item-206 {margin-top: 20px;}
+	
+li#menu-item-55 ul.sub-menu {margin-top: 25px!important;}
+	
+.jqueryslidemenu ul li ul li a {font-size: 15px!important;padding-left:10px;}
+	
+li#menu-item-357 a {padding-left: 20px!important;}
+	
+	
+div#phone {margin-top: 10px!important;}
+	.rttpg-fullwidth-page {
+    width: 100%;
+    margin: auto;
+		padding:0 20px !important; 
+}
+}
+
+
+
+@media only screen and  (max-width: 700px) {
+
+	#related {display: block!important;width:100%!important;}
+	
+	div#youreviewrow {display:block;width:100%;}
+	
+
+}
+
+
+@media only screen and  (max-width: 639px) {
+	
+	
+	
+		.widthfull {
+		width:100%!important;
+		display:block!important;
+		float:none!important
+}
+
+	
+	.ahls {
+   display: inline-block;
+   margin-left: 20px;
+	}
+	
+}
+
+
+
+@media only screen and  (max-width: 500px) {
+	
+	
+
+#phone a {font-size: 32px!important;margin-top: 5px!important;}
+	
+#phone {margin: 5px 0 0 0!important;}
+
+strong.slider {font-size:18px!important;}
+	
+div#sliderbg span {font-size:15px!important;}
+
+
+div#sliderbg i {
+    font-size: 16px!important;
+    display: block;
+    margin-top: 10px!important;
+    margin-bottom: 10px!Important;
+}
+
+#sliderbg {margin-top: 0px!important;}
+	
+div#slide-20-layer-1 div#sliderbg {margin-left: -170px!important;}
+	
+div#slide-21-layer-1 div#sliderbg {margin-left: -160px!important;}
+	
+div#slide-22-layer-1 div#sliderbg {margin-left: -200px!important;}
+	
+	
+div#slide-23-layer-1 div#sliderbg {margin-left: -40px!important;}
+	
+	
+}
+
+
+
+
+@media (max-width: 479px) and (min-width: 320px) {
+	
+	
+  #inner-content {text-align: left!important;}
+	
+ .one_third, .one_third_last,      .one_fourth, .one_fourth_last { font-size: 15px!important; }
+	
+ .header-contact {width: 280px;}
+
+	
+	
+}
+
+.button{
+	font-size: 14px !important;
+	color:black;
+	padding: 10px 25px;
+	background-color:  #FFBD20!important;
+} 
+
+.gform_footer {
+	margin-top: 0px !important;
+	margin-bottom: 0px !important;
+ padding-top: 0px !important;
+	padding-bottom: 0px !important;
+}
+
+.gform_body p{
+	margin:0 !important;
+	padding: 0 !important;
+	
+}
+.gform_body input {
+	color: #000 !important;
+}
+
+		</style>
+		<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript><!-- <script type="rocketlazyloadscript" data-rocket-type="text/javascript">
+	Cufon.replace('h1, h2, a.call_us', { fontFamily: 'Anivers' });
+</script> -->
+
+
+
+	
+
+<style id="wpr-lazyload-bg-container"></style><style id="wpr-lazyload-bg-exclusion">.tp-loader.spinner0{--wpr-bg-c0c19dfd-6a7d-41b4-91a6-d49456f48e36: url('https://allhourlocksmith.com/wp-content/plugins/revslider/public/assets/assets/loader.gif');}.tp-loader.spinner5{--wpr-bg-e471a254-a1e8-40b6-9e30-271e95bc9bda: url('https://allhourlocksmith.com/wp-content/plugins/revslider/public/assets/assets/loader.gif');}</style>
+<noscript>
+<style id="wpr-lazyload-bg-nostyle">.tp-dottedoverlay.twoxtwo{--wpr-bg-97ef768c-94db-430e-8fb9-9ca1c831ae61: url('https://allhourlocksmith.com/wp-content/plugins/revslider/public/assets/assets/gridtile.png');}.tp-dottedoverlay.twoxtwowhite{--wpr-bg-8444fa99-de26-4061-9e84-9df6bcdf6143: url('https://allhourlocksmith.com/wp-content/plugins/revslider/public/assets/assets/gridtile_white.png');}.tp-dottedoverlay.threexthree{--wpr-bg-b330d19d-1519-4c30-a7b3-d489bae78728: url('https://allhourlocksmith.com/wp-content/plugins/revslider/public/assets/assets/gridtile_3x3.png');}.tp-dottedoverlay.threexthreewhite{--wpr-bg-c4c253c6-4270-47a8-aeda-69ec69d4d1ef: url('https://allhourlocksmith.com/wp-content/plugins/revslider/public/assets/assets/gridtile_3x3_white.png');}.caption.slidelink a div,.tp-caption.slidelink a div{--wpr-bg-5455fe86-ffdd-4312-b23b-f914f2fe85ba: url('https://allhourlocksmith.com/wp-content/plugins/revslider/public/assets/assets/coloredbg.png');}.tp-caption.slidelink a span{--wpr-bg-3ee1cf5c-1482-4350-800e-e018eecbd08f: url('https://allhourlocksmith.com/wp-content/plugins/revslider/public/assets/assets/coloredbg.png');}span.more-loading{--wpr-bg-c6331289-f9e8-4f38-853a-587c93481ce2: url('https://allhourlocksmith.com/wp-content/plugins/the-post-grid/assets/images/loading.gif');}#nav a{--wpr-bg-3a908433-c84d-48d3-840b-d23425994cd6: url('https://allhourlocksmith.com/wp-content/themes/allhour/images/slide_bullet.png');}.header-contact{--wpr-bg-cf08d0f1-e5c2-456a-b245-08ee5613999e: url('https://allhourlocksmith.com/wp-content/themes/allhour/images/hcontact_bg.png');}.lbLoading{--wpr-bg-dcb87ed5-80e5-4911-87a3-a61d3b7dd89b: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/slimbox/loading.gif');}#lbPrevLink:hover{--wpr-bg-2ca5f64e-99b9-4011-ab50-0ad0725a7827: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/slimbox/prevlabel.gif');}#lbNextLink:hover{--wpr-bg-e049eb3d-896f-4593-96ff-3aef8bea0c78: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/slimbox/nextlabel.gif');}#lbCloseLink{--wpr-bg-20e70cbf-ab70-47b3-8e87-1ed00c48d2c0: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/slimbox/closelabel.gif');}#logo a{--wpr-bg-7ef3b361-1de0-4e1b-8091-594bd805bdaa: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/logo.png');}.search-input-bg{--wpr-bg-64f3b1ff-0259-4db4-ae2c-82e524f2ef7d: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/search_bg.gif');}.ln-calendar{--wpr-bg-1e3fc2a1-4648-461d-9603-8cc255207622: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/calendar_icon.gif');}.form-button{--wpr-bg-0c9aba22-c075-4eba-a51b-45ac2354838f: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/bg_button_a.png');}.form-button span{--wpr-bg-7884997b-5db9-464b-baab-45ef579693f0: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/bg_button_span.png');}.box-top{--wpr-bg-97de9579-9312-4ed7-8c7d-e33020d5ef3b: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/box_top.png');}.box-bottom{--wpr-bg-0d46137d-f8f7-4f4f-87d8-4ed8395a1668: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/box_bottom.png');}.pdf-icon{--wpr-bg-7bc73512-d45b-451b-a1a4-d7faf45aa5ad: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/pdf_icon.png');}a.button{--wpr-bg-9538cb98-87d0-44ef-8207-a24bbcc4e429: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/bg_button_a.png');}a.button span{--wpr-bg-cfeed17a-64d2-4865-8bca-50ab74fe4535: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/bg_button_span.png');}.box-list li a{--wpr-bg-33a8b15f-2916-465d-be17-87d4c5c7abb2: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/nav_arrow.gif');}.box-list li a:hover,.box-list .bl-active a{--wpr-bg-5b30be81-e3ee-4aee-8c05-ef9366379191: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/nav_arrow.gif');}.cinput-bg{--wpr-bg-a515a7c2-6d45-4c65-b207-35333903f73e: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/comment_input_bg.gif');}.ctxtarea-bg{--wpr-bg-2a0e2524-d8a8-43a8-a338-d3c9fe716b80: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/textarea_bg.gif');}.slide-control{--wpr-bg-79408e94-126a-4b58-b82b-f3bcbd86eb4d: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/slide_control.gif');}.sc-arrow{--wpr-bg-1e66978f-b47c-4d0f-abac-696bab69dd52: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/service_arrow.gif');}.active{--wpr-bg-e98bcc40-17e7-4958-a1d5-913edc327b3c: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/service_arrow.gif');}.scontent-box ul li{--wpr-bg-27f0d5f7-a217-427a-b0ec-ec4d707fb5b0: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/list_bullet.gif');}.ctinput-bg{--wpr-bg-1399e860-5323-4c3e-bdbc-e755e3be048c: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/contact_input_bg.gif');}.cttxtarea-bg{--wpr-bg-73efcb86-e002-43b3-87f4-4c2ff22ad136: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/contact_textarea_bg.gif');}.tbl thead tr .thead-leftc{--wpr-bg-1d6e5097-cd2e-4008-a37d-3e13a51a9dfb: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/tbl_left_rounded.gif');}.tbl thead tr .thead-rightc{--wpr-bg-49a88913-8bc4-4036-9816-41584708e1e9: url('https://allhourlocksmith.com/wp-content/themes/allhour/css/dark_yellow/tbl_right_rounded.gif');}.flex-control-nav li a{--wpr-bg-f55842cb-fee6-47fa-a400-634533a57159: url('https://allhourlocksmith.com/wp-content/themes/allhour/images/slide_bullet.png');}.flex-control-nav li a.flex-active,.flex-control-nav li a:hover{--wpr-bg-2085e9b3-3031-4ef0-b760-1ce2b5d6606d: url('https://allhourlocksmith.com/wp-content/themes/allhour/images/slide_bullet.png');}.cfg-loading{--wpr-bg-e0299c00-3409-4b7b-918a-1b3265ed09df: url('https://allhourlocksmith.com/wp-content/themes/img/loading.gif');}.gform_wrapper.gravity-theme .chosen-container-single .chosen-single abbr{--wpr-bg-24315911-e927-4a17-82f8-48ef52129428: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/legacy/css/chosen-sprite.png');}.gform_wrapper.gravity-theme .chosen-container-single .chosen-single div b{--wpr-bg-f711381c-13ae-4c78-b1ed-e3fbe51be39c: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/legacy/css/chosen-sprite.png');}.gform_wrapper.gravity-theme .chosen-container-single .chosen-search input[type=text]{--wpr-bg-8192116d-befa-4dc3-be1c-78c155e4166f: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/legacy/css/chosen-sprite.png');}.gform_wrapper.gravity-theme .chosen-container-multi .chosen-choices li.search-choice .search-choice-close{--wpr-bg-a43f8009-6e71-4978-9f9e-2c289caeb1f0: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/legacy/css/chosen-sprite.png');}.gform_wrapper.gravity-theme .chosen-rtl .chosen-search input[type=text]{--wpr-bg-292d27bd-e644-4814-8fa0-80bb921d594d: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/legacy/css/chosen-sprite.png');}.gform_wrapper.gravity-theme .gform_card_icon_container div.gform_card_icon.gform_card_icon_selected:after{--wpr-bg-c09fbd41-aeb6-46a9-80d3-bc57e3dd3f95: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/images/gf-creditcards-check.svg');}.gform_wrapper.gravity-theme .gfield_list_icons button{--wpr-bg-7f335a2f-c92f-4d0b-a2d3-acb664483345: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/images/list-add.svg');}.gform_wrapper.gravity-theme .chosen-container .chosen-results-scroll-down span,.gform_wrapper.gravity-theme .chosen-container .chosen-results-scroll-up span,.gform_wrapper.gravity-theme .chosen-container-multi .chosen-choices .search-choice .search-choice-close,.gform_wrapper.gravity-theme .chosen-container-single .chosen-search input[type=text],.gform_wrapper.gravity-theme .chosen-container-single .chosen-single abbr,.gform_wrapper.gravity-theme .chosen-container-single .chosen-single div b,.gform_wrapper.gravity-theme .chosen-rtl .chosen-search input[type=text]{--wpr-bg-15808f95-08fe-4316-b404-51a40321974c: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/legacy/css/chosen-sprite@2x.png');}.gform_wrapper.gravity-theme .gform_card_icon_container div.gform_card_icon{--wpr-bg-209a907a-ba6a-4202-ae92-91dc0266cf17: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/images/gf-creditcards.svg');}.gform_wrapper.gravity-theme .ginput_container_creditcard .ginput_card_security_code_icon{--wpr-bg-f39a19af-b8b5-4613-9f66-4fee3b882cd0: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/images/gf-creditcards.svg');}.gform_wrapper.gravity-theme .gfield_list_icons button.delete_list_item{--wpr-bg-d3de9add-fa19-499c-ab5e-9e8fe8a41abe: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/images/list-remove.svg');}.gform-theme-datepicker:not(.gform-legacy-datepicker) .ui-datepicker-header select{--wpr-bg-a85a7d5f-3778-4637-b708-0c2f54b31e60: url('https://allhourlocksmith.com/wp-content/plugins/gravityforms/images/theme/down-arrow.svg');}.rll-youtube-player .play{--wpr-bg-9695ac30-bdda-44c9-bc51-af3ef7cabf05: url('https://allhourlocksmith.com/wp-content/plugins/wp-rocket/assets/img/youtube.png');}</style>
+</noscript>
+<script type="application/javascript">const rocket_pairs = [{"selector":".tp-dottedoverlay.twoxtwo","style":".tp-dottedoverlay.twoxtwo{--wpr-bg-97ef768c-94db-430e-8fb9-9ca1c831ae61: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/gridtile.png');}","hash":"97ef768c-94db-430e-8fb9-9ca1c831ae61","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/gridtile.png"},{"selector":".tp-dottedoverlay.twoxtwowhite","style":".tp-dottedoverlay.twoxtwowhite{--wpr-bg-8444fa99-de26-4061-9e84-9df6bcdf6143: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/gridtile_white.png');}","hash":"8444fa99-de26-4061-9e84-9df6bcdf6143","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/gridtile_white.png"},{"selector":".tp-dottedoverlay.threexthree","style":".tp-dottedoverlay.threexthree{--wpr-bg-b330d19d-1519-4c30-a7b3-d489bae78728: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/gridtile_3x3.png');}","hash":"b330d19d-1519-4c30-a7b3-d489bae78728","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/gridtile_3x3.png"},{"selector":".tp-dottedoverlay.threexthreewhite","style":".tp-dottedoverlay.threexthreewhite{--wpr-bg-c4c253c6-4270-47a8-aeda-69ec69d4d1ef: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/gridtile_3x3_white.png');}","hash":"c4c253c6-4270-47a8-aeda-69ec69d4d1ef","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/gridtile_3x3_white.png"},{"selector":".caption.slidelink a div,.tp-caption.slidelink a div","style":".caption.slidelink a div,.tp-caption.slidelink a div{--wpr-bg-5455fe86-ffdd-4312-b23b-f914f2fe85ba: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/coloredbg.png');}","hash":"5455fe86-ffdd-4312-b23b-f914f2fe85ba","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/coloredbg.png"},{"selector":".tp-caption.slidelink a span","style":".tp-caption.slidelink a span{--wpr-bg-3ee1cf5c-1482-4350-800e-e018eecbd08f: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/coloredbg.png');}","hash":"3ee1cf5c-1482-4350-800e-e018eecbd08f","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/coloredbg.png"},{"selector":"span.more-loading","style":"span.more-loading{--wpr-bg-c6331289-f9e8-4f38-853a-587c93481ce2: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/the-post-grid\/assets\/images\/loading.gif');}","hash":"c6331289-f9e8-4f38-853a-587c93481ce2","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/the-post-grid\/assets\/images\/loading.gif"},{"selector":"#nav a","style":"#nav a{--wpr-bg-3a908433-c84d-48d3-840b-d23425994cd6: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/images\/slide_bullet.png');}","hash":"3a908433-c84d-48d3-840b-d23425994cd6","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/images\/slide_bullet.png"},{"selector":".header-contact","style":".header-contact{--wpr-bg-cf08d0f1-e5c2-456a-b245-08ee5613999e: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/images\/hcontact_bg.png');}","hash":"cf08d0f1-e5c2-456a-b245-08ee5613999e","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/images\/hcontact_bg.png"},{"selector":".lbLoading","style":".lbLoading{--wpr-bg-dcb87ed5-80e5-4911-87a3-a61d3b7dd89b: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/slimbox\/loading.gif');}","hash":"dcb87ed5-80e5-4911-87a3-a61d3b7dd89b","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/slimbox\/loading.gif"},{"selector":"#lbPrevLink","style":"#lbPrevLink:hover{--wpr-bg-2ca5f64e-99b9-4011-ab50-0ad0725a7827: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/slimbox\/prevlabel.gif');}","hash":"2ca5f64e-99b9-4011-ab50-0ad0725a7827","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/slimbox\/prevlabel.gif"},{"selector":"#lbNextLink","style":"#lbNextLink:hover{--wpr-bg-e049eb3d-896f-4593-96ff-3aef8bea0c78: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/slimbox\/nextlabel.gif');}","hash":"e049eb3d-896f-4593-96ff-3aef8bea0c78","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/slimbox\/nextlabel.gif"},{"selector":"#lbCloseLink","style":"#lbCloseLink{--wpr-bg-20e70cbf-ab70-47b3-8e87-1ed00c48d2c0: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/slimbox\/closelabel.gif');}","hash":"20e70cbf-ab70-47b3-8e87-1ed00c48d2c0","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/slimbox\/closelabel.gif"},{"selector":"#logo a","style":"#logo a{--wpr-bg-7ef3b361-1de0-4e1b-8091-594bd805bdaa: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/logo.png');}","hash":"7ef3b361-1de0-4e1b-8091-594bd805bdaa","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/logo.png"},{"selector":".search-input-bg","style":".search-input-bg{--wpr-bg-64f3b1ff-0259-4db4-ae2c-82e524f2ef7d: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/search_bg.gif');}","hash":"64f3b1ff-0259-4db4-ae2c-82e524f2ef7d","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/search_bg.gif"},{"selector":".ln-calendar","style":".ln-calendar{--wpr-bg-1e3fc2a1-4648-461d-9603-8cc255207622: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/calendar_icon.gif');}","hash":"1e3fc2a1-4648-461d-9603-8cc255207622","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/calendar_icon.gif"},{"selector":".form-button","style":".form-button{--wpr-bg-0c9aba22-c075-4eba-a51b-45ac2354838f: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/bg_button_a.png');}","hash":"0c9aba22-c075-4eba-a51b-45ac2354838f","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/bg_button_a.png"},{"selector":".form-button span","style":".form-button span{--wpr-bg-7884997b-5db9-464b-baab-45ef579693f0: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/bg_button_span.png');}","hash":"7884997b-5db9-464b-baab-45ef579693f0","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/bg_button_span.png"},{"selector":".box-top","style":".box-top{--wpr-bg-97de9579-9312-4ed7-8c7d-e33020d5ef3b: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/box_top.png');}","hash":"97de9579-9312-4ed7-8c7d-e33020d5ef3b","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/box_top.png"},{"selector":".box-bottom","style":".box-bottom{--wpr-bg-0d46137d-f8f7-4f4f-87d8-4ed8395a1668: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/box_bottom.png');}","hash":"0d46137d-f8f7-4f4f-87d8-4ed8395a1668","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/box_bottom.png"},{"selector":".pdf-icon","style":".pdf-icon{--wpr-bg-7bc73512-d45b-451b-a1a4-d7faf45aa5ad: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/pdf_icon.png');}","hash":"7bc73512-d45b-451b-a1a4-d7faf45aa5ad","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/pdf_icon.png"},{"selector":"a.button","style":"a.button{--wpr-bg-9538cb98-87d0-44ef-8207-a24bbcc4e429: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/bg_button_a.png');}","hash":"9538cb98-87d0-44ef-8207-a24bbcc4e429","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/bg_button_a.png"},{"selector":"a.button span","style":"a.button span{--wpr-bg-cfeed17a-64d2-4865-8bca-50ab74fe4535: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/bg_button_span.png');}","hash":"cfeed17a-64d2-4865-8bca-50ab74fe4535","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/bg_button_span.png"},{"selector":".box-list li a","style":".box-list li a{--wpr-bg-33a8b15f-2916-465d-be17-87d4c5c7abb2: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/nav_arrow.gif');}","hash":"33a8b15f-2916-465d-be17-87d4c5c7abb2","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/nav_arrow.gif"},{"selector":".box-list li a,.box-list .bl-active a","style":".box-list li a:hover,.box-list .bl-active a{--wpr-bg-5b30be81-e3ee-4aee-8c05-ef9366379191: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/nav_arrow.gif');}","hash":"5b30be81-e3ee-4aee-8c05-ef9366379191","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/nav_arrow.gif"},{"selector":".cinput-bg","style":".cinput-bg{--wpr-bg-a515a7c2-6d45-4c65-b207-35333903f73e: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/comment_input_bg.gif');}","hash":"a515a7c2-6d45-4c65-b207-35333903f73e","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/comment_input_bg.gif"},{"selector":".ctxtarea-bg","style":".ctxtarea-bg{--wpr-bg-2a0e2524-d8a8-43a8-a338-d3c9fe716b80: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/textarea_bg.gif');}","hash":"2a0e2524-d8a8-43a8-a338-d3c9fe716b80","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/textarea_bg.gif"},{"selector":".slide-control","style":".slide-control{--wpr-bg-79408e94-126a-4b58-b82b-f3bcbd86eb4d: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/slide_control.gif');}","hash":"79408e94-126a-4b58-b82b-f3bcbd86eb4d","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/slide_control.gif"},{"selector":".sc-arrow","style":".sc-arrow{--wpr-bg-1e66978f-b47c-4d0f-abac-696bab69dd52: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/service_arrow.gif');}","hash":"1e66978f-b47c-4d0f-abac-696bab69dd52","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/service_arrow.gif"},{"selector":".active","style":".active{--wpr-bg-e98bcc40-17e7-4958-a1d5-913edc327b3c: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/service_arrow.gif');}","hash":"e98bcc40-17e7-4958-a1d5-913edc327b3c","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/service_arrow.gif"},{"selector":".scontent-box ul li","style":".scontent-box ul li{--wpr-bg-27f0d5f7-a217-427a-b0ec-ec4d707fb5b0: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/list_bullet.gif');}","hash":"27f0d5f7-a217-427a-b0ec-ec4d707fb5b0","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/list_bullet.gif"},{"selector":".ctinput-bg","style":".ctinput-bg{--wpr-bg-1399e860-5323-4c3e-bdbc-e755e3be048c: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/contact_input_bg.gif');}","hash":"1399e860-5323-4c3e-bdbc-e755e3be048c","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/contact_input_bg.gif"},{"selector":".cttxtarea-bg","style":".cttxtarea-bg{--wpr-bg-73efcb86-e002-43b3-87f4-4c2ff22ad136: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/contact_textarea_bg.gif');}","hash":"73efcb86-e002-43b3-87f4-4c2ff22ad136","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/contact_textarea_bg.gif"},{"selector":".tbl thead tr .thead-leftc","style":".tbl thead tr .thead-leftc{--wpr-bg-1d6e5097-cd2e-4008-a37d-3e13a51a9dfb: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/tbl_left_rounded.gif');}","hash":"1d6e5097-cd2e-4008-a37d-3e13a51a9dfb","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/tbl_left_rounded.gif"},{"selector":".tbl thead tr .thead-rightc","style":".tbl thead tr .thead-rightc{--wpr-bg-49a88913-8bc4-4036-9816-41584708e1e9: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/tbl_right_rounded.gif');}","hash":"49a88913-8bc4-4036-9816-41584708e1e9","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/css\/dark_yellow\/tbl_right_rounded.gif"},{"selector":".flex-control-nav li a","style":".flex-control-nav li a{--wpr-bg-f55842cb-fee6-47fa-a400-634533a57159: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/images\/slide_bullet.png');}","hash":"f55842cb-fee6-47fa-a400-634533a57159","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/images\/slide_bullet.png"},{"selector":".flex-control-nav li a.flex-active,.flex-control-nav li a","style":".flex-control-nav li a.flex-active,.flex-control-nav li a:hover{--wpr-bg-2085e9b3-3031-4ef0-b760-1ce2b5d6606d: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/images\/slide_bullet.png');}","hash":"2085e9b3-3031-4ef0-b760-1ce2b5d6606d","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/allhour\/images\/slide_bullet.png"},{"selector":".cfg-loading","style":".cfg-loading{--wpr-bg-e0299c00-3409-4b7b-918a-1b3265ed09df: url('https:\/\/allhourlocksmith.com\/wp-content\/themes\/img\/loading.gif');}","hash":"e0299c00-3409-4b7b-918a-1b3265ed09df","url":"https:\/\/allhourlocksmith.com\/wp-content\/themes\/img\/loading.gif"},{"selector":".gform_wrapper.gravity-theme .chosen-container-single .chosen-single abbr","style":".gform_wrapper.gravity-theme .chosen-container-single .chosen-single abbr{--wpr-bg-24315911-e927-4a17-82f8-48ef52129428: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite.png');}","hash":"24315911-e927-4a17-82f8-48ef52129428","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite.png"},{"selector":".gform_wrapper.gravity-theme .chosen-container-single .chosen-single div b","style":".gform_wrapper.gravity-theme .chosen-container-single .chosen-single div b{--wpr-bg-f711381c-13ae-4c78-b1ed-e3fbe51be39c: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite.png');}","hash":"f711381c-13ae-4c78-b1ed-e3fbe51be39c","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite.png"},{"selector":".gform_wrapper.gravity-theme .chosen-container-single .chosen-search input[type=text]","style":".gform_wrapper.gravity-theme .chosen-container-single .chosen-search input[type=text]{--wpr-bg-8192116d-befa-4dc3-be1c-78c155e4166f: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite.png');}","hash":"8192116d-befa-4dc3-be1c-78c155e4166f","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite.png"},{"selector":".gform_wrapper.gravity-theme .chosen-container-multi .chosen-choices li.search-choice .search-choice-close","style":".gform_wrapper.gravity-theme .chosen-container-multi .chosen-choices li.search-choice .search-choice-close{--wpr-bg-a43f8009-6e71-4978-9f9e-2c289caeb1f0: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite.png');}","hash":"a43f8009-6e71-4978-9f9e-2c289caeb1f0","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite.png"},{"selector":".gform_wrapper.gravity-theme .chosen-rtl .chosen-search input[type=text]","style":".gform_wrapper.gravity-theme .chosen-rtl .chosen-search input[type=text]{--wpr-bg-292d27bd-e644-4814-8fa0-80bb921d594d: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite.png');}","hash":"292d27bd-e644-4814-8fa0-80bb921d594d","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite.png"},{"selector":".gform_wrapper.gravity-theme .gform_card_icon_container div.gform_card_icon.gform_card_icon_selected","style":".gform_wrapper.gravity-theme .gform_card_icon_container div.gform_card_icon.gform_card_icon_selected:after{--wpr-bg-c09fbd41-aeb6-46a9-80d3-bc57e3dd3f95: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/gf-creditcards-check.svg');}","hash":"c09fbd41-aeb6-46a9-80d3-bc57e3dd3f95","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/gf-creditcards-check.svg"},{"selector":".gform_wrapper.gravity-theme .gfield_list_icons button","style":".gform_wrapper.gravity-theme .gfield_list_icons button{--wpr-bg-7f335a2f-c92f-4d0b-a2d3-acb664483345: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/list-add.svg');}","hash":"7f335a2f-c92f-4d0b-a2d3-acb664483345","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/list-add.svg"},{"selector":".gform_wrapper.gravity-theme .chosen-container .chosen-results-scroll-down span,.gform_wrapper.gravity-theme .chosen-container .chosen-results-scroll-up span,.gform_wrapper.gravity-theme .chosen-container-multi .chosen-choices .search-choice .search-choice-close,.gform_wrapper.gravity-theme .chosen-container-single .chosen-search input[type=text],.gform_wrapper.gravity-theme .chosen-container-single .chosen-single abbr,.gform_wrapper.gravity-theme .chosen-container-single .chosen-single div b,.gform_wrapper.gravity-theme .chosen-rtl .chosen-search input[type=text]","style":".gform_wrapper.gravity-theme .chosen-container .chosen-results-scroll-down span,.gform_wrapper.gravity-theme .chosen-container .chosen-results-scroll-up span,.gform_wrapper.gravity-theme .chosen-container-multi .chosen-choices .search-choice .search-choice-close,.gform_wrapper.gravity-theme .chosen-container-single .chosen-search input[type=text],.gform_wrapper.gravity-theme .chosen-container-single .chosen-single abbr,.gform_wrapper.gravity-theme .chosen-container-single .chosen-single div b,.gform_wrapper.gravity-theme .chosen-rtl .chosen-search input[type=text]{--wpr-bg-15808f95-08fe-4316-b404-51a40321974c: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite@2x.png');}","hash":"15808f95-08fe-4316-b404-51a40321974c","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/legacy\/css\/chosen-sprite@2x.png"},{"selector":".gform_wrapper.gravity-theme .gform_card_icon_container div.gform_card_icon","style":".gform_wrapper.gravity-theme .gform_card_icon_container div.gform_card_icon{--wpr-bg-209a907a-ba6a-4202-ae92-91dc0266cf17: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/gf-creditcards.svg');}","hash":"209a907a-ba6a-4202-ae92-91dc0266cf17","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/gf-creditcards.svg"},{"selector":".gform_wrapper.gravity-theme .ginput_container_creditcard .ginput_card_security_code_icon","style":".gform_wrapper.gravity-theme .ginput_container_creditcard .ginput_card_security_code_icon{--wpr-bg-f39a19af-b8b5-4613-9f66-4fee3b882cd0: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/gf-creditcards.svg');}","hash":"f39a19af-b8b5-4613-9f66-4fee3b882cd0","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/gf-creditcards.svg"},{"selector":".gform_wrapper.gravity-theme .gfield_list_icons button.delete_list_item","style":".gform_wrapper.gravity-theme .gfield_list_icons button.delete_list_item{--wpr-bg-d3de9add-fa19-499c-ab5e-9e8fe8a41abe: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/list-remove.svg');}","hash":"d3de9add-fa19-499c-ab5e-9e8fe8a41abe","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/list-remove.svg"},{"selector":".gform-theme-datepicker:not(.gform-legacy-datepicker) .ui-datepicker-header select","style":".gform-theme-datepicker:not(.gform-legacy-datepicker) .ui-datepicker-header select{--wpr-bg-a85a7d5f-3778-4637-b708-0c2f54b31e60: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/theme\/down-arrow.svg');}","hash":"a85a7d5f-3778-4637-b708-0c2f54b31e60","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/theme\/down-arrow.svg"},{"selector":".rll-youtube-player .play","style":".rll-youtube-player .play{--wpr-bg-9695ac30-bdda-44c9-bc51-af3ef7cabf05: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/wp-rocket\/assets\/img\/youtube.png');}","hash":"9695ac30-bdda-44c9-bc51-af3ef7cabf05","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/wp-rocket\/assets\/img\/youtube.png"}]; const rocket_excluded_pairs = [{"selector":".tp-loader.spinner0","style":".tp-loader.spinner0{--wpr-bg-c0c19dfd-6a7d-41b4-91a6-d49456f48e36: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/loader.gif');}","hash":"c0c19dfd-6a7d-41b4-91a6-d49456f48e36","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/loader.gif"},{"selector":".tp-loader.spinner5","style":".tp-loader.spinner5{--wpr-bg-e471a254-a1e8-40b6-9e30-271e95bc9bda: url('https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/loader.gif');}","hash":"e471a254-a1e8-40b6-9e30-271e95bc9bda","url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/revslider\/public\/assets\/assets\/loader.gif"}];</script></head>
+<body class="home page-template page-template-template page-template-home-tpl page-template-templatehome-tpl-php page page-id-2 rttpg rttpg-7.7.12 radius-frontend rttpg-body-wrap rttpg-flaticon">
+<div id="top">
+<div class="header-col-top">	
+<div id="logo"><a href="https://allhourlocksmith.com" title="Reliable, Emergency, Residential, Commercial, and Automotive Locksmith Services - 24/7 - All Hour Locksmith Utah" >All Hour Locksmith logo</a></div>
+	<div id="phone" style="<margin-bottom:15px!important;"><a href="tel:+18018333220" style="text-decoration:underline;" title="Call All Hour Locksmith Today! - Quick and affordable locksmith services in SLC, Utah">(801) 833-3220</a><Br></div>
+</div>
+
+
+
+<div id="myslidemenu" class="jqueryslidemenu">
+<div class="mob-menu"><span></span><span></span><span></span></div>	
+<ul id="menu-main-menu" class="primary-menu"><li id="menu-item-4" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-2 current_page_item menu-item-4"><a href="https://allhourlocksmith.com/" aria-current="page">Home</a></li>
+<li id="menu-item-60" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-60"><a href="https://allhourlocksmith.com/emergency.html">Emergency</a></li>
+<li id="menu-item-59" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-59"><a href="https://allhourlocksmith.com/automotive.html">Automotive</a></li>
+<li id="menu-item-58" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-58"><a href="https://allhourlocksmith.com/residential.html">Residential</a></li>
+<li id="menu-item-57" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-57"><a href="https://allhourlocksmith.com/commercial.html">Commercial</a></li>
+<li id="menu-item-206" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-206"><a href="https://allhourlocksmith.com/contact.html">Contact Us</a></li>
+<li id="menu-item-56" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-56"><a href="https://allhourlocksmith.com/coverage.html">Coverage</a></li>
+<li id="menu-item-1231" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1231"><a href="https://allhourlocksmith.com/blog/">Blog</a></li>
+<li id="menu-item-55" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-55"><a href="https://allhourlocksmith.com/about.html">About</a>
+<ul class="sub-menu">
+	<li id="menu-item-357" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-357"><a href="https://allhourlocksmith.com/customer-reviews.html">Reviews</a></li>
+</ul>
+</li>
+</ul>	
+</div>
+</div>
+<div id="hheader-wrapper">
+<div id="hheader">
+
+<div id="rev_slider_4_1_wrapper" class="rev_slider_wrapper fullwidthbanner-container" data-source="gallery" style="margin:0px auto;background:transparent;padding:0px;margin-top:0px;margin-bottom:0px;">
+<!-- START REVOLUTION SLIDER 5.4.8.3 auto mode -->
+	<div id="rev_slider_4_1" class="rev_slider fullwidthabanner" style="display:none;" data-version="5.4.8.3">
+<ul>	<!-- SLIDE  -->
+	<li data-index="rs-20" data-transition="fadefromright" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="default"  data-thumb="https://allhourlocksmith.com/wp-content/uploads/SaltLakeCity-Utah-AllHourLocksmith-Utah-100x50.jpg"  data-delay="4500"  data-rotate="0"  data-saveperformance="off"  class="one" data-title="Need a Locksmith?" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
+		<!-- MAIN IMAGE -->
+		<img width="1920" height="750" src="https://allhourlocksmith.com/wp-content/uploads/SaltLakeCity-Utah-AllHourLocksmith-Utah.jpg"  alt="" title="Home"  data-bgposition="center top" data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
+		<!-- LAYERS -->
+
+		<!-- LAYER NR. 1 -->
+		<div class="tp-caption   tp-resizeme" 
+			 id="slide-20-layer-1" 
+			 data-x="1011" 
+			 data-y="center" data-voffset="0" 
+						data-width="['auto']"
+			data-height="['auto']"
+ 
+			data-type="text" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":0,"speed":10,"frame":"0","to":"o:1;","ease":"Power2.easeInOut"},{"delay":"+0","speed":4500,"frame":"999","ease":"nothing"}]'
+			data-textAlign="['left','left','left','left']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 5; white-space: nowrap; font-size: 20px; line-height: 22px; font-weight: 400; color: rgba(255,255,255,1); letter-spacing: px;font-family:Verdana, Geneva, sans-serif;">
+<div id="sliderbg"><strong class="slider">Need A Locksmith?</strong>
+
+<span>We are Proud to Serve the<br> Greater Salt Lake City Metro Area<br>
+
+Quick Response, Anywhere - Anytime!</span>
+
+
+</div> </div>
+	</li>
+	<!-- SLIDE  -->
+	<li data-index="rs-21" data-transition="fadefromright" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="default"  data-thumb="https://allhourlocks.wpengine.com/wp-content/uploads/allhourlocksmith-slider2bg.jpg"  data-delay="4500"  data-rotate="0"  data-saveperformance="off"  class="one" data-title="Need a Locksmith?" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
+		<!-- MAIN IMAGE -->
+		<img src="https://allhourlocks.wpengine.com/wp-content/uploads/allhourlocksmith-slider2bg.jpg"  alt="" title="Home"  data-bgposition="center top" data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
+		<!-- LAYERS -->
+
+		<!-- LAYER NR. 2 -->
+		<div class="tp-caption   tp-resizeme" 
+			 id="slide-21-layer-1" 
+			 data-x="908" 
+			 data-y="center" data-voffset="0" 
+						data-width="['auto']"
+			data-height="['auto']"
+ 
+			data-type="text" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":500,"speed":0,"frame":"0","to":"o:1;","ease":"Power2.easeInOut"},{"delay":"+3990","speed":10,"frame":"999","ease":"nothing"}]'
+			data-textAlign="['left','left','left','left']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 5; white-space: nowrap; font-size: 20px; line-height: 22px; font-weight: 400; color: rgba(255,255,255,1); letter-spacing: px;"><div id="sliderbg">
+<img fetchpriority="high" width="400" height="178" src="/wp-content/uploads/all-hour-locksmith-transparent-logo.png"><br>
+
+<strong class="slider">Locked Out?  Lost Keys?</strong><br>&nbsp;</br>
+
+<span>Let a Fast & Professional Technician<Br>from All Hour Locksmith Take Care of it!<br></span><br>
+
+<i> </i>
+
+
+</div> </div>
+
+		<!-- LAYER NR. 3 -->
+		<div class="tp-caption   tp-resizeme" 
+			 id="slide-21-layer-5" 
+			 data-x="296" 
+			 data-y="371" 
+						data-width="['auto']"
+			data-height="['auto']"
+ 
+			data-type="text" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":10,"speed":300,"frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"+2190","speed":0,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+			data-textAlign="['inherit','inherit','inherit','inherit']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 6; white-space: nowrap; font-size: 20px; line-height: 22px; font-weight: 400; color: #ffffff; letter-spacing: 0px;font-family:Open Sans;"> </div>
+	</li>
+	<!-- SLIDE  -->
+	<li data-index="rs-22" data-transition="fadefromright" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="default"  data-thumb="https://allhourlocks.wpengine.com/wp-content/uploads/allhourlocksmith-slider3bg.jpg"  data-delay="4500"  data-rotate="0"  data-saveperformance="off"  class="one" data-title="Need a Locksmith?" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
+		<!-- MAIN IMAGE -->
+		<img src="https://allhourlocks.wpengine.com/wp-content/uploads/allhourlocksmith-slider3bg.jpg"  alt="" title="Home"  data-bgposition="center top" data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
+		<!-- LAYERS -->
+
+		<!-- LAYER NR. 4 -->
+		<div class="tp-caption   tp-resizeme" 
+			 id="slide-22-layer-1" 
+			 data-x="1077" 
+			 data-y="center" data-voffset="0" 
+						data-width="['auto']"
+			data-height="['auto']"
+ 
+			data-type="text" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":10,"speed":500,"frame":"0","to":"o:1;","ease":"Power2.easeInOut"},{"delay":"wait","speed":0,"frame":"999","ease":"nothing"}]'
+			data-textAlign="['left','left','left','left']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 5; white-space: nowrap; font-size: 20px; line-height: 22px; font-weight: 400; color: rgba(255,255,255,1); letter-spacing: px;"><div id="sliderbg"><strong class="slider">THE ONLY LOCKSMITH<br> YOU NEED TO CALL</strong><br>&nbsp;</br>
+
+<span>We Are Committed to Providing <br>the Most Responsible and Reliable Service<br> with Extremely Competitive Rates!<br></span><br>
+
+<img width="200" height="203" src="/wp-content/uploads/AllHourLocksmith-Satisfaction-Guaranteed-icon.png" style="width:100px!important;height:auto!important;">
+
+</div> </div>
+
+		<!-- LAYER NR. 5 -->
+		<div class="tp-caption   tp-resizeme" 
+			 id="slide-22-layer-5" 
+			 data-x="296" 
+			 data-y="371" 
+						data-width="['auto']"
+			data-height="['auto']"
+ 
+			data-type="text" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":10,"speed":300,"frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"+2190","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+			data-textAlign="['inherit','inherit','inherit','inherit']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 6; white-space: nowrap; font-size: 20px; line-height: 22px; font-weight: 400; color: #ffffff; letter-spacing: 0px;font-family:Open Sans;"> </div>
+	</li>
+	<!-- SLIDE  -->
+	<li data-index="rs-23" data-transition="fadefromright" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="default"  data-thumb="https://allhourlocks.wpengine.com/wp-content/uploads/Locked-Out-Call-AllHourLocksmith-Utah.jpg"  data-delay="4500"  data-rotate="0"  data-saveperformance="off"  class="one" data-title="Call Us" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
+		<!-- MAIN IMAGE -->
+		<img src="https://allhourlocks.wpengine.com/wp-content/uploads/Locked-Out-Call-AllHourLocksmith-Utah.jpg"  alt="" title="Home"  data-bgposition="center top" data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
+		<!-- LAYERS -->
+
+		<!-- LAYER NR. 6 -->
+		<div class="tp-caption   tp-resizeme" 
+			 id="slide-23-layer-1" 
+			 data-x="307" 
+			 data-y="center" data-voffset="0" 
+						data-width="['auto']"
+			data-height="['auto']"
+ 
+			data-type="text" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":500,"speed":0,"frame":"0","to":"o:1;","ease":"Power2.easeInOut"},{"delay":"wait","speed":0,"frame":"999","ease":"nothing"}]'
+			data-textAlign="['left','left','left','left']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 5; white-space: nowrap; font-size: 20px; line-height: 22px; font-weight: 400; color: rgba(255,255,255,1); letter-spacing: px;">
+
+<div id="sliderbg">
+
+<strong class="slider">SAVE TIME & MONEY<br>CALL US FIRST!</strong><br>
+
+<span>Whether it's an Emergency or you want<Br>an Appointment, we're Available 24/7<br></span><br>
+
+
+
+</div>
+
+ </div>
+
+		<!-- LAYER NR. 7 -->
+		<div class="tp-caption   tp-resizeme" 
+			 id="slide-23-layer-5" 
+			 data-x="296" 
+			 data-y="371" 
+						data-width="['auto']"
+			data-height="['auto']"
+ 
+			data-type="text" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":10,"speed":300,"frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"+2190","speed":0,"frame":"999","ease":"Power3.easeInOut"}]'
+			data-textAlign="['inherit','inherit','inherit','inherit']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 6; white-space: nowrap; font-size: 20px; line-height: 22px; font-weight: 400; color: #ffffff; letter-spacing: 0px;font-family:Open Sans;"> </div>
+	</li>
+</ul>
+<script type="rocketlazyloadscript">var htmlDiv = document.getElementById("rs-plugin-settings-inline-css"); var htmlDivCss="";
+						if(htmlDiv) {
+							htmlDiv.innerHTML = htmlDiv.innerHTML + htmlDivCss;
+						}else{
+							var htmlDiv = document.createElement("div");
+							htmlDiv.innerHTML = "<style>" + htmlDivCss + "</style>";
+							document.getElementsByTagName("head")[0].appendChild(htmlDiv.childNodes[0]);
+						}
+					</script>
+<div class="tp-bannertimer tp-bottom" style="visibility: hidden !important;"></div>	</div>
+<script type="rocketlazyloadscript">var htmlDiv = document.getElementById("rs-plugin-settings-inline-css"); var htmlDivCss="";
+				if(htmlDiv) {
+					htmlDiv.innerHTML = htmlDiv.innerHTML + htmlDivCss;
+				}else{
+					var htmlDiv = document.createElement("div");
+					htmlDiv.innerHTML = "<style>" + htmlDivCss + "</style>";
+					document.getElementsByTagName("head")[0].appendChild(htmlDiv.childNodes[0]);
+				}
+			</script>
+		<script type="text/javascript">
+if (setREVStartSize!==undefined) setREVStartSize(
+	{c: '#rev_slider_4_1', gridwidth: [1920], gridheight: [550], sliderLayout: 'auto', minHeight:'200'});
+			
+var revapi4,
+	tpj;	
+(function() {			
+	if (!/loaded|interactive|complete/.test(document.readyState)) document.addEventListener("DOMContentLoaded",onLoad); else onLoad();	
+	function onLoad() {				
+		if (tpj===undefined) { tpj = jQuery; if("off" == "on") tpj.noConflict();}
+	if(tpj("#rev_slider_4_1").revolution == undefined){
+		revslider_showDoubleJqueryError("#rev_slider_4_1");
+	}else{
+		revapi4 = tpj("#rev_slider_4_1").show().revolution({
+			sliderType:"standard",
+			jsFileLocation:"//allhourlocksmith.com/wp-content/plugins/revslider/public/assets/js/",
+			sliderLayout:"auto",
+			dottedOverlay:"none",
+			delay:6000,
+			navigation: {
+				keyboardNavigation:"off",
+				keyboard_direction: "horizontal",
+				mouseScrollNavigation:"off",
+ 							mouseScrollReverse:"default",
+				onHoverStop:"off",
+				touch:{
+					touchenabled:"on",
+					touchOnDesktop:"off",
+					swipe_threshold: 75,
+					swipe_min_touches: 1,
+					swipe_direction: "horizontal",
+					drag_block_vertical: false
+				}
+				,
+				arrows: {
+					style:"hesperiden",
+					enable:true,
+					hide_onmobile:true,
+					hide_under:500,
+					hide_onleave:false,
+					tmp:'',
+					left: {
+						h_align:"left",
+						v_align:"center",
+						h_offset:20,
+						v_offset:0
+					},
+					right: {
+						h_align:"right",
+						v_align:"center",
+						h_offset:20,
+						v_offset:0
+					}
+				}
+				,
+				bullets: {
+					enable:true,
+					hide_onmobile:false,
+					style:"hesperiden",
+					hide_onleave:false,
+					direction:"horizontal",
+					h_align:"center",
+					v_align:"bottom",
+					h_offset:0,
+					v_offset:20,
+					space:5,
+					tmp:''
+				}
+			},
+			visibilityLevels:[1240,1024,778,480],
+			gridwidth:1920,
+			gridheight:550,
+			lazyType:"none",
+			minHeight:"200",
+			shadow:0,
+			spinner:"spinner0",
+			stopLoop:"off",
+			stopAfterLoops:-1,
+			stopAtSlide:-1,
+			shuffle:"off",
+			autoHeight:"off",
+			disableProgressBar:"on",
+			hideThumbsOnMobile:"off",
+			hideSliderAtLimit:0,
+			hideCaptionAtLimit:0,
+			hideAllCaptionAtLilmit:0,
+			debugMode:false,
+			fallbacks: {
+				simplifyAll:"off",
+				nextSlideOnWindowFocus:"off",
+				disableFocusListener:false,
+			}
+		});
+	}; /* END OF revapi call */
+	
+ }; /* END OF ON LOAD FUNCTION */
+}()); /* END OF WRAPPING FUNCTION */
+</script>
+		<script type="rocketlazyloadscript">
+					var htmlDivCss = unescape(".hesperiden.tparrows%20%7B%0A%09cursor%3Apointer%3B%0A%09background%3Argba%280%2C0%2C0%2C0.5%29%3B%0A%09width%3A40px%3B%0A%09height%3A40px%3B%0A%09position%3Aabsolute%3B%0A%09display%3Ablock%3B%0A%09z-index%3A100%3B%0A%20%20%20%20border-radius%3A%2050%25%3B%0A%7D%0A.hesperiden.tparrows%3Ahover%20%7B%0A%09background%3Argba%280%2C%200%2C%200%2C%201%29%3B%0A%7D%0A.hesperiden.tparrows%3Abefore%20%7B%0A%09font-family%3A%20%22revicons%22%3B%0A%09font-size%3A20px%3B%0A%09color%3Argb%28255%2C%20255%2C%20255%29%3B%0A%09display%3Ablock%3B%0A%09line-height%3A%2040px%3B%0A%09text-align%3A%20center%3B%0A%7D%0A.hesperiden.tparrows.tp-leftarrow%3Abefore%20%7B%0A%09content%3A%20%22%5Ce82c%22%3B%0A%20%20%20%20margin-left%3A-3px%3B%0A%7D%0A.hesperiden.tparrows.tp-rightarrow%3Abefore%20%7B%0A%09content%3A%20%22%5Ce82d%22%3B%0A%20%20%20%20margin-right%3A-3px%3B%0A%7D%0A.hesperiden.tp-bullets%20%7B%0A%7D%0A.hesperiden.tp-bullets%3Abefore%20%7B%0A%09content%3A%22%20%22%3B%0A%09position%3Aabsolute%3B%0A%09width%3A100%25%3B%0A%09height%3A100%25%3B%0A%09background%3Atransparent%3B%0A%09padding%3A10px%3B%0A%09margin-left%3A-10px%3Bmargin-top%3A-10px%3B%0A%09box-sizing%3Acontent-box%3B%0A%20%20%20border-radius%3A8px%3B%0A%20%20%0A%7D%0A.hesperiden%20.tp-bullet%20%7B%0A%09width%3A12px%3B%0A%09height%3A12px%3B%0A%09position%3Aabsolute%3B%0A%09background%3A%20rgb%28153%2C%20153%2C%20153%29%3B%20%2F%2A%20old%20browsers%20%2A%2F%0A%20%20%20%20background%3A%20-moz-linear-gradient%28top%2C%20%20rgb%28153%2C%20153%2C%20153%29%200%25%2C%20rgb%28225%2C%20225%2C%20225%29%20100%25%29%3B%20%2F%2A%20ff3.6%2B%20%2A%2F%0A%20%20%20%20background%3A%20-webkit-linear-gradient%28top%2C%20%20rgb%28153%2C%20153%2C%20153%29%200%25%2Crgb%28225%2C%20225%2C%20225%29%20100%25%29%3B%20%2F%2A%20chrome10%2B%2Csafari5.1%2B%20%2A%2F%0A%20%20%20%20background%3A%20-o-linear-gradient%28top%2C%20%20rgb%28153%2C%20153%2C%20153%29%200%25%2Crgb%28225%2C%20225%2C%20225%29%20100%25%29%3B%20%2F%2A%20opera%2011.10%2B%20%2A%2F%0A%20%20%20%20background%3A%20-ms-linear-gradient%28top%2C%20%20rgb%28153%2C%20153%2C%20153%29%200%25%2Crgb%28225%2C%20225%2C%20225%29%20100%25%29%3B%20%2F%2A%20ie10%2B%20%2A%2F%0A%20%20%20%20background%3A%20linear-gradient%28to%20bottom%2C%20%20rgb%28153%2C%20153%2C%20153%29%200%25%2Crgb%28225%2C%20225%2C%20225%29%20100%25%29%3B%20%2F%2A%20w3c%20%2A%2F%0A%20%20%20%20filter%3A%20progid%3Adximagetransform.microsoft.gradient%28%20%0A%20%20%20%20startcolorstr%3D%22rgb%28153%2C%20153%2C%20153%29%22%2C%20endcolorstr%3D%22rgb%28225%2C%20225%2C%20225%29%22%2Cgradienttype%3D0%20%29%3B%20%2F%2A%20ie6-9%20%2A%2F%0A%09border%3A3px%20solid%20rgb%28229%2C%20229%2C%20229%29%3B%0A%09border-radius%3A50%25%3B%0A%09cursor%3A%20pointer%3B%0A%09box-sizing%3Acontent-box%3B%0A%7D%0A.hesperiden%20.tp-bullet%3Ahover%2C%0A.hesperiden%20.tp-bullet.selected%20%7B%0A%09background%3Argb%28102%2C%20102%2C%20102%29%3B%0A%7D%0A.hesperiden%20.tp-bullet-image%20%7B%0A%7D%0A.hesperiden%20.tp-bullet-title%20%7B%0A%7D%0A%0A");
+					var htmlDiv = document.getElementById('rs-plugin-settings-inline-css');
+					if(htmlDiv) {
+						htmlDiv.innerHTML = htmlDiv.innerHTML + htmlDivCss;
+					}
+					else{
+						var htmlDiv = document.createElement('div');
+						htmlDiv.innerHTML = '<style>' + htmlDivCss + '</style>';
+						document.getElementsByTagName('head')[0].appendChild(htmlDiv.childNodes[0]);
+					}
+				  </script>
+				</div><!-- END REVOLUTION SLIDER --></div>
+</div>
+<div class="col-wrapper">
+    <div id="inner-content">
+        <h1>All Hour Locksmith Salt Lake City, UT</h1>
+<p>We provide quick and affordable residential, commercial and automotive 24-hour locksmith services throughout Salt Lake City and the surrounding areas. Asking yourself where can I find a locksmith near me? Our highly experienced technicians are professionals, well qualified and trained to meet your needs and high standards at the most competitive rates.</p>
+<h2>CALL US <a style="border-bottom: 1px solid #ffbd20; color: #ffbd20;" title="Call All Hour Locksmith in Salt Lake City, Utah - 24/7 Locksmith near Salt Lake City Utah - Automotive Locksmith in Salt Lake City" href="tel:+18018333220">(801) 833-3220</a></h2>
+<p>All Hour Locksmith is a name you can trust. Dedication to excellence and customer satisfaction is our number one priority. Whether you found yourself faced with a <a title="Car Locksmith in Salt Lake City - All Hour Locksmith - Automotive Locksmith serving Salt Lake City and the surrounding areas" href="car-lockout2.html">CAR LOCKOUT</a>, home or office <a title="Emergency Locksmith near Salt Lake City, Utah - All Hour Locksmith Murray Utah - 24/7 automotive locksmith" href="lockout-services2.html">LOCKOUT</a>, want to <a title="Rekeying locksmith near Salt lake City, Utah - All Hour Locksmith Re-Key Services - Rekey locksmith available 24/7" href="locks-rekey2.html">RE-KEY</a> your locks, or need a <a title="Lock Changing Services in Salt Lake City, Utah - Top-rated 24 hr Locksmith near Salt Lake City, Utah" href="locks2.html">LOCK CHANGE</a>, we can help.</p>
+<p>If you have an <a title="Ignition Locksmith in Salt Lake City, Utah - All Hour Locksmith - Automotive Locksmith Services SLC, UT" href="ignition-switch2.html">IGNITION</a> issue or simply need a new <a title="Transponder Key Programming in Salt Lake City, Utah - Automotive Locksmith in Salt Lake available 24/7" href="transponder-keys2.html">CAR KEY</a>, All Hour Locksmith provides on the spot 24/7 Automotive locksmith service.</p>
+<h2>#1 Rated Locksmith in Salt Lake City and the Surrounding Areas!</h2>
+<p><img fetchpriority="high" decoding="async" class="alignnone wp-image-1616 size-full" title="All Hour Locksmith Salt Lake City, UT Locksmith Services" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20900%20520'%3E%3C/svg%3E" alt="key ring with keys" width="900" height="520" data-lazy-src="https://allhourlocksmith.com/wp-content/uploads/iStock-4.1-1.jpg" /><noscript><img fetchpriority="high" decoding="async" class="alignnone wp-image-1616 size-full" title="All Hour Locksmith Salt Lake City, UT Locksmith Services" src="https://allhourlocksmith.com/wp-content/uploads/iStock-4.1-1.jpg" alt="key ring with keys" width="900" height="520" /></noscript></p>
+<h2>Emergency Locksmith 24 Hours a Day</h2>
+<p>You can’t underestimate the importance of having an emergency locksmith in Salt Lake City on your side. Our services cover many issues, including lockouts, car key replacement, lock rekeying, lock repairing, lock installation, break-in repairs and more! We are here to make sure our customers are never left stranded in their time of distress. Every customer we serve has the highest priority that puts their safety and security first.</p>
+<h2>Residential Locksmiths in Salt Lake City</h2>
+<p>Getting locked out of your home can be incredibly stressful. We can help you get back into your house and diagnose any issues with the locks. Our technicians have comprehensive training in all varieties of residential locks. Whether you need a rekey, repair, replacement, or new installation, we offer prompt and professional services to ensure the security of your home.</p>
+<p><img decoding="async" class="alignnone wp-image-1606 size-full" title="Fast and Reliable 24-Hour Automotive Locksmith Services - All Hour Locksmith" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20900%20472'%3E%3C/svg%3E" alt="car keys laying on a stone table" width="900" height="472" data-lazy-src="https://allhourlocksmith.com/wp-content/uploads/iStock-3-1-1.jpg" /><noscript><img decoding="async" class="alignnone wp-image-1606 size-full" title="Fast and Reliable 24-Hour Automotive Locksmith Services - All Hour Locksmith" src="https://allhourlocksmith.com/wp-content/uploads/iStock-3-1-1.jpg" alt="car keys laying on a stone table" width="900" height="472" /></noscript></p>
+<h2>Commercial Locksmith Service</h2>
+<p>All Hour Locksmith is a leading provider of top-tier commercial services, ranging from lock rekey and repair to master key systems and security solutions. We also offer emergency exit door and fire escape devices, lockout services, lock installations plus much more! Whatever your business needs – we have you covered.</p>
+<h2>Car Locksmith in Salt Lake City</h2>
+<p>Automobiles are essential in modern society, making it a massive hassle when you accidentally lock yourself out of the car or if you have a broken car key situation. Have you found yourself unexpectedly stranded and need a new car key replacement? no worries! Automotive locksmiths from All Hour Locksmith can provide a fast and secure solution.</p>
+<h2>Schedule Your Service Today!</h2>
+<p>When you search for a locksmith in Salt Lake City, UT, All Hour Locksmith is ready to help immediately. We strive to provide premium services at an affordable price. Call us at (801) 833-3220 today to get started with your locksmith needs. We look forward to serving you!</p>
+        		
+        <div class="featured"> <!-- start featured works -->
+		<table style="width:100%;" border="0">
+           	    <tr>
+           	      <td width="293" height="29">
+           	      	<h2>
+           	      	<a href="https://allhourlocksmith.com/emergency.html"  title="All Hour Locksmith Emergency Services in Salt Lake City, Utah - 24/7 Locksmith Murray Utah" style="color:#ffbd20;text-decoration:underline!important;border-bottom: 1px solid #ffbd20;" id="locked">Emergency</a>
+           	      	<a href="https://allhourlocksmith.com/emergency.html"></a>
+           	      	</h2>
+           	      </td>
+           	      <td width="22">&nbsp;</td>
+           	      <td width="291">
+           	      	<h2>
+           	      	<a href="https://allhourlocksmith.com/automotive.html"  title="Automotive Locksmith Salt Lake City - Salt Lake City Utah Auto Locksmith - Available 24/7" style="color:#ffbd20;text-decoration:underline!important;border-bottom: 1px solid #ffbd20;" id="locked">Automotive</a>
+           	      	<a href="https://allhourlocksmith.com/automotive.html"></a>
+           	      	</h2>
+           	      </td>
+       	        </tr>
+           	    <tr>
+           	      <td><a href="https://allhourlocksmith.com/emergency.html"  title="All Hour Locksmith Emergency Services in Salt Lake City, Utah - Available 24/7"><img width="300" height="185" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20185'%3E%3C/svg%3E" alt="Emergency Locksmith Services" style="width:100%;height:auto;" data-lazy-src="https://allhourlocksmith.com/wp-content/themes/allhour/images/emergency-h.png" /><noscript><img width="300" height="185" src="https://allhourlocksmith.com/wp-content/themes/allhour/images/emergency-h.png" alt="Emergency Locksmith Services" style="width:100%;height:auto;" /></noscript></a></td>
+           	      <td>&nbsp;</td>
+           	      <td><a href="https://allhourlocksmith.com/automotive.html"  title="All Hour Locksmith Automotive Services in Salt Lake City, Utah - All Hour Locksmith South Salt Lake City Utah"><img width="300" height="185" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20185'%3E%3C/svg%3E" alt="Automotive Locksmith Services" style="width:100%;height:auto;"  data-lazy-src="https://allhourlocksmith.com/wp-content/themes/allhour/images/automotive-h.png" /><noscript><img width="300" height="185" src="https://allhourlocksmith.com/wp-content/themes/allhour/images/automotive-h.png" alt="Automotive Locksmith Services" style="width:100%;height:auto;"  /></noscript></a></td>
+       	        </tr>
+           	    <tr>
+           	      <td>&nbsp;</td>
+           	      <td>&nbsp;</td>
+           	      <td>&nbsp;</td>
+       	        </tr>
+           	    <tr>
+           	      <td><h2><a href="https://allhourlocksmith.com/residential.html" title="Residential Locksmith Salt Lake City - Salt Lake City Residential Locksmith - Available 24/7" style="color:#ffbd20;text-decoration:underline!important;border-bottom: 1px solid #ffbd20;" id="locked">Residential</a></h2></td>
+           	      <td>&nbsp;</td>
+           	      <td><h2><a href="https://allhourlocksmith.com/commercial.html" title="Commercial Locksmith Salt Lake City - Commercial Locksmith serving Salt Lake City Utah and the surrounding area - Available 24/7" style="color:#ffbd20;text-decoration:underline!important;border-bottom: 1px solid #ffbd20;" id="locked">Commercial</a></h2></td>
+       	        </tr>
+           	    <tr>
+           	      <td><a href="https://allhourlocksmith.com/residential.html" title="All Hour Locksmith Residential Services in Salt Lake City, Utah - 24/7 Residential Locksmith Murray Utah"><img width="300" height="185" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20185'%3E%3C/svg%3E" alt="Residential Locksmith Services" style="width:100%;height:auto;" data-lazy-src="https://allhourlocksmith.com/wp-content/themes/allhour/images/residential-h.png" /><noscript><img width="300" height="185" src="https://allhourlocksmith.com/wp-content/themes/allhour/images/residential-h.png" alt="Residential Locksmith Services" style="width:100%;height:auto;" /></noscript></a></td>
+           	      <td>&nbsp;</td>
+           	      <td><a href="https://allhourlocksmith.com/commercial.html" title="All Hour Locksmith Commercial Services in Salt Lake City, Utah - Available 24/7"><img width="300" height="185" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20185'%3E%3C/svg%3E" alt="Commercial Locksmith Services" style="width:100%;height:auto;" data-lazy-src="https://allhourlocksmith.com/wp-content/themes/allhour/images/commercial-h.png" /><noscript><img width="300" height="185" src="https://allhourlocksmith.com/wp-content/themes/allhour/images/commercial-h.png" alt="Commercial Locksmith Services" style="width:100%;height:auto;" /></noscript></a></td>
+       	        </tr>
+           	    <tr>
+           	      <td>&nbsp;</td>
+           	      <td>&nbsp;</td>
+           	      <td>&nbsp;</td>
+       	        </tr>
+       	  </table>
+          <p>&nbsp;</p>
+		</div><!-- end featured works -->
+    </div>
+    <div id="sidebar" style="padding-bottom: 15px !important;">
+  <div class="header-contact">
+    <div class="hc-content">
+      <h2 class="ptop10"><a href="/get-a-quote.html" title="Get a Quote from All Hour Locksmith in Salt Lake City, Utah">Get a Quote!</a></h2>
+      <p class="contact-tagline">&nbsp;</p>
+    </div>
+    <a href="/get-a-quote.html" title="Get a Quote from All Hour Locksmith in Salt Lake City, Utah"><img width="50" height="36" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2036'%3E%3C/svg%3E" alt="" class="hc-icon" data-lazy-src="https://allhourlocksmith.com/wp-content/themes/allhour/images/contact_icon.png" /><noscript><img width="50" height="36" src="https://allhourlocksmith.com/wp-content/themes/allhour/images/contact_icon.png" alt="" class="hc-icon" /></noscript></a>
+  </div>
+  <div class="box">
+    <!-- Place this tag where you want the widget to render. -->
+    <div class="videoWrapper">
+      <div class="rll-youtube-player" data-src="//www.youtube-nocookie.com/embed/eKjL_Vl9XDg" data-id="eKjL_Vl9XDg" data-query="rel=0" data-alt=""></div><noscript><iframe width="298" height="224" src="//www.youtube-nocookie.com/embed/eKjL_Vl9XDg?rel=0" frameborder="0" allowfullscreen></iframe></noscript>
+    </div>
+    <br>&nbsp;</br>
+    <center>
+    <div id="yelp-biz-badge-rrc-SDd-jQfMxu1EUVq0obRYzA" style="float:left;"><a href="http://yelp.com/biz/all-hour-locksmith-salt-lake-city?utm_medium=badge_star_rating_reviews&amp;utm_source=biz_review_badge" target="_blank">Check out All Hour Locksmith on Yelp</a></div>    <script type="rocketlazyloadscript">(function(d, t) {var g = d.createElement(t);var s = d.getElementsByTagName(t)[0];g.id = "yelp-biz-badge-script-rrc-SDd-jQfMxu1EUVq0obRYzA";g.src = "//yelp.com/biz_badge_js/en_US/rrc/SDd-jQfMxu1EUVq0obRYzA.js";s.parentNode.insertBefore(g, s);}(document, 'script'));</script>
+    
+    <a target="_blank" href="https://www.facebook.com/pages/All-Hour-Locksmith/573660589386021" style="padding:5px;"><img width="100" height="101" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20101'%3E%3C/svg%3E" alt="Follow Us on Facebook -  All Hour Locksmith in Salt Lake City, Utah" title="Follow All Hour Locksmith on Facebook - 24/7 Locksmith in Salt Lake City, Utah"style="width:50px;height:auto;" data-lazy-src="/wp-content/uploads/facebook-icon.png"><noscript><img width="100" height="101" src="/wp-content/uploads/facebook-icon.png" alt="Follow Us on Facebook -  All Hour Locksmith in Salt Lake City, Utah" title="Follow All Hour Locksmith on Facebook - 24/7 Locksmith in Salt Lake City, Utah"style="width:50px;height:auto;"></noscript></a>
+    
+    <a href="https://goo.gl/maps/avt31deFQtoEFQUx6" target="_blank" style="padding:5px;"><img width="100" height="101" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20101'%3E%3C/svg%3E" style="width:50px;height:auto;" alt="Google My Business Page for All Hour Locksmith in Salt Lake City, Utah" title="Get Directions or see customer reviews for All Hour Locksmith in Salt Lake City, Utah" data-lazy-src="/wp-content/uploads/google-icon.png"><noscript><img width="100" height="101" src="/wp-content/uploads/google-icon.png" style="width:50px;height:auto;" alt="Google My Business Page for All Hour Locksmith in Salt Lake City, Utah" title="Get Directions or see customer reviews for All Hour Locksmith in Salt Lake City, Utah"></noscript></a><br>&nbsp;</br>
+    </center>
+    <div class="box">
+      <h2>Locksmith Services</h2>
+      <div class="box-top"></div>
+      <div class="box-middle">
+        <ul class="box-list">
+          <li><a href="https://allhourlocksmith.com/emergency.html" title="All Hour Locksmith Emergency Services in Salt Lake City, Utah - 24/7 Locksmith Murray Utah">Emergency Locksmith</a></li>
+          <li><a href="https://allhourlocksmith.com/automotive.html" title="All Hour Locksmith Automotive Services in Salt Lake City, Utah - All Hour Locksmith South Salt Lake City Utah">Automotive Locksmith</a></li>
+          <li><a href="https://allhourlocksmith.com/residential.html" title="Residential Locksmith Salt Lake City - Residential Locksmith Cottonwood Heights">Residential Locksmith</a></li>
+          <li><a href="https://allhourlocksmith.com/commercial.html"  title="Commercial Locksmith Salt Lake City - Commercial Locksmith serving Salt Lake City Utah and the surrounding area">Commercial Locksmith</a></li>
+        </ul>
+      </div>
+      <div class="box-bottom"></div>
+    </div>
+    <div class="box">
+      <h2>About Us</h2>
+      <div class="box-top"></div>
+      <div class="box-middle">
+        <div style="padding:15px;font-size:15px;">All Hour Locksmith is dedicated to excellence in providing fast emergency, same-day locksmith services to customers in the Salt Lake City area. Our Mobile technicians are highly trained knowledgeable professionals, efficient, friendly, reliable and honest!<br>&nbsp;</br>
+          <a href="about.html" class="button"><span style="font-size:15px;">read more</span></a>
+        </div>
+      </div>
+      <div class="box-bottom"></div>
+    </div>
+    <div>
+      <span class="cfg-title"  name="cfg-element-6-1" id="cfg-element-6-1"><h2>Contact Us</h2></span><Br>
+      To contact us, use the form below.<br>
+      We will get back to you as soon as possible.<br><br>
+      
+      <script type="rocketlazyloadscript" data-rocket-type="text/javascript">var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,initializeOnLoaded:function(o){gform.domLoaded&&gform.scriptsLoaded?o():!gform.domLoaded&&gform.scriptsLoaded?window.addEventListener("DOMContentLoaded",o):document.addEventListener("gform_main_scripts_loaded",o)},hooks:{action:{},filter:{}},addAction:function(o,n,r,t){gform.addHook("action",o,n,r,t)},addFilter:function(o,n,r,t){gform.addHook("filter",o,n,r,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,n){gform.removeHook("action",o,n)},removeFilter:function(o,n,r){gform.removeHook("filter",o,n,r)},addHook:function(o,n,r,t,i){null==gform.hooks[o][n]&&(gform.hooks[o][n]=[]);var e=gform.hooks[o][n];null==i&&(i=n+"_"+e.length),gform.hooks[o][n].push({tag:i,callable:r,priority:t=null==t?10:t})},doHook:function(n,o,r){var t;if(r=Array.prototype.slice.call(r,1),null!=gform.hooks[n][o]&&((o=gform.hooks[n][o]).sort(function(o,n){return o.priority-n.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==n?t.apply(null,r):r[0]=t.apply(null,r)})),"filter"==n)return r[0]},removeHook:function(o,n,t,i){var r;null!=gform.hooks[o][n]&&(r=(r=gform.hooks[o][n]).filter(function(o,n,r){return!!(null!=i&&i!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][n]=r)}});</script>
+                <div class='gf_browser_safari gf_browser_iphone gform_wrapper gravity-theme' id='gform_wrapper_1' >
+                        <div class='gform_heading'>
+                            <span class='gform_description'></span>
+							<p class='gform_required_legend'>&quot;<span class="gfield_required gfield_required_asterisk">*</span>&quot; indicates required fields</p>
+                        </div><form method='post' enctype='multipart/form-data'  id='gform_1'  action='/' novalidate>
+                        <div class='gform_body gform-body'><div id='gform_fields_1' class='gform_fields top_label form_sublabel_above description_above'><div id="field_1_1"  class="gfield gfield_contains_required field_sublabel_above field_description_above gfield_visibility_visible"  data-js-reload="field_1_1"><label class='gfield_label' for='input_1_1' >Name<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_1' id='input_1_1' type='text' value='' class='large'     aria-required="true" aria-invalid="false"   /> </div></div><div id="field_1_3"  class="gfield gfield--width-full gfield_contains_required field_sublabel_above field_description_above gfield_visibility_visible"  data-js-reload="field_1_3"><label class='gfield_label' for='input_1_3' >Email<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'>
+                            <input name='input_3' id='input_1_3' type='email' value='' class='large'    aria-required="true" aria-invalid="false"  />
+                        </div></div><div id="field_1_4"  class="gfield gfield--width-full field_sublabel_above field_description_above gfield_visibility_visible"  data-js-reload="field_1_4"><label class='gfield_label' for='input_1_4' >Phone</label><div class='ginput_container ginput_container_phone'><input name='input_4' id='input_1_4' type='tel' value='' class='large'    aria-invalid="false"   /></div></div><div id="field_1_5"  class="gfield gfield_contains_required field_sublabel_above field_description_above gfield_visibility_visible"  data-js-reload="field_1_5"><label class='gfield_label' for='input_1_5' >Contact me By<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_select'><select name='input_5' id='input_1_5' class='large gfield_select'    aria-required="true" aria-invalid="false" ><option value='' selected='selected' class='gf_placeholder'>--Please choose an option--</option><option value='Phone' >Phone</option><option value='Email' >Email</option></select></div></div><div id="field_1_6"  class="gfield field_sublabel_above field_description_above gfield_visibility_visible"  data-js-reload="field_1_6"><label class='gfield_label' for='input_1_6' >Comments</label><div class='ginput_container ginput_container_textarea'><textarea name='input_6' id='input_1_6' class='textarea large'      aria-invalid="false"   rows='10' cols='50'></textarea></div></div><div id="field_1_7"  class="gfield gfield--width-full field_sublabel_above field_description_above gfield_visibility_visible"  data-js-reload="field_1_7"><label class='gfield_label' for='input_1_7' >CAPTCHA</label><div id='input_1_7' class='ginput_container ginput_recaptcha' data-sitekey='6LfAOlkpAAAAAGquPg-2SYXIMKXdu22R7CskFZNQ'  data-theme='light' data-tabindex='0'  data-badge=''></div></div><div id="field_1_8"  class="gfield gform_validation_container field_sublabel_above field_description_above gfield_visibility_visible"  data-js-reload="field_1_8"><label class='gfield_label' for='input_1_8' >Email</label><div class='gfield_description' id='gfield_description_1_8'>This field is for validation purposes and should be left unchanged.</div><div class='ginput_container'><input name='input_8' id='input_1_8' type='text' value='' autocomplete='new-password'/></div></div></div></div>
+        <div class='gform_footer top_label'> <input type='submit' id='gform_submit_button_1' class='gform_button button' value='Submit'  onclick='if(window["gf_submitting_1"]){return false;}  if( !jQuery("#gform_1")[0].checkValidity || jQuery("#gform_1")[0].checkValidity()){window["gf_submitting_1"]=true;}  ' onkeypress='if( event.keyCode == 13 ){ if(window["gf_submitting_1"]){return false;} if( !jQuery("#gform_1")[0].checkValidity || jQuery("#gform_1")[0].checkValidity()){window["gf_submitting_1"]=true;}  jQuery("#gform_1").trigger("submit",[true]); }' /> 
+            <input type='hidden' class='gform_hidden' name='is_submit_1' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='1' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_1' value='WyJbXSIsImExMjQ3ODk4ZTQ4NDQ5ODY5OGM4ZDJmMTkwN2ViNGRiIl0=' />
+            <input type='hidden' class='gform_hidden' name='gform_target_page_number_1' id='gform_target_page_number_1' value='0' />
+            <input type='hidden' class='gform_hidden' name='gform_source_page_number_1' id='gform_source_page_number_1' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        </form>
+                        </div>    </div>
+    <center>
+    <img width="200" height="203" src="/wp-content/uploads/AllHourLocksmith-Satisfaction-Guaranteed-icon.png" style="width:80%;height:auto;" title="All Hour Locksmith in Salt Lake City, Utah  - 100% Satisfaction Guaranteed" alt="Satisfaction Guaranteed - All Hour Locksmith">
+    </center>
+    
+  </div>
+</div>    <div class="clearfix"></div>
+</div>        
+
+
+<div class="col-wrapper">
+	
+	<div id="youreviewsection">
+		<div id="youreviewtitle"><h2>All Hour Locksmith Appreciate's Our Customers</h2></div>
+		
+		            <div class="rplg" style="" data-id="441"><div class="rplg-slider rplg-dark"><div class="rplgsw-container"><div class="rplgsw-wrapper"><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text">                        Excellent communication, professionalism, and availability. Serviced a 2018 Ram Promaster using blanks I purchased on Amazon.                    </span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a-/ALV-UjXeDk0woOpAglW4CwCNdIq0cPeetrV22zH8Bv4NKWvY4s1SlIG-=s120-c-rp-mo-s56-br100" class="rplg-review-avatar rplg-blazy" alt="Mason M." width="56" height="56" title="Mason M." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Mason M.">Mason M.</div><div class="rplg-review-time rplg-trim" data-time="1794598569">1794598569</div></div></div></div></div><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text">                        David is the BEST!                    </span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a-/ALV-UjWcWTjXnMzezQusYG5u7tOzN973-Zk0sPMB-e4YfyrVQqEQN1E=s120-c-rp-mo-s56-ba12-br100" class="rplg-review-avatar rplg-blazy" alt="Christopher D." width="56" height="56" title="Christopher D." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Christopher D.">Christopher D.</div><div class="rplg-review-time rplg-trim" data-time="1786856928">1786856928</div></div></div></div></div><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text">                        If you are in need of of locksmith and need a key fob programmed call this company 100%. David was kind and professional and had us on the road fast. I wish I could give a hundred stars!                    </span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a/ACg8ocLnf8OBdrWNHUnzpcSJa5JIYDsY7rg14xnFdvfLVn0SZtcyjg=s120-c-rp-mo-s56-br100" class="rplg-review-avatar rplg-blazy" alt="Gordon D." width="56" height="56" title="Gordon D." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Gordon D.">Gordon D.</div><div class="rplg-review-time rplg-trim" data-time="1785696712">1785696712</div></div></div></div></div><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text">                        They came on time and were very knowledgeable about my key fob.  They came to my home and programed a new fob quickly and for a great price. Will recommend to all my family and friends!!!                    </span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a/ACg8ocKUU6xYYHy4OpT_QuJ-bwZg2fHsxIvnNFdvfqJ7LM5u_UisMw=s120-c-rp-mo-s56-br100" class="rplg-review-avatar rplg-blazy" alt="Becki S." width="56" height="56" title="Becki S." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Becki S.">Becki S.</div><div class="rplg-review-time rplg-trim" data-time="1785376689">1785376689</div></div></div></div></div><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text">                        David was prompt, professional, and helped us get into our vehicle within the hour that we called. He also made us a new key extremely quickly. The service was excellent and he was easy to contact and on time. Excellent experience!                    </span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a-/ALV-UjUqdufvzI_NqCJzXwAxdvJHcTrqwqBa25x1DagqgpwMSQgXYac=s120-c-rp-mo-s56-br100" class="rplg-review-avatar rplg-blazy" alt="Hannah R." width="56" height="56" title="Hannah R." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Hannah R.">Hannah R.</div><div class="rplg-review-time rplg-trim" data-time="1785256145">1785256145</div></div></div></div></div><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text">                        I called several locksmiths, and this place had the best price by far. They re-keyed some locks for me and did an excellent job. They arrived quickly, worked around my schedule, and made the whole process fast, professional, and hassle-free. I highly recommend them to anyone looking for a reliable locksmith at a great price! Thank you!!                    </span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a-/ALV-UjVDcx53i2PyhvvnpoUz6L_m0gBgCbBv-2sgcAwPUIqjIK9FIr_x3w=s120-c-rp-mo-s56-ba12-br100" class="rplg-review-avatar rplg-blazy" alt="Rhonda R." width="56" height="56" title="Rhonda R." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Rhonda R.">Rhonda R.</div><div class="rplg-review-time rplg-trim" data-time="1784995009">1784995009</div></div></div></div></div><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text">                        Daughter locked the car key &#x1f511; in her car. I contacted All Hour Locksmith and was given a quote, service to unlock the car and an extra key made in under 45 minutes. Superb service, thank you!                    </span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a/ACg8ocLSd4ESGyML_uMJD2jYoBHS7P-VVgX7zr5MP61b57PiqU87bw=s120-c-rp-mo-s56-br100" class="rplg-review-avatar rplg-blazy" alt="Nicole C." width="56" height="56" title="Nicole C." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Nicole C.">Nicole C.</div><div class="rplg-review-time rplg-trim" data-time="1783720751">1783720751</div></div></div></div></div><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text">                        They rekeyed my house and then were kind enough to help me out when I lost the replacement keys to the new locks a week later. Great customer service.  I feel well taken care of and would call them again anytime. Thank you!                    </span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a-/ALV-UjUg0x8tM3-lg_Mp_DWSKNsGfnLPUSwI1XmfHpMQ5yXGFkZs-3Ww=s120-c-rp-mo-s56-br100" class="rplg-review-avatar rplg-blazy" alt="Lena R." width="56" height="56" title="Lena R." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Lena R.">Lena R.</div><div class="rplg-review-time rplg-trim" data-time="1783532233">1783532233</div></div></div></div></div><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text">                        David was a pleasure to work with on the phone and in person. He clarified what we needed done once he arrived and got straight to work. He did an excellent job rekeying several locks and installing a new dead bolt at my home. The cost was reasonable and less expensive than quotes from other locksmiths I contacted. I have used their services twice now. I will keep their contact information for sure.                    </span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a/ACg8ocJr8-NjVSnNYM1_fuVkeuKGeMSvOuYr7ize2Sj__lxanqU5ZQ=s120-c-rp-mo-s56-ba12-br100" class="rplg-review-avatar rplg-blazy" alt="Pam L." width="56" height="56" title="Pam L." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Pam L.">Pam L.</div><div class="rplg-review-time rplg-trim" data-time="1782844123">1782844123</div></div></div></div></div><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text">                        I do a lot of pet sitting but this was the 1st time I’ve locked myself out of a clients home (they have an older home with old locks that open from the inside while locked on the outside) . When they were unreachable, I started to panic and when i called David at All Hour Locksmith- he picked up right away and then came right over!! &#x2764;&#xfe0f; He was super warm & friendly and he got me back inside super fast! &#x1f64f;&#x1f3fc; I cannot tell you how grateful i was for his kindness, calmness & warmth.  Being willing to come right over was a blessing- praise God! &#x1f90d; What a blessing you are David - thank you soo much!! &#x1f64f;&#x1f3fc;&#x2764;&#xfe0f;                    </span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a-/ALV-UjVHTnWd2XARWvkjC_2MdQvcwwHgot46tzJK1HEnV6RL_riDAPA=s120-c-rp-mo-s56-br100" class="rplg-review-avatar rplg-blazy" alt="Dog Walkers S." width="56" height="56" title="Dog Walkers S." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Dog Walkers S.">Dog Walkers S.</div><div class="rplg-review-time rplg-trim" data-time="1782581853">1782581853</div></div></div></div></div><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text"></span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a/ACg8ocKSsdy5GZ5if3qqAUkE-risor5TxVG6LibXDi3fyn0XC8FUzw=s120-c-rp-mo-s56-ba12-br100" class="rplg-review-avatar rplg-blazy" alt="Brenda M." width="56" height="56" title="Brenda M." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Brenda M.">Brenda M.</div><div class="rplg-review-time rplg-trim" data-time="1779852688">1779852688</div></div></div></div></div><div class="rplgsw-slide"><div class="rplg-slider-review"><div class="rplg-box"><div class="rplg-box-content" ><div class="rplg-stars" data-info="5,google,"></div><span class="rplg-review-text">                        One of their EXTRAORDINARY contractors: Elijah B., was EXCEPTIONAL.A TOTAL,TOTAL "extra miler" in service. Arrived early, stayed longer than required or expected. Diagnosed issue twice, demonstrating, showing screens and explaining each step he took with each of his 3 "tech tools", to insure accuracy. Searched for multiple "out of the box" solutions, I'd guess not commonly searched for, also a search for OEM parts other than at a dealer/stealer. Obtained part from a dealer BUT, was able to negotiate a better price for it than the one they listed!In the end, his solution was 100% out of the box, more than likely would NEVER have been considered by other locksmiths.Had it not been for his BRILLIANCE with ALL the issues, would have faced SIGNIFICANTLY more complicated solutions, both in time and monies.110% recommend All Hour Locksmith AND especially: Elijah B!                    </span><span class="rplg-review-badge" data-badge="google"></span></div></div><div class="rplg-row"><div class="rplg-row-left"><img src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png" data-src="https://lh3.googleusercontent.com/a-/ALV-UjXn5Qpzllptuk3pqW0pYOiXXQAoStxDRGwq0xeztoZ9DtWdJcG9=s120-c-rp-mo-s56-br100" class="rplg-review-avatar rplg-blazy" alt="Jem W." width="56" height="56" title="Jem W." onerror="if(this.src!='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png')this.src='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/img/google_avatar.png';" ></div><div class="rplg-row-right"><div class="rplg-review-name rplg-trim" title="Jem W.">Jem W.</div><div class="rplg-review-time rplg-trim" data-time="1778137256">1778137256</div></div></div></div></div></div></div><div class="rplg-slider-prev"><span>&lsaquo;</span></div><div class="rplg-slider-next"><span>&rsaquo;</span></div></div><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201%201'%3E%3C/svg%3E" alt="js_loader" onload="(function(el, args) { var t = setInterval(function () { if (window.rplg_init_slider_theme){ rplg_init_slider_theme(el, args); clearInterval(t); } }, 200); })(this.parentNode, {'speed':10000,'effect':'slide','count':'3','space':40,'pagin':true,'nextprev':true,'mobileBreakpoint':500,'mobileCount':1,'tabletBreakpoint':800,'tabletCount':2,'desktopBreakpoint':1024,'desktopCount':3});" data-exec="false" data-func="rplg_init_slider_theme" data-args='{"speed":10000,"effect":"slide","count":"3","space":40,"pagin":true,"nextprev":true,"mobileBreakpoint":500,"mobileCount":1,"tabletBreakpoint":800,"tabletCount":2,"desktopBreakpoint":1024,"desktopCount":3}' width="1" height="1" style="display:none" data-lazy-src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><noscript><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="js_loader" onload="(function(el, args) { var t = setInterval(function () { if (window.rplg_init_slider_theme){ rplg_init_slider_theme(el, args); clearInterval(t); } }, 200); })(this.parentNode, {'speed':10000,'effect':'slide','count':'3','space':40,'pagin':true,'nextprev':true,'mobileBreakpoint':500,'mobileCount':1,'tabletBreakpoint':800,'tabletCount':2,'desktopBreakpoint':1024,'desktopCount':3});" data-exec="false" data-func="rplg_init_slider_theme" data-args='{"speed":10000,"effect":"slide","count":"3","space":40,"pagin":true,"nextprev":true,"mobileBreakpoint":500,"mobileCount":1,"tabletBreakpoint":800,"tabletCount":2,"desktopBreakpoint":1024,"desktopCount":3}' width="1" height="1" style="display:none"></noscript></div>            		
+		
+		<!--- <Center><a href="/customer-reviews.html" title="Read Reviews from Clients of All Hours Locksmith in Salt Lake City, Utah">View More Reviews</a></Center><br>  --->
+		
+	</div><br>
+
+		<div id="google_map">
+		<center style="margin-bottom: 30px;">
+			<h2>Serving Salt Lake City and the Surrounding Areas</h2>
+		</center>
+		<iframe loading="lazy" src="about:blank" width="100%" height="450" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" data-rocket-lazyload="fitvidscompatible" data-lazy-src="https://maps.google.com/maps?q=salt+lake+city&#038;ie=UTF8&#038;hq=&#038;hnear=Salt+Lake+City,+Salt+Lake,+Utah&#038;t=m&#038;ll=40.761041,-111.884079&#038;spn=0.091016,0.178528&#038;z=12&#038;output=embed"></iframe><noscript><iframe src="https://maps.google.com/maps?q=salt+lake+city&amp;ie=UTF8&amp;hq=&amp;hnear=Salt+Lake+City,+Salt+Lake,+Utah&amp;t=m&amp;ll=40.761041,-111.884079&amp;spn=0.091016,0.178528&amp;z=12&amp;output=embed" width="100%" height="450" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe></noscript>
+	</div><br>
+		
+	<div id="footer">
+				
+		<br>
+		
+		<h2 class="ahls">Affordable Locksmith Services:</h2>
+		
+		<!---  Added for 1 hr on 4-29-20, then removed it <h2 style="margin-top:20px;">Service Area</h2>   --->
+		
+		<div class="row mtop20">
+			
+			<div class="one_fourth">
+				<h2>Salt Lake City</h2>
+				<ul>
+					<li><a href="https://allhourlocksmith.com/Salt_Lake-Commercial_Locksmith-Automobile_Locksmith-Utah.html" title="Commercial Locksmith serving Salt Lake City, Utah and the surrounding areas - All Hour Locksmith" >Commercial Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Salt_Lake-Residential_Locksmith-Commercial_Locksmith-Utah.html" title="Residential Locksmith in SLC, Utah - All Hour Locksmith" >Residential Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Salt_Lake-Emergency_Locksmith-24_Hour_Locksmith-Utah.html" title="Emergency Locksmith serving Salt Lake and the surrounding areas - All Hour Locksmith" >Emergency Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Salt_Lake-24_Hour_Locksmith-Auto_Lockout-Utah.html" title="Top-Rated 24-Hour Locksmith in Salt Lake City, Utah - All Hour Locksmith" >24 Hour Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Salt_Lake-Locksmith-Emergency_Locksmith-Utah.html" title="Experienced Locksmith in Salt Lake City, Utah - All Hour Locksmith" >Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Salt_Lake-Automobile_Locksmith-Locksmith-Utah.html" title="Utah's Best Automobile Locksmith in SLC, Utah - All Hour Locksmith" >Automobile Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Salt_Lake-Auto_Lockout-Residential_Locksmith-Utah.html" title="Dependable Auto Lockout Locksmith serving SLC, Utah and the surrounding areas - All Hour Locksmith" >Auto Lockout</a></li>
+				</ul>
+			</div>
+			<div class="one_fourth">
+				<h2>South Salt Lake City</h2>
+				<ul>
+					<li><a href="https://allhourlocksmith.com/commercial-locksmith-south-salt-lake-city.html" title="Commercial Locksmith South Salt Lake City - All Hour Locksmith" >Commercial Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/residential-locksmith-south-salt-lake-city.html" title="Residential Locksmith in South Salt Lake City, Utah - All Hour Locksmith" >Residential Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/emergency-locksmith-south-salt-lake-city.html" title="Fast Responding Emergency Locksmith South Salt Lake City - All Hour Locksmith" >Emergency Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/24-hour-locksmith-south-salt-lake-city.html" title="Top-Rated 24-Hour Locksmith South Salt Lake City, Utah - All Hour Locksmith" >24 Hour Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/locksmith-south-salt-lake-city-utah.html" title="Experienced Locksmith in South Salt Lake City, Utah - All Hour Locksmith" >Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/automobile-locksmith-south-salt-lake-city.html" title="Utah's Best Automobile Locksmith in South Salt Lake City, Utah - All Hour Locksmith" >Automobile Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/auto-lockout-locksmith-south-salt-lake-city.html" title="Dependable Auto Lockout Locksmith serving South Salt Lake City, Utah and the surrounding areas - All Hour Locksmith" >Auto Lockout</a></li>
+				</ul>
+			</div>
+			<div class="one_fourth">
+				<h2>Cottonwood Heights</h2>
+				<ul>
+					<li><a href="https://allhourlocksmith.com/Cottonwood_Heights-Commercial_Locksmith-Automobile_Locksmith-Utah.html" title="Commercial Locksmith serving Cottonwood Heights, Utah and the surrounding areas - All Hour Locksmith" >Commercial Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Cottonwood_Heights-Residential_Locksmith-Commercial_Locksmith-Utah.html" title="Residential Locksmith in Cottonwood Heights, Utah - All Hour Locksmith" >Residential Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Cottonwood_Heights-Emergency_Locksmith-24_Hour_Locksmith-Utah.html" title="Emergency Locksmith serving Cottonwood Heights and the surrounding areas - All Hour Locksmith" >Emergency Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Cottonwood_Heights-24_Hour_Locksmith-Auto_Lockout-Utah.html" title="Best 24-Hour Locksmith in Cottonwood Heights, Utah - All Hour Locksmith" >24 Hour Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Cottonwood_Heights-Locksmith-Emergency_Locksmith-Utah.html" title="Experienced Locksmith in Cottonwood Heights, Utah - All Hour Locksmith" >Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Cottonwood_Heights-Automobile_Locksmith-Locksmith-Utah.html" title="Top-Rated Automobile Locksmith in Cottonwood Heights, Utah - All Hour Locksmith" >Automobile Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Cottonwood_Heights-Auto_Lockout-Residential_Locksmith-Utah.html" title="Fast Auto Lockout Locksmith serving Cottonwood Heights, Utah and the surrounding areas - All Hour Locksmith" >Auto Lockout</a></li>
+				</ul>
+			</div>
+			<div class="one_fourth last">
+				<h2>West Jordan</h2>
+				<ul>
+					<li><a href="https://allhourlocksmith.com/West_Jordan-Commercial_Locksmith-Automobile_Locksmith-Utah.html" title="Commercial Locksmith serving West Jordan, Utah and the surrounding areas - All Hour Locksmith">Commercial Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/West_Jordan-Residential_Locksmith-Commercial_Locksmith-Utah.html" title="Residential Locksmith in West Jordan, Utah - All Hour Locksmith" >Residential Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/West_Jordan-Emergency_Locksmith-24_Hour_Locksmith-Utah.html" title="Emergency Locksmith serving West Jordan, Utah and the surrounding areas - All Hour Locksmith" >Emergency Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/West_Jordan-24_Hour_Locksmith-Auto_Lockout-Utah.html" title="Best 24-Hour Locksmith in West Jordan, Utah - All Hour Locksmith" >24 Hour Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/West_Jordan-Locksmith-Emergency_Locksmith-Utah.html" title="Top-Rated Locksmith in West Jordan, Utah - All Hour Locksmith" >Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/West_Jordan-Automobile_Locksmith-Locksmith-Utah.html" title="Professional Automobile Locksmith in West Jordan, Utah - All Hour Locksmith" >Automobile Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/West_Jordan-Auto_Lockout-Residential_Locksmith-Utah.html" title="Fast Auto Lockout Locksmith serving West Jordan, Utah and the surrounding areas - All Hour Locksmith" >Auto Lockout</a></li>
+				</ul>
+			</div>
+		</div>
+		
+		
+		
+		
+		<div class="row mtop20">
+			<div class="one_fourth">
+				<h2>Draper</h2>
+				<ul>
+					<li><a href="https://allhourlocksmith.com/Draper-Commercial_Locksmith-Automobile_Locksmith-Utah.html">Commercial Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Draper-Residential_Locksmith-Commercial_Locksmith-Utah.html">Residential Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Draper-Emergency_Locksmith-24_Hour_Locksmith-Utah.html">Emergency Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Draper-24_Hour_Locksmith-Auto_Lockout-Utah.html">24 Hour Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Draper-Locksmith-Emergency_Locksmith-Utah.html">Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Draper-Automobile_Locksmith-Locksmith-Utah.html">Automobile Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Draper-Auto_Lockout-Residential_Locksmith-Utah.html">Auto Lockout</a></li>
+				</ul>
+			</div>
+			<div class="one_fourth">
+				<h2>Bountiful</h2>
+				<ul>
+					<li><a href="https://allhourlocksmith.com/Bountiful-Commercial_Locksmith-Automobile_Locksmith-Utah.html">Commercial Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Bountiful-Residential_Locksmith-Commercial_Locksmith-Utah.html">Residential Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Bountiful-Emergency_Locksmith-24_Hour_Locksmith-Utah.html">Emergency Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Bountiful-24_Hour_Locksmith-Auto_Lockout-Utah.html">24 Hour Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Bountiful-Locksmith-Emergency_Locksmith-Utah.html">Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Bountiful-Automobile_Locksmith-Locksmith-Utah.html">Automobile Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Bountiful-Auto_Lockout-Residential_Locksmith-Utah.html">Auto Lockout</a></li>
+				</ul>
+			</div>
+			<div class="one_fourth">
+				<h2>West Valley City</h2>
+				<ul>
+					<li><a href="/West_Valley_City-Commercial_Locksmith-Automobile_Locksmith-Utah.html" title="Commercial Locksmith in West Valley City Utah - Affordable locksmith services in West Valley" >Commercial Locksmith</a></li>
+					<li><a href="/West_Valley_City-Residential_Locksmith-Commercial_Locksmith-Utah.html" title="Residential Locksmith serving West Valley City Utah - Affordable locksmith services for homes in West Valley">Residential Locksmith</a></li>
+					<li><a href="/West_Valley_City-Emergency_Locksmith-24_Hour_Locksmith-Utah.html" title="Emergency Locksmith in West Valley City Utah - Emergency locksmith service in West Valley" >Emergency Locksmith</a></li>
+					<li><a href="/West_Valley_City-24_Hour_Locksmith-Auto_Lockout-Utah.html" title="All Hour Locksmith in West Valley City Utah - Affordable locksmith services West Valley">24 Hour Locksmith</a></li>
+					<li><a href="/West_Valley_City-24_Hour_Locksmith-Auto_Lockout-Utah.html" title="Affordable Locksmith Services West Valley City Utah - All Hour Locksmith West Valley" >Locksmith</a></li>
+					<li><a href="/West_Valley_City-Automobile_Locksmith-Locksmith-Utah.html" title="Auto Locksmith in West Valley City Utah - Affordable auto locksmith services West Valley">Automobile Locksmith</a></li>
+					<li><a href="/West_Valley_City-Auto_Lockout-Residential_Locksmith-Utah.html" title="All Hour Auto lockout locksmith West Valley City  - Emergency locksmith service in West Valley">Auto Lockout</a></li>
+				</ul>
+			</div>
+			<div class="one_fourth last">
+				<h2>Sandy</h2>
+				<ul>
+					<li><a href="https://allhourlocksmith.com/Sandy-Commercial_Locksmith-Automobile_Locksmith-Utah.html">Commercial Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Sandy-Residential_Locksmith-Commercial_Locksmith-Utah.html">Residential Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Sandy-Emergency_Locksmith-24_Hour_Locksmith-Utah.html">Emergency Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Sandy-24_Hour_Locksmith-Auto_Lockout-Utah.html">24 Hour Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Sandy-Locksmith-Emergency_Locksmith-Utah.html">Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Sandy-Automobile_Locksmith-Locksmith-Utah.html">Automobile Locksmith</a></li>
+					<li><a href="https://allhourlocksmith.com/Sandy-Auto_Lockout-Residential_Locksmith-Utah.html">Auto Lockout</a></li>
+				</ul>
+			</div>
+			
+			
+			<div class="row mtop20">
+				<div class="one_fourth">
+					<h2>Murray</h2>
+					<ul>
+						<li><a href="https://allhourlocksmith.com/commercial-locksmith-murray-utah.html">Commercial Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/residential-locksmith-murray-utah.html">Residential Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/emergency-locksmith-murray-utah.html">Emergency Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/24-hour-locksmith-murray-utah.html">24 Hour Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/locksmith-murray-utah.html">Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/murray-utah-automobile-locksmith.html">Automobile Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/auto-lockout-locksmith-murray-utah.html">Auto Lockout</a></li>
+					</ul>
+				</div>
+				<div class="one_fourth">
+					<h2>Millcreek</h2>
+					<ul>
+						<li><a href="https://allhourlocksmith.com/commercial-locksmith-millcreek-utah.html">Commercial Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/residential-locksmith-millcreek-utah.html">Residential Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/emergency-locksmith-millcreek-utah.html">Emergency Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/24-hour-locksmith-millcreek-utah.html">24 Hour Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/locksmith-millcreek-utah.html">Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/millcreek-utah-automobile-locksmith.html">Automobile Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/auto-lockout-locksmith-millcreek-utah.html">Auto Lockout</a></li>
+					</ul>
+				</div>
+				<div class="one_fourth">
+					<h2>Holladay</h2>
+					<ul>
+						<li><a href="https://allhourlocksmith.com/commercial-locksmith-holladay-utah.html">Commercial Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/residential-locksmith-holladay-utah.html">Residential Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/emergency-locksmith-holladay-utah.html">Emergency Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/24-hour-locksmith-holladay-utah.html">24 Hour Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/locksmith-holladay-utah.html">Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/holladay-utah-automobile-locksmith.html">Automobile Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/auto-lockout-locksmith-holladay-utah.html">Auto Lockout</a></li>
+					</ul>
+				</div>
+				<div class="one_fourth last">
+					<h2>Riverton</h2>
+					<ul>
+						<li><a href="https://allhourlocksmith.com/commercial-locksmith-riverton-utah.html">Commercial Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/residential-locksmith-riverton-utah.html">Residential Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/emergency-locksmith-riverton-utah.html">Emergency Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/24-hour-locksmith-riverton-utah.html">24 Hour Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/locksmith-riverton-utah.html">Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/riverton-utah-automobile-locksmith.html">Automobile Locksmith</a></li>
+						<li><a href="https://allhourlocksmith.com/auto-lockout-locksmith-riverton-utah.html">Auto Lockout</a></li>
+					</ul>
+				</div>
+				
+				<div class="row mtop20">
+					<div class="one_fourth">
+						<h2>Midvale</h2>
+						<ul>
+							<li><a href="/commercial-locksmith-midvale-utah.html">Commercial Locksmith</a></li>
+							<li><a href="/residential-locksmith-midvale-utah.html">Residential Locksmith</a></li>
+							<li><a href="/emergency-locksmith-midvale-utah.html">Emergency Locksmith</a></li>
+							<li><a href="/24-hour-locksmith-midvale-utah.html">24 Hour Locksmith</a></li>
+							<li><a href="/locksmith-midvale-utah.html">Locksmith</a></li>
+							<li><a href="/automobile-locksmith-midvale-utah.html">Automobile Locksmith</a></li>
+							<li><a href="/auto-lockout-locksmith-midvale-utah.html">Auto Lockout</a></li>
+						</ul>
+					</div>
+					<div class="one_fourth">
+						<h2>South Jordan</h2>
+						<ul>
+							<li><a href="/commercial-locksmith-south-jordan-utah.html">Commercial Locksmith</a></li>
+							<li><a href="/residential-locksmith-south-jordan-utah.html">Residential Locksmith</a></li>
+							<li><a href="/emergency-locksmith-south-jordan-utah.html">Emergency Locksmith</a></li>
+							<li><a href="/24-hour-locksmith-south-jordan-utah.html">24 Hour Locksmith</a></li>
+							<li><a href="/locksmith-south-jordan-utah.html">Locksmith</a></li>
+							<li><a href="/automobile-locksmith-south-jordan-utah.html">Automobile Locksmith</a></li>
+							<li><a href="/auto-lockout-locksmith-south-jordan-utah.html">Auto Lockout</a></li>
+						</ul>
+					</div>
+					<div class="one_fourth">
+						<h2>Sugarhouse</h2>
+						<ul>
+							<li><a href="/commercial-locksmith-sugarhouse-utah.html">Commercial Locksmith</a></li>
+							<li><a href="/residential-locksmith-sugarhouse-utah.html">Residential Locksmith</a></li>
+							<li><a href="/emergency-locksmith-sugarhouse-utah.html">Emergency Locksmith</a></li>
+							<li><a href="/24-hour-locksmith-sugarhouse-utah.html">24 Hour Locksmith</a></li>
+							<li><a href="/locksmith-sugarhouse-utah.html">Locksmith</a></li>
+							<li><a href="/automobile-locksmith-sugarhouse-utah.html">Automobile Locksmith</a></li>
+							<li><a href="/auto-lockout-locksmith-sugarhouse-utah.html">Auto Lockout</a></li>
+						</ul>
+					</div>
+					<div class="one_fourth last">
+						<h2>Kearns</h2>
+						<ul>
+							<li><a href="/commercial-locksmith-kearns-utah.html">Commercial Locksmith</a></li>
+							<li><a href="/residential-locksmith-kearns-utah.html">Residential Locksmith</a></li>
+							<li><a href="/emergency-locksmith-kearns-utah.html">Emergency Locksmith</a></li>
+							<li><a href="/24-hour-locksmith-kearns-utah.html">24 Hour Locksmith</a></li>
+							<li><a href="/locksmith-kearns-utah.html">Locksmith</a></li>
+							<li><a href="/automobile-locksmith-kearns-utah.html">Automobile Locksmith</a></li>
+							<li><a href="/auto-lockout-locksmith-kearns-utah.html">Auto Lockout</a></li>
+						</ul>
+					</div>
+					
+					
+										
+					
+					<br> <br><hr style="border-top: 1px solid #3b3b3b!important;border-right: 1px solid #3b3b3b!important;border-bottom: 0px!important;border-left: 1px solid #3b3b3b!important;margin:20px 0px 20px 0px!important;display: block!important;">
+				<ul id="footer-menu" class="footer-menu"><li id="menu-item-96" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-96"><a title="All Hour Locksmith Services &#8211; 24/7 Locksmith Services in  Salt Lake City, Utah" href="https://allhourlocksmith.com/services.html">Services</a></li>
+<li id="menu-item-97" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-97"><a title="Contact All Hour Locksmith  &#8211; 24/7 Locksmith Services in  Salt Lake City, Utah" href="https://allhourlocksmith.com/contact.html">Contact Us</a></li>
+<li id="menu-item-94" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-94"><a title="All Hour Locksmith Privacy Policy &#8211; 24/7 Locksmith Services in  Salt Lake City, Utah" href="https://allhourlocksmith.com/privacy.html">Privacy</a></li>
+<li id="menu-item-93" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-93"><a title="All Hour Locksmith Terms of Service &#8211; 24/7 Locksmith Services in  Salt Lake City, Utah" href="https://allhourlocksmith.com/terms.html">Terms</a></li>
+<li id="menu-item-448" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-448"><a href="https://allhourlocksmith.com/sitemap/">Sitemap</a></li>
+</ul>				<div class="footer-copyright"> Copyright © 2026 All Hour Locksmith<br/>All rights reserved.
+				</div>
+				<a href="tel:(801) 833-3220" target="_blank" class="mobile-phone"><img width="80" height="80" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%2080'%3E%3C/svg%3E" data-lazy-src="https://allhourlocksmith.com/wp-content/uploads/phone.png" /><noscript><img width="80" height="80" src="https://allhourlocksmith.com/wp-content/uploads/phone.png" /></noscript></a>
+			</div>
+		</div>
+		<!-- HFCM by 99 Robots - Snippet # 4: Google Tag Manager (No Script) -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TMVFWGG"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- /end HFCM by 99 Robots -->
+			<script type="text/javascript">window.addEventListener('DOMContentLoaded', function() {
+				function revslider_showDoubleJqueryError(sliderID) {
+					var errorMessage = "Revolution Slider Error: You have some jquery.js library include that comes after the revolution files js include.";
+					errorMessage += "<br> This includes make eliminates the revolution slider libraries, and make it not work.";
+					errorMessage += "<br><br> To fix it you can:<br>&nbsp;&nbsp;&nbsp; 1. In the Slider Settings -> Troubleshooting set option:  <strong><b>Put JS Includes To Body</b></strong> option to true.";
+					errorMessage += "<br>&nbsp;&nbsp;&nbsp; 2. Find the double jquery.js include and remove it.";
+					errorMessage = "<span style='font-size:16px;color:#BC0C06;'>" + errorMessage + "</span>";
+						jQuery(sliderID).show().html(errorMessage);
+				}
+			});</script>
+			<link data-minify="1" rel='stylesheet' id='gform_basic-css' href='https://allhourlocksmith.com/wp-content/cache/background-css/allhourlocksmith.com/wp-content/cache/min/1/wp-content/plugins/gravityforms/assets/css/dist/basic.min.css?ver=1790983434&wpr_t=1796007532' type='text/css' media='all' />
+<link rel='stylesheet' id='gform_theme_components-css' href='https://allhourlocksmith.com/wp-content/plugins/gravityforms/assets/css/dist/theme-components.min.css?ver=2.6.8.1' type='text/css' media='all' />
+<link rel='stylesheet' id='gform_theme_ie11-css' href='https://allhourlocksmith.com/wp-content/plugins/gravityforms/assets/css/dist/theme-ie11.min.css?ver=2.6.8.1' type='text/css' media='all' />
+<link rel='stylesheet' id='gform_theme-css' href='https://allhourlocksmith.com/wp-content/cache/background-css/allhourlocksmith.com/wp-content/plugins/gravityforms/assets/css/dist/theme.min.css?ver=2.6.8.1&wpr_t=1796007532' type='text/css' media='all' />
+<link rel='stylesheet' id='brb-public-swiper-css-css' href='https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/css/public-swiper.min.css?ver=1.9.29' type='text/css' media='all' />
+<script type="text/javascript" id="wpcf7-redirect-script-js-extra">
+/* <![CDATA[ */
+var wpcf7r = {"ajax_url":"https:\/\/allhourlocksmith.com\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/plugins/wpcf7-redirect/build/js/wpcf7r-fe.js?ver=1790983388" id="wpcf7-redirect-script-js" data-rocket-defer defer></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="rocket-browser-checker-js-after">
+/* <![CDATA[ */
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket-preload-links-js-extra">
+/* <![CDATA[ */
+var RocketPreloadLinksConfig = {"excludeUris":"\/(?:.+\/)?feed(?:\/(?:.+\/?)?)?$|\/(?:.+\/)?embed\/|\/(index.php\/)?(.*)wp-json(\/.*|$)|\/refer\/|\/go\/|\/recommend\/|\/recommends\/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php|html|htm","siteUrl":"https:\/\/allhourlocksmith.com","onHoverDelay":"100","rateThrottle":"3"};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="rocket-preload-links-js-after">
+/* <![CDATA[ */
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket_lazyload_css-js-extra">
+/* <![CDATA[ */
+var rocket_lazyload_css_data = {"threshold":"300"};
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket_lazyload_css-js-after">
+/* <![CDATA[ */
+!function o(n,c,a){function u(t,e){if(!c[t]){if(!n[t]){var r="function"==typeof require&&require;if(!e&&r)return r(t,!0);if(s)return s(t,!0);throw(e=new Error("Cannot find module '"+t+"'")).code="MODULE_NOT_FOUND",e}r=c[t]={exports:{}},n[t][0].call(r.exports,function(e){return u(n[t][1][e]||e)},r,r.exports,o,n,c,a)}return c[t].exports}for(var s="function"==typeof require&&require,e=0;e<a.length;e++)u(a[e]);return u}({1:[function(e,t,r){"use strict";{const c="undefined"==typeof rocket_pairs?[]:rocket_pairs,a=(("undefined"==typeof rocket_excluded_pairs?[]:rocket_excluded_pairs).map(t=>{var e=t.selector;document.querySelectorAll(e).forEach(e=>{e.setAttribute("data-rocket-lazy-bg-"+t.hash,"excluded")})}),document.querySelector("#wpr-lazyload-bg-container"));var o=rocket_lazyload_css_data.threshold||300;const u=new IntersectionObserver(e=>{e.forEach(t=>{t.isIntersecting&&c.filter(e=>t.target.matches(e.selector)).map(t=>{var e;t&&((e=document.createElement("style")).textContent=t.style,a.insertAdjacentElement("afterend",e),t.elements.forEach(e=>{u.unobserve(e),e.setAttribute("data-rocket-lazy-bg-"+t.hash,"loaded")}))})})},{rootMargin:o+"px"});function n(){0<(0<arguments.length&&void 0!==arguments[0]?arguments[0]:[]).length&&c.forEach(t=>{try{document.querySelectorAll(t.selector).forEach(e=>{"loaded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&"excluded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&(u.observe(e),(t.elements||=[]).push(e))})}catch(e){console.error(e)}})}n(),function(){const r=window.MutationObserver;return function(e,t){if(e&&1===e.nodeType)return(t=new r(t)).observe(e,{attributes:!0,childList:!0,subtree:!0}),t}}()(document.querySelector("body"),n)}},{}]},{},[1]);
+//# sourceMappingURL=lazyload-css.min.js.map
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://www.google.com/recaptcha/api.js?render=6LeAPxEkAAAAACu038W9zrRlQImLW34HKA95j6AV&amp;ver=3.0" id="google-recaptcha-js"></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0" id="wp-polyfill-js"></script>
+<script type="text/javascript" id="wpcf7-recaptcha-js-extra">
+/* <![CDATA[ */
+var wpcf7_recaptcha = {"sitekey":"6LeAPxEkAAAAACu038W9zrRlQImLW34HKA95j6AV","actions":{"homepage":"homepage","contactform":"contactform"}};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-content/cache/min/1/wp-content/plugins/contact-form-7/modules/recaptcha/index.js?ver=1790983388" id="wpcf7-recaptcha-js" data-rocket-defer defer></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381" id="wp-dom-ready-js" data-rocket-defer defer></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-includes/js/dist/hooks.min.js?ver=2810c76e705dd1a53b18" id="wp-hooks-js"></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6" id="wp-i18n-js"></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://allhourlocksmith.com/wp-includes/js/dist/a11y.min.js?ver=d90eebea464f6c09bfd5" id="wp-a11y-js" data-rocket-defer defer></script>
+<script type="text/javascript" defer='defer' src="https://allhourlocksmith.com/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=2.6.8.1" id="gform_json-js"></script>
+<script type="text/javascript" id="gform_gravityforms-js-extra">
+/* <![CDATA[ */
+var gform_i18n = {"datepicker":{"days":{"monday":"Mon","tuesday":"Tue","wednesday":"Wed","thursday":"Thu","friday":"Fri","saturday":"Sat","sunday":"Sun"},"months":{"january":"January","february":"February","march":"March","april":"April","may":"May","june":"June","july":"July","august":"August","september":"September","october":"October","november":"November","december":"December"},"firstDay":1,"iconText":"Select date"}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled"},"vars":{"images_url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images"}};
+var gf_global = {"gf_currency_config":{"name":"U.S. Dollar","symbol_left":"$","symbol_right":"","symbol_padding":"","thousand_separator":",","decimal_separator":".","decimals":2,"code":"USD"},"base_url":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms","number_formats":[],"spinnerUrl":"https:\/\/allhourlocksmith.com\/wp-content\/plugins\/gravityforms\/images\/spinner.svg","strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" defer='defer' data-rocket-src="https://allhourlocksmith.com/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=2.6.8.1" id="gform_gravityforms-js"></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" defer='defer' data-rocket-src="https://www.google.com/recaptcha/api.js?hl=en&amp;ver=6.6.12#038;render=explicit" id="gform_recaptcha-js"></script>
+<script type="text/javascript" defer='defer' src="https://allhourlocksmith.com/wp-content/plugins/gravityforms/js/jquery.maskedinput.min.js?ver=2.6.8.1" id="gform_masked_input-js"></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" defer='defer' data-rocket-src="https://allhourlocksmith.com/wp-content/plugins/gravityforms/js/placeholders.jquery.min.js?ver=2.6.8.1" id="gform_placeholder-js"></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" defer="defer" data-rocket-src="https://allhourlocksmith.com/wp-content/plugins/business-reviews-bundle/assets/js/public-swiper.min.js?ver=1.9.29" id="brb-public-swiper-js-js"></script>
+
+<!-- This site is optimized with Phil Singleton's WP SEO Structured Data pro plugin v1.4.11 - https://kcseopro.com/wordpress-seo-structured-data-schema-plugin/ -->
+<script type="application/ld+json">{
+    "@context": "https://schema.org/",
+    "@type": "WebSite",
+    "url": "https://allhourlocksmith.com",
+    "name": "All Hour Locksmith",
+    "alternateName": "Locksmith Salt Lake City Utah"
+}</script><script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "Locksmith",
+    "@id": "https://allhourlocksmith.com",
+    "image": "https://allhourlocksmith.com/wp-content/uploads/AllHourLocksmith-Satisfaction-Guaranteed-icon.png",
+    "priceRange": "$$",
+    "telephone": "+1-801-833-3220",
+    "additionalType": [
+        "https://en.wikipedia.org/wiki/Locksmithing",
+        "https://en.wikipedia.org/wiki/Lock_and_key"
+    ],
+    "name": "All Hour Locksmith",
+    "logo": "https://allhourlocksmith.com/wp-content/uploads/allhourlocksmith-salt-lake-city-utah-e1701629798707.jpg",
+    "description": "All Hour Locksmith provides quick and affordable locksmith services to customers in Salt Lake City and the Surrounding Areas. Our technicians are highly experienced professionals, well qualified and trained to meet your needs and high standards at the most competitive rates.",
+    "openingHours": [
+        "Mo-Su",
+        "00:00-23:59"
+    ],
+    "geo": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+            "@type": "GeoCoordinates",
+            "latitude": null,
+            "longitude": null
+        },
+        "geoRadius": "200"
+    },
+    "url": "https://allhourlocksmith.com",
+    "sameAs": [
+        "https://www.facebook.com/All-Hour-Locksmith-573660589386021/",
+        "https://twitter.com/AllHourLockSLC",
+        "https://www.linkedin.com/company/all-hour-locksmith",
+        "https://www.youtube.com/@AllHourLocksmithSaltLakeCity"
+    ],
+    "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-801-833-3220",
+        "contactType": "customer service",
+        "email": "admin@allhourlocksmith.com",
+        "contactOption": "",
+        "areaServed": [
+            "US"
+        ],
+        "availableLanguage": [
+            "English"
+        ]
+    },
+    "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "US",
+        "addressLocality": "Salt Lake City",
+        "addressRegion": "UT",
+        "postalCode": "84111",
+        "streetAddress": null
+    }
+}</script><script type="application/ld+json">{
+    "@context": "http://schema.org",
+    "@type": "LocalBusiness",
+    "name": "All Hour Locksmith Serving Salt Lake City and the Surrounding Areas",
+    "description": "All Hour Locksmith provides quick and affordable locksmith services to customers in Salt Lake City and the Surrounding Areas. Our technicians are highly experienced professionals, well qualified and trained to meet your needs and high standards at the most competitive rates.",
+    "image": "https://allhourlocksmith.com/wp-content/uploads/allhourlocksmith-salt-lake-city-utah-e1701629798707.jpg",
+    "priceRange": "$$",
+    "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Salt Lake City",
+        "addressRegion": "UT",
+        "postalCode": null,
+        "streetAddress": null
+    },
+    "telephone": "+1-801-833-3220"
+}</script><script type="application/ld+json">{
+    "@context": "http://schema.org",
+    "@type": "Service",
+    "name": "Top-Rated Locksmith in Salt Lake City Utah and the surrounding areas",
+    "serviceType": "Locksmith",
+    "category": "HomeAndConstructionBusiness",
+    "providerMobility": "dynamic",
+    "alternateName": "All Hour Locksmith SLC, Utah",
+    "image": "http://allhourlocksmith.com/wp-content/uploads/allhourlocksmith-salt-lake-city-utah.jpg",
+    "mainEntityOfPage": "http://allhourlocksmith.com/",
+    "url": "http://allhourlocksmith.com/"
+}</script><script type="application/ld+json">{
+    "@context": "http://schema.org",
+    "@type": "VideoObject",
+    "name": "All Hour Locksmith - Salt Lake City Mobile Locksmith Service",
+    "description": "ll Hour Locksmith\u2122 provides quick and affordable locksmith services to customers in Salt Lake City and the surrounding areas. Our technicians are highly experienced professionals, well qualified and trained to meet your needs and high standards at the most competitive rates.",
+    "thumbnailUrl": "https://i.ytimg.com/vi/eKjL_Vl9XDg/maxresdefault.jpg",
+    "uploadDate": "2013-9-26",
+    "contentUrl": "http://allhourlocksmith.com/",
+    "embedUrl": "https://www.youtube.com/embed/eKjL_Vl9XDg"
+}</script>
+<!-- / WP SEO Structured Data pro plugin. -->
+
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript">window.addEventListener('DOMContentLoaded', function() {
+/* <![CDATA[ */
+ gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 1) {if(typeof Placeholders != 'undefined'){
+                        Placeholders.enable();
+                    }jQuery('#input_1_4').mask('(999) 999-9999').bind('keypress', function(e){if(e.which == 13){jQuery(this).blur();} } );} } );jQuery(document).bind('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } ); 
+/* ]]> */
+});</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript">window.addEventListener('DOMContentLoaded', function() {
+/* <![CDATA[ */
+ gform.initializeOnLoaded( function() { jQuery(document).trigger('gform_post_render', [1, 1]) } ); 
+/* ]]> */
+});</script>
+<script>window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://allhourlocksmith.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script><script>function lazyLoadThumb(e,alt,l){var t='<img data-lazy-src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"><noscript><img src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"></noscript>',a='<button class="play" aria-label="play Youtube video"></button>';if(l){t=t.replace('data-lazy-','');t=t.replace('loading="lazy"','');t=t.replace(/<noscript>.*?<\/noscript>/g,'');}t=t.replace('alt=""','alt="'+alt+'"');return t.replace("ID",e)+a}function lazyLoadYoutubeIframe(){var e=document.createElement("iframe"),t="ID?autoplay=1";t+=0===this.parentNode.dataset.query.length?"":"&"+this.parentNode.dataset.query;e.setAttribute("src",t.replace("ID",this.parentNode.dataset.src)),e.setAttribute("frameborder","0"),e.setAttribute("allowfullscreen","1"),e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),this.parentNode.parentNode.replaceChild(e,this.parentNode)}document.addEventListener("DOMContentLoaded",function(){var exclusions=[];var e,t,p,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++)(e=document.createElement("div")),(u='https://i.ytimg.com/vi/ID/hqdefault.jpg'),(u=u.replace('ID',a[t].dataset.id)),(l=exclusions.some(exclusion=>u.includes(exclusion))),e.setAttribute("data-id",a[t].dataset.id),e.setAttribute("data-query",a[t].dataset.query),e.setAttribute("data-src",a[t].dataset.src),(e.innerHTML=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l)),a[t].appendChild(e),(p=e.querySelector(".play")),(p.onclick=lazyLoadYoutubeIframe)});</script>	</body>
+</html>
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1796032732 -->

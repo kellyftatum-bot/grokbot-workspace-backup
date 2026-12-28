@@ -1,0 +1,68 @@
+﻿Type,Date,MemberNumber,Member,ClaimNumber,Plan,Provider,Status,DateProcessed,BilledAmount,NegotiatedDiscount,PlanPaid,YouPay
+Pharmacy,10/21/2026,80354887200,Kelly Ferguson,137376999,,Walmart Pharmacy 10-3568,Processed,,28.00,-8.95,-9.05,10
+Pharmacy,10/21/2026,80354887200,Kelly Ferguson,137377283,,Walmart Pharmacy 10-3568,Processed,,28.36,-9.31,-9.05,10
+Pharmacy,10/21/2026,80354887200,Kelly Ferguson,137432251,,Walmart Pharmacy 10-3568,Processed,,156.00,-6.53,-139.47,10
+Pharmacy,10/20/2026,80354887200,Kelly Ferguson,137144295,,Walmart Pharmacy 10-3568,Processed,,156.00,-6.53,-139.47,10
+Pharmacy,10/19/2026,80354887200,Kelly Ferguson,136913463,,Walmart Pharmacy 10-3568,Processed,,156.00,-6.53,-139.47,10
+Pharmacy,10/15/2026,80354887200,Kelly Ferguson,135758375,,Walmart Pharmacy 10-3568,Processed,,84.60,-3.36,-71.24,10
+Pharmacy,10/14/2026,80354887200,Kelly Ferguson,135383939,,Walmart Pharmacy 10-3568,Processed,,84.60,-3.36,-71.24,10
+Pharmacy,10/14/2026,80354887200,Kelly Ferguson,135392019,,Walmart Pharmacy 10-3568,Processed,,156.00,-6.53,-139.47,10
+Medical,10/6/2026,80354887200,Kelly Ferguson,269M12092300,Select Health Value,Victoria E Jacobs,Denied,10/21/2026,418.63,0.00,0,418.63
+Pharmacy,10/6/2026,80354887200,Kelly Ferguson,132675383,,Walmart Pharmacy 10-3568,Processed,,4085.85,-4007.43,-68.42,10
+Pharmacy,10/3/2026,80354887201,Alexander Ferguson,131765647,,Walmart Pharmacy 10-3568,Processed,,7.00,-1.75,0.00,5.25
+Pharmacy,10/3/2026,80354887201,Alexander Ferguson,131767107,,Walmart Pharmacy 10-3568,Processed,,59.46,-27.91,-21.55,10
+Medical,10/2/2026,80354887201,Alexander Ferguson,269L63325600,Select Health Value,Alexandra N Twitchell,Processed,10/9/2026,261,-110.31,-125.69,25
+Pharmacy,10/2/2026,80354887201,Alexander Ferguson,131691239,,Walmart Pharmacy 10-3568,Processed,,7.00,-1.75,0.00,5.25
+Pharmacy,10/2/2026,80354887201,Alexander Ferguson,131692839,,Walmart Pharmacy 10-3568,Processed,,59.46,-27.91,-21.55,10
+Pharmacy,9/28/2026,80354887200,Kelly Ferguson,129947071,,Walmart Pharmacy 10-3568,Processed,,158.00,-90.12,-57.88,10
+Pharmacy,9/28/2026,80354887200,Kelly Ferguson,130080459,,Walmart Pharmacy 10-3568,Processed,,28.00,-8.95,-9.05,10
+Pharmacy,9/1/2026,80354887200,Kelly Ferguson,121506687,,Walmart Pharmacy 10-3568,Processed,,14.00,-4.15,0.00,9.85
+Pharmacy,9/1/2026,80354887200,Kelly Ferguson,121506695,,Walmart Pharmacy 10-3568,Processed,,28.20,-0.47,-17.73,10
+Pharmacy,9/1/2026,80354887200,Kelly Ferguson,121506699,,Walmart Pharmacy 10-3568,Processed,,52.00,-1.53,-40.47,10
+Pharmacy,9/1/2026,80354887200,Kelly Ferguson,121525403,,Walmart Pharmacy 10-3568,Processed,,158.00,-90.12,-57.88,10
+Pharmacy,8/12/2026,80354887200,Kelly Ferguson,115013903,,Walmart Pharmacy 10-3568,Processed,,57.55,-22.49,-25.06,10
+Pharmacy,8/7/2026,80354887200,Kelly Ferguson,113514259,,Walmart Pharmacy 10-3568,Processed,,52.00,0.00,-42.00,10
+Pharmacy,8/5/2026,80354887200,Kelly Ferguson,112582971,,Walmart Pharmacy 10-3568,Processed,,14.00,-4.95,0.00,9.05
+Pharmacy,8/5/2026,80354887200,Kelly Ferguson,112583431,,Walmart Pharmacy 10-3568,Processed,,14.18,-5.13,0.00,9.05
+Pharmacy,8/5/2026,80354887200,Kelly Ferguson,112665359,,Walmart Pharmacy 10-3568,Processed,,158.00,-58.29,-89.71,10
+Pharmacy,8/5/2026,80354887200,Kelly Ferguson,112704031,,Walmart Pharmacy 10-3568,Processed,,14.18,-5.13,0.00,9.05
+Pharmacy,8/5/2026,80354887200,Kelly Ferguson,112708723,,Walmart Pharmacy 10-3568,Processed,,14.00,-4.95,0.00,9.05
+Pharmacy,8/4/2026,80354887200,Kelly Ferguson,112509255,,Walmart Pharmacy 10-3568,Processed,,111.63,-59.00,-42.63,10
+Pharmacy,8/3/2026,80354887200,Kelly Ferguson,112075051,,Walmart Pharmacy 10-3568,Processed,,28.20,0.00,-18.20,10
+Pharmacy,8/3/2026,80354887200,Kelly Ferguson,113511255,,Walmart Pharmacy 10-3568,Processed,,52.00,0.00,-42.00,10
+Pharmacy,8/2/2026,80354887200,Kelly Ferguson,111605475,,Walmart Pharmacy 10-3568,Processed,,28.20,0.00,-18.20,10
+Pharmacy,7/31/2026,80354887200,Kelly Ferguson,111109255,,Walmart Pharmacy 10-3568,Processed,,52.00,0.00,-42.00,10
+Pharmacy,7/26/2026,80354887200,Kelly Ferguson,109384687,,Walmart Pharmacy 10-3568,Processed,,1361.95,-1326.42,-25.53,10
+Pharmacy,7/25/2026,80354887200,Kelly Ferguson,109344031,,Walmart Pharmacy 10-3568,Processed,,1361.95,-1326.42,-25.53,10
+Medical,7/13/2026,80354887200,Kelly Ferguson,269I11385101,Select Health Value,Rocky Mountain Laboratories Llc,Denied,9/2/2026,29.07,0.00,0,29.07
+Medical,7/13/2026,80354887200,Kelly Ferguson,269K03843600,Select Health Value,Victoria E Jacobs,Denied,9/2/2026,418.63,0.00,0,418.63
+Pharmacy,7/13/2026,80354887200,Kelly Ferguson,105205035,,Walmart Pharmacy 10-3568,Processed,,14.00,-4.95,0.00,9.05
+Pharmacy,7/13/2026,80354887200,Kelly Ferguson,105205251,,Walmart Pharmacy 10-3568,Processed,,114.23,-47.52,-56.71,10
+Medical,7/11/2026,80354887202,Jason Ferguson,269I10443601,Select Health Value,Rocky Mountain Laboratories Llc,Denied,9/4/2026,414.65,-44.29,0,370.36
+Pharmacy,7/10/2026,80354887200,Kelly Ferguson,104645771,,Walmart Pharmacy 10-3568,Processed,,28.20,0.00,-18.20,10
+Pharmacy,7/10/2026,80354887200,Kelly Ferguson,104660203,,Walmart Pharmacy 10-3568,Processed,,27.61,-4.66,-12.95,10
+Pharmacy,7/10/2026,80354887200,Kelly Ferguson,104661015,,Walmart Pharmacy 10-3568,Processed,,11.04,-1.47,0.00,9.57
+Pharmacy,7/10/2026,80354887200,Kelly Ferguson,104666611,,Walmart Pharmacy 10-3568,Processed,,104.00,-0.43,-93.57,10
+Pharmacy,7/10/2026,80354887200,Kelly Ferguson,104666703,,Walmart Pharmacy 10-3568,Processed,,52.00,0.00,-42.00,10
+Pharmacy,7/6/2026,80354887200,Kelly Ferguson,102688591,,Walmart Pharmacy 10-3568,Processed,,57.55,-12.80,-34.75,10
+Medical,6/30/2026,80354887200,Kelly Ferguson,269H56353501,Select Health Value,Rocky Mountain Laboratories Llc,Denied,8/26/2026,207.78,-11.66,0,196.12
+Medical,6/26/2026,80354887200,Kelly Ferguson,269H77439000,Select Health Value,James E Pearl,Processed,7/22/2026,439,-223.73,-170.27,45
+Medical,6/26/2026,80354887200,Kelly Ferguson,269I37604000,Select Health Value,Lds Hospital,Processed,7/24/2026,1214.02,-828.81,-385.21,0
+Pharmacy,6/25/2026,80354887200,Kelly Ferguson,99615791,,Walmart Pharmacy 10-3568,Processed,,1361.95,-1330.92,-21.03,10
+Pharmacy,6/24/2026,80354887200,Kelly Ferguson,99351735,,Walmart Pharmacy 10-3568,Processed,,1361.95,-1330.92,-21.03,10
+Medical,6/18/2026,80354887200,Kelly Ferguson,269H10008900,Select Health Value,Daniel N Johnson,Processed,6/24/2026,283.87,-130.16,-153.71,0
+Medical,6/18/2026,80354887200,Kelly Ferguson,269H28523300,Select Health Value,Intermountain Medical Center,Processed,6/26/2026,2651.69,-2034.67,-617.02,0
+Pharmacy,6/12/2026,80354887200,Kelly Ferguson,95602055,,Walmart Pharmacy 10-3568,Processed,,28.00,-10.55,-7.45,10
+Pharmacy,6/9/2026,80354887200,Kelly Ferguson,94573287,,Walmart Pharmacy 10-3568,Processed,,57.55,-15.95,-31.60,10
+Pharmacy,6/9/2026,80354887200,Kelly Ferguson,94573295,,Walmart Pharmacy 10-3568,Processed,,114.23,-47.52,-56.71,10
+Pharmacy,6/5/2026,80354887200,Kelly Ferguson,93730659,,Walmart Pharmacy 10-3568,Processed,,355.96,-156.70,-199.26,0
+Pharmacy,5/29/2026,80354887200,Kelly Ferguson,91693703,,Walmart Pharmacy 10-3568,Processed,,1361.95,-1332.05,-19.90,10
+Pharmacy,5/28/2026,80354887200,Kelly Ferguson,91459735,,Walmart Pharmacy 10-3568,Processed,,1361.95,-1332.05,-19.90,10
+Pharmacy,5/19/2026,80354887200,Kelly Ferguson,88648659,,Walmart Pharmacy 10-3568,Processed,,7.43,0.00,0.00,7.43
+Pharmacy,5/14/2026,80354887200,Kelly Ferguson,87183223,,Walmart Pharmacy 10-3568,Processed,,28.00,-10.55,-7.45,10
+Pharmacy,5/13/2026,80354887200,Kelly Ferguson,86859943,,Walmart Pharmacy 10-3568,Processed,,57.55,-12.80,-34.75,10
+Pharmacy,5/13/2026,80354887200,Kelly Ferguson,86860551,,Walmart Pharmacy 10-3568,Processed,,114.23,-47.52,-56.71,10
+Medical,5/4/2026,80354887200,Kelly Ferguson,269F21778800,Select Health Value,Scott D Sheridan,Processed,5/13/2026,383,-147.09,-210.91,25
+Medical,5/4/2026,80354887200,Kelly Ferguson,269F28499400,Select Health Value,Labcorp Phoenix,Processed,5/13/2026,159.6,-144.1,-15.5,0
+Medical,5/4/2026,80354887200,Kelly Ferguson,269F46639200,Select Health Value,Christopher V Hutchison,Processed,5/15/2026,55,-42.17,-12.83,0
+Medical,5/4/2026,80354887200,Kelly Ferguson,269I26518200,Select Health Value,Christopher V Hutchison,Denied,7/24/2026,10,-10,0,0

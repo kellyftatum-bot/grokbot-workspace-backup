@@ -1,0 +1,19 @@
+{
+  "run": "2026-11-19T13:12-07:00",
+  "account": "kelly@bec1.com",
+  "inbox_found": 1,
+  "filed": [
+    {
+      "messageId": "1a1f56466d175fcf",
+      "filename": "St. George,,,2568417,2568416.pdf",
+      "uploaded_as": "St. George,,,2568417,2568416.pdf",
+      "size": 260641,
+      "driveId": "1-_czeOMhAp7OVh5-BSBvgrppEE770o6L",
+      "reason": "new"
+    }
+  ],
+  "archived": [
+    "1a1f56466d175fcf"
+  ],
+  "notify_user": false
+}

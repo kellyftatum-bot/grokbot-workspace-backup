@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>High School Night Guide</title>
+<style>
+@font-face {
+  font-family: Lexend;
+  src: url("/workspace/school/guide-assets/fonts/Lexend.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: Lexend;
+  src: url("/workspace/school/guide-assets/fonts/Lexend-Med.ttf");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: Lexend;
+  src: url("/workspace/school/guide-assets/fonts/Lexend-Semibold.ttf");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: Lexend;
+  src: url("/workspace/school/guide-assets/fonts/Lexend-Bold.ttf");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: Fredoka;
+  src: url("/workspace/school/guide-assets/fonts/Fredoka-Semibold.ttf");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: Fredoka;
+  src: url("/workspace/school/guide-assets/fonts/Fredoka-Bold.ttf");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@page {
+  size: letter;
+  margin: 0.55in 0.55in 0.62in 0.55in;
+  @top-left {
+    content: "High School Night Guide  ·  December 2026";
+    font-family: Lexend, sans-serif;
+    font-size: 8.5pt;
+    color: #5A6570;
+    letter-spacing: 0.02em;
+  }
+  @top-right {
+    content: "For notes and questions — not a formal application";
+    font-family: Lexend, sans-serif;
+    font-size: 8.5pt;
+    color: #5A6570;
+  }
+  @bottom-left {
+    content: "Facts checked against public sources. “Not found” means it was not on the school’s public pages.";
+    font-family: Lexend, sans-serif;
+    font-size: 7.5pt;
+    color: #6B7380;
+  }
+  @bottom-right {
+    content: "Page " counter(page) " of " counter(pages);
+    font-family: Lexend, sans-serif;
+    font-size: 8.5pt;
+    color: #5A6570;
+  }
+}
+@page :first {
+  @top-left { content: none; }
+  @top-right { content: none; }
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Lexend, sans-serif;
+  font-size: 9.6pt;
+  line-height: 1.38;
+  color: #243140;
+  background: #fff;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "clig" 0, "dlig" 0, "hlig" 0;
+}
+h1, h2, h3, h4 { margin: 0; }
+h1 {
+  font-family: Fredoka, Lexend, sans-serif;
+  font-weight: 700;
+  font-size: 26pt;
+  line-height: 1.1;
+  color: #084F4B;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-family: Fredoka, Lexend, sans-serif;
+  font-weight: 700;
+  font-size: 14.5pt;
+  color: #084F4B;
+  margin: 0 0 8px 0;
+  padding-bottom: 3px;
+  border-bottom: 2px solid #0C6B66;
+}
+h3 {
+  font-family: Fredoka, Lexend, sans-serif;
+  font-weight: 600;
+  font-size: 11.5pt;
+  color: #084F4B;
+  margin: 0 0 4px 0;
+}
+p { margin: 0 0 7px 0; }
+ul { margin: 0 0 8px 0; padding-left: 16px; }
+li { margin: 0 0 3px 0; }
+strong { font-weight: 600; }
+.muted { color: #4B5663; }
+.small { font-size: 8.4pt; line-height: 1.35; color: #4B5663; }
+
+/* Cover */
+.hero {
+  background: #0C6B66;
+  color: #fff;
+  padding: 22px 24px 18px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+.hero h1 { color: #fff; font-size: 28pt; margin-bottom: 4px; }
+.hero .kicker {
+  font-size: 9pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #C8EBE8;
+  margin-bottom: 6px;
+}
+.hero .sub {
+  font-size: 11.5pt;
+  color: #E4F3F1;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.two-col {
+  display: table;
+  width: 100%;
+  border-spacing: 12px 0;
+  margin: 0 -12px 12px;
+}
+.col {
+  display: table-cell;
+  width: 50%;
+  vertical-align: top;
+}
+.card {
+  background: #E4F3F1;
+  border: 1px solid #B7DBD7;
+  border-radius: 8px;
+  padding: 10px 12px 8px;
+}
+.card.gold {
+  background: #F6EFD4;
+  border-color: #E6D7A8;
+}
+.card.coral {
+  background: #F8E8DC;
+  border-color: #E8C9B0;
+}
+.card h3 { margin-bottom: 6px; }
+.card ul { margin-bottom: 0; }
+.card.teal-dark {
+  background: #084F4B;
+  color: #fff;
+  border: none;
+}
+.card.teal-dark h3 { color: #fff; }
+.card.teal-dark li, .card.teal-dark p { color: #E4F3F1; }
+
+.flag {
+  background: #F8E8DC;
+  border-left: 5px solid #C45C26;
+  padding: 8px 12px;
+  border-radius: 0 8px 8px 0;
+  margin: 10px 0 12px;
+}
+.flag p { margin: 0; }
+.flag strong { color: #8A3A12; }
+
+.note {
+  background: #E4F3F1;
+  border-left: 5px solid #0C6B66;
+  padding: 8px 12px;
+  border-radius: 0 8px 8px 0;
+  margin: 8px 0 12px;
+}
+.note p { margin: 0; }
+
+/* Tables */
+table.cmp {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 7.7pt;
+  line-height: 1.28;
+  margin: 0 0 8px 0;
+}
+table.cmp th, table.cmp td {
+  border: 0.6pt solid #C9D4D3;
+  padding: 4.5px 5px;
+  vertical-align: top;
+  text-align: left;
+}
+table.cmp th {
+  background: #0C6B66;
+  color: #fff;
+  font-weight: 600;
+  font-size: 7.4pt;
+}
+table.cmp tr { break-inside: avoid; }
+ table.cmp tr:nth-child(even) td { background: #F4F8F7; }
+table.cmp td.rowhead {
+  font-weight: 600;
+  background: #E4F3F1 !important;
+  width: 15%;
+  color: #084F4B;
+}
+table.cmp .warn { color: #8A3A12; font-weight: 600; }
+table.cmp td .line { height: 16px; margin: 0; }
+table.cmp td .lines { margin: 0; }
+
+
+.caption {
+  font-size: 8pt;
+  color: #4B5663;
+  margin: 0 0 10px 0;
+}
+
+/* School pages */
+.school {
+  break-inside: avoid;
+  border: 1px solid #D5DEDC;
+  border-radius: 8px;
+  margin: 0 0 8px 0;
+  overflow: hidden;
+}
+.school .head {
+  background: #0C6B66;
+  color: #fff;
+  padding: 6px 11px 5px;
+}
+.school .head h3 {
+  color: #fff;
+  font-size: 12.5pt;
+  margin: 0;
+}
+.school .head .meta {
+  font-size: 8.3pt;
+  color: #C8EBE8;
+  margin: 1px 0 0;
+}
+.school .body { padding: 6px 11px 7px; }
+.facts {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.45pt;
+  margin: 0 0 4px 0;
+}
+.facts th, .facts td {
+  padding: 2px 0;
+  vertical-align: top;
+  border-bottom: 0.5pt solid #E4EAE9;
+}
+.facts th {
+  width: 1.55in;
+  text-align: left;
+  font-weight: 600;
+  color: #084F4B;
+  padding-right: 8px;
+}
+.facts tr:last-child th, .facts tr:last-child td { border-bottom: none; }
+.take {
+  background: #F6EFD4;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 8.4pt;
+  margin-top: 3px;
+}
+.take strong { color: #6A4F00; }
+
+/* Questions */
+.qblock {
+  break-inside: avoid;
+  margin: 0 0 11px 0;
+}
+.qitem {
+  margin: 0 0 7px 0;
+}
+.qitem .q {
+  font-weight: 500;
+  margin: 0 0 2px 0;
+}
+.qitem .q .box {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border: 1.1pt solid #0C6B66;
+  border-radius: 2px;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+.lines {
+  margin: 2px 0 0 17px;
+}
+.line {
+  border-bottom: 0.8pt solid #C5CECC;
+  height: 15px;
+}
+.school-q {
+  border: 1px solid #D5DEDC;
+  border-radius: 8px;
+  padding: 6px 10px 7px;
+  margin: 0 0 7px 0;
+  break-inside: avoid;
+}
+.school-q h3 {
+  font-size: 11pt;
+  margin-bottom: 5px;
+  padding-bottom: 3px;
+  border-bottom: 1.5px solid #B7DBD7;
+}
+
+.sources {
+  font-size: 7.6pt;
+  line-height: 1.32;
+  color: #3A4550;
+}
+.sources h3 { font-size: 9pt; margin: 6px 0 2px; color: #084F4B; font-family: Lexend, sans-serif; font-weight: 600; }
+.sg { break-inside: avoid; margin: 0 0 2px 0; }
+.sources p, .sources li { font-size: 7.6pt; }
+.sources a { color: #0C6B66; text-decoration: none; }
+
+.page-break { break-before: page; }
+.keep { break-inside: avoid; }
+hr.soft { border: none; border-top: 1px solid #D5DEDC; margin: 10px 0; }
+</style>
+</head>
+<body>
+
+<!-- ===================== PAGE 1: COVER ===================== -->
+<div class="hero">
+  <div class="kicker">A printable packet for High School Night</div>
+  <h1>High School Night Guide</h1>
+  <p class="sub">A plain-words look at the six schools that will be there, plus a snapshot of Jordan High and Corner Canyon High — already applied — and questions you can write on that night.</p>
+</div>
+
+<p>Prepared December 1, 2026 (America/Denver). Drive times are approximate from central Sandy (near Jordan High), off-peak; traffic will change them. Nothing here is an application, and no one has been contacted on your behalf.</p>
+
+<div class="two-col">
+  <div class="col">
+    <div class="card">
+      <h3>Already in process</h3>
+      <p>Canyons open-enrollment permits are already in for <strong>Jordan High</strong> (Sandy) and <strong>Corner Canyon High</strong> (Draper). Decisions come by <strong>March 31, 2027</strong>. After an offer, there are 10 days to confirm. Per the district FAQ, accepting one offer rescinds the other applications.</p>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card gold">
+      <h3>Dates that come soon</h3>
+      <ul>
+        <li><strong>Jan 23 &amp; Feb 6, 2027:</strong> Juan Diego assessment exams (register in advance)</li>
+        <li><strong>Jan 31, 2027:</strong> Waterford application and financial-aid deadline</li>
+        <li><strong>Late January / around Feb 1:</strong> Itineris and Paradigm lotteries</li>
+        <li><strong>March 1, 2027:</strong> East Hollywood enrollment opens (first come, first served)</li>
+        <li><strong>April 1, 2027:</strong> Utah Fits All new-family applications open (private schools that accept it)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="flag">
+  <p><strong>The one school that is not a full high school:</strong> Granite Technical Institute (GTI) is a part-day career and technical program, mainly for Granite School District students. It is not a place to earn a full diploma on its own. Canyons already has its own version, Canyons Technical Education Center (CTEC) in Sandy, mostly for juniors and seniors. Ask GTI staff that night whether a Canyons student can even enroll — that was not clearly stated on GTI’s public pages.</p>
+</div>
+
+<div class="note">
+  <p><strong>About supports.</strong> Public schools — including public charters — must provide special education services under federal IDEA law. Private schools are not bound by IDEA in the same way. They may offer tutoring or accommodations as a matter of school policy, but they do not have to carry out a public-school IEP. Bring a copy of the current plan and ask, school by school, how preferential seating, two movement breaks an hour, frequent check-ins, and bi-weekly academic and behavior updates would actually work there.</p>
+</div>
+
+<h2>How to use this packet</h2>
+<ul>
+  <li>The comparison table and school notes are for browsing before the event and for quick reference at the tables.</li>
+  <li>The last pages are questions with lines to write on. There is a short general set to use at every table, plus a few questions that are specific to each school.</li>
+  <li>If a fact could not be verified on a public page, it is marked <strong>not found</strong>. Do not treat a blank as a no — just ask.</li>
+</ul>
+
+<!-- ===================== COMPARISON ===================== -->
+<div class="page-break"></div>
+<h2>Comparison at a glance</h2>
+<p class="caption">Tuition figures are what the schools currently publish. Waterford’s published schedule is for 2026–27; 2027–28 tuition was not yet posted. Juan Diego’s tuition page did not label the year. Enrollment figures are the most recent official or clearly sourced public counts.</p>
+
+<table class="cmp">
+  <thead>
+    <tr>
+      <th style="width:14%"></th>
+      <th>Itineris</th>
+      <th>Paradigm</th>
+      <th>GTI</th>
+      <th>Juan Diego</th>
+      <th>Waterford</th>
+      <th>East Hollywood</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="rowhead">Type</td>
+      <td>Public charter; early college, STEM</td>
+      <td>Public charter; seminar / mentoring</td>
+      <td class="warn">Granite District CTE center — not a full high school</td>
+      <td>Private Catholic (all faiths welcome)</td>
+      <td>Private, secular, independent, college-prep</td>
+      <td>Public charter; film, music, visual arts</td>
+    </tr>
+    <tr>
+      <td class="rowhead">Grades</td>
+      <td>9–12</td>
+      <td>High school 9–12; prep school now includes 6–8 (6th added 2026–27)</td>
+      <td>9–12, part-day courses</td>
+      <td>9–12</td>
+      <td>PreK–12; upper school 9–12</td>
+      <td>9–12</td>
+    </tr>
+    <tr>
+      <td class="rowhead">Where / drive</td>
+      <td>8714 Roy Del Cir, West Jordan. About 6 miles / 14 min.</td>
+      <td>11577 S 3600 W, South Jordan. About 7 miles / 15 min.</td>
+      <td>2500 S State St, Salt Lake City. About 12 miles / 18 min.</td>
+      <td>300 E 11800 S, Draper (Skaggs Catholic Center). About 3 miles / 8 min.</td>
+      <td>1480 E 9400 S, Sandy. About 3 miles / 7 min.</td>
+      <td>2185 S 3600 W, West Valley City. About 15 miles / 22 min.</td>
+    </tr>
+    <tr>
+      <td class="rowhead">Size / classes</td>
+      <td>~366–384 students; about 20 students per teacher. Typical new freshman class: 120 seats.</td>
+      <td>~365 students (USBE 2025–26, grades 7–12). Classes around 20.</td>
+      <td>Class size not found. Courses run in two-period blocks.</td>
+      <td>Official enrollment not found on the school site. Third-party counts: about 680–733. Average class size of 25 is a third-party figure, not confirmed on the official site.</td>
+      <td>1,094 students campus-wide; 333 in upper school (2026–27). Average class size 16; 9:1 student–teacher ratio.</td>
+      <td>School describes about 300 students. Recent public counts around 318. “Every class has less than 25 kids.”</td>
+    </tr>
+    <tr>
+      <td class="rowhead">Cost</td>
+      <td>No tuition. Permitted school fees apply; fee waivers available. Concurrent enrollment has a college per-credit charge (confirm the current rate).</td>
+      <td>No tuition. (School fees, if any, not detailed on the pages reviewed.)</td>
+      <td>No tuition (public district program). Concurrent enrollment college registration is the student’s responsibility if taken.</td>
+      <td>Published rates + fees: Catholic $12,600; Full $14,269; Cost-to-educate $15,428. More than 40% receive need-based aid. Accepts Utah Fits All ($8,000). Carson Smith Opportunity Scholarship may also apply.</td>
+      <td>2026–27, grades 8–12: $35,720, plus $775 upper-school fee, plus a one-time $2,000 new-family fee. Need-based aid (about 17–18% of students). Does <strong>not</strong> accept Utah Fits All.</td>
+      <td>No tuition. (School fees, if any, not detailed on the pages reviewed.)</td>
+    </tr>
+    <tr>
+      <td class="rowhead">Admission, fall 2027</td>
+      <td>Online application; lottery if a grade is over capacity, typically the last day of January. Apply before then (a hard cutoff date was not found). Preferences: staff children, siblings, some feeder charters, and board family.</td>
+      <td>2027–28 application is already open. Lottery; first draw on or around February 1. Two weeks to accept if offered a seat. Siblings have first priority.</td>
+      <td>Application through a Granite high school Career Center (or the posted PDF). Recommended 2.5 GPA. Whether Canyons students can enroll: <strong>not found / not clearly allowed</strong> on public pages.</td>
+      <td>2027–28 application is open. After applying, non-feeder students must take an Educational Assessment Exam (next dates: Jan 23 and Feb 6, 2027, 9 a.m.; register in advance). A firm application deadline was not found on the official site.</td>
+      <td>Deadline Jan 31, 2027; $75 fee. Campus visit, teacher recommendations, transcripts, student questionnaire, and a school-administered reading/math assessment. Later applications considered rolling if space remains. Selective.</td>
+      <td>First come, first served. Open enrollment for 2027–28 starts <strong>March 1, 2027</strong>. Complete online registration and submit a birth certificate and immunizations to hold a seat. No lottery mentioned.</td>
+    </tr>
+    <tr>
+      <td class="rowhead">IEP / supports</td>
+      <td>Public charter: must provide special education. Has a special-education policy manual, Child Find, and procedural safeguards posted.</td>
+      <td>Public charter: must provide special education. Has a named special-education team (director, coordinator, case manager, and paraeducators). About 14% of students were in special education (USBE 2025–26). Program-details page still says “Coming soon.”</td>
+      <td>As a public district program, IDEA would apply to enrolled students. How services are coordinated with a home high school: ask. Fit for a Canyons student is unclear.</td>
+      <td>Private: not bound by IDEA the same way. Official Student Services describes counselors, academic advising, and mental-health support. A “Drexel / Testing Coordinator” is on the staff list; a full public description of that program was not found on the official site.</td>
+      <td>Private: not bound by IDEA the same way. Offers 1:1 reading and math tutoring, a formal executive-functioning program, a writing center, math lab, and an after-school homework center. No public statement was found that the school implements IEPs.</td>
+      <td>Public charter: must provide special education. The school says its “SPED program is strong.” Special education contact listed: Heidi Obrey, hobrey@ehhs.us. Two licensed social workers; school says mental health care is free.</td>
+    </tr>
+    <tr>
+      <td class="rowhead">Transportation</td>
+      <td>TRAX / bus pass provided at registration. Optional carpool survey. No regular yellow-bus routes found.</td>
+      <td>A parent carpool page exists. District-style bus service: <strong>not found</strong>.</td>
+      <td>Buses twice daily from a Granite home high school to GTI (not in summer).</td>
+      <td>Official current transportation details: <strong>not found</strong> on the pages reviewed.</td>
+      <td>Paid bus routes (admissions page lists Salt Lake, Olympus Cove, Utah County, Riverton/South Jordan, and Park City; routes can change). Evening activities bus also listed.</td>
+      <td>Transportation: <strong>not found</strong> on the pages reviewed.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 style="margin-top:12px; margin-bottom:6px;">The two Canyons schools already applied</h3>
+<table class="cmp">
+  <thead>
+    <tr>
+      <th style="width:14%"></th>
+      <th>Jordan High</th>
+      <th>Corner Canyon High</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="rowhead">Type / grades</td>
+      <td>Canyons District traditional high school. USBE lists grades 8–12 for 2026–27.</td>
+      <td>Canyons District traditional high school. USBE lists grades 8–12 for 2026–27.</td>
+    </tr>
+    <tr>
+      <td class="rowhead">Where</td>
+      <td>95 Beetdigger Blvd (95 E 9825 S), Sandy. 801-826-6200.</td>
+      <td>12943 S 700 E, Draper. 801-826-6400. About 5 miles / 12 min from central Sandy.</td>
+    </tr>
+    <tr>
+      <td class="rowhead">Size</td>
+      <td>1,598 students (USBE 2026–27). 6 counselors. Special education: 11.8% of enrollment.</td>
+      <td>2,410 students (USBE 2026–27). 9 counselors. Special education: 6.8% of enrollment. Larger, with a wide AP and concurrent-enrollment offering.</td>
+    </tr>
+    <tr>
+      <td class="rowhead">Why they matter tonight</td>
+      <td colspan="2">These are the two full public high schools already in motion, with IEP services the district is required to provide. If a Canyons high school is the landing place, CTEC in Sandy (825 E 9085 S; about 6 minutes from Jordan High) is the usual career-and-technical option for juniors and seniors — not GTI. Permit students are generally responsible for their own transportation, with possible space-available rides on existing routes.</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ===================== SCHOOL NOTES ===================== -->
+<div class="page-break"></div>
+<h2>School notes</h2>
+<p class="caption">Short, sourced notes you can skim at each table. Phone numbers and sites are at the end of each card.</p>
+
+<div class="school">
+  <div class="head">
+    <h3>Itineris Early College High School</h3>
+    <p class="meta">Public charter  ·  West Jordan  ·  iechs.org  ·  (385) 800-2140  ·  info@iechs.org</p>
+  </div>
+  <div class="body">
+    <table class="facts">
+      <tr><th>What it is</th><td>A small 9–12 STEM charter where students can earn up to two years of college credit through concurrent enrollment with Salt Lake Community College (about 30 CE courses on campus). The current site describes a 9–12 school; some older pages still say 10–12.</td></tr>
+      <tr><th>Who it’s for</th><td>Students who want a smaller setting and a serious jump on college credit. The school says students arrive with typical academic expectations and leave college-ready. Homework and pacing can be demanding because many classes are college-level — ask about workload and support.</td></tr>
+      <tr><th>Admission</th><td>Open to Utah students. If a grade has more applicants than seats, there is a random lottery, typically on the last day of January, with a waiting list after that. About 120 new ninth-graders are admitted in a typical year, plus about 20 sophomores. Apply before the lottery; a hard cutoff date was not found. Preferences: children of full-time staff, siblings of current then former students, students from certain feeder charters in an approved articulation agreement, then children or grandchildren of board members.</td></tr>
+      <tr><th>Supports</th><td>As a public charter, it must serve students with disabilities. Special-education policies, Child Find, and procedural safeguards are posted. Ask how movement breaks, check-ins, writing and speech support, and parent updates would work in college-credit classes.</td></tr>
+      <tr><th>Getting there</th><td>A TRAX / bus pass is given at registration. Families can also join a carpool survey. No yellow-bus routes were found.</td></tr>
+    </table>
+    <div class="take"><strong>Takeaway:</strong> Strong fit to explore if a smaller public school with college credit is the goal — and if the team can show, in concrete terms, how current supports would carry into a faster academic setting.</div>
+  </div>
+</div>
+
+<div class="school">
+  <div class="head">
+    <h3>Paradigm High School (Paradigm Schools)</h3>
+    <p class="meta">Public charter  ·  South Jordan  ·  paradigmschools.org  ·  (801) 676-1018  ·  office@paradigmschools.org</p>
+  </div>
+  <div class="body">
+    <table class="facts">
+      <tr><th>What it is</th><td>A small charter that calls teachers “mentors” and students “scholars.” The model emphasizes discussion, primary sources rather than textbooks, mentoring (often one-on-one), and “learning how to think, not what to think.” Classes are around 20. There is a dress code / uniform. Tours and student shadowing are offered (24 hours’ notice for shadowing).</td></tr>
+      <tr><th>Who it’s for</th><td>The school says its flexible structure is “best suited for disciplined scholars ready to proactively pursue their education.” That is their wording — ask what daily structure, homework, and adult check-ins actually look like for a student who benefits from frequent reminders and a clear routine.</td></tr>
+      <tr><th>Admission</th><td>The 2027–28 new-scholar application is already open. First lottery draw is on or around February 1; later draws if seats remain. Offers come by email, with two weeks to accept. Siblings of current students have first priority. A mid-year transfer is possible only if a seat is open.</td></tr>
+      <tr><th>Supports</th><td>Public charter, so IEP services are required. The school lists a full special-education team, including Director Rebecca Quist. About 14% of students were in special education (USBE 2025–26). The “Special Education Services” page itself still says “Coming soon,” so ask the team to describe services in person.</td></tr>
+      <tr><th>Getting there</th><td>A carpool resource is posted. A school bus program was not found.</td></tr>
+    </table>
+    <div class="take"><strong>Takeaway:</strong> Close, tuition-free, and small, with a real special-education staff. Worth a hard look — and a direct conversation about structure, behavior support, and how “owning your education” works alongside an IEP.</div>
+  </div>
+</div>
+
+<div class="school">
+  <div class="head">
+    <h3>Granite Technical Institute (GTI)</h3>
+    <p class="meta">Granite School District CTE center  ·  Salt Lake City  ·  schools.graniteschools.org/gti  ·  (385) 646-4350</p>
+  </div>
+  <div class="body">
+    <table class="facts">
+      <tr><th>What it is</th><td>A career and technical campus, not a standalone high school. Students take specialized courses in two-period blocks and stay enrolled at a home high school. Programs include health science, engineering, information technology, biotechnology, culinary arts, aviation, agriculture, fire science, criminal justice, and construction. Articulation with Salt Lake Community College and other colleges is part of the design.</td></tr>
+      <tr><th>Who can go</th><td>Public pages say to apply through “the Career Center of their high school.” A Granite description says registration is through the student’s Granite home high school. Buses run twice daily from those schools to 2500 S State Street. The application has a “Home School/District” line, but that is not an open invitation to Canyons students. <strong>Whether a Canyons or charter student can enroll was not clearly stated. Ask, and do not assume yes.</strong></td></tr>
+      <tr><th>Admission</th><td>Application signed by student and parent, reviewed by a Career Center coordinator. A 2.5 GPA and 2.5 citizenship are recommended. This is not a lottery for a full high school seat.</td></tr>
+      <tr><th>Better local option</th><td>If the landing school is Jordan or Corner Canyon, Canyons already runs CTEC at 825 E 9085 S, Sandy (about 6 minutes from Jordan High), mainly for juniors and seniors, with some courses open to sophomores. CTEC: (801) 826-6600, ctec.canyonsdistrict.org.</td></tr>
+    </table>
+    <div class="take"><strong>Takeaway:</strong> Visit the table to confirm eligibility, then keep the focus on full high schools. GTI is a course option, not a 9th-grade school choice, and it may not be open from Canyons at all.</div>
+  </div>
+</div>
+
+<div class="school">
+  <div class="head">
+    <h3>Juan Diego Catholic High School</h3>
+    <p class="meta">Private Catholic  ·  Draper  ·  skaggscatholiccenter.org  ·  (801) 984-7650  ·  admissions@jdchs.org</p>
+  </div>
+  <div class="body">
+    <table class="facts">
+      <tr><th>What it is</th><td>A 9–12 Catholic college-preparatory school on the Skaggs Catholic Center campus. Students of all faiths may apply. The school emphasizes academics, arts, athletics, and Catholic values. Official Student Services includes grade-level counselors for academic advising, college counseling, and mental-health support, plus a Dean of Students.</td></tr>
+      <tr><th>Cost</th><td>Published tuition plus fees: Catholic rate $12,600; full rate $14,269; cost-to-educate $15,428. More than 40% of families receive need-based aid through FACTS. The school accepts Utah Fits All ($8,000; new applications open April 1, 2027; renewals March 1). The Carson Smith Opportunity Scholarship may also help eligible students. The tuition page did not label the school year, so confirm 2027–28 rates at the table.</td></tr>
+      <tr><th>Admission</th><td>The 2027–28 application is already open. After applying, students not coming from Saint John the Baptist Middle School must take the Educational Assessment Exam. Upcoming dates: Saturday, January 23, 2027, 9 a.m., and Saturday, February 6, 2027, 9 a.m. Register in advance. A firm application deadline was not found on the official site.</td></tr>
+      <tr><th>Supports</th><td>Private schools are not required to implement a public-school IEP under IDEA. The staff list includes a Drexel / Testing Coordinator, which suggests a learning-support program, but a full official description of that program was not found on the public pages reviewed. Ask whether preferential seating, movement breaks, check-ins, writing and speech support, and regular parent updates are possible — and get it in writing if you move forward.</td></tr>
+      <tr><th>Getting there</th><td>Close to home (about 8 minutes from central Sandy). Current official transportation / shuttle details were not found on the pages reviewed.</td></tr>
+    </table>
+    <div class="take"><strong>Takeaway:</strong> Close, full high school, with scholarships that can lower a still-substantial tuition. The open question is not “is there a nice campus?” — it is whether they will honor the specific supports already in place.</div>
+  </div>
+</div>
+
+<div class="school">
+  <div class="head">
+    <h3>The Waterford School</h3>
+    <p class="meta">Private, secular, independent  ·  Sandy  ·  waterfordschool.org  ·  (801) 572-1780  ·  admissions@waterfordschool.org</p>
+  </div>
+  <div class="body">
+    <table class="facts">
+      <tr><th>What it is</th><td>A selective liberal-arts, college-preparatory school, PreK–12, on a 41-acre Sandy campus. Upper school: 75-minute periods, four classes a day, 8:30 a.m.–3:30 p.m. Average class size 16; 9:1 student–teacher ratio. About 333 upper-school students in 2026–27. Uniforms. Historically nearly 100% of seniors go on to four-year colleges.</td></tr>
+      <tr><th>Cost</th><td>2026–27 tuition for grades 8–12 is $35,720, plus a $775 upper-school student fee, plus a one-time $2,000 new-family matriculation fee. 2027–28 tuition was not yet posted and may rise. A 10% enrollment deposit is due upon acceptance. Need-based aid exists (about 17–18% of students); new-family aid applications are due January 31, 2027, and only if the admission application is complete. <strong>Waterford does not accept Utah Fits All funds.</strong></td></tr>
+      <tr><th>Admission</th><td>Deadline January 31, 2027; $75 fee (waivers available). Required: campus visit, parent and student questionnaires, English and math teacher recommendations, report cards and transcripts, and a school-administered reading/literacy and math evaluation. The school is looking for students who, in its words, show academic aptitude, enjoy ambitious goals, and “plan on attending a reputable college.” Later applications may be considered rolling.</td></tr>
+      <tr><th>Supports</th><td>There is a formal Academic Support Program: 1:1 tutoring in reading and math (typically two to three times a week during a study hall or elective), explicit executive-functioning instruction (organization and exam preparation), a writing center, a drop-in math lab at lunch, and an after-school homework center (3:30–6:00 p.m.). No public statement was found that Waterford implements IEPs or 504 plans. As a private school, it is not bound by IDEA in the same way as a public school.</td></tr>
+      <tr><th>Getting there</th><td>Closest of the six night schools to much of Sandy. Paid bus service is offered; confirm current routes and cost (listed areas have included Salt Lake, Olympus Cove, Utah County, Riverton/South Jordan, and Park City).</td></tr>
+    </table>
+    <div class="take"><strong>Takeaway:</strong> Excellent location and small classes, and the executive-functioning tutoring is relevant — but it is costly, does not take Utah Fits All, and is academically selective. Only keep it in play if they can show, specifically, how current supports would work there.</div>
+  </div>
+</div>
+
+<div class="school">
+  <div class="head">
+    <h3>East Hollywood High School</h3>
+    <p class="meta">Public charter  ·  West Valley City  ·  easthollywood.org  ·  (801) 886-8181</p>
+  </div>
+  <div class="body">
+    <table class="facts">
+      <tr><th>What it is</th><td>A small 9–12 public charter with a media-arts focus: film, original music, and visual arts, plus regular academics. The school highlights an individualized approach (“every kid is known”), classes under 25, and unusual schedule flexibility — half day, full day, and night school. Terms run about six weeks. Wikipedia and the school also describe a three-period day, so students focus on fewer classes at a time; confirm the current schedule at the table.</td></tr>
+      <tr><th>Who it’s for</th><td>A student who is drawn to film, music, or art, or who would do better with a smaller, more flexible day. This is the farthest of the six from Sandy (about 22 minutes off-peak, longer in traffic). Public academic results have been weaker than state averages in some published reports — ask about core-class support, credit recovery, and graduation supports, not just the arts programs.</td></tr>
+      <tr><th>Admission</th><td>Open enrollment for 2027–28 starts March 1, 2027, on a first-come, first-served basis. To hold a seat, complete the online registration and submit a birth certificate and immunizations. No lottery is described. This is later than the Itineris, Paradigm, and Waterford deadlines, so it can stay on a backup list.</td></tr>
+      <tr><th>Supports</th><td>Public charter, so IEP services are required. The school says its special-education program is strong and lists Heidi Obrey (hobrey@ehhs.us) as a special-education contact. It also says it has two licensed social workers and offers free mental-health care. Ask how the flexible schedule would mesh with movement breaks, check-ins, and bi-weekly updates.</td></tr>
+      <tr><th>Getting there</th><td>Transportation details were not found. Plan on driving or asking about transit and carpools.</td></tr>
+    </table>
+    <div class="take"><strong>Takeaway:</strong> The flexibility, small classes, and required IEP services are appealing if the arts focus fits. Distance and the later, first-come enrollment window are the practical issues. If this stays in the mix, be ready to apply on March 1, 2027.</div>
+  </div>
+</div>
+
+<!-- ===================== QUESTIONS ===================== -->
+<div class="page-break"></div>
+<h2>Questions to ask that night</h2>
+<p>Use the general set at every table. Check a box when you’ve asked it, and jot the answer on the lines. Then add the school-specific questions on the next pages. You do not need to explain a diagnosis — you can simply describe the supports that already help: preferential seating, two movement breaks an hour, frequent check-ins, help with writing and organization, and bi-weekly updates to you.</p>
+
+<div class="qblock">
+  <h3>General questions — ask at every school</h3>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> If a student already has an IEP (or would need a 504 plan), how do you take that plan and put it into daily practice here? Who is the person I would work with?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> Can you honor preferential seating, two movement breaks an hour, and frequent adult check-ins? How would that look in a regular class period?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> What writing, organization, and speech or language supports are actually available — not just “we’re willing,” but who provides them and how often?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> How do you handle behavior concerns? What happens after a conflict or a complaint of bullying? Who contacts the parent, and how soon?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> How do you communicate with parents? Can I get bi-weekly academic and behavior updates, the way we have now?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> What is the typical homework load in 9th grade? What happens when a student gets behind?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> What is the exact deadline, what has to be turned in, and when will we hear back for fall 2027?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> How do students get to school from the Sandy / Draper area? Is there a bus, transit pass, or carpool?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+</div>
+
+<div class="note">
+  <p><strong>If a private school says “we can’t implement an IEP”:</strong> that can be legally accurate. Follow up with: “Which of these supports can you put in a written agreement, and who makes sure teachers actually use them?”</p>
+</div>
+
+<div class="page-break"></div>
+<h2>School-specific questions</h2>
+
+<div class="school-q">
+  <h3>Itineris</h3>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> How do IEP accommodations work in concurrent-enrollment / college-credit classes? Is there a different process for SLCC courses?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> What does a typical 9th-grade week look like, and how heavy is the homework — including during breaks?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> When do we need to apply to be in the late-January lottery, and how will we be notified?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <p class="small">Contact: (385) 800-2140 · info@iechs.org · iechs.org/apply-now</p>
+</div>
+
+<div class="school-q">
+  <h3>Paradigm</h3>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> Can I meet or hear from Rebecca Quist or another special-education staff member about how IEPs are written and followed here?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> You describe a flexible model for students who “own” their education. What structure, reminders, and adult check-ins are in place for a student who does better with a clear routine?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> What is the exact first lottery date for 2027–28, and can we set up a tour or a shadow day?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <p class="small">Contact: (801) 676-1018 · office@paradigmschools.org · paradigmschools.org/apply-now</p>
+</div>
+
+<div class="school-q">
+  <h3>Granite Technical Institute</h3>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> Can a student who lives in Canyons School District — or who attends a Canyons high school on a permit — enroll in GTI courses? If yes, how, and who provides transportation?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> Just to confirm: this is part-day CTE, not a full high school, correct? What grade can a student start?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> If GTI is not an option from Canyons, is there a partnership I should know about, or should we look at CTEC instead?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <p class="small">GTI: (385) 646-4350 · CTEC (Canyons, Sandy): (801) 826-6600 · ctec.canyonsdistrict.org</p>
+</div>
+
+<div class="school-q">
+  <h3>Juan Diego</h3>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> What learning supports do you actually offer (including the Drexel program, if that applies)? What documentation is required, and which accommodations are routinely granted?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> Can preferential seating, movement breaks, frequent check-ins, writing support, and bi-weekly parent updates be written into an agreement?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> What is the application deadline, which exam date should we use, what is 2027–28 tuition after fees, and how do Utah Fits All and Carson Smith stack with your aid?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <p class="small">Contact: (801) 984-7650 · admissions@jdchs.org</p>
+</div>
+
+<div class="school-q">
+  <h3>Waterford</h3>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> Do you implement IEP or 504 accommodations, or only your own Academic Support Program? Which of our current supports can you honor in writing?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> Is the executive-functioning tutoring a good match for a student who needs regular check-ins and movement breaks during class, not only in a pull-out period?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> If we applied by January 31, what does admission and financial aid usually look like for a new 9th-grader? What is expected 2027–28 tuition?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <p class="small">Contact: (801) 572-1780 · admissions@waterfordschool.org  ·  Deadline: January 31, 2027</p>
+</div>
+
+<div class="school-q">
+  <h3>East Hollywood</h3>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> How does the special-education program work day to day, and how would a flexible or half-day schedule fit with IEP supports and check-ins?</p>
+    <div class="lines"><div class="line"></div><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> What academic support exists in core classes (English, math, science, history), and what is a typical path to graduation?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> Enrollment opens March 1, 2027, first come, first served. How fast do 9th-grade seats usually fill, and is there any transportation from Sandy?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <p class="small">Contact: (801) 886-8181 · easthollywood.org/enroll-now  ·  Opens March 1, 2027</p>
+</div>
+
+<div class="school-q">
+  <h3>If you also compare notes on Jordan High or Corner Canyon</h3>
+  <p class="small" style="margin-bottom:6px;">These schools may not have a table tonight, but the same general questions still apply. You already have permits in process.</p>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> How is a new IEP team built for an incoming 9th-grader who already has a plan, and how soon would seating, movement breaks, and check-ins be in place?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <div class="qitem">
+    <p class="q"><span class="box"></span> What does 9th grade look like for class size, homework, and parent communication? How do students access CTEC later on?</p>
+    <div class="lines"><div class="line"></div></div>
+  </div>
+  <p class="small">Jordan High: (801) 826-6200 · jhs.canyonsdistrict.org &nbsp;&nbsp;|&nbsp;&nbsp; Corner Canyon: (801) 826-6400 · cchs.canyonsdistrict.org &nbsp;&nbsp;|&nbsp;&nbsp; Decisions by March 31, 2027</p>
+</div>
+
+<div class="flag">
+  <p><strong>After the night:</strong> If two or three schools still feel like a real fit, the next step is a tour (and, at Paradigm, a shadow day) before any deadline. Lottery and private-school dates in late January come first. East Hollywood can wait until March 1. The Canyons permit decisions arrive by March 31.</p>
+</div>
+
+<h3 style="margin-top:14px;">My notes after walking the tables</h3>
+<p class="caption">Jot a quick impression while it is fresh. “Supports” means how well they can carry forward seating, movement breaks, check-ins, writing help, and parent updates.</p>
+<table class="cmp" style="font-size:8.4pt;">
+  <thead>
+    <tr>
+      <th style="width:22%">School</th>
+      <th style="width:20%">Supports</th>
+      <th style="width:20%">Feel / fit</th>
+      <th style="width:16%">Cost / travel</th>
+      <th>Next step</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td class="rowhead">Itineris</td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td></tr>
+    <tr><td class="rowhead">Paradigm</td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td></tr>
+    <tr><td class="rowhead">GTI / CTEC</td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td></tr>
+    <tr><td class="rowhead">Juan Diego</td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td></tr>
+    <tr><td class="rowhead">Waterford</td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td></tr>
+    <tr><td class="rowhead">East Hollywood</td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td></tr>
+    <tr><td class="rowhead">Jordan High</td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td></tr>
+    <tr><td class="rowhead">Corner Canyon</td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td><td><div class="line"></div><div class="line"></div></td></tr>
+  </tbody>
+</table>
+<p class="small" style="margin-top:8px;">Other notes:</p>
+<div class="lines" style="margin-left:0;">
+  <div class="line"></div>
+  <div class="line"></div>
+  <div class="line"></div>
+  <div class="line"></div>
+</div>
+
+<!-- ===================== SOURCES / UNVERIFIED ===================== -->
+<div class="page-break"></div>
+<h2>What could not be verified, and sources</h2>
+
+<div class="card coral keep" style="margin-bottom:12px;">
+  <h3>Facts I could not verify from public pages</h3>
+  <ul>
+    <li>A specific “applications due by” date for the Itineris late-January lottery.</li>
+    <li>Whether Canyons District or Canyons-permit students may enroll at GTI, and whether GTI would provide transportation in that case.</li>
+    <li>Official 2027–28 tuition for Waterford (only 2026–27 was posted) and the labeled year for Juan Diego’s posted tuition.</li>
+    <li>A firm Juan Diego application deadline (exam dates are posted; a due date was not, on the official site).</li>
+    <li>A full official description of Juan Diego’s Drexel / learning-support program, including entry rules and standard accommodations.</li>
+    <li>Whether Waterford or Juan Diego will implement the specific supports in the current IEP (no public guarantee was found).</li>
+    <li>Official enrollment and official average class size for Juan Diego (third-party figures only).</li>
+    <li>School-bus or official transit details for Paradigm, East Hollywood, and Juan Diego.</li>
+    <li>Published school-fee amounts for Paradigm and East Hollywood.</li>
+    <li>The date, time, and location of High School Night itself (not included in the information I was given).</li>
+    <li>Exact door-to-door drive time from your house; times here are from central Sandy, near Jordan High, off-peak.</li>
+  </ul>
+</div>
+
+<div class="sources" style="column-count: 2; column-gap: 18px;">
+  <p style="column-span: all;">Official and primary sources used (retrieved December 1, 2026):</p>
+
+  <div class="sg"><h3>Itineris</h3>
+  <p>https://www.iechs.org/ &nbsp;·&nbsp; https://www.iechs.org/lottery-faq &nbsp;·&nbsp; https://www.iechs.org/special-education &nbsp;·&nbsp; https://www.iechs.org/apply-now &nbsp;·&nbsp; https://www.iechs.org/picture-pay-day<br>
+  Enrollment range also drawn from recent NCES / US News / SchoolDigger public counts (366–384), which vary by year.</p></div>
+
+  <div class="sg"><h3>Paradigm</h3>
+  <p>https://www.paradigmschools.org/apply-now/ &nbsp;·&nbsp; https://www.paradigmschools.org/how-does-our-charter-school-lottery-work/ &nbsp;·&nbsp; https://www.paradigmschools.org/frequently-asked-questions/ &nbsp;·&nbsp; https://www.paradigmschools.org/special-education-services/ &nbsp;·&nbsp; https://www.paradigmschools.org/sas-team/ &nbsp;·&nbsp; https://datagateway.schools.utah.gov/Schools/9C700</p></div>
+
+  <div class="sg"><h3>GTI and CTEC</h3>
+  <p>https://schools.graniteschools.org/gti/about-gti/ &nbsp;·&nbsp; GTI application PDF: https://schools.graniteschools.org/gti/wp-content/uploads/sites/121/2024/03/GTI_Application_New_Fillable.pdf &nbsp;·&nbsp; CTEC fact sheet: https://ctec.canyonsdistrict.org/wp-content/uploads/sites/361/2026/01/CTEC-26-27-FACT-SHEET-1.pdf &nbsp;·&nbsp; https://cic.canyonsdistrict.org/about-ctec/</p></div>
+
+  <div class="sg"><h3>Juan Diego</h3>
+  <p>https://www.skaggscatholiccenter.org/high-school-juan-diego-catholic-high-school-/apply/how-to-apply &nbsp;·&nbsp; https://www.skaggscatholiccenter.org/high-school-juan-diego-catholic-high-school-/apply/tuition-financial-aid &nbsp;·&nbsp; https://www.skaggscatholiccenter.org/high-school-juan-diego-catholic-high-school-/student-services-campus-life/student-services &nbsp;·&nbsp; https://www.skaggscatholiccenter.org/high-school-juan-diego-catholic-high-school-/about-jdchs/administration-faculty-staff<br>
+  Third-party enrollment / class-size figures (not treated as official): Private School Review and GreatSchools.</p></div>
+
+  <div class="sg"><h3>Waterford</h3>
+  <p>https://waterfordschool.org/admissions/apply/ &nbsp;·&nbsp; https://waterfordschool.org/admissions/tuition/ &nbsp;·&nbsp; https://waterfordschool.org/admissions/tuition/financial-aid/ &nbsp;·&nbsp; https://waterfordschool.org/academics/support-programs/ &nbsp;·&nbsp; https://waterfordschool.org/our-school/quick-facts/ &nbsp;·&nbsp; https://waterfordschool.org/our-school/ &nbsp;·&nbsp; https://waterfordschool.org/utah-fits-all-scholarship/</p></div>
+
+  <div class="sg"><h3>East Hollywood</h3>
+  <p>https://www.easthollywood.org/ &nbsp;·&nbsp; https://www.easthollywood.org/enroll-now &nbsp;·&nbsp; https://www.easthollywood.org/forms-notices-plans</p></div>
+
+  <div class="sg"><h3>Jordan High, Corner Canyon, and permits</h3>
+  <p>https://jhs.canyonsdistrict.org/ &nbsp;·&nbsp; https://cchs.canyonsdistrict.org/about-us-2/ &nbsp;·&nbsp; https://cchs.canyonsdistrict.org/special-education/ &nbsp;·&nbsp; USBE Data Gateway: https://datagateway.schools.utah.gov/Schools/42708 (Jordan) and https://datagateway.schools.utah.gov/Schools/42711 (Corner Canyon) &nbsp;·&nbsp; Canyons open-enrollment process as previously confirmed on permits.canyonsdistrict.org (decisions by March 31, 2027; 10 days to confirm; accepting one offer rescinds the others).</p></div>
+
+  <div class="sg"><h3>Utah Fits All</h3>
+  <p>https://www.utaheducationfitsall.org/faqs/ and Juan Diego’s tuition page, which states an $8,000 scholarship, renewals opening March 1, 2027, and new-family applications opening April 1, 2027.</p></div>
+</div>
+
+<p class="small" style="margin-top:12px;">This packet is for family use at High School Night. It is not legal advice, and it is not a substitute for talking with each school’s special-education or admissions staff.</p>
+
+</body>
+</html>

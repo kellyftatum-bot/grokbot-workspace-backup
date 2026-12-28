@@ -1,0 +1,7 @@
+Any CRM
+
+[10-28 20:58 user] I currently work via RIMSS
+
+[10-28 20:58 assistant] Got it, RIMSS. I'm checking whether there's a connector for it or an API I can use.
+
+[10-28 20:58 assistant] RIMSS (WinNetStar) doesn't have a connector, and it doesn't publish an API. Their support page says the docs live inside the app, and integration questions go to support@rimss.com or 800-766-4642. The route that works today is exports. WinNetStar can save any report as Excel or CSV, so if you export your CRM reports (prospects, opportunities, customer events) into a OneDrive or Google Drive folder, I can read them, keep track of your pipeline, and send you a daily brief from them. The catch is that I'd be read-only. Any changes would still be made by you in RIMSS, and I'd tell you exactly what to update. I can also draft a short email to RIMSS support asking whether your dealership's setup has API or database access. That could let me work in RIMSS directly later.

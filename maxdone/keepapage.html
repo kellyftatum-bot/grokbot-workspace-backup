@@ -1,0 +1,96 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="en" data-page="site">
+<head>
+	<meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+	<meta content="mult" name="medium">
+	<meta content="yes" name="mobile-web-app-capable">
+	<meta content="Keepa.com - Amazon Price Tracker" name="title">
+	<meta content="Amazon price history charts, price drop alerts, price watches, daily drops and browser extensions." name="description">
+
+	<link rel="canonical" href="https://keepa.com/">
+	<meta content="website" property="og:type">
+	<meta content="Keepa" property="og:site_name">
+	<meta content="Keepa.com - Amazon Price Tracker" property="og:title">
+	<meta content="Amazon price history charts, price drop alerts, price watches, daily drops and browser extensions." property="og:description">
+	<meta content="https://keepa.com/" property="og:url">
+	<meta content="https://keepa.com/cdn/img/logo-100.png" property="og:image">
+	<meta content="summary" name="twitter:card">
+
+	<title>Keepa - Amazon Price Tracker</title>
+
+	<script>
+		window.keepaApp=!1,window.server=["push.keepa.com"],window.serverIndex=0,window.perfIndex=performance.now();try{const e=localStorage.token;e&&64==e.length&&(window.preWsToken=e,window.preWsUrl="wss://"+window.server[window.serverIndex]+"/apps/cloud/?app=keepaWebsite&version=3.0&sp=1",window.preWsAt=Date.now(),window.connection=new WebSocket(window.preWsUrl,e),window.connection.binaryType="arraybuffer",window.connection.onmessage=function(e){window.preInitWS=window.preInitWS||[],window.preInitWS.push(e)})}catch(e){console.error(e)}window.loader=(e,n)=>`<div class="pL"><div class="pLWrap" ${1==e?"":'style="transform:scale('+e+')"'} title="loading…"><div class="pLCircle"><div class="pLLogo"></div></div><div class="keepaLoader"></div></div>${n?'<div class="pLText" title="still loading? oh no!"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAQCAMAAABeF73YAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAMBQTFRFdnZ2mZmZiYiIrq6uvb29TU1NRkZGSEhI1tbWtbW1/Pz87e3tycjI8fDw/v7+gYGBbGxs5+fneXl56+vraWlpVVVVpqWlUVFRYWFhubm5Xl5eV1dXWVlZ0tHRzs7O9fT0xsbGwMDAZWVl+fn56Ojo4+Pj3Nzcc3Nz4eDgf39/jY2NoaCghYSE8/Pz8vLy+/v7q6ur9PPz9vX139/f9/f3T09PxMPDYF9fn5+f6unpb29v3NvbrKysREREZmZm////Qg9HlAAAAEB0Uk5T////////////////////////////////////////////////////////////////////////////////////AMJ7sUQAAAF2SURBVHjalJJbc4IwEIUDGlBEKWhEUVvF2noDb7VW68n+/3/VDfjQ6YNj9yHZ3flysjkToTAjyhzU6ZEQCnOiGNbuUXxGHVgvRVW9jsr26DoxmxfSpF4rOn7fJIyHixtdcwCcMp4t5sR9owlOptXhFkyoTAxwkdbe0K9O4h8iLHk2WQlXSL0msK5sFWyioFvvpwjEkE9FxXXvGPMKPe3D8oiG/CjonOgAWY7qQbP68wALU8VIYvfIRICh4gTVEifFGY3FURZ4k21cGV0Z2BxWLiBMYo8Yb97wDtTFhmB8RjXgmUgipNtU25tvbqEuMZ9AnD2Czc4ciL7gNijCU1Z6ZlwpQhr1Ci77tVHIWD3GN/dT9CjjcTuR1EYep2jAD5RIlwLSpyqcKHV5dqGNUpZonzI7ARKLy+4JkCInqS5SiU/2qau1tkQgqNUq7m1teNmcw8amKNthe0rk6Lxx/ihdbO8YFXe/SOnM7z9zH1f/wnt/1X8EGAAOGos8E6o/qAAAAABJRU5ErkJggg=="></div>':""}</div>`;
+	</script>
+
+	<style>html{background:#ececec!important;height:100%;width:100%}#content{width:100%;height:100%;position:absolute;top:0;left:0}.pL{height:100%;display:flex;flex:1 0 auto;flex-direction:column;align-items:center;justify-content:center}.pLText{font-size:14px;margin-top:20px;color:#666;animation:fadeIn 1s ease-in-out;animation-fill-mode:forwards;opacity:0;animation-delay:1.0s}.pLWrap{height:96px;width:96px;position:relative;box-sizing:border-box}.keepaLoader{height:96px;width:96px;margin:0 auto;position:relative;border:4px solid #ff0c0c00;border-top:4px solid #fff;border-radius:100%;display:block;opacity:0;animation:rotation .75s .5s infinite linear,fadeIn 0.75s .5s ease-in-out forwards;box-sizing:border-box}.pLCircle{position:absolute;left:4px;top:4px;width:88px;height:88px;background-color:#256a93;border-radius:50%;animation:bounceIn .35s ease-in-out;box-shadow:0 0 5px 2px #989898;box-sizing:border-box}.pLLogo{background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAABYCAMAAABGS8AGAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAADBQTFRFe4KRIS5MiJKnX2d4DxgueX6HbnSBgYiYk560OUVer7XCAAERGiZB////zNLhAAAAH7psxgAAABB0Uk5T////////////////////AOAjXRkAAACnSURBVHja7NjNCoQgGEZhS/MnLe//bkeYxeg4YIQyGOesX55FCz9IxEEJYGBgYOB54OOr+eB1GQQbYGBg4EfC2g+Cd3kHPurSbMs6f07uwYv65G032IbmRIQ7sGnDGhgYeBp484Pg0/SAY5RG5Mm9fiPLRcq5C7AKKs/rGi4XqUtw8+vYUcd0BQYGBgb+y3ucrpXOk64bXN6h0A/mFyQwMDDwu5cAAwDAzLI38FTSGQAAAABJRU5ErkJggg==);background-repeat:no-repeat;background-size:contain;width:88px;height:88px}@keyframes rotation{from{transform:rotate(0deg)}to{transform:rotate(359deg)}}@keyframes fadeIn{from{opacity:0}to{opacity:1}}@keyframes bounceIn{0%{opacity:0;transform:scale(.2)}80%{opacity:.5;transform:scale(1.15)}100%{opacity:1;transform:scale(1)}}</style>
+
+	<meta name="theme-color" content="#444">
+	<link rel="apple-touch-icon" sizes="152x152" href="//keepa.com/cdn/apple-touch-icon-152x152.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="//keepa.com/cdn/apple-touch-icon-180x180.png">
+	<link rel="icon" type="image/png" href="//keepa.com/cdn/favicon-32x32.png" sizes="32x32">
+	<link rel="icon" type="image/png" href="//keepa.com/cdn/android-chrome-192x192.png" sizes="192x192">
+	<link rel="icon" type="image/png" href="//keepa.com/cdn/favicon-96x96.png" sizes="96x96">
+	<link rel="icon" type="image/png" href="//keepa.com/cdn/favicon-16x16.png" sizes="16x16">
+	<link rel="manifest" type="application/json" href="//keepa.com/cdn/manifest.json">
+	<link rel="mask-icon" href="//keepa.com/cdn/safari-pinned-tab.svg" color="#5bbad5">
+	<link rel="icon" type="image/png" href="//keepa.com/cdn/favicon.png">
+	<meta name="apple-mobile-web-app-title" content="Keepa">
+	<meta name="application-name" content="Keepa">
+	<meta name="msapplication-TileColor" content="#256a93">
+	<meta name="msapplication-TileImage" content="//keepa.com/cdn/mstile-144x144.png">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="//keepa.com/cdn/img/logo-100.png" rel="image_src">
+</head>
+
+<body>
+<noscript>
+	<br><br>Keepa tracks over 7 billion Amazon products. We provide Amazon price history charts and price drop alerts.
+</noscript>
+<div id="content">
+	<div id="initPage" style="height: 100%;"></div>
+</div>
+	<script>document.querySelector("#initPage").innerHTML = window.loader(1, 1);</script>
+<div id="networkOverlay"><div id="networkBar"></div></div><div id="loadingBar"></div>
+
+<link type="text/css" rel="stylesheet" href="//keepa.com/cdn/20261208/keepa.css">
+<script src="//keepa.com/cdn/20261208/gate.js"></script>
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-27YTI7JF.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-2AN7Q7MT.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-33C2AWX6.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-3CAAZMMJ.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-5EWQ6Q5V.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-5S7TPUNZ.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-6NC7OF2O.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-7UQ34P3K.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-CMCWR2QA.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-GFFB6JWC.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-H64UNLNQ.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-IJKRRWRL.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-J5F2I2YI.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-JJKDN36O.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-JQHFJHUC.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-KJDPTSVS.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-KLIUWAOI.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-KUJCLIK7.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-OB65BAT6.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-P4TN6OFK.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-PLX5WJFG.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-QRWG3HY7.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-R5EOKEQX.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-RHJHLE2Y.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-S6NEDPUA.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-TQBWQUJY.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-TUTTEKLU.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-UKNQ6KYC.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-ULJZOFZN.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-UPIGPNQD.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-WGTTWEB5.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-WU4IBMTP.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-XS4WYGTX.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-YA5EC2MH.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-ZADD4X2Y.js">
+<link rel="modulepreload" href="//keepa.com/cdn/20261208/c-ZALMYVDG.js">
+<script type="module" src="//keepa.com/cdn/20261208/keepa.js"></script>
+
+</body>
+</html>

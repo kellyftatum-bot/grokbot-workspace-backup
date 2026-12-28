@@ -1,0 +1,4 @@
+ntfy topic for Piper answers
+Topic: kelly-piper-39fa24b99ce5e882b9d8c19f
+Subscribe link: https://ntfy.sh/kelly-piper-39fa24b99ce5e882b9d8c19f
+Test send: curl -d "test" https://ntfy.sh/kelly-piper-39fa24b99ce5e882b9d8c19f

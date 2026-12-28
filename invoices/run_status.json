@@ -1,0 +1,21 @@
+﻿{
+    "RunStart":  "2026-11-16T11:35:03",
+    "RunEnd":  "2026-11-16T11:40:16",
+    "InvoiceDate":  "2026-11-13",
+    "Result":  "Partial",
+    "Message":  "4 invoice(s) exported, 0 skipped, 0 error(s) for Fri 11/13. ROW LIST INCOMPLETE: the grid is full (27 rows on screen) but could not be scrolled, so rows below \u00271050838\u0027 were not read. Invoices further down the report may be missing - Kelly should check the report or rerun.",
+    "Candidates":  4,
+    "Exported":  4,
+    "Skipped":  0,
+    "Errors":  0,
+    "DryRun":  false,
+    "Manifest":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\2026-11-13\\manifest.csv",
+    "Log":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\_automation\\logs\\run_20261116_113503.log",
+    "MissedDays":  [
+
+                   ],
+    "RowsRead":  27,
+    "RowsFile":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\_automation\\work\\rows_2026-11-13.csv",
+    "RowsComplete":  false,
+    "RowsIncomplete":  "the grid is full (27 rows on screen) but could not be scrolled, so rows below \u00271050838\u0027 were not read"
+}

@@ -1,0 +1,145 @@
+Chef Ramsey
+
+[10-26 13:31 assistant] Hi Kelly! I'm getting a couple of things set up, so hang on just a moment.
+
+[10-26 13:32 assistant] All set. Since you mostly shop at Walmart and your account's already signed in on my computer, I'll plan around that and check real prices there before anything goes on a list. To get started, who am I cooking for, and how many dinners a week do you want planned?
+
+[10-26 13:32 assistant] I also have a weekly menu proposal ready to go. Every Sunday around noon Mountain time, it would send you next week's menu and a priced Walmart list for you to approve. It's paused for now. Want me to turn it on, or wait until I know your tastes better?
+
+[10-28 17:06 user (side)] The call ended. This channel is closed from now on, so anything still owed goes in the chat.
+
+[10-28 17:06 user (side)] Okay, bye. What the user said on the call: "So, it's only going to be one crock pot because they have like two or three other chilis also. So it's not going to just be mine. So I only need to make one crock pot and I think it's like six or seven quarts, some shit like that.", "Now I'm curious about how big my crock pot is. You have me questioning how big my crock pot is. 'Cause I feel like my crock pot can fit more than that.", "Okay, well then we will come back to this when I actually know how big my crock pot is. And I want it to be a really good chili. Like I want it to be a phenomenal chili. I do not want some busted ass, barely edible, at par, par at best. I don't want that. I want something phenomenal.", "You better not steer me wrong, dude.", "Okay, fine. Well, I'll trust you. I'll let you know how many quarts my crock pot is."
+
+[10-28 17:06 assistant] Got it. It's one crock pot of really great chili for a chili party where a few other people are bringing their own. Once you know how many quarts yours holds, I'll scale the recipe to fit and price everything at Walmart.
+
+[10-29 07:39 user] It's 8 Qt
+
+[10-29 07:39 assistant] 8 quarts, perfect. I'm building a chili recipe sized for that pot and checking every ingredient and price at Walmart now.
+
+[10-29 07:40 assistant] The plan is a slow-cooker chili with two kinds of beef: seared chuck roast and ground beef. Bacon goes in for depth, along with toasted ancho and guajillo chiles, chipotle in adobo, a little dark chocolate, and masa to thicken it, and the whole thing fits an 8-quart pot with some room to spare. The price check at your Walmart will take a few minutes, and then I'll send you the full list with prices.
+
+[10-29 07:41 assistant] Walmart's site keeps cutting off my computer's connection, so I couldn't get prices yet. If you turn on Route traffic through this computer while the app is open, Walmart will see your home connection and I can rerun the price check right away. Here's the shopping list for your 8-quart pot: Meat: a 2 lb beef chuck roast, 2 lb of 80/20 ground beef, and a pack of thick-cut bacon (you'll use about 6 slices) Produce: 2 large yellow onions, 1 red bell pepper, 2 poblanos, 2 jalapeños, and 1 head of garlic Chiles: 4 dried ancho chiles, 4 dried guajillo chiles, and a 7 oz can of chipotles in adobo Cans: a 28 oz can of crushed tomatoes, a 14.5 oz can of fire-roasted diced tomatoes, a 6 oz can of tomato paste, 2 cans of dark red kidney beans, and 1 can of pinto beans Pantry: a 32 oz carton of low-sodium beef broth (you'll use 2 cups), masa harina, and 1 oz of unsweetened chocolate or 1 tbsp of cocoa Spices: chili powder, cumin, smoked paprika, and Mexican oregano Toppings: sharp cheddar, sour cream, and green onions I left off salt, pepper, oil, brown sugar, and apple cider vinegar because I'm assuming you have them, so tell me if you don't. Nothing's been added to your cart.
+
+[10-29 18:14 user] This isn't going to be spicy, is it? Well, too spicy.
+
+[10-29 18:14 assistant] Nope, it'll be mild to medium. Ancho and guajillo chiles bring rich, smoky flavor more than heat, and if you seed the jalapeños and poblanos they mostly add flavor too. The one ingredient that adds real heat is the chipotle. I'd use 2 peppers plus a spoonful of the adobo sauce instead of the whole can, and that gives a gentle warmth that most people at a chili party will like. If you want it even milder, use just 1 chipotle, and anyone who wants more heat can add hot sauce at the table.
+
+[10-29 18:15 user] For the one ounce of unsweetened chocolate, should I do like an unsweetened chocolate powder, like a Dutch process or special dark, or should it be like like a ch unsweetened chocolate bar? Like, how should it be, like, in what form?
+
+[10-29 18:15 assistant] Either one works, but the unsweetened bar is my pick. It melts in smooth and gives the chili a deeper, rounder richness. Chop 1 oz (usually one square of a Baker's bar) and stir it in during the last 30 minutes. If you'd rather use powder, 1 tablespoon of unsweetened cocoa does the job. Regular cocoa or Hershey's Special Dark are both fine, and Dutch-process tastes a bit smoother. Just skip anything sweetened like hot cocoa mix or a candy bar.
+
+[10-29 18:24 user] So, for the two pound chuck roast, I'm not finding one that is two pounds. What is a cheap version of that, or like a substitution?
+
+[10-29 18:25 assistant] Grab whatever chuck roast is closest to 2 lb, even if it's 2.5 or 3 lb. A little extra meat won't hurt the chili, and the 8-quart pot has room for it. If you'd rather not, you can freeze the leftover chunk. If there's no chuck roast at all, "beef stew meat" is usually chuck that's already cubed, so it's an easy swap and saves you the chopping. A boneless chuck shoulder or a cheap bottom round roast will work too, just cut into 1-inch cubes. Skip anything lean and pricey like sirloin, since it gets dry and tough in a slow cooker.
+
+[10-29 18:25 user] So, stew meat, beef for stewing, is a good swap?
+
+[10-29 18:25 assistant] Yes, beef for stewing is a great swap, so grab 2 lb. If the pieces are big, cut them down to about 1 inch, and brown them in batches before they go in the pot so you get that deep flavor.
+
+[10-29 18:52 user] Okay, now give me the recipes recipes step by step.
+
+[10-29 18:52 assistant] Slow-Cooker Two-Beef Chili (8-quart pot, serves about 14) 1. Toast the dried chiles. Cut the stems off the 4 anchos and 4 guajillos and shake out the seeds. Toast them in a dry skillet over medium heat for about 30 seconds per side, just until they smell fragrant, and don't let them burn. Cover them with 2 cups of hot beef broth and let them soak for 20 minutes. 2. Cook the bacon. While the chiles soak, chop 6 slices of bacon and cook them in a large skillet until crisp. Move the bacon to the crock pot and leave the grease in the pan. 3. Brown the stew meat. Pat the 2 lb of stew meat dry and season it with salt and pepper. Brown it in the bacon grease in two batches, about 3 to 4 minutes per batch, without crowding the pan. Add it to the crock pot. 4. Brown the ground beef. Brown the 2 lb of ground beef in the same skillet, breaking it up as it cooks. Drain off most of the fat and add the beef to the pot. 5. Cook the vegetables. Dice the 2 onions, the red bell pepper, and the 2 poblanos. Seed and mince the 2 jalapeños and mince 6 to 8 cloves of garlic. Cook the onions and peppers in the skillet for 5 minutes, then add the garlic and 3 tbsp of tomato paste and cook for 1 more minute. 6. Bloom the spices. Stir in 3 tbsp of chili powder, 2 tbsp of cumin, 1 tbsp of smoked paprika, and 2 tsp of oregano and cook for 30 seconds. Scrape everything into the crock pot. 7. Blend the chile sauce. Blend the soaked chiles and their broth with 2 chipotles and 1 spoonful of adobo until smooth, then pour it into the pot. 8. Add the rest. Add the crushed tomatoes, the fire-roasted tomatoes, the 3 cans of beans (drained and rinsed), 1 tbsp of brown sugar, and 2 tsp of salt. Stir well. 9. Slow cook. Cook on low for 8 hours or on high for 4 to 5, until the stew meat falls apart when you press it with a fork. 10. Finish it. For the last 30 minutes, stir in the 1 oz of chopped chocolate. Whisk 3 tbsp of masa harina into ½ cup of warm water and stir that in as well, and leave the lid off so the chili thickens. 11. Taste and adjust. Just before serving, stir in 1 tbsp of apple cider vinegar, which brightens the flavor. Then taste it and add more salt if it needs it. 12. Serve. Put out shredded sharp cheddar, sour cream, and sliced green onions so people can top their own bowls. One more tip: chili tastes even better the next day. If you can, make it the night before, refrigerate it, and reheat it on low in the crock pot for 2 hours before the party.
+
+[10-29 19:11 user] You didn't have bacon on the list... there is no bacon.... is that terrible?
+
+[10-29 19:11 assistant] Not terrible at all, so don't worry. Bacon was on the list with the meat (thick-cut, about 6 slices), but it's just a bonus. Without it, brown the beef in 2 tablespoons of oil instead. Your smoked paprika and chipotle will still give it plenty of smoky depth, and the chili will still be great.
+
+[10-29 19:27 user] For the bacon, Apple or Honey
+
+[10-29 19:27 assistant] Go with applewood. It's smoky and savory, which suits chili. Honey-cured bacon adds sweetness, and since the recipe already has brown sugar and chocolate, the chili could end up a little too sweet.
+
+[10-29 19:27 user] Or pepper
+
+[10-29 19:27 assistant] Peppered bacon is a great choice too, maybe even better than applewood. The black pepper adds a little bite that goes really well with chili, and it doesn't make it spicy. Pick either one, just not the honey.
+
+[10-30 09:30 user] ok, so I got the bacon and all the things... I have not added the chocolate or meza yet but it already tastes nummy!!!
+
+[10-30 09:30 assistant] Love hearing that! 🎉 For the last 30 minutes, stir in the chopped chocolate and the masa slurry (3 tbsp masa whisked into ½ cup warm water) and leave the lid off. Then finish with a splash of apple cider vinegar and taste for salt. It's going to be even better.
+
+[10-30 10:15 user] Ok so if we are not going to eat for two more hours, what would happen if I added the chocolate and meza now? I kind of wanna try it...
+
+[10-30 10:15 assistant] Go for it, adding them now is totally fine. The chocolate just melts in and keeps getting richer as it cooks. The only catch is that the masa keeps thickening it over the next two hours, so stir every so often so the bottom doesn't stick. Keep the lid on and turn it to low or warm now. If it gets too thick before you eat, stir in a splash of broth or water. Save the vinegar and your final salt check for right before serving.
+
+[10-30 10:17 user] For the flavor profile, what does richer taste like for the chocolate?
+
+[10-30 10:17 assistant] It won't taste like chocolate. What you'll notice is a deeper, rounder, almost velvety flavor. The chocolate softens the sharp acid of the tomatoes, brings out the beefy, smoky notes of the chiles, and leaves a slightly bittersweet finish, a bit like what a splash of coffee or a good mole does. People usually can't name it, but they'll taste that something makes it extra good.
+
+[10-30 13:45 user] Everyone loves it!!!!
+
+[10-30 13:45 assistant] Told you I wouldn't steer you wrong! Want me to make you a printable recipe card so you can make it again?
+
+[10-30 13:46 user] Absolutely!!! I want to start making a cookbook!
+
+[10-30 13:46 assistant] Love that! I'll make the chili card as page one of your cookbook and send it over when it's ready.
+
+[10-30 13:47 assistant] It'll be a printable PDF, and I'm setting it up as a template so every recipe you add to the cookbook will match.
+
+[10-30 13:47 assistant] The chili card is ready as page one of your cookbook. It's one letter-size page with the "Party favorite" badge, and new recipes will use the same design so the whole book matches.
+
+[10-31 08:27 user] Can I get a few Crock Pot meals for this week's dinner list?
+
+[10-31 08:28 assistant] Here are five easy 8 qt crock pot dinners for this week. They're all mild to medium, and they share some ingredients so nothing goes to waste. Monday: Salsa verde chicken tacos. 3 lb chicken thighs, a jar of salsa verde, cumin, garlic and lime. Shred it and serve in tortillas with cheese, cilantro and sour cream. Tuesday: Beef pot roast. A 3 to 4 lb chuck roast with potatoes, carrots, onion, beef broth, a little Worcestershire and thyme. Wednesday: Creamy Tuscan chicken. Chicken breasts, sun-dried tomatoes, garlic, Italian seasoning and broth. Stir in cream cheese, parmesan and spinach at the end, then serve over pasta. Thursday: Honey garlic pork tenderloin. Two tenderloins with honey, soy sauce, garlic and ginger. Serve over rice with steamed broccoli. Friday: Loaded potato soup. Potatoes, onion, broth and garlic, finished with cream cheese and cheddar. Use the leftover sour cream and green onions as toppings. The tacos and soup use up the leftover sour cream, cheese and green onions, and the extra pot roast potatoes and onion carry over into Friday's soup.
+
+[10-31 08:28 assistant] Want me to swap any of these, put them on your grocery list with amounts, and make recipe cards for your cookbook?
+
+[10-31 08:29 user] Replace the pot roast.
+
+[10-31 08:29 assistant] For Tuesday, let's swap in crock pot beef stroganoff: 2 lb stew meat, mushrooms, onion, garlic, beef broth and Worcestershire. Stir in sour cream and a little cornstarch at the end, then serve over egg noodles. Since there's no pot roast now, Friday's soup just needs its own potatoes and onion. Want me to put the week on your grocery list?
+
+[10-31 08:29 user] Yes, please. along with yeah, just, yeah, just add the shopping list, everything that is needed for the shopping list and the amounts in the shopping list, whatever.
+
+[10-31 08:30 assistant] Sure thing. I'm writing out the full shopping list with amounts and adding it to your grocery list now.
+
+[10-31 08:30 assistant] The whole week's shopping list is on your grocery list now, with amounts: Meat: 3 lb chicken thighs, 2 lb beef stew meat, 2 lb chicken breasts, and 2 pork tenderloins (about 2.5 lb total) Produce: 3 onions, 1 head garlic, 2 limes, cilantro, 16 oz mushrooms, 5 oz baby spinach, a knob of fresh ginger, 2 broccoli crowns, a 5 lb bag of russet potatoes, and green onions Dairy: 24 oz sour cream, 2 blocks of cream cheese, 8 oz Mexican blend cheese, 8 oz sharp cheddar, and 5 oz parmesan Pantry: 16 oz salsa verde, 20 tortillas, 1 carton of beef broth, 2 cartons of chicken broth, 12 oz egg noodles, 8.5 oz sun-dried tomatoes, 1 lb penne, and a 2 lb bag of rice Check your pantry first: cumin, Worcestershire, cornstarch, Italian seasoning, honey, and soy sauce Optional: bacon for topping the potato soup Should I add your milk and eggs too? And do you want me to price it at Walmart, or are you shopping in person?
+
+[10-31 08:35 user] What kind of onions?
+
+[10-31 08:35 assistant] Get yellow onions, the regular everyday kind. They go soft and sweet in a slow cooker, so they work for all three dinners. Sweet onions like Vidalia also work if that's what's there, but skip red onions for these.
+
+[10-31 08:47 user] How many ounces for each broth?
+
+[10-31 08:48 assistant] You need one 32 oz carton of beef broth for the stroganoff, which uses about 2 cups (16 oz). Get two 32 oz cartons of chicken broth (64 oz total): the Tuscan chicken uses about 1 cup (8 oz) and the potato soup about 6 cups (48 oz). The extra half carton of beef broth will keep in the fridge for about a week once it's open.
+
+[10-31 08:53 user] What kind of rice?
+
+[10-31 08:53 assistant] Plain long-grain white rice works great for the honey garlic pork. Jasmine is even better if you want an upgrade, since it's a little fragrant and soaks up the sauce well. Don't get instant rice.
+
+[10-31 08:55 user] I'm shopping via Walmart delivery
+
+[10-31 08:55 assistant] Got it. I'll fill your Walmart cart with everything on the list and send you the total to approve before anything gets ordered. Filling the cart will take a few minutes.
+
+[10-31 08:55 assistant] I'm also adding your usual gallon of whole milk and the 18-pack of eggs, and you can drop them when you review the cart if you don't need them.
+
+[10-31 08:56 assistant] I couldn't fill your Walmart cart because walmart.com keeps blocking my browser, so nothing's been added. Your computer is offline right now, which means my browsing can't go through it. If you open the Grok Bot app on your computer and turn on Route traffic through this computer, I'll try again right away. Your shopping list with all the amounts is saved either way, so you can also add everything yourself in the Walmart app.
+
+[10-31 08:59 user] Oh no, I've already added it to my cart. We can try that next time.
+
+[10-31 08:59 assistant] Sounds good, thanks for grabbing it yourself! Next time I'll fill the cart for you. Want me to make recipe cards for this week's five dinners so they're ready for your cookbook?
+
+[10-31 09:00 user] Yes please
+
+[10-31 09:00 assistant] Great! I'll make all five cards to match your chili page and send them when they're done.
+
+[10-31 09:00 assistant] I'll also bind all six recipes, the chili plus this week's five, into one cookbook PDF you can print in one go.
+
+[10-31 09:01 assistant] Your cookbook now has six pages: the chili plus this week's five crock pot dinners, each on its own page in the same style. The new cards are shorter than the chili one, so they leave some blank space at the bottom, which is handy for writing notes. If you'd rather they fill the page, I can make them bigger.
+
+[10-31 18:09 user] It's really runny, should I thicken it?
+
+[10-31 18:09 assistant] Yes, it's easy to fix. If it's the chili, stir 2 to 3 tablespoons of masa harina into about ¼ cup of warm broth or water until smooth. Stir that into the pot, then cook it on HIGH with the lid off for 20 to 30 minutes. It'll thicken and taste even more like chili. If you don't have masa, mash a few spoonfuls of the beans and meat against the side of the pot, or use 2 tablespoons of cornstarch mixed with 2 tablespoons of cold water. Taking the lid off on HIGH helps either way, because crock pots trap steam. If you meant a different dish, tell me which one and I'll give you the fix for that.
+
+[10-31 18:10 user] Omg sorry, the salsa verde
+
+[10-31 18:11 assistant] No worries! Salsa verde chicken always gets soupy because the chicken lets out its juice. Pull the chicken out and shred it, then cook the sauce on HIGH with the lid off for 20 to 30 minutes so it cooks down. If you want it thicker, mix 1 tablespoon of cornstarch into 1 tablespoon of cold water and stir it in. Then put the chicken back in and let it soak up the sauce. Before you fill the tacos, scoop the meat out with a slotted spoon so the tortillas don't get soggy. Save the extra sauce for spooning over the top or for rice.
+
+[11-02 09:37 user] Tacos were a win! Can I get next weeks slow cooker meals? and can we try and make them a little more budget friendly?
+
+[11-02 09:37 assistant] So glad the tacos were a hit! 🎉 Here are five budget-friendly crock pot dinners for the week of Nov 9. They lean on cheap cuts, beans and pantry staples, and they share ingredients so nothing goes to waste: Mon: Chicken thigh and black bean burrito bowls over rice Tue: BBQ pulled pork sandwiches made with pork shoulder, which is one of the cheapest cuts out there Wed: Pork fried rice using the leftover pulled pork, frozen peas and carrots, and eggs Thu: Crock pot sausage, potato and green bean dinner using kielbasa Fri: Hearty beef and bean chili mac, a milder, cheaper cousin of your party chili Want me to swap any of these? Once you're happy with the menu, I'll write up the shopping list with amounts and make the recipe cards for your cookbook.
+
+[11-02 09:40 user] these are great, can you add these things to my walmart shopping cart? I will review them and make sure I don't already have any of the items..
+
+[11-02 09:41 assistant] On it! First I'll put together the shopping list with amounts, then fill your Walmart cart. That'll take a few minutes. I won't check out, so you can review everything first.
+
+[11-02 09:41 assistant] I'm adding 26 items to your Walmart cart now, mostly Great Value to keep the cost down, plus your usual 18-pack of brown pasture-raised eggs. I left spices, soy sauce, butter and oil off the list since you probably have them. When the cart's ready, I'll send you the list with prices.
+
+[11-02 09:53 assistant] Your Walmart cart is ready with all 26 items from next week's list. The subtotal is $78.55 for 32 items, before tax and delivery fees. Walmart shows fees once you pick a time: $5 for delivery within 3 hours, or free on later slots if you have Walmart+. The eggs and meat cost the most: Vital Farms eggs for $9.66, the pork shoulder for about $10.41 (the final price depends on weight), the chicken thighs for $9.87 and the ground beef for $6.43. Nearly everything else is Great Value and under $2. A few things to know: Pork: There was no 4 lb Boston butt, so I got a boneless picnic shoulder instead. It's just as good for pulled pork. Coleslaw: I got a 16 oz bag of Marketside coleslaw mix because there wasn't a 14 oz one. Chicken thighs: They come frozen, so thaw them in the fridge Sunday night for Monday. Eggs: Vital Farms was the only 18-pack of pasture-raised eggs. If you have eggs already, removing these saves about $10. Salsa verde: A jar of HERDEZ salsa verde was already in your cart before I started, so I left it there. I didn't check out, so it's all yours to review. Glance at the quantities while you're in there.

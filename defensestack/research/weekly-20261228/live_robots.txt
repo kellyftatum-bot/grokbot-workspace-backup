@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+Host: https://defensestackhq.com
+Sitemap: https://defensestackhq.com/sitemap.xml

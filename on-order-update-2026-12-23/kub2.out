@@ -1,0 +1,241 @@
+tab kubota 869
+tab notes []
+same 628 changed 232 gone 9 amb 5
+AMB ('count', ('1001394481', 'L9467'), 1, 2, [('000080', 'RUBBER STABILIZER FLIP PADS', 'Cancelled', '1'), ('000170', 'RUBBER STABILIZER FLIP PADS', 'Production Started', '2')])
+AMB ('count', ('1000856598', 'L2248'), 1, 2, [('000016', '66" QUICK ATTACH BUCKET', 'Cancelled', '1'), ('000026', '66" QUICK ATTACH BUCKET', 'Order Received', '1')])
+AMB ('count', ('1000856598', 'TL1756'), 1, 2, [('000017', 'BOLT ON CUTTING EDGE', 'Cancelled', '1'), ('000027', 'BOLT ON CUTTING EDGE', 'Order Received', '1')])
+AMB ('count', ('1000856598', 'ALR8809A'), 1, 2, [('000013', 'RT TITN 15-19.5 R4 STL 6BLT', 'Cancelled', '2'), ('000023', 'RT TITN 15-19.5 R4 STL 6BLT', 'Order Received', '2')])
+AMB ('count', ('1000856598', 'AMR8977B'), 1, 2, [('000012', 'FT TITN 27X8.50-15 R4 STL 6 BLT', 'Cancelled', '2'), ('000022', 'FT TITN 27X8.50-15 R4 STL 6 BLT', 'Order Received', '2')])
+Counter({('Est',): 101, ('Est', 'Status'): 98, ('Status',): 32, ('Est', 'Qty', 'Status'): 1})
+4 Sandy B2301HSD-1 1001108763 000011 {'Est': ('', '2027-04-05')} ship  dq 
+5 Sandy B2601HSD-1 1001262585 000011 {'Est': ('', '2027-03-08')} ship  dq 
+30 Sandy K008-5 1001327717 000011 {'Est': ('', '2027-01-18')} ship  dq 
+31 Sandy KX030-4R2 1000851310 000011 {'Est': ('', '2027-02-01')} ship  dq 
+32 Sandy KX040-5R1A 1001358811 000011 {'Est': ('', '2027-01-18')} ship  dq 
+33 Sandy KX040-5R3A 1001327719 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-02', '2026-12-23')} ship 2026-12-22 dq 1
+34 Sandy KX057-5R3AP 1001358809 000011 {'Est': ('2027-01-22', '2027-02-15')} ship  dq 
+35 Sandy KX057-5R3AP 1001358810 000011 {'Est': ('2027-01-29', '2027-03-08')} ship  dq 
+40 Sandy L3970PRMC 1000989005 000011 {'Est': ('2027-02-08', '2027-01-06')} ship  dq 
+43 Sandy L5070PRMC 1001358887 000011 {'Est': ('2027-03-08', '2027-01-06')} ship  dq 
+49 Sandy M62 1001394481 000020 {'Status': ('Order Received', 'Production Started'), 'Est': ('2026-12-04', '')} ship  dq 
+50 Sandy MX4900HST 1001358888 000011 {'Est': ('2027-04-05', '2027-01-08')} ship  dq 
+51 Sandy MX4900HSTC 1001358889 000011 {'Est': ('2027-03-08', '2027-01-18')} ship  dq 
+52 Sandy MX5400HST 1001510562 000011 {'Est': ('2027-03-08', '')} ship  dq 
+54 Sandy RTV520-H 1001346733 000011 {'Est': ('2027-01-27', '2027-01-29')} ship  dq 
+58 Sandy RTVX2C-SKLH-1 1001262100 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-11-25', '2026-12-18')} ship 2026-12-15 dq 1
+59 Sandy RTVX2C-SKLH-1 1001262101 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-11-25', '2026-12-18')} ship 2026-12-22 dq 1
+60 Sandy RTVX2C-SKLH-1 1001262102 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-11-25', '2026-12-18')} ship 2026-12-11 dq 1
+61 Sandy RTVX2C-SKLH-1 1001262103 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-11-25', '2026-12-18')} ship 2026-12-14 dq 1
+62 Sandy RTVX2C-SKLH-1 1001262104 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-11-30', '2026-12-21')} ship 2026-12-14 dq 1
+63 Sandy RTVX2C-SKLH-1 1001262105 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-11-30', '2026-12-21')} ship 2026-12-16 dq 1
+64 Sandy RTVX2C-SKLH-1 1001262106 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-02', '2026-12-23')} ship 2026-12-22 dq 1
+65 Sandy RTVX2C-SKLH-1 1001262107 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-02', '2026-12-23')} ship 2026-12-22 dq 1
+66 Sandy RTVX2C-SKLH-1 1001262108 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-02', '2026-12-23')} ship 2026-12-21 dq 1
+67 Sandy RTVX2C-SKLH-1 1001262109 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-04', '2026-12-29')} ship 2026-12-21 dq 1
+68 Sandy RTVX2C-SKLH-1 1001262110 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-04', '2026-12-29')} ship 2026-12-21 dq 1
+69 Sandy RTVX2C-SKLH-1 1001262112 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-07', '2026-12-30')} ship 2026-12-18 dq 1
+70 Sandy RTVX2C-SKLH-1 1001262114 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-07', '2026-12-30')} ship 2026-12-18 dq 1
+71 Sandy RTVX2C-SKLH-1 1001262115 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-07', '2026-12-30')} ship 2026-12-18 dq 1
+72 Sandy RTVX2C-SKLH-1 1001262116 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-07', '2026-12-30')} ship 2026-12-18 dq 1
+76 Sandy RTVX2L-SKLH-1 1001346731 000011 {'Est': ('', '2027-02-05')} ship  dq 
+86 Sandy RTVX4-SKLH-1 1001520544 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+87 Sandy RTVX4-SKLH-1 1001520545 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+88 Sandy RTVX4-SKLH-1 1001520546 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+89 Sandy RTVX4-SKLH-1 1001520547 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+90 Sandy RTVX4-SKLH-1 1001520548 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+91 Sandy RTVX4-SKLH-1 1001520549 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+92 Sandy RTVX4-SKLH-1 1001520550 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+97 Sandy RTVX4-SKLH-1 1001521382 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+98 Sandy RTVX4-SKLH-1 1001521383 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+99 Sandy RTVX4-SKLH-1 1001521384 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+100 Sandy RTVX4-SKLH-1 1001521385 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+101 Sandy RTVX4-SKLH-1 1001521386 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+102 Sandy RTVX4-SKLH-1 1001521387 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+103 Sandy RTVX4-SKLH-1 1001521388 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+104 Sandy RTVX4-SKLH-1 1001521389 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+105 Sandy RTVX4-SKLH-1 1001521390 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+119 Sandy SVL65-2SHCC 1001327720 000011 {'Est': ('2026-12-21', '2026-12-17')} ship  dq 
+120 Sandy SVL75-3HWCC 1001358805 000011 {'Status': ('Order Received', 'Pending Shipment')} ship  dq 
+121 Sandy SVL75-3HWCC 1001358807 000011 {'Status': ('Order Received', 'Pending Shipment')} ship  dq 
+126 Sandy U17-5 1001346734 000011 {'Est': ('', '2027-01-08')} ship  dq 
+127 Sandy U17-5 1001346736 000011 {'Est': ('', '2027-01-08')} ship  dq 
+129 Sandy U27-4R1 1001358804 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-03', '2026-12-28')} ship 2026-12-21 dq 1
+130 Sandy BH77 1001136702 000011 {'Est': ('2026-12-07', '2026-12-22')} ship  dq 
+131 Sandy BT1400V 1001394481 000060 {'Status': ('Order Received', 'Production Started'), 'Est': ('2026-12-10', '')} ship  dq 
+137 Sandy LA1065A 1001510562 000013 {'Est': ('', '2027-02-05')} ship  dq 
+155 Sandy LA435 1001108763 000015 {'Est': ('', '2027-01-08')} ship  dq 
+156 Sandy LA435 1001262585 000015 {'Est': ('2027-01-08', '2026-12-21')} ship  dq 
+157 Sandy LA545 1001346738 000015 {'Est': ('', '2027-01-06')} ship  dq 
+160 Sandy LA627 1001262589 000019 {'Est': ('', '2027-01-19')} ship  dq 
+167 Sandy TL1800V 1001394481 000110 {'Status': ('Order Received', 'Production Started'), 'Est': ('2026-12-11', '')} ship  dq 
+168 Sandy V5004 1001520613 000010 {'Status': ('Order Received', 'Invoiced'), 'Est': ('', '2026-12-09')} ship 2026-12-10 dq 1
+169 Sandy B1671 1001262585 000016 {'Est': ('2026-12-07', '2026-12-21')} ship  dq 
+171 Sandy B1673 1001262585 000017 {'Est': ('2026-12-07', '2026-12-21')} ship  dq 
+174 Sandy B2372 1001262585 000018 {'Est': ('2026-12-07', '2026-12-21')} ship  dq 
+178 Sandy BH1976 1001136702 000012 {'Est': ('2026-12-07', '2026-12-22')} ship  dq 
+224 Sandy K6125 1000806586 000070 {'Est': ('2026-12-07', '2026-12-22')} ship  dq 
+225 Sandy K6126 1000806586 000010 {'Est': ('2026-12-07', '2026-12-22')} ship  dq 
+226 Sandy K6131 1000806586 000020 {'Est': ('2026-12-07', '2026-12-22')} ship  dq 
+227 Sandy K6141 1000806586 000060 {'Est': ('2026-12-07', '2026-12-22')} ship  dq 
+228 Sandy K6142 1000806586 000030 {'Est': ('2026-12-07', '2026-12-22')} ship  dq 
+229 Sandy K6163H 1000806586 000040 {'Est': ('2026-12-07', '2026-12-22')} ship  dq 
+230 Sandy K6165H 1000806586 000050 {'Est': ('2026-12-07', '2026-12-22')} ship  dq 
+231 Sandy K6707 1001327717 000014 {'Est': ('', '2027-01-08')} ship  dq 
+240 Sandy K7404 1000806586 000080 {'Est': ('2026-12-07', '2026-12-22')} ship  dq 
+242 Sandy K7479 1001327719 000013 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-02', '2026-12-23')} ship 2026-12-22 dq 1
+245 Sandy K7543A 1001394481 000090 {'Status': ('Order Received', 'Production Started'), 'Est': ('2026-12-04', '')} ship  dq 
+246 Sandy K7546 1001394481 000070 {'Status': ('Order Received', 'Production Started'), 'Est': ('2026-12-22', '')} ship  dq 
+247 Sandy K7759 1001327717 000012 {'Est': ('', '2027-01-08')} ship  dq 
+248 Sandy K7768 1001327717 000015 {'Est': ('', '2027-01-08')} ship  dq 
+292 Sandy L9467 1001394481 000080 {'Qty': ('2', '1'), 'Status': ('Order Received', 'Cancelled'), 'Est': ('2026-12-04', '2026-09-25')} ship  dq 
+296 Sandy M7677 1001394481 000160 {'Status': ('Order Received', 'Production Started'), 'Est': ('2026-12-04', '')} ship  dq 
+303 Sandy S6825 1001327720 000013 {'Est': ('2026-12-07', '2026-12-17')} ship  dq 
+304 Sandy S6973 1001358805 000012 {'Status': ('Order Received', 'Pending Shipment')} ship  dq 
+305 Sandy S6973 1001358807 000012 {'Status': ('Order Received', 'Pending Shipment')} ship  dq 
+318 Sandy TL1464 1001394481 000150 {'Status': ('Order Received', 'Production Started'), 'Est': ('2026-12-04', '')} ship  dq 
+324 Sandy TL3421A 1001394481 000130 {'Status': ('Order Received', 'Production Started'), 'Est': ('2026-12-04', '')} ship  dq 
+330 Sandy ABR8763A 1001262585 000012 {'Est': ('2026-12-07', '2026-12-21')} ship  dq 
+334 Sandy ABR8764A 1001262585 000013 {'Est': ('2026-12-07', '2026-12-21')} ship  dq 
+367 Sandy ALR6852 1001394481 000030 {'Status': ('Order Received', 'Production Started'), 'Est': ('2026-12-17', '')} ship  dq 
+368 Sandy ALR6853 1001394481 000040 {'Status': ('Order Received', 'Production Started'), 'Est': ('2026-12-17', '')} ship  dq 
+377 Sandy ALR8869B 1000757740 000012 {'Est': ('', '2027-03-29')} ship  dq 
+394 Sandy AMXR6897 1001358888 000017 {'Est': ('2027-01-27', '2027-01-08')} ship  dq 
+403 Sandy DCU6770 1001327717 000013 {'Est': ('', '2027-01-08')} ship  dq 
+404 Sandy DCU6770 1001327719 000012 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-02', '2026-12-23')} ship 2026-12-22 dq 1
+405 Sandy DCU6770 1001327720 000014 {'Est': ('2026-12-07', '2026-12-17')} ship  dq 
+406 Sandy DCU6770 1001346734 000012 {'Est': ('', '2027-01-08')} ship  dq 
+407 Sandy DCU6770 1001346736 000012 {'Est': ('', '2027-01-08')} ship  dq 
+408 Sandy DCU6770 1001358804 000012 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-03', '2026-12-28')} ship 2026-12-21 dq 1
+409 Sandy DCU6770 1001358805 000013 {'Status': ('Order Received', 'Pending Shipment')} ship  dq 
+410 Sandy DCU6770 1001358807 000013 {'Status': ('Order Received', 'Pending Shipment')} ship  dq 
+413 Sandy DCU6770 1001358811 000012 {'Est': ('', '2027-01-08')} ship  dq 
+427 Sandy FCM-59 1001394481 000140 {'Status': ('Order Received', 'Production Started'), 'Est': ('2026-12-04', '')} ship  dq 
+449 Springville KX030-4R1 1001358845 000011 {'Est': ('', '2027-01-18')} ship  dq 
+450 Springville KX033-4R1A 1000851141 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-11-30', '2026-12-21')} ship 2026-12-17 dq 1
+451 Springville KX033-4R3A 1001327764 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-03', '2026-12-28')} ship 2026-12-15 dq 1
+452 Springville KX040-5R3A 1001327765 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-02', '2026-12-23')} ship 2026-12-15 dq 1
+453 Springville KX057-5R3AP 1001327767 000011 {'Est': ('2027-01-22', '2027-02-15')} ship  dq 
+454 Springville KX057-5R3AP 1001358847 000011 {'Est': ('', '2027-03-08')} ship  dq 
+456 Springville SCL1000 1001358842 000011 {'Status': ('Order Received', 'Invoiced'), 'Est': ('2026-12-04', '2027-01-05')} ship 2026-12-16 dq 1
+457 Springville SCL1000 1001358843 000011 {'Est': ('2026-12-04', '')} ship  dq 
+458 Springville SCL1000 1001358844 000011 {'Est': ('2026-12-04', '')} ship  dq 
+461 Springville SSV65PHRC 1000988788 000011 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-11-25', '2026-12-18')} ship 2026-12-15 dq 1
+469 Springville SVL65-2SHCC 1001261224 000011 {'Est': ('2026-12-21', '2026-12-17')} ship  dq 
+470 Springville SVL65-2SHCC 1001261225 000011 {'Est': ('2026-12-21', '2026-12-17')} ship  dq 
+471 Springville SVL65-2SHCC 1001327786 000011 {'Est': ('2026-12-21', '2026-12-17')} ship  dq 
+472 Springville SVL65-2SHCC 1001327789 000011 {'Est': ('2026-12-21', '2026-12-17')} ship  dq 
+476 Springville U17-5 1001327771 000011 {'Est': ('', '2027-01-08')} ship  dq 
+477 Springville U27-4R2 1000988787 000011 {'Est': ('', '2027-02-10')} ship  dq 
+478 Springville AP-CL136LC 1001358842 000012 {'Status': ('Order Received', 'Invoiced'), 'Est': ('2026-12-17', '2027-01-05')} ship 2026-12-16 dq 1
+479 Springville AP-CL136LC 1001358843 000012 {'Est': ('2026-12-17', '')} ship  dq 
+480 Springville AP-CL136LC 1001358844 000012 {'Est': ('2026-12-17', '')} ship  dq 
+481 Springville K6704A 1001358845 000013 {'Est': ('', '2027-01-08')} ship  dq 
+487 Springville K7479 1001327764 000013 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-03', '2026-12-28')} ship 2026-12-15 dq 1
+493 Springville S6825 1001327786 000013 {'Est': ('2026-12-07', '2026-12-17')} ship  dq 
+494 Springville S6825 1001327789 000013 {'Est': ('2026-12-07', '2026-12-17')} ship  dq 
+508 Springville DCU6770 1000851141 000012 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-11-30', '2026-12-21')} ship 2026-12-17 dq 1
+509 Springville DCU6770 1000988787 000012 {'Est': ('', '2026-12-17')} ship  dq 
+510 Springville DCU6770 1000988788 000012 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-11-25', '2026-12-18')} ship 2026-12-15 dq 1
+511 Springville DCU6770 1001261224 000013 {'Est': ('2026-12-07', '2026-12-17')} ship  dq 
+512 Springville DCU6770 1001261225 000013 {'Est': ('2026-12-07', '2026-12-17')} ship  dq 
+513 Springville DCU6770 1001327764 000012 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-03', '2026-12-28')} ship 2026-12-15 dq 1
+514 Springville DCU6770 1001327765 000012 {'Status': ('Pending Shipment', 'Invoiced'), 'Est': ('2026-12-02', '2026-12-23')} ship 2026-12-15 dq 1
+516 Springville DCU6770 1001327771 000012 {'Est': ('', '2027-01-08')} ship  dq 
+517 Springville DCU6770 1001327786 000014 {'Est': ('2026-12-07', '2026-12-17')} ship  dq 
+518 Springville DCU6770 1001327789 000014 {'Est': ('2026-12-07', '2026-12-17')} ship  dq 
+519 Springville DCU6770 1001358845 000012 {'Est': ('', '2027-01-08')} ship  dq 
+530 St. George B2301HSD-1 1001108247 000011 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2027-01-18', '')} ship  dq 
+531 St. George B2601HSD-1 1001261650 000011 {'Status': ('Order Received', 'Credit Review')} ship  dq 
+532 St. George B2601HSD-1 1001359372 000011 {'Status': ('Order Received', 'Credit Review')} ship  dq 
+562 St. George KX057-5R3AP 1001358924 000011 {'Est': ('2027-01-15', '2027-02-08')} ship  dq 
+563 St. George KX057-5R3AP 1001358925 000011 {'Est': ('2027-01-22', '2027-02-15')} ship  dq 
+564 St. George L2502HST-1 1000856598 000021 {'Est': ('', '2027-02-15')} ship  dq 
+565 St. George L2502HST-1 1001108257 000011 {'Est': ('', '2027-02-15')} ship  dq 
+572 St. George LX2620HSD 1001261655 000011 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-11-13', '')} ship  dq 
+573 St. George LX2620HSD 1001346879 000011 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+574 St. George LX2620SUHSD 1001262645 000011 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-11-13', '')} ship  dq 
+575 St. George LX2620SUHSD 1001262646 000011 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+581 St. George M5-111HDC12-1 1001359371 000011 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+582 St. George MX4900HST 1001361695 000011 {'Est': ('2027-04-05', '2027-01-08')} ship  dq 
+583 St. George MX4900HST 1001361696 000011 {'Est': ('2027-04-05', '2027-01-08')} ship  dq 
+584 St. George MX4900HSTC 1001108263 000011 {'Est': ('2027-01-11', '2026-12-08')} ship  dq 
+585 St. George MX4900HSTC 1001184431 000011 {'Est': ('2027-03-08', '2027-01-18')} ship  dq 
+586 St. George MX5400HST 1001108267 000011 {'Est': ('2027-03-08', '')} ship  dq 
+587 St. George MX6000HST 1001045336 000011 {'Est': ('2027-01-15', '')} ship  dq 
+594 St. George SCL1000 1001358911 000011 {'Status': ('Order Received', 'Pending Shipment'), 'Est': ('2026-12-04', '2026-12-10')} ship  dq 
+595 St. George SCL1000 1001358912 000011 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-04', '')} ship  dq 
+602 St. George SVL75-3HWCC 1001358913 000011 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-09 dq 1
+603 St. George SVL75-3HWCC 1001358914 000011 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+613 St. George BT1000BV 1001108270 000023 {'Est': ('2027-01-15', '2027-01-06')} ship  dq 
+614 St. George LA1065A 1001045336 000013 {'Est': ('', '2027-01-15')} ship  dq 
+615 St. George LA1065A 1001108263 000013 {'Est': ('2026-11-10', '2026-12-08')} ship  dq 
+616 St. George LA1065A 1001108267 000013 {'Est': ('2026-12-02', '2026-12-15')} ship  dq 
+620 St. George LA1854 1001359371 000015 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+632 St. George LA435 1001108247 000015 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2027-01-07', '')} ship  dq 
+633 St. George LA435 1001261650 000015 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+634 St. George LA435 1001359372 000015 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+635 St. George LA535 1001261655 000015 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-09', '')} ship  dq 
+636 St. George LA535 1001262645 000015 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-09', '')} ship  dq 
+637 St. George LA535 1001262646 000015 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-09', '')} ship  dq 
+638 St. George LA535 1001346879 000015 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2027-01-15', '')} ship  dq 
+644 St. George LA627 1000856598 000028 {'Est': ('', '2027-01-19')} ship  dq 
+645 St. George LA627 1001108257 000018 {'Est': ('', '2027-01-19')} ship  dq 
+647 St. George LA627 1001261653 000019 {'Est': ('', '2027-01-19')} ship  dq 
+651 St. George LX2963 1001473993 000020 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+652 St. George TL1300V 1001108270 000018 {'Est': ('2027-02-11', '2027-01-06')} ship  dq 
+654 St. George AP-CL136LC 1001358911 000012 {'Status': ('Order Received', 'Pending Shipment'), 'Est': ('2026-12-17', '2026-12-10')} ship  dq 
+655 St. George AP-CL136LC 1001358912 000012 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-17', '')} ship  dq 
+656 St. George B1673 1001108247 000016 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2027-01-07', '')} ship  dq 
+657 St. George B1673 1001261650 000016 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+658 St. George B1673 1001359372 000016 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+659 St. George B2371 1001108247 000018 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2027-01-07', '')} ship  dq 
+660 St. George B2371 1001262645 000017 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-11-13', '')} ship  dq 
+661 St. George B2371 1001262646 000017 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+663 St. George B2372 1001261650 000017 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+664 St. George B2372 1001261655 000016 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-11-13', '')} ship  dq 
+665 St. George B2372 1001346879 000016 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+666 St. George B2372 1001359372 000017 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+671 St. George B2373 1001108247 000017 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2027-01-07', '')} ship  dq 
+672 St. George B2373 1001262645 000016 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-11-13', '')} ship  dq 
+673 St. George B2373 1001262646 000016 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+724 St. George L2235A 1001108263 000015 {'Est': ('2026-11-10', '2026-12-08')} ship  dq 
+725 St. George L2235A 1001108267 000015 {'Est': ('2026-12-02', '2026-12-15')} ship  dq 
+741 St. George LX2954 1001473993 000030 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+742 St. George LX6971 1001473993 000040 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+743 St. George LX6972 1001473993 000050 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-08 dq 1
+744 St. George M1816 1001359371 000018 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+745 St. George M6904 1001359371 000016 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+746 St. George M6909 1001359371 000017 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+747 St. George M9129 1001359371 000019 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+749 St. George MX2131 1001108267 000014 {'Est': ('2026-12-02', '2026-12-15')} ship  dq 
+752 St. George MX2132 1001108263 000014 {'Est': ('2026-11-10', '2026-12-08')} ship  dq 
+753 St. George MX6801 1001108263 000019 {'Est': ('2026-11-10', '2026-12-08')} ship  dq 
+756 St. George S6763 1001358913 000013 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-09 dq 1
+757 St. George S6763 1001358914 000013 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+759 St. George S6973 1001358913 000012 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-09 dq 1
+760 St. George S6973 1001358914 000012 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+772 St. George TL1748 1001108263 000016 {'Est': ('2026-11-10', '2026-12-08')} ship  dq 
+773 St. George TL1748 1001108267 000016 {'Est': ('2026-12-02', '2026-12-15')} ship  dq 
+775 St. George TL1748A 1001108270 000021 {'Est': ('', '2027-01-19')} ship  dq 
+788 St. George ABR8750 1001261655 000013 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-11-13', '')} ship  dq 
+789 St. George ABR8750 1001262645 000013 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-11-13', '')} ship  dq 
+790 St. George ABR8750 1001262646 000013 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+791 St. George ABR8750 1001346879 000013 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+796 St. George ABR8763A 1001108247 000012 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2027-01-07', '')} ship  dq 
+798 St. George ABR8763A 1001261650 000012 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+799 St. George ABR8763A 1001261655 000012 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-11-13', '')} ship  dq 
+800 St. George ABR8763A 1001262645 000012 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-11-13', '')} ship  dq 
+801 St. George ABR8763A 1001262646 000012 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+802 St. George ABR8763A 1001346879 000012 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+803 St. George ABR8763A 1001359372 000012 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+808 St. George ABR8764A 1001108247 000013 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2027-01-07', '')} ship  dq 
+809 St. George ABR8764A 1001261650 000013 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+810 St. George ABR8764A 1001359372 000013 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+840 St. George AMR8557A 1001359371 000012 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+847 St. George AMR9258B 1001359371 000013 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 
+849 St. George AMXR6896 1001108263 000017 {'Est': ('2026-11-10', '2026-12-08')} ship  dq 
+850 St. George AMXR6896 1001108267 000017 {'Est': ('2026-12-02', '2026-12-30')} ship  dq 
+858 St. George AMXR6897 1001361695 000017 {'Est': ('2027-01-27', '2027-01-08')} ship  dq 
+859 St. George AMXR6897 1001361696 000017 {'Est': ('2027-01-27', '2027-01-08')} ship  dq 
+869 St. George DCU6770 1001358913 000014 {'Status': ('Pending Shipment', 'Invoiced')} ship 2026-12-09 dq 1
+870 St. George DCU6770 1001358914 000014 {'Status': ('Order Received', 'Credit Review'), 'Est': ('2026-12-07', '')} ship  dq 

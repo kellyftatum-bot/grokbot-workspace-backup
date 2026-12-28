@@ -1,0 +1,29 @@
+{
+  "run": "2026-11-20T14:17-07:00",
+  "account": "kelly@bec1.com",
+  "query": "from:noreply@fastfieldforms.com in:inbox has:attachment",
+  "result": "filed",
+  "inbox_found": 1,
+  "filed": [
+    {
+      "messageId": "1a1fac4f16e40cc6",
+      "subject": "Machine Movement",
+      "date": "2026-11-20T21:02:52Z",
+      "filename": "St. George,U27,44408,na.pdf",
+      "uploaded_as": "St. George,U27,44408,na.pdf",
+      "size": 595260,
+      "driveId": "1aBYOD4R7cpElHucxNjEEI3cRhcNeLNdU",
+      "driveLink": "https://drive.google.com/file/d/1aBYOD4R7cpElHucxNjEEI3cRhcNeLNdU/view?usp=drivesdk",
+      "reason": "new"
+    }
+  ],
+  "archived": [
+    "1a1fac4f16e40cc6"
+  ],
+  "labelsAfter": [
+    "CATEGORY_PERSONAL",
+    "Label_1566026761478409666"
+  ],
+  "remaining_inbox": 0,
+  "notify_user": false
+}

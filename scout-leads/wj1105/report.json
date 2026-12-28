@@ -1,0 +1,261 @@
+{
+  "date": "2026-11-05",
+  "goal": "5 NEW Salt Lake City or West Jordan businesses with no/broken website + on-page email",
+  "chosen_count": 5,
+  "chosen": [
+    {
+      "name": "Paul Wade Handyman Builder",
+      "email": "cucinotta34@gmail.com",
+      "source_url": "https://nextdoor.com/pages/paul-wade-salt-lake-city-ut/",
+      "evidence": {
+        "websiteUrl_null": true,
+        "website_url_selector_empty": true,
+        "email_how": [
+          "mailto",
+          "contactEmail",
+          "email-link",
+          "email-selector"
+        ],
+        "faves": 144,
+        "city": "Salt Lake City",
+        "category": "Handyman",
+        "phone": "(801) 703-6029"
+      },
+      "problem": "No website: Nextdoor listing shows no website at all, only a phone number and email, checked 2026-11-05. Salt Lake City handyman with 144 Nextdoor faves."
+    },
+    {
+      "name": "Handy Home Experts",
+      "email": "resolvation@gmail.com",
+      "source_url": "https://nextdoor.com/pages/handy-home-professionals-salt-lake-city-ut/",
+      "evidence": {
+        "websiteUrl_null": true,
+        "website_url_selector_empty": true,
+        "email_how": [
+          "mailto",
+          "contactEmail",
+          "email-link",
+          "email-selector"
+        ],
+        "faves": 83,
+        "city": "Salt Lake City",
+        "category": "Lighting installation",
+        "phone": "(801) 574-1984"
+      },
+      "problem": "No website: Nextdoor listing shows no website at all, only a phone number and email, checked 2026-11-05. Salt Lake City home services / lighting installation business with 83 Nextdoor faves."
+    },
+    {
+      "name": "Diggz Detailing",
+      "email": "Diggzdetailing@gmail.com",
+      "source_url": "https://nextdoor.com/pages/diggz-detailing-salt-lake-city-ut/",
+      "evidence": {
+        "websiteUrl_null": true,
+        "website_url_selector_empty": true,
+        "email_how": [
+          "mailto",
+          "contactEmail",
+          "email-link",
+          "email-selector"
+        ],
+        "faves": 11,
+        "city": "Salt Lake City",
+        "category": "Car wash / Auto detailer",
+        "phone": "(801) 205-0998"
+      },
+      "problem": "No website: Nextdoor listing shows no website at all, only a phone number and email, checked 2026-11-05. Salt Lake City auto detailing business with 11 Nextdoor faves."
+    },
+    {
+      "name": "The Nomadic Handyman, LLC",
+      "email": "homehelpershandymanservice@yahoo.com",
+      "source_url": "https://nextdoor.com/pages/home-helpers-handyman-service-llc-salt-lake-city-ut/",
+      "evidence": {
+        "websiteUrl_null": true,
+        "website_url_selector_empty": true,
+        "email_how": [
+          "mailto",
+          "contactEmail",
+          "email-link",
+          "email-selector"
+        ],
+        "faves": 10,
+        "city": "Salt Lake City",
+        "category": "Handyman",
+        "phone": "(385) 270-6511"
+      },
+      "problem": "No website: Nextdoor listing shows no website at all, only a phone number and email, checked 2026-11-05. Salt Lake City handyman with 10 Nextdoor faves."
+    },
+    {
+      "name": "Rockhard Construction & Handyman services",
+      "email": "Chad.Rockhardconstruction@gmail.com",
+      "source_url": "https://nextdoor.com/pages/rockhard-construction-handyman-services-west-jordan-ut/",
+      "evidence": {
+        "websiteUrl_null": true,
+        "website_url_selector_empty": true,
+        "email_how": [
+          "mailto",
+          "contactEmail",
+          "email-link",
+          "email-selector"
+        ],
+        "faves": 3,
+        "city": "West Jordan",
+        "category": "House painter / Handyman",
+        "phone": "(801) 680-8804"
+      },
+      "problem": "No website: Nextdoor listing shows no website at all, only a phone number and email, checked 2026-11-05. West Jordan construction and handyman / house painting business with 3 Nextdoor faves."
+    }
+  ],
+  "rejected_near_misses": [
+    {
+      "name": "SUPER LOPEZ LLC",
+      "email": "Superlopezllc1@gmail.com",
+      "url": "https://nextdoor.com/pages/super-lopez-llc-west-jordan-ut/",
+      "why": "Name already in seen-businesses / Admin emailed Super Lopez LLC (Edgar Lopez) on 2026-10-19 with different email; skip as name DUP despite live verify (49 faves, websiteUrl null, Superlopezllc1@gmail.com still on page)."
+    },
+    {
+      "name": "Candelaria Services Handyman",
+      "email": "candelariaservices.homeandauto@gmail.com",
+      "url": "https://nextdoor.com/pages/candelaria-services-handyman-and-home-remodel-salt-lake-city-ut/",
+      "why": "Verified backup (4 faves, SLC basement remodeling/handyman, no website); not in top 5 to keep Rockhard for West Jordan mix."
+    },
+    {
+      "name": "The Handyman",
+      "email": "bsla3084@hotmail.com",
+      "url": "https://nextdoor.com/pages/no-slack-contruction-salt-lake-city-ut/",
+      "why": "Verified backup (4 faves, SLC handyman, no website)."
+    },
+    {
+      "name": "Jeffery Shearer",
+      "email": "shearerjeffa@yahoo.com",
+      "url": "https://nextdoor.com/pages/jeffery-shearer-salt-lake-city-ut/",
+      "why": "Verified (15 faves, SLC electrician, no website) but personal-name-only listing; held as backup."
+    },
+    {
+      "name": "A&R Landscaping",
+      "email": "123tone123tone100@gmail.com",
+      "url": "https://nextdoor.com/pages/ar-landscaping-west-jordan-ut/",
+      "why": "Verified backup (1 fave, West Jordan landscaping, no website)."
+    },
+    {
+      "name": "Dan's Massage Therapy",
+      "email": "mastermassuer@yaoo.com",
+      "url": "https://nextdoor.com/pages/dans-massage-therapy-salt-lake-city-ut/",
+      "why": "Verified no website + email still literally on page (typo yaoo.com), 7 faves; skipped as weaker massage lead / typo email."
+    },
+    {
+      "name": "Diana",
+      "email": "enriquezdiana462@gmail.com",
+      "url": "https://nextdoor.com/pages/slc-salt-lake-city-ut/",
+      "why": "Personal-name-only housekeeper (2 faves); skipped per prefer real local service businesses."
+    },
+    {
+      "name": "Intimacy Institute SLC",
+      "email": "jodybaileyspeaks@gmail.com",
+      "url": "https://nextdoor.com/pages/intimacy-institute-slc-salt-lake-city-ut/",
+      "why": "Verified massage (3 faves); skipped in favor of stronger trade-service leads."
+    },
+    {
+      "name": "Laundry Love by Heather",
+      "email": "hking118@gmail.com",
+      "url": "https://nextdoor.com/pages/laundry-love-by-heather-west-jordan-ut/",
+      "why": "Verified backup (0 faves, West Jordan laundry)."
+    },
+    {
+      "name": "Racars",
+      "email": "rodrigoalmada2013@hotmail.com",
+      "url": "https://nextdoor.com/pages/racars-west-jordan-ut/",
+      "why": "Verified backup (0 faves, West Jordan automotive)."
+    },
+    {
+      "name": "Bigfoot Lawn Care and Handyman Services",
+      "email": "gramschneller@gmail.com",
+      "url": "https://nextdoor.com/pages/bigfoot-lawn-care-and-handyman-service-salt-lake-city-ut/",
+      "why": "DUP: already in seen-businesses / prior handoffs."
+    },
+    {
+      "name": "C&A Elite Junk Removal and Demolition",
+      "email": "candaelitellc1999@gmail.com",
+      "url": "https://nextdoor.com/pages/ca-elite-junk-removal-and-demolition-salt-lake-city-ut/",
+      "why": "DUP: already in seen-businesses."
+    },
+    {
+      "name": "The Other Guys Cleaning and handyman work.",
+      "email": "jenniferjepson0@gmail.com",
+      "url": "https://nextdoor.com/pages/jennifer-ash-salt-lake-city-ut/",
+      "why": "DUP: already in seen-businesses."
+    },
+    {
+      "name": "Therapy Handyman services",
+      "email": "1willbowman@gmail.com",
+      "url": "https://nextdoor.com/pages/therapy-handyman-services-salt-lake-city-ut/",
+      "why": "DUP: email already in seen."
+    },
+    {
+      "name": "Junk removal / Stranges (alt page)",
+      "email": "Bstrange837@gmail.com",
+      "url": "https://nextdoor.com/pages/junk-removal-west-jordan-ut/",
+      "why": "Name/related already seen; sibling page Stranges kept as backup with different email."
+    },
+    {
+      "name": "Candle Stove Project",
+      "email": "susankeene@xmission.com",
+      "url": "https://nextdoor.com/pages/candle-stove-project-salt-lake-city-ut/",
+      "why": "Charity organization (47 faves), not a pitchable local service business."
+    },
+    {
+      "name": "Handy Vandy Home Repair",
+      "email": "handyvandyslc@gmail.com",
+      "url": "https://nextdoor.com/pages/handy-home-repair-salt-lake-city-ut/",
+      "why": "Verified backup (0 faves, SLC handyman)."
+    },
+    {
+      "name": "HANDYTEES SERVICES AND REPAIR LLC",
+      "email": "Handytee55@gmail.com",
+      "url": "https://nextdoor.com/pages/handytees-services-and-repair-llc-salt-lake-city-ut/",
+      "why": "Verified backup (0 faves, SLC handyman)."
+    },
+    {
+      "name": "Tyler's Handyman Services",
+      "email": "Tylerhoward2150@gmail.com",
+      "url": "https://nextdoor.com/pages/handyman-howard-salt-lake-city-ut/",
+      "why": "Verified backup (0 faves, SLC handyman)."
+    },
+    {
+      "name": "GO mobile auto",
+      "email": "jonpaulmobile@proton.me",
+      "url": "https://nextdoor.com/pages/go-mobile-auto-west-jordan-ut/",
+      "why": "Verified backup (0 faves, West Jordan automotive)."
+    },
+    {
+      "name": "Adaptive Landscape LLC",
+      "email": "Isaaklawrence@gmail.com",
+      "url": "https://nextdoor.com/pages/adaptive-landscape-llc-salt-lake-city-ut/",
+      "why": "Verified backup (0 faves, SLC landscaping)."
+    },
+    {
+      "name": "McNally Fabrications",
+      "email": "jmcnally1345@gmail.com",
+      "url": "https://nextdoor.com/pages/olympus-fence-salt-lake-city-ut/",
+      "why": "Verified backup (1 fave, SLC; fence/fab via olympus-fence slug)."
+    },
+    {
+      "name": "Elite Cleaning Utah",
+      "email": "Jonnyureyes@gmail.com",
+      "url": "https://nextdoor.com/pages/elite-cleaning-utah-salt-lake-city-ut/",
+      "why": "Verified backup (0 faves; category listed as Mover)."
+    },
+    {
+      "name": "Stranges Garbage And Junk Removal",
+      "email": "bstrange8377@gmail.com",
+      "url": "https://nextdoor.com/pages/stranges-garbage-and-junk-removal-west-jordan-ut/",
+      "why": "Verified backup (0 faves, West Jordan junk removal)."
+    },
+    {
+      "name": "Alicia Ramirez",
+      "email": "aliciarhernandez69@gmail.com",
+      "url": "https://nextdoor.com/pages/alicia-ramirez-salt-lake-city-ut-1/",
+      "why": "Personal-name-only listing; skipped."
+    }
+  ],
+  "method": "Re-verified wj1105 cache candidates live; discovered new Nextdoor /pages/*-(salt-lake-city|west-jordan)-ut* via You.com site: searches; crawled ~89 new pages + link discoveries with curl; filtered against seen-businesses, admin-handoff-*.csv, speed-to-lead*.csv, send-schedule, leads/skipped/offer CSVs; confirmed websiteUrl:null + empty website-url-selector + mailto/contactEmail/email-link/email-selector.",
+  "shortfall": null
+}

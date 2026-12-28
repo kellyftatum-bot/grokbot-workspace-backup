@@ -1,0 +1,137 @@
+import csv, html, json, re, os, shutil, base64
+E=html.escape
+tools=list(csv.DictReader(open('/workspace/defensestack/tools.csv')))
+slug=lambda s: re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
+CSS="""*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1c2430;background:#f7f8fa;line-height:1.6}
+header{background:#13233a;color:#fff}nav a{white-space:nowrap}
+header .w{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:.9rem 1rem}
+header a{color:#fff;text-decoration:none;margin-right:1rem;font-size:.95rem}.logo{font-weight:700;font-size:1.15rem}
+.w{max-width:1040px;margin:0 auto;padding:1rem}h1{line-height:1.2}a{color:#1f5fbf}
+.card{background:#fff;border:1px solid #e3e6eb;border-radius:10px;padding:1rem;margin:.6rem 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.8rem}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem}th,td{border:1px solid #e3e6eb;padding:.5rem;text-align:left;vertical-align:top}th{background:#eef1f5}
+.tw{overflow-x:auto}.tag{display:inline-block;background:#eef1f5;border-radius:99px;padding:.1rem .6rem;font-size:.8rem}
+.warn{background:#fff6e0;border:1px solid #f0d58a;border-radius:8px;padding:.7rem}.muted{color:#5b6573;font-size:.9rem}
+footer{border-top:1px solid #e3e6eb;margin-top:2rem}input,button{font:inherit;padding:.55rem;border-radius:6px;border:1px solid #c9ced6}button{background:#1f5fbf;color:#fff;border:0}"""
+CSS+=""".warnt{color:#9a6700;font-weight:600}.filters label{white-space:nowrap;margin-right:.6rem}select{font:inherit;padding:.55rem;border-radius:6px}.hero{background:#fff;border:1px solid #ddd;border-radius:10px;padding:1rem;margin-top:.5rem}body{background:#f4f4f4;color:#1e1e1e}header{background:#1f1f1f;border-bottom:4px solid #d62828}.logo{color:#fff;letter-spacing:.5px;text-transform:uppercase}header a:hover{color:#ff4d4d}nav{display:flex;flex-wrap:nowrap;overflow-x:auto;max-width:100%}nav a{margin-right:.9rem}a{color:#c1121f}h1,h2{color:#1f1f1f}h1{border-left:6px solid #d62828;padding-left:.6rem}.card{border-color:#ddd;border-top:3px solid #d62828}th{background:#2b2b2b;color:#fff}button,.btn,input[type=submit]{background:#d62828;color:#fff;border:0;border-radius:6px;padding:.6rem 1rem;font-weight:700}footer{background:#1f1f1f;color:#bbb}footer a{color:#ff6b6b}"""
+
+cats={}
+for t in tools: cats.setdefault(t['category'],[]).append(t)
+def page(title,body,desc="Neutral directory of AI and legal-tech tools for criminal defense lawyers and public defenders.",path="/"):
+    ogd="The neutral directory of AI tools for criminal defense lawyers and public defenders, with what counties actually pay."
+    full=f"{E(title)} | DefenseStack"
+    url=f"https://defensestackhq.com{path}"
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{full}</title><meta name="description" content="{E(desc)}"><meta property="og:title" content="{full}"><meta property="og:description" content="{E(ogd)}"><meta property="og:url" content="{E(url)}"><meta property="og:type" content="website"><meta property="og:image" content="https://defensestackhq.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="DefenseStack — AI tools for criminal defense"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{full}"><meta name="twitter:description" content="{E(ogd)}"><meta name="twitter:image" content="https://defensestackhq.com/og-image.png"><link rel="stylesheet" href="/style.css"></head><body>
+<header><div class="w"><a class="logo" href="/">DefenseStack</a><nav><a href="/tools/">Tools</a><a href="/categories/">Categories</a><a href="/county-prices/">County prices</a><a href="/calculator/">Calculator</a><a href="/get-featured/">Get featured</a><a href="/about/">About</a></nav></div></header>
+<main class="w">{body}</main><footer><div class="w muted">DefenseStack is an independent, neutral directory. Not legal advice. Prices change; confirm with each vendor. Some links may become affiliate links in future, which will be disclosed. <a href="/about/">About &amp; disclosures</a></div></footer></body></html>"""
+def card(t): return f'<div class="card"><h3><a href="/tools/{slug(t["name"])}/">{E(t["name"])}</a></h3><span class="tag">{E(t["category"])}</span><p class="muted">{E(t["public_pricing"])}</p></div>'
+signup='''<div class="card" id="newsletter"><h2>The DefenseStack weekly</h2><p>New tools, price changes, and public county contracts, once a week. Free.</p><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="ccd65dc6-1206-4927-b209-539f530ed1be"></script></div>'''
+P={}
+C=[
+("Riverside County, CA","JusticeText","$150,000 (FY25/26); renewals up to $165,000/yr; $645,000 total","Site-wide PD license, Jul 2025 to Jun 2026, 3 optional renewals to Jun 2029","Board of Supervisors item 3.33, Aug 26, 2025","https://media.rivcocob.org/proceeds/2025/p2025_08_26_files/03.33001.pdf",True),
+("Riverside County, CA","JusticeText","$175,000","Site-wide PD license (~200 attorneys + staff, up to 240 hrs media/person/yr), Aug 2024 to Jun 2025","Board of Supervisors item 3.55, Aug 27, 2024","https://media.rivcocob.org/proceeds/2024/p2024_08_27_files/03.55001.pdf",True),
+("DuPage County, IL","JusticeText","Not to exceed $50,000","PD audiovisual evidence software, Jul 2025 to Jun 2026 (sole source)","Judicial & Public Safety Committee minutes, Jun 3, 2025 (JPS-P-0026-25)","https://dupage.legistar.com/View.ashx?GUID=737142A8-7F90-4561-9E25-CD51AF891005&ID=1249780&M=MADA",True),
+("DuPage County, IL","JusticeText","Not to exceed $45,000","PD licenses, Jul 2024 to Jun 2025 (sole source)","County Legistar agenda document","https://dupage.legistar.com/View.ashx?GUID=FFA8423B-8986-4B79-80F1-66412330C3BC&ID=1133767&M=A",True),
+("Wayne County, NY","JusticeText","$13,500/yr","Office-wide license renewal, Dec 2025 to Nov 2027 (state discovery grant)","Public Safety Committee agenda, Oct 7, 2025 (PD10RES03)","https://www.waynecountyny.gov/AgendaCenter/ViewFile/Agenda/_10072025-1408",True),
+("Cumberland County, PA","JusticeText","$17,300","One-year PD contract, indigent defense grant, approved Jul 2025","News report (GovTech / The Sentinel), not a county record","https://www.govtech.com/artificial-intelligence/cumberland-county-pa-turns-to-ai-to-handle-caseload",False),
+("McLean County, IL","JusticeText","$3,600/yr (3 users) per casesearch.ai","Software License Agreement approved; amount not shown in minutes","Justice Committee minutes, Feb 6, 2024 (approval only)","https://www.mcleancountyil.gov/ArchiveCenter/ViewFile/Item/10077",False),
+("Blair County, PA","JusticeText","$8,000 per casesearch.ai","Site-wide, Mar 2026 to Feb 2027","Secondary: casesearch.ai (county record not located)","https://casesearch.ai/blog/justicetext-pricing",False),
+]
+def ctable(rows):
+    h='<div class="tw"><table><tr><th>County</th><th>Tool</th><th>Amount</th><th>Term / scope</th><th>Source</th><th>Status</th></tr>'
+    for c in rows: h+=f'<tr><td>{E(c[0])}</td><td>{E(c[1])}</td><td>{E(c[2])}</td><td>{E(c[3])}</td><td><a href="{E(c[5])}" rel="nofollow noopener" target="_blank">{E(c[4])}</a></td><td>{"<b>Verified (primary record)</b>" if c[6] else "<span class=warnt>Not primary-verified</span>"}</td></tr>'
+    return h+'</table></div>'
+NV=sum(c[6] for c in C)
+P['index.html']=page("What counties pay for defense AI",f"""<section class="hero"><h1>What counties actually pay for defense AI</h1><p>Real public-defender contract prices, sourced from county agendas and board records. {NV} verified against primary records.</p>{ctable([c for c in C if c[6]])}<p><a href="/county-prices/">Full tracker, including unverified entries</a></p></section>
+<div class="card calloutc"><h2>New: What should my office pay?</h2><p>Free calculator. Enter your office size and see what comparable counties paid, with every figure linked to its public record. <span class="tag">Made by DefenseStack</span></p><p><a class="btn" href="/calculator/">Open the calculator</a></p></div><h2>Browse {len(tools)} tools</h2><p><a href="/tools/">Search and filter all tools</a></p><div class="grid">{''.join(f'<div class="card"><a href="/categories/{slug(c)}/">{E(c)}</a> <span class="muted">({len(v)})</span></div>' for c,v in sorted(cats.items()))}</div>{signup}""",path="/")
+def hasp(t): return '$' in t['public_pricing'] and bool(t['pricing_source'])
+def fcard(t): return f'<div class="card tc" data-n="{E((t["name"]+" "+t["category"]+" "+t["public_pricing"]+" "+t["cjis_confidentiality_note"]).lower())}" data-c="{E(t["category"])}" data-p="{int(hasp(t))}" data-j="{int(t["cjis_stated"]=="yes")}"><h3><a href="/tools/{slug(t["name"])}/">{E(t["name"])}</a></h3><span class="tag">{E(t["category"])}</span><p class="muted">{E(t["public_pricing"])}</p>{"<span class=tag>CJIS stated</span>" if t["cjis_stated"]=="yes" else ""}</div>'
+opts=''.join(f'<option>{E(c)}</option>' for c in sorted(cats))
+P['tools/index.html']=page("All tools",f"""<h1>All tools</h1><div class="card filters"><input id="q" type="search" placeholder="Search tools, tasks, security..." aria-label="Search"> <select id="cat" aria-label="Category"><option value="">All categories / tasks</option>{opts}</select> <label><input type="checkbox" id="fp"> Has public price</label> <label><input type="checkbox" id="fj"> CJIS stated</label> <span id="cnt" class="muted"></span></div>
+<div class='grid' id="list">{''.join(fcard(t) for t in sorted(tools,key=lambda x:x['name'].lower()))}</div>
+<script>const q=document.getElementById('q'),c=document.getElementById('cat'),p=document.getElementById('fp'),j=document.getElementById('fj'),n=document.getElementById('cnt');function f(){{let k=0;document.querySelectorAll('.tc').forEach(e=>{{const s=(!q.value||e.dataset.n.includes(q.value.toLowerCase()))&&(!c.value||e.dataset.c===c.value)&&(!p.checked||e.dataset.p==='1')&&(!j.checked||e.dataset.j==='1');e.style.display=s?'':'none';k+=s}});n.textContent=k+' tools'}}[q,c,p,j].forEach(x=>x.addEventListener('input',f));f();</script>""",path="/tools/")
+P['categories/index.html']=page("Categories","<h1>Categories</h1>"+''.join(f'<div class="card"><a href="/categories/{slug(c)}/">{E(c)}</a> ({len(v)})</div>' for c,v in sorted(cats.items())),path="/categories/")
+for c,v in cats.items(): P[f'categories/{slug(c)}/index.html']=page(c,f"<h1>{E(c)}</h1><div class='grid'>{''.join(card(t) for t in v)}</div>",path=f"/categories/{slug(c)}/")
+for t in tools:
+    src=t['pricing_source'] or 'none yet'
+    unv='<p class="warn">Pricing not yet verified on the vendor\'s own site. Check the vendor site.</p>' if (not t['pricing_source'] or 'secondary' in t['pricing_source']) else '<p class="muted">Pricing and security notes read from the vendor\'s official pages on Oct 15, 2026.</p>'
+    P[f'tools/{slug(t["name"])}/index.html']=page(t['name'],f"""<p><a href="/categories/{slug(t['category'])}/">{E(t['category'])}</a></p><h1>{E(t['name'])}</h1>
+<div class="card"><p><b>Official site:</b> <a href="{E(t['url'])}" rel="nofollow noopener" target="_blank">{E(t['url'])}</a></p><p><b>Public pricing:</b> {E(t['public_pricing'])}</p><p class="muted">Pricing source: {E(src)}</p><p><b>CJIS / confidentiality:</b> {E(t['cjis_confidentiality_note'])}. Ask the vendor about CJIS compliance, data retention and whether your data trains models before uploading discovery.</p></div>{unv}
+<p class="muted">Are you {E(t['name'])}? <a href="/get-featured/">Claim or correct this listing</a>.</p>""",f"{t['name']}: {t['category']} for criminal defense. Pricing and confidentiality notes.",path=f"/tools/{slug(t['name'])}/")
+P['county-prices/index.html']=page("County AI contract prices",f"""<h1>What counties actually pay for defense AI</h1><p>Public contract prices for AI tools bought by public defender offices. {NV} of {len(C)} entries are verified against the county's own agenda, minutes or board document; the rest are clearly marked.</p>{ctable(C)}
+<p class="muted">Checked Oct 15, 2026. Know of a public contract? <a href="/get-featured/">Send it to us</a> with a link to the record.</p>""",path="/county-prices/")
+P['get-featured/index.html']=page("Get featured","""<h1>Get featured on DefenseStack</h1><p>Every tool relevant to criminal defense gets a free, neutral listing. Vendors can claim and correct their listing for free.</p>
+<div class="card"><h2>Featured listings (coming soon)</h2><p>Featured placement and newsletter sponsorships will be clearly labeled "Sponsored" and never change our neutral notes or rankings. Pricing to be announced.</p></div>
+<div class="card"><h2>Contact</h2><p>A contact form is coming soon. Corrections and public contract tips are welcome.</p></div>""",path="/get-featured/")
+P['about/index.html']=page("About & disclosures","""<h1>About DefenseStack</h1><p>DefenseStack is an independent directory of AI and legal-technology tools relevant to criminal defense lawyers and public defenders.</p>
+<h2>Not legal advice</h2><p>Nothing here is legal advice or a recommendation for any particular matter. Check your ethics obligations (for example ABA Formal Opinion 512 on generative AI), protective orders and vendor terms before using any tool with client data.</p>
+<h2>Neutrality</h2><p>Listings are free. We report vendor-published prices and public records, cite our sources, and label anything we have not verified.</p>
+<h2>Affiliate &amp; sponsor disclosure</h2><p>DefenseStack may earn referral commissions or sponsorship fees from some vendors in future. Any affiliate link or sponsored placement will be disclosed on the page where it appears. As of today there are no affiliate links on this site.</p>
+<h2>Accuracy</h2><p>Prices and features change. Always confirm with the vendor. Spot an error? Use the <a href="/get-featured/">Get featured</a> page.</p>""",path="/about/")
+
+# calculator: size (attorneys/users) and annual figures taken only from the C entries' own text
+CALC=[ # (index into C, annual_usd, seats_or_None, annual_note)
+(0,150000,None,"FY25/26 amount; renewals up to $165,000/yr"),
+(1,175000,200,"Aug 2024 to Jun 2025 term; ~200 attorneys per board item"),
+(2,50000,None,"Not-to-exceed cap for 1 year"),
+(3,45000,None,"Not-to-exceed cap for 1 year"),
+(4,13500,None,"Per year"),
+(5,17300,None,"One-year contract"),
+(6,3600,3,"Per year, 3 users (secondary figure)"),
+(7,8000,None,"Mar 2026 to Feb 2027 (secondary figure)"),
+]
+CD=[dict(county=C[i][0],tool=C[i][1],amount=C[i][2],term=C[i][3],src=C[i][4],url=C[i][5],ver=C[i][6],annual=a,seats=s,note=n,cat=next((t['category'] for t in tools if t['name']==C[i][1]),'')) for i,a,s,n in CALC]
+ccats=sorted({d['cat'] or 'Other' for d in CD}); ctools=sorted({d['tool'] for d in CD})
+P['calculator/index.html']=page("What should my office pay?",f"""<h1>What should my office pay?</h1><p><span class="tag">Made by DefenseStack</span> Free. No vendor pays to influence these results. Every figure comes from a public contract and links to its source.</p>
+<div class="warn"><b>Honest limits:</b> we currently have {len(CD)} public contracts, all for one tool ({', '.join(ctools)}), and office size (attorneys or users) is stated in only {sum(1 for d in CD if d['seats'])} of them. We don't yet have county population or caseload data for these contracts, so "closest match" is by office size where known. {sum(1 for d in CD if not d['ver'])} of the {len(CD)} are not verified against a primary county record and are flagged. Treat this as a starting point for negotiation, not a quote.</div>
+<div class="card filters"><label>Category <select id="cc"><option value="">All</option>{''.join(f'<option>{E(c)}</option>' for c in ccats)}</select></label> <label>Tool <select id="ct"><option value="">All</option>{''.join(f'<option>{E(t)}</option>' for t in ctools)}</select></label> <label>Attorneys / users in your office <input id="cs" type="number" min="1" inputmode="numeric" placeholder="e.g. 25" style="width:7rem"></label> <label><input type="checkbox" id="cv"> Verified only</label></div>
+<div id="cr"></div>
+<p class="muted">Don't see your tool, or know of a public contract? Counties and defender offices: <a href="/get-featured/">send it to us</a> with a link to the record and we'll add it.</p>
+{signup}
+<script>const D={json.dumps(CD)};
+const $=i=>document.getElementById(i),f=n=>'$'+Math.round(n).toLocaleString('en-US'),e=s=>String(s).replace(/[&<>"]/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}})[c]);
+function src(d){{return '<a href="'+e(d.url)+'" target="_blank" rel="nofollow noopener">'+e(d.src)+'</a>'+(d.ver?' <b>Verified</b>':' <span class=warnt>Not primary-verified</span>')}}
+function run(){{const c=$('cc').value,t=$('ct').value,s=+$('cs').value||0,v=$('cv').checked;
+let r=D.filter(d=>(!c||d.cat===c)&&(!t||d.tool===t)&&(!v||d.ver));
+if(!r.length){{$('cr').innerHTML='<div class="card"><p>No public contracts match yet. Know of one? <a href="/get-featured/">Send it in</a>.</p></div>';return}}
+const a=r.map(d=>d.annual).sort((x,y)=>x-y),mid=a.length%2?a[(a.length-1)/2]:(a[a.length/2-1]+a[a.length/2])/2;
+const ps=r.filter(d=>d.seats).map(d=>({{d,p:d.annual/d.seats}}));
+let h='<div class="card"><h2>What comparable counties paid</h2><p><b>Annual range:</b> '+f(a[0])+' to '+f(a[a.length-1])+' across '+r.length+' contract'+(r.length>1?'s':'')+' (median '+f(mid)+'). Some are not-to-exceed caps, not final spend.</p>';
+if(ps.length){{h+='<p><b>Per-seat figures (where office size is stated):</b></p><ul>'+ps.map(x=>'<li>'+f(x.p)+' per attorney/user per year: '+e(x.d.county)+' ('+x.d.seats+' seats, '+f(x.d.annual)+'). Source: '+src(x.d)+'</li>').join('')+'</ul>';
+if(s){{const lo=Math.min(...ps.map(x=>x.p)),hi=Math.max(...ps.map(x=>x.p));h+='<p><b>For '+s+' attorney'+(s>1?'s':'')+':</b> applying those per-seat rates gives roughly '+f(lo*s)+(hi!==lo?' to '+f(hi*s):'')+' a year. This is a simple extrapolation from only '+ps.length+' data point'+(ps.length>1?'s':'')+'; vendors often price site-wide, so your real quote may differ.</p>'}}}}
+else h+='<p class="muted">None of these contracts state office size, so no per-seat figure is available.</p>';
+h+='</div>';let rows=r.slice();
+if(s)rows.sort((x,y)=>(x.seats?Math.abs(Math.log(x.seats/s)):99)-(y.seats?Math.abs(Math.log(y.seats/s)):99)||x.annual-y.annual);else rows.sort((x,y)=>x.annual-y.annual);
+h+='<h2>'+(s?'Closest matches first':'All matching contracts')+'</h2><div class="tw"><table><tr><th>County</th><th>Tool</th><th>Per year</th><th>Office size</th><th>Contract amount / term</th><th>Source</th></tr>'+rows.map(d=>'<tr><td>'+e(d.county)+'</td><td>'+e(d.tool)+'</td><td>'+f(d.annual)+'<br><span class=muted>'+e(d.note)+'</span></td><td>'+(d.seats?d.seats+' seats':'<span class=muted>Not stated</span>')+'</td><td>'+e(d.amount)+'<br><span class=muted>'+e(d.term)+'</span></td><td>'+src(d)+'</td></tr>').join('')+'</table></div>';
+$('cr').innerHTML=h}}
+['cc','ct','cs','cv'].forEach(i=>$(i).addEventListener('input',run));run();</script>""","Free calculator: what public defender offices pay for AI tools, from public county contracts.",path="/calculator/")
+P['style.css']=CSS
+P['404.html']=page("Not found","<h1>Page not found</h1><p><a href='/'>Home</a></p>",path="/404.html")
+for k,v in P.items():
+    p=f'/workspace/defensestack/site/{k}';os.makedirs(os.path.dirname(p),exist_ok=True);open(p,'w').write(v)
+# binary assets (PNG etc.) — copied into site/ and base64-embedded in the worker
+OG_SRC='/workspace/brands/defensestack/og-image.png'
+OG_DST='/workspace/defensestack/site/og-image.png'
+shutil.copy2(OG_SRC, OG_DST)
+og_b64=base64.b64encode(open(OG_SRC,'rb').read()).decode('ascii')
+# worker
+routes={}
+for k,v in P.items():
+    r='/'+k
+    if r.endswith('index.html'): r=r[:-10]
+    routes[r]=v
+w="const P="+json.dumps(routes)+";\nconst B="+json.dumps({"/og-image.png":og_b64})+""";
+function b64ToU8(s){const bin=atob(s);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u}
+export default{async fetch(req){let p=new URL(req.url).pathname;if(!p.endsWith('/')&&!p.includes('.')&&P[p+'/']!==undefined)return Response.redirect(new URL(p+'/',req.url),301);
+if(B[p]!==undefined)return new Response(b64ToU8(B[p]),{status:200,headers:{'content-type':'image/png','cache-control':'public, max-age=86400'}});
+let b=P[p],s=200;if(b===undefined){b=P['/404.html'];s=404}
+const ct=p.endsWith('.css')?'text/css; charset=utf-8':'text/html; charset=utf-8';
+return new Response(b,{status:s,headers:{'content-type':ct,'cache-control':'public, max-age=300'}})}}"""
+open('/workspace/defensestack/worker.js','w').write(w)
+code="async () => { const code = "+json.dumps(w)+r"""; const metadata={main_module:"worker.js",compatibility_date:"2026-10-01"}; const b=`--F${Date.now()}`; const body=[`--${b}`,'Content-Disposition: form-data; name="metadata"','Content-Type: application/json','',JSON.stringify(metadata),`--${b}`,'Content-Disposition: form-data; name="worker.js"; filename="worker.js"','Content-Type: application/javascript+module','',code,`--${b}--`].join("\r\n");
+const up=await cloudflare.request({method:"PUT",path:`/accounts/${accountId}/workers/scripts/defensestack`,body,contentType:`multipart/form-data; boundary=${b}`,rawBody:true});
+const en=await cloudflare.request({method:"POST",path:`/accounts/${accountId}/workers/scripts/defensestack/subdomain`,body:{enabled:true,previews_enabled:true}});
+const sd=await cloudflare.request({method:"GET",path:`/accounts/${accountId}/workers/subdomain`});
+return {up:{success:up.success,errors:up.errors},en:{success:en.success,errors:en.errors},sd:sd.result,sderr:sd.errors};}"""
+open('/workspace/defensestack/deploy.js','w').write(code)
+print(len(P),len(w))

@@ -1,0 +1,127 @@
+===== St__George_Equipment.csv
+ RENT? 14 Unit ['2026-12-11', 'On Hand', 'KX040', '', '', '12147', 'St. George', 'Yard', 'Bucket, Coupler and Thumb, This unit has', '', '', '', '', '', '', '']
+ RENT? 23 Unit ['', 'On Hand', 'KX040-4', '', '', '54458', 'St. George', 'Yard', 'Thumb 1029, Bucket 1046, Coupler 1039', '', '', '', 'RENTAL UNIT', '', '', '']
+ RENT? 24 Unit ['', 'On Hand', 'KX040-4', '', '', '54696', 'St. George', 'Yard', 'Thumb 1023, Bucket 1035, Coupler 1010', '', '', '', 'RENTAL UNIT', '', '', '']
+ NONSTD 12 'Incomplete Row' ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+ EMPTY 16 ''
+ EMPTY 26 ''
+ EMPTY 45 ''
+ EMPTY 50 ''
+ EMPTY 51 ''
+ EMPTY 53 ''
+ EMPTY 54 ''
+ EMPTY 55 ''
+ EMPTY 58 ''
+ EMPTY 59 ''
+ NONSTD 67 '' ['2026-12-11', 'On Hand', 'SVL75-3HFVRCC', '', '', 'KBCZ053CKT1H59218', 'St. George', 'Yard', 'blank']
+ NONSTD 68 '' ['2026-12-11', 'On Hand', 'SVL75-3HFCC', '', '', 'KBCZ053CVT1J59834', 'St. George', 'Yard', 'Blank']
+ EMPTY 75 ''
+ NONSTD 78 '' ['2026-12-11', 'On Hand', 'SVL97-3HFCC', '', '', 'KBCZ065CAT1J25851', 'St. George', 'Yard', 'blank']
+ NONSTD 79 '' ['2026-12-11', 'On Hand', 'SVL97-3HFCC', '', '', 'KBCZ065CLT1J25933', 'St. George', 'Yard', 'blank']
+ NONSTD 80 '' ['2026-12-11', 'On Hand', 'SVL97-3HFCC', '', '', 'KBCZ065CVT1J26044', 'St. George', 'Yard', 'AP-HD80LC-2382271']
+ NONSTD 92 'Incomplete Row' ['', '', '', '', '', '', '', '', 'Xfer to SPV', '', '', '', '2025-07-08', 'TRUE', '', '']
+ NONSTD 94 '' ['2026-12-11', 'On Hand', 'RTVX2-SKLH-1', '', '', 'A5KP1HDBKTG026174', 'St. George', 'Yard']
+ NONSTD 104 'Incomplete Row' ['2026-09-29', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+ NONSTD 112 '' ['2026-12-11', 'Pending - Waiting on Attachmen', 'LX2620HSD', '', '', '21925', 'St. George', 'Yard', 'LA535-F4983, BB1260-2568417', 'Cory', 'Kelly Walker', '', '', '', '2026-12-07']
+ EMPTY 113 ''
+ NONSTD 123 '' ['2026-12-11', 'On Hand', 'LX4020HSD', '', '', 'KBUBDBHRAT1H13052', 'St. George', 'Yard-Crated', 'LA545-B2327, B2372 Bucket R4 T', '', '', '', '', '', '', '']
+ EMPTY 127 ''
+ NONSTD 130 '' ['2026-12-11', 'On Hand', 'L3902HST-1', '', '', 'KBULVBHRATGLF1635', 'St. George', 'Yard-Crated', 'LA526-H2473']
+ NONSTD 131 'Incomplete Row' ['2026-12-11', 'Pending - Waiting on Attachmen', 'L3902HST-1', '', '', '29328', 'St. George', 'Yard', 'LA526-G8464 L2248, BH77-G0447', 'Cory', 'Allan Staker', '', 'Need BH4988 Subframe-on order', '', '', '']
+ NONSTD 135 '' ['2026-12-11', 'Pending - Waiting on Attachmen', 'L3970PRMC', '', '', '10322', 'St. George', 'Yard', 'LA806-A1382', 'Cory', 'Robert Stinson', '', '', '', '2026-12-07']
+ EMPTY 137 ''
+ EMPTY 139 ''
+ EMPTY 152 ''
+ EMPTY 153 ''
+ NONSTD 163 'Incomplete Row' ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+ NONSTD 164 'Incomplete Row' ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+ NONSTD 165 'Incomplete Row' ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+===== Sandy_Loose_Attachments.csv
+ NONSTD 22 'Count Line' ['', 'QTY 0 - Not On Hand', 'BT1952', '16" Backhoe Bucket', '', '', '0', 'Sandy', '', 'K008 / U10', '2026-11-13: No; 2026-11-18: No', '', 'Not On Hand', '', '', 'missing 8/12']
+ NONSTD 40 'Incomplete Row' ['', '', '', '', '', '', '', '', '', 'KX018 / U17', '2026-11-13: No; 2026-11-18: No', '', '', '', '', '']
+ NONSTD 43 'Incomplete Row' ['', '', '', '', '', '', '', '', '', 'KX018 / U17', '2026-11-13: No; 2026-11-18: No', '', '', '', '', '']
+ NONSTD 52 'Count Line' ['2026-11-18', 'Needs Review / Missing', 'K7970', "18'' Trenching Bucket", '', '', '', 'Sandy', '', 'KX018 / U17', '2026-11-13: No; 2026-11-18: Ye', '', '', '', '', '']
+ NONSTD 54 'Incomplete Row' ['', '', '', '', '', '', '', '', '', 'KX018 / U17', '2026-11-13: No; 2026-11-18: No', '', '', '', '', '']
+ NONSTD 58 'Count Line' ['', 'QTY 0 - Not On Hand', 'K7785', '18" Pin on Bucket', '', '', '0', 'Sandy', '', 'KX018 / U17', '2026-11-13: No; 2026-11-18: No', '', 'Not On Hand', '', '', '']
+ NONSTD 176 '' ['2026-12-10', 'On Hand', 'K7872', '12" Trenching Bucket', '', 'K7872-5001', '1', 'Sandy', '', '', '', '', 'On Hand']
+ NONSTD 221 'Incomplete Row' ['', '', '', '', '', '', '', '', '', 'KX030 / KX033 / U35 / KX040', '2026-11-13: No; 2026-11-18: No', '', '', '', '', '']
+ NONSTD 223 'Incomplete Row' ['', '', '', '', '', '', '', '', '', 'KX030 / KX033 / U35 / KX040', '2026-11-13: No; 2026-11-18: No', '', '', '', '', '']
+ NONSTD 239 'Count Line' ['', 'QTY 0 - Not On Hand', 'K7253', "18'' Trenching Bucket", '', '', '0', 'Sandy', '', 'U48', '2026-11-13: No; 2026-11-18: No', '', 'Not On Hand', '', '', '']
+ NONSTD 255 'Count Line' ['', 'QTY 0 - Not On Hand', 'K6124', 'Hydraulic Thumb Pin Grabber', '', '', '0', 'Sandy', '', 'KX057 / U55', '2026-11-13: No; 2026-11-18: No', '', 'Not On Hand', '', '', '']
+ NONSTD 257 'Count Line' ['', 'QTY 0 - Not On Hand', 'K6131', 'Pin Grabber Coupler', '', '', '0', 'Sandy', '', 'KX057 / U55', '2026-11-13: No; 2026-11-18: No', '', 'Not On Hand', '', '', '']
+ NONSTD 276 'Incomplete Row' ['', '', '', '', '', '', '', '', '', 'KX057 / U55', '2026-11-13: No; 2026-11-18: No', '', '', '', '', '']
+ NONSTD 282 'Incomplete Row' ['', '', '', '', '', '', '', '', '', 'KX057 / U55', '2026-11-13: No; 2026-11-18: No', '', '', '', '', '']
+ NONSTD 303 '' ['2026-12-18', 'On Hand', 'HD085-60-5270', 'KX080 D-LOCK COUPLER"', '', 'W115246-1', '1', 'Sandy', '', 'KX080', '', '', 'On Hand']
+ NONSTD 332 'Incomplete Row' ['', '', '', '', '', '', '', '', '', 'KX080', '2026-11-13: No; 2026-11-18: No', '', '', '', '', '']
+ NONSTD 345 'Incomplete Row' ['', '', '', '', '', '', '', '', '', 'SCL1000', '2026-11-13: No; 2026-11-18: No', '', '', '', '', '']
+ NONSTD 410 '' ['2026-12-09', 'Hold - do not sell', 'SBP1684', 'SBP16 Series Pull-Behind Snow ', '', '2533723', '1', 'Sandy', '', 'Tractor MX', '', '', 'Sold', '', 'Post Malone ', 'Kubota Promotion Invoice']
+ NONSTD 420 '' ['2026-12-10', 'On Hand', 'AP-HD80LC', '80" Heavy Duty LOW PROFILE Buc', '', '2396940', '1', 'Sandy', 'Done Line', '', '', '', 'On Hand']
+ NONSTD 421 '' ['2026-12-10', 'On Hand', 'AP-HD80LC', '80" Heavy Duty LOW PROFILE Buc', '', '2396939', '1', 'Sandy', '', '', '', '', 'On Hand']
+ NONSTD 423 'Incomplete Row' ['', '', '', '', '', '', '', '', '', '', '2026-11-13: No; 2026-11-18: No', '', '', '', '', '']
+ NONSTD 499 '' ['2026-12-10', 'On Hand', 'BH93', '', '', 'C6231', '1', 'Sandy', '', '', '', '', 'On Hand']
+ EMPTY 534 ''
+ NONSTD 586 '' ['2026-12-09', 'On Hand', 'LA526', '', '', 'H2388', '1', 'Sandy', 'Yard-Crated', '', '', '', 'On Hand']
+ NONSTD 587 '' ['2026-12-09', 'On Hand', 'LA526', '', '', 'H2389', '1', 'Sandy', 'Yard-Crated', '', '', '', 'On Hand']
+ NONSTD 588 '' ['2026-12-09', 'On Hand', 'LA535', '', '', 'F2976', '1', 'Sandy', 'Yard-Crated', '', '', '', 'On Hand']
+ NONSTD 589 '' ['2026-12-09', 'On Hand', 'LA535', '', '', 'F2638', '1', 'Sandy', 'Yard-Crated', '', '', '', 'On Hand']
+ NONSTD 590 '' ['2026-12-09', 'On Hand', 'LA535', '', '', 'F3373', '1', 'Sandy', 'Yard-Crated', '', '', '', 'On Hand']
+ NONSTD 591 '' ['2026-12-09', 'On Hand', 'LA535', '', '', 'F3378', '1', 'Sandy', 'Yard-Crated', '', '', '', 'On Hand']
+ NONSTD 592 '' ['2026-12-09', 'On Hand', 'LA545', '', '', 'B1561', '1', 'Sandy', 'Yard-Crated', '', '', '', 'On Hand']
+ NONSTD 642 '' ['2026-12-09', 'On Hand', 'TL1810', '', '', '', '1', 'Sandy', 'I5', '', '', '', 'On Hand']
+ NONSTD 668 'Count Line' ['', 'QTY 0 - Not On Hand', 'V5290', '72" COMMERCIAL BLADE', '', '', '0', 'Sandy', '', '', '2026-11-13: Yes; 2026-11-18: Y', '', 'Not On Hand', '', '', '']
+ NONSTD 675 'Count Line' ['', 'QTY 0 - Not On Hand', 'V5295A', '72" v blade', '', '', '0', 'Sandy', '', '', '2026-11-13: Yes; 2026-11-18: Y', '', 'Not On Hand', '', '', '']
+ NONSTD 677 'Count Line' ['2026-11-13', '', 'V5293B', '4 PT HITCH & POWER UNIT', '', '', '', 'Sandy', '', '', '2026-11-13: Yes; 2026-11-18: N', '', '', '', '', '']
+ NONSTD 713 '' ['', 'On Hand', 'WBR04AD1565290AN', '18" FROST RIPPER U17', '', 'SN: 192915-10000-1', '1', 'Sandy', '', '', '', '', 'On Hand']
+ NONSTD 714 '' ['', 'On Hand', '05MHD95290ANU22N', '9" HD BUCKET KX18', '', '192916-10000-1', '1', 'Sandy', '', '', '', '', 'On Hand']
+ NONSTD 715 '' ['', 'On Hand', '05MHD95290ANU22N', '9" HD BUCKET KX18', '', '192916-10000-2', '1', 'Sandy', '', '', '', '', 'On Hand']
+ NONSTD 716 '' ['', 'On Hand', '05MHD95290ANU22N', '9" HD BUCKET KX18', '', '192916-10000-3', '1', 'Sandy', '', '', '', '', 'On Hand']
+ NONSTD 717 '' ['', 'On Hand', '05MHD165290ANU23N', '16" HD BUCKET KX18', '', '192916-20040-1', '1', 'Sandy', '', '', '', '', 'On Hand']
+ NONSTD 718 '' ['', 'On Hand', '05MHD165290ANU23N', '16" HD BUCKET KX18', '', '192916-20040-2', '1', 'Sandy', '', '', '', '', 'On Hand']
+ NONSTD 719 '' ['', 'On Hand', '05MHD165290ANU23N', '16" HD BUCKET KX18', '', '192916-20040-3', '1', 'Sandy', '', '', '', '', 'On Hand']
+===== Springville_Loose_Attachments.csv
+ NONSTD 31 '' ['2026-12-10', 'On Hand', 'K7978', "18'' trenching U27", '', 'K7978-1000SP', '1', 'Springville', 'TENT', 'U27']
+ NONSTD 43 '' ['2026-12-10', 'On Hand', 'K7910', 'THUMB KIT', '', 'K7910-1103', '1', 'Springville', '', 'KX033 / KX040 / U35']
+ NONSTD 44 '' ['2026-12-10', 'On Hand', 'K7910', 'THUMB KIT', '', 'K7910-1104', '1', 'Springville', '', 'KX033 / KX040 / U35']
+ NONSTD 45 '' ['2026-12-10', 'On Hand', 'K7910', 'THUMB KIT', '', 'K7910-1003SP', '1', 'Springville', '', 'KX033 / KX040 / U35']
+ NONSTD 46 '' ['2026-12-10', 'On Hand', 'K7910', 'THUMB KIT', '', 'K7910-1004SP', '1', 'Springville', '', 'KX033 / KX040 / U35']
+ NONSTD 55 '' ['2026-12-10', 'On Hand', 'K7870', 'QUICK COUPLER', '', 'K7870-????', '1', 'Springville', 'TENT']
+ NONSTD 56 '' ['2026-12-10', 'On Hand', 'K7870', 'QUICK COUPLER', '', 'K7870-????', '1', 'Springville', 'TENT']
+ NONSTD 60 '' ['2026-12-10', 'On Hand', 'K7872', '12" trenching bucket KX033, KX', '', 'K7872-????', '1', 'Springville', 'TENT', 'KX033 / KX040 / U35']
+ NONSTD 61 '' ['2026-12-10', 'On Hand', 'K7872', '12" trenching bucket KX033, KX', '', 'K7872-????', '1', 'Springville', 'TENT', 'KX033 / KX040 / U35']
+ NONSTD 62 '' ['2026-12-10', 'On Hand', 'K7872', '12" trenching bucket KX033, KX', '', 'K7872-????', '1', 'Springville', 'TENT', 'KX033 / KX040 / U35']
+ NONSTD 63 '' ['2026-12-10', 'On Hand', 'K7872', '12" trenching bucket KX033, KX', '', 'K7872-????', '1', 'Springville', 'TENT', 'KX033 / KX040 / U35']
+ NONSTD 64 '' ['2026-12-10', 'On Hand', 'K7872', '12" trenching bucket KX033, KX', '', 'K7872-????', '1', 'Springville', 'TENT', 'KX033 / KX040 / U35']
+ NONSTD 67 '' ['2026-12-10', 'On Hand', 'K7874', "18'' Trenching Bucket", '', 'K7874-1000SP', '1', 'Springville', '', 'KX033 / KX040 / U35']
+ NONSTD 69 '' ['2026-12-10', 'On Hand', 'K7875', '24" bucket for KX033, KX040, U', '', 'K7875-1000SP', '1', 'Springville', 'TENT', 'KX033 / KX040 / U35']
+ NONSTD 70 '' ['2026-12-10', 'On Hand', 'K7875', '24" bucket for KX033, KX040, U', '', 'K7875-1001SP', '1', 'Springville', 'TENT', 'KX033 / KX040 / U35']
+ NONSTD 71 '' ['2026-12-10', 'On Hand', 'K7875', '24" bucket for KX033, KX040, U', '', 'K7875-1002SP', '1', 'Springville', 'TENT', 'KX033 / KX040 / U35']
+ NONSTD 72 '' ['2026-12-10', 'On Hand', 'K7875', '24" bucket for KX033, KX040, U', '', 'K7875-1003SP', '1', 'Springville', 'TENT', 'KX033 / KX040 / U35']
+ NONSTD 102 '' ['2026-12-10', 'On Hand', 'K7917', '12" BUCKET', '', 'K7917-2000SP', '1', 'Springville', 'TENT', 'KX057 / U55']
+ NONSTD 103 '' ['2026-12-10', 'On Hand', 'K7917', '12" BUCKET', '', 'K7917-2001SP', '1', 'Springville', 'TENT', 'KX057 / U55']
+ NONSTD 104 '' ['2026-12-10', 'On Hand', 'K7917', '12" BUCKET', '', 'K7917-2002SP', '1', 'Springville', 'TENT', 'KX057 / U55']
+ NONSTD 106 '' ['2026-12-10', 'On Hand', 'K7918', '18" QA TRENCHING BUCKET', '', 'K7918-2000SP', '1', 'Springville', 'TENT']
+ NONSTD 107 '' ['2026-12-10', 'On Hand', 'K7918', '18" QA TRENCHING BUCKET', '', 'K7918-2001SP', '1', 'Springville', 'TENT']
+ NONSTD 108 '' ['2026-12-10', 'On Hand', 'K7918', '18" QA TRENCHING BUCKET', '', 'K7918-2002SP', '1', 'Springville', 'TENT']
+ NONSTD 109 '' ['2026-12-10', 'On Hand', 'K7918', '18" QA TRENCHING BUCKET', '', 'K7918-2003SP', '1', 'Springville', 'TENT']
+ NONSTD 123 '' ['2026-12-10', 'On Hand', 'K7922', '36" Grading KX057, U55', '', 'K7922-1000SP', '1', 'Springville', 'TENT', 'KX057 / U55']
+ NONSTD 124 '' ['2026-12-10', 'On Hand', 'K7922', '36" Grading KX057, U55', '', 'K7922-1001SP', '1', 'Springville', 'TENT', 'KX057 / U55']
+ NONSTD 125 '' ['2026-12-10', 'On Hand', 'K7922', '36" Grading KX057, U55', '', 'K7922-1002SP', '1', 'Springville', 'TENT', 'KX057 / U55']
+ NONSTD 134 '' ['2026-12-10', 'On Hand', 'K7937', 'curved Thumb U55, KX057, KX161', '', 'K7937-2000SP', '1', 'Springville', 'TENT', 'KX057 / U55']
+ NONSTD 135 '' ['2026-12-10', 'On Hand', 'K7937', 'curved Thumb U55, KX057, KX161', '', 'K7937-2001SP', '1', 'Springville', 'TENT', 'KX057 / U55']
+ NONSTD 136 '' ['2026-12-10', 'On Hand', 'K7937', 'curved Thumb U55, KX057, KX161', '', 'K7937-????', '1', 'Springville', 'TENT', 'KX057 / U55']
+ NONSTD 146 '' ['', '', '', '', '', '', '', '', '', 'KX080']
+ NONSTD 154 '' ['2026-12-10', 'On Hand', 'K7427', 'K7427 24" TRENCHING BUCKET', '', 'K7427-1000SP', '1', 'Springville']
+ NONSTD 162 '' ['2026-12-10', 'On Hand', 'AP-HD74LC', '74" Skid Steer blade Bucket', '', '2495552', '1', 'Springville', 'TENT', 'SSV65 / SSV75 / SVL65 / SVL75 ', '', '', 'On Hand']
+ NONSTD 167 '' ['', 'On Hand', 'AP-HD74LC', '74" Skid Steer blade Bucket', '', '2495551', '', 'Springville', 'TENT']
+ NONSTD 198 '' ['2026-12-10', 'On Hand', 'K7474', 'K7474 36" BOLT ON CUTTING EDGE', '', 'K7474-1000SP', '1', 'Springville', 'TENT']
+ NONSTD 199 '' ['2026-12-10', 'On Hand', 'K7474', 'K7474 36" BOLT ON CUTTING EDGE', '', 'K7474-1001SP', '1', 'Springville', 'TENT']
+ NONSTD 200 '' ['2026-12-10', 'On Hand', 'K7474', 'K7474 36" BOLT ON CUTTING EDGE', '', 'K7474-1002SP', '1', 'Springville', 'TENT']
+ NONSTD 201 '' ['2026-12-10', 'On Hand', 'K7474', 'K7474 36" BOLT ON CUTTING EDGE', '', 'K7474-1003SP', '1', 'Springville', 'TENT']
+ NONSTD 202 '' ['2026-12-10', 'On Hand', 'K7474', 'K7474 36" BOLT ON CUTTING EDGE', '', 'K7474-1004SP', '1', 'Springville', 'TENT']
+===== St__George_Loose_Attachments.csv
+ EMPTY 64 ''
+ EMPTY 126 ''
+ NONSTD 184 '' ['2026-12-12', 'On Hand', 'BB1272', '', '', '2566820', '', 'St. George', '', 'Tractor B, BX, L, LX Series']
+ EMPTY 191 ''
+ EMPTY 232 ''
+ EMPTY 266 ''

@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RIMSS / WinNetStar Troubleshooting Guide</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.7in 0.75in 0.8in 0.75in;
+    @bottom-center {
+      content: "RIMSS Troubleshooting Guide  ·  Bonneville Equipment  ·  Page " counter(page);
+      font-family: Arial, sans-serif;
+      font-size: 9pt;
+      color: #667788;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+    font-size: 11pt;
+    color: #1a2332;
+  }
+  .cover {
+    background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 55%, #4a7bd0 100%);
+    color: white;
+    padding: 36px 32px 28px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+  }
+  .cover h1 {
+    margin: 0 0 8px;
+    font-size: 24pt;
+    line-height: 1.2;
+  }
+  .cover .subtitle {
+    font-size: 12.5pt;
+    opacity: 0.95;
+    margin: 0 0 16px;
+  }
+  .cover .meta {
+    font-size: 10pt;
+    opacity: 0.9;
+    border-top: 1px solid rgba(255,255,255,0.35);
+    padding-top: 12px;
+    margin-top: 4px;
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 999px;
+    padding: 3px 12px;
+    font-size: 9.5pt;
+    margin-bottom: 14px;
+  }
+  h2 {
+    font-size: 14.5pt;
+    color: #1e3a5f;
+    border-bottom: 2px solid #4a7bd0;
+    padding-bottom: 4px;
+    margin: 22px 0 10px;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 12pt;
+    color: #2d5a87;
+    margin: 14px 0 6px;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 10px; }
+  ol, ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin-bottom: 7px; }
+  code {
+    background: #eef2f7;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 10pt;
+  }
+  .note {
+    background: #f3f6fa;
+    padding: 11px 14px;
+    border-left: 4px solid #4a7bd0;
+    margin: 12px 0;
+    border-radius: 0 6px 6px 0;
+    page-break-inside: avoid;
+  }
+  .warn {
+    background: #fff8e8;
+    padding: 11px 14px;
+    border-left: 4px solid #e6a817;
+    margin: 12px 0;
+    border-radius: 0 6px 6px 0;
+    page-break-inside: avoid;
+  }
+  .ok {
+    background: #eef8f0;
+    padding: 11px 14px;
+    border-left: 4px solid #3a9a55;
+    margin: 12px 0;
+    border-radius: 0 6px 6px 0;
+    page-break-inside: avoid;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 8.5pt;
+    font-weight: bold;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+  .tag-rimss { background: #dce8f8; color: #1e3a5f; }
+  .tag-general { background: #eceff3; color: #445566; }
+  .section {
+    page-break-inside: avoid;
+  }
+  .toc {
+    background: #f7f9fc;
+    border: 1px solid #d5deea;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 0 0 18px;
+  }
+  .toc ol { margin: 6px 0 0; }
+  .toc li { margin-bottom: 4px; }
+  .contact-box {
+    background: #1e3a5f;
+    color: white;
+    padding: 16px 18px;
+    border-radius: 8px;
+    margin: 12px 0;
+    page-break-inside: avoid;
+  }
+  .contact-box a { color: #cfe0ff; }
+  .contact-box h3 { color: white; margin-top: 0; }
+  .sources {
+    font-size: 9.5pt;
+    color: #445566;
+  }
+  .sources li { margin-bottom: 4px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 14px;
+    font-size: 10.5pt;
+  }
+  th, td {
+    border: 1px solid #c9d4e3;
+    padding: 7px 9px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: #e8eef6; color: #1e3a5f; }
+  .footer-note {
+    font-size: 9.5pt;
+    color: #667788;
+    margin-top: 18px;
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="badge">Bonneville Equipment · Sandy, UT</div>
+  <h1>RIMSS / WinNetStar<br>Troubleshooting Guide</h1>
+  <p class="subtitle">Plain-language fixes for common startup, connection, and everyday problems</p>
+  <div class="meta">
+    Prepared for Kelly Ferguson · November 9, 2026 (America/Denver)<br>
+    Based on verified RIMSS product info plus general Windows / ClickOnce troubleshooting
+  </div>
+</div>
+
+<div class="warn">
+  <b>Important about sources:</b> RIMSS publishes product and support information on
+  <b>rimss.com</b>, but there is <b>little public, step-by-step troubleshooting material</b>
+  for specific WinNetStar error messages. Their detailed Help and Documentation library
+  lives <b>inside WinNetStar</b> (not on the public website). Sections marked
+  <span class="tag tag-rimss">RIMSS-specific</span> use facts verified from RIMSS.
+  Sections marked <span class="tag tag-general">General Windows / ClickOnce</span>
+  are standard Microsoft-style fixes that apply to programs installed the same way
+  WinNetStar is (ClickOnce under <code>AppData\Local\Apps\2.0</code>). Do not invent
+  menu names you do not see on your screen—when unsure, call IT or RIMSS Support.
+</div>
+
+<div class="toc">
+  <b>What’s in this guide</b>
+  <ol>
+    <li>What RIMSS / WinNetStar is</li>
+    <li>Quick “try this first” checklist</li>
+    <li>Unhandled WinNetStar Error (damaged <code>user.config</code>)</li>
+    <li>Program won’t launch or won’t update</li>
+    <li>Clearing the ClickOnce cache / reinstalling</li>
+    <li>Login, connection, or server problems</li>
+    <li>Slowness</li>
+    <li>Printing and reports</li>
+    <li>When to call IT or RIMSS Support</li>
+    <li>Verified support contacts &amp; sources</li>
+  </ol>
+</div>
+
+<div class="section">
+<h2>1. What RIMSS / WinNetStar is <span class="tag tag-rimss">RIMSS-specific</span></h2>
+<p>
+  <b>RIMSS</b> (Responsive Information Management Systems and Services, Inc.) makes
+  <b>WinNetStar</b>, a dealer management system (DMS) for equipment dealers. It is a
+  Microsoft Windows program used for parts, wholegoods/units, service, rental/lease,
+  accounting, and CRM. RIMSS is a Procede Software company. Agriculture dealers
+  (including Kubota dealers) are a primary market; Bonneville Equipment in Sandy, Utah
+  is even quoted as a RIMSS customer on the RIMSS website.
+</p>
+<p>
+  On your computer, WinNetStar is installed as a <b>ClickOnce</b> app (files live under
+  <code>C:\Users\...\AppData\Local\Apps\2.0\</code>). The process name seen in the wild is
+  <code>RIMSS.WinNetStar.exe</code>, version family <b>8.0</b> (your error referenced
+  <code>8.0.0.1819</code>).
+</p>
+<p>
+  Your desktop also had a shortcut that looked like <b>“WindToolsS…”</b>. That name could
+  not be verified on the public RIMSS site, so treat it as possibly related tooling—ask
+  IT or RIMSS before relying on it for fixes.
+</p>
+</div>
+
+<div class="section">
+<h2>2. Quick “try this first” checklist <span class="tag tag-general">General</span></h2>
+<ol>
+  <li>Write down (or photograph) the <b>exact error title and Details</b>.</li>
+  <li>Fully close WinNetStar / RIMSS. Open Task Manager (<b>Ctrl+Shift+Esc</b>) and end any leftover <code>RIMSS.WinNetStar</code> process if it is still listed.</li>
+  <li>Confirm the computer has power, network (wired or Wi‑Fi), and can open a normal website.</li>
+  <li>Restart the computer once, then try opening RIMSS again.</li>
+  <li>If a coworker on the same system can open it and you cannot, the problem is likely on <b>your</b> PC or user profile—not the whole dealership server.</li>
+</ol>
+</div>
+
+<div class="section">
+<h2>3. Unhandled WinNetStar Error (damaged settings file)</h2>
+<p>
+  <span class="tag tag-rimss">RIMSS-specific error you hit</span>
+  <span class="tag tag-general">General .NET fix</span>
+</p>
+<h3>What you saw</h3>
+<ul>
+  <li><b>Error name:</b> Unhandled WinNetStar Error</li>
+  <li><b>Technical detail:</b> <code>System.Configuration.ConfigurationErrorsException: Configuration system failed to initialize</code></li>
+  <li>Also reported: <code>'.', hexadecimal value 0x00, is an invalid character</code> (Line 9)</li>
+  <li>Path pointed at a ClickOnce settings file under
+    <code>%LocalAppData%\Apps\2.0\Data\...\rims...\Data\8.0.0.1819\user.config</code>
+  </li>
+</ul>
+<p>
+  <b>What’s wrong:</b> The local <code>user.config</code> settings file is damaged
+  (often after a crash, forced shutdown, or interrupted save). Microsoft documents the
+  same pattern for .NET apps: rename/delete the bad <code>user.config</code> so the
+  program can recreate it.
+</p>
+<div class="ok">
+  Renaming this file only resets <b>RIMSS preferences on this PC</b> (window size, saved
+  local settings, and similar). It does <b>not</b> delete dealership work data (parts,
+  customers, invoices), which live on your company server or cloud host.
+</div>
+<h3>Steps (easiest fix first)</h3>
+<ol>
+  <li>Click <b>OK</b> on the error and make sure RIMSS is fully closed.</li>
+  <li>Press <b>Windows key + R</b>, paste <code>%LocalAppData%\Apps\2.0\Data</code>, and press <b>Enter</b>.</li>
+  <li>In the search box at the top right of that File Explorer window, type <code>user.config</code> and wait for results.</li>
+  <li>Find the file whose folder path contains <code>rims</code> and <code>8.0.0.1819</code> (match the path in your error).</li>
+  <li>Right-click it → <b>Rename</b> → change the name to <code>user.config.old</code> (renaming is safer than deleting).</li>
+  <li>Open RIMSS again. It should create a fresh settings file.</li>
+</ol>
+<div class="note">
+  If several RIMSS <code>user.config</code> files appear, rename them all the same way.
+  On a locked work PC without permission to change files, ask IT—they can do this in about a minute.
+</div>
+</div>
+
+<div class="section">
+<h2>4. Program won’t launch or won’t update <span class="tag tag-general">General ClickOnce</span></h2>
+<p>
+  WinNetStar installs/updates like other ClickOnce apps. If the Start menu shortcut fails,
+  or an update hangs, try these in order:
+</p>
+<ol>
+  <li><b>Restart Windows</b>, then try the normal RIMSS / WinNetStar shortcut again.</li>
+  <li>Confirm you are on the dealership network (or VPN, if your store requires it for RIMSS).</li>
+  <li>Ask a coworker: “Did an update go out today?” If yes, wait for the update prompt and allow it to finish—do not shut the PC off mid-update.</li>
+  <li>Try launching from the original <b>deployment link</b> your dealership uses (often a shared network link or intranet URL ending in <code>.application</code>). IT or RIMSS can confirm the correct link—do not guess a download from the public internet.</li>
+  <li>If Windows shows a ClickOnce error dialog, click <b>Details</b> (if available), photograph it, and send it to IT/RIMSS.</li>
+</ol>
+<div class="warn">
+  Avoid “cleaning” folders under <code>Apps\2.0</code> by hand unless IT walks you through it.
+  Deleting the wrong files can remove other ClickOnce programs on the same PC.
+</div>
+</div>
+
+<div class="section">
+<h2>5. Clearing the ClickOnce cache / reinstalling <span class="tag tag-general">General ClickOnce</span></h2>
+<p>
+  Use this when RIMSS will not start after the <code>user.config</code> fix, or when updates
+  keep failing. Prefer asking IT first on a locked work PC.
+</p>
+<h3>Option A — Clear the online ClickOnce cache (Microsoft tool)</h3>
+<ol>
+  <li>Close RIMSS completely.</li>
+  <li>Press <b>Windows key + R</b>, type <code>cmd</code>, press <b>Enter</b>.</li>
+  <li>In the black window, type exactly:<br>
+    <code>rundll32 dfshim CleanOnlineAppCache</code><br>
+    and press <b>Enter</b>.</li>
+  <li>Reinstall/relaunch RIMSS from your dealership’s approved deployment link or shortcut.</li>
+</ol>
+<div class="note">
+  <code>CleanOnlineAppCache</code> can affect <b>other</b> ClickOnce apps on the same computer.
+  You may need to reopen those apps once so they refresh.
+</div>
+<h3>Option B — Remove just RIMSS and reinstall (IT preferred)</h3>
+<ol>
+  <li>Open <b>Settings → Apps → Installed apps</b> (or Control Panel → Programs and Features).</li>
+  <li>Look for an entry named like <b>RIMSS</b> or <b>WinNetStar</b> and uninstall it if listed.</li>
+  <li>Have IT reinstall from the store’s official deployment location.</li>
+</ol>
+</div>
+
+<div class="section">
+<h2>6. Login, connection, or server problems</h2>
+<p>
+  <span class="tag tag-rimss">Hosting facts from RIMSS</span>
+  <span class="tag tag-general">General network checks</span>
+</p>
+<p>
+  RIMSS states WinNetStar can run on a <b>local network</b> or in the <b>cloud</b>, with SSL
+  encryption and permission-based access. Your store’s exact login screen and server name
+  are not published publicly—use what you normally see at Bonneville.
+</p>
+<ol>
+  <li>Confirm username/password carefully (Caps Lock off). If your Windows password recently changed, your RIMSS password may be separate—ask a manager/IT.</li>
+  <li>Check whether <b>other people in the building</b> can use RIMSS right now.
+    <ul>
+      <li>If <b>nobody</b> can: likely server, internet, or store-wide outage → call IT / RIMSS.</li>
+      <li>If <b>only you</b> cannot: local PC, profile, or permissions → start with Sections 3–5.</li>
+    </ul>
+  </li>
+  <li>Try a wired network connection if you are on flaky Wi‑Fi.</li>
+  <li>If you work remotely, connect to the company VPN first (if Bonneville requires it), then open RIMSS.</li>
+  <li>Photograph any “cannot connect,” “timeout,” or “login failed” message for Support.</li>
+</ol>
+</div>
+
+<div class="section">
+<h2>7. Slowness <span class="tag tag-general">General</span></h2>
+<ol>
+  <li>Close extra browser tabs and unused programs; reopen RIMSS alone.</li>
+  <li>Check Task Manager for a disk or CPU spike (another app may be hogging the PC).</li>
+  <li>Ask whether the whole store feels slow—if yes, it may be the server or network, not your PC.</li>
+  <li>Avoid huge reports or inventory counts during peak counter hours if the system feels overloaded; try again during a quieter stretch.</li>
+  <li>If only one screen or report is slow, note the exact screen name and time of day for IT/RIMSS.</li>
+</ol>
+</div>
+
+<div class="section">
+<h2>8. Printing and reports</h2>
+<p>
+  <span class="tag tag-rimss">Export formats from RIMSS</span>
+  <span class="tag tag-general">General printing checks</span>
+</p>
+<p>
+  RIMSS states you can export reports as <b>PDF, Excel, or CSV</b>, and that WinNetStar works
+  with standard Windows-compatible printers and scanners (no special proprietary hardware required).
+</p>
+<ol>
+  <li>Print a simple test page from Windows (Settings → Printers) to confirm the printer itself works.</li>
+  <li>In RIMSS, try <b>exporting to PDF</b> first. If PDF works but paper print fails, the issue is the printer/driver, not the report data.</li>
+  <li>Confirm the correct Windows printer is set as default.</li>
+  <li>For blank or cut-off pages: check paper size (Letter) and any “fit to page” option in the print dialog.</li>
+  <li>If one report always fails but others work, write down the report name and any error text—send that to RIMSS Support; report definitions are often store-configured.</li>
+</ol>
+</div>
+
+<div class="section">
+<h2>9. When to call IT or RIMSS Support</h2>
+<table>
+  <tr>
+    <th>Situation</th>
+    <th>Who to call</th>
+  </tr>
+  <tr>
+    <td>Damaged <code>user.config</code> / Unhandled WinNetStar Error on a locked PC</td>
+    <td>Bonneville IT first (they can rename the file); then RIMSS if it returns</td>
+  </tr>
+  <tr>
+    <td>Only your PC is affected; reinstall/cache clear needed</td>
+    <td>Bonneville IT</td>
+  </tr>
+  <tr>
+    <td>Whole dealership cannot reach RIMSS / server down</td>
+    <td>Bonneville IT, then RIMSS Support if the host is RIMSS-managed</td>
+  </tr>
+  <tr>
+    <td>Login permissions, training, how a feature should work</td>
+    <td>RIMSS Support (and your manager for store procedures)</td>
+  </tr>
+  <tr>
+    <td>Wrong numbers on reports, parts, or accounting</td>
+    <td>Manager / accounting lead first; RIMSS if it is a system defect</td>
+  </tr>
+</table>
+<div class="note">
+  Before you call, gather: your name and dealership (Bonneville Equipment, Sandy, UT),
+  approximate WinNetStar version if known (e.g. 8.0.0.1819), a photo of the full error
+  including Details, what you already tried, and whether coworkers are affected.
+</div>
+</div>
+
+<div class="contact-box">
+  <h3>10. Verified RIMSS support contacts <span class="tag tag-rimss" style="background:rgba(255,255,255,0.2);color:#fff;">RIMSS-specific</span></h3>
+  <p style="margin:0 0 8px;">From <b>https://rimss.com/contact</b> (verified November 9, 2026):</p>
+  <ul style="margin:0; padding-left:18px;">
+    <li><b>Support phone:</b> 800-766-4642</li>
+    <li><b>Support email:</b> support@rimss.com</li>
+    <li><b>Hours:</b> Monday–Friday, 7:00 AM–6:00 PM Central
+      (that is 6:00 AM–5:00 PM America/Denver)</li>
+    <li><b>In-app help:</b> Online Help and Documentation library inside WinNetStar</li>
+    <li><b>Sales (if needed):</b> 800-677-7072 · sales@rimss.com</li>
+    <li><b>Office:</b> 2710 Treble Creek, San Antonio, TX 78258</li>
+    <li><b>Website:</b> https://rimss.com/</li>
+  </ul>
+</div>
+
+<h2>Sources</h2>
+<ul class="sources">
+  <li>RIMSS home / product overview — https://rimss.com/</li>
+  <li>RIMSS platform (WinNetStar modules, Microsoft/ClickOnce-style Windows DMS) — https://rimss.com/platform</li>
+  <li>RIMSS industries (Kubota / agriculture dealers) — https://rimss.com/industries</li>
+  <li>RIMSS contact &amp; support hours — https://rimss.com/contact</li>
+  <li>RIMSS answers (support included; help library inside WinNetStar; hosting options) — https://rimss.com/answers</li>
+  <li>Procede Software agriculture page (WinNetStar by RIMSS) — https://www.procedesoftware.com/agriculture/</li>
+  <li>Microsoft: corrupt <code>user.config</code> crashes .NET apps — https://learn.microsoft.com/en-us/previous-versions/troubleshoot/dotnet/framework/applications-crash-at-startup</li>
+  <li>Microsoft: ClickOnce troubleshooting overview — https://learn.microsoft.com/en-us/visualstudio/deployment/troubleshooting-clickonce-deployments?view=vs-2022</li>
+  <li>Microsoft: <code>CleanOnlineAppCache</code> (dfshim) — https://learn.microsoft.com/en-us/visualstudio/deployment/clickonce-unmanaged-api-reference?view=vs-2022</li>
+  <li>Observed ClickOnce install path for <code>RIMSS.WinNetStar.exe</code> — https://www.processchecker.com/file/RIMSS.WinNetStar.exe.html</li>
+</ul>
+
+<p class="footer-note">
+  This guide mixes verified RIMSS product/support facts with general Windows and ClickOnce
+  repair steps. It is not an official RIMSS manual. When store policy or the in-app Help
+  disagrees with a general step here, follow IT / RIMSS guidance.
+</p>
+
+</body>
+</html>

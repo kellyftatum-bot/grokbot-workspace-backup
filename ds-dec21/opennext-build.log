@@ -1,0 +1,97 @@
+
+> cf:build
+> opennextjs-cloudflare build
+
+
+┌─────────────────────────────┐
+│ OpenNext — Cloudflare build │
+└─────────────────────────────┘
+
+App directory: /workspace/ds-dec21/repo
+Next.js version : 15.5.29
+@opennextjs/cloudflare version: 1.20.18
+@opennextjs/aws version: 4.2.0
+workerd compatibility_date: 2026-11-01
+
+┌─────────────────────────────────┐
+│ OpenNext — Building Next.js app │
+└─────────────────────────────────┘
+
+
+> prebuild
+> tsx scripts/write-csv.ts
+
+Wrote 55 contracts to /workspace/ds-dec21/repo/public/county-prices.csv
+
+> build
+> next build
+
+   ▲ Next.js 15.5.29
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 5.5s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/90) ...
+   Generating static pages (22/90) 
+   Generating static pages (44/90) 
+   Generating static pages (67/90) 
+ ✓ Generating static pages (90/90)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                      825 B         107 kB
+├ ○ /_not-found                            138 B         103 kB
+├ ○ /about                                 825 B         107 kB
+├ ○ /admin                                  2 kB         129 kB
+├ ƒ /api/health                            138 B         103 kB
+├ ○ /calculator                          2.89 kB         130 kB
+├ ○ /categories                            168 B         106 kB
+├ ● /categories/[slug]                   1.28 kB         132 kB
+├   ├ /categories/legal-research
+├   ├ /categories/ai-drafting
+├   ├ /categories/ai-legal-assistants
+├   └ [+9 more paths]
+├ ○ /compare                              2.3 kB         133 kB
+├ ○ /county-prices                       2.91 kB         133 kB
+├ ○ /free-and-grant-funded-tools           825 B         107 kB
+├ ○ /get-featured                          138 B         103 kB
+├ ○ /privacy                               138 B         103 kB
+├ ○ /robots.txt                            138 B         103 kB
+├ ○ /sitemap.xml                           138 B         103 kB
+├ ○ /thanks                                168 B         106 kB
+├ ○ /tools                               2.42 kB         133 kB
+└ ● /tools/[slug]                        1.28 kB         132 kB
+    ├ /tools/acquittify
+    ├ /tools/advocate
+    ├ /tools/alarion
+    └ [+57 more paths]
++ First Load JS shared by all             103 kB
+  ├ chunks/255-1775d42809df93e0.js       46.5 kB
+  ├ chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB
+  └ other shared chunks (total)          1.92 kB
+
+
+ƒ Middleware                             34.5 kB
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+
+
+┌──────────────────────────────┐
+│ OpenNext — Generating bundle │
+└──────────────────────────────┘
+
+Bundling middleware function...
+Bundling static assets...
+Bundling cache assets...
+Building server function: default...
+Applying code patches: 4.832s
+# copyPackageTemplateFiles
+[35m⚙️ Bundling the OpenNext server...
+[0m
+[35mWorker saved in `.open-next/worker.js` 🚀
+[0m
+OpenNext build complete.

@@ -1,0 +1,6 @@
+86 K008-5 KBCAZ05CJT3A11884 | RL 9 | still: FALSE | Possible duplicate serial (one character different) | Sandy Equipment row 3 | Serials differ by one character: KBCAZ05CJT3A11884 (Sandy Equipment row 3, K008-5) vs KBCAZ05CJR3A11884 (Springville Equipment row 4, K008-5) - possibly the same unit
+86 K008-5 KBCAZ05CJT3A11884 | RL 10 | still: FALSE | Possible duplicate serial (one character different) | Springville Equipment row 4 | Serials differ by one character: KBCAZ05CJT3A11884 (Sandy Equipment row 3, K008-5) vs KBCAZ05CJR3A11884 (Springville Equipment row 4, K008-5) - possibly the same unit
+103 KX040-5R3A KBCDZ18CTT3A16206 | RL 85 | still: TRUE | Hold / do-not-sell note | Sandy Equipment row 22 | DO NOT SELL was written in the Salesman column; Salesman cleared and Status set to Hold - do not sell (Status Group On Hand) on 2026-12-02
+115 KX080-5R3A KBCDZ85CCT3B13806 | RL 86 | still: TRUE | Hold / do-not-sell note | Sandy Equipment row 57 | Row text says DO NOT SELL / DONT SELL
+211 RTVX2C-SKLH-1 A5KC2HDBJTG023983 | RL 73 | still: TRUE | Transfer note on unit | Sandy Equipment row 182 | Transfer wording found: 'STG TRANSFER' - confirm which store has it
+320 U17-5 KBCAZ26CPT3G12624 | RL 117 | still: TRUE | Non-date value in date column | Springville Equipment row 8 | Out Date holds 'FALSE' (kept as entered)

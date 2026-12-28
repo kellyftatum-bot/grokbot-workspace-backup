@@ -1,0 +1,260 @@
+New Balance men's puffer jacket
+1. New Balance Men's Boston Puffer Jacket
+   - id: prd_ggl_817452264104746401
+   - brand: New Balance
+   - rating: 4.2 (33 reviews)
+   - image: https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQbrcNPhIYeGur003ETjhiAkJ57EJ5JYl9gv2aGFSVc_aLyGnABIK1ArrgB-r2bhW2RDR7Td4pWndcwP4pejeqaNF9f-1sW
+   - images:
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRlHXm0YERslYbgrsZbZIPcndNdYOrmBVW_GY4OndunmdsyfvPLeAR-XOfxWUpMnmyNEH1zvyc-B3Im2HivzDdjzbcJPtTWjYF01Go5
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRkO4iHK95kAn1xJ4KKBI-xdQHj_ohu8jQQ9oh68siFjUBU4giF789gKqJppS_QTSP2DqSSd-L2wjtVeZEkwu5qcOjSvRfasCoWTO8I3nayV9BH4LEw0ZX78w
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQslcEBHU7wpFz7UBQP3oSR2sPVL4tHLNIQZE7FqFRqdWkTsLsmgUoGdPDfGNnyO9AsMvyL2S8cIy2HcJF_Vc6ERkRKZtTGwRLEM4sFsnBst7dDusADyu8K
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRSgVZMFI2oT9h_gpo9vtFYhXW54RHBnpllVXGeVbHDd8S0zg6HAR8C7RHs03lrEA47mDWC2iCJEmKnfYp179lTk6S1O7URaw
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRJV3TspjXLJH0lgTY8d8WJ9D5EYjZcN_OpEn3ZBzYFGoQDUPp_Jmp6634UigwW4JrDlbE6oRXKxIqEGg1osY0r1k7nPapi
+   - description: The New Balance Boston puffer jacket in sport green is a stylish and practical addition to your winter wardrobe. Crafted from durable polyester, this jacket features a fixed hood, zip fastening, and side pockets for added convenience. The regular fit ensures comfort, making it perfect for everyday wear or outdoor activities. Complete with subtle logo embroidery on the chest, this jacket combines functionality with contemporary design, ideal for keeping warm during colder months.
+   - specs:
+       brand: New Balance
+       season: Winter
+       material: Polyester
+       fastener type: Zipper
+       style: Casual
+   - variants:
+       Color: Black, Slate Grey, Sport Green
+       Size: XS, S, M, L, XL, 2XL
+   - offers:
+     - id: ofr_ggl_817452264104746401sc01279cb2e2c5af4
+       seller: New Balance
+       seller rating: 4.6 (270 ratings)
+       price: $90.99
+       list price: $130.00 (30% off)
+       availability: in stock
+       condition: new
+       shipping: + $9.95
+       labels: 30% OFF
+       variant:
+         Size: L
+       page: https://www.newbalance.com/pd/boston-puffer-jacket/MJ62G17O-GEE-L.html?CAWELAID=172000630002999260
+     - id: ofr_ggl_817452264104746401s1e14c6fcc8757104
+       seller: JD Sports
+       seller rating: 4.7 (28 ratings)
+       price: $60.00
+       availability: in stock
+       shipping: + $5.00
+       variant:
+         Size: M
+       page: https://www.jdsports.com/pdp/mens-new-balance-boston-full-zip-puffer-jacket/prod30148241/MJ62G17O/020?rdrprev=true&srsltid=AY6E962Bcn3VlH1RN_U4ura-zh_M6UYC6CmNqvlfV0idjgshdZ2arkV3fnE
+     - id: ofr_ggl_817452264104746401s18d4cac7b71be3ee
+       seller: Finish Line
+       seller rating: 4.8 (70 ratings)
+       price: $60.00
+       availability: in stock
+       shipping: + $9.99
+       variant:
+         Size: M
+       page: https://www.finishline.com/pdp/mens-new-balance-boston-full-zip-puffer-jacket/prod30148241/MJ62G17O/020?rdrprev=true&srsltid=AY6E9607he2CFl9Saki6CvqD9x1S75KEUn445bBJeYlMfLl7xAm4bXokRLI
+2. New Balance Men's Premium Puffer Jacket | ST1 Sports
+   - id: prd_falcon_v27b4d9f68e4e9d7e7c68ef00e350f048e6d98fe260c520c6a69f632ec5d870708
+   - brand: New Balance
+   - images:
+       https://st1sports.com/cdn/shop/files/033c1d18-c06a-4d48-89bc-518843be05dc.png?v=1796324370&width=1780
+       https://st1sports.com/cdn/shop/files/1281c3a1-9326-4fef-994c-08124e704fd1.png?v=1796112571&width=1780
+       https://st1sports.com/cdn/shop/files/d7bce41b-9773-4325-822d-2e92a863a7bd.png?v=1796112572&width=1780
+   - description: The New Balance Men's Premium Puffer Jacket is a men's jacket from New Balance's Outerwear collection. It comes in 3 colorways, sizes XS to 2XL. Built for training, team warm-ups and everyday wear.
+   - specs:
+       Gender: male
+       Age Group: adult
+       Collection: Outerwear
+       Construction: Insulated puffer
+   - offers:
+     - id: ofr_falcon_31e33aa2f8030fb6d356a8aca0bcf8f9
+       seller: st1sports.com
+       price: $250.00
+       availability: not shown
+       condition: new
+       variant:
+         Option 1: S
+         Option 2: WAKAME
+         Color: BLACK
+         Size: XS
+       page: https://st1sports.com/products/new-balance-mens-premium-puffer-jacket
+3. New Balance Men's Stratum Puffer Jacket
+   - id: prd_ggl_927160496645144725
+   - brand: New Balance
+   - rating: 5.0 (4 reviews)
+   - image: https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRtyUxrBza8dUBfc7DqFjnUjXS3GnlvN7UZk6eSMHBi5Y3lhoqgqJcg1bub0geQsXViiYkn0vXlcXv-9MxXU4RVYkdrHpM12iosJQU_99citqIPbS5Bj59VVQ
+   - images:
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTGAHbhqU90D_0Y4hBt4tjKtyriskujwnHE2i26r4fXOiwfDI9Du52UqrQJb_97apfpgXLtKrswl3Ip0TU6th7rEoaZ8CoQacufv63k
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTKeeYCBqdExcQmEYptX_zsLfeElukfwXOLwb9njGBOulL-3yIb4otssWEXT-BLx-M4r-EL9WNhtIEtQkAlLG5jBnyP5uAC34YrbcM3wdJCdB8rASw6CelEAQ
+   - specs:
+       brand: New Balance
+       material: Polyester
+       material: Fleece
+       style: Casual
+       type: Puffer
+   - variants:
+       Color: Gunmetal/White, Team Black
+       Size: XS, S, M, XL, 2XL, 3XL, 4XL
+   - offers:
+     - id: ofr_ggl_927160496645144725sf4870e76f9616bee
+       seller: League Outfitters
+       seller rating: 4.2 (324 ratings)
+       price: $79.86
+       list price: $150.00 (46% off)
+       availability: in stock
+       condition: new
+       shipping: + $9.99
+       labels: 46% OFF
+       variant:
+         Color: Team Black
+         Size: S
+       page: https://www.leagueoutfitters.com/products/new-balance-mens-stratum-puffer-jacket?currency=USD&country=US&variant=44165139038268&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=20c494d8399a&srsltid=AY6E962pG7Ed6MXfPQDs6fYJ5h3qyc9LV3x3U9qcBG8mw7l8g0NmzednOXU
+     - id: ofr_ggl_927160496645144725s534893df9f4ea800
+       seller: Pro Soccer Team Store
+       price: $150.00
+       availability: in stock
+       shipping: + $30.00
+       variant:
+         Color: Team Black
+       page: https://prosoccerteamstore.com/products/new-balance-mens-stratum-puffer-jacket?variant=51110891847982&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E9604uNgQ3g7tRqN6tVix2sWkWHMmlxF6Z4vDiNbB9rXhgrpuVkJUxWI
+     - id: ofr_ggl_927160496645144725sa84d27d4f99e044d
+       seller: Opentip.com
+       seller rating: 4.5 (3,876 ratings)
+       price: $105.00
+       availability: in stock
+       shipping: + $9.99
+       variant:
+         Size: 3XL
+       page: https://www.opentip.com/New-Balance-TMMJ103-Stratum-Puffer-Jacket-p-16696750_UBC-TMMJ103-TBK3XL.html?ats=gs&srsltid=AY6E962JN5ACwGRRtl_1-HzF4fRT71GCGKNtKdBqmdLtspvgUKk5N4xm3aE
+4. New Balance Men's Sport Essentials Hooded Puffer Jacket
+   - id: prd_falcon_v21261ab1f4fdf9cc69cbaae7433bbe286013178a2bc1252cf7bedc20cc2452867
+   - brand: New Balance
+   - image: https://www.leagueoutfitters.com/cdn/shop/files/355878330.jpg?v=1775531982&width=1920
+   - images:
+       https://www.leagueoutfitters.com/cdn/shop/files/298787400.jpg?v=1775531966&width=1214
+       https://www.leagueoutfitters.com/cdn/shop/files/298787401.jpg?v=1775531966&width=1214
+       https://www.leagueoutfitters.com/cdn/shop/files/298787402.jpg?v=1775531966&width=1214
+       https://www.leagueoutfitters.com/cdn/shop/files/298787403.jpg?v=1775531967&width=1214
+       https://www.leagueoutfitters.com/cdn/shop/files/298787404.jpg?v=1775531967&width=1214
+   - description: Designed for functionality, this hooded jacket helps you stay warm and comfortable. Polywoven Primary Material Woven Construction Hooded 2-way front zipper Long sleeves Elasticated cuffs with lining for comfort Imported Long Sleeve Estimated to ship within 7 - 10 Business Days.
+   - specs:
+       Material: Polywoven
+       Gender: male
+       Age Group: adult
+       Construction: Woven
+       Front Zipper: 2-way
+   - offers:
+     - id: ofr_falcon_f7ed70d96fc6b608fd22aece262df5c5
+       seller: leagueoutfitters.com
+       price: $9,799.00
+       availability: not shown
+       condition: new
+       variant:
+         Option 1: Woodland
+         Option 2: S
+         Color: Woodland
+         Size: M
+       image: https://www.leagueoutfitters.com/cdn/shop/files/355878330.jpg?v=1775531982&width=1920
+       page: https://www.leagueoutfitters.com/products/new-balance-mens-sport-essentials-hooded-puffer-jacket
+5. Puffer Jacket - Men's
+   - id: prd_falcon_v24ed99b2e7764ed5ba265e30315b974e2141858a537eb99b0653e51f95aff41c1
+   - brand: New Balance
+   - image: https://cdn.storerouter.ai/f90b45e21c1f691c442a78977f779abb/ae7a686aebc876b6929d0d24958c508d.webp
+   - images:
+       https://cosimo.shop/api/image-optimizer/w2048-q70.avif?source=f90b45e21c1f691c442a78977f779abb%2Fae7a686aebc876b6929d0d24958c508d.webp
+   - description: Solid black, matte finish puffer jacket. Men's puffer jacket made from recycled polyester, featuring a quilted design, attached hood, and full-zip front closure.
+   - specs:
+       Material: 100% recycled polyester
+       Pattern: Logo
+       Gender: male
+       Age Group: adult
+       model: 473614
+   - offers:
+     - id: ofr_falcon_cab5cd106717fb488822fd05668dfe02
+       seller: cosimo.shop
+       price: $130.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: black
+         Size: L
+       image: https://cdn.storerouter.ai/f90b45e21c1f691c442a78977f779abb/ae7a686aebc876b6929d0d24958c508d.webp
+       page: https://cosimo.shop/product/new-balance/puffer-jacket-men-s-51ba143c-4f72-5706-8fad-18ba7b9d98d5
+6. Men's New Balance Boston Full-Zip Puffer Jacket
+   - id: prd_falcon_v26d5c43b22f8ff13777c9f13605edd87d9a0b50dfe0cd05fecfc202075cc36e3a
+   - brand: New Balance
+   - image: https://media.jdsports.com/i/finishline/MJ62G17O_020_M1
+   - images:
+       https://media.jdsports.com/i/finishline/MJ62G17O_020_M1?bg=rgb%28237%2C237%2C237%29&fmt=auto&w=1200&h=1200
+       https://media.jdsports.com/i/finishline/MJ62G17O_020_M2?bg=rgb%28237%2C237%2C237%29&fmt=auto&w=1200&h=1200
+       https://media.jdsports.com/i/finishline/MJ62G17O_020_M3?bg=rgb%28237%2C237%2C237%29&fmt=auto&w=1200&h=1200
+       https://media.jdsports.com/i/finishline/MJ62G17O_020_M4?bg=rgb%28237%2C237%2C237%29&fmt=auto&w=1200&h=1200
+       https://media.jdsports.com/i/finishline/MJ62G17O_020_M5?bg=rgb%28237%2C237%2C237%29&fmt=auto&w=1200&h=1200
+   - description: Conquer the cold with the Men's New Balance Boston Full-Zip Puffer Jacket. Its polywoven shell shields against rain and snow while blocking brisk breezes, and its high-loft synthetic fill traps body heat when winter weather sets in. Keep this plush puffer in your daily rotation to layer up and stay comfortable straight through inclement weather. Size & Fit Fit Spectrum: Standard Standard fit is relaxed and designed to hit near the waist. Consider sizing up for a roomier, more oversized look or…
+   - specs:
+       Gender: male
+       Fit Spectrum: Standard
+   - offers:
+     - id: ofr_falcon_6d76d219f4aa905e09622a18e780d57a
+       seller: jdsports.com
+       price: $100.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Slate Grey
+         Size: S
+       image: https://media.jdsports.com/i/finishline/MJ62G17O_020_M1
+       page: https://www.jdsports.com/pdp/mens-new-balance-boston-full-zip-puffer-jacket/prod30148241/MJ62G17O/020
+7. New Balance Men's Boston Puffer Jacket from ST1 Sports
+   - id: prd_falcon_v25d576b89510d6bc87dd1b9ef66320a9dbc435aeefb793caf052d9e2fa0a4e278
+   - brand: New Balance
+   - images:
+       https://st1sports.com/cdn/shop/files/original-MJ62G17O_BK_P_1.png?v=1788214041&width=1780
+       https://st1sports.com/cdn/shop/files/original-MJ62G17O_YST_P_1.png?v=1788214041&width=1780
+       https://st1sports.com/cdn/shop/files/ff91a15b-e2ef-45e4-b866-34c5c4fe8132.png?v=1796113375&width=1780
+       https://st1sports.com/cdn/shop/files/240c3de3-90f2-4e24-bf1e-cb087525b65f.png?v=1796113375&width=1780
+       https://st1sports.com/cdn/shop/files/50b74ed5-b6ee-4e83-a247-6abb61e52845.png?v=1796113375&width=1780
+   - description: The New Balance Men's Boston Puffer Jacket is a men's jacket from New Balance's Athletics collection. It comes in 7 colorways, sizes XS to 3XL. Built for training, team warm-ups and everyday wear.
+   - specs:
+       Gender: male
+       Age Group: adult
+       Collection: Athletics
+       Construction: Insulated puffer
+   - offers:
+     - id: ofr_falcon_2ed43d14fc9ac7c6143f641e1f243323
+       seller: st1sports.com
+       price: $130.00
+       availability: not shown
+       condition: new
+       variant:
+         Option 1: S
+         Option 2: Black
+         Color: Black
+         Size: XS
+       page: https://st1sports.com/products/new-balance-mens-boston-puffer-jacket
+8. Balance Men's Tech Puffer Quilted Jacket Black Red Full Zip Hooded
+   - id: prd_ggl_18000560676074564131
+   - brand: New Balance
+   - image: https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQoPuDAbfoERQGW2h6ancWhzVipFbZiVNASQ0a9kHCHZkGFIz4EVQmN3yFXCs66S_BYWecCYJIBF8q9xNHbDdzcElLYmeTUj6_fCruaqf64KmbGeM2icQkTLQ
+   - images:
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSECVE_GOsdUdNpFru8QKO6whGRRmLu0nv5McoB7uK67ZgtUqkDiJk3VU32gstTn0wzdgyNNpEq6uZ4zuhQoS3EUEzC_mdMD_ADV1ij-hyv8p3iBn-SJMzMIw
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRxH3Vbcy7_XlOSWiUGxlZF9ezTP8CEXq3h87srgCWZGJOSVKahTAMHR5bQA6vJX5lulnEFxMJ7IQvcKmEIQKW98ZKqDrkI
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTeH3iaoxoKhAWignpznbn_gTlYznvxqsYyNfSCRnwvnfbUGF4efdL1l8vD9v5bpwsKoOsq_dIQXgVSwFArkqqNlhbAmUXfudrEQia3grY
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRQK49YLI-1v8WUEis2s_ZpM6wIt9n16uEmUJ9Iy7lC4w4W8CikZQ9yZAhKjrh0kkSGhEsI4CAsl8n6JpdLbTyYhuN1GsviOw
+   - specs:
+       size: Size M
+       brand: New Balance
+       material: Polyester
+       fastener type: Zipper
+       style: Casual
+   - offers:
+     - id: ofr_ggl_18000560676074564131s23516379e992e422
+       seller: eBay
+       price: $20.00
+       availability: not shown
+       condition: used
+       shipping: + $10.80
+       labels: 28% OFF
+       page: https://www.ebay.com/itm/267789001035?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item
+
+When the user asks whether a store has a product where they would get it, such as at their local store or club or for in-store pickup, and that store sells from physical locations, check that location on the store's site: follow the store's `site-playbooks-<site>` skill when your skill catalog lists one, otherwise have a browser subagent open the product's page with their store or ZIP or postal code set, taken from memory or asked for. If you can't check it, say the catalog covers only online stock, not stock at that store.
+
+An offer with availability not shown has no stock state in the catalog: leave its availability off any card and don't call it in or out of stock. Check its stock on its page only when the user asks about it or picks that offer to buy.

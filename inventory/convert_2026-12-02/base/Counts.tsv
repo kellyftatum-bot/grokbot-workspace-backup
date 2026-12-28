@@ -1,0 +1,86 @@
+EQUIPMENT UNITS BY BRANCH AND STATUS GROUP (from All Inventory, as of 2026-12-02)					
+Branch	On Hand	Pending	Sold	Review	Total
+Sandy	191	10	1	0	202
+Springville	96	6	0	2	104
+St. George	97	6	4	1	108
+Total	384	22	5	3	414
+
+EQUIPMENT UNITS BY STATUS AND BRANCH
+Status	Sandy	Springville	St. George	Total
+On Hand	190	91	96	377
+Quoted	0	5	1	6
+Hold - do not sell	1	0	0	1
+Pending - Sales Order	0	0	1	1
+Pending - Docs Sent to Customer	5	2	1	8
+Pending - Waiting on Customer Docs	1	2	2	5
+Pending - Final Signature	2	1	0	3
+Pending - Waiting on Items to Complete Sale	2	0	1	3
+Pending - Waiting on Attachments	0	0	1	1
+Pending - Submitted to KTC	0	1	0	1
+Sold - Not Delivered	1	0	2	3
+Sold	0	0	2	2
+Needs Review	0	0	1	1
+Unclear - See Original Status	0	2	0	2
+
+EQUIPMENT NOT YET SOLD BY MODEL GROUP (On Hand + Pending + Review)
+Model Group	Sandy	Springville	St. George	Total
+K008	1	1	0	2
+KX018	4	3	0	7
+U27	1	1	1	3
+KX030	1	1	0	2
+U35	1	2	1	4
+KX040	17	17	11	45
+U48	3	1	0	4
+U55	3	4	1	8
+KX057	3	3	3	9
+KX080	9	2	5	16
+SCL1000	17	7	10	34
+SSV75	3	8	7	18
+SVL65	7	7	6	20
+SVL75	24	21	9	54
+SVL97	9	19	6	34
+SVL110	3	0	1	4
+RTV-520	1	0	0	1
+RTV-850	1	0	0	1
+RTVX2L	1	0	0	1
+RTVX2	3	0	2	5
+RTVX2C	43	0	0	43
+RTVX4	5	0	0	5
+BX1880V-1	1	0	0	1
+BX23S	2	0	6	8
+BX2380	1	0	0	1
+BX2680	1	0	2	3
+B2301	1	0	1	2
+B2601	1	0	0	1
+LX2620	4	0	5	9
+LX3520	2	0	3	5
+LX4020	1	0	1	2
+L2502	1	0	0	1
+L3302	2	0	1	3
+L3902	2	0	3	5
+L4802	1	0	1	2
+L6060	1	0	1	2
+L6070	4	0	3	7
+M7060	1	0	0	1
+MX5400	4	0	2	6
+MX6000	5	0	0	5
+M4	1	0	0	1
+F2510	2	0	0	2
+F3710	1	0	0	1
+Z781KWTI-60	1	0	0	1
+ZD1211-3-60	1	0	0	1
+U17	0	2	2	4
+KX033-4R3A	0	1	0	1
+R630/R640	0	2	0	2
+SSV65	0	2	5	7
+L4060	0	0	1	1
+L4470	0	0	1	1
+M-Series	0	0	2	2
+Zero Turn Mower	0	0	1	1
+
+LOOSE ATTACHMENTS BY BRANCH AND STATUS GROUP (serial/ID lines, count lines and single-line items; QTY not summed)
+Branch	On Hand	Pending	Sold	Review	Not On Hand (QTY 0)	Total
+Sandy	492	0	5	0	133	630
+Springville	140	0	0	2	15	157
+St. George	176	0	3	48	0	227
+Total	808	0	8	50	148	1017

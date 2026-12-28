@@ -1,0 +1,790 @@
+1 - B=Inventoried 11/13 | C=Inventoried 11/18 | D=Attachments | E=Description | F=QOO | G=QTY | H=Salesman | I=Customer and Sale Order Number | J=Sale Status  | K=Notes
+2 - A=K008 / U10
+3 - D=ST01-2 | E=Amulet Thumb Kit 
+4 - B=T | C=T | E=31777.0 | G=1.0
+5 - B=T | C=T | E=31778.0 | G=1.0
+6 - B=T | C=T | E=31901.0 | G=1.0 | K= 
+7 - B=T | C=T | E=31570.0 | G=1.0
+8 - D=K7759 | E=8'' Pin on Bucket 
+9 - B=F | C=F | G=0.0
+10 - D=K7760 | E=10'' Pin on Bucket
+11 - B=F | C=F | G=0.0
+12 - D=K7768 | E=12'' Pin on Bucket  | K=SN START 2000
+13 - B=T | C=T | E=k7768-2000 | G=1.0 | I=     
+14 - B=F | C=F | E=k7768-2002 | G=1.0
+15 - D=K9776 | E=14" Pin on Bucket
+16 - B=F | C=F | G=0.0
+17 - D=K7769 | E=16'' Pin on Bucket | K=WHOLEGOOD SN - K7769-1000
+18 - B=T | C=T | E=K7769-1000 | G=1.0
+19 - B=F | C=F | E=1001.0 | G=1.0
+20 - D=BT1950A | E=10" Backhoe Bucket
+21 - B=F | C=F | E=B1037 | G=1.0
+22 - D=BT1951 | E=12" Backhoe Bucket
+23 - B=T | C=F | E=C8458 | G=1.0
+24 - D=BT1952 | E=16" Backhoe Bucket 
+25 - B=F | C=F | G=0.0 | K=missing 8/12
+26 - D=BT2931 | E=12" BackHoe Bucket 
+27 - B=F | C=F | E=O4347 | G=1.0
+28 - B=F | C=F | E=O4348 | G=1.0
+29 - B=F | C=F | E=N0659 | G=1.0
+30 - B=T | C=T | E=O3503 | G=1.0
+31 - B=F | C=F | D=BT2937 | G=0.0
+32 - D=BT4554 | E=18" Backhoe bucket
+33 - B=T | C=F | E=B0472 | G=1.0
+34 - D=BT4555 | E=24" QUICK ATTACH BUCKET
+35 - A=KX018 / U17
+36 - D=K7911 | E=Hyd. Thumb Kit | K=WG SYSID 24095-24100
+37 - B=T | C=T | E=24098.0 | G=1.0
+38 - B=T | C=T | E=24099.0 | G=1.0
+39 - B=T | C=T | E=24101.0 | G=1.0
+40 - B=T | C=T | E=24102.0 | G=1.0
+41 - B=T | C=T | E=K7911-184785-10000-1 | G=1.0
+42 - D=HK01-3 | E=Amulet Thumb Kit 
+43 - B=F | C=F
+44 - D=K7966 | E=KX41, KX18, U17 Quick Attach Coupler | K=WG SN K7966 - 3000 & K7966 - 3001
+45 - D=K7967 | E=9'' Trenching Bucket
+46 - B=F | C=F
+47 - D=K7968 | E=12'' Trenching  Bucket
+48 - B=T | C=T | E=23308.0 | G=1.0
+49 - B=T | C=T | E=23305.0 | G=1.0
+50 - B=T | C=T | E=23300.0 | G=1.0
+51 FFFF00 B=F | C=F | E=19764.0 | G=0.0
+52 - D=K7969 | E=16" Trenching Bucket
+53 - B=T | C=T | E=K7769-1000 | G=1.0
+54 - D=K7970 | E=18'' Trenching Bucket
+55 - B=F | C=T
+56 - D=K7779 | E=9" Pin on Bucket
+57 - B=F | C=F
+58 - D=K7780 | E=12" Pin on Bucket
+59 - B=T | C=F | E=K7780-2000 | G=1.0
+60 - D=K7785 | E=18" Pin on Bucket
+61 - B=F | C=F | G=0.0
+62 - A=U27
+63 - D=K7131 | E=Thumb Kit U25 | K=ORDER 172446 12-29-25
+64 - B=T | C=T | E=K7131-2000 | G=1.0
+65 - B=T | C=T | E=K7131-2001 | G=1.0
+66 - B=T | C=T | E=K7131-2002 | G=1.0
+67 - B=T | C=T | E=K7131-2003 | G=1.0
+68 - B=T | C=T | E=K7131-2004 | G=1.0
+69 - B=T | C=T | E=K7131-3000 | G=1.0
+70 - B=T | C=T | E=K7131-4000 | G=1.0
+71 - B=T | C=T | E=K7131-4001 | G=1.0
+72 - B=T | C=T | E=K7131-4002 | G=1.0
+73 - B=T | C=T | E=K7131-4003 | G=1.0
+74 - B=T | C=T | E=K7131-4004 | G=1.0
+75 - B=T | C=T | E=K7131-4005 | G=1.0
+76 - B=T | C=T | E=K7131-4006 | G=1.0
+77 - B=T | C=T | E=K7131-4007 | G=1.0
+78 - B=T | C=T | E=K7131-4008 | G=1.0
+79 - B=T | C=T | E=K7131-4009 | G=1.0
+80 - B=T | C=T | E=K7131-4010 | G=1.0
+81 - B=T | C=T | E=K7131-4011 | G=1.0
+82 - D=K7130 | E=U27 Coupler
+83 - B=T | C=T | E=K7130-1001 | G=1.0 | I=                                                                      
+84 - B=T | C=T | E=K7130-2000 | G=1.0
+85 - B=T | C=T | E=K7130-2001 | G=1.0
+86 - B=T | C=T | E=K7130-2002 | G=1.0
+87 - B=T | C=T | E=K7130-2003 | G=1.0
+88 - B=T | C=T | E=K7130-2004 | G=1.0
+89 - B=T | C=T | E=K7130-2005 | G=1.0
+90 - B=T | C=T | E=K7130-2006 | G=1.0
+91 - B=T | C=T | E=K7130-2007 | G=1.0
+92 - B=T | C=T | E=K7130-3000 | G=1.0
+93 - B=T | C=T | E=K7130-3001 | G=1.0
+94 - B=T | C=T | E=K7130-3002 | G=1.0
+95 - B=T | C=T | E=K7130-3003 | G=1.0
+96 - B=T | C=T | E=K7130-3004 | G=1.0
+97 - B=T | C=T | E=K7130-3005 | G=1.0
+98 - B=T | C=T | E=K7130-3006 | G=1.0
+99 - B=T | C=T | E=K7130-3007 | G=1.0
+100 - B=T | C=T | E=K7130-3008 | G=1.0
+101 - D=K7975 | E=9''
+102 - B=T | C=T | E=K7975-1000 | G=1.0
+103 - B=T | C=T | E=K7975-1001 | G=1.0
+104 - B=T | C=T | E=K7975-1002 | G=1.0
+105 - D=K7976 | E=12" Trenching | K=ORDER 172446 12-29-25
+106 - B=T | C=T | E=2520937.0 | G=1.0
+107 - B=T | C=T | E=K7976-2000 | G=1.0
+108 - B=T | C=T | E=K7976-2001 | G=1.0
+109 - B=T | C=T | E=K7976-2002 | G=1.0
+110 - B=T | C=T | E=K7976-2003 | G=1.0
+111 - D=K7977 | E=K7977
+112 - B=T | C=T | E=K7977-1000 | G=1.0
+113 - B=T | C=T | E=K7977-1001 | G=1.0
+114 - B=T | C=T | E=K7977-1002 | G=1.0
+115 - B=T | C=T | E=K7977-1003 | G=1.0
+116 - B=T | C=T | E=K7977-1004 | G=1.0
+117 - B=T | C=T | E=K7977-1005 | G=1.0
+118 - D=K7978 | E=18'' Trenching U27 | K=ORDER 172446 12-29-25
+119 - B=T | C=T | E=K7978-1001 | G=1.0 | K=SN STARTING AT 2000 (4)
+120 - B=T | C=T | E=K7978-2001 | G=1.0
+121 - B=T | C=T | E=K7978-2000 | G=1.0
+122 - B=T | C=T | E=K7978-2002 | G=1.0
+123 - B=T | C=T | E=K7978-2003 | G=1.0
+124 - B=T | C=T | E=K7978-3000 | G=1.0
+125 - B=T | C=T | E=K7978-3001 | G=1.0
+126 - B=T | C=T | E=K7978-3002 | G=1.0
+127 - B=T | C=T | E=K7978-3003 | G=1.0
+128 - B=T | C=T | E=K7978-3004 | G=1.0
+129 - B=T | C=T | E=K7978-3005 | G=1.0
+130 - B=F | C=T | E=K7978-4000 | G=1.0
+131 - D=K7979 | E=24" Bucket
+132 - B=T | C=T | E=K7979-2000 | G=1.0
+133 - B=T | C=T | E=K7979-2001 | G=1.0
+134 - B=T | C=T | E=K7979-2002 | G=1.0
+135 - A=KX030 / KX033 / U35 / KX040
+136 - D=K7910 | E=Thumb Kit | K=SN STARTING AT 8000
+137 FFFFFF B=T | C=T | E=K7910-7016 | G=1.0
+138 FFFFFF B=T | C=T | E=K7910-7017 | G=1.0
+139 FFFFFF B=T | C=T | E=K7910-8000 | G=1.0
+140 FFFFFF B=T | C=T | E=K7910-8002 | G=1.0
+141 FFFFFF B=T | C=T | E=K7910-8003 | G=1.0
+142 FFFFFF B=T | C=T | E=K7910-8004 | G=1.0
+143 FFFFFF B=T | C=T | E=K7910-8005 | G=1.0
+144 FFFFFF B=T | C=T | E=K7910-8006 | G=1.0
+145 FFFFFF B=T | C=T | E=K7910-8007 | G=1.0
+146 FFFFFF B=T | C=T | E=K7910-8008 | G=1.0
+147 FFFFFF B=T | C=T | E=K7910-8009 | G=1.0
+148 FFFF00 B=F | C=F | E=K7910-9005 | G=0.0
+149 FFFF00 B=F | C=F | E=K7910-9008 | G=0.0
+150 FFFFFF B=F | C=T | E=K7910-1100 | G=1.0
+151 FFFFFF B=F | C=T | E=K7910-1101 | G=1.0
+152 FFFFFF B=F | C=T | E=K7910-1102 | G=1.0
+153 FFFFFF B=F | C=T | E=K7910-1103 | G=1.0
+154 FFFFFF B=F | C=T | E=K7910-1104 | G=1.0
+155 - D=K7870 | E=Quick Attach Coupler
+156 FFFF00 B=F | C=F | E=K7870-6001 | G=1.0
+157 - B=T | C=T | E=K7870-6002 | G=1.0
+158 - B=T | C=T | E=K7870-6003 | G=1.0
+159 FFFF00 B=F | C=F | E=K7870-6004 | G=1.0
+160 - B=T | C=T | E=K7870-6005 | G=1.0
+161 - B=T | C=T | E=K7870-6006 | G=1.0
+162 - B=T | C=T | E=K7870-6007 | G=1.0
+163 - B=T | C=T | E=K7870-6010 | G=1.0
+164 - B=T | C=T | E=K7870-6011 | G=1.0
+165 - B=T | C=T | E=K7870-6012 | G=1.0
+166 - B=T | C=T | E=K7870-6013 | G=1.0
+167 - B=T | C=T | E=K7870-6014 | G=1.0
+168 FFFF00 B=F | C=F | E=K7870-6015 | G=1.0
+169 - B=T | C=T | E=K7870-7001 | G=1.0
+170 - B=T | C=T | E=K7870-7003 | G=1.0
+171 - B=T | C=T | E=K7870-7004 | G=1.0
+172 - B=T | C=T | E=K7870-7007 | G=1.0
+173 - B=T | C=T | E=K7870-7008 | G=1.0
+174 - B=F | C=T | E=K7870-8000 | G=1.0
+175 - B=F | C=T | E=K7870-8001 | G=1.0
+176 - B=F | C=T | E=K7870-8002 | G=1.0
+177 - B=F | C=T | E=K7870-8003 | G=1.0
+178 - B=F | C=T | E=K7870-8004 | G=1.0
+179 - B=F | C=T | E=K7870-8005 | G=1.0
+180 - B=F | C=T | E=K7870-8006 | G=1.0
+181 - B=F | C=T | E=K7870-8007 | G=1.0
+182 - D=K7872 | E=12" Trenching Bucket
+183 - B=T | C=T | E=K7872-5001 | G=1.0
+184 - B=T | C=T | E=K7872-5003 | G=1.0
+185 - B=T | C=T | E=K7872-5004 | G=1.0
+186 - B=T | C=T | E=K7872-5005 | G=1.0
+187 - B=T | C=T | E=K7872-5006 | G=1.0
+188 - B=T | C=T | E=K7872-5008 | G=1.0
+189 - B=T | C=T | E=K7872-5009 | G=1.0
+190 - B=T | C=T | E=K7872-5010 | G=1.0
+191 - B=T | C=T | E=K7872-5011 | G=1.0
+192 - B=T | C=T | E=K7872-5012 | G=1.0
+193 FFFF00 B=F | C=F | E=K7872-2494284 | G=0.0 | I=missing 10/29
+194 - B=T | C=T | E=K7872-2494325 | G=1.0
+195 - B=T | C=T | E=K7872-2494327 | G=1.0
+196 - B=T | C=T | E=K7872-2494328 | G=1.0
+197 - B=T | C=T | E=K7872-2494326 | G=1.0
+198 - B=F | C=T | E=K7872-6000 | G=1.0
+199 - B=F | C=T | E=K7872-6001 | G=1.0
+200 - B=F | C=T | E=K7872-6002 | G=1.0
+201 - B=F | C=T | E=K7872-6003 | G=1.0
+202 - B=F | C=T | E=K7872-6004 | G=1.0
+203 - D=K7873 | E=16'' Trenching Bucket
+204 - B=F | C=T | E=K7873-2001 | G=1.0
+205 - B=F | C=T | E=K7873-2000
+206 - D=K7874 | E=18'' Trenching Bucket | K=ORDER 172446 12-29-25
+207 - B=T | C=T | E=K7874-4001 | G=1.0
+208 - B=T | C=T | E=K7874-4003 | G=1.0
+209 - B=F | C=T | E=K7874-5000 | G=1.0
+210 - D=K7875 | E=24" Trenching Bucket 
+211 - B=T | C=T | E=K7875-5007 | G=1.0
+212 - B=T | C=T | E=K7875-5008 | G=1.0
+213 - B=T | C=T | E=K7875-5009 | G=1.0
+214 - B=T | C=T | E=K7875-5011 | G=1.0
+215 - B=T | C=T | E=K7875-5012 | G=1.0
+216 - B=T | C=T | E=K7875-5013 | G=1.0
+217 - B=T | C=T | E=K7875-5014 | G=1.0
+218 FFFF00 B=F | C=F | E=K7875-5015 | G=0.0
+219 FFFF00 B=F | C=F | E=K7875-5016 | G=0.0
+220 - B=T | C=T | E=K7875-5019 | G=1.0
+221 - B=T | C=T | E=K7875-5020 | G=1.0
+222 - B=T | C=T | E=K7875-5021 | G=1.0
+223 - B=T | C=T | E=K7875-5026 | G=1.0
+224 FFFF00 B=F | C=F | E=K7875-6002 | G=0.0
+225 - B=T | C=T | E=K7875-2493619 | G=1.0
+226 - B=T | C=T | E=K7875-2493618 | G=1.0
+227 FFFF00 B=F | C=F | E=K7875-2493578 | G=0.0
+228 FFFF00 B=F | C=F | E=K7875-2493579 | G=0.0
+229 FFFFFF B=F | C=T | E=K7875-7000 | G=1.0
+230 FFFFFF B=F | C=T | E=K7875-7001 | G=1.0
+231 FFFFFF B=F | C=T | E=K7875-7002 | G=1.0
+232 - D=K7876 | E=30'' Trenching Bucket
+233 - B=F | C=F
+234 - D=K7877 | E=36" Grading Bucket | K=START NEXT ORDER AT 6000
+235 - B=F | C=F
+236 - A=U48 
+237 - D=K7262 | E=Thumb Kit U48
+238 - B=F | C=F
+239 - D=K7915 | E=Quick Attach Coupler | K=See 57 inventory
+240 - E=see KX057 for inventory
+241 - 
+242 - D=K7252 | E=12'' Trenching Bucket | K=Start next batch at K7252-2000
+243 - B=T | C=T | E=K7252-102 | G=1.0
+244 - B=T | C=T | E=K7252-103 | G=1.0
+245 - B=T | C=T | E=K7252-105 | G=1.0
+246 - B=T | C=T | E=K7252-106 | G=1.0
+247 - B=T | C=T | E=K7252-107 | G=1.0
+248 FFFFFF B=T | C=T | E=K7252-101 | G=1.0
+249 - D=K7253 | E=18'' Trenching Bucket 
+250 - B=F | C=F | G=0.0
+251 - D=K7254 | E=24'' Trenching Bucket
+252 - B=T | C=T | E=K7254-100 | G=1.0
+253 - B=T | C=T | E=K7254-101 | G=1.0
+254 - B=T | C=T | E=K7254-102 | G=1.0
+255 - B=T | C=T | E=K7254-103 | G=1.0
+256 - B=T | C=T | E=K7254-104 | G=1.0
+257 - B=T | C=T | E=K7254-1000 | G=1.0
+258 - D=K7255 | E=30'' Bucket U48
+259 - B=T | C=T | E=K7255-100 | G=1.0
+260 - D=K7256 | E=36'' Bucket U48
+261 FFFFFF B=F | C=F | G=0.0
+262 - A=KX057 / U55
+263 - D=K7915 | E=Quick Attach Coupler U48, U55, KX057
+264 FFFFFF B=T | C=T | E=K7915-1017 | G=1.0
+265 FFFFFF B=T | C=T | E=K7915-3006 | G=1.0
+266 FFFFFF B=T | C=T | E=K7915-3007 | G=1.0
+267 - D=K6124 | E=Hydraulic Thumb Pin Grabber 
+268 - B=F | C=F | G=0.0
+269 - D=K6131 | E=Pin Grabber Coupler
+270 - B=F | C=F | G=0.0
+271 - D=K7917 | E=12'' KX057, U55
+272 - B=F | C=T | E=K7917-4000 | G=1.0
+273 - D=K7918 | E=18" Trenching Bucket U55, KX057
+274 - B=T | C=T | E=K7918-2000 | G=1.0
+275 - B=T | C=T | E=K7918-2001 | G=1.0
+276 - B=T | C=T | E=K7918-2003 | G=1.0
+277 - B=F | C=T | E=K7918-3000 | G=1.0
+278 - B=F | C=T | E=K7918-3001 | G=1.0
+279 - D=K7919 | E=24'' KX057, U55 | K=ORDER 172446 12-29-25
+280 FFFF00 B=F | C=F | E=K7919-5001 | G=0.0 | K=Order start 6000
+281 - B=T | C=T | E=K7919-5002 | G=1.0
+282 - B=T | C=T | E=K7919-5003 | G=1.0
+283 - B=T | C=T | E=K7919-5004 | G=1.0
+284 - B=T | C=T | E=K7919-5005 | G=1.0
+285 - B=T | C=T | E=K7919-5006 | G=1.0
+286 - B=T | C=T | E=K7919-5007 | G=1.0
+287 - B=T | C=T | E=K7919-5008 | G=1.0
+288 - B=T | C=T | E=K7919-5009 | G=1.0
+289 FFFF00 B=F | C=F | E=K7919-6000 | G=0.0 | I=missing 9/30
+290 FFFF00 B=F | C=F | E=K7919-6002 | G=0.0
+291 - D=K7920 | E=30'' Bucket | K=start next batch at k7920-2002
+292 - B=F | C=F
+293 - D=K7921 | E=36'' KX057, U55 
+294 - D=K7922 | E=36'' GRADING BUCKET  | K=QTY 3 ORDER 172446 12-29-25
+295 - B=F | C=F | E=K7922-5000 | G=1.0
+296 - B=F | C=F | E=K7922-5001 | G=1.0
+297 - D=K6134 | E=36" Pin On Grading Bucket
+298 - B=F | C=F
+299 - D=K7924 | E=48'' grading Bucket w K7878 cutting  | I=   | K=WB order 172605 po# winter order 2026#3
+300 - B=F | C=F | E=K7924-1001 | G=1.0
+301 - D=K7937 | E=Curved Thumb Kit U55, KX057, KX161 | K=ORDER 172446 12-29-25
+302 - B=T | C=T | E=K7937-1009 | G=1.0
+303 - B=T | C=T | E=K7937-1010 | G=1.0
+304 FFFF00 B=F | C=F | E=K7937-4004 | G=0.0 | I=missing 10/15
+305 - B=T | C=T | E=K7937-4005 | G=1.0
+306 - B=T | C=T | E=K7937-4006 | G=1.0
+307 - B=T | C=T | E=K7937-4007 | G=1.0
+308 - B=F | C=T | E=K7937-2000 | G=1.0
+309 - B=F | C=T | E=K7937-2001 | G=1.0
+310 - A=KX080
+311 - D=K7405 | E=Hydraulic Thumb
+312 - B=F | C=F | E=K7405-3001 | G=1.0
+313 - B=T | C=T | E=K7405-5000 | G=1.0
+314 - B=T | C=T | E= K7405-5002 | G=1.0
+315 - D=K7402  | E=Quick Attach Coupler KX080
+316 - B=T | C=T | E=K7402-4003 | G=1.0
+317 - B=T | C=T | E=K7402-4004 | G=1.0
+318 - B=F | C=F | E=K7402-4006 | G=1.0
+319 - D=K7426 | E=18'' Bucket | K=START NEXT ORDER AT 5000
+320 - B=T | C=T | E=K7426-4000 | G=1.0
+321 - B=T | C=T | E=K7426-4001 | G=1.0
+322 - B=T | C=T | E=K7426-4003 | G=1.0
+323 - B=T | C=T | E=K7426-5001 | G=1.0
+324 - B=T | C=T | E=K7426-5002 | G=1.0
+325 - B=T | C=T | E=K7426-5003 | G=1.0
+326 - D=K7427 | E=24" Trenching Bucket KX080 | I=Start next at 4000. one sitting in buckets | K=ORDER 172446 12-29-25
+327 - B=T | C=T | E=K7427-4000 | G=1.0
+328 - D=K7248 | E=30" Trenching Bucket
+329 - B=T | C=T | E=K7248-2001 | G=1.0
+330 - D=K7429 | E=36'' trenching Bucket KX080 | I=Start next at 4000 | K=QTY 7 ORDER 172446 12-29-25
+331 - B=T | C=T | E=K7429-3000 | G=1.0 | K=Start next batch at K7429-6000
+332 - B=T | C=T | E=K7429-3001 | G=1.0
+333 - B=T | C=T | E=K7429-4000 | G=1.0
+334 - B=T | C=T | E=K7429-4001 | G=1.0
+335 - B=T | C=T | E=K7429-4002 | G=1.0
+336 - B=T | C=T | E=K7429-4003 | G=1.0
+337 - B=T | C=T | E=K7429-4004 | G=1.0
+338 - B=T | C=T | E=K7429-5000 | G=1.0
+339 - B=T | C=T | E=K7429-5001 | G=1.0
+340 - B=F | C=F | E=K7429-5002 | G=1.0
+341 - B=T | C=T | E=K7429-5003 | G=1.0
+342 - D=K7441 | E=48'' Grading Bucket KX080 | K=ORDER 172446 12-29-25
+343 - B=F | C=F
+344 - D=K7442 | E=54" GRADING BUCKET
+345 - B=F | C=F | E=K7442-1000 | G=1.0
+346 - D=K7466 | E=kx80 24" Q.A. FROST RIPPER
+347 - A=R640
+348 - B=T | C=T | D=K7164 | E=Hydraulic Coupler | G=0.0
+349 - B=T | C=T | D=K7175 | E=74" Light Meterial Bucket R640 | G=0.0
+350 - B=T | C=T | D=K7176 | E=BOCE FOR 74" BUCKET | G=0.0
+351 - A=SCL1000
+352 - B=T | C=T | D=AP-CL142LC | E=42" SCL-Series Blade Bucket | G=1.0
+353 FFFFFF B=T | C=T | D=AP-CL136LC | E=36" SCL-Series Blade Bucket | G=6.0
+354 - B=T | C=T | D=AP-CL236LC | G=1.0 | K=Corey Took one 9/17
+355 - D=AP-CL148HC | E=48" High Capacity SCL Bucket
+356 - B=F | C=F
+357 - D=AP-CPF1236 | E=SCL-PALLET FORKS
+358 - B=T | C=T | E=1220970K | G=1.0
+359 - B=T | C=T | E=1220969K | G=1.0
+360 - B=T | C=T | E=1220968K | G=1.0
+361 - B=T | C=T | E=1220973K | G=1.0
+362 - B=T | C=T | E=1220972K | G=1.0
+363 - A=Dock | D=AP-CPF1242
+364 - B=T | C=T | E=1220851K | G=1.0
+365 - B=T | C=T | E=1220852K | G=1.0
+366 - A=Dock | B=T | C=T | D=C6720 | E=SCL-Series Coupling Plate | G=3.0
+367 - D=Erskine | E=4ft scl plow blade 
+368 - B=T | C=T | E=1185670.0 | G=1.0 | I= transfer to SPR for show                                                                                                                                                                           
+369 - B=T | C=T | E=1185669.0 | G=1.0
+370 - B=T | C=T | E=1187495.0 | G=1.0
+371 - B=T | C=T | E=1187507.0 | G=1.0
+372 - B=T | C=T | E=1187494.0 | G=1.0
+373 - B=T | C=T | E=1187508.0 | G=1.0
+374 - B=T | C=T | E=1187493.0 | G=1.0
+375 - B=T | C=T | E=1187506.0 | G=1.0
+376 - A=RTV
+377 - A=SC | B=T | C=T | D=9PM5 | E=Side View Mirror Set w/ Bracket | G=0.0
+378 - 
+379 - 
+380 - A=Tractor B, BX, L, LX Series 
+381 - D=PFL1242
+382 FFFF00 B=F | C=F | E=2514789.0 | G=0.0 | H=Jordan? | K=missing 9/9
+383 - B=T | C=T | E=2514790.0 | G=1.0
+384 - B=T | C=T | E=2514791.0 | G=1.0
+385 - D=GS0560 | E=Grading Scraper 
+386 - 
+387 - D=BS30 | E=36" Bale Spears
+388 - B=T | C=T | E=2435086.0 | G=1.0
+389 - B=T | C=T | D=RTA1250 | E=2089730.0 | G=1.0 | K=missing 5/6
+390 - B=T | C=T | E=2451938.0 | G=1.0
+391 - B=T | C=T | E=2451794.0 | G=1.0
+392 FFFF00 B=F | C=F | D=RTA1258 | E=2461657.0 | G=0.0 | K=Victor sold 
+393 - B=T | C=T | D=RTA1242 | E=2543684.0 | G=1.0
+394 - B=T | C=T | E=2543681.0 | G=1.0
+395 - B=T | C=T | D=RGA1250 | G=0.0
+396 - B=T | C=T | D=RCR1248 | G=0.0
+397 - B=T | C=T | D=RCR1260 | E=2373880.0 | G=1.0
+398 - D=RCR1272 | E=72" Rotary Cutter | G=0.0
+399 - D=QH05 | E=Quick Hitch
+400 - B=T | C=T | E=2363995.0 | G=1.0
+401 - B=T | C=T | E=2363996.0 | G=1.0
+402 - B=T | C=T | E=2363997.0 | G=1.0
+403 - B=T | C=T | E=2363998.0 | G=1.0
+404 - B=T | C=T | E=2363999.0 | G=1.0
+405 - B=T | C=T | E=2364000.0 | G=1.0
+406 - B=T | C=T | D=QH10 | G=0.0
+407 - B=T | C=T | D=QH16 | E=2019142.0 | G=1.0
+408 - B=T | C=T | E=2019141.0 | G=1.0
+409 - B=T | C=T | E=2019140.0 | G=1.0
+410 - B=T | C=T | D=PD10 | E=2252788.0 | G=1.0
+411 - B=T | C=T | E=2252787.0 | G=1.0
+412 - B=T | C=T | D=PD25 | G=0.0
+413 - B=T | C=T | D=PD15 | E=2012102.0 | G=1.0
+414 FFFF00 B=F | C=F | E=2012101.0 | G=0.0 | I=missing 10/7
+415 - A=dock | B=T | C=T | D=FSP1000 | E=Missing Parts - 1155519 | G=1.0
+416 - A=dock | B=T | C=T | D=FSP700 | E=2067628.0 | G=1.0
+417 - B=T | C=T | D=FSP500 | E=2446969.0 | G=1.0
+418 - B=T | C=T | E=2447022.0 | G=1.0
+419 - B=T | C=T | E=2447023.0 | G=1.0 | H= 
+420 - B=T | C=T | E=2447024.0 | G=1.0
+421 - A=SC15 | B=T | C=T | D=MX2131 | G=2.0
+422 - A=i8 | B=T | C=T | D=MX2132 | E=LOADER VALVE FOR CAB MODELS | G=4.0
+423 - A=SC25 | B=T | C=T | D=MX6801 | E=Side Mirror | G=2.0
+424 - A=SC21 | B=T | C=T | D=MX8068 | G=1.0
+425 - B=T | C=T | D=RB1660 | E=2295553.0 | G=1.0
+426 - D=RB1672
+427 - B=T | C=T | E=2489474.0 | G=1.0 | K=LP ORDER 021001 6-27-25 
+428 - B=T | C=T | E=2489473.0 | G=1.0
+429 - D=RB0560
+430 FFFF00 B=F | C=F | E=2475034.0 | G=0.0 | K=LP ORDER 021001 6-27-26
+431 - B=T | C=F | E=2475033.0 | G=1.0
+432 - A=SSV65 / SSV75 / SVL65 / SVL75 / SVL97
+433 - D=AP-HD80LC | E=80" Heavy Duty LOW PROFILE Bucket
+434 - B=T | C=T | E=2397985.0 | G=1.0
+435 - B=F | C=F | E=2397981.0 | G=1.0
+436 - B=T | C=T | E=2397979.0 | G=1.0
+437 - B=T | C=T | E=2397986.0 | G=1.0
+438 - B=T | C=T | E=2397980.0 | G=1.0
+439 - B=T | C=T | E=2397991.0 | G=1.0
+440 - B=F | C=F | E=2381036.0 | G=1.0
+441 - D=AP-HD80HC | E=80" High Capacity Bucket
+442 - B=F | C=F
+443 - D=AP-HD84LC | E=84" Heavy Duty Bucket
+444 - D=AP-HD74LC | E=74" Heavy Duty LOW PROFILE Bucket
+445 - B=T | C=T | E=2503171.0 | G=1.0
+446 - B=F | C=F | E=2503186.0 | G=1.0
+447 - B=T | C=T | E=2503185.0 | G=1.0
+448 - B=T | C=T | E=2503157.0 | G=1.0
+449 - B=T | C=T | E=2503156.0 | G=1.0
+450 - B=T | C=T | E=2503166.0 | G=1.0
+451 - B=T | C=T | E=2503167.0 | G=1.0
+452 - B=F | C=F | E=2503175.0
+453 - B=T | C=T | E=2503158.0 | G=1.0
+454 - D=AP-HD74LT  | E=74" Heavy Duty Toothed Bucket
+455 - B=T | C=T | E=44127.0 | G=1.0
+456 - B=T | C=F | E=2450564.0 | G=1.0 | H=randy
+457 - D=AP-HD74LLC | E=74" Heavy Duty LONG FLOOR Bucket 
+458 - D=AP-HD68LC | E=68" Heavy Duty LOW PROFILE Bucket 
+459 - B=T | C=F | E=2529957.0 | G=1.0
+460 FFFFFF D=AP-HD68LT | E=68" Heavy Duty Bucket W/Teeth
+461 - D=AP-PFL4648 | E=48" Pallet Forks | K=ACK # 3213372 12-29-25
+462 - B=F | C=F | E=1190653K | G=1.0
+463 - B=T | C=T | E=1190662K | G=1.0
+464 - B=T | C=T | E=1190622K | G=1.0
+465 - B=T | C=T | E=1190623K | G=1.0
+466 - B=T | C=T | E=1190624K | G=1.0
+467 - B=T | C=T | E=1190627K | G=1.0
+468 - B=T | C=T | E=1190626K | G=1.0
+469 - B=T | C=T | E=1190625K | G=1.0
+470 - B=T | C=T | D=done line | E=1210525K | G=1.0
+471 - B=T | C=T | D=PFL6448 | E=2095071.0 | G=1.0
+472 - B=T | C=T | E=2095072.0 | G=1.0
+473 - B=T | C=T | E=2186592.0 | G=1.0
+474 - D=PFL2042  | K=Fit is B, L, LX
+475 - B=T | C=T | E=2451100.0 | G=1.0
+476 - B=T | C=T | E=2451099.0 | G=1.0
+477 - D=AP-SBL2574 | E=74" Snow Blower
+478 - B=T | C=T | E=1180093K | G=1.0
+479 - B=T | C=T | E=1180091K | G=1.0
+480 - B=T | C=T | E=1180082K | G=1.0
+481 - D=AP-SBL3074 | E=74" Snow Blower
+482 - B=T | C=T | E=1171476K | G=1.0
+483 - D=AP-SBL3084 | E=Snow Blower
+484 - B=T | C=T | E=1197594K | G=1.0
+485 - D=AP-SBL3584
+486 - B=T | C=T | E=1197881K | G=1.0
+487 - D=AP-SRB1572 | E=Rock Bucket
+488 - B=T | C=T | E=1140543K | G=1.0
+489 - D=AP-SRT76 | E=76" TILLER
+490 - B=F | C=T | E=1206811K | G=1.0
+491 - D=AP-SSP1596 | E=Snow Pusher | K=SVL SSV
+492 - B=T | C=T | E=1192656K | G=1.0
+493 - B=T | C=T | E=1192854K | G=1.0
+494 - B=T | C=T | D=AP-CTR1036 | E=1217086K | G=1.0
+495 - B=T | C=T | E=1217081K | G=1.0
+496 - B=T | C=T | E=1217078K | G=1.0
+497 - B=T | C=T | D=Erskine | E=8' Snowpush Utility SN:1175229 | G=1.0
+498 666666 
+499 - B=T | C=T | D=AP-CSA10 | G=0.0
+500 - D=AP-EA20
+501 - B=T | C=T | E=1217461K | I=DAN FARMER - SO 18006
+502 - D=AP-EA35
+503 - B=T | C=T | E=1204173K | G=1.0
+504 - D=B2371 | E=Tractor Buckets
+505 - B=T | C=T | E=E9509 | G=1.0
+506 - B=T | C=T | E=E9508 | G=1.0
+507 - D=B2372 | E=Tractor Buckets
+508 - B=T | C=T | E=E6376 | G=1.0
+509 - B=T | C=T | E=E6373 | G=1.0
+510 FFFF00 B=F | C=F | E=E8445 | G=0.0
+511 FFFFFF B=T | C=F | E=E7875 | G=1.0
+512 FFFFFF B=T | C=T | E=F0242 | G=1.0
+513 FFFFFF B=T | C=T | D=B2373 | E=BOLT ON CUTTING EDGE | G=0.0
+514 FFFFFF A=Canopy | B=T | C=T | D=B2378 | E=3 pc self leveling kit for LA545 | G=1.0
+515 - A=Vidmar/Parts | B=T | C=T | D=B2516 | E=Elec Chute Defl kit | G=1.0
+516 - A=i8 | B=T | C=T | D=B2726 | E=Trans. reinforcement kit | G=1.0
+517 - B=T | C=T | D=B2766 | E=RUBBER CUTTING EDGE | G=0.0
+518 - B=T | C=T | D=B3401 | E=4-PT FRONT HITCH | G=0.0
+519 - B=T | C=T | D=B3410 | E=B01 subframe | G=0.0
+520 - B=T | C=T | D=B3411 | E=K-CONNECT FOR PTO | G=0.0
+521 - A=vidmar/parts  | B=T | C=T | D=B4573 | E=STEERING STOP KIT FOR B50 | G=0.0
+522 - A=SC19 | B=T | C=T | D=B7337 | E=rear worklight | G=1.0
+523 - A=Vidmar/Parts | B=T | C=T | D=B7345 | E=LED Work Light | G=1.0
+524 - D=BB1248 | E=48" Box Scraper
+525 - B=T | C=T | E=2378412.0 | G=1.0
+526 FFFF00 B=F | C=F | E=2378411.0 | G=0.0
+527 FFFF00 B=F | C=F | D=BB1260 | E=2394522.0 | G=1.0
+528 - B=T | C=T | D=BB1272 | G=0.0
+529 - D=BB2584 | E=BAR BOX SCRAPER
+530 - B=T | C=T | E=2444006.0 | G=1.0
+531 - B=F | C=F | D=BH92 | E=C6231 | G=1.0
+532 - B=T | C=T | E=C6240 | G=1.0
+533 - B=T | C=T | D=BH1627 | E=backhoe mounting kit | G=0.0 | K=going on 68675
+534 - A=Vidmar/Parts | B=T | C=T | D=BH1976 | G=0.0
+535 - B=T | C=T | D=BH4946 | E=L4600 backhoe subframe | G=0.0
+536 - A=I9 | B=T | C=T | D=BH4948 | G=0.0
+537 - B=T | C=T | D=BH4980 | E=SUBFRAME KIT FO LX20 CAB | G=0.0
+538 - B=T | C=T | D=BH4985 | E=backhoe subframe | G=1.0
+539 - B=T | C=T | D=BH4988 | E=BACKHOE MOUNT KIT (bh77 on L--02) | G=0.0
+540 - B=T | C=T | D=BH70 | G=0.0
+541 - B=T | C=T | D=BH77 | E=Backhoe | G=1.0
+542 - B=T | C=T | D=BL2666 | E=hyd chute deflector kit | G=0.0
+543 - A=H6 | B=T | C=T | D=BL7522 | G=0.0
+544 - A=SC2 | B=T | C=T | D=BL8013 | E=BOLT KIT FOR BL8069 | G=0.0
+545 - A=SC4 | B=T | C=T | D=BL8014 | G=6.0
+546 - A=Vidmar/parts | B=T | C=T | D=BL8049 | E=BOLT KIT FOR BL8069 | G=0.0
+547 - B=T | C=T | D=BL8069 | E=FRONT SUITCASE WEIGHTS | G=0.0
+548 - A=i8 | B=T | C=T | D=BT4550 | E=BH92 Coupler | G=0.0
+549 - A=outside shelf | B=T | C=T | D=BT4552 | G=0.0
+550 - A=outside shelf | B=T | C=T | D=BT4554 | G=0.0
+551 - A=outside shelf | B=T | C=T | D=BT4598 | G=0.0
+552 - A=I5 | B=T | C=T | D=BX2412 | G=1.0
+553 - A=Blades | B=T | C=T | D=BX2414 | E=BOLT ON CUTTING EDGE | G=1.0
+554 - A=H6 | B=T | C=T | D=BX2420 | E=DECK RAMP KIT FOR BX23S | G=1.0
+555 - B=T | C=T | D=BX2448 | E=48" TWO LEVER BUCKET | G=1.0
+556 - A=SC22 | B=T | C=T | D=BX2506 | E=3 POINT HITCH KIT | G=2.0
+557 - A=SC20 | B=T | C=T | D=BX2761 | G=1.0
+558 - A=SC20 | B=T | C=T | D=BX2762  | G=1.0
+559 - A=canopy | B=F | C=F | D=BX2810 | E=4-POINT HITCH | G=1.0
+560 - A=canopy | B=T | C=T | D=BX2811 | E=K-CONNECT PTO FOR BX2810 | G=1.0
+561 - B=T | C=T | D=BX2814A | E=22606529.0 | G=1.0
+562 - D=BX2822A | E=55" FRONT SNOW BLOWER
+563 - B=F | C=F | E=22218074.0 | G=1.0
+564 - A=SC6 | B=T | C=T | D=BX2825 | G=0.0
+565 - A=SC20 | B=T | C=T | D=BX4073 | E=BX-80-Series Cab Rear Wiper | G=1.0
+566 - A=SC20 | B=T | C=T | D=BX4075 | E=BX-80-Series Rear LED Lights | G=1.0
+567 - A=SC19 | B=T | C=T | D=BX5442 | E=Electric Rotation KUB | G=1.0
+568 - A=SC21 | B=T | C=T | D=BX6316 | E=BX Mechanical Thumb for Backhoe | G=1.0
+569 - A=PR1 | B=T | C=T | D=BX6714 | E=BX Telematics Wire Harness | G=0.0
+570 - A=SC20 | B=T | C=T | D=BX7330 | G=1.0
+571 - A=SC20 | B=T | C=T | D=BX7356A | G=1.0
+572 - A=Vidmar/Parts | B=T | C=T | D=BX8064A | E=Weight Bracket | G=0.0
+573 - A=H6 | B=T | C=T | D=BX8113 | E=50 lbs Wheel Weight | G=0.0
+574 - A=SC16 | B=T | C=T | D=BX9468 | E=backhoe skid shoe | G=0.0
+575 - A=Canopy | B=T | C=T | D=E1133 | G=3.0
+576 - A=Vidmar/Parts | B=T | C=T | D=E1138 | E=Universal Canopy Work Light | G=1.0
+577 - A=Vidmar/Parts | B=T | C=T | D=E1176 | E=Light Kit | G=1.0
+578 - A=SC20 | B=T | C=T | D=F2523B | G=1.0
+579 - A=SC20 | B=T | C=T | D=F2524 | E=half drive line | G=3.0 | H=SKIP  | I=UINTAH COUNTY
+580 - B=T | C=T | D=F2535D | E=blower: 22102737 | G=1.0
+581 - B=T | C=T | D=F5206 | E=F series cab | G=0.0
+582 - A=Vidmar/Parts | B=T | C=T | D=F5209 | E=Completion Kit | G=2.0
+583 - B=T | C=T | D=F5212A | E=MALE QUICK HITCH | G=0.0
+584 - A=SC17 | B=T | C=T | D=F5216 | E=Hose Kit | G=3.0 | H=SKIP | I=UINTAH COUNTY
+585 - B=T | C=T | D=F5220B | E=51" kubota snowblower  | G=0.0
+586 - A=H5 | B=T | C=T | D=F5237 | E=Cold Weather Kit | G=0.0
+587 - A=SC23 | B=T | C=T | D=F5254 | E=F series sealing kit | G=2.0 | H=SKIP | I=UINTAH COUNTY
+588 - A=canopy | B=T | C=T | D=F5311 | E=Heater | G=0.0
+589 - B=T | C=T | D=F5314 | E=REARVIEW MIRROR | G=0.0
+590 - B=T | C=T | D=F5313 | E=ROOF MOUNTED LED STROBE LIGHT | G=0.0
+591 - B=T | C=T | D=F6610 | G=0.0
+592 - A=Canopy | B=T | C=T | D=F8280 | E=SUSPENSION SEAT | G=3.0 | H=SKIP  | I=LDS LAYTON TEMPLE
+593 - A=Vidmar/Parts | B=T | C=T | D=F8283 | E=1st aux Hydr valve | G=1.0 | H=SKIP | I=UINTAH COUNTY
+594 - B=T | C=T | D=F8284 | E=HYD. VALVE KIT | G=0.0
+595 - B=T | C=T | D=FH2510 | E=4 POINT HITCH KIT | G=0.0
+596 - A=PR1 | B=T | C=T | D=K6407 | E=TELEMATICS HARNESS | G=0.0
+597 - A=PR1 | B=T | C=T | D=K6706 | E=U17, KX080, R430 - Telematics Harness | G=2.0
+598 - A=PR1 | B=T | C=T | D=K6707 | E=K008-5/U10-5 Telematics | G=0.0
+599 - A=Vidmar/Parts | B=T | C=T | D=K6745 | E=KX40 buzzer kit | G=1.0
+600 - A=Vidmar/Parts | B=T | C=T | D=K6748 | E=KX40 Camera Kit | G=2.0
+601 - A=SC3 | B=T | C=T | D=K7113 | E=Aux hyd conv Kit K008 | G=1.0
+602 - A=SC15 | B=T | C=T | D=K7226 | G=1.0
+603 - A=Vidmar/Parts | B=T | C=T | D=K7277 | E=travel alarm
+604 - A=Vidmar/Parts | B=T | C=T | D=K7278
+605 - A=PR1 | B=T | C=T | D=K7284 | E=Rearview Camera Kit | G=3.0
+606 - B=F | C=T | D=K7474 | E=36"CUTTING EDGE | G=4.0
+607 - A=SC25 | B=T | C=T | D=K7479 | E=MIRROR KIT | G=0.0
+608 - A=I5 | B=T | C=T | D=K7545 | E=thumb kit | G=1.0
+609 - A=Vidmar/Parts | B=T | C=T | D=K7799 | E=U17 Canopy worklight  | G=0.0
+610 - A=Vidmar/Parts | B=T | C=T | D=K7801 | E=u17 travel alarm | G=1.0
+611 - A=H6 | B=T | C=T | D=K7813 | E=K7849 hose completion kit | G=2.0
+612 - B=T | C=T | D=K7878A | E=48" BOLT ON CUTTING EDGE | G=0.0
+613 - B=T | C=T | D=K7916 | E=BUCKET HANGERS U55/KX057-4 | G=0.0
+614 - A=SC20 | B=T | C=T | D=K7940 | E=KX057 Canopy Light  | G=1.0
+615 - A=SC3 | B=T | C=T | D=K8264 | E=4 Cab Mirror Kit | G=2.0
+616 - A=Bucket Area | B=T | C=T | D=K9163A | E=62" R420 bucket | G=2.0
+617 - A=Vidmar/Parts | B=T | C=T | D=K9773
+618 - A=PR1 | B=T | C=T | D=K9926 | E=KX041 3" Seatbelt  | G=2.0
+619 - A=PR1 | B=T | C=T | D=K9943 | G=1.0
+620 - D=L2163 | E=KUBOTA BROOM
+621 - B=T | C=T | D=L2236 | E=H1241 | G=1.0
+622 - B=T | C=T | D=L2248 | E=G6015 | G=1.0
+623 - B=T | C=T | E=H0562 | G=1.0
+624 - B=F | C=F | E=H0557 | G=1.0
+625 - B=T | C=T | E=H1475 | G=1.0
+626 - B=T | C=T | E=H1474 | G=1.0
+627 - A=SC | B=F | C=F | D=L2271 | E=B0017 | G=1.0
+628 - B=T | C=T | D=L2290 | E=A1585 | G=1.0
+629 - B=T | C=T | E=A1584 | G=1.0
+630 - B=T | C=T | D=L2291 | E=A4775 | G=1.0
+631 - B=T | C=T | E=A4776 | G=1.0
+632 - B=T | C=T | E=A4453 | G=1.0
+633 - B=T | C=T | E=A4454 | G=1.0
+634 - B=T | C=T | E=A4455 | G=1.0
+635 - B=T | C=T | E=A4456 | G=1.0
+636 FFFF00 B=F | C=F | E=A4946 | G=0.0
+637 - A=Blades | B=T | C=T | D=L2471 | E=Tivar Cutting Edge | G=1.0
+638 - A=SC24 | B=T | C=T | D=L3951 | E=3-Point Hitch Link | G=2.0 | H=VICTOR | I=LEMON GROVE - 18049 | J=SOLD | K=MISSING SECOND BOX ONLY HAS 1 OF 2 BOXES - VB
+639 - B=T | C=T | D=L3961 | E=3P Link Kit | G=0.0
+640 - A=F2 | B=T | C=T | D=L4433 | E= snowblower completion kit | G=0.0
+641 - B=T | C=T | D=L4476 | E=72" Front Blade | G=0.0
+642 - B=T | C=T | D=L4455A | E=4 POINT HITCH | G=0.0
+643 - B=T | C=T | D=L4477 | E=72" Rotary Broom | G=0.0
+644 - A=D1 | B=T | C=T | D=L4484 | E=4 cyl. driveline kit | G=0.0
+645 - A=canopy | B=T | C=T | D=L4608 | E=MID PTO KIT | G=3.0
+646 - A=SC20 | B=T | C=T | D=L5534 | E=alternator kit | G=1.0
+647 - A=canopy | B=T | C=T | D=L6035 | E=CLOTH BASE SEAT | G=1.0
+648 - A=Vidmar/Parts | B=T | C=T | D=L6832 | E=Heater Kit | G=4.0
+649 - A=H6 | B=T | C=T | D=L7233A | E=SELF CANCELLING DETENT VALVE | G=0.0
+650 - B=T | C=T | D=L7291 | E=1ST POS LEVER & BASE KIT | G=0.0
+651 - A=SC2 | B=T | C=T | D=L8067A | E=wheel weight bolt kit | G=1.0
+652 - A=SC24 | B=T | C=T | D=L8315 | G=1.0
+653 - A=I4 | B=T | C=T | D=L8330 | E=Rear Defogger  | G=1.0
+654 - A=I4 | B=T | C=T | D=L8334 | E=Rear Wiper  | G=1.0
+655 - A=G1 | B=T | C=T | D=L8340 | G=2.0
+656 - A=Vidmar/Parts | B=T | C=T | D=L8393 | E=2nd VLV lever | G=0.0
+657 - A=Vidmar/Parts | B=T | C=T | D=L8396 | E=VLV Base Assy  | G=0.0
+658 - A=Vidmar/Parts | B=T | C=T | D=L9467 | E=rubber stabilizer flip pads | G=0.0
+659 - A=SC20 | B=T | C=T | D=L9475 | E=Drawbar Hitch | G=0.0
+660 - B=F | C=F | D=LA344 | E=J4598 | G=1.0
+661 - B=T | C=T | D=LA435 | E=F4475 | G=0.0
+662 - B=T | C=T | D=LA526 | E=H0689 | G=1.0
+663 - B=F | C=T | E=H3340 | G=1.0
+664 - B=F | C=T | E=H3377 | G=1.0
+665 - B=F | C=F | D=LA535 | E=F2692 | G=1.0
+666 - B=T | C=T | E=F2976 | G=1.0
+667 - B=T | C=T | E=F2638 | G=1.0
+668 - B=T | C=T | E=F3373 | G=1.0
+669 - B=T | C=T | E=F3378 | G=1.0
+670 - B=T | C=F | D=LA545 | E=B1526 | G=1.0
+671 - B=T | C=T | E=B1561 | G=1.0
+672 - B=T | C=T | D=LA806
+673 - D=LA1056
+674 - B=T | C=T | E=A0079 | G=1.0
+675 - D=LA1065
+676 - B=T | C=T | E=G4957 | G=1.0
+677 - B=T | C=T | E=G5392 | G=1.0
+678 - B=T | C=T | D=LR1672 | E=2455307.0 | G=1.0
+679 - A=F1 | B=T | C=T | D=LX2945 | E=SKID SHOES & CUTTING EDGE | G=0.0
+680 - A=PR1 | B=T | C=T | D=LX2953 | E=Hose support kit | G=1.0
+681 - A=SC2 | B=T | C=T | D=LX2954 | E=T-FITTING KIT | G=3.0
+682 - B=T | C=T | D=LX2980 | E=64" snowblower | G=0.0
+683 - B=T | C=T | D=LX6971 | E=4-POINT HITCH & SUBFRAME | G=0.0
+684 - A=canopy stack | B=T | C=T | D=LX6972 | E=MID PTO DRIVELINE KIT | G=0.0
+685 - A=Vidmar/Parts | B=T | C=T | D=M1808 | E=3-POINT HITCH | G=1.0
+686 - B=T | C=T | D=M4029 | E=m5 backhoe mounting kit | G=0.0
+687 - A=SC20 | B=T | C=T | D=M7377 | E=LED Work Light | G=1.0
+688 - A=Vidmar/Parts | B=T | C=T | D=M7649 | E=Rear Wiper Kit | G=0.0
+689 - A=SC20 | B=T | C=T | D=M7964 | E=Front Work Light | G=1.0
+690 - A=SC20 | B=T | C=T | D=M7965 | G=1.0
+691 - A=SC | B=T | C=T | D=M7992 | G=1.0
+692 - A=canopy | B=T | C=T | D=M7993 | E=KSR ACCUMULATOR | G=1.0
+693 - A=Canopy | B=F | C=F | D=M6902 | E=VALVE KIT | G=1.0
+694 - B=T | C=T | D=M6906 | E=3RD FUNCTION VALVE | G=0.0 | K=all 3 installed on M5s
+695 - A=dock | B=T | C=T | D=M6909 | E=GRILLE GUARD | G=0.0 | K=all 3 installed on M5s
+696 - A=H6 | B=T | C=T | D=M9119 | E=rear defogger | G=1.0
+697 - A=SC3 | B=T | C=T | D=M9129 | E=Instructor Seat | G=1.0
+698 - A=PR1 | B=T | C=T | D=M9205 | E=air ride seat wiring harness  | G=2.0
+699 - A=Vidmar/Parts | B=T | C=T | D=M9270 | E=Suspension Set | G=0.0
+700 - A=buckets | B=T | C=T | D=B1673 | E=QUICK COUPLER | G=0.0
+701 - B=T | C=T | D=S6619C | E=forestry radiator guard | G=0.0
+702 - A=I6 | B=T | C=T | D=S6624 | E=Hydraulic Quick Hitch | G=2.0
+703 - A=PR1 | B=T | C=T | D=S6676 | G=1.0
+704 - A=PR1 | B=T | C=T | D=S6708 | E=SVL75-3 Telematics Kit | G=2.0
+705 - A=SC3 | B=T | C=T | D=S6763 | E=SVL/SSV hose guide bracket  | G=3.0
+706 - A=Vidmar/Parts | B=T | C=T | D=S6764 | E=LED Lamp Kit | G=1.0
+707 - A=Vidmar/Parts | B=T | C=T | D=S6780 | E=backup cam
+708 - A=Vidmar/Parts | B=T | C=T | D=S6855 | E=Grip Kit | G=2.0
+709 - A=office | B=T | C=T | D=S6856 | E=REVERSE FAN SVL97-3/110-3 | G=0.0 | I=POST MALONE 
+710 - A=SC7 | B=T | C=T | D=S6966 | G=1.0
+711 - A=SC7 | B=T | C=T | D=S6967 | G=1.0
+712 - A=PR | B=T | C=T | D=S6973 | G=4.0
+713 - A=H6 | B=T | C=T | D=S6976 | G=1.0
+714 - A=canopy | B=T | C=T | D=SD-600-1 | E=DROP SPREADER | G=0.0
+715 - A=I5 | B=T | C=T | D=TL1810 | G=1.0 | H=VICTOR | I=LEMON GROVE - 18049 | J=SOLD
+716 - A=Canopy | B=T | C=T | D=TL1811 (bucket) | E=3RD FUNCTION VALVE (bucket) | G=1.0
+717 - A=Blades | B=T | C=T | D=TL1748 | E=Bolt On Cutting Edge  | G=8.0
+718 - A=Blades | B=T | C=T | D=TL1756 | E=Bolt On Cutting Edge  | G=4.0
+719 - B=T | C=T | D=TL3431A | E=Bolt On Cutting Edge  | G=0.0
+720 - A=Canopy | B=T | C=T | D=TPR-020-1 | E=3-PT RECEIVER HITCH | G=0.0
+721 - A=SC19 | B=T | C=T | D=V4236 | G=1.0
+722 - A=SC19 | B=T | C=T | D=V4286 | G=2.0
+723 - D=V4308B | E=60" FRONT STRAIGHT BLADE | G=0.0
+724 - A=SC20 | B=T | C=T | D=V4322A | G=1.0
+725 - A=SC2 | B=T | C=T | D=V4407 | E=Material Flow Control Kit | G=1.0
+726 - A=Canopy | B=T | C=T | D=V5002 | E=3 cu ft spreader  | G=1.0
+727 - B=T | C=T | D=V5003-1 | G=0.0 | K=missing 2/4 - INSTALLED ON RTV FOR SKIP
+728 FFFFFF A=White Crates | B=T | C=T | D=V5004 | E=Drop Spreader  | G=0.0
+729 - A=Dock | B=T | C=T | D=V5005 | E=Spreader | G=2.0 | K=1 INSTALLED ON INTERMOUNTAIN HEALTHCARE
+730 - A=SC17 | B=T | C=T | D=V5007 | E=Blade-Hyd. Angulation Kit | G=4.0 | H=VICTOR | I=SUNPRO - 18196 | J=1 SOLD
+731 - A=canopy | B=T | C=T | D=V5008 | E=246488.0 | G=1.0
+732 - B=T | C=T | E=246487.0 | G=1.0 | H=VICTOR | I=SUNPRO - 18196
+733 FFFF00 B=F | C=F | D=V5060 | E=246340.0 | G=0.0
+734 - A=SC12/13 | B=T | C=T | D=V5232 | E=2nd Function hyd. valve kit | G=2.0 | K=one missing 8/5
+735 - A=SC8 | B=T | C=T | D=V5233 | E=hydraulic control conversion kit | G=7.0
+736 - B=T | C=T | D=V5250 | E=Broom & Blade edge poles | G=0.0
+737 - B=T | C=T | D=V5266 | E=66" Broom (PTO)  | G=1.0
+738 - A=canopy  | B=T | C=T | D=V5269 | E=BRUSH KIT | G=1.0
+739 - A=SC16/17 | B=T | C=T | D=V5272 | E=Auxiliary Hydraulic Pump D1105 | G=8.0 | H=VICTOR | I=SUNPRO - 18196 | J=1 SOLD
+740 - A=SC18/14 | B=T | C=T | D=V5273 | G=4.0 | H=VICTOR | I=SUNPRO - 18196 | J=1 SOLD
+741 - A=SC | B=T | C=T | D=V5289 | E=Front Quick Hitch  | G=2.0
+742 - D=V5290 | E=72" COMMERCIAL BLADE
+743 - B=T | C=T | G=0.0
+744 - D=V5291 | E=72" V Blade
+745 FFFFFF B=T | C=T | E=22210704.0 | G=1.0
+746 FFFFFF B=T | C=T | E=22210710.0 | G=1.0
+747 - B=T | C=T | E=22603916.0 | G=1.0
+748 - B=T | C=T | D=V5292A | G=0.0
+749 - D=V5295A | E=72" v blade
+750 - B=T | C=T | G=0.0
+751 - A=CANOPY | D=V5293B | E=4 PT HITCH & POWER UNIT
+752 - B=T | C=F
+753 - D=0.0 | E=RTV V-blade
+754 - B=T | C=T | D=V5296 | E=66" SNOW BLOWER | G=0.0
+755 - D=V5299B | E=PTO DRIVE & K-CONNECT
+756 - B=T | C=F
+757 - A=PR1 | B=T | C=T | D=V6721 | E=telematics harness rtv900/1100/1120/1140 | G=3.0
+758 - D=WB10 | E=Weight Bucket
+759 - B=T | C=T | E=2103667.0 | G=1.0
+760 - B=T | C=T | E=2103666.0 | G=1.0
+761 - B=T | C=T | D=AP-BB3096 | E=1170542K | G=1.0
+762 - A=Canopy  | D=AP-BR510 | E=Hydraulic Breaker
+763 - D=AP-BR3501 | E=1218901K | G=1.0
+764 - D=AP-BR3504 | E=1218922K | G=1.0
+765 - A=Canopy  | B=T | C=T | D=R07P Breaker | E= 07pa0589 | G=1.0
+766 - B=T | C=T | D=STB0554 | G=0.0
+767 - B=T | C=T | D=STB1596 | G=0.0
+768 - B=T | C=T | D=32200.0 | E=Spreader 250709301472 | G=1.0
+769 - A=canopy | B=T | C=T | D=35133-1 | E=RTV MOUNT | G=1.0
+770 - A=I8 | B=T | C=T | D=35162.0 | G=1.0
+771 - B=T | C=T | D=77760.0 | E=STRAIGHT BLADE 6' | G=0.0
+772 - B=T | C=T | D=77765.0 | E=BLADE ASSEMBLY | G=1.0
+773 - A=canopy | B=T | C=T | D=77860.0 | E=UTV STRAIGHT BIG BOX | G=0.0
+774 - B=T | C=T | D=77865.0 | E=RTV V- PLOW | G=0.0
+775 - A=canopy | B=T | C=T | D=SP-225 | E=ACCUSPREAD | G=0.0
+776 - A=Vidmar/parts | B=T | C=T | D=84988.0 | E=Shoe Assembly Kit | G=0.0
+777 - A=canopy  | B=T | C=T | D=85219.0 | E=POLY CUTTING EDGE 6' | G=1.0
+778 - A=Vidmar/parts | B=T | C=T | D=85800.0 | E=POWER GRIP CONTROL | G=0.0
+779 - D=103600.0 | E=BRUSH CUTTER
+780 - D=800045-KIT | E=BRUSH CUTTER COUPLER
+781 - B=T | C=T | D=WB306AN | E=Kx57 24" Frost Ripper | G=1.0 | K=Serial: 175046-40120-1
+782 - B=T | C=T | D=317-095A | E=9X2 AUGER BIT | G=2.0
+783 - B=T | C=T | D=317-098A | E=12X2 AUGER BIT | G=0.0
+784 - B=T | C=T | D=317-266A | E=18x2 Hex Hub Rock Auger | G=0.0
+785 - B=T | C=T | D=317-264A | E=12X2 ROCK AUGER ASSY | G=0.0
+786 - B=T | C=T | D=M4029 | E=BACKHOE MOUNTING KIT - M5 | G=0.0
+787 - B=T | C=T | D=76MHD185291 | E=18" HD BUCKET | G=1.0 | K=SN: 186652-80340-1
+788 - B=T | C=T | D=1MHD245292 | E=24" HD BUCKET | G=1.0 | K=SN: 186652-100380-1
+789 - B=T | C=T | D=WBR05862315292AN | E=24" FROST RIPPER KX040 | G=1.0 | K=SN: 189194-10000-1
+790 - B=T | C=T | D=WBR05862315306AN | E=24" FROST RIPPER KX057-5 | G=1.0 | K=SN: 189194-20040-1

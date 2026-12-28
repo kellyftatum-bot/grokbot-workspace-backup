@@ -1,0 +1,78 @@
+{
+  "run": "2026-11-20T12:10-07:00",
+  "account": "kelly@bec1.com",
+  "query": "from:noreply@fastfieldforms.com in:inbox has:attachment",
+  "result": "filed",
+  "inbox_found": 6,
+  "filed": [
+    {
+      "messageId": "1a1fa399fbd225e6",
+      "subject": "Machine Movement",
+      "date": "2026-11-20T18:30:41Z",
+      "filename": "Sandy,rtv520 ,32559,22605719.pdf",
+      "uploaded_as": "Sandy,rtv520 ,32559,22605719.pdf",
+      "size": 446672,
+      "driveId": "1dNg_gPsIW9a5nIfavzFHOTaziWymvXrw",
+      "reason": "new"
+    },
+    {
+      "messageId": "1a1fa3fa0e125237",
+      "subject": "Machine Movement",
+      "date": "2026-11-20T18:37:15Z",
+      "filename": "Sandy,rtv1100c,42807,.pdf",
+      "uploaded_as": "Sandy,rtv1100c,42807,.pdf",
+      "size": 533105,
+      "driveId": "1AZU0N-6T11FrVB2LHHiiv66UT3F_ef51",
+      "reason": "new"
+    },
+    {
+      "messageId": "1a1fa40b685b143a",
+      "subject": "Machine Movement",
+      "date": "2026-11-20T18:38:27Z",
+      "filename": "Sandy,rtv1100c,42807,.pdf",
+      "uploaded_as": "Sandy,rtv1100c,42807,_2026-11-20.pdf",
+      "size": 533103,
+      "driveId": "1_5SYuj0pUg0vKgx4o_JfGjNKKsmFGeDb",
+      "reason": "same name different size"
+    },
+    {
+      "messageId": "1a1fa419ece25ccc",
+      "subject": "Machine Movement",
+      "date": "2026-11-20T18:39:26Z",
+      "filename": "Sandy,rtv520 ,32559,22605719.pdf",
+      "uploaded_as": "Sandy,rtv520 ,32559,22605719_2026-11-20.pdf",
+      "size": 446163,
+      "driveId": "1UlkvanEJLEQyjwXfUB2vrx7Zl_cL3XHA",
+      "reason": "same name different size"
+    },
+    {
+      "messageId": "1a1fa42ef2104ef6",
+      "subject": "Machine Movement",
+      "date": "2026-11-20T18:40:52Z",
+      "filename": "Sandy,rtv520 ,32559,22605719.pdf",
+      "uploaded_as": "Sandy,rtv520 ,32559,22605719_2026-11-20_1a1fa42ef2104ef6.pdf",
+      "size": 446163,
+      "driveId": "1LyHs76Q0BhJDTM0w526ezfV17M_PXnso",
+      "reason": "dated name exists, different hash"
+    },
+    {
+      "messageId": "1a1fa43b0eb91348",
+      "subject": "Machine Movement",
+      "date": "2026-11-20T18:41:41Z",
+      "filename": "Sandy,rtv520 ,32559,22605719.pdf",
+      "uploaded_as": "Sandy,rtv520 ,32559,22605719_2026-11-20_1a1fa43b0eb91348.pdf",
+      "size": 446162,
+      "driveId": "1iumfimHjX8IvTEg51d0DxFK_OMvo-pkl",
+      "reason": "dated name exists, different size"
+    }
+  ],
+  "archived": [
+    "1a1fa399fbd225e6",
+    "1a1fa3fa0e125237",
+    "1a1fa40b685b143a",
+    "1a1fa419ece25ccc",
+    "1a1fa42ef2104ef6",
+    "1a1fa43b0eb91348"
+  ],
+  "notify_user": false
+}

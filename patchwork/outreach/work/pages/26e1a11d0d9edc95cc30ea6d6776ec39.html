@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mountain Crest Cabinet</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg: #fafafa;
+      --text: #333;
+      --card: #ffffff;
+      --header: #1f2937;
+      --footer: #111827;
+      --accent: #d97706;
+    }
+
+    body.dark {
+      --bg: #111827;
+      --text: #f3f4f6;
+      --card: #1f2937;
+      --header: #000000;
+      --footer: #000000;
+      --accent: #f59e0b;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      background: var(--header);
+      color: white;
+      padding: 20px 40px;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav img {
+      height: 60px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    #theme-toggle {
+      background: var(--accent);
+      border: none;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .hero {
+      background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('hero1.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 85vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .hero-content h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-content p {
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background: var(--accent);
+      color: white;
+      padding: 14px 28px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    section {
+      padding: 80px 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-size: 2.2rem;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .contact-info {
+      background: var(--card);
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    iframe {
+      width: 100%;
+      height: 320px;
+      border: 0;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: var(--footer);
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .nav-links,
+      nav ul {
+        flex-direction: column;
+      }
+
+      .hero-content h1 {
+        font-size: 2.3rem;
+      }
+
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 60px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+
+      <img
+        src="https://mtncrst.com/mountain_crest_logo-1024x529.png"
+        alt="Mountain Crest Cabinet Logo"
+      >
+
+      <div class="nav-links">
+
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="theme-toggle">🌙 Dark Mode</button>
+
+      </div>
+
+    </nav>
+  </header>
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>Custom Cabinetry Crafted With Precision and Care</h1>
+
+      <p>
+        Beautiful kitchens, bathrooms, and custom woodwork
+        designed for your home.
+      </p>
+
+      <a class="btn" href="gallery.html">View Gallery</a>
+
+    </div>
+
+  </section>
+
+  <section id="about" class="about">
+
+    <h2>About Mountain Crest Cabinet</h2>
+
+    <p>
+      Mountain Crest Cabinet is a family owned local business. We specialize in custom cabinetry
+      and installation solutions for residential spaces.
+      Our team is dedicated to exceptional craftsmanship, elegant design,
+      and customer satisfaction.
+      We have been manufacturing cabinets since 1981. All wood products used in our cabinets are from trees grown in the United States of America. All trees are from new growth forests that are regenerative and responsibly managed to ensure future healthy forests.
+    </p>
+
+  </section>
+
+  <section id="contact" class="contact">
+
+    <h2>Contact Us</h2>
+
+    <div class="contact-container">
+
+      <div class="contact-info">
+
+        <h3>Mountain Crest Cabinet</h3>
+
+        <p>
+          <strong>Phone:</strong><br>
+          <a href="tel:+18012807070">(801) 280-7070</a>
+        </p>
+
+        <p>
+          <strong>Address:</strong><br>
+          5404 W Old Bingham Hwy<br>
+          West Jordan, UT 84088
+        </p>
+
+        <p>
+          <strong>Website:</strong><br>
+          <a href="https://www.mtncrst.com/" target="_blank">
+            www.mtncrst.com
+          </a>
+        </p>
+
+      </div>
+
+      <div>
+
+        <iframe
+          src="https://www.google.com/maps?q=5404+W+Old+Bingham+Hwy+West+Jordan+UT+84088&output=embed">
+        </iframe>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+  <div style="margin-bottom: 15px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+    <a href="https://www.instagram.com/mountaincrestcabinet" target="_blank" style="color: #f4b400; text-decoration: none; font-weight: bold;"><img src="Instagram_Glyph_Gradient.png" alt="Instagram" height="20" widtch="20"> Instagram</a>
+    <a href="https://www.facebook.com/MtnCrestCabinet" target="_blank" style="color: #f4b400; text-decoration: none; font-weight: bold;"><img src="Facebook_Logo_Primary.png" alt="Facebook" height="20" widtch="20"> Facebook</a>
+    <a href="https://www.houzz.com/pro/mountaincrestutah" target="_blank" style="color: #f4b400; text-decoration: none; font-weight: bold;"><img src="social_squircle_green_128px.png" alt="Houzz" height="20" widtch="20"> Houzz</a>
+  </div>
+    <p>© 2026 Mountain Crest Cabinet. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+
+    if (localStorage.getItem('theme') === 'dark') {
+      document.body.classList.add('dark');
+      toggleBtn.textContent = '☀️ Light Mode';
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+
+      if (document.body.classList.contains('dark')) {
+        localStorage.setItem('theme', 'dark');
+        toggleBtn.textContent = '☀️ Light Mode';
+      } else {
+        localStorage.setItem('theme', 'light');
+        toggleBtn.textContent = '🌙 Dark Mode';
+      }
+    });
+  </script>
+
+</body>
+</html>

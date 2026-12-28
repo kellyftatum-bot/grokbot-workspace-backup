@@ -1,0 +1,108 @@
+#1 [SOLD_ONLY] PDF Sandy AFS SSV75PHRC KBCZ141CVSGJ44336 :: Sold Sheet  r2126
+#2 [SOLD_ONLY] PDF Sandy Sales Order KX040-4R1A KBCDZ15CHR3G55016 :: Sold Sheet  r1663
+#3 [SOLD_ONLY] PDF Springville AFS SSV75HRC KBCZ141CHPJK33693 :: Sold Sheet  r2127
+#9 [SOLD_ONLY] PDF St George Sales Order U27-4R1 KBCGH12CKPZA44408 :: Sold Sheet  r1065
+#13 [EQ_ATTACH+LOOSE] PDF Sandy AFS BB1248 1170542K :: Sandy Equipment r131 || Sandy r758 st='On Hand' part='AP-BB3096' ser='1170542K' qty='1.0' br='Sandy' cust=''
+#18 [LOOSE] PDF St George Sales Order BH92 C5185 :: St. George r221 st='On Hand' part='BH92' ser='C5185' qty='' br='St. George' cust=''
+#21 [LOOSE] PDF Sandy AFS R02P 07PA0589 :: Sandy r762 st='On Hand' part='R07P Breaker' ser='07pa0589' qty='1.0' br='Sandy' cust=''
+#25 [LOOSE] PDF Sandy AFS V5291 22210704 :: Sandy r742 st='On Hand' part='V5291' ser='22210704' qty='1.0' br='Sandy' cust=''
+#28 [EQ_ATTACH+LOOSE] PDF Sandy Sales Order V5008 246487 :: Sandy Equipment r150 || Sandy r729 st='On Hand' part='V5008' ser='246487' qty='1.0' br='Sandy' cust='SUNPRO - 18196'
+#29 [SOLD_ONLY] PDF Sandy AFS RCK72R-F36 14474 :: Sold Sheet  r1949
+#35 [LOOSE +SOLD] PDF Sandy AFS 77765 2.50717E+16 :: Sandy r769 st='On Hand' part='77765' ser='' qty='1.0' br='Sandy' cust='' || Sold Sheet  r499 || Sold Sheet  r500 || Sold Sheet  r1444 || Sold Sheet  r1537
+#37 [LOOSE] PDF Sandy AFS V5291 22603916 :: Sandy r744 st='On Hand' part='V5291' ser='22603916' qty='1.0' br='Sandy' cust=''
+#38 [LOOSE] PDF Sandy Sales Order BX2814A 22606529 :: Sandy r551 st='On Hand' part='BX2814A' ser='22606529' qty='1.0' br='Sandy' cust=''
+#40 [LOOSE] PDF Sandy AFS F2535D 22102737 :: Sandy r570 st='On Hand' part='F2535D' ser='22102737' qty='1.0' br='Sandy' cust=''
+#41 [SOLD_ONLY] PDF Sandy AFS V5291 22210711 :: Sold Sheet  r1820
+#42 [LOOSE] PDF Sandy AFS V5291 22210710 :: Sandy r743 st='On Hand' part='V5291' ser='22210710' qty='1.0' br='Sandy' cust=''
+#56 [LOOSE] PDF Sandy AFS AP-SSP1596 1192854K :: Sandy r483 st='On Hand' part='AP-SSP1596' ser='1192854K' qty='1.0' br='Sandy' cust=''
+#57 [LOOSE] PDF Sandy AFS AP-SSP1596 1192656K :: Sandy r482 st='On Hand' part='AP-SSP1596' ser='1192656K' qty='1.0' br='Sandy' cust=''
+#59 [SOLD_ONLY] PDF Sandy AFS K7921 K7921-202694 :: Sold Sheet  r1858
+#62 [LOOSE] PDF Sandy AFS 900338 1185669 :: Sandy r362 st='On Hand' part='Erskine' ser='1185669' qty='1.0' br='Sandy' cust=''
+#63 [LOOSE] PDF Sandy AFS 900338 1185670 :: Sandy r361 st='On Hand' part='Erskine' ser='1185670' qty='1.0' br='Sandy' cust='transfer to SPR for show'
+#65 [LOOSE +SOLD] PDF Sandy AFS 300168 1176016 :: Sold Sheet  r590 || Sold Sheet  r2179 || Springville r187 st='False' part='True' ser='' qty='SN# 1176016' br='' cust=''
+#66 [LOOSE] PDF Sandy AFS 300168 1175229 :: Sandy r487 st='On Hand' part='Erskine' ser='1175229' qty='1.0' br='Sandy' cust=''
+#67 [SOLD_ONLY] PDF Sandy AFS RTR1242 2266870 :: Sold Sheet  r1707
+#70 [SOLD_ONLY] PDF Sandy AFS AP-HD80HC AP-HD80HC-1002 :: Sold Sheet  r495
+#75 [LOOSE] PDF Sandy AFS RTA1258 2461665 :: St. George r204 st='On Hand' part='RTA1258' ser='2461665' qty='' br='St. George' cust='Trans from Sandy 6/3/2026'
+#77 [LOOSE] PDF Sandy AFS 900338 1187494 :: Sandy r365 st='On Hand' part='Erskine' ser='1187494' qty='1.0' br='Sandy' cust=''
+#78 [LOOSE] PDF Sandy AFS 900338 1187508 :: Sandy r366 st='On Hand' part='Erskine' ser='1187508' qty='1.0' br='Sandy' cust=''
+#79 [LOOSE] PDF Sandy AFS 900338 1187493 :: Sandy r367 st='On Hand' part='Erskine' ser='1187493' qty='1.0' br='Sandy' cust=''
+#80 [EQ_ATTACH+LOOSE] PDF Sandy AFS 900338 1187507 :: Sandy Equipment r69 || Sandy r364 st='On Hand' part='Erskine' ser='1187507' qty='1.0' br='Sandy' cust=''
+#81 [LOOSE] PDF Sandy AFS 900338 1187495 :: Sandy r363 st='On Hand' part='Erskine' ser='1187495' qty='1.0' br='Sandy' cust=''
+#84 [LOOSE] PDF Sandy AFS RTA1250 2451794 :: Sandy r381 st='On Hand' part='RTA1250' ser='2451794' qty='1.0' br='Sandy' cust=''
+#85 [LOOSE] PDF Sandy AFS RTA1250 2451938 :: Sandy r380 st='On Hand' part='RTA1250' ser='2451938' qty='1.0' br='Sandy' cust=''
+#86 [LOOSE] PDF Sandy AFS BB2584 2444006 :: Sandy r519 st='On Hand' part='BB2584' ser='2444006' qty='1.0' br='Sandy' cust=''
+#90 [LOOSE +SOLD] PDF Sandy AFS APHD80LC 2381036 :: Sandy r431 st='On Hand' part='AP-HD80LC' ser='2381036' qty='1.0' br='Sandy' cust='' || Sold Sheet  r1846
+#91 [SOLD_ONLY] PDF Sandy Sales Order AP-HD84LC 1140456K :: Sold Sheet  r2051
+#92 [SOLD_ONLY] PDF Sandy Sales Order AP-HD84LC 1140457K :: Sold Sheet  r2050
+#93 [SOLD_ONLY] PDF Sandy Sales Order AP-HD80LC 2397935 :: Sold Sheet  r2123
+#99 [EQ_ATTACH+LOOSE] PDF Sandy AFS APHD80LC 2166288 :: St. George Equipment r86 || St. George r227 st='' part='AP-HD80LC' ser='2166288' qty='' br='St. George' cust=''
+#101 [LOOSE] PDF Sandy AFS PFL6448 2186592 :: Sandy r464 st='On Hand' part='PFL6448' ser='2186592' qty='1.0' br='Sandy' cust=''
+#102 [LOOSE] PDF Sandy Sales Order PFL6448 2095071 :: Sandy r462 st='Sold' part='PFL6448' ser='2095071' qty='1.0' br='Sandy' cust=''
+#103 [LOOSE +SOLD] PDF Sandy AFS PFL6448 2095072 :: Sandy r463 st='On Hand' part='PFL6448' ser='2095072' qty='1.0' br='Sandy' cust='' || Sold Sheet  r775
+#104 [LOOSE] PDF Sandy AFS RCR1260 2373880 :: Sandy r387 st='On Hand' part='RCR1260' ser='2373880' qty='1.0' br='Sandy' cust=''
+#105 [SOLD_ONLY] PDF Sandy AFS K7426 K7426-2001 :: Sold Sheet  r1351
+#110 [LOOSE] PDF St George AFS K7876 K7876-1002 :: St. George r80 st='On Hand' part='K7876' ser='K7876-1002' qty='' br='St. George' cust=''
+#113 [SOLD_ONLY] PDF Sandy Sales Order APHD74LC 2380393 :: Sold Sheet  r2173
+#114 [SOLD_ONLY] PDF Sandy AFS AP-HD74LC 2442229 :: Sold Sheet  r1506
+#115 [SOLD_ONLY] PDF Sandy AFS AP-HD74LC 2458542 :: Sold Sheet  r2135
+#116 [SOLD_ONLY] PDF Sandy Sales Order AP-HD68LC 2460094 :: Sold Sheet  r2004
+#121 [LOOSE +SOLD] PDF Sandy AFS LR1672 2455307 :: Sandy r675 st='On Hand' part='LR1672' ser='2455307' qty='1.0' br='Sandy' cust='' || Sold Sheet  r908
+#125 [SOLD_ONLY] PDF Sandy AFS K7968 K7968-1001 :: Sold Sheet  r653
+#135 [LOOSE] PDF Sandy AFS K7254 K7254-104 :: Sandy r252 st='On Hand' part='K7254' ser='K7254-104' qty='1.0' br='Sandy' cust=''
+#141 [LOOSE] PDF Sandy AFS PD15 2012102 :: Sandy r403 st='' part='PD15' ser='2012102' qty='1.0' br='Sandy' cust=''
+#142 [LOOSE] PDF Sandy AFS PD15 2011747 :: St. George r214 st='On Hand' part='PD15' ser='2011747' qty='' br='St. George' cust=''
+#143 [LOOSE] PDF Springville AFS AP-PFL4648 1201579K :: St. George r285 st='Unclear - Date in Status Column' part='AP-PFL4648' ser='1201579K' qty='' br='St. George' cust=''
+#145 [LOOSE] PDF Sandy AFS HK01-3 32079 :: St. George r20 st='On Hand' part='HK01-3' ser='HK01-3-32079' qty='1.0' br='St. George' cust=''
+#146 [LOOSE] PDF Sandy AFS HK01-3 32077 :: St. George r21 st='On Hand' part='HK01-3' ser='HK01-3-32077' qty='1.0' br='St. George' cust=''
+#150 [LOOSE] PDF Sandy AFS AP-PFL4648 1194161K :: Springville r182 st='False' part='True' ser='' qty='1194161K' br='1.0' cust=''
+#151 [LOOSE] PDF Sandy AFS AP-PFL4648 1194160K :: Springville r181 st='False' part='True' ser='' qty='1194160K' br='1.0' cust=''
+#152 [LOOSE] PDF Sandy AFS AP-PFL4648 1194159K :: Springville r180 st='False' part='True' ser='' qty='1194159K' br='1.0' cust=''
+#153 [LOOSE] PDF Sandy AFS FSP700 2067628 :: Sandy r406 st='On Hand' part='FSP700' ser='2067628' qty='1.0' br='Sandy' cust=''
+#156 [SOLD_ONLY] PDF Sandy AFS HK01-3 32071 :: Sold Sheet  r1574
+#160 [LOOSE] PDF Sandy AFS PD10 2252788 :: Sandy r400 st='' part='PD10' ser='2252788' qty='1.0' br='Sandy' cust=''
+#161 [LOOSE] PDF Sandy AFS PD10 2252787 :: Sandy r401 st='On Hand' part='PD10' ser='2252787' qty='1.0' br='Sandy' cust=''
+#162 [LOOSE] PDF Sandy AFS RB1660 2295553 :: Sandy r415 st='On Hand' part='RB1660' ser='2295553' qty='1.0' br='Sandy' cust=''
+#167 [LOOSE] PDF Sandy AFS ST01-2 31778 :: Sandy r5 st='On Hand' part='ST01-2' ser='31778' qty='1.0' br='Sandy' cust=''
+#168 [LOOSE] PDF Sandy AFS ST01-2 31777 :: Sandy r4 st='On Hand' part='ST01-2' ser='31777' qty='1.0' br='Sandy' cust=''
+#171 [LOOSE] PDF Sandy AFS K7252 K7252-107 :: Sandy r243 st='On Hand' part='K7252' ser='K7252-107' qty='1.0' br='Sandy' cust=''
+#172 [LOOSE] PDF Sandy AFS K7252 K7252-106 :: Sandy r242 st='On Hand' part='K7252' ser='K7252-106' qty='1.0' br='Sandy' cust=''
+#173 [LOOSE] PDF Sandy AFS K7252 K7252-105 :: Sandy r241 st='On Hand' part='K7252' ser='K7252-105' qty='1.0' br='Sandy' cust=''
+#175 [LOOSE] PDF Sandy AFS K7252 K7252-103 :: Sandy r240 st='On Hand' part='K7252' ser='K7252-103' qty='1.0' br='Sandy' cust=''
+#177 [LOOSE] PDF Sandy AFS FSP500 2446969 :: Sandy r407 st='' part='FSP500' ser='2446969' qty='1.0' br='Sandy' cust=''
+#178 [LOOSE] PDF Sandy AFS RB1672 2338112 :: St. George r205 st='On Hand' part='RB1672' ser='2338112' qty='' br='St. George' cust='Trans from Sandy 6/3/2026'
+#179 [LOOSE] PDF Sandy AFS PFL2042 2451099 :: Sandy r467 st='On Hand' part='PFL2042' ser='2451099' qty='1.0' br='Sandy' cust=''
+#180 [LOOSE +SOLD] PDF Sandy AFS PFL2042 2451100 :: Sandy r466 st='On Hand' part='PFL2042' ser='2451100' qty='1.0' br='Sandy' cust='' || Sold Sheet  r1975
+#182 [SOLD_ONLY] PDF Sandy AFS K7872A 2520926 :: Sold Sheet  r1922
+#183 [LOOSE] PDF Sandy AFS ST01-2 31570 :: Sandy r7 st='On Hand' part='ST01-2' ser='31570' qty='1.0' br='Sandy' cust=''
+#185 [LOOSE] PDF Sandy AFS ST01-2 31901 :: Sandy r6 st='On Hand' part='ST01-2' ser='31901' qty='1.0' br='Sandy' cust=''
+#186 [LOOSE +SOLD] PDF Sandy AFS ST01-2 31900 :: Sold Sheet  r1639 || Sold Sheet  r1639 || St. George r4 st='On Hand' part='ST01-2' ser='ST01-2-31900' qty='' br='St. George' cust=''
+#187 [LOOSE] PDF Sandy AFS FSP500 2447024 :: Sandy r410 st='On Hand' part='FSP500' ser='2447024' qty='1.0' br='Sandy' cust=''
+#188 [LOOSE] PDF Sandy AFS FSP500 2447023 :: Sandy r409 st='On Hand' part='FSP500' ser='2447023' qty='1.0' br='Sandy' cust=''
+#189 [LOOSE] PDF Sandy AFS FSP500 2447022 :: Sandy r408 st='On Hand' part='FSP500' ser='2447022' qty='1.0' br='Sandy' cust=''
+#191 [LOOSE] PDF Sandy AFS BB1254 2505379 :: St. George r180 st='On Hand' part='BB1254' ser='2505379' qty='' br='St. George' cust=''
+#193 [LOOSE] PDF Sandy AFS BS30 2435086 :: Sandy r378 st='On Hand' part='BS30' ser='2435086' qty='1.0' br='Sandy' cust=''
+#199 [LOOSE] PDF Springville AFS BS20 2479384 :: St. George r168 st='Unclear - Date in Status Column' part='BS20' ser='2479384' qty='' br='St. George' cust=''
+#200 [LOOSE] PDF Sandy AFS BB1248 2378412 :: Sandy r514 st='On Hand' part='BB1248' ser='2378412' qty='1.0' br='Sandy' cust=''
+#202 [LOOSE] PDF Sandy AFS RB0560 2450045 :: St. George r189 st='On Hand' part='RB0560' ser='2450045' qty='' br='St. George' cust=''
+#203 [LOOSE +SOLD] PDF Sandy Sales Order AP-CPF1236 1220971K :: Sold Sheet  r2097 || St. George r158 st='On Hand' part='AP-CPF-1236' ser='1220971K' qty='1.0' br='St. George' cust='Transfer to STG for SO- 3'
+#205 [LOOSE] PDF Sandy AFS RB0560 2457324 :: St. George r192 st='On Hand' part='RB0560' ser='2457324' qty='' br='St. George' cust='Trans from Sandy 6/3/2026'
+#217 [LOOSE] PDF Sandy AFS PFL1242 2449974 :: St. George r260 st='On Hand' part='PFL1242' ser='2449974' qty='' br='St. George' cust=''
+#218 [LOOSE] PDF Sandy AFS PFL1242 2449973 :: St. George r259 st='On Hand' part='PFL1242' ser='2449973' qty='' br='St. George' cust=''
+#219 [LOOSE] PDF Sandy AFS PFL1242 2449972 :: St. George r256 st='On Hand' part='PFL1242' ser='2449972' qty='' br='St. George' cust=''
+#222 [LOOSE] PDF Sandy AFS WB10 2103667 :: Sandy r756 st='On Hand' part='WB10' ser='2103667' qty='1.0' br='Sandy' cust=''
+#223 [LOOSE] PDF Sandy AFS WB10 2103666 :: Sandy r757 st='On Hand' part='WB10' ser='2103666' qty='1.0' br='Sandy' cust=''
+#227 [LOOSE] PDF Sandy AFS RB1672 2475033 :: Sandy r421 st='On Hand' part='RB0560' ser='2475033' qty='1.0' br='Sandy' cust=''
+#233 [LOOSE] PDF Sandy AFS 85219 85219 :: Sandy r774 st='On Hand' part='85219' ser='' qty='1.0' br='Sandy' cust=''
+#236 [LOOSE] PDF Sandy AFS QH16 2019140 :: Sandy r399 st='On Hand' part='QH16' ser='2019140' qty='1.0' br='Sandy' cust=''
+#237 [LOOSE] PDF Sandy AFS QH16 2019141 :: Sandy r398 st='On Hand' part='QH16' ser='2019141' qty='1.0' br='Sandy' cust=''
+#238 [LOOSE] PDF Sandy AFS QH16 2019142 :: Sandy r397 st='' part='QH16' ser='2019142' qty='1.0' br='Sandy' cust=''
+#261 [LOOSE] PDF Sandy AFS QH05 2363989 :: St. George r173 st='On Hand' part='QH05' ser='2363989' qty='' br='St. George' cust='transferred from sandy'
+#262 [LOOSE] PDF Sandy AFS QH05 2363996 :: Sandy r391 st='On Hand' part='QH05' ser='2363996' qty='1.0' br='Sandy' cust=''
+#263 [LOOSE] PDF Sandy AFS QH05 2364000 :: Sandy r395 st='On Hand' part='QH05' ser='2364000' qty='1.0' br='Sandy' cust=''
+#264 [LOOSE] PDF Sandy AFS QH05 2363998 :: Sandy r393 st='On Hand' part='QH05' ser='2363998' qty='1.0' br='Sandy' cust=''
+#265 [LOOSE] PDF Sandy AFS QH05 2363997 :: Sandy r392 st='On Hand' part='QH05' ser='2363997' qty='1.0' br='Sandy' cust=''
+#266 [LOOSE] PDF Sandy AFS QH05 2363999 :: Sandy r394 st='On Hand' part='QH05' ser='2363999' qty='1.0' br='Sandy' cust=''
+#267 [LOOSE] PDF Sandy AFS QH05 2363995 :: Sandy r390 st='On Hand' part='QH05' ser='2363995' qty='1.0' br='Sandy' cust=''
+#268 [LOOSE] PDF Sandy AFS QH05 2363991 :: St. George r171 st='On Hand' part='QH05' ser='2363991' qty='' br='St. George' cust='BX Quick Hitch'
+#269 [LOOSE] PDF Sandy AFS QH05 2363992 :: St. George r172 st='On Hand' part='QH05' ser='2363992' qty='' br='St. George' cust='BX Quick Hitch'

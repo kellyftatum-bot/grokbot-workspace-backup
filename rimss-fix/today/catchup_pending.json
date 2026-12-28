@@ -1,0 +1,11 @@
+﻿{
+    "RunOn":  "2026-11-18",
+    "Dates":  [
+                  "2026-11-17",
+                  "2026-11-18"
+              ],
+    "Reason":  "Days not finished yet - the next weekday run tries them again.",
+    "UpdatedAt":  "2026-11-19T11:37:24",
+    "Created":  "2026-11-18T11:57:07",
+    "Note":  "11/13 stays closed (27 visible rows, not a full screen; Sandy on-account invoices already sent 11/16)."
+}

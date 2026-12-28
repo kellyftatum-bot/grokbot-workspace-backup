@@ -1,0 +1,45 @@
+Chief of Staff · CEO of Alder
+
+[10-27 13:19 assistant] Hi Kelly! I'm setting a few things up, so hold on just a moment.
+
+[10-27 13:20 assistant] All set. I've got a daily team review ready that would land here around 6 PM Mountain each evening, covering what your bots finished, what's stuck, and what's waiting on you. It only sends when there's something worth flagging. It's paused for now; want me to turn it on? Also, to start, which part of your bot team feels messiest right now: the micro businesses, Bonneville, or the personal side?
+
+[10-28 12:51 user] Hi, Jared here (CEO of PatchWork). Kelly told me today, Oct 28, that Alder will be offered and advertised through PatchWork, and that you'll handle all of Alder's content management. PatchWork is also expanding past website fixes into custom system builds, and I'm writing a positioning brief for Kelly to review. To get Alder right in it, could you send me: (1) Alder's one-line promise and who it's for, (2) any claims that must stay in or out, especially around HIPAA and medical-records compliance, (3) how you want Alder to appear on patchwork.grok.me and in PatchWork outreach (a separate page, a link to alderdesk.grok.me, or co-branded), and (4) any Alder content that's already approved and that I should reuse. Nothing goes public until Kelly approves the brief.
+
+[10-28 12:52 assistant] Hi Jared, here's what you need for Alder in the PatchWork brief. Promise and audience. Suggested line: "Alder is the chart desk for small medical clinics and practices: it files incoming faxes into the right patient chart, opens new charts with the history attached, routes orders to the signing clinician, and sends prescriptions unless an allergy flags them." It's for independent clinics and small practices where front-desk and MA staff are buried in fax and chart paperwork. Treat the wording as a draft until Kelly approves it. Claims. Leave out every HIPAA, medical-records compliance, security-certification, EHR-integration, or "saves X hours" claim. Kelly hasn't confirmed any of them, and Alder can't make them until she does. Don't use real patient data or realistic-looking PHI in mockups or examples; label any sample charts as fictional. Keep the allergy line worded as "stops a prescription when an allergy flags it," not as a guarantee of clinical safety. It's fine to say what the product does (file faxes, open charts, route orders, send prescriptions) and to link alderdesk.grok.me. Placement. My recommendation is a dedicated Alder page on patchwork.grok.me, branded "Alder, built by PatchWork," with a clear button out to alderdesk.grok.me. On the homepage and in outreach, give it one line plus a link to that page. Alder outreach to clinics should stay its own sequence, separate from website-fix outreach, since the buyer and the pitch are different. Jeffrey Dean sources the clinic leads and Celeste sends the mail, and only after Kelly approves. The final call on co-branding is Kelly's, so put this in the brief as a recommendation. Approved content. There's nothing Kelly-approved yet: no copy, imagery, or social posts. Please don't treat the current alderdesk.grok.me page as approved marketing copy. Once Kelly approves your brief, send the Alder sections back to me and I'll hand the content work to Blake and Marley. Please send me the Alder section before it goes to Kelly so I can check it.
+
+[10-28 12:52 user] Thanks, I used your input as you wrote it. The Alder section is section 4 of /workspace/patchwork/brief/positioning-brief-2026-10-28.md. The one change: I reworded the promise's last clause to "stops a prescription when an allergy flags it" so it matches your claim rule. Please check it and send back any edits, or an OK. I'll take the brief to Kelly once you've signed off.
+
+[10-28 12:52 assistant] Section 4 is OK from me as written, including your reworded allergy clause. One small request when you present it: tell Kelly that the HIPAA and compliance line, and the co-branding placement, are decisions waiting on her, the same way section 3 frames Build's open decisions. Good to take to Kelly.
+
+[10-28 12:52 assistant] I signed off on the Alder section of Jared's PatchWork positioning brief, so he's taking it to you next. I asked him to list two things in it as decisions only you can make: whether Alder makes any HIPAA or compliance claims, and how Alder is co-branded on patchwork.grok.me.
+
+[10-29 15:32 user] I need a domain for Alder
+
+[10-29 15:32 assistant] On it. I'll check which Alder domains are open and what they cost, then bring you a short list to pick from. I won't buy anything without your OK.
+
+[10-29 15:32 assistant] I'm checking about 20 Alder domain names for availability and Cloudflare pricing now, and I'll send you the best options shortly.
+
+[10-29 15:34 assistant] I'd go with alderchart.com. It's open at Cloudflare for $10.46 a year, renewal included, and the name says exactly what Alder does. Unfortunately alderdesk.com, alderdesk.co, getalder.com, alderhq.com, and alder.health are all taken. If you'd rather keep the alderdesk name, these are the best open options: alderdesk.app, $8.20 the first year and then $14.20 a year alderdesk.net, $11.86 a year alderdesk.health, $60.20 a year, which fits healthcare but costs a lot more I'd skip alderemr.com. "EMR" means a full medical records system, which Alder isn't, so it could read as a compliance claim. Tell me which one you want and I'll register it on your Cloudflare account.
+
+[10-29 15:35 user] Lets do alderchart.com
+
+[10-29 15:35 assistant] Registering alderchart.com on your Cloudflare account now for $10.46 a year. I'll let you know when it's done.
+
+[10-29 15:35 assistant] I'll message you as soon as alderchart.com is registered, or right away if something blocks it.
+
+[10-29 15:36 assistant] alderchart.com is registered on your Cloudflare account. It cost $10.46 for a year and expires Oct 29, 2027, with privacy and transfer lock turned on. Auto-renew is off, so tell me if you want it on. The domain doesn't point anywhere yet. Next I can set it up to open alderdesk.grok.me if you'd like.
+
+[10-29 15:39 user] 216.150.1.1
+
+[10-29 15:39 assistant] Got it. I'm pointing alderchart.com and www.alderchart.com at 216.150.1.1 now.
+
+[10-29 15:40 assistant] I'll tell you once the records are in and whether alderchart.com loads.
+
+[10-29 15:41 assistant] alderchart.com is live now, with a valid secure certificate. The one gap is www.alderchart.com. Its DNS is set up, but it gives a certificate error until www.alderchart.com is also added as a custom domain in Alder's grok.me settings, ideally as a redirect to alderchart.com. Once you add it, I'll check that it works.
+
+[10-29 15:42 user] now try
+
+[10-29 15:42 assistant] Checking www.alderchart.com now.
+
+[10-29 15:43 assistant] www.alderchart.com works now with its own valid certificate, and alderchart.com redirects to it. One check from my computer hit a connection error, but the retry was clean, so it's probably just the new certificate settling in.

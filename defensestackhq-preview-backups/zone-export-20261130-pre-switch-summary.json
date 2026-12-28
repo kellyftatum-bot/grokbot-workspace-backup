@@ -1,0 +1,149 @@
+{
+  "exported_at": "2026-11-30T17:37:07.134Z",
+  "note": "Fresh pre-production-switch export. Zone defensestackhq.com only. Other zones were listed but not modified.",
+  "zone": {
+    "id": "ac7a8e37e21314c5c44d89a994e2fde5",
+    "name": "defensestackhq.com",
+    "status": "active",
+    "name_servers": [
+      "chase.ns.cloudflare.com",
+      "gina.ns.cloudflare.com"
+    ],
+    "plan": "Free Website"
+  },
+  "dns": [
+    {
+      "id": "c95f4773d592b58f2bc1ca2541c9ab67",
+      "name": "defensestackhq.com",
+      "type": "A",
+      "content": "216.150.1.1",
+      "proxied": false,
+      "ttl": 300,
+      "comment": "New Grok app 2026-10-30"
+    },
+    {
+      "id": "b394ba8a01ce25c751dc723ac7631d4d",
+      "name": "www.defensestackhq.com",
+      "type": "A",
+      "content": "216.150.1.1",
+      "proxied": false,
+      "ttl": 300,
+      "comment": "New Grok app 2026-10-30"
+    },
+    {
+      "id": "0a58639ad9809bbb0beff6238a65b84e",
+      "name": "defensestackhq.com",
+      "type": "TXT",
+      "content": "\"google-site-verification=2rGgSHZ4IU5-0HHAPupKG3dU62dkO-vu3BIv4uT5dy4\"",
+      "proxied": false,
+      "ttl": 1,
+      "comment": null
+    }
+  ],
+  "pagerules": [],
+  "workers_routes": [],
+  "workers_domains_on_this_zone": [],
+  "rollback_apex_www": [
+    {
+      "action": "restore A records to Vercel",
+      "records": [
+        {
+          "name": "defensestackhq.com",
+          "type": "A",
+          "content": "216.150.1.1",
+          "proxied": false,
+          "ttl": 300,
+          "comment": "New Grok app 2026-10-30",
+          "previous_id": "c95f4773d592b58f2bc1ca2541c9ab67"
+        },
+        {
+          "name": "www.defensestackhq.com",
+          "type": "A",
+          "content": "216.150.1.1",
+          "proxied": false,
+          "ttl": 300,
+          "comment": "New Grok app 2026-10-30",
+          "previous_id": "b394ba8a01ce25c751dc723ac7631d4d"
+        }
+      ]
+    },
+    {
+      "action": "if Workers custom domains were added for this zone, delete those domain attachments and do not touch patchworkslc.com domains"
+    }
+  ],
+  "oct30_backup": {
+    "path": "/workspace/defensestack/dns-backup-20261030.json",
+    "copy": "/workspace/defensestackhq-preview-backups/dns-backup-20261030.json",
+    "clean_copy": "/workspace/defensestackhq-preview-backups/dns-backup-20261030.clean.json",
+    "readable": true,
+    "note": "Older backup from when apex/www were AAAA 100:: proxied and Workers custom domains pointed at the defensestack worker. That is NOT the current live state. Current live is Vercel 216.150.1.1 DNS-only."
+  },
+  "ssl_and_https": {
+    "ssl": {
+      "value": "full",
+      "editable": true
+    },
+    "always_use_https": {
+      "value": "off",
+      "editable": true
+    },
+    "automatic_https_rewrites": {
+      "value": "on",
+      "editable": true
+    },
+    "min_tls_version": {
+      "value": "1.0",
+      "editable": true
+    },
+    "tls_1_3": {
+      "value": "on",
+      "editable": true
+    },
+    "opportunistic_encryption": {
+      "value": "on",
+      "editable": true
+    },
+    "security_header": {
+      "value": {
+        "strict_transport_security": {
+          "enabled": false,
+          "max_age": 0,
+          "include_subdomains": false,
+          "preload": false,
+          "nosniff": false
+        }
+      },
+      "editable": true
+    },
+    "https_redirects": {
+      "value": null,
+      "editable": null
+    },
+    "http2": {
+      "value": "on",
+      "editable": false
+    },
+    "http3": {
+      "value": "on",
+      "editable": true
+    },
+    "always_online": {
+      "value": "off",
+      "editable": true
+    },
+    "browser_check": {
+      "value": "on",
+      "editable": true
+    },
+    "security_level": {
+      "value": "medium",
+      "editable": true
+    },
+    "ssl_recommender": {
+      "value": null,
+      "editable": null
+    }
+  },
+  "custom_rulesets": [],
+  "redirect_entrypoints": {}
+}

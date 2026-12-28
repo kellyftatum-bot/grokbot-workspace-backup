@@ -1,0 +1,23 @@
+/_next/static/*
+  Cache-Control: public,max-age=31536000,immutable
+
+/og.jpg
+  Content-Type: image/jpeg
+
+/icon-180.png
+  Content-Type: image/png
+
+/icon-192.png
+  Content-Type: image/png
+
+/icon-512.png
+  Content-Type: image/png
+
+/icon-maskable-512.png
+  Content-Type: image/png
+
+/apple-touch-icon.png
+  Content-Type: image/png
+
+/_next/static/chunks/991-5aa3b76d13d68f9b.js
+  Content-Type: text/javascript; charset=utf-8

@@ -1,0 +1,36 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "hey piper",
+      "intents": [
+        {
+          "name": "AskBotIntent",
+          "slots": [{ "name": "query", "type": "AMAZON.SearchQuery" }],
+          "samples": [
+            "tell my bot {query}",
+            "ask my bot {query}",
+            "tell me {query}",
+            "tell me about {query}",
+            "what is {query}",
+            "what's {query}",
+            "what is on my calendar {query}",
+            "what's on my calendar {query}",
+            "do I have any {query}",
+            "how is {query}",
+            "check {query}",
+            "look up {query}",
+            "find out {query}",
+            "remind me {query}",
+            "about {query}"
+          ]
+        },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] }
+      ],
+      "types": []
+    }
+  }
+}

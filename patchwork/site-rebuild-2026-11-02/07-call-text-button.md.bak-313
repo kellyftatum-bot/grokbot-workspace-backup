@@ -1,0 +1,10 @@
+# 7. "Call or text" button. STAGED, OFF THE PAGE. Add only after Jared confirms the Google Voice ID check is done.
+Number: PatchWork Google Voice (385) 313-8272
+
+```html
+<div class="call-text">
+  <a class="btn" href="tel:+13853138272">Call (385) 313-8272</a>
+  <a class="btn btn-secondary" href="sms:+13853138272">Text us</a>
+</div>
+```
+Placement: Start here section, next to [Send it]. The GA4 snippet already tracks tel: clicks as `click_call`. sms: isn't tracked unless a matching line is added.

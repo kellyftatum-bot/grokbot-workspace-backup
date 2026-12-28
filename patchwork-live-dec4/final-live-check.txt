@@ -1,0 +1,18 @@
+Fri Dec  4 14:48:10 MST 2026
+https://patchworkhelp.com/ -> 200  exit=0
+https://patchworkhelp.com/plumbers -> 200  exit=0
+https://patchworkhelp.com/sitemap.xml -> 200  exit=0
+https://www.patchworkhelp.com/ -> 301 https://patchworkhelp.com/ exit=0
+https://www.patchworkhelp.com/auto-repair?utm=x -> 301 https://patchworkhelp.com/auto-repair?utm=x exit=0
+http://www.patchworkhelp.com/ -> 500  exit=0
+http://patchworkhelp.com/ -> 500  exit=0
+https://patchwork.grok.me/ -> 200  exit=0
+https://patchwork.grok.me/plumbers -> 200  exit=0
+subject=CN=patchworkhelp.com
+issuer=C=US, O=Let's Encrypt, CN=YE2
+X509v3 Subject Alternative Name: 
+    DNS:*.patchworkhelp.com, DNS:patchworkhelp.com
+      1 Form coming soon
+      1 og:image" content="https://patchwork.grok.me/og.jpg
+x-robots-tag: noindex
+server: cloudflare

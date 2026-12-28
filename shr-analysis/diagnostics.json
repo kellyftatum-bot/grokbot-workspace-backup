@@ -1,0 +1,105 @@
+[
+  {
+    "year": 2015,
+    "file": "fbi/shr-2015/SHR2015-COMB.txt",
+    "sha256": "e72fcdc1b50f4bcba87f7a06eff98152c4ffc2fae6f088c06d10df0429044e18",
+    "raw_records": 13844,
+    "US_records": 13805,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 5,
+    "situation_count_mismatch": {
+      "B": 18
+    }
+  },
+  {
+    "year": 2016,
+    "file": "fbi/shr-2016/SHR2016.TXT",
+    "sha256": "c83a35f787c816071347b3a531de90793703b39ff2ea05e87abaaef36710df9a",
+    "raw_records": 15331,
+    "US_records": 15293,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 3,
+    "situation_count_mismatch": {
+      "B": 13,
+      "E": 1
+    }
+  },
+  {
+    "year": 2017,
+    "file": "fbi/shr-2017/2017_SHR_NATIONAL_MASTER_FILE.txt",
+    "sha256": "ab85e3d36a00a4ce41d394a48e51855f8b5b9662d377d0998b91318dbf0c611b",
+    "raw_records": 15731,
+    "US_records": 15723,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 0,
+    "situation_count_mismatch": {
+      "B": 2
+    }
+  },
+  {
+    "year": 2018,
+    "file": "fbi/shr-2018/2018_SHR_NATIONAL_MASTER_FILE.txt",
+    "sha256": "d46f343cb4cc12c0ce6653433ad8032ae3cd4b03476cce77f84e66acb3448181",
+    "raw_records": 15140,
+    "US_records": 15129,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 0,
+    "situation_count_mismatch": {
+      "B": 1
+    }
+  },
+  {
+    "year": 2019,
+    "file": "fbi/shr-2019/2019_SHR_NATIONAL_MASTER_FILE.txt",
+    "sha256": "5c3ef8bcc3265e65cf8003da037b6afa7c79036d7227c0adf16d9c58e14793bc",
+    "raw_records": 15511,
+    "US_records": 15494,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 0,
+    "situation_count_mismatch": {
+      "B": 5
+    }
+  },
+  {
+    "year": 2020,
+    "file": "fbi/shr-2020/2020_SHR_NATIONAL_MASTER_FILE.txt",
+    "sha256": "55001300be0fd61ed4ea1171ad5fc871610bb1d9e5daa6afb779938cbb4d5eee",
+    "raw_records": 20120,
+    "US_records": 20085,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 0,
+    "situation_count_mismatch": {
+      "B": 5
+    }
+  },
+  {
+    "year": 2021,
+    "file": "fbi/shr-2021/shr-2021.txt",
+    "sha256": "4dc078ee0aa26581b650d6d8e6f7364448c9fc9a04b0a1f1a73c78e8f9fd05ba",
+    "raw_records": 17951,
+    "US_records": 17875,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 1,
+    "situation_count_mismatch": {}
+  },
+  {
+    "year": 2022,
+    "file": "fbi/shr-2022/shr-2022.txt",
+    "sha256": "a4feec45e6b6962f1cc5733f77063cdd73d5c6085bc849d542821f6ca4970123",
+    "raw_records": 21636,
+    "US_records": 21548,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 3,
+    "situation_count_mismatch": {}
+  },
+  {
+    "year": 2023,
+    "file": "fbi/shr-2023/shr-2023.txt",
+    "sha256": "b310d582eb2ada5238a79e30d535575a91fbe55a6d8aedf54ea3f0bc70599a34",
+    "raw_records": 20419,
+    "US_records": 20349,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 4,
+    "situation_count_mismatch": {}
+  }
+]

@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --color-paper: #f3efe6;
+  --color-ink: #1a1814;
+  --color-steel: #2c3530;
+  --color-cream: #f6f1e7;
+  --color-orange: #e25c12;
+  --color-muted: #6d655c;
+  --color-line: #ddd4c6;
+  --color-card: #fffdf8;
+  --color-chip: #ebe4d6;
+  --radius-sm: 0.125rem;
+  --radius-md: 0.25rem;
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-orange);
+    outline-offset: 2px;
+  }
+}
+
+@media print {
+  .desk-chrome,
+  .no-print {
+    display: none !important;
+  }
+
+  .slip-screen {
+    position: static !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: white !important;
+  }
+
+  .slip-sheet {
+    max-width: none !important;
+    overflow: visible !important;
+  }
+
+  .slip-sheet img {
+    break-inside: avoid;
+    max-height: 3.4in;
+    width: auto;
+    object-fit: contain;
+  }
+
+  .report-screen {
+    position: static !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: white !important;
+  }
+}

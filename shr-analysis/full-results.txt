@@ -1,0 +1,114 @@
+{"year": 2015, "shr_agencies_with_any_records": 2869, "murder_agencies": 2739, "murder_incidents": 12833, "murder_victims": 13709, "svmo_count_based": 1673, "svmo_situation_C": 1655, "white_victim_svmo": 725, "black_victim_svmo": 902, "white_all_known_B": 127, "white_all_B": 116, "white_any_B": 249, "white_all_known_W": 446, "white_all_W": 421, "white_mixed": 137, "white_mixed_B": 122, "white_unknown": 55, "white_all_unknown": 10, "white_at_least_two_B": 162, "black_all_known_W": 40, "black_all_W": 32, "black_unknown": 131, "white_eth_N": 144, "main_white_eth_N": 26, "white_eth_H": 170, "main_white_eth_H": 27, "white_eth_U": 47, "main_white_eth_U": 11, "white_eth_blank": 364, "main_white_eth_blank": 63, "murder_first_offender_race_unknown": 4625, "white_main_situation_C": 127, "white_B_solo_control": 515, "black_W_solo_control": 237}
+{"year": 2016, "shr_agencies_with_any_records": 3040, "murder_agencies": 2890, "murder_incidents": 14290, "murder_victims": 15254, "svmo_count_based": 1823, "svmo_situation_C": 1809, "white_victim_svmo": 800, "black_victim_svmo": 951, "white_all_known_B": 185, "white_all_B": 164, "white_any_B": 313, "white_all_known_W": 455, "white_all_W": 426, "white_mixed": 141, "white_mixed_B": 128, "white_unknown": 64, "white_all_unknown": 13, "white_at_least_two_B": 216, "black_all_known_W": 46, "black_all_W": 41, "black_unknown": 119, "white_eth_N": 174, "main_white_eth_N": 40, "white_eth_H": 169, "main_white_eth_H": 25, "white_eth_U": 51, "main_white_eth_U": 13, "white_eth_blank": 406, "main_white_eth_blank": 107, "murder_first_offender_race_unknown": 5386, "white_main_situation_C": 185, "white_B_solo_control": 554, "black_W_solo_control": 252}
+{"year": 2017, "shr_agencies_with_any_records": 3211, "murder_agencies": 2928, "murder_incidents": 14331, "murder_victims": 15318, "svmo_count_based": 1905, "svmo_situation_C": 1903, "white_victim_svmo": 794, "black_victim_svmo": 1040, "white_all_known_B": 183, "white_all_B": 167, "white_any_B": 298, "white_all_known_W": 463, "white_all_W": 415, "white_mixed": 130, "white_mixed_B": 115, "white_unknown": 91, "white_all_unknown": 16, "white_at_least_two_B": 210, "black_all_known_W": 50, "black_all_W": 41, "black_unknown": 156, "white_eth_N": 396, "main_white_eth_N": 92, "white_eth_H": 244, "main_white_eth_H": 47, "white_eth_U": 90, "main_white_eth_U": 27, "white_eth_blank": 64, "main_white_eth_blank": 17, "murder_first_offender_race_unknown": 5268, "white_main_situation_C": 183, "white_B_solo_control": 602, "black_W_solo_control": 273}
+{"year": 2018, "shr_agencies_with_any_records": 3121, "murder_agencies": 2867, "murder_incidents": 13683, "murder_victims": 14616, "svmo_count_based": 1929, "svmo_situation_C": 1928, "white_victim_svmo": 828, "black_victim_svmo": 1013, "white_all_known_B": 180, "white_all_B": 155, "white_any_B": 327, "white_all_known_W": 467, "white_all_W": 421, "white_mixed": 163, "white_mixed_B": 147, "white_unknown": 97, "white_all_unknown": 16, "white_at_least_two_B": 206, "black_all_known_W": 53, "black_all_W": 42, "black_unknown": 157, "white_eth_N": 382, "main_white_eth_N": 85, "white_eth_H": 295, "main_white_eth_H": 52, "white_eth_U": 94, "main_white_eth_U": 28, "white_eth_blank": 57, "main_white_eth_blank": 15, "murder_first_offender_race_unknown": 4812, "white_main_situation_C": 180, "white_B_solo_control": 547, "black_W_solo_control": 252}
+{"year": 2019, "shr_agencies_with_any_records": 3158, "murder_agencies": 2844, "murder_incidents": 13794, "murder_victims": 14732, "svmo_count_based": 2012, "svmo_situation_C": 2007, "white_victim_svmo": 796, "black_victim_svmo": 1145, "white_all_known_B": 161, "white_all_B": 143, "white_any_B": 295, "white_all_known_W": 470, "white_all_W": 417, "white_mixed": 147, "white_mixed_B": 134, "white_unknown": 93, "white_all_unknown": 11, "white_at_least_two_B": 178, "black_all_known_W": 65, "black_all_W": 54, "black_unknown": 171, "white_eth_N": 366, "main_white_eth_N": 73, "white_eth_H": 302, "main_white_eth_H": 56, "white_eth_U": 60, "main_white_eth_U": 21, "white_eth_blank": 68, "main_white_eth_blank": 11, "murder_first_offender_race_unknown": 4824, "white_main_situation_C": 161, "white_B_solo_control": 598, "black_W_solo_control": 258}
+{"year": 2020, "shr_agencies_with_any_records": 3505, "murder_agencies": 3137, "murder_incidents": 17975, "murder_victims": 19143, "svmo_count_based": 2848, "svmo_situation_C": 2843, "white_victim_svmo": 1148, "black_victim_svmo": 1578, "white_all_known_B": 247, "white_all_B": 201, "white_any_B": 450, "white_all_known_W": 649, "white_all_W": 563, "white_mixed": 225, "white_mixed_B": 203, "white_unknown": 175, "white_all_unknown": 21, "white_at_least_two_B": 284, "black_all_known_W": 81, "black_all_W": 65, "black_unknown": 260, "white_eth_N": 553, "main_white_eth_N": 124, "white_eth_H": 420, "main_white_eth_H": 83, "white_eth_U": 71, "main_white_eth_U": 20, "white_eth_blank": 104, "main_white_eth_blank": 20, "murder_first_offender_race_unknown": 6526, "white_main_situation_C": 247, "white_B_solo_control": 736, "black_W_solo_control": 393}
+{"year": 2021, "shr_agencies_with_any_records": 3346, "murder_agencies": 2918, "murder_incidents": 15536, "murder_victims": 16828, "svmo_count_based": 2993, "svmo_situation_C": 2993, "white_victim_svmo": 1092, "black_victim_svmo": 1785, "white_all_known_B": 234, "white_all_B": 196, "white_any_B": 423, "white_all_known_W": 622, "white_all_W": 545, "white_mixed": 210, "white_mixed_B": 189, "white_unknown": 151, "white_all_unknown": 20, "white_at_least_two_B": 257, "black_all_known_W": 91, "black_all_W": 75, "black_unknown": 360, "white_eth_N": 500, "main_white_eth_N": 114, "white_eth_H": 407, "main_white_eth_H": 85, "white_eth_U": 73, "main_white_eth_U": 17, "white_eth_blank": 112, "main_white_eth_blank": 18, "murder_first_offender_race_unknown": 4620, "white_main_situation_C": 234, "white_B_solo_control": 697, "black_W_solo_control": 328}
+{"year": 2022, "shr_agencies_with_any_records": 3852, "murder_agencies": 3374, "murder_incidents": 18794, "murder_victims": 20373, "svmo_count_based": 3396, "svmo_situation_C": 3396, "white_victim_svmo": 1282, "black_victim_svmo": 1978, "white_all_known_B": 253, "white_all_B": 216, "white_any_B": 441, "white_all_known_W": 774, "white_all_W": 680, "white_mixed": 210, "white_mixed_B": 188, "white_unknown": 179, "white_all_unknown": 37, "white_at_least_two_B": 283, "black_all_known_W": 116, "black_all_W": 97, "black_unknown": 391, "white_eth_N": 487, "main_white_eth_N": 114, "white_eth_H": 582, "main_white_eth_H": 91, "white_eth_U": 84, "main_white_eth_U": 22, "white_eth_blank": 129, "main_white_eth_blank": 26, "murder_first_offender_race_unknown": 5717, "white_main_situation_C": 253, "white_B_solo_control": 855, "black_W_solo_control": 385}
+{"year": 2023, "shr_agencies_with_any_records": 3886, "murder_agencies": 3331, "murder_incidents": 17435, "murder_victims": 18792, "svmo_count_based": 3262, "svmo_situation_C": 3262, "white_victim_svmo": 1194, "black_victim_svmo": 1883, "white_all_known_B": 242, "white_all_B": 206, "white_any_B": 418, "white_all_known_W": 707, "white_all_W": 616, "white_mixed": 193, "white_mixed_B": 176, "white_unknown": 190, "white_all_unknown": 40, "white_at_least_two_B": 275, "black_all_known_W": 105, "black_all_W": 92, "black_unknown": 370, "white_eth_N": 444, "main_white_eth_N": 111, "white_eth_H": 529, "main_white_eth_H": 92, "white_eth_U": 76, "main_white_eth_U": 11, "white_eth_blank": 145, "main_white_eth_blank": 28, "murder_first_offender_race_unknown": 5085, "white_main_situation_C": 242, "white_B_solo_control": 826, "black_W_solo_control": 349}
+DIAGNOSTICS [
+  {
+    "year": 2015,
+    "file": "fbi/shr-2015/SHR2015-COMB.txt",
+    "sha256": "e72fcdc1b50f4bcba87f7a06eff98152c4ffc2fae6f088c06d10df0429044e18",
+    "raw_records": 13844,
+    "US_records": 13805,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 5,
+    "situation_count_mismatch": {
+      "B": 18
+    }
+  },
+  {
+    "year": 2016,
+    "file": "fbi/shr-2016/SHR2016.TXT",
+    "sha256": "c83a35f787c816071347b3a531de90793703b39ff2ea05e87abaaef36710df9a",
+    "raw_records": 15331,
+    "US_records": 15293,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 3,
+    "situation_count_mismatch": {
+      "B": 13,
+      "E": 1
+    }
+  },
+  {
+    "year": 2017,
+    "file": "fbi/shr-2017/2017_SHR_NATIONAL_MASTER_FILE.txt",
+    "sha256": "ab85e3d36a00a4ce41d394a48e51855f8b5b9662d377d0998b91318dbf0c611b",
+    "raw_records": 15731,
+    "US_records": 15723,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 0,
+    "situation_count_mismatch": {
+      "B": 2
+    }
+  },
+  {
+    "year": 2018,
+    "file": "fbi/shr-2018/2018_SHR_NATIONAL_MASTER_FILE.txt",
+    "sha256": "d46f343cb4cc12c0ce6653433ad8032ae3cd4b03476cce77f84e66acb3448181",
+    "raw_records": 15140,
+    "US_records": 15129,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 0,
+    "situation_count_mismatch": {
+      "B": 1
+    }
+  },
+  {
+    "year": 2019,
+    "file": "fbi/shr-2019/2019_SHR_NATIONAL_MASTER_FILE.txt",
+    "sha256": "5c3ef8bcc3265e65cf8003da037b6afa7c79036d7227c0adf16d9c58e14793bc",
+    "raw_records": 15511,
+    "US_records": 15494,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 0,
+    "situation_count_mismatch": {
+      "B": 5
+    }
+  },
+  {
+    "year": 2020,
+    "file": "fbi/shr-2020/2020_SHR_NATIONAL_MASTER_FILE.txt",
+    "sha256": "55001300be0fd61ed4ea1171ad5fc871610bb1d9e5daa6afb779938cbb4d5eee",
+    "raw_records": 20120,
+    "US_records": 20085,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 0,
+    "situation_count_mismatch": {
+      "B": 5
+    }
+  },
+  {
+    "year": 2021,
+    "file": "fbi/shr-2021/shr-2021.txt",
+    "sha256": "4dc078ee0aa26581b650d6d8e6f7364448c9fc9a04b0a1f1a73c78e8f9fd05ba",
+    "raw_records": 17951,
+    "US_records": 17875,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 1,
+    "situation_count_mismatch": {}
+  },
+  {
+    "year": 2022,
+    "file": "fbi/shr-2022/shr-2022.txt",
+    "sha256": "a4feec45e6b6962f1cc5733f77063cdd73d5c6085bc849d542821f6ca4970123",
+    "raw_records": 21636,
+    "US_records": 21548,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 3,
+    "situation_count_mismatch": {}
+  },
+  {
+    "year": 2023,
+    "file": "fbi/shr-2023/shr-2023.txt",
+    "sha256": "b310d582eb2ada5238a79e30d535575a91fbe55a6d8aedf54ea3f0bc70599a34",
+    "raw_records": 20419,
+    "US_records": 20349,
+    "duplicate_full_records": 0,
+    "duplicate_incident_keys": 4,
+    "situation_count_mismatch": {}
+  }
+]

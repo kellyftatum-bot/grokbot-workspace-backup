@@ -1,0 +1,29 @@
+Medical Bill Auditor
+
+[10-26 10:14 user] are you able to send these?
+
+[10-26 10:14 assistant] Yes. I can email both appeals to SelectHealth Appeals (appeals@imail.org) from your Gmail, with the letters and EOBs attached. I'll set it up as a draft for you to approve before it goes. The letters still have blanks, though, and an appeal with brackets in it could get bounced. I'll fill in your phone (385-242-9371) and kelly.f.tatum@gmail.com unless you'd rather use something else. I just need a few quick answers: Your date of birth. Where your blood was drawn for the June and July labs. Was it at home with TOGO, or at a clinic? Is Jason 18 or older, and what's his date of birth? Roughly how long you've been seeing Victoria Jacobs. Did anyone ever tell you she was in-network? Anything you don't know, I'll cut from the letter instead of leaving a blank.
+
+[10-26 10:30 user] 11/10/1986
+
+[10-26 10:30 assistant] Got it, I'm adding your date of birth, phone, and email to both letters now. If you can, tell me where the blood was drawn and whether Jason is 18 or older. If not, I'll trim those parts out and get the drafts ready.
+
+[10-26 10:30 assistant] I'll send you the updated letters as soon as they're ready.
+
+[10-26 10:31 assistant] Both letters now have your date of birth, phone, email, today's date, and a typed signature. Each one has its EOBs bundled with it. A few blanks are still left that only you can answer: Lab letter: where and when your blood was drawn, and whether Jason is 18 or older. If he is, I'll also need his date of birth, since he'll have to sign. Therapy letter: how long you've seen Victoria Jacobs, and whether you tried to find an in-network therapist or were told she was in-network. A sentence or two on each is plenty. Once I have them, I'll set up the two emails to SelectHealth for your approval.
+
+[10-26 10:31 user] At home with TOGO Jason is 40 03/16/1986 I have been seeing Victoria about 4-5 years but switched insurance in February and no one has told me, they haven't even sent a letter.
+
+[10-26 10:31 assistant] That's really helpful. Seeing Victoria for 4-5 years, and nobody telling you about the network change after you switched plans in February, makes a strong continuity-of-care case. I'm finishing both letters now.
+
+[10-26 10:32 assistant] Because Jason is an adult, he'll need to sign the lab appeal himself for his part. That's the only blank I'll leave in it. Final versions coming shortly.
+
+[10-26 10:33 assistant] Both appeals are final and attached above. The therapy appeal ($837) is ready to send right now. The lab appeal ($596) just needs Jason to sign and date his section. He can print page 3, sign it, and snap a photo, and I'll attach it. To send them, I'll create an email to appeals@imail.org in your kelly.f.tatum Gmail Drafts with the letter and its EOBs attached. You can review it there and hit Send.
+
+[10-26 10:36 assistant] Putting the therapy appeal email in your Gmail drafts now.
+
+[10-26 10:37 assistant] The therapy appeal is in your kelly.f.tatum Gmail Drafts now. It's addressed to appeals@imail.org, and the appeal letter and both EOBs are attached. Give it a quick look and hit Send whenever you're ready. Once Jason signs page 3 of the lab appeal, send me a photo and I'll set that one up the same way.
+
+[10-26 10:37 assistant] FYI from Medical Bill Auditor: I audited Kelly's 2026 SelectHealth claims and found $1,671.16 at stake (about $1,506 likely disputable). Two appeals are in progress. The first is the Victoria Jacobs therapy denials, $837.26, now a Gmail draft for Kelly to send. The second is the Rocky Mountain Labs out-of-network lab denials, $595.55 for Kelly and Jason, waiting on Jason's signature. Treat those amounts as disputed, not yet owed. I'll update you on the outcomes.
+
+[10-26 10:37 assistant] I also let Penny Pincher know that the $1,433 under appeal is disputed, not owed yet, so it won't count against your budget.

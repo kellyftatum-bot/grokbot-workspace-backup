@@ -1,0 +1,325 @@
+The North Face men's Hydrenalite down jacket
+1. The North Face Men's Hydrenalite Down Jacket
+   - id: prd_falcon_v22ce3ebdcc16987d8df8ea4c4a1c33e4c1530ad66eab02a14e043c93692b84479
+   - brand: The North Face
+   - rating: 4.6 (427 reviews)
+   - image: https://slimages.macysassets.com/is/image/MCY/products/9/optimized/38932589_fpx.tif
+   - images:
+       https://slimages.macysassets.com/is/image/MCY/products/8/optimized/38932578_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/1/optimized/38932581_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/4/optimized/38932584_fpx.tif
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTe0iJBtS9p4kHAVIgtp91fSs7O-Psd_YSkZrqRk0kYO0ZqL_cbLqnXMjZvn6jTcFyw3rE7W_ZF2pFdyOaP6f_9_fjqh3Xngl1Mm5gwK0pWXpwjfoFx78umbgE
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSsdvVFJ9NtRbyYwar-URe0xnokmZvgswyO7gsRxWraFkRO5u3cynVtIqJs55Mj39kU2kd-JWLT-49IxjKHwMXVg61eoBmHnQo1wAi8
+   - description: Men’s Hydrenalite™ Down Jacket Description Key Features Specifications Care Cold weather shouldn’t mean less time outdoors. That’s why we built the Men’s Hydrenalite™ Down Jacket. Born to thrive where others hesitate, this bomber-inspired puffer redefines the boundaries between form and function. With 600-fill recycled down insulation and fully recycled, water-repellent fabric, you can easily transition between daily commutes and days off grid. Lightweight. Compressible. Protective. This…
+   - specs:
+       Gender: male
+       Age Group: adult
+       Type: Apparel / Gear
+       Center Back: 26.5''
+       Body: 30D 45 g/m² 100% recycled nylon taffeta with non-PFC durable water-repellent (non-PFC DWR) finish
+   - variants:
+       Color: Pacific Teal, Caraway Seed, Clay Grey, Copper Silt, Mushroom Grey, Smoked Pearl, Smokey Brown, Summit Navy, TNF Black, Woodland Green
+       Size: S, XS, M, L, XL, XXL
+   - offers:
+     - id: ofr_falcon_6b351f66aaee5ee2a7f7268fd8dc6d4d
+       seller: macys.com
+       price: $159.00
+       list price: $230.00 (30% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: Pacific Teal
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/9/optimized/38932589_fpx.tif
+       page: https://www.macys.com/shop/product/the-north-face-mens-hydrenalite-down-full-zip-puffer-jacket?ID=17498615
+     - id: ofr_ggl_918353701784015249sb0cd28acdab297f6
+       seller: Whatnot
+       price: $124.99
+       availability: in stock
+       shipping: + $8.35
+       variant:
+         Color: Pacific Teal
+       image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTe0iJBtS9p4kHAVIgtp91fSs7O-Psd_YSkZrqRk0kYO0ZqL_cbLqnXMjZvn6jTcFyw3rE7W_ZF2pFdyOaP6f_9_fjqh3Xngl1Mm5gwK0pWXpwjfoFx78umbgE
+       page: https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MjQwNDM3NTM5OA==?srsltid=AY6E961VLK80k71StIOndEmSVxq1b0GNJYn9YRAzUXblAPJ9hUuDfLzfvHY
+     - id: ofr_ggl_918353701784015249sf6fcd0bb0c80c2fd
+       seller: Backcountry.com
+       seller rating: 4.9 (105 ratings)
+       price: $230.00
+       availability: in stock
+       shipping: Free
+       variant:
+         Color: Pacific Teal
+         Size: XL
+       image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTe0iJBtS9p4kHAVIgtp91fSs7O-Psd_YSkZrqRk0kYO0ZqL_cbLqnXMjZvn6jTcFyw3rE7W_ZF2pFdyOaP6f_9_fjqh3Xngl1Mm5gwK0pWXpwjfoFx78umbgE
+       page: https://www.backcountry.com/b/the-north-face-hydrenalite-down-hoodie-mens?CMP_SKU=TNFZDQQ&MER=0406&skid=TNFZDQQ-PACTEA-XL&srsltid=AY6E962n9SjXcKD-eyFMnldCaDX2_NgPVDxh0S5h7UO1k5GvKuxu8Y_u4l0
+     - id: ofr_ggl_918353701784015249s9db4f456af00e12c
+       seller: Lyst
+       seller rating: 3.7 (371 ratings)
+       price: $230.00
+       availability: in stock
+       shipping: + $15.00
+       variant:
+         Size: XXL
+       image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTe0iJBtS9p4kHAVIgtp91fSs7O-Psd_YSkZrqRk0kYO0ZqL_cbLqnXMjZvn6jTcFyw3rE7W_ZF2pFdyOaP6f_9_fjqh3Xngl1Mm5gwK0pWXpwjfoFx78umbgE
+       page: https://www.lyst.com/clothing/the-north-face-hydrenalite-down-full-zip-puffer-jacket-1/?product=CXFGNHC&link_id=1225521189&_country=US&size=2XL&show_express_checkout=true&atc_medium=cpc&atc_campaign=USA-PLA-FL&srsltid=AY6E963sdh3FCvMhm3p88WKSCqETzGlsJWtPjEb6yJjkO8Q_hykUcYs_dFg
+     - id: ofr_falcon_ee40cc7311ef56054f854ea40a8606a4
+       seller: crankatelier.com
+       price: $112.53
+       list price: $225.05 (49% off)
+       availability: in stock
+       condition: new
+       image: https://www.crankatelier.com/wp-content/uploads/2026/11/1794546368/the-north-face-men-s-hydrenalite-down-jacket.webp
+       page: https://www.crankatelier.com/product/the-north-face-men-s-hydrenalite-down-jacket/
+     - id: ofr_ggl_17154772297031744839s48a0b169a60bf502
+       seller: Rocky Mountain Ski and Board
+       price: $184.00
+       availability: in stock
+       shipping: Free
+       image: https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSZIw9tKYHf-jn6S9AXyfXPuWuUgsWa4fSK4vcSCUgr8xH18GtUfy-Pk7fVxnJg5WGfUZswJSwQsFpFge1zGcQB_W_QDLOr
+       page: https://shop.rockymountainskiandboard.com/tnf-mens-hydrenalite-down-jacket-print.html?id=113774189&srsltid=AY6E962U4Q6GY0MPrNoX1jaaFg5ZStARjUDNP19H5HbUgOJZggXDIq_SJjo
+     - id: ofr_ggl_17154772297031744839sae42876f36ba4e2a
+       seller: CorporateGotEm
+       price: $230.00
+       availability: in stock
+       shipping: + $15.00
+       image: https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSZIw9tKYHf-jn6S9AXyfXPuWuUgsWa4fSK4vcSCUgr8xH18GtUfy-Pk7fVxnJg5WGfUZswJSwQsFpFge1zGcQB_W_QDLOr
+       page: https://corporategotem.com/products/hydrenalite-down-jacket-new-taupe-green?variant=45920441335966&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E962JVSkJGhjSCJspgFBm065YLbnUej6XxNr2PZFD_fdGxzO_rwakpCI
+     - id: ofr_ggl_17154772297031744839s6b49c58a4621283e
+       seller: Poshmark
+       price: $185.00
+       availability: in stock
+       shipping: + $6.49
+       image: https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSZIw9tKYHf-jn6S9AXyfXPuWuUgsWa4fSK4vcSCUgr8xH18GtUfy-Pk7fVxnJg5WGfUZswJSwQsFpFge1zGcQB_W_QDLOr
+       page: https://poshmark.com/listing/NEW-The-North-Face-Mens-2XL-Green-Hydrenalite-600-Down-Fill-Puffer-Jacket-6ab1ed5d7789eae8e467a23a?srsltid=AY6E962qFYVoLKDIldXmVKMUYsu2WlWvHfpRIlR7pmxA2nLFWHsBV3R3GWU#utm_source=gdm_unpaid
+     - id: ofr_falcon_06ac32599f5fe14b983c3f060f09df93
+       seller: trailcampbay.com
+       price: $115.00
+       list price: $230.00 (50% off)
+       availability: in stock
+       condition: new
+       image: https://www.trailcampbay.com/wp-content/uploads/2026/09/14/1789366342/the-north-face-men-s-hydrenalite-down-jacket.webp
+       page: https://www.trailcampbay.com/product/the-north-face-men-s-hydrenalite-down-jacket/
+     - id: ofr_falcon_c559b55dec93a7ae36d63f27cc88025a
+       seller: rideallsport.com
+       price: $113.15
+       list price: $226.29 (49% off)
+       availability: in stock
+       condition: new
+       image: https://www.rideallsport.com/wp-content/uploads/2026/11/1793997552/the-north-face-men-s-hydrenalite-down-jacket.webp
+       page: https://www.rideallsport.com/product/the-north-face-men-s-hydrenalite-down-jacket/
+     - id: ofr_falcon_8ce47dfd82dcf2841482f94af60e5af0
+       seller: campkitchenware.com
+       price: $115.00
+       list price: $230.00 (50% off)
+       availability: in stock
+       condition: new
+       image: https://www.campkitchenware.com/wp-content/uploads/2026/11/1794646700/the-north-face-men-s-hydrenalite-down-jacket.webp
+       page: https://www.campkitchenware.com/product/the-north-face-men-s-hydrenalite-down-jacket/
+     - id: ofr_falcon_f8925e4d927e6f272adf6a3d264ff32c
+       seller: cyclark.com
+       price: $115.00
+       availability: in stock
+       condition: new
+       image: https://www.cyclark.com/wp-content/uploads/2026/10/1792147639/the-north-face-men-s-hydrenalite-down-jacket.webp
+       page: https://www.cyclark.com/product/the-north-face-men-s-hydrenalite-down-jacket/
+     - id: ofr_falcon_328eaf69ed7b9a70dd7f554f543aeb7f
+       seller: lowestat.com
+       price: $230.00
+       availability: not shown
+       condition: new
+       image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTtRQr9LuTgBWkzl755WTcojvhYspNhnYD4BY57Fnz9WS7wQCQLW9FWm3I7PMyZOqziy58etnWTchpgCcN5dAinWKZVcdBFgHivF7ua_SKaABchIX1rgTNh2A
+       page: https://lowestat.com/product/the-north-face-mens-hydrenalite-down-jacket/g-12137258789083058945
+2. Men's Hydrenalite Down Jacket
+   - id: prd_falcon_v266165de4c48637a9e8e42a75234533a7b78db0374bb96f9828ce084aa885f4b4
+   - brand: The North Face
+   - image: https://eastonoutdoorcompany.com/cdn/shop/files/NF0A88XU8K2-HERO_1024x1024.png?v=1790182777
+   - images:
+       https://eastonoutdoorcompany.com/cdn/shop/files/NF0A88XUBRI-HERO.png?v=1756827752&width=1080
+       https://eastonoutdoorcompany.com/cdn/shop/files/NF0A88XU0UZ-HERO.png?v=1756827752&width=1080
+       https://eastonoutdoorcompany.com/cdn/shop/files/NF0A88XU8K2-HERO2.png?v=1790182777&width=1080
+       https://eastonoutdoorcompany.com/cdn/shop/files/NF0A88XU8K2-MODEL34.png?v=1790182777&width=1080
+       https://eastonoutdoorcompany.com/cdn/shop/files/NF0A88XU8K2-BACK.png?v=1790182777&width=1080
+   - description: Cold weather shouldn’t mean less time outdoors. That’s why we built the Men’s Hydrenalite™ Down Jacket. Born to thrive where others hesitate, this bomber-inspired puffer redefines the boundaries between form and function. With 600-fill recycled down insulation and fully recycled, water-repellent fabric, you can easily transition between daily commutes and days off grid. Lightweight. Compressible. Protective. This jacket is made to get you out there. Features: 600 Fill Recycled Waterfowl Down…
+   - specs:
+       Gender: male
+       Age Group: adult
+       Body: 30D 45 G/M² 100% Recycled Nylon Taffeta With Non-PFC Durable Water-Repellent (Non-PFC DWR) Finish
+       Insulation: 600 Fill 100% Recycled Waterfowl Down
+       Lining: 56 G/M² 100% Recycled Nylon Taffeta With Non-PFC DWR Finish
+   - variants:
+       Color: Summit Navy, TNF Black
+       Size: S
+   - offers:
+     - id: ofr_falcon_60129be4f2678b5dd82d9a71fda1862f
+       seller: eastonoutdoorcompany.com
+       price: $230.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Summit Navy
+         Size: S
+       image: https://eastonoutdoorcompany.com/cdn/shop/files/NF0A88XU8K2-HERO_1024x1024.png?v=1790182777
+       page: https://eastonoutdoorcompany.com/products/mens-hydrenalite-down-jacket
+     - id: ofr_falcon_b81d7bed1a23f66a0105ea714d5a7fb4
+       seller: getplenty.com
+       price: $154.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: TNF Black
+         Size: S
+       image: https://www.getplenty.com/cdn/shop/files/12156101-OliveNight-Front-full.jpg?v=1786749025&width=1800
+       page: https://www.getplenty.com/products/the-north-face-mens-hydrenalite-down-jacket-tnf-black
+3. The North Face Jackets & Coats | The North Face Hydrenalite Down Jacket Men's Xl Navy | Color: Blue | Size: Xl | Silverssalesaz's Closet
+   - id: prd_ggl_7083661859141507857
+   - brand: The North Face
+   - image: https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTNwnRZuHQQOs5d7p32MaQs7mMftzmA_8VM7ipVhUVGltMCmj0StEuVq20IYOu_C2IMT0g4ufpABzNxYFzZXlhYPr_xu_oNng
+   - images:
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRbbMfT1rDm61AhkD2Ru0jd3-sgeUNHtrtSKPimG-ABezhOzGwU7f68rRs5rohkkEYha8qrnxEv3SsPz2ppEU-JPE4QI3kKhA
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTagk55cp5hjgy1Xp0ThNX-9y4MyBNRm0lpUNRrx0-sr9HMTL4ZYlR-oM3AQ9iZa0NEl0rMBLhlP_XyUs7iSBAiCtm0mDlU
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRjvJpBSng353R2SGL069CgHD_RzktdBgLVh2IgE2g318AcH5qArnYgwfZ0OB00FA99HyOkgYOka_Ilkj_n3NP2hlpOCQLQFw
+   - specs:
+       size: Size XL
+       brand: The North Face
+       season: Winter
+       material: Down
+       style: Casual
+   - offers:
+     - id: ofr_ggl_7083661859141507857s6b49c58a4621283e
+       seller: Poshmark
+       price: $159.00
+       availability: not shown
+       condition: used
+       shipping: + $6.49
+       page: https://poshmark.com/listing/The-North-Face-Hydrenalite-Down-Jacket-Mens-XL-Navy-6b007d853dfc0003c53fa121#utm_source=gdm_unpaid
+4. Men's Hydrenalite DWR Quilted Hooded Down Puffer Jacket
+   - id: prd_falcon_v2ce95b29ae8003e010fb5a6b7d11941808a2e3c05052f237a9fd5dd6c3fe690dd
+   - brand: The North Face
+   - image: https://slimages.macysassets.com/is/image/MCY/products/6/optimized/19619806_fpx.tif
+   - images:
+       https://slimages.macysassets.com/is/image/MCY/products/2/optimized/22905732_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/6/optimized/38366936_fpx.tif
+   - description: Keep your style fresh and the cold at bay with this Hydrenalite hooded jacket from The North Face, featuring quilted puffer styling with luxe down fill and a durable, water-repellent finish.
+   - variants:
+       Color: Pacific Teal, Summit Navy
+       Size: S
+   - offers:
+     - id: ofr_falcon_171d2064f77a36f62a46c2b6bd72b25a
+       seller: macys.com
+       price: $250.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Pacific Teal
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/6/optimized/19619806_fpx.tif
+       page: https://www.macys.com/shop/product/the-north-face-mens-hydrenalite-dwr-quilted-hooded-down-puffer-jacket?ID=12029416&cm_mmc=SMS-_-MAPP_pdpshare-_-n-_-n
+     - id: ofr_falcon_d806be12d53c7ec04e3f73bbf3dfba12
+       seller: macys.com
+       price: $189.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Summit Navy
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/6/optimized/19619806_fpx.tif
+       page: https://www.macys.com/shop/product/the-north-face-mens-hydrenalite-dwr-quilted-hooded-down-puffer-jacket?ID=12029416
+5. The North Face Men's Hydrenalite Down Jacket
+   - id: prd_falcon_v25c289119228be477b0bd0c87d0fbab79aba189423ed2922222be517959618083
+   - brand: The North Face
+   - image: https://academy.scene7.com/is/image/academy/21481921
+   - images:
+       https://academy.scene7.com/is/image/academy/21481922
+       https://academy.scene7.com/is/image/academy/21481923
+       https://academy.scene7.com/is/image/academy/21481924
+       https://academy.scene7.com/is/image/academy/21481920
+       https://academy.scene7.com/is/image/academy/og-image/21481921
+   - description: Stay warm when you wear The North Face Men's Hydrenalite Down Jacket. Its body is made of 100% recycled polyester. The 600 fill recycled waterfowl down insulation helps retain heat, and its non-PFC durable water-repellent (non-PFC DWR) finish keeps you dry. The internal drawcord with cord locks at the hem allow for adjustability.
+   - specs:
+       Material: 100% recycled polyester
+       Gender: male
+       Age Group: adult
+       Product Type: Outerwear
+       Sleeve length: Long Sleeve
+   - offers:
+     - id: ofr_falcon_88b8f909504d0cd94b5cfbba1965500c
+       seller: academy.com
+       price: $161.00
+       list price: $230.00 (30% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: New Taupe Green Edge Of Light Print
+         Size: X Large
+       image: https://academy.scene7.com/is/image/academy/21481921
+       page: https://www.academy.com/p/the-north-face-mens-hydrenalite-down-jacket-157094447
+6. The North Face Hydrenalite Down Jacket - Men's
+   - id: prd_falcon_v2b80e736ec5d49552425072961e51ae9c79b498ab1f6de6249b00eb602dcccb6c
+   - brand: The North Face
+   - image: https://www.openhorizongear.com/wp-content/uploads/2026/11/product-image-1355992.webp
+   - images:
+       https://www.openhorizongear.com/wp-content/uploads/2026/11/product-image-1355985.webp
+       https://www.openhorizongear.com/wp-content/uploads/2026/11/product-image-1355986.webp
+       https://www.openhorizongear.com/wp-content/uploads/2026/11/product-image-1355989.webp
+   - description: The North Face Hydrenalite Down Jacket is a bomber-inspired puffer with 600 fill recycled down and a water-repellent finish on its recycled nylon shell. It's light and compressible enough to carry, and warm enough to wear from the morning commute to a weekend off the grid.Product DetailsFace Fabric: Recycled Nylon Taffeta: 30D 45 g/m² 100% recycled nylon taffeta with a fluorine-free durable water-repellent (DWR) finish.Insulation: 600 Fill Recycled Down: 600 fill recycled waterfowl down…
+   - specs:
+       Material: Recycled Nylon
+       Gender: male
+       Age Group: adult
+       Face Fabric: Recycled Nylon Taffeta: 30D 45 g/m² 100% recycled nylon taffeta with a fluorine-free durable water-repellent (DWR) finish.
+       Insulation: 600 Fill Recycled Down: 600 fill recycled waterfowl down insulation in a lightweight, compressible, bomber-inspired puffer.
+   - offers:
+     - id: ofr_falcon_4bf42d3d76486b18f0d93c803a4f7915
+       seller: openhorizongear.com
+       price: $57.50
+       list price: $229.95 (74% off)
+       availability: in stock
+       condition: new
+       image: https://www.openhorizongear.com/wp-content/uploads/2026/11/product-image-1355992.webp
+       page: https://www.openhorizongear.com/product/the-north-face-hydrenalite-down-jacket-mens/
+7. The North Face Men's Hydrenalite Down Full-Zip Puffer Jacket
+   - id: prd_falcon_v25593fb932918c267dd0c4d16bb78ffe2f4e5663836aa1df1417dfd12f71acc02
+   - brand: The North Face
+   - image: https://slimages.macysassets.com/is/image/MCY/products/2/optimized/33825212_fpx.tif
+   - images:
+       https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33825706_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/2/optimized/33825712_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33825710_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33825709_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33827380_fpx.tif
+   - description: With expedition-tested features like 600-fill down insulation, The North Face's Hydrenalite down jacket delivers warmth you can count
+   - offers:
+     - id: ofr_falcon_872048f7ab39bb69458422fa09fbdc98
+       seller: macys.com
+       price: $159.00
+       list price: $250.00 (36% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: Summit Navy
+         Size: 2XL
+       image: https://slimages.macysassets.com/is/image/MCY/products/2/optimized/33825212_fpx.tif
+       page: https://www.macys.com/shop/product/the-north-face-mens-hydrenalite-down-full-zip-puffer-jacket?ID=17498615
+8. The North Face Men's Hydrenalite DWR Quilted Hooded Down Puffer Jacket
+   - id: prd_falcon_v237b39d8ef8a9e4090a7b72c575390a82abe0355cbd3a26307dc7e7c394301a21
+   - brand: The North Face
+   - image: https://slimages.macysassets.com/is/image/MCY/products/2/optimized/22905732_fpx.tif
+   - images:
+       https://slimages.macysassets.com/is/image/MCY/products/4/optimized/22905734_fpx.tif
+   - description: Keep your style fresh and the cold at bay with this Hydrenalite hooded jacket from The North Face, featuring quilted puffer styling with luxe down fill and a durable, water-repellent finish.
+   - offers:
+     - id: ofr_falcon_66b22d87d62366bd1dc765493623e1fa
+       seller: macys.com
+       price: $189.00
+       list price: $260.00 (27% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: Summit Navy
+         Size: XXL
+       image: https://slimages.macysassets.com/is/image/MCY/products/2/optimized/22905732_fpx.tif
+       page: https://www.macys.com/shop/product/the-north-face-mens-hydrenalite-dwr-quilted-hooded-down-puffer-jacket?ID=12029416
+
+When the user asks whether a store has a product where they would get it, such as at their local store or club or for in-store pickup, and that store sells from physical locations, check that location on the store's site: follow the store's `site-playbooks-<site>` skill when your skill catalog lists one, otherwise have a browser subagent open the product's page with their store or ZIP or postal code set, taken from memory or asked for. If you can't check it, say the catalog covers only online stock, not stock at that store.
+
+An offer with availability not shown has no stock state in the catalog: leave its availability off any card and don't call it in or out of stock. Check its stock on its page only when the user asks about it or picks that offer to buy.

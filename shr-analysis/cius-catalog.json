@@ -1,0 +1,153 @@
+{
+  "years": {
+    "minYear": 2020,
+    "maxYear": 2025
+  },
+  "collections": [
+    {
+      "id": "cargo-theft",
+      "text": "Cargo Theft",
+      "desc": "",
+      "downloads": {
+        "2020": "cargo-theft-2020.zip",
+        "2022": "cargo-theft-2022.zip",
+        "2023": "cargo-theft-2023.zip",
+        "2024": "cargo-theft-2024.zip",
+        "2025": "cargo-theft-2025.zip"
+      }
+    },
+    {
+      "id": "cius-estimations",
+      "text": "CIUS Estimations",
+      "desc": "",
+      "downloads": {
+        "2020": "cius-estimations-2020.zip",
+        "2022": "cius-estimations-2022.zip",
+        "2023": "cius-estimations-2023.zip",
+        "2024": "cius-estimations-2024.zip",
+        "2025": "cius-estimations-2025.zip"
+      }
+    },
+    {
+      "id": "expanded-homicide-tables",
+      "text": "Expanded Homicide Tables",
+      "desc": "",
+      "downloads": {
+        "2020": "expanded-homicide-2020.zip",
+        "2022": "expanded-homicide-2022.zip",
+        "2023": "expanded-homicide-2023.zip",
+        "2024": "expanded-homicide-2024.zip",
+        "2025": "expanded-homicide-2025.zip"
+      }
+    },
+    {
+      "id": "expanded-offense-tables",
+      "text": "Expanded Offense Tables",
+      "desc": "",
+      "downloads": {
+        "2020": "expanded-offense-2020.zip",
+        "2022": "expanded-offense-2022.zip",
+        "2023": "expanded-offense-2023.zip",
+        "2024": "expanded-offense-2024.zip",
+        "2025": "expanded-offense-2025.zip"
+      }
+    },
+    {
+      "id": "federal-tables",
+      "text": "Federal Tables",
+      "desc": "",
+      "downloads": {
+        "2020": "federal-2020.zip",
+        "2021": "federal-2021.zip",
+        "2022": "federal-2022.zip",
+        "2023": "federal-2023.zip",
+        "2024": "federal-2024.zip",
+        "2025": "federal-2025.zip"
+      }
+    },
+    {
+      "id": "figures",
+      "text": "Figures",
+      "desc": "",
+      "downloads": {
+        "2020": "cius-figures-2020.zip",
+        "2022": "cius-figures-2022.zip",
+        "2023": "cius-figures-2023.zip"
+      }
+    },
+    {
+      "id": "human-trafficking",
+      "text": "Human Trafficking",
+      "desc": "",
+      "downloads": {
+        "2020": "human-trafficking-2020.zip",
+        "2022": "human-trafficking-2022.zip",
+        "2023": "human-trafficking-2023.zip",
+        "2024": "human-trafficking-2024.zip",
+        "2025": "human-trafficking-2025.zip"
+      }
+    },
+    {
+      "id": "pe-data",
+      "text": "Law Enforcement Employees Data",
+      "desc": "",
+      "downloads": {
+        "2020": "pe-data-2020.zip",
+        "2021": "lee-data-2021.zip",
+        "2022": "lee-data-2022.zip",
+        "2023": "lee-data-2023.zip",
+        "2024": "lee-data-2024.zip",
+        "2025": "lee-data-2025.zip"
+      }
+    },
+    {
+      "id": "offenses-known-to-le",
+      "text": "Offenses Known to Law Enforcement",
+      "desc": "",
+      "downloads": {
+        "2020": "offenses-known-to-le-2020.zip",
+        "2021": "offenses-known-to-le-2021.zip",
+        "2022": "offenses-known-to-le-2022.zip",
+        "2023": "offenses-known-to-le-2023.zip",
+        "2024": "offenses-known-to-le-2024.zip",
+        "2025": "offenses-known-to-le-2025.zip"
+      }
+    },
+    {
+      "id": "persons-arrested",
+      "text": "Persons Arrested",
+      "desc": "",
+      "downloads": {
+        "2020": "persons-arrested-2020.zip",
+        "2021": "persons-arrested-2021.zip",
+        "2022": "persons-arrested-2022.zip",
+        "2023": "persons-arrested-2023.zip",
+        "2024": "persons-arrested-2024.zip",
+        "2025": "persons-arrested-2025.zip"
+      }
+    },
+    {
+      "id": "resource-pages",
+      "text": "Resources Pages",
+      "desc": "",
+      "downloads": {
+        "2020": "resource-pages-2020.zip",
+        "2021": "resource-pages-2021.zip",
+        "2022": "resource-pages-2022.zip",
+        "2023": "resource-pages-2023.zip",
+        "2024": "resource-pages-2024.zip",
+        "2025": "resource-pages-2025.zip"
+      }
+    },
+    {
+      "id": "topic-pages",
+      "text": "Topic Pages",
+      "desc": "",
+      "downloads": {
+        "2020": "topic-resource-pages-2020.zip",
+        "2022": "topic-resource-pages-2022.zip",
+        "2023": "topic-resource-pages-2023.zip"
+      }
+    }
+  ]
+}

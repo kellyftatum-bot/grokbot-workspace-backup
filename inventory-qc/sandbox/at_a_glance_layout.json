@@ -1,0 +1,932 @@
+{
+ "headers": [
+  "Attachment Model",
+  "Description",
+  "Total OH",
+  "Total OO",
+  "Compatible Equipment",
+  "Equip OH",
+  "Equip OO",
+  "Coverage Gap"
+ ],
+ "widths": {
+  "A": 20.875,
+  "B": 28.0,
+  "C": 7.5,
+  "D": 7.875,
+  "E": 40.5,
+  "F": 8.25,
+  "G": 8.125,
+  "H": 11.625
+ },
+ "hdr_fill": "FF4472C4",
+ "hdr_font_color": "FFFFFFFF",
+ "body_font": "Calibri",
+ "row1_height": 15.0,
+ "default_row_height": 14.25,
+ "rows": [
+  {
+   "part": "K7759",
+   "desc": "8\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7760",
+   "desc": "10\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7768",
+   "desc": "12\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7769",
+   "desc": "16\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7780",
+   "desc": "12\" Pin on Bucket",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7785",
+   "desc": "18\" Pin on bucket",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7966",
+   "desc": "COUPLER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7911",
+   "desc": "THUMB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7967",
+   "desc": "9\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7968",
+   "desc": "12\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7969",
+   "desc": "16\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7970",
+   "desc": "18\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7130",
+   "desc": "COUPLER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7131",
+   "desc": "THUMB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7975",
+   "desc": "9\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7976",
+   "desc": "12\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7977",
+   "desc": "16\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7978",
+   "desc": "18\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7978AC",
+   "desc": "18\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7979",
+   "desc": "24\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7870",
+   "desc": "COUPLER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7910",
+   "desc": "THUMB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7872",
+   "desc": "12\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7873",
+   "desc": "16\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7874",
+   "desc": "18\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7875",
+   "desc": "24\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7876",
+   "desc": "30\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7877",
+   "desc": "36\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7262",
+   "desc": "THUMB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7252",
+   "desc": "12\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7253",
+   "desc": "18\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7263",
+   "desc": "18\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7254",
+   "desc": "24\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7264",
+   "desc": "24\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7255",
+   "desc": "30\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7256",
+   "desc": "36\"  GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7474",
+   "desc": "36\" BOCE",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7926",
+   "desc": "36\" CEM B",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7915",
+   "desc": "COUPLER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7937B",
+   "desc": "THUMB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7917",
+   "desc": "12\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7918",
+   "desc": "18\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7918C",
+   "desc": "18\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7919",
+   "desc": "24\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7919C",
+   "desc": "24\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7920",
+   "desc": "30\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7921",
+   "desc": "36\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7922",
+   "desc": "36\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6131",
+   "desc": "COUPLER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6126",
+   "desc": "THUMB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6152",
+   "desc": "COMP KIT",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6163H",
+   "desc": "12\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6164",
+   "desc": "18\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6164C",
+   "desc": "18\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6165H",
+   "desc": "24\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6165C",
+   "desc": "24\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6166",
+   "desc": "30\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6167",
+   "desc": "36\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6134",
+   "desc": "36\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6136",
+   "desc": "48\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7878",
+   "desc": "48\" BOCE",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7402",
+   "desc": "COUPLER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7405",
+   "desc": "THUMB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7405B",
+   "desc": "THUMB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7545",
+   "desc": "THUMB KIT TLB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7426",
+   "desc": "18\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7427",
+   "desc": "24\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7428",
+   "desc": "30\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7429",
+   "desc": "36\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7441",
+   "desc": "48\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7442",
+   "desc": "54\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7443",
+   "desc": "60\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6141",
+   "desc": "COUPLER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K6125",
+   "desc": "THUMB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7404",
+   "desc": "COMP KIT",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7416",
+   "desc": "18\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7417",
+   "desc": "24\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7418",
+   "desc": "30\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7419",
+   "desc": "36\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7436",
+   "desc": "48\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7451",
+   "desc": "48\" BOCE",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7437",
+   "desc": "54\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7452",
+   "desc": "54\" BOCE",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7438",
+   "desc": "60\" GB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7453",
+   "desc": "60\" BOCE",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "WBR16Y322RC5294AN",
+   "desc": "30\" FROST RIPPER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-HD68LC",
+   "desc": "68\" C",
+   "yellow": true,
+   "fill": "FFFFFF00"
+  },
+  {
+   "part": "AP-HD68LT",
+   "desc": "68\" T",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-HD68LLC",
+   "desc": "68\" LLC",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-HD68LLT",
+   "desc": "68\" LLT",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-HD74LC",
+   "desc": "74\" BLADE BUCKET",
+   "yellow": true,
+   "fill": "FFFFFF00"
+  },
+  {
+   "part": "AP-HD74LT",
+   "desc": "74\" TOOTH BUCKET",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-HD74LLC",
+   "desc": "74\" LARGE CAPACITY BUCKET",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-HD74LLT",
+   "desc": "74\" LLT",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-HD80LC",
+   "desc": "80\" BLADE BUCKET",
+   "yellow": true,
+   "fill": "FFFFFF00"
+  },
+  {
+   "part": "AP-HD80LT",
+   "desc": "80\" T",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-HD80LLC",
+   "desc": "80\" LLC",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-HD80LLT",
+   "desc": "80\" LLT",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-HD80HC",
+   "desc": "80\" HC C",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-HD80HT",
+   "desc": "80\" HC T",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-CL136LC",
+   "desc": "36\" BLADE BUCKET",
+   "yellow": true,
+   "fill": "FFFFFF00"
+  },
+  {
+   "part": "AP-CL136LT",
+   "desc": "36\" T",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-CL142LC",
+   "desc": "42\" BLADE BUCKET",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-CL142LT",
+   "desc": "42\" T",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-CL148HC",
+   "desc": "48\" HIGH CAPACITY BUCKET",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-CL148HT",
+   "desc": "48\" HT",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-CL236LC",
+   "desc": "",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-CPFL1242",
+   "desc": "36\" FORKS",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-CPF1242",
+   "desc": "42\" FORKS",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-PFL2042",
+   "desc": "",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-PFL1242",
+   "desc": "",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-PFL3048",
+   "desc": "",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-PFL6448",
+   "desc": "",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-PFL4648",
+   "desc": "48\" FORKS",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-SC6072",
+   "desc": "",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "AP-SRB1574",
+   "desc": "",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K9715",
+   "desc": "COUPLER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K9716",
+   "desc": "COUPLER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K9163A",
+   "desc": "62\" GP",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K9723",
+   "desc": "62\" BOCE",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K9164",
+   "desc": "68\" LM",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7710",
+   "desc": "12\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7711",
+   "desc": "16\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7861",
+   "desc": "18\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7713",
+   "desc": "24\" TB",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7163",
+   "desc": "COUPLER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7174",
+   "desc": "74\" GP",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7172",
+   "desc": "72\" GP",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K9724",
+   "desc": "72\" BOCE",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7173",
+   "desc": "74\" LM",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7164",
+   "desc": "COUPLER",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7175",
+   "desc": "74\" LM",
+   "yellow": false,
+   "fill": null
+  },
+  {
+   "part": "K7176",
+   "desc": "74\" BOCE",
+   "yellow": false,
+   "fill": null
+  }
+ ],
+ "groups": [
+  {
+   "label": "K008, U10",
+   "first": 0,
+   "rows": 4,
+   "merged": true
+  },
+  {
+   "label": "U17, KX018",
+   "first": 4,
+   "rows": 8,
+   "merged": true
+  },
+  {
+   "label": "U27",
+   "first": 12,
+   "rows": 8,
+   "merged": true
+  },
+  {
+   "label": "KX71, KX030, KX033, U35, KX040",
+   "first": 20,
+   "rows": 6,
+   "merged": true
+  },
+  {
+   "label": "U48",
+   "first": 26,
+   "rows": 12,
+   "merged": true
+  },
+  {
+   "label": "U55, KX057",
+   "first": 38,
+   "rows": 23,
+   "merged": true
+  },
+  {
+   "label": "KX080",
+   "first": 61,
+   "rows": 25,
+   "merged": true
+  },
+  {
+   "label": "SSV65",
+   "first": 86,
+   "rows": 4,
+   "merged": true
+  },
+  {
+   "label": "SSV75, SVL65, SVL75",
+   "first": 90,
+   "rows": 4,
+   "merged": true
+  },
+  {
+   "label": "SSV75, SVL65, SVL75, SVL97, SVL110",
+   "first": 94,
+   "rows": 1,
+   "merged": false
+  },
+  {
+   "label": "SVL75, SVL97, SVL110",
+   "first": 95,
+   "rows": 1,
+   "merged": false
+  },
+  {
+   "label": "SVL97, SVL110",
+   "first": 96,
+   "rows": 4,
+   "merged": true
+  },
+  {
+   "label": "SCL1000",
+   "first": 100,
+   "rows": 9,
+   "merged": true
+  },
+  {
+   "label": "PALLET\nFORKS",
+   "first": 109,
+   "rows": 7,
+   "merged": true
+  },
+  {
+   "label": "R430",
+   "first": 116,
+   "rows": 9,
+   "merged": true
+  },
+  {
+   "label": "R540",
+   "first": 125,
+   "rows": 5,
+   "merged": true
+  },
+  {
+   "label": "R640",
+   "first": 130,
+   "rows": 3,
+   "merged": true
+  }
+ ],
+ "source": "/workspace/inventory-qc/sandbox/scott_tracker_source.xlsx"
+}

@@ -1,0 +1,83 @@
+bureau,category,creditor,account_number,type,status,balance,date_opened,date_first_delinquency,last_reported,flag,flag_reason,strength
+Equifax,Tradeline,THD/CBNA,*4719,Charge Account,Open - Pays As Agreed,$8,08/15/2022,none reported,10/10/2026,,,
+Equifax,Tradeline,SYNCB/LOWES,*8528,Charge Account,Open - Pays As Agreed,$0,02/14/2021,none reported,10/12/2026,,,
+Equifax,Tradeline,TBOM/FORTIVA,*8304,Credit Card,Open - Pays As Agreed,$326,08/10/2025,none reported,10/15/2026,,,
+Equifax,Tradeline,GOODLEAP LLC,*5055,Unsecured (Joint),Open - Pays As Agreed,"$5,380",05/20/2025,none reported,09/30/2026,,,
+Equifax,Tradeline,AMERICAN EXPRESS,*6763,Credit Card,Open - Pays As Agreed,$0,01/10/2023,none reported,10/09/2026,,,
+Equifax,Tradeline,SERVICE FINANCE COMPANY,*2338,Home Improvement,Open - Pays As Agreed,"$6,784",04/24/2025,none reported,09/30/2026,,,
+Equifax,Tradeline,CITICARDS CBNA,*5451,Flexible Spending Credit Card,Open - Pays As Agreed,$0,06/07/2025,none reported,10/07/2026,,,
+Equifax,Tradeline,M & T BANK,*0001,Recreational Merchandise (Joint),Open - Pays As Agreed,"$47,957",04/24/2026,none reported,09/30/2026,,,
+Equifax,Tradeline,CYPRUS CREDIT UNION,*1703,Auto (Joint),Open - Pays As Agreed,"$57,956",03/28/2026,none reported,09/30/2026,,,
+Equifax,Tradeline,CYPRUS CREDIT UNION,*6225,Second Mortgage (Joint),Open - Pays As Agreed,"$66,793",08/07/2024,none reported,09/30/2026,,,
+Equifax,Tradeline,CYPRUS CREDIT UNION,*5650,Credit Card (Joint),Open - Pays As Agreed,"$1,651",06/30/2021,none reported,09/30/2026,,,
+Equifax,Tradeline,CYPRUS CREDIT UNION,*1700,Auto (Joint),Closed 04/03/2026 - Paid and Closed,$0,05/07/2022,none reported,06/16/2026,,,
+Equifax,Tradeline,JPMCB CARD SERVICES,*2875,Flexible Spending Credit Card,Closed 05/07/2026 - Paid and Closed (inactivity),$0,01/07/2024,none reported,06/01/2026,,,
+Equifax,Tradeline,RC WILLEY,*2259,Charge Account (Joint),Open - Pays As Agreed,$0,02/13/2021,none reported,04/01/2025,review,Shown Open but last reported 04/01/2025 (stale ~18 months); confirm open/closed status,weak
+Equifax,Tradeline,SYNCB/SLEEP NUMBER,*0615,Charge Account,Closed 10/11/2024 - Paid and Closed (inactivity),$0,01/10/2021,none reported,02/07/2025,,,
+Equifax,Tradeline,CITIZENS PAY LOC,*2849,Line Of Credit,Closed 08/14/2024 - Paid and Closed,$0,01/25/2022,none reported,12/03/2024,review,"Date Closed 08/14/2024 but payments/balance ($974 in 11/24) reported after closing; last payment 11/15/2024 (likely repayment-phase code 294, minor date inconsistency)",weak
+Equifax,Tradeline,CYPRUS CREDIT UNION,*1702,Auto (Joint),Closed 08/07/2024 - Paid and Closed,$0,05/29/2024,none reported,08/31/2024,,,
+Equifax,Tradeline,CYPRUS CREDIT UNION,*2600,Recreational Merchandise (Joint),Closed 08/07/2024 - Paid and Closed,$0,06/28/2024,none reported,08/31/2024,,,
+Equifax,Tradeline,CYPRUS CREDIT UNION,*1701,Auto (Joint),Closed 05/27/2024 - Paid and Closed,$0,01/21/2023,none reported,06/30/2024,,,
+Equifax,Tradeline,CYPRUS CREDIT UNION,*1600,Auto (Joint),Closed 01/01/2023 - Paid and Closed,$0,06/30/2021,none reported,01/31/2023,,,
+Equifax,Tradeline,SYNCB/CARE CREDIT,*5288,Charge Account,Closed 09/01/2022 - Paid and Closed,$0,09/21/2021,none reported,12/26/2022,,,
+Equifax,Tradeline,CYPRUS CREDIT UNION,*1601,Auto (Joint),Closed 05/01/2022 - Paid and Closed,$0,06/30/2021,none reported,06/01/2022,,,
+Equifax,Tradeline,CREDIT ONE BANK,*4562,Credit Card,Closed 09/01/2021 - Paid and Closed,$0,10/29/2019,none reported,10/11/2021,,,
+Equifax,Tradeline,MISSION LANE TAB BANK,*1703,Credit Card,Closed 06/01/2021 - Paid and Closed,$0,02/16/2021,none reported,09/21/2021,,,
+Equifax,Tradeline,AMERICA FIRST CREDIT UNION,*0625,Auto,Closed 07/01/2021 - Paid and Closed,$0,06/25/2020,none reported,07/31/2021,,,
+Equifax,Tradeline,FLAGSHIP CREDIT ACCEPTANCE,*1001,Auto,Closed 07/01/2021 - Paid and Closed,$0,06/25/2020,none reported,07/31/2021,,,
+Experian,Tradeline,AMERICA FIRST CREDIT UN,not shown,not shown,"Paid, Closed/Never late.",-,06/25/2020,not shown,not shown,,,
+Experian,Tradeline,AMERICAN EXPRESS,not shown,not shown,Open/Never late.,$0,01/10/2023,not shown,not shown,,,
+Experian,Tradeline,CITI,not shown,not shown,Open/Never late.,$0,06/07/2025,not shown,not shown,,,
+Experian,Tradeline,CITIZENS PAY CREDIT LINE,not shown,not shown,"Paid, Closed/Never late.",-,01/25/2022,not shown,not shown,,,
+Experian,Tradeline,CREDIT ONE BANK,not shown,not shown,"Paid, Closed/Never late.",-,10/29/2019,not shown,not shown,,,
+Experian,Tradeline,CYPRUS FCU,not shown,not shown,"Paid, Closed/Never late.",-,06/30/2021,not shown,not shown,,,
+Experian,Tradeline,CYPRUS FCU,not shown,not shown,"Paid, Closed/Never late.",-,06/30/2021,not shown,not shown,,,
+Experian,Tradeline,CYPRUS FCU,not shown,not shown,"Paid, Closed/Never late.",-,05/07/2022,not shown,not shown,,,
+Experian,Tradeline,CYPRUS FCU,not shown,not shown,"Paid, Closed/Never late.",-,01/21/2023,not shown,not shown,,,
+Experian,Tradeline,CYPRUS FCU,not shown,not shown,"Paid, Closed/Never late.",-,05/29/2024,not shown,not shown,,,
+Experian,Tradeline,CYPRUS FCU,not shown,not shown,Open/Never late.,"$57,956",03/28/2026,not shown,not shown,,,
+Experian,Tradeline,CYPRUS FCU,not shown,not shown,"Paid, Closed/Never late.",-,06/28/2024,not shown,not shown,,,
+Experian,Tradeline,CYPRUS FCU,not shown,not shown,Open/Never late.,"$1,651",06/30/2021,not shown,not shown,,,
+Experian,Tradeline,CYPRUS FCU,not shown,not shown,Open/Never late.,"$66,793",08/07/2024,not shown,not shown,,,
+Experian,Tradeline,FLAGSHIP CREDIT ACCEPTAN,not shown,not shown,"Paid, Closed/Never late.",-,06/25/2020,not shown,not shown,,,
+Experian,Tradeline,GOODLEAP LLC,not shown,not shown,Open/Never late.,"$5,380",05/20/2025,not shown,not shown,,,
+Experian,Tradeline,JPMCB CARD,not shown,not shown,"Paid, Closed/Never late.",-,01/07/2024,not shown,not shown,,,
+Experian,Tradeline,M&T BANK,not shown,not shown,Open/Never late.,"$47,957",04/24/2026,not shown,not shown,,,
+Experian,Tradeline,MISSION LANE TAB BANK,not shown,not shown,"Paid, Closed/Never late.",-,02/16/2021,not shown,not shown,,,
+Experian,Tradeline,R.C. WILLEY HOME FURNISHINGS,not shown,not shown,Open/Never late.,$0,02/13/2021,not shown,not shown,,,
+Experian,Tradeline,RODEO AUTO,not shown,not shown,"Paid, Closed/Never late.",-,10/22/2015,not shown,not shown,ask Kelly,Only on Experian (not Equifax); positive paid/never-late item - confirm it's yours; not a dispute target,weak
+Experian,Tradeline,SERVICE FINANCE COMPANY,not shown,not shown,Open/Never late.,"$6,784",04/24/2025,not shown,not shown,,,
+Experian,Tradeline,SYNCB/CAR CARE DISC TIRE,not shown,not shown,Open/Never late.,$0,10/21/2026,not shown,not shown,ask Kelly,Opened 10/21/2026 (2 days before report); only on Experian; no matching hard inquiry shown - confirm Kelly opened it,medium (strong if not hers)
+Experian,Tradeline,SYNCB/CARE CREDIT,not shown,not shown,"Paid, Closed/Never late.",-,09/21/2021,not shown,not shown,,,
+Experian,Tradeline,SYNCB/LOWES,not shown,not shown,Open/Never late.,$0,02/14/2021,not shown,not shown,,,
+Experian,Tradeline,SYNCB/SLEEP NUMBER,not shown,not shown,"Paid, Closed/Never late.",-,01/10/2021,not shown,not shown,,,
+Experian,Tradeline,TBOM/ATLS/FORTIVA,not shown,not shown,Open/Never late.,$326,08/10/2025,not shown,not shown,,,
+Experian,Tradeline,THE HOME DEPOT/CITIBANK,not shown,not shown,Open/Never late.,$8,08/15/2022,not shown,not shown,,,
+Equifax,Collections,none reported,,,,,,,,,,
+Equifax,Public records,none reported,,,,,,,,,,
+Experian,Collections,none reported,,,,,,,,,,
+Experian,Public records,none reported,,,,,,,,,,
+Experian,Hard inquiry,THE HOME DEPOT/CITIBANK,,Unspecified,,,07/09/2026,,,ask Kelly,"Hard pull on an account open since 2022; Equifax shows THD limit rising $2,250->$7,300 around 07/2026 (possible credit-line increase request). Dispute only if Kelly didn't request it",weak
+Experian,Hard inquiry,700 CREDIT/CAMPING WORLD,,Auto loan,,,04/24/2026,,,ask Kelly,Dealer pull for the 04/24/2026 RV purchase (M&T loan same day); legit if she applied,weak
+Experian,Hard inquiry,M&T BANK,,Unspecified,,,04/24/2026,,,,Matches M&T *0001 opened 04/24/2026,
+Experian,Hard inquiry,CYPRUS FCU,,Credit Granting,,,04/23/2026,,,ask Kelly,No new Cyprus account opened ~04/2026 besides 03/28/2026 auto; likely RV financing shop - confirm,weak
+Experian,Hard inquiry,CUDL/CYPRUS CREDIT UNION,,Auto loan,,,03/28/2026,,,,Matches Cyprus auto *1703 opened 03/28/2026,
+Experian,Hard inquiry,GOODLEAP LLC,,Credit Granting,,,04/17/2025,,,,Matches GoodLeap *5055,
+Equifax,Hard inquiry,TBOM/FORTIVA,,Hard,,,08/09/2025,,,,Matches Fortiva *8304,
+Equifax,Soft inquiries (summary),"GOODLEAP LLC 04/17/2025; CITIBANK NA 04/04/2026, 08/31/2026; COMENITYCAPITAL/GOODSAM 09/30/2026; COMENITYCAPITAL/GOODSAMCC 09/19/2026; CITI CARDS CBNA 06/01/2026, 10/20/2026; CREDIT KARMA 06/08/2026, 10/22/2026; DISCOVER (17 dates 10/28/2025-06/02/2026); COMENITYCAPITAL/FORD 10/13/2026, 07/10/2026, 04/02/2026; THE HOME DEPOT - CITI NA 10/01/2026; EQUIFAX CONSUMER SERVICES 07/30/2026, 08/24/2026; COMENITY BANK/BEALLSOL 10/13/2026; COMENITYCAPITAL/SEPHORACARD 03/27/2026; STATE FARM MUTUAL AUTOMOBILE 09/09/2026; CAPITAL ONE 07/28/2026; CIC/EXPERIAN RPTS 07/09/2026",,Soft,,,,,,,Soft inquiries don't affect score; not disputable,
+Experian,Soft inquiries (summary),"AFFIRM; AMERICAN EXPRESS 2; AVEN FINANCIAL; CAP ONE NA; COMENITY (BEALLSOL, BURLIN, FORD, GDSMVS, NFLAMX, NFLVS); CONSUMERINFO.COM; CREDIT KARMA (hundreds of dates); CYPRUS CREDIT UNION; DISCOVER; EPS/ROCKET MORTGAGE; EXPERIAN / CREDITMATCH / CS IDENTITY; EXPNHLTH/SISTERS OF CHAR 05/13/2026; JPMCB CARD; LEXISNEXIS/INS/STATE FARM; M & T BANK; MARLETTE SERVICING 02/25/2026; NOBLE LENDING 06/09/2026; ODE/700CREDIT (Camping World); PROGRESSIVE INSURANCE; ROBINHOOD CREDIT; SOFI BANK NA 10/27/2025",,Soft,,,,,,,Soft inquiries don't affect score; not disputable,
+Experian,Personal info - Name,KELLY FERGURSON (Name ID #31917),,,,,,,,dispute,Misspelling of Ferguson,strong
+Experian,Personal info - Address,3790 S 3200 W WEST VALLEY CITY UT 84119-3536,,,,,,,,dispute,Appears to be a transposed version of 3790 W 3200 S (84120); Equifax shows only 3790 W 3200 S,medium
+Experian,Personal info - Address,3790 W 3200 S SALT LAKE CITY UT 84120-2113 (current),,,,,,,,review,Equifax lists same street as WEST VALLEY CITY UT 84120; city mismatch,weak
+Experian,Personal info - Address,5749 HEMPSTEAD 3 HOPE AR 71801; 712 GRAVES ST NASHVILLE AR 71852,,,,,,,,ask Kelly,Arkansas addresses not on Equifax (Equifax only has 1808 FOX ST TEXARKANA AR),medium if unrecognized
+Experian,Personal info - Address,6671 S REDWOOD RD STE200 WEST JORDAN UT 84084,,,,,,,,ask Kelly,"Commercial suite address (likely a dealer/lender), not a residence",medium
+Experian,Personal info - Address,PO BOX 45011 SALT LAKE CITY UT 84145,,,,,,,,ask Kelly,PO box - confirm hers,weak
+Experian,Personal info - Address,"Duplicate unit variants: 1601 W 400 S (no unit), APT56, APT92; 176 N REDWOOD RD APT29 and APT26",,,,,,,,dispute,Likely unit-number errors/duplicates; keep only correct ones,medium
+Experian,Personal info - Address,Other Experian-only addresses: 814 W 800 S APTC; 650 N 800 W; 1471 PACIFIC AVE APTA; 743 JACKSON AVE #1; 134 N 800 W; 724 S 900 W; 3182 S 945 E APTB,,,,,,,,ask Kelly,Not on Equifax; remove any she never lived at,weak-medium
+Experian,Personal info - Employer,SPHERION; NESCO RESOURCE,,,,,,,,ask Kelly,Not on Equifax; confirm she worked there,weak
+Experian,Personal info - Employer,LEGACY INSURANCE AND FINA / LEGACY FINANCIAL,,,,,,,,,"Matches Equifax (LEGACY INSURANCE current, LEGACY FINANCIAL former)",
+Experian,Personal info - Spouse/Co-applicant,JASON,,,,,,,,ask Kelly,Confirm correct,weak
+Experian,Personal info - Names,"KELLY F TATUM, KELLY TATUM, KELLY FAY TATUM, KELLY FAY FERGUSON, KELLY F FERGUSON",,,,,,,,,Equifax lists former name KELLY FAY TATUM; consistent,
+Experian,Personal info - Phones,"(385) 219-9477, (385) 867-6976, (385) 242-9371",,,,,,,,ask Kelly,Confirm all are hers (Equifax lists none),weak
+Equifax,Personal info - Address,743 N HAWORTH CIR NORTH SALT LAKE (Experian: 743 HAWORTH CIR),,,,,,,,,Minor format difference,
+Equifax,Personal info - Personal,KELLY FAY FERGUSON; SSN XXX-XX-4076; DOB 11/10/1986; current 3790 W 3200 S WEST VALLEY CITY UT 84120,,,,,,,,,"Consistent with Experian (YOB 1986, same SSN last 4)",

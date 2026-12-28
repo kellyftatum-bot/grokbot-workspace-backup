@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.vercel
+*.log
+tsconfig.tsbuildinfo
+.open-next
+.wrangler
+.dev.vars

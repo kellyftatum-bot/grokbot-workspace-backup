@@ -1,0 +1,706 @@
+#!/usr/bin/env python3
+"""Reusable 2026 shopping-item categorizer.
+
+Works on the Walmart (and later Amazon) order-history CSVs:
+  required columns: item_name, item_price
+  optional: order_date, order_number, order_type, order_total, item_qty, status_note
+
+Adds: category, include_in_shopping, exclude_reason, item_flag
+
+Categories:
+  groceries, household/cleaning, personal care & health, clothes,
+  kids/Alex, pets, chickens/farm, electronics,
+  gifts/seasonal & holiday decor, impulse/fun, other
+
+Shopping totals exclude: fuel, canceled items, Ordered-price parse
+duplicates, and Walmart Cash added (reported separately).
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import re
+import sys
+from collections import defaultdict
+from decimal import Decimal, ROUND_HALF_UP
+from pathlib import Path
+
+CATEGORIES = [
+    "groceries",
+    "household/cleaning",
+    "personal care & health",
+    "clothes",
+    "kids/Alex",
+    "pets",
+    "chickens/farm",
+    "electronics",
+    "gifts/seasonal & holiday decor",
+    "impulse/fun",
+    "other",
+]
+
+MONEY_RE = re.compile(r"[^0-9.\-]")
+
+
+def money(val) -> Decimal:
+    if val is None or val == "":
+        return Decimal("0")
+    if isinstance(val, (int, float, Decimal)):
+        return Decimal(str(val))
+    s = str(val).strip()
+    s = MONEY_RE.sub("", s)
+    if s in ("", "-", ".", "-."):
+        return Decimal("0")
+    return Decimal(s)
+
+
+def usd(val: Decimal) -> str:
+    return f"${val.quantize(Decimal('0.01'), rounding=ROUND_HALF_UP)}"
+
+
+def item_flag(status_note: str) -> str:
+    """Item-level flag parsed from status_note (prefix before ' | ')."""
+    note = (status_note or "").strip()
+    if not note:
+        return ""
+    prefix = note.split("|", 1)[0].strip()
+    low = prefix.lower()
+    if low.startswith((
+        "canceled",
+        "cancelled",
+        "substitute",
+        "fuel:",
+        "rx:",
+        "sold by weight",
+        "parse_artifact",
+    )):
+        return prefix
+    # bare flags without trailing order status
+    if low in {"canceled", "cancelled", "substitute"}:
+        return prefix
+    return ""
+
+
+def is_fuel_row(row: dict, flag: str, name: str) -> bool:
+    otype = (row.get("order_type") or "").lower()
+    if "fuel" in otype:
+        return True
+    if flag.lower().startswith("fuel:"):
+        return True
+    n = name.lower()
+    if re.search(r"\b(reg(ular)?|mid[-\s]?grade|premium)\s+gasoline\b", n):
+        return True
+    if re.search(r"\b(unleaded|diesel fuel|gasoline unleaded)\b", n):
+        return True
+    if re.search(r"^diesel\b", n) and "engine" not in n:
+        return True
+    return False
+
+
+def is_canceled(flag: str, name: str) -> bool:
+    if flag.lower().startswith(("canceled", "cancelled")):
+        return True
+    if re.match(r"^\s*(canceled|cancelled)\b", name, re.I):
+        return True
+    return False
+
+
+def is_ordered_price_artifact(name: str) -> bool:
+    return bool(re.match(r"^Ordered price\b", name.strip(), re.I))
+
+
+def is_cash_load(name: str) -> bool:
+    return bool(re.search(r"^walmart cash added\b", name.strip(), re.I))
+
+
+def is_parse_garbage_name(name: str) -> bool:
+    n = name.strip()
+    if re.match(r"^(your preference|count:\s*\d+|flavor:|size:|color:|scent:|variety:|type:|model:|style:|finish:|wt\.?\s+\d)", n, re.I):
+        return True
+    if re.match(r"^\$[\d.,]+$", n):
+        return True
+    return False
+
+
+# --- category rules (first match wins) ---------------------------------
+
+def _rx(pat: str) -> re.Pattern:
+    return re.compile(pat, re.I)
+
+
+# Apply in this order. Each entry: (category, compiled regex)
+# Keep patterns tight to avoid cross-category false positives.
+
+RULES: list[tuple[str, re.Pattern]] = [
+    # prescriptions / pharmacy
+    ("personal care & health", _rx(r"^(rx#|prescription item\b)")),
+
+    # chickens / farm (before pets and groceries)
+    ("chickens/farm", _rx(
+        r"meal worms?(?:\s+live)?|live fish bait|chicken feed|chick starter|"
+        r"scratch grains?|oyster shell|poultry|laying mash|hen scratch|"
+        r"\bcoop\b|brooder|chicken waterer|chicken feeder"
+    )),
+
+    # pets (before kids toys, before clothes, before groceries "chicken dinner")
+    ("pets", _rx(
+        r"\b(dog|cat|puppy|kitten|canine|feline)\b|"
+        r"\bdog food\b|\bcat food\b|wet dog|dry dog|dog treat|cat treat|"
+        r"pup peroni|brutus bone broth|pure balance(?! )|iams\b|pedigree\b|"
+        r"purina\b|temptations\b|\bfriskies\b|meow mix|fancy feast|"
+        r"nature.?s recipe|earth rated|vibrant life|"
+        r"cat litter|clumping litter|litter box|poop bag|waste bag|"
+        r"dog (toy|treat|bed|leash|collar|sweater|harness|shampoo)|"
+        r"pet (food|treat|toy|bed|supplies)|for dogs\b|for cats\b|"
+        r"bird (toy|cage|cage)|for bird cage"
+    )),
+
+    # kids / Alex — toys & school, not "kids snacks" grocery marketing
+    ("kids/Alex", _rx(
+        r"\blego\b|minifigures?|hot wheels|barbie\b|bratz\b|\bnerf\b|"
+        r"play-?doh|crayola|action figure|doll\b|barbie|"
+        r"hello hobby|unfinished wood crate|felt sheet|"
+        r"soccer (ball|goal)|umbro americana|franklin sports|"
+        r"exploding kittens(?!.*ages 1[7-9]|.*ages [2-9]\d)|"
+        r"magical world of disney trivia|for children ages\s*[1-9]\b|"
+        r"ages 6\+|ages 7\+|children ages|"
+        r"training cones|speed ladder|agility training|"
+        r"backpack(?!.*unisex adult)|"
+        r"composition notebook|filler paper|loose leaf|"
+        r"glue stick|school glue|pencil (box|pouch|case)|no\.?\s*2 pencil|"
+        r"wide ruled|spiral notebook|"
+        r"five star|pen\+gear|avery write|clipboard|"
+        r"westcott|pentel|block eraser|paper folder|"
+        r"teacher tote|poly zip document|"
+        r"at-a-glance|desk pad calendar|pilot g2|sharpie permanent"
+    )),
+
+    # adult / party games (after kids rules)
+    ("impulse/fun", _rx(
+        r"exploding kittens horrible therapist|ages 17\+|ages 18\+|"
+        r"drop trivia game|party card game"
+    )),
+
+    # clothes (not soap "sweater weather", not dog sweaters, not food shortcake,
+    # not incontinence underwear, not hummus)
+    ("clothes", _rx(
+        r"\b(jeans?|denim|jeggings?|leggings?|joggers?)\b|"
+        r"\b(hoodie|sweatshirt|cardigan|pullover)\b|"
+        r"(?<!dog )(?<!pet )(?<!bar )(?<!weather )\bsweater\b(?! weather)|"
+        r"\b(t-?shirt|tee shirt|polo shirt|blouse|tank top)\b|"
+        r"\b(pajama|pj['’]?s|sleepwear|nightgown|robe)\b|"
+        r"\b(bra\b|bralette|briefs?|boxers?|panties|boxer brief)\b|"
+        r"no boundaries|time and tru|athletic works women|"
+        r"athletic works boys|lee women.?s|"
+        r"\bsandals?\b|\bslippers?\b|rugged shark|"
+        r"\bsocks?\b|cozy socks|"
+        r"denim shorts|gym shorts|performance shorts|performance gym|"
+        r"wide leg jeans|midrise straight|high rise denim|"
+        r"graphic tee|ski mitten|clothing size:"
+    )),
+
+    # electronics
+    ("electronics", _rx(
+        r"\b(usb-?c|usb-?a|usb\b|hdmi|ethernet)\b|"
+        r"\b(charger|charging cable|wall charger|power bank|powertek|liquipel)\b|"
+        r"\b(earbuds?|headphones?|earphones?|bluetooth speaker)\b|"
+        r"\b(flash drive|thumb drive|memory card|micro.?sd|sd card)\b|"
+        r"\b(phone case|screen protector|tablet|kindle|ipad|galaxy tab)\b|"
+        r"\b(extension cord|power strip|outlet adapter|surge protector)\b|"
+        r"\bdewenwils\b|\bhdx\b.*outlet|"
+        r"lithium (coin|button) batter|"
+        r"cr2032|energizer ultimate child shield|data storage:"
+    )),
+
+    # gifts / seasonal / holiday decor (before impulse candy with halloween flavor)
+    ("gifts/seasonal & holiday decor", _rx(
+        r"\bchristmas\b|\bholiday time\b|\bhanukkah\b|\bkwanzaa\b|"
+        r"\beaster (?!candy|chocolate|egg and)|easter decor|easter wreath|"
+        r"\bvalentine(?!'s day candy)\b|"
+        r"\b(ornament|garland|tinsel|wreath|stocking|tree skirt|tree topper)\b|"
+        r"string lights?|fairy lights?|mini christmas|"
+        r"gift wrap|gift bag|wrapping paper|gift wrap tape|"
+        r"holiday printed|party streamer|way to celebrate|"
+        r"\bgift set\b|\bgift card\b|"
+        r"greeting card|birthday card|"
+        r"mother'?s day|cupcake bouquet|"
+        r"customizable (mink|photo|fleece|puzzle)|photo puzzle"
+    )),
+
+    # impulse / fun — candy, novelty chips, treat bakery, energy drinks, vape
+    ("impulse/fun", _rx(
+        r"\btakis\b|sour patch|haribo|goldbears|cry baby tears|"
+        r"hershey'?s|reeses?|kit kat|snickers|twix|\bm&m'?s\b|"
+        r"gummy candy|gummies\b|chewy gummy|"
+        r"little debbie|star crunch|honey bun|cosmic snacks|"
+        r"chocolate candy|candy bars?|share size|"
+        r"\b(nerds|skittles|starburst|airheads|warheads|hot tamales)\b|"
+        r"\b(monster energy|red bull|rockstar energy|bang energy|celsius |"
+        r"c4 performance energy|starbucks iced energy)\b|"
+        r"\bvape\b|\be-?cig|"
+        r"needoh|squishy stress|fidget|"
+        r"cheez-it duoz"  # novelty snack called out in emails as snack treat
+    )),
+
+    # personal care & health
+    ("personal care & health", _rx(
+        r"\b(tylenol|advil|ibuprofen|acetaminophen|aleve|aspirin|mucinex|"
+        r"nyquil|dayquil|theraflu|pepto|tums|rolaids|gas relief|"
+        r"zyrtec|claritin|allegra|benadryl|flonase|nasacort|"
+        r"zzzquil|sleep-?aid|melatonin|cough|cold &|sinus|diphenhydramine)\b|"
+        r"\b(shampoo|conditioner|body wash|body soap|bar soap|men'?s soap|"
+        r"dr\.?\s*squatch|deodorant|antiperspirant|\baxe\b|"
+        r"toothpaste|toothbrush|mouthwash|floss|oral-?b|crest |colgate|"
+        r"razor|shave|shaving|cartridge|gillette|schick|"
+        r"lotion|moisturizer|sunscreen|self.?tann|tanning applicator|"
+        r"bali body|witch hazel|hemorrhoid|dr\.?\s*scholl|"
+        r"first aid|band-?aid|bandage|neosporin|hydrogen peroxide|"
+        r"vitamin|multivitamin|supplement|"
+        r"incontinence|always discreet|"
+        r"frida for kids|"
+        r"makeup|mascara|foundation|lipstick|lip gloss|concealer|"
+        r"equate beauty|cotton swab|q-tip|cosmetic|"
+        r"hand sanitizer|hand wash|hand soap|face wash|facial|safeguard|"
+        r"tampon|maxipad|maxi pad|panty liner|always pads|"
+        r"burt'?s bees|lip treatment|lip balm|chapstick|"
+        r"bloom nutrition|greens & superfoods|premier protein|"
+        r"ihealth|covid-?19|antigen home test|claw clip|gimme beauty)\b"
+    )),
+
+    # household / cleaning / paper / storage / basic hardware for home
+    ("household/cleaning", _rx(
+        r"\b(lysol|clorox|bleach|tide\b|gain\b|downy|persil|arm & hammer pure|"
+        r"laundry sanitizer|laundry detergent|fabric softener)\b|"
+        r"\b(dawn\b|palmolive|dish soap|dish spray|dishwasher|cascade|finish dual|"
+        r"finish:|scrub daddy|scour daddy|magic eraser|mr\.?\s*clean|"
+        r"sponge|scrubber|dishwand)\b|"
+        r"\b(windex|ajax|cometch|soft scrub|tub and tile|foaming tub|"
+        r"all-purpose cleaner|disinfectant|degrazer|degreaser)\b|"
+        r"\b(trash bag|garbage bag|tall kitchen|drawstring bag|"
+        r"paper towel|toilet paper|toilet tissue|facial tissue|kleenex|"
+        r"napkin|paper plate|plastic cup|solo cup|freezer bag|storage bag|"
+        r"ziploc|glad .*bag|aluminum foil|plastic wrap|parchment|wax paper|"
+        r"cling wrap|sandwich bag)\b|"
+        r"\b(rubbermaid|sterilite|storage tote|storage bin|laundry basket)\b|"
+        r"\b(broom|mop|swiffer|dustpan|duster|vacuum bag)\b|"
+        r"\b(air freshener|febreze|glade|plugin|yankee candle)\b|"
+        r"\b(light bulb|led bulb|soft white|lightbulb)\b|"
+        r"\b(ice tray|grease keeper|cutting board|dish rack|dish towel|"
+        r"kitchen towel|oven mitt|pot holder|can opener)\b|"
+        r"\b(hyper tough|mounting strips|wall shelf|command hook|adhesive hook)\b|"
+        r"\b(packing tape|scotch |painter'?s tape|duct tape|masking tape)\b|"
+        r"\b(keurig|coffee maker|coffee pot|toaster(?! pastries)|blender|"
+        r"air fryer|crock.?pot|instant pot|microwave)\b|"
+        r"\b(battery|batteries)\b(?!.*airtag)|"  # household batteries; device-specific already caught
+        r"\b(chinet|paper dinner plates|disposable paper|command .*hook|"
+        r"filtrete|furnace air filter|hvac|"
+        r"toilet seat|tower fan|ceramic heater|space heater|"
+        r"door seal|draft door|shower curtain|slow cooker liner|"
+        r"meal prep set|glass carafe|thyme & table|"
+        r"green gobbler|drain cleaner|"
+        r"t-rex .*tape|repair tape|duck brand|"
+        r"firewood box|glue gun)\b"
+    )),
+
+    # groceries — food & everyday beverages (after impulse candy / energy)
+    ("groceries", _rx(
+        r"\b(milk|whole vitamin d|cream cheese|sour cream|whipping cream|"
+        r"heavy cream|half and half|creamer|coffee mate|international delight|"
+        r"butter\b|margarine|yogurt|cottage cheese|ricotta|mozzarella|"
+        r"cheddar|colby|parmesan|shredded cheese|cheese slices|string cheese)\b|"
+        r"\b(egg|eggs|brown eggs|pasture)\b|"
+        r"\b(bread|bagel|buns?|roll|tortilla|pita|naan|brioche|sycamore|"
+        r"thomas'|lender'?s|grandma sycamore|nature'?s own)\b|"
+        r"\b(chicken(?! feed| stew wet dog| dinner in gravy)|beef|pork|turkey|"
+        r"ham\b|bacon|sausage|steak|roast|thighs|breast|ground chuck|"
+        r"hot dog(?! rolls? filled)|franks?\b|lunchmeat|lunch meat|"
+        r"rotisserie|smithfield|hillshire|oscar mayer|hebrew national|"
+        r"freshness guaranteed|marketside|fresh chicken paws)\b|"
+        r"\b(lettuce|tomato|onion|potato|apple|banana|orange|lime|lemon|"
+        r"avocado|carrot|celery|pepper|broccoli|spinach|cilantro|mint\b|"
+        r"strawberry|strawberries|blueberry|blueberries|grape|melon|honeydew|"
+        r"kiwi|apple|produce|fresh whole|fresh idaho|fresh yellow|fresh ice|"
+        r"green onion|jalape[nñ]o|garlic bulb|diced garlic|bay leaves)\b|"
+        r"\b(juice|lemonade|milo'?s|ocean spray|simply orange|dole 100|"
+        r"sunnyd|minute maid|florida'?s natural|cran-)\b|"
+        r"\b(soda pop|root beer|dr pepper|coca-?cola|pepsi|sprite|7up|"
+        r"twist up|coke\b|diet coke|mountain dew)\b|"
+        r"\b(tea\b|coffee(?! maker| pot)|espresso creamer|hot cocoa|swiss miss)\b|"
+        r"\b(water\b|primo purified|dasani|aquafina|ice bag|bag of ice|small ice bag)\b|"
+        r"\b(beer|miller high life|bud light|budweiser|coors|modelo|corona|"
+        r"michelob|heineken|white claw|seltzer)\b|"
+        r"\b(powerade|gatorade|vitaminwater|smartwater)\b|"
+        r"\b(pasta|ramen|maruchan|nissin|chow mein|lasagna|mac and cheese|"
+        r"rice\b|bean|broth|stock|soup|condensed soup|knorr|"
+        r"cereal|oatmeal|frosted mini-wheats|malt-o-meal|kellogg|"
+        r"pop-tarts|toaster pastries)\b|"
+        r"\b(frozen|steamable| Banquet|banquet |stouffer|innovasian|"
+        r"p\.?f\.?\s*chang|birds eye|devour|just bare|kinder'?s restaurant|"
+        r"hot pockets|stir fry|french fried|taters|ice cream|popsicle)\b|"
+        r"\b(sauce|salsa|ketchup|mustard|mayo|mayonnaise|ranch|dressing|"
+        r"hot sauce|frank'?s redhot|chick-fil-a sauce|teriyaki|marinade|"
+        r"hummus|guacamole(?! rolled)|olive|pickle|dip for apples|caramel snack dip|"
+        r"bettergoods|crofters|sweet baby ray)\b|"
+        r"\b(flour|sugar|salt|pepper grinder|oil\b|vinegar|baking soda(?! for pool)|"
+        r"yeast|spice|seasoning|cajun two step|el guapo|mccormick)\b|"
+        r"\b(cracker|ritz |saltine|chip\b|chips,|doritos|lays|lay's|fritos|"
+        r"cheez-it(?! duoz)|pretzel|goldfish|chex mix|popcorn|"
+        r"granola bar|quaker chewy|nutri-grain|fruit snacks|welch'?s fruit)\b|"
+        r"\b(peanut butter|jelly|jam\b|honey\b|syrup|maple)\b|"
+        r"\b(kool-aid|capri sun|pouch)|"
+        r"\b(reddi-wip|cool whip|whipped topping)\b|"
+        r"\b(biscuit dough|pillsbury|cookie dough|pie crust|cake mix|frosting)\b|"
+        r"\b(primov|primo purified)|refill water|"
+        r"\b(sabra|mezzetta|herdez|hidden valley|litehouse|bolthouse|"
+        r"spice world|kraft mac|hebrew national|vlasic|nalley|"
+        r"country crock|krusteaz|argo 100|jet-puffed|franz premium|"
+        r"nature valley|garbanzo|chick peas|black beans|kidney beans|"
+        r"northern dried|rigatoni|fettuccine|elbows|"
+        r"cap'?n crunch|premier protein shake|"
+        r"pabst|rainier|blue ribbon|"
+        r"honeycrisp|navel orange|seedless watermelon|green cabbage|"
+        r"zucchini|green beans|bell peppers|baby-cut carrots|mini cucumbers|"
+        r"dill,|dill relish|english muffins|marshmallows|"
+        r"pancake and waffle|corn starch|gravy mix|graham crackers|"
+        r"cinnamon graham|texas toast|corn tortillas|"
+        r"jell-o|croutons|potato salad|bacon pieces|"
+        r"ore-ida|starbucks frappuccino|meadow gold ice cream|"
+        r"green giant|cache valley|snack cups)\b"
+    )),
+]
+
+# Explicit overrides for names that regex would get wrong or leave as other.
+NAME_OVERRIDES: dict[str, str] = {
+    # already handled mostly; add exact normalized names as needed after review
+}
+
+
+def normalize_name(name: str) -> str:
+    n = (name or "").strip()
+    n = re.sub(r"\s+", " ", n)
+    return n
+
+
+def looks_like_food(name: str) -> bool:
+    """Fallback grocery detector for food rows the main regex missed."""
+    n = name.lower()
+    if re.search(r"cleaner|detergent|soap|shampoo|lotion|trash|garbage|"
+                 r"battery|batteries|tape|filter|wiper|antifreeze|fuel|"
+                 r"gasoline|charger|cable|hook|heater|fan\b|toilet seat", n):
+        return False
+    if re.match(r"^(fresh|freshness guaranteed|marketside|great value|"
+                r"hillshire|smithfield|oscar mayer|kraft |kellogg|"
+                r"quaker|dole |ocean spray|milo'?s)\b", n):
+        if re.search(r"\b(dog|cat|pet |laundry|cleaner)\b", n):
+            return False
+        return True
+    if re.search(r"\b(fl oz|refrigerated|frozen|frozen meal|oz bag|"
+                 r"oz carton|oz box|oz pouch|oz jar|oz tub|lb bag|"
+                 r"lb tray|lb container|pack cans|gallon)\b", n):
+        if re.search(r"\b(cleaner|detergent|soap|shampoo|lotion|wipes|"
+                     r"spray|bleach|sanitizer)\b", n):
+            return False
+        return True
+    return False
+
+
+def is_attr_artifact_name(name: str) -> bool:
+    n = name.strip()
+    return bool(re.match(
+        r"^(your preference|count:\s*\d+|total count:\s*\d+|piece count:\s*\d+|"
+        r"flavor:|size:|color:|actual color:|scent:|variety:|type:|model:|style:|"
+        r"finish:|shape:|clothing size:|data storage:|multipack quantity:|"
+        r"wt\.?\s+[\d.]+\s*lb|final weight\b|final cost by weight|"
+        r"[\d.]+\s*(oz|lb|lbs)\s*$)",
+        n, re.I))
+
+
+def classify_name(name: str) -> str:
+    n = normalize_name(name)
+    if not n:
+        return "other"
+    key = n.lower()
+    if key in NAME_OVERRIDES:
+        return NAME_OVERRIDES[key]
+    # exact-ish garbage
+    if is_parse_garbage_name(n) or is_ordered_price_artifact(n) or is_cash_load(n) or is_attr_artifact_name(n):
+        return "other"
+    for cat, pat in RULES:
+        if pat.search(n):
+            return cat
+    if looks_like_food(n):
+        return "groceries"
+    return "other"
+
+
+def classify_row(row: dict) -> dict:
+    name = normalize_name(row.get("item_name") or row.get("title") or row.get("product") or "")
+    flag = item_flag(row.get("status_note") or row.get("status") or "")
+    category = classify_name(name)
+    include = True
+    reason = ""
+
+    if is_ordered_price_artifact(name):
+        include, reason, category = False, "parse_artifact_ordered_price", "other"
+    elif re.match(r"^final weight\b", name, re.I):
+        include, reason, category = False, "parse_artifact_weight_duplicate", "other"
+    elif is_canceled(flag, name):
+        include, reason = False, "canceled"
+        # keep the category the item would have had
+        if category == "other":
+            category = classify_name(re.sub(r"^\s*(canceled|cancelled)\s*[:\-]?\s*", "", name, flags=re.I))
+    elif is_fuel_row(row, flag, name):
+        include, reason, category = False, "fuel", "other"
+    elif is_cash_load(name):
+        include, reason, category = False, "walmart_cash_load", "other"
+    else:
+        include, reason = True, ""
+
+    out = dict(row)
+    out["item_name"] = row.get("item_name") or name
+    out["category"] = category
+    out["include_in_shopping"] = "yes" if include else "no"
+    out["exclude_reason"] = reason
+    out["item_flag"] = flag
+    return out
+
+
+def load_rows(path: Path) -> list[dict]:
+    with path.open(newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def write_rows(path: Path, rows: list[dict], fieldnames: list[str]) -> None:
+    with path.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def summarize(rows: list[dict]) -> dict:
+    shop = [r for r in rows if r["include_in_shopping"] == "yes"]
+    excluded = [r for r in rows if r["include_in_shopping"] == "no"]
+
+    def bucket(rs, keyfn):
+        d = defaultdict(lambda: {"dollars": Decimal("0"), "lines": 0, "qty": Decimal("0")})
+        for r in rs:
+            k = keyfn(r)
+            d[k]["dollars"] += money(r.get("item_price"))
+            d[k]["lines"] += 1
+            try:
+                d[k]["qty"] += Decimal(str(r.get("item_qty") or "1").split()[0] or "1")
+            except Exception:
+                d[k]["qty"] += 1
+        return d
+
+    by_cat = bucket(shop, lambda r: r["category"])
+    total = sum((v["dollars"] for v in by_cat.values()), Decimal("0"))
+
+    def cat_table():
+        rows_out = []
+        for c in CATEGORIES:
+            v = by_cat.get(c, {"dollars": Decimal("0"), "lines": 0})
+            pct = (v["dollars"] / total * 100) if total else Decimal("0")
+            rows_out.append({
+                "category": c,
+                "dollars": v["dollars"],
+                "pct": pct,
+                "lines": v["lines"],
+            })
+        return rows_out, total
+
+    # monthly per category
+    monthly = defaultdict(lambda: defaultdict(lambda: Decimal("0")))
+    month_tot = defaultdict(lambda: Decimal("0"))
+    for r in shop:
+        m = (r.get("order_date") or "")[:7]
+        monthly[m][r["category"]] += money(r.get("item_price"))
+        month_tot[m] += money(r.get("item_price"))
+
+    # top repeated items (shopping only, skip garbage names)
+    item_agg = defaultdict(lambda: {"count": 0, "dollars": Decimal("0"), "qty": Decimal("0"), "name": ""})
+    for r in shop:
+        name = normalize_name(r.get("item_name") or "")
+        if is_parse_garbage_name(name):
+            continue
+        key = name.lower()
+        item_agg[key]["count"] += 1
+        item_agg[key]["dollars"] += money(r.get("item_price"))
+        item_agg[key]["name"] = name
+        try:
+            item_agg[key]["qty"] += Decimal(str(r.get("item_qty") or "1").split()[0] or "1")
+        except Exception:
+            item_agg[key]["qty"] += 1
+    top = sorted(item_agg.values(), key=lambda v: (-v["count"], -v["dollars"], v["name"]))[:15]
+
+    # exclusions
+    excl = defaultdict(lambda: {"dollars": Decimal("0"), "lines": 0})
+    for r in excluded:
+        k = r["exclude_reason"] or "other"
+        excl[k]["dollars"] += money(r.get("item_price"))
+        excl[k]["lines"] += 1
+
+    # order-level totals from source
+    orders = {}
+    for r in rows:
+        on = r.get("order_number") or ""
+        if on not in orders:
+            orders[on] = {
+                "date": r.get("order_date"),
+                "type": r.get("order_type") or "",
+                "order_total": money(r.get("order_total")),
+                "item_sum_all": Decimal("0"),
+                "item_sum_shopping": Decimal("0"),
+            }
+        orders[on]["item_sum_all"] += money(r.get("item_price"))
+        if r["include_in_shopping"] == "yes":
+            orders[on]["item_sum_shopping"] += money(r.get("item_price"))
+
+    fuel_orders = [o for o in orders.values() if "fuel" in (o["type"] or "").lower()]
+    nonfuel_orders = [o for o in orders.values() if "fuel" not in (o["type"] or "").lower()]
+
+    return {
+        "n_rows": len(rows),
+        "n_shopping_lines": len(shop),
+        "n_excluded_lines": len(excluded),
+        "n_orders": len(orders),
+        "by_category": cat_table()[0],
+        "shopping_total": total,
+        "monthly": {m: dict(monthly[m]) for m in sorted(monthly)},
+        "month_tot": dict(month_tot),
+        "top_items": top,
+        "exclusions": dict(excl),
+        "fuel_order_total": sum((o["order_total"] for o in fuel_orders), Decimal("0")),
+        "fuel_item_total": excl.get("fuel", {}).get("dollars", Decimal("0")),
+        "n_fuel_orders": len(fuel_orders),
+        "all_order_totals": sum((o["order_total"] for o in orders.values()), Decimal("0")),
+        "nonfuel_order_totals": sum((o["order_total"] for o in nonfuel_orders), Decimal("0")),
+        "orders": orders,
+        "shop_rows": shop,
+        "all_rows": rows,
+    }
+
+
+def format_summary(s: dict, finance_gross: Decimal | None = None) -> str:
+    lines = []
+    a = lines.append
+    a("WALMART 2026 CATEGORY SUMMARY")
+    a("=" * 64)
+    a(f"Source rows: {s['n_rows']}  orders: {s['n_orders']}")
+    a(f"Shopping lines included: {s['n_shopping_lines']}")
+    a(f"Lines excluded from shopping totals: {s['n_excluded_lines']}")
+    a("")
+    a("YTD shopping spend by category (item line totals, tax not included)")
+    a("-" * 64)
+    for row in s["by_category"]:
+        a(f"  {row['category']:<34} {usd(row['dollars']):>10}  {row['pct']:>6.1f}%  ({row['lines']} lines)")
+    a(f"  {'TOTAL':<34} {usd(s['shopping_total']):>10}  {100:>5.1f}%")
+    a("")
+    a("Excluded from shopping totals")
+    a("-" * 64)
+    for k, v in sorted(s["exclusions"].items(), key=lambda kv: -kv[1]["dollars"]):
+        a(f"  {k:<34} {usd(v['dollars']):>10}  ({v['lines']} lines)")
+    a(f"  Fuel (order totals, what was paid): {usd(s['fuel_order_total'])} across {s['n_fuel_orders']} fuel orders")
+    a(f"  Fuel (item/line totals):            {usd(s['fuel_item_total'])}")
+    a("")
+    a("Monthly shopping totals by category")
+    a("-" * 64)
+    header = "month    " + " ".join(f"{c[:7]:>8}" for c in ["groc","house","health","cloth","kids","pets","chick","elec","gifts","impul","other"]) 
+    # custom compact header
+    short = {
+        "groceries": "grocery",
+        "household/cleaning": "househ.",
+        "personal care & health": "health",
+        "clothes": "clothes",
+        "kids/Alex": "kids",
+        "pets": "pets",
+        "chickens/farm": "farm",
+        "electronics": "elec",
+        "gifts/seasonal & holiday decor": "gifts",
+        "impulse/fun": "impulse",
+        "other": "other",
+    }
+    a("  " + f"{'month':<8}" + "".join(f"{short[c]:>9}" for c in CATEGORIES) + f"{'TOTAL':>10}")
+    for m in sorted(s["monthly"]):
+        row = s["monthly"][m]
+        parts = "".join(f"{float(row.get(c, 0)):9.2f}" for c in CATEGORIES)
+        a("  " + f"{m:<8}" + parts + f"{float(s['month_tot'][m]):10.2f}")
+    a("")
+    a("Top 15 most-repeated shopping items (by number of line purchases)")
+    a("-" * 64)
+    for i, it in enumerate(s["top_items"], 1):
+        a(f"  {i:2d}. {it['count']:3d}x  {usd(it['dollars']):>9}  {it['name']}")
+    a("")
+    if finance_gross is not None:
+        a("Reconciliation vs Finance-posted Walmart gross")
+        a("-" * 64)
+        a(f"  Finance-posted Walmart gross (all Walmart charges): {usd(finance_gross)}")
+        a(f"  Scraped order totals (all {s['n_orders']} orders, incl. fuel & tax): {usd(s['all_order_totals'])}")
+        a(f"  Scraped order totals excluding fuel: {usd(s['nonfuel_order_totals'])}")
+        a(f"  Scraped shopping item lines (no tax, no fuel/canceled/cash/artifacts): {usd(s['shopping_total'])}")
+        a(f"  Gap (scraped all order totals − Finance gross): {usd(s['all_order_totals'] - finance_gross)}")
+    return "\n".join(lines) + "\n"
+
+
+def review_others(rows: list[dict]) -> str:
+    """List unique other-category shopping names for manual review."""
+    names = defaultdict(lambda: {"count": 0, "dollars": Decimal("0")})
+    for r in rows:
+        if r["include_in_shopping"] != "yes":
+            continue
+        if r["category"] != "other":
+            continue
+        n = normalize_name(r["item_name"])
+        names[n]["count"] += 1
+        names[n]["dollars"] += money(r["item_price"])
+    lines = ["OTHER (included in shopping) unique names:", ""]
+    for n, v in sorted(names.items(), key=lambda kv: -kv[1]["dollars"]):
+        lines.append(f"  {v['count']:3d}  {usd(v['dollars']):>9}  {n}")
+    return "\n".join(lines) + "\n"
+
+
+def main(argv=None) -> int:
+    p = argparse.ArgumentParser(description="Categorize Walmart/Amazon order-history item rows.")
+    p.add_argument("--input", required=True, help="Source orders CSV")
+    p.add_argument("--output", required=True, help="Categorized CSV to write")
+    p.add_argument("--summary", default="", help="Optional summary text path")
+    p.add_argument("--review", action="store_true", help="Print other-category names to stdout")
+    p.add_argument("--finance-gross", default="", help="Finance posted gross to reconcile, e.g. 12562.64")
+    p.add_argument("--store", default="walmart", help="Store label (walmart, amazon, ...)")
+    args = p.parse_args(argv)
+
+    src = Path(args.input)
+    rows_in = load_rows(src)
+    classified = [classify_row(r) for r in rows_in]
+
+    # field order: original columns, then added
+    orig = list(rows_in[0].keys()) if rows_in else []
+    added = ["category", "include_in_shopping", "exclude_reason", "item_flag"]
+    fieldnames = orig + [c for c in added if c not in orig]
+
+    out = Path(args.output)
+    write_rows(out, classified, fieldnames)
+
+    finance = money(args.finance_gross) if args.finance_gross else None
+    s = summarize(classified)
+    text = format_summary(s, finance)
+    if args.summary:
+        Path(args.summary).write_text(text)
+    sys.stdout.write(text)
+    if args.review:
+        sys.stdout.write("\n")
+        sys.stdout.write(review_others(classified))
+        # also dump counts by category of unique names
+        sys.stdout.write("\nUnique names by category:\n")
+        seen = defaultdict(set)
+        for r in classified:
+            if r["include_in_shopping"] == "yes":
+                seen[r["category"]].add(normalize_name(r["item_name"]))
+        for c in CATEGORIES:
+            sys.stdout.write(f"  {c}: {len(seen.get(c, []))} unique\n")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

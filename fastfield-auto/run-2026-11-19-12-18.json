@@ -1,0 +1,37 @@
+{
+  "run": "2026-11-19T12:18-07:00",
+  "account": "kelly@bec1.com",
+  "inbox_found": 3,
+  "filed": [
+    {
+      "messageId": "1a1f53ad461b3d4f",
+      "filename": "St. George,m5-111,74432,D0836.pdf",
+      "uploaded_as": "St. George,m5-111,74432,D0836_2026-11-19.pdf",
+      "size": 800381,
+      "driveId": "11U9qYZj-jHD-In-1BiqrUhhSmnUhP3ZT",
+      "reason": "same name different size (existing St. George,M5-111,74432,D0836.pdf is 643927)"
+    },
+    {
+      "messageId": "1a1f522cb99ac244",
+      "filename": "Springville,L3560D,55435,.$subform_1$.pdf",
+      "uploaded_as": "Springville,L3560D,55435,.$subform_1$.pdf",
+      "size": 677229,
+      "driveId": "1IuXGhfK7IHXHVS7npZXdEYAdWeif4spu",
+      "reason": "new"
+    },
+    {
+      "messageId": "1a1f51a12eee19f5",
+      "filename": "Sandy,m59, 51285,.pdf",
+      "uploaded_as": "Sandy,m59, 51285,.pdf",
+      "size": 1319158,
+      "driveId": "1f3PAaQnSUMD7G1bH-5pXRp7E_rwj0ju5",
+      "reason": "new"
+    }
+  ],
+  "archived": [
+    "1a1f53ad461b3d4f",
+    "1a1f522cb99ac244",
+    "1a1f51a12eee19f5"
+  ],
+  "notify_user": false
+}

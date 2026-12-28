@@ -1,0 +1,17 @@
+﻿{
+    "RunStart":  "2026-11-19T11:35:02",
+    "RunEnd":  "2026-11-19T11:36:27",
+    "InvoiceDate":  "2026-11-17",
+    "Result":  "Failed",
+    "Message":  "\u0027Custom\u0027 not found in the Period list.",
+    "Candidates":  0,
+    "Exported":  0,
+    "Skipped":  0,
+    "Errors":  0,
+    "DryRun":  false,
+    "Manifest":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\2026-11-17\\manifest.csv",
+    "Log":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\_automation\\logs\\run_20261119_113502.log",
+    "MissedDays":  [
+
+                   ]
+}

@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stripe → n8n → GoHighLevel automation demo</title>
+<style>body{font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;margin:0}main{max-width:980px;margin:auto;padding:32px 20px}h1{font-size:28px;margin:0 0 6px}h2{color:#a5b4fc;margin-top:36px}p,li{color:#cbd5e1;line-height:1.55}a{color:#93c5fd}.btn{display:inline-block;background:#4f46e5;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;margin:4px 8px 4px 0}img{width:100%;border:1px solid #334155;border-radius:10px;margin:8px 0 4px}figcaption{color:#94a3b8;font-size:13px;margin-bottom:18px}iframe{width:100%;height:620px;border:1px solid #334155;border-radius:10px}</style></head><body><main>
+<h1>Stripe → n8n → GoHighLevel automation demo</h1><p>A working prototype of a website backend flow: a completed Stripe Checkout payment triggers an n8n workflow that updates GoHighLevel automatically.</p>
+<a class="btn" href="dashboard.html">Open dashboard snapshot</a><a class="btn" href="stripe-to-ghl.workflow.json" download>Download n8n workflow (JSON)</a><a class="btn" href="n8n-ghl-demo.zip" download>Download full project (zip)</a>
+<h2>How the flow works</h2><ol>
+<li><b>Stripe webhook</b> – <code>checkout.session.completed</code> hits the n8n webhook.</li>
+<li><b>Verify signature</b> – the Stripe-Signature HMAC is checked (timing-safe, 5-minute tolerance); forged events are rejected.</li>
+<li><b>Upsert contact</b> in GoHighLevel by email (creates new buyers, updates existing leads), adds tags and a payment note.</li>
+<li><b>Pipeline update</b> – finds the contact's opportunity and moves it to <b>Paid</b> with the amount, or creates one directly in Paid.</li></ol>
+<p><b>Tested scenarios:</b> existing lead moved from "Checkout Started" to Paid ($499); new buyer created directly in Paid ($1,299); event with a bad signature rejected.</p>
+<p><i>Note:</i> GoHighLevel in this demo is a sandbox mock implementing the real LeadConnector v2 API endpoints; going live only requires swapping config values (GHL token/IDs, Stripe webhook secret). All customers and payments shown are test data.</p>
+<h2>Dashboard snapshot</h2><iframe src="dashboard.html"></iframe>
+<h2>Screenshots</h2>
+<figure><img src="s/01-n8n-workflow-canvas.png"><figcaption>n8n workflow canvas</figcaption></figure>
+<figure><img src="s/02-n8n-successful-execution.png"><figcaption>A successful execution, step by step</figcaption></figure>
+<figure><img src="s/03-demo-dashboard.png"><figcaption>Payments, contacts and pipeline after the demo run</figcaption></figure>
+<figure><img src="s/04-n8n-executions-list.png"><figcaption>Execution history, including the rejected forged event</figcaption></figure>
+</main></body></html>

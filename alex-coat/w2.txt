@@ -1,0 +1,1792 @@
+##### 0
+1. Nike Sportswear Club Men's Therma-FIT Down Puffer Jacket
+   - id: prd_falcon_v248946ad123619f9c2a16585fd51e591ea3f86e349251a44bb293f7364911443c
+   - brand: Nike
+   - image: https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34216706_fpx.tif
+   - images:
+       https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34216703_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34216704_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34216705_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34216707_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34216702_fpx.tif
+   - description: Built to help keep you warm and dry when the weather is anything but, this woven jacket is crafted with smooth, water-repellent fabric and equipped with Therma-FIT tech and down insulation. The loose fit is roomy through the body for easy layering.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - variants:
+       Color: Black/White, Diffused Blue/White, Iron Grey/White
+       Size: S
+   - offers:
+     - id: ofr_falcon_0a48b073723adcb10c1eb6d00430440d
+       seller: nike.com
+       price: $180.97
+       availability: not shown
+       condition: new
+       variant:
+         Color: Black/White
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34216706_fpx.tif
+       page: https://www.nike.com/t/sportswear-club-mens-therma-fit-puffer-jacket-mc4M6Z/IB2975-010
+     - id: ofr_falcon_a3c07bf36b404525c0fe8fc600d90299
+       seller: macys.com
+       price: $150.00
+       list price: $200.00 (25% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: Black/White
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34216706_fpx.tif
+       page: https://www.macys.com/shop/product/nike-mens-sportswear-club-therma-fit-puffer-jacket?ID=20729974
+     - id: ofr_falcon_b51b813da89e5528502766a08bcfaf08
+       seller: foot-store.com
+       price: $232.95
+       availability: in stock
+       condition: new
+       variant:
+         Color: Black/White
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34216706_fpx.tif
+       page: https://foot-store.com/ib2975-010-down-jacket-nike-club-therma-fit-black-white
+     - id: ofr_falcon_ef5a6ceeb95ace63385d284a0eaea07b
+       seller: upnycstore.com
+       price: $200.00
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+         Color: Black/White
+       image: https://upnycstore.com/cdn/shop/files/Artboard72_a23e212e-723e-483f-84de-871d9086a5db.png?v=1791220672&width=1920
+       page: https://upnycstore.com/products/nike-sportswear-club-mens-therma-fit-down-puffer-jacket-1
+     - id: ofr_falcon_8a1082e5180158b6487f6f69b06aaebf
+       seller: nike.com
+       price: $180.97
+       availability: in stock
+       condition: new
+       variant:
+         Color: Diffused Blue/White
+         Size: S
+       image: https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/f87b3033-46b5-474f-aa9b-fe02b3916213/M+NK+TF+CLUB+PUFFER+JACKET+650.png
+       page: https://www.nike.com/t/sportswear-club-mens-therma-fit-down-puffer-jacket-mc4M6Z/IB2975-491?nikegos=true
+     - id: ofr_falcon_1584a8c10a9e270622387d270c8194c4
+       seller: upnycstore.com
+       price: $200.00
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+         Color: Diffused Blue/White
+       image: https://upnycstore.com/cdn/shop/files/Artboard26_1c41ec44-436d-44fc-9346-34fca834fe6f.png?v=1794333427&width=1920
+       page: https://upnycstore.com/products/nike-sportswear-club-mens-therma-fit-down-puffer-jacket-2
+     - id: ofr_falcon_e0603205501faf78099769db7ac6fcce
+       seller: upnycstore.com
+       price: $200.00
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+         Color: Iron Grey/White
+       image: https://upnycstore.com/cdn/shop/files/Artboard35_c6ca5dfc-3631-479f-9eee-3753130ffeb2.png?v=1790891954&width=1920
+       page: https://upnycstore.com/products/nike-sportswear-club-mens-therma-fit-down-puffer-jacket
+2. Nike Men's Sportswear Club Therma-FIT Loose Parka
+   - id: prd_ggl_10765896431728080608
+   - brand: Nike
+   - rating: 5.0 (13 reviews)
+   - image: https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRSLroP5nZPvSoS7PnLZaIPdeuN-KLVsHvcH3PVbBIEtOowbd2xwt3AAJsgGQW7dZpzQxYGILmuWnvm1xReHeOg7aRZndqSgXWFuCgoPUMtcb4FzJhB_Komnts
+   - images:
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQnxAjI_QpX7C1wCJmlAMGjd5DImho2wi4V2LU39bKskLMrkjim4-vii-ob97kZIRlRnUkoqlSVZhl1D5ih9SN8uIK6E5WnqCVjDDqW
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQPOZ8iQKYD2SD6fVsMxe1jxQjQBSioN1OuIM9XsS6tgM1xDUyxiGW_x2NSunGOYJxVdSwPOYP5WHoy6i2lTUCZ4lAXHqqudGBGAmkU4JIapPSL9bonpoZ0LGF4
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSM4BbLjS1ElV5RzPZEDKZ8uMF3HM_MfvvHCxqSA72O7lVv3Qj7e83iD08PdoD-NubDmcX0effsP2qHmua9LBtyM-O9hicGPX1XBodkYxu5XDDuYmoNBQu7
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSExi2Xkh1I5ZqJPjY4i1tDGH8BC4_EP2PUnhcEXPTG_cEpv0_9lSFFJt5pvVYiAPiWTV-H-i9KxMg2NDIM2jg2vdJDwSj0cg
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR9z9wahqc0MvxBRQw69k8XzVO59PgTFEGH-hcMSV-Q-Qh7q6L5Bm_N1sSYS_KqBDKBqtgBT27sDVE6f7NCqhABjmv-SJinY-s1TwxUbPYjQY5ogXFe-g0u
+   - description: Nike Club Parka 700 Jacket In Black Loose Fit. Lightweight breathable down filling with a water repellent finish and Therma-Fit technology. A two way branded zip fastening an adjustable drawcord hood and an elasticated trim on the long sleeves. Two concealed zip entry pockets. The signature Nike Swoosh logo is subtly featured on the chest and back. Body And Lining: 100% Polyester. Fill: Grey Duck Down.
+   - specs:
+       brand: Nike
+       season: Fall
+       season: Winter
+       material: Polyester
+       material: Down
+   - variants:
+       Size: Small, M, L, Large, XL, 2XL
+   - offers:
+     - id: ofr_ggl_10765896431728080608s225cc54bced2b600
+       seller: SNIPES USA
+       seller rating: 4.5 (56 ratings)
+       price: $149.99
+       availability: in stock
+       shipping: Free
+       variant:
+         Size: Small
+       page: https://www.snipesusa.com/nsw-club-therma-fit-loose-parka-nike-black-ih2377-010-16153500013.html?srsltid=AY6E961EspqSuVg5WheE8iB8ubthp-AZuTd5BR1dtX3ERUsk0xuocvii5tg
+     - id: ofr_ggl_10765896431728080608s36c2907fbbff34ed
+       seller: eBay - seoul.stuff
+       price: $281.00
+       availability: not shown
+       condition: used
+       shipping: + $35.00
+       variant:
+         Size: Small
+       page: https://www.ebay.com/itm/128240386632?chn=ps&mkevt=1&mkcid=28&var=429648939067&google_free_listing_action=view_item&srsltid=AY6E962BEF8nMUHtoUl9KK4hEGMOeSedeMMpeW1VGrNMPS1GLPTZ5_NeQnc
+     - id: ofr_ggl_10765896431728080608s6b49c58a4621283e
+       seller: Poshmark
+       price: $169.00
+       availability: in stock
+       shipping: + $6.49
+       variant:
+         Size: Small
+       page: https://poshmark.com/listing/350-Mens-S-Nike-Down-Jacket-ThermaFIT-Loose-Parka-Black-IH2377010-6b1f5e6b3738532914ecb8f3?srsltid=AY6E961GXHXbu1XyE2sKdGwl3UdvHBVqq5syDJrQnBDqJjqSYMxhk8mmGoo#utm_source=gdm_unpaid
+3. Nike Men's Sportswear Club Therma-FIT Puffer Jacket
+   - id: prd_falcon_v248946ad123619f9c2a16585fd51e591e6026893e86a89475020cbae75bcdb714
+   - brand: Nike
+   - rating: 4.7 (220 reviews)
+   - image: https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34216843_fpx.tif
+   - images:
+       https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34216846_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34216847_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34216842_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34216844_fpx.tif
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTkQH7v2raBFebkRsXCRddXhL_9WRP8fHXIz4mb7BGNpqArawHkPm9Y1IWM0eHKhOs5N2Z5o0TYyzQjY9Au-rfSI_7Yz-Izjg6xN9hjH5Q
+   - description: This woven jacket from Nike is crafted with smooth, water-resistant fabric and equipped with Therma-FIT tech to help you stay warm and dry. The loose fit is roomy through the body making it easy to layer without feeling too bulky.
+   - specs:
+       brand: Nike
+       season: Winter
+       material: Polyester
+       material: Down
+       material: Fleece
+   - variants:
+       Color: Iron Gray/White, Black / White, Cannon / Mosswood Brown / White, Diffused Blue / White, Iron Grey / White, Parachute Beige / White, Black
+       Size: S, XS, S Tall, M, M Tall, L, L Tall, XL, XL Tall, XXL, XXL Tall, 3XL, XXXL, 3XL Tall, 4XL, 4XL Tall, 2XL
+   - offers:
+     - id: ofr_falcon_9fd30bfd0a5c277423ae17ded0b4f478
+       seller: macys.com
+       price: $150.00
+       list price: $200.00 (25% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: Iron Gray/White
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34216843_fpx.tif
+       page: https://www.macys.com/shop/product/nike-mens-sportswear-club-therma-fit-puffer-jacket?ID=20729974
+     - id: ofr_ggl_13726502116165000781sa48abda7c8bd1c4f
+       seller: Macy's
+       seller rating: 4.6 (980 ratings)
+       price: $140.00
+       availability: in stock
+       shipping: Free
+       variant:
+         Color: Black / White
+       image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTkQH7v2raBFebkRsXCRddXhL_9WRP8fHXIz4mb7BGNpqArawHkPm9Y1IWM0eHKhOs5N2Z5o0TYyzQjY9Au-rfSI_7Yz-Izjg6xN9hjH5Q
+       page: https://www.macys.com/shop/product/nike-mens-sportswear-club-therma-fit-puffer-jacket?ID=20729974&pla_country=US&CAGPSPN=pla&swatchColor=Black/White&swatchSize=S
+     - id: ofr_ggl_13726502116165000781s86a7f61d049b5f1c
+       seller: JCPenney
+       seller rating: 4.4 (567 ratings)
+       price: $150.00
+       availability: in stock
+       shipping: Free
+       variant:
+         Color: Black / White
+       image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTkQH7v2raBFebkRsXCRddXhL_9WRP8fHXIz4mb7BGNpqArawHkPm9Y1IWM0eHKhOs5N2Z5o0TYyzQjY9Au-rfSI_7Yz-Izjg6xN9hjH5Q
+       page: https://www.jcpenney.com/p/nike-club-mens-fleece-lightweight-jacket/ppr5008531737?pTmplType=regular&selectedSKUId=57690540067
+     - id: ofr_ggl_13726502116165000781s8e8cae44cf2033dc
+       seller: eBay - greatdealsbb23
+       price: $219.99
+       availability: in stock
+       condition: new
+       shipping: Free
+       variant:
+         Color: Black / White
+         Size: XL
+       image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTkQH7v2raBFebkRsXCRddXhL_9WRP8fHXIz4mb7BGNpqArawHkPm9Y1IWM0eHKhOs5N2Z5o0TYyzQjY9Au-rfSI_7Yz-Izjg6xN9hjH5Q
+       page: https://www.ebay.com/itm/198873121182?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E962xhk_oZ8ZlkfA1mnRaOEqx7Dh8jIy68YSLyuiwlnpfT2mdXBV3aAk
+     - id: ofr_ggl_13726502116165000781s487332633af229ee
+       seller: Nike
+       seller rating: 4.7 (5,165 ratings)
+       price: $180.97
+       availability: in stock
+       shipping: Free
+       variant:
+         Size: XS
+       image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTkQH7v2raBFebkRsXCRddXhL_9WRP8fHXIz4mb7BGNpqArawHkPm9Y1IWM0eHKhOs5N2Z5o0TYyzQjY9Au-rfSI_7Yz-Izjg6xN9hjH5Q
+       page: https://www.nike.com/t/sportswear-club-mens-therma-fit-down-puffer-jacket-mc4M6Z/IB2975-010?nikegos=true&srsltid=AY6E962-dLkOQD6sZJMLRRc2YdYOMjtAf04lFOAVYflOIlAZqAF1s03cbVs
+     - id: ofr_ggl_13726502116165000781se6ff97caccaf4c6d
+       seller: Zappos.com
+       seller rating: 4.8 (128 ratings)
+       price: $180.00
+       availability: in stock
+       shipping: Free
+       variant:
+         Size: XL
+       image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTkQH7v2raBFebkRsXCRddXhL_9WRP8fHXIz4mb7BGNpqArawHkPm9Y1IWM0eHKhOs5N2Z5o0TYyzQjY9Au-rfSI_7Yz-Izjg6xN9hjH5Q
+       page: https://www.zappos.com/product/10036623/color/151?utm_medium=fpa&utm_campaign=free_listings
+     - id: ofr_ggl_6083500968043080468sdc7aeaf2a81ca60a
+       seller: eBay - remyboyzlb
+       price: $109.99
+       availability: in stock
+       condition: new
+       shipping: + $10.00
+       image: https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRI8-h4TOreMWGlcTQC3pHKxj8BMXtp0Fq7ALaD11alzPK4qI88Y5UPwlR39ELNkI5ZSsWnojITJ3XPzPffhKtbeTjKG0DGE_vMB4bDtH9W1rojtrz38QLs
+       page: https://www.ebay.com/itm/306334560476?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E962hZyrIw8CLoMYyeGWWm2EvW6DxqVinL-k-JSJ9J55j_SZh_VgMvPU
+     - id: ofr_ggl_6083500968043080468s6b49c58a4621283e
+       seller: Poshmark
+       price: $188.00
+       availability: in stock
+       shipping: + $6.49
+       image: https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRI8-h4TOreMWGlcTQC3pHKxj8BMXtp0Fq7ALaD11alzPK4qI88Y5UPwlR39ELNkI5ZSsWnojITJ3XPzPffhKtbeTjKG0DGE_vMB4bDtH9W1rojtrz38QLs
+       page: https://poshmark.com/listing/Nike-Sportswear-Club-Mens-ThermaFIT-Puffer-Jacket-NavyBlack-L-6a8a50cec24ea68ca1c53c59?srsltid=AY6E963QQg6oiF8-0YJDq_vvjZq3YIGaRsMwbJig2nfCUA2mb5bFyxnTabw#utm_source=gdm_unpaid
+     - id: ofr_ggl_6083500968043080468scf0fb864e0039730
+       seller: Shop
+       price: $260.00
+       availability: in stock
+       shipping: + $22.00
+       variant:
+         Size: XL
+       image: https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRI8-h4TOreMWGlcTQC3pHKxj8BMXtp0Fq7ALaD11alzPK4qI88Y5UPwlR39ELNkI5ZSsWnojITJ3XPzPffhKtbeTjKG0DGE_vMB4bDtH9W1rojtrz38QLs
+       page: https://shop.com/products/7596987220052?variantId=41818896728148
+     - id: ofr_falcon_ff79afebb407ad15f3d5a71a507550df
+       seller: dickssportinggoods.com
+       price: $200.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Black
+         Size: S
+       image: https://images.dickssportinggoods.com/is/image/dkscdn/25NIKMCASUMSFCLBPFAAF_Black_is
+       page: https://www.dickssportinggoods.com/p/nike-mens-sportswear-club-therma-fit-puffer-jacket-25nikmcasumsfclbpfaaf/25nikmcasumsfclbpfaaf?sku=27195904
+4. Nike Sportswear Men's Therma Fit Club Puffer Jacket - Beige/Tan - 650 Down Fill - Small
+   - id: prd_ggl_15721260686192374668
+   - brand: Nike
+   - rating: 4.7 (220 reviews)
+   - image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTUy8SXbTxJ6wIB1axWuxSLdWuYiiuOYDFax7ns3eJHYTj47vdVDVvS3DGxNot8cwdncIg6fr1oxKmcn0WqsiPFYgZO1rT7xUX4PsEgu83EQupmllzI5_r0KJM
+   - images:
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTAqzgOl7TCKEceuTxeabvjwdtvufbzttgvCHbXafccDUZm6Ke5vPi_RliHQ8M4wAaAuomFbJSf8xcUzDl5BFfXiwFtKTpmlGfl_lDu2Xnl
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS9QJVRGNRtltXHNtb0N2CzEJ6bcI0H2i-sAHBfy1cvXHvavtSvhWkdEw-6Gz_bYBOmKiIL-b65_UVwTNO0Jk1_IVpf-pHzNk7iUgQcAwXJ5TmxyUXYnaJZ8w
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRigx1T1sp5fC5aYtFk-EQvFpH2k43fnfndFcJ1jhvNb64xg0xqH9zCe7w846kZKgd3IRVCFzBpRhhSTGOv3tpyO_8LUF541QGoxk-cbxc
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ7l6Vd3LKeb7csL4YZKzgpMquE5c6qnU4Bn9QciOAkhZTjHIEEcG4rgxnTDyB4lpCsiuG8p_iwMuWiFgcNnEJLpYIaKEQmmuCra1O1nE4
+   - specs:
+       size: Size S
+       brand: Nike
+       season: Winter
+       material: Down
+       Nike product line: NSW
+   - offers:
+     - id: ofr_ggl_15721260686192374668se9e112b05c6a2d02
+       seller: Depop
+       price: $100.00
+       availability: in stock
+       condition: new
+       shipping: + $7.69
+       page: https://www.depop.com/products/almightylssangeles-nike-sportswear-therma-fit-club-b7fc/?pla_feed=US&utm_medium=Free%20Listings&utm_campaign=FREELISTINGS_GG_US&utm_channel=Google&srsltid=AY6E962fpKjelU8Gys4Zfke74D-uCmKwLxjJQjfkMxNRvzlgZeVQQcPP-DA
+5. Nike Men's Therma-FIT Down Puffer Jacket Sportswear Club - Men | Color: Black | Size: S
+   - id: prd_ggl_3590734360329629129
+   - brand: Nike
+   - image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR9db-oW99YLQL0zNMtWm3ZIjAIgrNTZmyH8ySCqEcAjUFiHREJC78Hjcxu2gR10FY4lU3h8eSwRp6C33obhLcfwv6X1TJE
+   - images:
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcREvwEDfeU0r8J5jzpjKY8G0kCovrHAWE-J_A3nf8HhagK-z8921zRF4W_rs2AsgbJhYbfhUh84PE35h3TfRmDg5qwm-PIs
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQLDTmtmcv8EefKTx-0e1hmcp_vaZuYWW229Cs8xC9Rb7OFYIK0NVnQUyB-QVxp1HMWQ8CfRjotz3uvwfkkKbGRWPMQmg9q
+   - specs:
+       size: Size S
+       brand: Nike
+       season: Winter
+       material: Down
+       Nike product line: NSW
+   - offers:
+     - id: ofr_ggl_3590734360329629129sfb11b710952d3afe
+       seller: Mercari
+       price: $149.59
+       availability: not shown
+       condition: used
+       shipping: Free
+       page: https://www.mercari.com/us/item/m29697280160/?srsltid=AY6E962GMBX0bxPxQRUUTozx0MITsat7kKNWsNd_I4wp_BfdnbseJA9ZTt0
+6. Nike Men's Therma-FIT Down Puffer Jacket Sportswear Club
+   - id: prd_falcon_v215658936dfbf32f8ec00babd154d1de1ca23d23e61457626d39bf7ea177637a7
+   - brand: Nike
+   - image: https://amevaro.shop/cdn/shop/files/9014082_tb_main.jpg?v=1797661424&width=1920
+   - images:
+       https://amevaro.shop/cdn/shop/files/9014082_tb_gallery_1.jpg?v=1797661424&width=750
+       https://amevaro.shop/cdn/shop/files/9014082_tb_gallery_2.jpg?v=1797661424&width=750
+       https://amevaro.shop/cdn/shop/files/9014082_tb_gallery_3.jpg?v=1797661424&width=750
+       https://amevaro.shop/cdn/shop/files/9014082_tb_gallery_4.jpg?v=1797661424&width=750
+   - description: Built to help keep you warm and dry when the weather is anything but, this woven jacket is crafted with smooth, water-repellent fabric and equipped with Therma-FIT tech and down insulation. The loose fit is roomy through the body for easy layering.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_f1aae4c9976329fde2854d05280533aa
+       seller: amevaro.shop
+       price: $288.99
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+       image: https://amevaro.shop/cdn/shop/files/9014082_tb_main.jpg?v=1797661424&width=1920
+       page: https://amevaro.shop/products/nike-mens-therma-fit-down-puffer-jacket-sportswear-club-2
+     - id: ofr_falcon_2867ab643be1b2297f90fd475364817a
+       seller: spopaoty.com
+       price: $115.50
+       list price: $231.00 (50% off)
+       availability: in stock
+       condition: new
+       image: https://www.spopaoty.com/wp-content/uploads/2026/11/10/1794302430/nike-men-s-therma-fit-down-puffer-jacket-sportswear-club.webp
+       page: https://www.spopaoty.com/product/nike-men-s-therma-fit-down-puffer-jacket-sportswear-club/
+     - id: ofr_falcon_807bf824ca75efa0239d10d9ae72d5c0
+       seller: spoathle.com
+       price: $115.50
+       list price: $231.00 (50% off)
+       availability: in stock
+       condition: new
+       image: https://www.spoathle.com/wp-content/uploads/2026/11/13/1794559457/nike-men-s-therma-fit-down-puffer-jacket-sportswear-club.webp
+       page: https://www.spoathle.com/product/nike-men-s-therma-fit-down-puffer-jacket-sportswear-club/
+7. Nike Men's Club Therma-FIT Down Loose Puffer Jacket
+   - id: prd_ggl_8890761857770673644
+   - brand: Nike
+   - rating: 1.0 (1 reviews)
+   - image: https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQCBxFwZRxbK2-nzFVmFkw57m3of1otnD3NLEg59uhRt5iZYHYWlIjZbYzTtCIK3QD6OYWjbwDlVZuCMpkpZytb4mZHe1J3UptXm3BhPGvQ8ZwRynbGp-Mi7Xs
+   - images:
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQG-DzeUpQNyAA228UqdhrcHGIp9uRQoNR5qSabmMdpSTga8YlfCjrS76ZxKKrsC0X1QA1urPhQPBL_3CTmKE9dNdqnDrHeBkHfksK2
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTwPaa2dtq83Ka1cwz4Qh9decsbJt6mEUXSDq845VNf1N2iRJXYpUS4J8cA8ieXTwfQVXUMIZ2cvfZVPlla-mHPshrbM4ZJ12SSg7Mb7xoToX0K1jKTayrn
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTeFWJ8ulUGXqwB1IUQkWOL8yxqXGU83xI6F6XwYXtEEGEuEbC1eQKCvzQfL2ME1gNHEkfZdXDTCXMlQHVjYoAL4b_YdbYlsnJdakUPETYSUHeyLkUadUVR1A
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTDyx1wIjhHUKebV9iQ6o_GriQBEtTW0O3yzEgd_Lk3FUhkMETanQGjXR-qXlE0w2v4VjjgjoaCPsjRwPkqhGV1OgNHcSOffEvsindvOdgP
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRaEybAhrxs4SqIyBFHkWc_4mZ9ZMxA6ZfxX68C3RwQIfDub_5EfsOckWxG2dJToSq_2lf6TiSwNwR7ehxPlXvAbi-t38oVcPRfYViD8UJ-xaDNmkpQ6SDy
+   - description: Nothing helps you fight the cold in style like a puffer. Ours is made with Ripstop fabric that's water-resistant and windproof. Nike Therma-FIT tech and down fill combine to help you stay toasty. Benefits:Nike Therma-FIT technology helps manage your body's natural heat to help keep you warm in cold-weather conditions. Down insulation adds warmth without added weight%2C for a lightweight construction that packs in the heat. Water-resistant fabric is designed to resist water permeation during…
+   - specs:
+       brand: Nike
+       season: Winter
+       material: Polyester
+       material: Down
+       fastener type: Zipper
+   - variants:
+       Size: XS, S, M, L, L Tall, XL, XXL, 3XL
+   - offers:
+     - id: ofr_ggl_8890761857770673644sa48abda7c8bd1c4f
+       seller: Macy's
+       seller rating: 4.6 (980 ratings)
+       price: $157.50
+       availability: in stock
+       shipping: Free
+       page: https://www.macys.com/shop/product/nike-club-mens-therma-fit-down-loose-puffer-jacket?ID=26348663&pla_country=US&CAGPSPN=pla&swatchColor=Parachute%20Beige/White&swatchSize=S
+     - id: ofr_ggl_8890761857770673644s8e37f19a179f8656
+       seller: Hibbett
+       seller rating: 4.3 (20,759 ratings)
+       price: $225.00
+       availability: in stock
+       condition: new
+       shipping: Free
+       page: https://www.hibbett.com/nike-mens-club-therma-fit-down-loose-puffer-jacket---beige/56112905.html?utm_source=google&utm_medium=organic&utm_campaign=surfaces
+     - id: ofr_ggl_8890761857770673644s22c26d42f5d30930
+       seller: Urban Outfitters
+       seller rating: 4.4 (190 ratings)
+       price: $168.75
+       availability: in stock
+       shipping: Free
+       page: https://www.urbanoutfitters.com/shop/nike-club-therma-fit-down-puffer-jacket?color=015&size=M&type=STANDARD&srsltid=AY6E961iL9owlpiRDjrIKFyC9WEvOdMDF6HiF-gpZAQCZixT3SbEnYkvszM
+     - id: ofr_ggl_8890761857770673644s487332633af229ee
+       seller: Nike
+       seller rating: 4.7 (5,165 ratings)
+       price: $144.97
+       availability: in stock
+       shipping: Free
+       variant:
+         Size: XXL
+       page: https://www.nike.com/t/club-mens-therma-fit-down-loose-puffer-jacket-c0ljlSnY/IO1368-297?nikegos=true&srsltid=AY6E960jMjVSXWq-K8mk2gSN_oMh8M_OYPDybwPEnnWHbHg4qfptedl1He0
+8. Nike Men's Sportswear Club Therma-FIT Puffer Jacket Size Small IB2975-297 $200 - New Men | Color: Beige/White | Size: S
+   - id: prd_ggl_14324578458281978360
+   - brand: Nike
+   - rating: 4.7 (220 reviews)
+   - image: https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ6oGW2sSXKNgjr2a8Uan0hvoUpfv5pTmQqC2jUNZtd_Weu4INlZZGcL9DDoBMWA5o8La5XVGSbBcd8thJUaopFauAs5bmtkw
+   - images:
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS5p59oKf4KHf8YUNoGUituswlmlyQD90v4GuccMvS9XywVHMO3pm8pcR3qOCtwplr73BKah9bbkCkxqM-dJY8HxgB7HOhS
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS5ugZKP8ry8SOG9Kt39-bCisBwnIGEEIMjkS5AB1yFfQKmV9__GWBygULJ8aDsRBVUu9X5McJbBZ_En6uGlmjM5GRVmJdfrg
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSrvahQspJ-Ztf3r5NrC6uGkvLjKSVvf5_W9I_4NUJOnSkDIr5pKU-43UiwyLK7d0FU5-7RO5fHgTEU5erUTg6KT-xTAz-JYQ
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSV1VMabQHDZo-TlI3X4WVNk7XLRUG9ofKzH21uXcKST_kN_2RMm5vOdhtAcbs2r3Z0e8LdarXHXpw2bwZKOr19KYfYHqHAEw
+   - specs:
+       size: Size S
+       brand: Nike
+       season: Winter
+       material: Polyester
+       material: Down
+   - offers:
+     - id: ofr_ggl_14324578458281978360sfb11b710952d3afe
+       seller: Mercari
+       price: $99.73
+       availability: in stock
+       condition: new
+       shipping: + $8.09
+       page: https://www.mercari.com/us/item/m20654715294/?srsltid=AY6E962cRT1ZYsyeJFzTSk_GE2790IN4eFtRWmklenlfsI7J-RpIHMEBRSE
+9. Nike Sportswear Club Men's Therma-FIT Down Puffer Jacket
+   - id: prd_shp_2AfDB6zvw2PJQyhC4RTmIV
+   - image: https://cdn.shopify.com/s/files/1/0525/2798/8914/files/Artboard26_1c41ec44-436d-44fc-9346-34fca834fe6f.png
+   - images:
+       https://cdn.shopify.com/s/files/1/0737/2072/5548/files/Artboard26_1c41ec44-436d-44fc-9346-34fca834fe6f.png
+       https://cdn.shopify.com/s/files/1/0525/2798/8914/files/Artboard72_a23e212e-723e-483f-84de-871d9086a5db.png
+   - description: Style: IB2975-491 Color: Diffused Blue/White
+   - variants:
+       Size: S, M, L, XL, 2XL
+   - offers:
+     - id: ofr_shp_67956095418546
+       seller: UP NYC
+       price: $200.00
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+       image: https://cdn.shopify.com/s/files/1/0525/2798/8914/files/Artboard26_1c41ec44-436d-44fc-9346-34fca834fe6f.png
+       page: https://upnycstore.com/products/nike-sportswear-club-mens-therma-fit-down-puffer-jacket-2?variant=67956095418546&_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+       checkout: https://upnycstore.com/buy/67956095418546:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+     - id: ofr_shp_46843084505132
+       seller: flexwoven
+       price: $200.00
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+       image: https://cdn.shopify.com/s/files/1/0737/2072/5548/files/Artboard26_1c41ec44-436d-44fc-9346-34fca834fe6f.png
+       page: https://flexwoven.shop/products/nike-sportswear-club-mens-therma-fit-down-puffer-jacket-2?variant=46843084505132&_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+       checkout: https://flexwoven.shop/buy/46843084505132:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+     - id: ofr_shp_67630645215410
+       seller: UP NYC
+       price: $200.00
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+       image: https://cdn.shopify.com/s/files/1/0525/2798/8914/files/Artboard72_a23e212e-723e-483f-84de-871d9086a5db.png
+       page: https://upnycstore.com/products/nike-sportswear-club-mens-therma-fit-down-puffer-jacket-1?variant=67630645215410&_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+       checkout: https://upnycstore.com/buy/67630645215410:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+10. Nike Sportswear Club Men's Therma-FIT Down Puffer Jacket
+    - id: prd_shp_wwLfyKM9WimzsWZOjS1DL
+    - image: https://cdn.shopify.com/s/files/1/0846/3843/3530/files/Artboard35_c6ca5dfc-3631-479f-9eee-3753130ffeb2.png
+    - description: Style: IB2975-068 Color: Iron Grey/White
+    - variants:
+        Size: Small (S), Medium (M), Large (L), Extra large (XL), Double extra large (XXL)
+    - offers:
+      - id: ofr_shp_68294220316922
+        seller: FunkyFinds
+        price: $240.00
+        availability: in stock
+        condition: new
+        variant:
+          Size: Small (S)
+        image: https://cdn.shopify.com/s/files/1/0846/3843/3530/files/Artboard35_c6ca5dfc-3631-479f-9eee-3753130ffeb2.png
+        page: https://funkyfindsv.shop/products/nike-sportswear-club-mens-therma-fit-down-puffer-jacket?variant=68294220316922&_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://funkyfindsv.shop/buy/68294220316922:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+11. Nike Sportswear Club Men's Therma-FIT Down Puffer Jacket
+    - id: prd_shp_3QxM1Ny47x7yCp59O0XESO
+    - image: https://cdn.shopify.com/s/files/1/0846/3843/3530/files/Artboard26_1c41ec44-436d-44fc-9346-34fca834fe6f.png
+    - description: Style: IB2975-491 Color: Diffused Blue/White
+    - variants:
+        Size: Small (S), Medium (M), Large (L), Extra large (XL), Double extra large (XXL)
+    - offers:
+      - id: ofr_shp_68294221889786
+        seller: FunkyFinds
+        price: $230.00
+        availability: in stock
+        condition: new
+        variant:
+          Size: Small (S)
+        image: https://cdn.shopify.com/s/files/1/0846/3843/3530/files/Artboard26_1c41ec44-436d-44fc-9346-34fca834fe6f.png
+        page: https://funkyfindsv.shop/products/nike-sportswear-club-mens-therma-fit-down-puffer-jacket-2?variant=68294221889786&_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://funkyfindsv.shop/buy/68294221889786:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+12. Nike Sportswear Club Men's Therma-FIT Down Puffer Jacket Diffused Blue/White
+    - id: prd_shp_6aWvM0ct0ghwaiEKSHmcJA
+    - image: https://cdn.shopify.com/s/files/1/0913/3316/5393/files/M_NK_TF_CLUB_PUFFER_JACKET_650.png
+    - description: Nike Sportswear Club Men's Therma-FIT Down Puffer Jacket Diffused Blue/White Nike Sportswear Club Men's Therma-FIT Down Puffer Jacket Diffused Blue/White. Style: IB2975-491 Color: Diffused Blue/White Category: Men's Puffer Jacket Sizes: XS, S, M, L, XL, 2XL, 3XL
+    - variants:
+        Size: XS, S, M, L, XL, 2XL, 3XL
+    - offers:
+      - id: ofr_shp_55576412062033
+        seller: Tickhaus
+        price: $140.35
+        availability: in stock
+        condition: new
+        variant:
+          Size: S
+        image: https://cdn.shopify.com/s/files/1/0913/3316/5393/files/M_NK_TF_CLUB_PUFFER_JACKET_650.png
+        page: https://tickhaus.myshopify.com/products/nike-sportswear-club-mens-therma-fit-down-puffer-jacket-diffused-blue-white?variant=55576412062033&_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://tickhaus.myshopify.com/buy/55576412062033:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+13. Nike Sportswear Club Men's Therma-FIT Down Puffer Jacket
+    - id: prd_shp_5JnUGfWVpM0y81RYYJYcmT
+    - image: https://cdn.shopify.com/s/files/1/0846/3843/3530/files/Artboard72_a23e212e-723e-483f-84de-871d9086a5db.png
+    - description: Style: IB2975-010 Color: Black/White
+    - variants:
+        Size: Small (S), Medium (M), Large (L), Extra large (XL), Double extra large (XXL)
+    - offers:
+      - id: ofr_shp_68294221234426
+        seller: FunkyFinds
+        price: $135.00
+        list price: $200.00 (32% off)
+        availability: in stock
+        condition: new
+        variant:
+          Size: Small (S)
+        image: https://cdn.shopify.com/s/files/1/0846/3843/3530/files/Artboard72_a23e212e-723e-483f-84de-871d9086a5db.png
+        page: https://funkyfindsv.shop/products/nike-sportswear-club-mens-therma-fit-down-puffer-jacket-1?variant=68294221234426&_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://funkyfindsv.shop/buy/68294221234426:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+14. Nike Sportswear Therma-FIT Windpuffer Jacket 'Black' HV5107-010
+    - id: prd_shp_4HozSV1BRC7jgL1QVcOhxj
+    - image: https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_a259f424-580c-4441-9d07-f859ad318bac.jpg
+    - description: A windproof, insulated puffer jacket designed for warmth and comfort in cold weather.
+    - variants:
+        Size: US 2XL, US L, US M, US S, US XL, US XS
+        Target gender: MENS
+    - offers:
+      - id: ofr_shp_54105198166211
+        seller: KICKS CREW
+        price: $136.89
+        availability: in stock
+        condition: new
+        variant:
+          Size: US S
+          Target gender: MENS
+        image: https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_a259f424-580c-4441-9d07-f859ad318bac.jpg
+        page: https://www.kickscrew.com/products/nike-sportswear-therma-fit-windpuffer-jacket-black-hv5107-010?_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://kickscrewshop.myshopify.com/buy/54105198166211:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&channel=headless&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+15. Nike Sportswear Club Therma-FIT Puffer Jacket 'Mosswood Brown White' IB2976-235
+    - id: prd_shp_4qwH0h6PR1pSH5cLgSdrLD
+    - image: https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_6f1103e9-9040-487b-905a-f3c96710aa94.jpg
+    - description: Horizontal quilt lines divide the body of this jacket into channels, which is what holds the Therma-FIT insulation in place rather than letting it drift toward the hem. Nike finishes 'Mosswood Brown White' with a deep brown shell and white at the hood lining and zip tape. Zippered hand pockets sit at the hip. The hood is fixed rather than detachable, and elastic cuffs seal each sleeve against wind.
+    - variants:
+        Size: US 2XL, US 3XL, US L, US M, US S, US XL, US XS
+        Gender: MENS
+    - offers:
+      - id: ofr_shp_44925777739971
+        seller: KICKS CREW
+        price: $163.80
+        availability: in stock
+        condition: new
+        variant:
+          Size: US S
+          Gender: MENS
+        image: https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_6f1103e9-9040-487b-905a-f3c96710aa94.jpg
+        page: https://www.kickscrew.com/products/nike-sportswear-club-therma-fit-puffer-jacket-mosswood-brown-white-ib2976-235?_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://kickscrewshop.myshopify.com/buy/44925777739971:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&channel=headless&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+16. Nike Sportswear Club Therma-FIT Puffer Jacket Asia Sizing 'Black White' IB2976-010
+    - id: prd_shp_595QlKYHQBVmRa96OgObGj
+    - image: https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_51dd6c4a-472b-4c46-aaed-66fe9dc934b1.jpg
+    - variants:
+        Size: US 2XL, US 3XL, US L, US M, US S, US XL, US XS
+        Target gender: MENS
+    - offers:
+      - id: ofr_shp_49483508875506
+        seller: SNEAKERSOUQQ
+        price: $166.00
+        availability: in stock
+        condition: new
+        variant:
+          Size: US S
+          Target gender: MENS
+        image: https://cdn.shopify.com/s/files/1/0832/9101/3362/files/main-square_51dd6c4a-472b-4c46-aaed-66fe9dc934b1.jpg
+        page: https://sneakersouqq.com/products/nike-sportswear-club-therma-fit-puffer-jacket-black-white-ib2976-010?variant=49483508875506&_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://sneakersouqq.com/buy/49483508875506:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+      - id: ofr_shp_44925783343299
+        seller: KICKS CREW
+        price: $173.16
+        availability: in stock
+        condition: new
+        variant:
+          Size: US S
+          Target gender: MENS
+        image: https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_51dd6c4a-472b-4c46-aaed-66fe9dc934b1.jpg
+        page: https://www.kickscrew.com/products/nike-sportswear-club-therma-fit-puffer-jacket-black-white-ib2976-010?_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://kickscrewshop.myshopify.com/buy/44925783343299:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&channel=headless&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+17. Nike Sportswear Club Puffer Jacket Asia Sizing 'Black' FB7369-010
+    - id: prd_shp_29HPy6Fe0OgBW4t29e1x6v
+    - rating: 5.0 (1 reviews)
+    - image: https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_8ce8ad1a-34e1-45bf-87f7-e4c26378856b.jpg
+    - variants:
+        Size: US 2XL, US L, US M, US S, US XL
+        Gender: MENS
+    - offers:
+      - id: ofr_shp_43838798627011
+        seller: KICKS CREW
+        price: $260.91
+        availability: in stock
+        condition: new
+        variant:
+          Size: US S
+          Gender: MENS
+        image: https://cdn.shopify.com/s/files/1/0603/3031/1875/files/main-square_8ce8ad1a-34e1-45bf-87f7-e4c26378856b.jpg
+        page: https://www.kickscrew.com/products/nike-sportswear-club-primaloft-fb7369-010?_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://kickscrewshop.myshopify.com/buy/43838798627011:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&channel=headless&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+18. Nike Sportswear Club Therma-FIT Down Puffer Jacket Iron Grey/White IB2975-068
+    - id: prd_shp_QFXktQAn4sgXMWdLO8klR
+    - image: https://cdn.shopify.com/s/files/1/0843/3369/1101/files/Nike-Sportswear-Club-Therma-FIT-Down-Puffer-Jacket-Iron-Grey-White.jpg
+    - description: Nike Sportswear Club Therma-FIT Down Puffer Jacket Iron Grey/White — style code IB2975-068. Brand new and never worn. Every listing shows the exact manufacturer style code, so you can verify the precise model and colorway before you buy. We sell brand-new, deadstock product only — never replicas, never pre-owned. All sales are final. No returns, exchanges, or cancellations once an order is placed. Please check your size and…
+    - variants:
+        Size: XS, S, M, L, XL, XXL
+    - offers:
+      - id: ofr_shp_68815209136349
+        seller: Solex
+        price: $250.00
+        availability: in stock
+        condition: new
+        variant:
+          Size: XS
+        image: https://cdn.shopify.com/s/files/1/0843/3369/1101/files/Nike-Sportswear-Club-Therma-FIT-Down-Puffer-Jacket-Iron-Grey-White.jpg
+        page: https://getsolex.com/products/nike-sportswear-club-therma-fit-down-puffer-jacket-iron-grey-white?variant=68815209136349&_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://getsolex.com/buy/68815209136349:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+19. Nike Club Therma-FIT Puffer Jacket
+    - id: prd_shp_4s4Hek2VGcNYMjA0qQtZhg
+    - image: https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IB2975-010_M-262.jpg
+    - description: Designed to keep you warm, dry, and comfortable in any weather, this woven jacket features smooth, water-repellent fabric and advanced Nike Therma-FIT technology. Its loose, roomy fit allows for easy layering, making it the perfect go-to for cold, wet conditions. Embroidered Nike logo branding Quilted design Full-zip closure Zippered hand pockets Therma fabric Down insulation Model is 6'0 wearing size…
+    - variants:
+        Size: SM, MED, LG, XLG, 2XLG
+    - offers:
+      - id: ofr_shp_45699468755178
+        seller: DTLR
+        price: $200.00
+        availability: in stock
+        condition: new
+        variant:
+          Size: SM
+        image: https://cdn.shopify.com/s/files/1/0095/4420/4367/files/nike_IB2975-010_M-262.jpg
+        page: https://www.dtlr.com/products/nike-club-therma-fit-puffer-jacket-ma-black-ib2975-010?variant=45699468755178&_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://www.dtlr.com/buy/45699468755178:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+20. Nike Sportswear Club Men's Therma-FIT Down Puffer Jacket Diffused Blue/White
+    - id: prd_shp_Q8wWP8WhxYIYWp3xtoXAU
+    - image: https://cdn.shopify.com/s/files/1/0838/2850/6883/files/M_NK_TF_CLUB_PUFFER_JACKET_650.png
+    - description: Nike Sportswear Club Men's Therma-FIT Down Puffer Jacket Diffused Blue/White. Brand: Nike Style: IB2975-491 Color: Diffused Blue/White Category: Men's Puffer Jacket Sizes: XS, S, M, L, XL, 2XL, 3XL
+    - offers:
+      - id: ofr_shp_50149296570627
+        seller: AURASTYLE
+        price: $119.90
+        availability: in stock
+        condition: new
+        image: https://cdn.shopify.com/s/files/1/0838/2850/6883/files/M_NK_TF_CLUB_PUFFER_JACKET_650.png
+        page: https://theaurastyleshop.myshopify.com/products/nike-sportswear-club-mens-therma-fit-down-puffer-jacket-diffused-blue-white?variant=50149296570627&_gsid=TQXaV8L1gKoD&utm_source=shopify&utm_medium=catalog
+        checkout: https://theaurastyleshop.myshopify.com/buy/50149296570627:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=TQXaV8L1gKoD&_gsid=TQXaV8L1gKoD
+21. Nike Sportswear Club Men’s Therma-FIT Down Puffer Jacket
+    - id: prd_ggl_11320293858377852256
+    - rating: 4.7 (220 reviews)
+    - image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTZ22m5ZNn1GdDZGKxSHm7cIyKHIemEM9kOUYnUl8D6elIKHZfS7M2Pd7iv3YsY7hVUzXKrOjvMynpdgRwiHawZOPtx70c97A
+    - images:
+        https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTEQlcXS7gJenWwbLcb3Y1wSIpxPJw1hoAydtmDXRfXqGFNj252d-3LVZnKpBWh1PvwNF0rOeBlNBAsfqFHzZioNms-TTuG
+        https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSaskSEA_Rpc_esZmyTaCI-r4muw2KZjMNkOUB4reHm80C8olVQSsTlgeJ0I-xs-uiaHWlDr6jjgUcKBPstALZo4suMLHeZ
+        https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSukeCQg_IMzYapt4oYpqCtbZb5aD8PGNf0k3BbX81j-mhFazLGyzWqC3Jkp6aMP1G8IlhN7nVXyYOw85GTvVWJDq5hKNAi
+        https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRHSMTYo857a__6Ql_RLkWUuuREQt7x7kx83GxrhIEOqME-rJABtS2rqyokkdDkGfEAxx8Xiy7w3hSuxE37ld4NUKigSNpq
+        https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQKD4nYhu_NylxfGWDj1Q_3rE7OuicOkTwuAc6sLwIAaHIBDN_gZ1HSmb-m02oU_kpivJ-uwLY0HJ4fId2apbvmYEu1q5Iiyg
+    - specs:
+        brand: Nike
+        season: Winter
+        material: Down
+        Nike product line: NSW
+        style: Casual
+    - offers:
+      - id: ofr_ggl_11320293858377852256se675c8fcdb7855b4
+        seller: Leather Jacket Black
+        price: $140.00
+        list price: $200.00 (30% off)
+        availability: in stock
+        condition: new
+        shipping: Free
+        page: https://www.leatherjacketblack.com/product/nike-sportswear-club-mens-therma-fit-down-puffer-jacket/?attribute_pa_color=black&srsltid=AY6E962vxXdJ07-P_CH2MXG246RZBIE9ABxar-vcEeMxN3eKB50mHecegPg
+22. Nike Men's Sportswear Club Therma-FIT Down Puffer Jacket - Blue
+    - id: prd_falcon_v2488c5169548536007a212cc663bd069c45d5f9dda673836f44215b0affc68a57
+    - brand: Nike
+    - image: https://classic.cdn.media.amplience.net/i/hibbett/3323M_9100_main
+    - images:
+        https://classic.cdn.media.amplience.net/i/hibbett/3323M_9100_main1
+        https://classic.cdn.media.amplience.net/i/hibbett/3323M_9100_main2
+        https://classic.cdn.media.amplience.net/i/hibbett/3323M_9100_main3
+        https://classic.cdn.media.amplience.net/i/hibbett/3323M_9100_main4
+        https://classic.cdn.media.amplience.net/i/hibbett/3323M_9100_main/Nike%20Men%27s%20Sportswear%20Club%20Therma-FIT%20Down%20Puffer%20Jacket%20-%20Blue-9100
+    - description: Built to help keep you warm and dry when the weather is anything but, this woven blue Nike Men's Sportswear Club Therma-FIT Down Puffer Jacket is crafted with smooth, water-repellent fabric and equipped with Therma-FIT tech and down insulation. The loose fit is roomy through the body for easy layering. Loose fit: roomy and relaxed Nike Therma fabric helps keep you warm. Down insulation creates a premium, lightweight construction that packs in the heat. Ripstop fabric adds durability.…
+    - specs:
+        Gender: male
+        Age Group: adult
+        Fit: Loose fit: roomy and relaxed
+        Fabric: Nike Therma fabric
+        Insulation: Down
+    - offers:
+      - id: ofr_falcon_1fda63b495b7a17b1f74c29df9c6b66d
+        seller: hibbett.com
+        price: $200.00
+        availability: in stock
+        condition: new
+        variant:
+          Color: BLUE
+        image: https://classic.cdn.media.amplience.net/i/hibbett/3323M_9100_main
+        page: https://www.hibbett.com/nike-mens-sportswear-club-therma-fit-down-puffer-jacket---blue/3323M.html
+23. Nike Sportswear Club Men's Therma-FIT Down Puffer Loose Jacket, sequoia/white, Medium
+    - id: prd_falcon_v20008662df62565e852b9b67343d36689932915f7b9fede66caaf3367ffc07d08
+    - brand: Nike
+    - image: https://m.media-amazon.com/images/I/51FWp8rhQlL._AC_SL1076_.jpg
+    - images:
+        https://m.media-amazon.com/images/I/51Bg-j5GxoL._AC_SL1076_.jpg
+        https://m.media-amazon.com/images/I/71NNaaRG7zL._AC_SL1500_.jpg
+    - description: Built to help keep you warm and dry when the weather is anything but, this woven jacket is crafted with smooth, water-repellent fabric and equipped with Therma-FIT tech and down insulation. The loose fit is roomy through the body for easy layering. Benefits Nike Therma fabric helps keep you warm. Down insulation creates a premium, lightweight construction that packs in the heat. Ripstop fabric adds durability. Product Details Embroidered Nike Futura logo Zippered hand pockets Body/Lining: 100%…
+    - specs:
+        Color: Sequoia/White
+        Style: Nike Sportswear Club Men's Therma-fit Down Puffer Loose Jacket
+        Sleeve Type: Long Sleeve
+        Seasons: Fall, Winter, Spring
+        Pattern: Solid
+    - offers:
+      - id: ofr_falcon_4a17860d8066e1a3ddfe8c43c384bf80
+        seller: amazon.com
+        price: $210.00
+        availability: in stock
+        condition: new
+        image: https://m.media-amazon.com/images/I/51FWp8rhQlL._AC_SL1076_.jpg
+        page: https://www.amazon.com/dp/B0GMLW7RZG
+
+When the user asks whether a store has a product where they would get it, such as at their local store or club or for in-store pickup, and that store sells from physical locations, check that location on the store's site: follow the store's `site-playbooks-<site>` skill when your skill catalog lists one, otherwise have a browser subagent open the product's page with their store or ZIP or postal code set, taken from memory or asked for. If you can't check it, say the catalog covers only online stock, not stock at that store.
+
+An offer with availability not shown has no stock state in the catalog: leave its availability off any card and don't call it in or out of stock. Check its stock on its page only when the user asks about it or picks that offer to buy.
+##### 1
+1. adidas 3-Stripes Insulated Jacket Black S - Mens Originals Jackets
+   - id: prd_falcon_v2239fe5e739de4135c98f83fa7d772d714166eda7246adde5966061707293ee46
+   - brand: adidas
+   - image: https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/663e6f151d8d4ccdaad47c584a62b068_9366/3-Stripes_Insulated_Jacket_Black_KR7192_21_model.jpg
+   - images:
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/063b0a9b8d9e4de490b9c09ba2df15ab_9366/3-Stripes_Insulated_Jacket_Black_KR7192_23_hover_model.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/3965a22f992748ea850212313ea52926_9366/3-Stripes_Insulated_Jacket_Black_KR7192_25_model.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/eb0457e7fd3b4b7aa180df24807351c3_9366/3-Stripes_Insulated_Jacket_Black_KR7192_01_laydown.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/4356b04ab2c248d0a013f460025969af_9366/3-Stripes_Insulated_Jacket_Black_KR7192_41_detail.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/6317b6af2ff14372aec16fe33b79868a_9366/3-Stripes_Insulated_Jacket_Black_KR7192_42_detail.jpg
+   - description: Shop the 3-Stripes Insulated Jacket - Black at adidas.com/us! See all the styles and colors of 3-Stripes Insulated Jacket - Black at the official adidas online shop.
+   - specs:
+       Material: Recycled Nylon
+       Gender: male
+       Age Group: adult
+       Weight: 14.11 oz
+   - offers:
+     - id: ofr_falcon_178004bbaea733e3cbf65783996996d0
+       seller: adidas.com
+       price: $112.00
+       list price: $160.00 (30% off)
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+         Color: Black
+       image: https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/663e6f151d8d4ccdaad47c584a62b068_9366/3-Stripes_Insulated_Jacket_Black_KR7192_21_model.jpg
+       page: https://www.adidas.com/us/3-stripes-insulated-jacket/KR7192.html
+2. Adidas Men's Essentials Insulated Hooded Jacket
+   - id: prd_falcon_v2b048bc07cd9ca4b1f707cda2f5b4f600ce0dc6f8d88b4694ba0e14a7e4a0dea1
+   - brand: Adidas
+   - image: https://www.jacketsjunction.com/wp-content/uploads/2025/11/Adidas-Mens-Essentials-Insulated-Hooded-Jacket.webp
+   - images:
+       https://www.jacketsjunction.com/wp-content/uploads/2025/11/Adidas-Essentials-Insulated-Hooded-Blue-Jacket.webp
+       https://www.jacketsjunction.com/wp-content/uploads/2025/11/Adidas-Essentials-Insulated-Hooded-Jacket-Blue.webp
+       https://www.jacketsjunction.com/wp-content/uploads/2025/11/Essentials-Insulated-Hooded-Adidas-Jacket.webp
+       https://www.jacketsjunction.com/wp-content/uploads/2025/11/Adidas-Mens-Essentials-Insulated-Blue-Hooded-Jacket.webp
+   - description: This is a Recreated Product Material: Woven Fabric Closure: Zipper Closure Collar: Hooded Collar Color: Blue
+   - specs:
+       Material: Woven Fabric
+       Gender: male
+       Age Group: adult
+       Closure: Zipper Closure
+       Collar: Hooded Collar
+   - offers:
+     - id: ofr_falcon_1a0aad9170c55ed44ad1517927a25a43
+       seller: jacketsjunction.com
+       price: $99.00
+       list price: $199.00 (50% off)
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+         Color: Blue
+       image: https://www.jacketsjunction.com/wp-content/uploads/2025/11/Adidas-Mens-Essentials-Insulated-Hooded-Jacket.webp
+       page: https://www.jacketsjunction.com/product/adidas-mens-essentials-insulated-hooded-jacket/
+3. adidas Men's Essentials CLIMAWARM 3-Stripes Insulated Hooded Hybrid Jacket
+   - id: prd_falcon_v2d1cdf3eb956f79af8f86a90dcae1ea718680e1c4b65f2beb83fe7a3287626118
+   - brand: adidas
+   - rating: 4.8 (555 reviews)
+   - image: https://cdn.shopify.com/s/files/1/0471/0885/files/0ffffe6b57193fa3.jpg?v=1792237065
+   - images:
+       https://fabologist.com/og/product/adidas-men-s-essentials-climawarm-3-stripes-insulated-hooded-hybrid-jack-8337822056517
+   - description: When the weather outside is frightful, this adidas insulated jacket is delightful.
+   - specs:
+       Gender: male
+       brand: adidas
+       material: Polyester
+       adidas product line: Essentials
+       style: Casual
+   - variants:
+       Color: Black, Grey, Legink
+       Size: XS, S, M, L, XL, XXL, 2XL
+   - offers:
+     - id: ofr_falcon_76ba692fbd80a9e18c65e839b6ebfaa9
+       seller: fabologist.com
+       price: $50.00
+       list price: $100.00 (50% off)
+       availability: in stock
+       condition: new
+       image: https://cdn.shopify.com/s/files/1/0471/0885/files/0ffffe6b57193fa3.jpg?v=1792237065
+       page: https://fabologist.com/product/adidas-men-s-essentials-climawarm-3-stripes-insulated-hooded-hybrid-jack-8337822056517
+     - id: ofr_ggl_960346395701577777s6008af9cae0c4341
+       seller: Alpenova
+       price: $132.70
+       availability: in stock
+       condition: new
+       variant:
+         Color: Black
+       page: https://alpenovas.com/products/adidas-essentials-3-stripes-insulated-hooded-jacket-men-kot34-men?variant=67660482510900
+     - id: ofr_ggl_960346395701577777s6b49c58a4621283e
+       seller: Poshmark
+       seller rating: 4.5 (24,267 ratings)
+       price: $60.00
+       availability: in stock
+       shipping: Free
+       variant:
+         Color: Black
+       page: https://poshmark.com/listing/Adidas-jacket-64e56a57678c3a8b0dbe3043
+     - id: ofr_ggl_960346395701577777sb9f4e7ab15ed6b19
+       seller: eBay - jamtrading01
+       price: $166.00
+       availability: not shown
+       shipping: Free
+       variant:
+         Color: Black
+       page: https://www.ebay.com/itm/206724297792?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E961258__wDw3QPOsZLW-Z-9smdlWNqFacGgNiK9zCHAhNoxPij_J7SU
+4. Mens adidas Essentials 3-Stripes Light Down Hooded Parka
+   - id: prd_ggl_16954047559901112662
+   - brand: adidas
+   - rating: 4.8 (88 reviews)
+   - image: https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQRUe6ePwRyyKf1pKZtwmiQv3FSKsj0U1dezSHrghNJxUDLT3wL0275vLzmIYGESt3iSiM0ZYQBfClxzt6N_7fzuOg6pT__Cw
+   - images:
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRTC5qC6S8WQ-b33OwmJSLAQATgJumhFUGOcswmUm3WDOBivRX7suef6_k80dVr5nePLZYW1O3bmQA-b32T6DpdvjQR3XAU
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSvg3q7dSO4ppFmz_vnuVj5v2V52P5mqG763wbjdhTD9bvT-eXUrGT2p1MgrbJZi-PcwV_5CMhRKm6qAwTMKuwh3k07gDellg
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRWpkC43guf8gaSRVrn30pi9OMLRUctFeQUMWbhQ03yE4pTxg2u9XF1rj1QjcMEYt9eAQ60Y92fpBTOhaBRj3XWjmA5j8exYw
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTqsH2a9B--QlTJUGyhAeUcxtqkaIqqLgHYvvzERCCvjRbfcQLXr2JjNzr01JR5detmJbCRqJQwof84AcUwHepuwEUHF4Xg
+   - description: This adidas parka is made for cold winter days. It's packed with lightweight down insulation that provides maximum warmth without any bulk. The plain weave shell is treated with a water-repellent finish, so you'll stay dry and comfortable, too. With a simple design and signature 3-Stripes, this jacket offers versatile style for any city adventure. CLIMAWARM traps heat and releases sweat for a warm, dry and focused performance. Insulating materials trap warmth for optimal body temperature. Beat…
+   - specs:
+       brand: adidas
+       season: Spring
+       season: Fall
+       season: Winter
+       material: Nylon
+   - variants:
+       Color: Black, Silver Pebble
+       Size: XS, S, M, L, XL, 2XL
+   - offers:
+     - id: ofr_ggl_16954047559901112662s982ec7858b0aff78
+       seller: StockX
+       price: $262.00
+       availability: in stock
+       shipping: + $13.95
+       variant:
+         Color: Silver Pebble
+       page: https://stockx.com/adidas-essentials-climawarm-3-stripes-light-down-hooded-parka-silver-pebble?country=US&currencyCode=USD&size=M
+     - id: ofr_ggl_16954047559901112662s33c6ac942a24d062
+       seller: eBay - kitchenware2017
+       price: $338.30
+       list price: $398.00 (15% off)
+       availability: in stock
+       condition: new
+       shipping: Free
+       variant:
+         Color: Silver Pebble
+         Size: M
+       page: https://www.ebay.com/itm/116752880434?chn=ps&mkevt=1&mkcid=28&var=416933162265&google_free_listing_action=view_item&srsltid=AY6E960cygCa_qKj7t3DqNhxRdqliHn_sX7QNL5EVaJMgLK5Y7_KLU4dz9o
+5. adidas Men's Essentials Midweight Down Hooded Jacket
+   - id: prd_ggl_11973904218823980632
+   - brand: adidas
+   - rating: 4.7 (414 reviews)
+   - image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTZQRQlPjR3HCOVGbSvalc1CLxCACYkYSTWUYp8Czv_fUSLrJ-YsE3djjhJbZb9yAjyIzqhTLh1doAvnRuvSb6kyhFK_MmNZY1Odz_huZLFYYaE5tEMjgOf
+   - images:
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSdRa_xb7UNAI7RWh-hT1sJlNbA-18CSPAU_ZmzUk8ZUkIBja4LKbV1vnbGpKB_TLb3uzXSsP069_o_DOtdfmVuAP4slm_ESkZnR6S4QG_XO43ivAWr8PlYwA
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRNr-IZ3AL1xqtfePs0EFC5mlFKXmuCiIglwDt-7-kxwqB9u19ZOxz-ogxVAiMoQC3pnsnrB5yy7eVkLQpRPrLhPIxPGJKXrOVmDlxg5Q-nxjDoiVhdUaj2
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSxOUaFEV9l2hHM5xhOYbAEHOLF1PZW9Z5PILqfcEB4SVtRVcPm3i9MeYKq7bBNtFQRiHkqFtDIsUzn0n0EzGBD5hp3l1Dng_eeW5s9NDn6UHXjoRtzOuxO
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQpJI-eRxf6zfhLR-mZD25T0cb21PGlG08jgDsyVCOJBjcGUyoAsGgkcBdx2NgzPdHq2_x1UyGR3TqwPEhKsiokCqcautRNwz71ts8u2Ivo6iBJazv55bAhmg
+   - description: A well-made number packed with feathers and down fill that keeps you warm when the temperature drops. This adidas hooded jacket has a PFC-free water-repellent finish that helps to block out drizzle. Pockets with snaps keep your phone and snacks in place, plus they're easy to undo when you want to tuck your hands inside.Made with a series of recycled materials, and at least 70% recycled content, this product represents just one of our solutions to help end plastic waste.
+   - specs:
+       brand: adidas
+       season: Winter
+       material: Polyester
+       material: Down
+       adidas product line: Essentials
+   - variants:
+       Color: Black / White, Olive Green
+       Size: XS, S, M, L, XL, XXL
+   - offers:
+     - id: ofr_ggl_11973904218823980632sff7838d7ae7a3ed2
+       seller: Kicksown
+       seller rating: 4.7 (18 ratings)
+       price: $322.00
+       availability: in stock
+       shipping: Free
+       variant:
+         Color: Black / White
+       page: https://www.kicksown.com/nl/products/adidas-midweight-down-hooded-jacket?srsltid=AY6E962Dt1cvIAQISSoigokZ6Xmc7ix3L3TVyHBP_QQzCqa3u1-ZI08EmJ4
+     - id: ofr_ggl_11973904218823980632s0c08e53010b6b8e2
+       seller: Walmart - Emporium Supply
+       price: $250.00
+       availability: in stock
+       condition: new
+       shipping: Free
+       variant:
+         Color: Black / White
+         Size: M
+       page: https://www.walmart.com/ip/Men-s-Adidas-Essentials-Winter-Down-Hooded-Jacket-Size-Medium-Black-Puffer/18166018137?wmlspartner=wlpa&selectedSellerId=102625054&veh=seo_fpl&cn=google
+     - id: ofr_ggl_11973904218823980632scff5f9ac25ec5438
+       seller: Stripe 3
+       price: $139.99
+       availability: in stock
+       shipping: + $16.99
+       variant:
+         Size: L
+       page: https://www.stripe3.com/products/copy-of-adidas-tiro-24-winter-jacket-black-white-mens?variant=44294213697674&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E962XztJM_7RM66MOhjXkI_MzuHOXr_oq4t-PGkGEBj7XhPECmpGag0U
+6. adidas 3-Stripes Insulated Jacket Grey S - Mens Originals Jackets
+   - id: prd_falcon_v22fd0618ed3a51cde823338741843036ede4191547cff1a14f13675ae62d047a1
+   - brand: adidas
+   - image: https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/4738101f702d4b8bb418b658277f92ca_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_21_model.jpg
+   - images:
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/894ebd1da4eb43ed8bf53de3f681fa80_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_23_hover_model.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/c2acb0e1a9c44e06b5582e06943b6b3b_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_25_model.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/37f7673392f64d77b6eb1553180eb27d_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_01_laydown.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/934161fdf13b4cc19ac8e8eeb216633d_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_41_detail.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/a80bc66bbeac49068bcb7bb7f4e496e3_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_42_detail.jpg
+   - description: Shop the 3-Stripes Insulated Jacket - Grey at adidas.com/us! See all the styles and colors of 3-Stripes Insulated Jacket - Grey at the official adidas online shop.
+   - specs:
+       Material: Recycled Nylon
+       Gender: male
+       Age Group: adult
+       Weight: 14.11 oz
+   - offers:
+     - id: ofr_falcon_14bb657db8c2ab0123612448c6e7abd2
+       seller: adidas.com
+       price: $64.00
+       list price: $160.00 (60% off)
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+         Color: Night Grey
+       image: https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/4738101f702d4b8bb418b658277f92ca_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_21_model.jpg
+       page: https://www.adidas.com/us/3-stripes-insulated-jacket/KH3864.html
+7. adidas Men's Essentials 3-Stripes Insulated Sportswear Hooded Jacket
+   - id: prd_falcon_v2076a29621dde1fd09cdbaf620c2ff55727e6a7ff0688f7002c4e80ce3011a625
+   - brand: adidas
+   - image: https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34821865_fpx.tif
+   - images:
+       https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34821866_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34821867_fpx.tif
+   - description: When the weather outside is frightful, this adidas insulated jacket is delightful. It's made with sheet padding insulation to lock in warmth, and an adjustable hood provides extra coverage when conditions get tough. The classic 3-Stripes design gives it a sporty look and feel. CLIMAWARM traps heat and releases sweat for a warm, dry and focused performance. Insulating materials trap warmth for optimal body temperature. Beat the elements with thermal insulation and water-repellency for optimal…
+   - offers:
+     - id: ofr_falcon_e89d6a6b0b31bb009df0663aff6259d0
+       seller: macys.com
+       price: $100.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Black
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34821865_fpx.tif
+       page: https://www.macys.com/shop/product/adidas-mens-essentials-3-stripes-insulated-sportswear-hooded-jacket?ID=24891354
+8. Adidas Men's 3-Stripes Puffer Full-Zip Jacket
+   - id: prd_falcon_v2a6129cf98ccca1cabd328bbf6bd4f8e9cb82726aed1f43e7644070b6de80c98f
+   - brand: Adidas
+   - image: https://www.usadecoration.com/cdn/shop/files/102751_f_fm_69ecde61-be10-40b9-ab10-98e3e4228753.jpg?v=1791779641&width=1200
+   - description: Men's insulated full-zip jacket with a clean athletic look and everyday warmth. 2 oz./yd² (US), 3.3 oz./L yd (CA), 100% recycled polyester 3.4 oz./yd², 100% recycled polyester synthetic fill Baffle construction for a structured puffer feel Signature 3-stripes on the sides Contrast heat-transfer...
+   - specs:
+       Gender: male
+       Product name: Adidas Men's 3-Stripes Puffer Full-Zip Jacket
+       Category: Jackets
+       Brand: Adidas
+       Color: Black
+   - offers:
+     - id: ofr_falcon_7b026768f6480b4146ce02a7d12d8826
+       seller: usadecoration.com
+       price: $86.99
+       availability: in stock
+       condition: new
+       variant:
+         Option 1: Black
+         Option 2: S
+         Color: Black
+         Size: S
+       image: https://www.usadecoration.com/cdn/shop/files/102751_f_fm_69ecde61-be10-40b9-ab10-98e3e4228753.jpg?v=1791779641&width=1200
+       page: https://www.usadecoration.com/products/snsspfp-adidas-a570-20260429114006821-0ds-1bmgo1u
+9. Adidas Essentials Climawarm Hooded Jacket Black
+   - id: prd_shp_5biEkj3tcBqKMHdn6vIdpw
+   - image: https://cdn.shopify.com/s/files/1/0986/9036/7870/files/xlarge_clean_72b020fc-0d8e-4e57-9476-8b189d6a5365.jpg
+   - description: JM4042 | Insulated | Regular Fit
+   - variants:
+       Size: Small (S), Medium (M), Large (L), Extra large (XL), Double extra large (XXL)
+   - offers:
+     - id: ofr_shp_56947271893374
+       seller: The Casual Factory
+       price: $79.00
+       availability: in stock
+       condition: new
+       variant:
+         Size: Small (S)
+       image: https://cdn.shopify.com/s/files/1/0986/9036/7870/files/xlarge_clean_72b020fc-0d8e-4e57-9476-8b189d6a5365.jpg
+       page: https://thecasualfactory.com/products/adidas-essentials-climawarm-3-stripes-insulated-hooded-jacket-black-jm4042?variant=56947271893374&_gsid=eNgskguNvAq8&utm_source=shopify&utm_medium=catalog
+       checkout: https://thecasualfactory.com/buy/56947271893374:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=eNgskguNvAq8&_gsid=eNgskguNvAq8
+10. Men's 3-Stripes Puffer Full-Zip Jacket Adidas
+    - id: prd_falcon_v2dabb8e717ae81f3f4a35ae028690decc6e1c5770aa51b41ebdd856cd90a2e1b1
+    - brand: Adidas
+    - image: https://radyanmarketplace.com/cdn/shop/files/102751_f_fm_c78ee569-5356-47f3-a079-59b8ca086b54.jpg?v=1778000209&width=1920
+    - description: Men's 3-Stripes Puffer Full-Zip Jacket Adidas – Lightweight Insulated Warmth with Athletic Style Stay warm and comfortable with the Men's 3-Stripes Puffer Full-Zip Jacket Adidas, a lightweight insulated jacket designed for everyday warmth, modern athletic style, and versatile layering. Made with 100% recycled polyester fabric and recycled synthetic fill, this Adidas puffer jacket provides dependable insulation while maintaining a clean, structured look. The Adidas Men's 3-Stripes Puffer…
+    - specs:
+        Material: 100% recycled polyester
+        Gender: male
+        Product Type: Men's Insulated Full-Zip Puffer Jacket
+        Brand: Adidas
+        Outer Fabric: 100% recycled polyester
+    - offers:
+      - id: ofr_falcon_b7f3a7064ce84abc08351fd181ee71be
+        seller: radyanmarketplace.com
+        price: $86.99
+        list price: $113.09 (23% off)
+        availability: in stock
+        condition: new
+        variant:
+          Color: Black
+          Size: S
+        image: https://radyanmarketplace.com/cdn/shop/files/102751_f_fm_c78ee569-5356-47f3-a079-59b8ca086b54.jpg?v=1778000209&width=1920
+        page: https://radyanmarketplace.com/products/snsspfp-adidas-a570-20260429114006821-0ds-1bmgo1u
+11. Men's adidas Essentials Climawarm 3-Stripes Insulated Hooded Jacket Black JM4042
+    - id: prd_falcon_v2f259787e7dfe488583423839b2af6a17867a8f1522315f546d6827622c229625
+    - brand: Adidas
+    - image: https://yoursportsperformance.com/cdn/shop/files/xlarge_clean_d193993e-f401-49e9-9430-7a2ca08b6ae5.jpg?v=1758753808&width=1920
+    - description: adidas Essentials Climawarm 3-Stripes Insulated Hooded Men's Jacket, Black JM4042. This mid-weight adidas men's jacket is perfect for transitional periods. Durable polyester construction. DWR-coated fabric reduces moisture absorption. Climawarm technology retains heat and wicks away sweat for comfort. Synthetic fill. Regular fit. Full-length zipper. Front snap pockets. Fixed hood with drawcord adjustment. Elastic cuffs and hem. This model is made from a series of recycled materials and…
+    - specs:
+        Gender: male
+    - offers:
+      - id: ofr_falcon_23eba3b4db3e7498f3e106e99dcdf0ef
+        seller: yoursportsperformance.com
+        price: $130.00
+        availability: in stock
+        condition: new
+        variant:
+          Size: S
+          Color: Black
+        image: https://yoursportsperformance.com/cdn/shop/files/xlarge_clean_d193993e-f401-49e9-9430-7a2ca08b6ae5.jpg?v=1758753808&width=1920
+        page: https://yoursportsperformance.com/products/mens-adidas-essentials-climawarm-3-stripes-insulated-hooded-jacket-black-jm4042
+12. Adidas Essentials 3-Stripes Track jacket
+    - id: prd_shp_1CHt6oTFsxGoyx4jBJT3hs
+    - image: https://cdn.shopify.com/s/files/1/0972/2429/4765/files/7587.jpg
+    - description: It's called a warm-up jacket for a reason. The perfect layer to get your mind and muscles ready, this adidas jacket is made from classic sport tricot for a smooth look and feel. Ribbed details help it stay in place. The full zip makes it easy to take off once you're in the zone and pull right back on when it's time to head out. The sleek layer isn't limited to…
+    - variants:
+        Size: S, M, L, XL, XXL
+        Color: Black, Blue, Gray
+    - offers:
+      - id: ofr_shp_67597790183789
+        seller: Urban Joes Outlet
+        price: $24.99
+        list price: $48.40 (48% off)
+        availability: in stock
+        condition: new
+        variant:
+          Size: S
+          Color: Gray
+        image: https://cdn.shopify.com/s/files/1/0972/2429/4765/files/7587.jpg
+        page: https://www.urbanjoes.com/products/adidas-essentials-3-stripes-track-jacket-adatjasc48934?variant=67597790183789&_gsid=eNgskguNvAq8&utm_source=shopify&utm_medium=catalog
+        checkout: https://www.urbanjoes.com/buy/67597790183789:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=eNgskguNvAq8&_gsid=eNgskguNvAq8
+13. Essentials 3 Stripes Fleece FZ Hoody - Mens
+    - id: prd_shp_5mBRxQDxi5CtgytrbOEnaK
+    - rating: 5.0 (7 reviews)
+    - image: https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JD1870_1.jpg
+    - description: Keep it simple and comfortable in the adidas Essentials 3 Stripes Fleece FZ Hoody. This is the hoodie you reach for on everyday mornings when you need warmth without the fuss. The cotton-blend fleece feels soft against your skin, and the full zip gives you control over how much heat you're holding in. The adjustable drawcord hood and front pockets make it practical for layering or wearing solo, while the classic 3-Stripes at the shoulders keep the adidas heritage clean and understated. …
+    - variants:
+        Size: S, M, L, XL, 2XL, 3XL
+        Color: Black, Dark Blue, Medium Grey Heather, Olive Strata
+    - offers:
+      - id: ofr_shp_41474221211703
+        seller: ShopWSS
+        price: $29.99
+        list price: $65.00 (53% off)
+        availability: in stock
+        condition: new
+        variant:
+          Size: S
+          Color: Black
+        image: https://cdn.shopify.com/s/files/1/0069/3442/9751/files/JD1870_1.jpg
+        page: https://www.shopwss.com/products/jd1870-adidas-essentials-3-stripes-fleece-fz-hoody-mens-black?variant=41474221211703&_gsid=eNgskguNvAq8&utm_source=shopify&utm_medium=catalog
+        checkout: https://www.shopwss.com/buy/41474221211703:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=eNgskguNvAq8&_gsid=eNgskguNvAq8
+14. Adidas Men’s Essentials Fleece 3-Stripes Full-Zip Hoodie – IJ6491
+    - id: prd_shp_3lqt8fzIOWiLa2r1EhIbAy
+    - rating: 5.0 (1 reviews)
+    - image: https://cdn.shopify.com/s/files/1/0663/7237/0691/files/AdidasMen_sEssentialsFleece3-StripesFull-ZipHoodie_IJ6491_2.png
+    - description: Stay warm in classic sport style with the adidas Essentials Fleece 3-Stripes Full-Zip Hoodie. Soft fleece and iconic 3-Stripes detailing make this track-inspired layer perfect for workouts or everyday wear. Soft Warmth: Mid-weight fleece provides cozy…
+    - variants:
+        Size: S, M
+    - offers:
+      - id: ofr_shp_47320292917507
+        seller: Devon Sport
+        price: $25.00
+        list price: $55.00 (54% off)
+        availability: in stock
+        condition: new
+        variant:
+          Size: S
+        image: https://cdn.shopify.com/s/files/1/0663/7237/0691/files/AdidasMen_sEssentialsFleece3-StripesFull-ZipHoodie_IJ6491_2.png
+        page: https://www.devonsport.com/products/adidas-men-s-essentials-fleece-3-stripes-full-zip-hoodie-ij6491?variant=47320292917507&_gsid=eNgskguNvAq8&utm_source=shopify&utm_medium=catalog
+        checkout: https://www.devonsport.com/buy/47320292917507:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=eNgskguNvAq8&_gsid=eNgskguNvAq8
+15. Adidas Men's Essentials Warm-Up 3-Stripes Track Jacket
+    - id: prd_shp_7t7Oj5Y4kHOPbS64ZQkH0p
+    - rating: 5.0 (4 reviews)
+    - image: https://cdn.shopify.com/s/files/1/0764/4325/5025/files/AdidasMen_sEssentialsWarm-Up3-StripesTrackJacket-H46099.jpg
+    - description: It's called a warm-up jacket for a reason. The perfect layer to get your mind and muscles ready, this adidas jacket is made from classic sport tricot for a smooth look and feel. Ribbed details help it stay in place. The full zip makes it easy to take off once you're in the zone and pull right back on when it's time to head out. The sleek layer isn't limited to your workout, though. 3-Stripes are all about versatility.
+    - variants:
+        Size: Extra small (XS), Small (S), Medium (M), Large (L), Extra large (XL)
+        Color: Blk/Wht
+    - offers:
+      - id: ofr_shp_47556784816369
+        seller: El Fanta Sports
+        price: $50.00
+        availability: in stock
+        condition: new
+        variant:
+          Size: Extra large (XL)
+          Color: Blk/Wht
+        image: https://cdn.shopify.com/s/files/1/0764/4325/5025/files/AdidasMen_sEssentialsWarm-Up3-StripesTrackJacket-H46099.jpg
+        page: https://elfantasports.com/products/adidas-mens-essentials-warm-up-3-stripes-track-jacket?variant=47556784816369&_gsid=eNgskguNvAq8&utm_source=shopify&utm_medium=catalog
+        checkout: https://elfantasports.com/buy/47556784816369:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=eNgskguNvAq8&_gsid=eNgskguNvAq8
+16. Men's adidas Essentials 3-Stripes Fleece Hoodie
+    - id: prd_shp_29U9ZPGU0PXFj3pmP5H1Mv
+    - rating: 5.0 (12 reviews)
+    - image: https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4bf0083ae0b04cf2b1819b3db4e649d6.jpg
+    - description: Perfect for lounging or running errands, this adidas hoodie is a go-to when you're in a laid-back state of mind. It's made of cotton-blend fleece for a cozy feel. The classic design features a kangaroo pocket and an embroidered 3 Bar Logo on the chest. By choosing recycled, we are able to reuse materials that have already been created, which helps to reduce waste. Renewable materials choices will help us to remove our reliance on finite resources. Our products made with a blend of recycled and…
+    - variants:
+        Size: Small
+        Color: Medium Grey Heather / Black
+    - offers:
+      - id: ofr_shp_43770432487484
+        seller: ShopSimon
+        price: $21.00
+        list price: $60.00 (65% off)
+        availability: in stock
+        condition: new
+        variant:
+          Size: Small
+          Color: Medium Grey Heather / Black
+        image: https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4bf0083ae0b04cf2b1819b3db4e649d6.jpg
+        page: https://shop.simon.com/products/mens-adidas-essentials-3-stripes-fleece-hoodie?variant=43770432487484&_gsid=eNgskguNvAq8&utm_source=shopify&utm_medium=catalog
+        checkout: https://shop.simon.com/buy/43770432487484:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=eNgskguNvAq8&_gsid=eNgskguNvAq8
+17. Adidas Mens Essentials 3-Stripes Fleece Hoodie
+    - id: prd_shp_49LHMBUzMNgLNOVDxyRuLh
+    - image: https://cdn.shopify.com/s/files/1/0291/4536/6588/files/61a1cacef0584fadb52d1d7271a943ee_8d2f18b4-ecb4-46d6-b013-275e86e760dd.png
+    - description: Cold weather doesn't stand a chance when you've got the adidas Essentials 3-Stripes Fleece Hoodie in your rotation. Crafted for refined comfort, this hoodie wraps you in plush fleece warmth that feels as good as it looks. Ribbed cuffs and hem add a tailored finish, helping seal in heat while keeping your look sharp. Designed to fight the frost and keep your style sharp, the adidas Essentials 3-Stripes Fleece Hoodie is your go-to layer for cold commutes, cozy weekends, and everything in…
+    - variants:
+        Size: Small, Medium, Large
+        Color: White/Dark Blue
+    - offers:
+      - id: ofr_shp_68067000418364
+        seller: ShopSimon
+        price: $60.00
+        availability: in stock
+        condition: new
+        image: https://cdn.shopify.com/s/files/1/0291/4536/6588/files/61a1cacef0584fadb52d1d7271a943ee_8d2f18b4-ecb4-46d6-b013-275e86e760dd.png
+        page: https://shop.simon.com/products/adidas-mens-essentials-3-stripes-fleece-hoodie-4?variant=68067000418364&_gsid=eNgskguNvAq8&utm_source=shopify&utm_medium=catalog
+        checkout: https://shop.simon.com/buy/68067000418364:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=eNgskguNvAq8&_gsid=eNgskguNvAq8
+18. Mens adidas Essentials 3-Stripes Insulated Hooded Hybrid Jacket
+    - id: prd_ggl_7038157799219317731
+    - brand: adidas
+    - rating: 4.8 (157 reviews)
+    - image: https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQv6FbPYNfcqARTPKbmuq8N54N927rf2vopp0Tmaw_DOCjSruKY0FT5SPfu6SqEv8dUBgkL9BmMjj890b3Ns0lUzmeKxw5z
+    - images:
+        https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSkZXnPqUdf_XYFHqGIumYnfrBjjQ7-k2J6lcqFRxmlI32zF7GAD1PsYO4NDMcNzOwvhId7cdSqZOS7sxCRVh31HrUvre76
+        https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTl-QnoK08yqMu4e8gtOj7MRI52qnFntvR2Csd17kKn-zbhNpRMeXh79tmlFRDcA-PYoNXYUJixnCMeUJ_EXYwCmLX_YNQjCw
+        https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTRjqhnp5rPnJp50tQF3O0K0NwUY6w72cQ-X9HH4c8ZD6xMKT4zv4AGedBThlFUUAPi4690lei12bFrLdoocqqp42A6Jb_ZTw
+        https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTWjeebQBOf9EZw-E7kT8t8lJF53m240f9QNG63AcsEG-32qcaDfgD25j9I_eO-3qFsTwimWx10sukd-_u_zfOydIAE9JSV
+        https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTT-4P2ciHDb8udnIQqYmXNjhAw40IpN7d8nuBZ6TCWoPNMCdnDpAB_Rsm-Y_RKPsL9tuZGgE5UEw6DUaUn78LmzLhEOuJQNg
+    - description: A lightweight adidas jacket ready for quick errands and big adventures. With insulation to keep the chill at bay and a style that transitions from trailhead to downtown, this versatile layer is built for life on the move. The iconic 3-Stripes complete the look. 100% Polyester.
+    - specs:
+        brand: adidas
+        department: Men's
+        performance style: Hiking
+        season: Fall
+        season: Winter
+    - variants:
+        Color: Black, Legend Ink
+        Size: M, L, XL, 2XL
+    - offers:
+      - id: ofr_ggl_7038157799219317731s93c62eb452b6fdcd
+        seller: eBay - rkasa444
+        price: $89.95
+        availability: in stock
+        condition: new
+        shipping: Free
+        variant:
+          Color: Black
+        page: https://www.ebay.com/itm/335700442605?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E963yb4kKPu3LyrHye6eO7UPXBE0yWLkGE4EIzA_WUkz2sZGyMRFtKec
+      - id: ofr_ggl_7038157799219317731s6b49c58a4621283e
+        seller: Poshmark
+        price: $90.00
+        availability: in stock
+        shipping: + $6.49
+        variant:
+          Color: Black
+        page: https://poshmark.com/listing/Adidas-Essentials-3Stripes-Insulated-Hooded-Hybrid-Jacket-Black-Mens-LargeNEW-693fa7028fa207c01f6c55f7?srsltid=AY6E963C6e3NnGiMZKbqjpLGAd7VZHJJhhMvc8Xsr3YA9EtHUgybBrGC5JA#utm_source=gdm_unpaid
+19. Essentials Climawarm 3-Stripes Insulated Hooded Hybrid Jacket
+    - id: prd_ggl_3291981788211185588
+    - brand: adidas
+    - image: https://di2ponv0v5otw.cloudfront.net/posts/2026/01/29/697bf7839f19e23ac4749ad8/m_697bf78fb6af92b31ccfc794.jpg
+    - specs:
+        brand: adidas
+        adidas product line: Essentials
+        style: Casual
+        warmth: Midweight
+    - offers:
+      - id: ofr_ggl_3291981788211185588s6b49c58a4621283e
+        seller: Poshmark
+        seller rating: 4.5 (24,267 ratings)
+        price: $95.00
+        availability: not shown
+        condition: used
+        shipping: Free
+        page: https://poshmark.com/listing/ESSENTIALS-CLIMAWARM-3STRIPES-INSULATED-HOODED-HYBRID-JACKET-697bf7839f19e23ac4749ad8
+20. adidas Men's Essentials 3-Stripes Fleece Hoodie
+    - id: prd_shp_5nTyBjtCc9hKIjoW1WnQJt
+    - image: https://cdn.shopify.com/s/files/1/1504/4320/files/Untitleddesign-2026-03-03T115640.978.png
+    - description: A cozy and athletic fleece hoodie blending recycled materials for warmth and style.
+    - offers:
+      - id: ofr_shp_51009872232763
+        seller: PzDeals
+        price: $19.00
+        availability: in stock
+        condition: new
+        image: https://cdn.shopify.com/s/files/1/1504/4320/files/Untitleddesign-2026-03-03T115640.978.png
+        page: https://www.pzdeals.com/products/adidas-mens-essentials-3-stripes-fleece-hoodie-1?variant=51009872232763&_gsid=eNgskguNvAq8&utm_source=shopify&utm_medium=catalog
+        checkout: https://www.pzdeals.com/buy/51009872232763:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=eNgskguNvAq8&_gsid=eNgskguNvAq8
+
+When the user asks whether a store has a product where they would get it, such as at their local store or club or for in-store pickup, and that store sells from physical locations, check that location on the store's site: follow the store's `site-playbooks-<site>` skill when your skill catalog lists one, otherwise have a browser subagent open the product's page with their store or ZIP or postal code set, taken from memory or asked for. If you can't check it, say the catalog covers only online stock, not stock at that store.
+
+An offer with availability not shown has no stock state in the catalog: leave its availability off any card and don't call it in or out of stock. Check its stock on its page only when the user asks about it or picks that offer to buy.
+##### 2
+1. adidas Essentials Climawarm 3 Stripes Synthetic Down Jackets
+   - id: prd_falcon_v2eeef4b4b0e7dd0803548afc663ca59a7786b0873a3b4be21a61261507005a6ce
+   - brand: adidas
+   - image: https://www.lovellsports.com/cdn/shop/files/03710dea-cc43-4f33-b661-b5d0821e1339.jpg?v=1792572519&width=1920
+   - images:
+       https://www.lovellsports.com/cdn/shop/files/65c7d7c0-0a53-4111-9211-fe589af59da6.jpg?v=1792572519&width=1946
+       https://www.lovellsports.com/cdn/shop/files/c7884ed0-1990-4027-a4e6-04eac0ec5efe.jpg?v=1792572519&width=1946
+       https://www.lovellsports.com/cdn/shop/files/7b87d76b-bac5-4523-9666-ee8aad0a6934.jpg?v=1792572519&width=1946
+       https://www.lovellsports.com/cdn/shop/files/7f88e645-bb90-461c-93a5-ceb6203fa0b1.jpg?v=1792572519&width=1946
+       https://www.lovellsports.com/cdn/shop/files/049d2fe9-a8db-48b3-a622-5ab66b3a96e5.jpg?v=1792572519&width=1946
+   - description: Head outside in cold weather with confidence when you're wearing this adidas jacket. Synthetic insulation locks in heat to keep you warm when temperatures dip, and the plain weave shell sheds light moisture for added comfort. With 3-Stripes on the shoulders for a sporty touch, this jacket has a high collar for extra coverage. CLIMAWARM traps heat and releases sweat for a warm, dry and focused performance. Insulating materials trap warmth for optimal body temperature. Beat the elements with…
+   - offers:
+     - id: ofr_falcon_ea4693968be7dcbc255f29d77b27bfb9
+       seller: lovellsports.com
+       price: $91.00
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+         Color: Grey/Black
+       image: https://www.lovellsports.com/cdn/shop/files/03710dea-cc43-4f33-b661-b5d0821e1339.jpg?v=1792572519&width=1920
+       page: https://www.lovellsports.com/products/adidas-3s-hoody-jacket-sn54-1
+2. Adidas Essentials Climawarm 3 Stripes Synthetic Down Jacket
+   - id: prd_falcon_v21bc9b8756c2333b2e4f1299fe100ff8e3091db095f6598e23020f85526a865db
+   - brand: Adidas
+   - image: https://slimages.macysassets.com/is/image/MCY/products/1/optimized/40655951_fpx.tif
+   - images:
+       https://slimages.macysassets.com/is/image/MCY/products/7/optimized/40655947_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/8/optimized/40655948_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/9/optimized/40655949_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/0/optimized/40655950_fpx.tif
+   - description: DescriptionFeaturesSpecs Head outside in cold weather with confidence when you're wearing this adidas jacket. Synthetic insulation locks in heat to keep you warm when temperatures dip, and the plain weave shell sheds light moisture for added comfort. With 3-Stripes on the shoulders for a sporty touch, this jacket has a high collar for extra coverage. CLIMAWARM traps heat and releases sweat for a warm, dry and focused performance. Insulating materials trap warmth for optimal body temperature.…
+   - specs:
+       Fit: Regular fit
+       Best For: Cold Weather, Fall, Lightweight, Summer, Winter, Workout
+       Technology: REGULAR
+       Heritage: TIMELESS LONG LIFECYCLE PRODUCT. DESIGNED WITH A REGULAR FIT, STRAIGHT-FORWARD DESIGN WITH A SPORTY AND CONTEMPORARY LOOK. THE SYNTHETIC DOWN INSULATION PROVIDES WARMTH AND IS A GREAT ALTERNATIVE TO…
+       Key Category: SPORTSWEAR
+   - offers:
+     - id: ofr_falcon_57b64af8b12464d303a46f581b742f41
+       seller: macys.com
+       price: $90.00
+       list price: $120.00 (25% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: Silver Pebble
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/1/optimized/40655951_fpx.tif
+       page: https://www.macys.com/shop/product/adidas-mens-essentials-long-sleeve-jacket?ID=20987854
+3. adidas 3-Stripes Insulated Jacket Grey S - Mens Originals Jackets
+   - id: prd_falcon_v22fd0618ed3a51cde823338741843036ede4191547cff1a14f13675ae62d047a1
+   - brand: adidas
+   - image: https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/4738101f702d4b8bb418b658277f92ca_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_21_model.jpg
+   - images:
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/894ebd1da4eb43ed8bf53de3f681fa80_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_23_hover_model.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/c2acb0e1a9c44e06b5582e06943b6b3b_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_25_model.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/37f7673392f64d77b6eb1553180eb27d_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_01_laydown.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/934161fdf13b4cc19ac8e8eeb216633d_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_41_detail.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/a80bc66bbeac49068bcb7bb7f4e496e3_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_42_detail.jpg
+   - description: Shop the 3-Stripes Insulated Jacket - Grey at adidas.com/us! See all the styles and colors of 3-Stripes Insulated Jacket - Grey at the official adidas online shop.
+   - specs:
+       Material: Recycled Nylon
+       Gender: male
+       Age Group: adult
+       Weight: 14.11 oz
+   - offers:
+     - id: ofr_falcon_14bb657db8c2ab0123612448c6e7abd2
+       seller: adidas.com
+       price: $64.00
+       list price: $160.00 (60% off)
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+         Color: Night Grey
+       image: https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/4738101f702d4b8bb418b658277f92ca_9366/3-Stripes_Insulated_Jacket_Grey_KH3864_21_model.jpg
+       page: https://www.adidas.com/us/3-stripes-insulated-jacket/KH3864.html
+4. Men's Multi Light Down Climawarm Hooded Jacket
+   - id: prd_falcon_v2977b8c14d0eb7e5c2addc5ef431d8b00f15f7bd3f8b799b1ebe2584a74b6ea24
+   - brand: Adidas
+   - image: https://riddleflux.com/cdn/shop/files/Catalog_EEEEEE_9977374310680_7295b9d4.png?v=1795715723&width=1024
+   - images:
+       https://riddleflux.com/cdn/shop/files/44028715_xxl_a2.webp?v=1765239679
+       https://riddleflux.com/cdn/shop/files/44028715_xxl_a1.webp?v=1765239679
+       https://riddleflux.com/cdn/shop/files/44028715_xxl.webp?v=1765239679
+       https://riddleflux.com/cdn/shop/files/ChatGPT_Image_23_de_nov._de_2025_12_00_04_eb17dc50-2820-48e5-a492-7985181b76e9.png?v=1765238990
+   - description: Get ready for cold weather without losing mobility. The adidas Terrex Multi Light Down CLIMAWARM Hooded Jacket blends premium down insulation with a water-resistant outer shell — delivering serious warmth, comfort and protection while staying lightweight and packable. Whether you’re hiking in the mountains, walking through the city or commuting on a chilly morning, this jacket keeps you warm and dry without bulk. The hood protects you from wind and light rain, while zip pockets and a…
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_01ca102ef871ff7781c5f9734738a739
+       seller: riddleflux.com
+       price: $159.90
+       list price: $199.90 (20% off)
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+       image: https://riddleflux.com/cdn/shop/files/Catalog_EEEEEE_9977374310680_7295b9d4.png?v=1795715723&width=1024
+       page: https://riddleflux.com/products/mens-multi-light-down-climawarm-hooded-jacket
+5. adidas Men's Essentials Climawarm 3-Stripes Synthetic Down Jacket
+   - id: prd_ggl_7048660658382848364
+   - brand: adidas
+   - rating: 4.8 (145 reviews)
+   - image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTEBkB1HVnvAlZvBhRnNW7qBFv57poNOHGj1mL7m6qF7dMdnvJPqoInaZdlFW5mbGCXxeZTBI8HTStD6LsPfinknf7e4Cngqf7KaD8AUz6lCasbEvPT8K2_Lw
+   - images:
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQZWGXmrfG_g57WD08ISAt43qE7ZBIrr6wI7Gji0T9BvrkGSGogvR26xjyDDTi1BCvzcO1-gNo7bQJOeZrGdF54b4P6Jo3sgcmkxeg4nHS1YAfTltIyHuw3
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS_2HXZEYpL8d3ngpFPIsannyN3K2eV4F8ha9K-NYuK_ZJyWwztNMuvxS9w919sv1T0HkcX_K4txEiK1Bm4LpMeYR1Zh5QL4x8wlamta32ucpvEWXPblLmYug
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRJx9Tx_XoAIgdoeIOKu0PjblbJ0AVlcM5ueJDD-VYubxcT8HmwlKcxs5ne8eC5pB-hQQO5OYQxbHtxUYCHp8jwin_RKngUeZ8PnLi0W2WYUrRAiU0HKi3K
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQeZGlrvFoIicnbNoe5iMvj0J8y3DSWsTsE_bUKml929J7AKnwbLLv3R86OCiHI2OOm-o5zMN4zrLaod-ua4Q0eJ-lXiNyKog
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS6m53Ns-699y5QqlL8mSxh3Qn8r_7jRmu97v7bov55YfCX9tczsxmCcQ3uWcjiT2Jk6D0evUhBapLRcEBZpy1Gs2lqTRCUowBYEhzVylwzbwDdfJYyO1BJQA
+   - description: Head outside in cold weather with confidence when you're wearing this adidas jacket. Synthetic insulation locks in heat to keep you warm when temperatures dip, and the plain weave shell sheds light moisture for added comfort. With 3-Stripes on the shoulders for a sporty touch, this jacket has a high collar for extra coverage. CLIMAWARM traps heat and releases sweat for a warm, dry and focused performance. Insulating materials trap warmth for optimal body temperature. Beat the elements with…
+   - specs:
+       brand: adidas
+       season: Winter
+       material: Polyester
+       material: Down
+       adidas product line: Essentials
+   - variants:
+       Color: Black, Silver Pebble
+       Size: 2XL, 4XL, 4XLT, L, M, S, Small, XL, XS, XXL, XXLT, XXXLT, XXXL, XLT
+   - offers:
+     - id: ofr_ggl_7048660658382848364sbc8fe2b446231bba
+       seller: Smash-Expert US
+       price: $261.89
+       availability: in stock
+       condition: new
+       shipping: + $22.99
+       variant:
+         Color: Black
+         Size: XS
+       page: https://smash-expert.com/jm8355-puffer-jacket-adidas-essentials-climawarm-3-stripes-black?variant=10973383
+     - id: ofr_ggl_7048660658382848364sa48abda7c8bd1c4f
+       seller: Macy's
+       seller rating: 4.6 (980 ratings)
+       price: $90.00
+       availability: in stock
+       shipping: Free
+       variant:
+         Size: L
+       page: https://www.macys.com/shop/product/adidas-mens-essentials-long-sleeve-jacket?ID=20987854&pla_country=US&CAGPSPN=pla&swatchColor=Black&swatchSize=L
+     - id: ofr_ggl_7048660658382848364s25a3f66b1085cece
+       seller: eBay - daily.stars_korea
+       price: $196.37
+       availability: in stock
+       shipping: + $49.80
+       variant:
+         Size: M
+       page: https://www.ebay.com/itm/366818380373?chn=ps&mkevt=1&mkcid=28&var=636443153401&google_free_listing_action=view_item&srsltid=AY6E962L4CbKxzEUOYKDdBHle7g0V1przOhLO_hzznmACZBRe6sxXE4WmXU
+6. Adidas Essentials Climawarm 3-stripes Synthetic Down Jackets For Men
+   - id: prd_ggl_3254497595525401605
+   - brand: adidas
+   - rating: 4.8 (1055 reviews)
+   - image: https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQLgvYepRhB-d1vpxU8l5VGwPwBP8eMs7Uj5weky9lT6GkJ15zPaez01l_N5QrTY06SrtmJaKW8-zZst0H-m5EpebAKarrilg
+   - images:
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTcKU0rpfGAzb1ivIvxBtkW29lMW8qY7QC2YcsZ07oWXk41sZtXKcPeqWLhY7l6spTKJNNirDR5OHeos0R4HzNDF5wihUThkg
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRT1gKhJMCgl1F-yavpBrO6-srKwTxf07dD2g_CAdmi5i78RTcbTovqDMS-PYiMTT7wbsdj2VK9UXKlh9n4DDPwuP0U-bnI
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRlAOfCj3tW0REEua-ZZAPB2irjPjEbPapXDdtiessMv654HrrfrcT9kOkt2agAp8KDdjYQmuQAWlAJ6SUNt6y3FPjDF0RuTA
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQKiqbeQ4k1dX98tbVWkLgoP4D1nPl-Qo8yTHneiwEHNeoxFVkCLsQ6yHZ7vFJYw3aVBQx2i29mtOY9KW_1deydonAf031O
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTaUHtOA_OTRbo31a-BkcZtgxvX7ZK8FJegGg9MHuM8f-IuTE_bM_ki1p9VIFz7qfiwcu5kn1VNQS5oR6EERf2NSIvKGKqo
+   - specs:
+       size: Size S
+       brand: adidas
+       season: Winter
+       material: Polyester
+       material: Down
+   - offers:
+     - id: ofr_ggl_3254497595525401605s33c6ac942a24d062
+       seller: eBay - kitchenware2017
+       price: $338.30
+       list price: $398.00 (15% off)
+       availability: in stock
+       condition: new
+       shipping: Free
+       page: https://www.ebay.com/itm/116586235043?chn=ps&mkevt=1&mkcid=28&var=416837358822&google_free_listing_action=view_item&srsltid=AY6E961dnm26lKZBHtRnyyE56fDhhf7Z8YjBx2mv5B6eYFffZRHJMXkQIdU
+7. Men's adidas Essentials Climawarm Synthetic Down Jacket Black JV7718
+   - id: prd_falcon_v28366008ce75b9a155d3bbe21d94b2fddd4f0517f0026b415a2011eb1c4caefc3
+   - brand: Your Sports Performance
+   - image: https://yoursportsperformance.com/cdn/shop/files/xlarge_clean_4a96364f-3d54-4869-af43-c999220ff49f.jpg?v=1771115409&width=1920
+   - description: adidas Essentials Climawarm Synthetic Down Men's Jacket, Black JV7718. This lightweight adidas men's jacket is perfect for winter. Synthetic insulation provides warmth without added bulk. Climawarm technology retains heat and wicks away sweat. The material has a hydrophobic coating that reduces moisture absorption. Durable polyester construction. Regular fit. Full-length zipper. Side pockets. Specifications: Material: 100% recycled polyester Filling: synthetic, 100% polyester
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_778836acfb927c84036e42d3b0e01872
+       seller: yoursportsperformance.com
+       price: $171.00
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+         Color: Black
+       image: https://yoursportsperformance.com/cdn/shop/files/xlarge_clean_4a96364f-3d54-4869-af43-c999220ff49f.jpg?v=1771115409&width=1920
+       page: https://yoursportsperformance.com/products/mens-adidas-essentials-climawarm-synthetic-down-jacket-black-jv7718
+8. Adidas Essentials Climawarm Hooded Jacket Black
+   - id: prd_shp_5biEkj3tcBqKMHdn6vIdpw
+   - image: https://cdn.shopify.com/s/files/1/0986/9036/7870/files/xlarge_clean_72b020fc-0d8e-4e57-9476-8b189d6a5365.jpg
+   - description: JM4042 | Insulated | Regular Fit
+   - variants:
+       Size: Small (S), Medium (M), Large (L), Extra large (XL), Double extra large (XXL)
+   - offers:
+     - id: ofr_shp_56947271893374
+       seller: The Casual Factory
+       price: $79.00
+       availability: in stock
+       condition: new
+       variant:
+         Size: Small (S)
+       image: https://cdn.shopify.com/s/files/1/0986/9036/7870/files/xlarge_clean_72b020fc-0d8e-4e57-9476-8b189d6a5365.jpg
+       page: https://thecasualfactory.com/products/adidas-essentials-climawarm-3-stripes-insulated-hooded-jacket-black-jm4042?variant=56947271893374&_gsid=FvZ3KYR65YEx&utm_source=shopify&utm_medium=catalog
+       checkout: https://thecasualfactory.com/buy/56947271893374:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=FvZ3KYR65YEx&_gsid=FvZ3KYR65YEx
+9. adidas 3-Stripes Insulated Jacket Black S - Mens Originals Jackets
+   - id: prd_falcon_v2239fe5e739de4135c98f83fa7d772d714166eda7246adde5966061707293ee46
+   - brand: adidas
+   - image: https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/663e6f151d8d4ccdaad47c584a62b068_9366/3-Stripes_Insulated_Jacket_Black_KR7192_21_model.jpg
+   - images:
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/063b0a9b8d9e4de490b9c09ba2df15ab_9366/3-Stripes_Insulated_Jacket_Black_KR7192_23_hover_model.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/3965a22f992748ea850212313ea52926_9366/3-Stripes_Insulated_Jacket_Black_KR7192_25_model.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/eb0457e7fd3b4b7aa180df24807351c3_9366/3-Stripes_Insulated_Jacket_Black_KR7192_01_laydown.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/4356b04ab2c248d0a013f460025969af_9366/3-Stripes_Insulated_Jacket_Black_KR7192_41_detail.jpg
+       https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/6317b6af2ff14372aec16fe33b79868a_9366/3-Stripes_Insulated_Jacket_Black_KR7192_42_detail.jpg
+   - description: Shop the 3-Stripes Insulated Jacket - Black at adidas.com/us! See all the styles and colors of 3-Stripes Insulated Jacket - Black at the official adidas online shop.
+   - specs:
+       Material: Recycled Nylon
+       Gender: male
+       Age Group: adult
+       Weight: 14.11 oz
+   - offers:
+     - id: ofr_falcon_178004bbaea733e3cbf65783996996d0
+       seller: adidas.com
+       price: $112.00
+       list price: $160.00 (30% off)
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+         Color: Black
+       image: https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/663e6f151d8d4ccdaad47c584a62b068_9366/3-Stripes_Insulated_Jacket_Black_KR7192_21_model.jpg
+       page: https://www.adidas.com/us/3-stripes-insulated-jacket/KR7192.html
+10. adidas Men's Essentials Climawarm 3-Stripes Light Down Hooded Parka (S-L)
+    - id: prd_shp_2ugGPZZ1QOAJNwdykyjuoK
+    - image: https://cdn.shopify.com/s/files/1/1504/4320/files/Untitleddesign-2025-11-11T161248.149.png
+    - description: Lightweight down parka with water-repellent shell for warmth and dryness in cold weather.
+    - variants:
+        Size: Small (S) / Large (L)
+    - offers:
+      - id: ofr_shp_50716551872827
+        seller: PzDeals
+        price: $47.20
+        availability: in stock
+        condition: new
+        variant:
+          Size: Small (S) / Large (L)
+        image: https://cdn.shopify.com/s/files/1/1504/4320/files/Untitleddesign-2025-11-11T161248.149.png
+        page: https://www.pzdeals.com/products/adidas-mens-essentials-climawarm-3-stripes-light-down-hooded-parka-s-l?variant=50716551872827&_gsid=FvZ3KYR65YEx&utm_source=shopify&utm_medium=catalog
+        checkout: https://www.pzdeals.com/buy/50716551872827:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=FvZ3KYR65YEx&_gsid=FvZ3KYR65YEx
+11. adidas TERREX Xploric CLIMAWARM Down Puffer Jacket Green S - Mens Hiking Jackets
+    - id: prd_falcon_v2525b5d243a2123314f6253c972d4f3e3c25d95988d42551fd340a370ed4281ea
+    - brand: adidas
+    - image: https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/187181a124884f889efe1290b5a78472_9366/TERREX_Xploric_CLIMAWARM_Down_Puffer_Jacket_Green_KS1467_21_model.jpg
+    - images:
+        https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/b09fd1b2369c44c187ab9821da38e5d3_9366/TERREX_Xploric_CLIMAWARM_Down_Puffer_Jacket_Green_KS1467_23_hover_model.jpg
+        https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/c477695fe1ff49e9a8a3b328a9c188ee_9366/TERREX_Xploric_CLIMAWARM_Down_Puffer_Jacket_Green_KS1467_25_model.jpg
+        https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/31c4189f72d6421984206d2b6aa8bb81_9366/TERREX_Xploric_CLIMAWARM_Down_Puffer_Jacket_Green_KS1467_01_laydown.jpg
+        https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/d114746f149c49978547f8128cc8d79e_9366/TERREX_Xploric_CLIMAWARM_Down_Puffer_Jacket_Green_KS1467_25_outfit.jpg
+        https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/fcc5fca8a8044c47ba4442340d2ca9b4_9366/TERREX_Xploric_CLIMAWARM_Down_Puffer_Jacket_Green_KS1467_41_detail.jpg
+    - description: Shop the TERREX Xploric CLIMAWARM Down Puffer Jacket - Green at adidas.com/us! See all the styles and colors of TERREX Xploric CLIMAWARM Down Puffer Jacket - Green at the official adidas online shop.
+    - specs:
+        Material: Others
+        Gender: male
+        Weight: 31.75 oz
+    - offers:
+      - id: ofr_falcon_23d5c86545c7aec690f308b419addc61
+        seller: adidas.com
+        price: $140.00
+        list price: $280.00 (50% off)
+        availability: in stock
+        condition: new
+        variant:
+          Size: S
+          Color: Shadow Olive / Olive Strata
+        image: https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/187181a124884f889efe1290b5a78472_9366/TERREX_Xploric_CLIMAWARM_Down_Puffer_Jacket_Green_KS1467_21_model.jpg
+        page: https://www.adidas.com/us/terrex-xploric-climawarm-down-puffer-jacket/KS1467.html
+12. Adidas Essentials 3-Stripes Track jacket
+    - id: prd_shp_1CHt6oTFsxGoyx4jBJT3hs
+    - image: https://cdn.shopify.com/s/files/1/0972/2429/4765/files/7587.jpg
+    - description: It's called a warm-up jacket for a reason. The perfect layer to get your mind and muscles ready, this adidas jacket is made from classic sport tricot for a smooth look and feel. Ribbed details help it stay in place. The full zip makes it easy to take off once you're in the zone and pull right back on when it's time to head out. The sleek layer isn't limited to…
+    - variants:
+        Size: S, M, L, XL, XXL
+        Color: Black, Blue, Gray
+    - offers:
+      - id: ofr_shp_67597790183789
+        seller: Urban Joes Outlet
+        price: $24.99
+        list price: $48.40 (48% off)
+        availability: in stock
+        condition: new
+        variant:
+          Size: S
+          Color: Gray
+        image: https://cdn.shopify.com/s/files/1/0972/2429/4765/files/7587.jpg
+        page: https://www.urbanjoes.com/products/adidas-essentials-3-stripes-track-jacket-adatjasc48934?variant=67597790183789&_gsid=FvZ3KYR65YEx&utm_source=shopify&utm_medium=catalog
+        checkout: https://www.urbanjoes.com/buy/67597790183789:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=FvZ3KYR65YEx&_gsid=FvZ3KYR65YEx
+13. Mens adidas Essentials 3-Stripes Light Down Hooded Parka
+    - id: prd_ggl_9037466288561061755
+    - brand: adidas
+    - rating: 4.8 (88 reviews)
+    - image: https://images.stockx.com/images/adidas-Essentials-Climawarm-3-Stripes-Light-Down-Hooded-Parka-Black.jpg
+    - specs:
+        brand: adidas
+        season: Winter
+        material: Polyester
+        material: Down
+        adidas product line: Essentials
+    - variants:
+        Color: Black, Silver Pebble
+        Size: XS, S, M, L, XL, 2XL
+    - offers:
+      - id: ofr_ggl_9037466288561061755sd14b47c470a24274
+        seller: Nordstrom Rack
+        seller rating: 4.8 (202 ratings)
+        price: $119.97
+        availability: in stock
+        shipping: Free
+        variant:
+          Color: Black
+        page: https://www.nordstromrack.com/s/adidas-ess-3s-ld-hd-pa/8930292?color=black&size=small&utm_source=google&utm_medium=organic&utm_campaign=seo_shopping&srsltid=AY6E963EKpmSUKvXtfO3x77vUuCvkQDf5-yoFxFpikTzCvtdeKEzJV5eIwI
+      - id: ofr_ggl_9037466288561061755sa48abda7c8bd1c4f
+        seller: Macy's
+        seller rating: 4.6 (980 ratings)
+        price: $140.00
+        availability: in stock
+        shipping: Free
+        variant:
+          Color: Black
+        page: https://www.macys.com/shop/product/adidas-mens-essentials-3-stripes-light-down-sportswear-hooded-parka?ID=24891506&pla_country=US&CAGPSPN=pla&swatchColor=Black&swatchSize=S
+14. adidas Climawarm 3-Stripes Insulated Hooded Jacket Asia Sizing 'Silver Pebble' JY8305
+    - id: prd_shp_3nKsYslgNKh547lSK39bT5
+    - image: https://cdn.shopify.com/s/files/1/0603/3031/1875/files/JY8305_01_laydown_converted-square.jpg
+    - description: Climawarm is adidas' insulation system, engineered to trap body heat while still letting moisture escape rather than sealing it against the skin. The 3-Stripes run down each sleeve of this hooded jacket in a tonal application. 'Silver Pebble' holds a cool pale gray across the quilted shell, where horizontal stitch channels hold the fill in even sections. A full-length zip climbs into the hood, and the hem draws in at the bottom. The insulated panels extend through the sleeves rather than…
+    - variants:
+        Size: MENS USL / UKL / EUL / LCM, MENS USM / UKM / EUM / MCM, MENS USS / UKS / EUS / SCM, MENS USXL / UKXL / EUXL / XLCM, MENS USXXL / UKXXL / EUXXL / XXLCM, MENS USXXXL / UKXXXL / EUXXXL / XXXLCM
+        Gender: MENS
+    - offers:
+      - id: ofr_shp_54080980484291
+        seller: KICKS CREW
+        price: $118.17
+        availability: in stock
+        condition: new
+        variant:
+          Size: MENS USS / UKS / EUS / SCM
+          Gender: MENS
+        image: https://cdn.shopify.com/s/files/1/0603/3031/1875/files/JY8305_01_laydown_converted-square.jpg
+        page: https://www.kickscrew.com/products/adidas-climawarm-3-stripes-insulated-hooded-jacket-asia-sizing-silver-pebble-jy8305?_gsid=FvZ3KYR65YEx&utm_source=shopify&utm_medium=catalog
+        checkout: https://kickscrewshop.myshopify.com/buy/54080980484291:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&channel=headless&attribution/click_id_tag=_gsid&attribution/click_id_value=FvZ3KYR65YEx&_gsid=FvZ3KYR65YEx
+15. adidas Women's Essentials CLIMAWARM 3-Stripes Synthetic Down Jacket
+    - id: prd_ggl_7968383323286876484
+    - brand: adidas
+    - rating: 4.8 (145 reviews)
+    - image: https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSgWWkFA5u-r44sWvIwjpCHfCcPpU5uDZHYgpI8yuducgjEZepzIOQ6QSQBfxVkrJib9rPuRnAISYXU6FsgoIQKshiCuEIp9g
+    - images:
+        https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQG4ENqsWRHJFq1JHhUmvWQiWVULnq1DQasVFRHOhPelNMwEDoiLBnogAtv20NwSXZW17zR1DC_hoOXsLcbZdQPbrz9m-5H0w
+        https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRT-KgTIskdGoa_d2q8NKo_pthptKEz8DEczlPd96_OmXMsW8jIbMOF7vNzjg1TXjO2X3MvKCKomPvWdCqbzpcQbaN36fFQ
+        https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQj4XVbixiA3S2ADhqLvKjkz5Yzb64cMx-yk_K2Q9xZ8-2aXT3jQZIZ2XzfMs05dn_9S51R4d_L1omnMFE6FAIh6Uxhx-VEsw
+        https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTroQflSwMJX-M4tcrPaHMiVowR8vhMemI1F8z5t2EHXJ6u2_3bUJXDVCBt0C2tJHYAgShGgimV-r6P0-aBEZ-iyDtVTY2W
+        https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ-iew6cWxvRABt60UoA8Vpodt-B5AK3gSwSqyjCQIZwPYhagi0jkyeY0nD-Sr3e_aY090dRxJRvHb5lC3MF-DEa2xSWahBog
+    - specs:
+        brand: adidas
+        season: Winter
+        pattern: Striped
+        material: Polyester
+        adidas product line: Essentials
+    - variants:
+        Size: XS, S, M, L, XL, 2XL
+    - offers:
+      - id: ofr_ggl_7968383323286876484scb89b688fbe21268
+        seller: ModeSens
+        price: $79.00
+        list price: $173.00 (54% off)
+        availability: in stock
+        condition: new
+        shipping: + $5.00
+        page: https://modesens.com/product/adidas-originals-essentials-3stripes-synthetic-down-jacket-black-157594973/?country=us&language=en&refinfo=gSH_ggfAdidaOrigifc-ApAcClOuCoJa157594973&srsltid=AY6E960URTNaHBcucfo-og10Rrfq3OpDMws9x78Lb4voDRK67Avt_opOqwM
+      - id: ofr_ggl_7968383323286876484sa48abda7c8bd1c4f
+        seller: Macy's
+        seller rating: 4.6 (980 ratings)
+        price: $82.50
+        availability: in stock
+        shipping: Free
+        variant:
+          Size: S
+        page: https://www.macys.com/shop/product/adidas-womens-essentials-climawarm-puffer-jacket?ID=26023726&pla_country=US&CAGPSPN=pla&swatchColor=Black&swatchSize=S
+      - id: ofr_ggl_7968383323286876484s9db4f456af00e12c
+        seller: Lyst
+        seller rating: 3.7 (371 ratings)
+        price: $82.50
+        availability: in stock
+        shipping: + $15.00
+        variant:
+          Size: S
+        page: https://www.lyst.com/clothing/adidas-essentials-climawarm-puffer-jacket/?product=LDXZXLB&link_id=1241837643&_country=US&size=S&show_express_checkout=true&atc_medium=cpc&atc_campaign=USA-PLA-FL&srsltid=AY6E9634yrfSH0egLmPW-CUynofV5maf8fG54aUXC27tfu9rthj09Tko9wI
+16. Men's Adidas Essentials Warm-Up 3-Stripes Track Jacket
+    - id: prd_shp_7t7Oj5Y4kHOPbS64ZQkH0p
+    - rating: 5.0 (4 reviews)
+    - image: https://cdn.shopify.com/s/files/1/0931/7740/files/H46099_b2b132_pdp.webp
+    - description: Adidas Essentials Warm-Up 3-Stripes Men's Track Jackets Description A comfortable track jacket made with recycled materials. It's called a warm-up jacket for a reason. The perfect layer to get your mind and muscles ready, this adidas jacket is made from classic sport tricot for a smooth look and feel. Ribbed details help it stay in place. The full zip…
+    - variants:
+        Size: Extra small (XS), Small (S), Medium (M), Large (L), Extra large (XL)
+        Color: Blk/Wht
+    - offers:
+      - id: ofr_shp_50534859178146
+        seller: KickCulture
+        price: $90.60
+        list price: $453.00 (80% off)
+        availability: in stock
+        condition: new
+        variant:
+          Size: Small (S)
+          Color: Blk/Wht
+        image: https://cdn.shopify.com/s/files/1/0731/7186/1666/files/H46099_b2b132_pdp.webp
+        page: https://kickculture.shop/products/mens-adidas-essentials-warm-up-3-stripes-track-jacket?variant=50534859178146&_gsid=z2aoJoQk4rCY&utm_source=shopify&utm_medium=catalog
+        checkout: https://kickculture.shop/buy/50534859178146:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=z2aoJoQk4rCY&_gsid=z2aoJoQk4rCY
+      - id: ofr_shp_41601341358178
+        seller: The Closet Inc.
+        price: $57.00
+        availability: in stock
+        condition: new
+        variant:
+          Size: Extra large (XL)
+          Color: Blk/Wht
+        image: https://cdn.shopify.com/s/files/1/0931/7740/files/H46099_b2b132_pdp.webp
+        page: https://www.theclosetinc.com/products/mens-adidas-essentials-warm-up-3-stripes-track-jacket?variant=41601341358178&_gsid=FvZ3KYR65YEx&utm_source=shopify&utm_medium=catalog
+        checkout: https://www.theclosetinc.com/buy/41601341358178:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=FvZ3KYR65YEx&_gsid=FvZ3KYR65YEx
+17. Men's adidas 3-Stripes Tricot Regular Track Jacket
+    - id: prd_shp_2RWvSyGSs8dI07Yvd8rsdK
+    - rating: 5.0 (22 reviews)
+    - image: https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9526f519d7cc48ea8fd6b01e9733c659.jpg
+    - description: This adidas track top is the perfect layer for cooler days and nights. It's made from soft and warm knit fabric and has a stand-up collar for a classic look. The 3-Stripes down the sleeves and an embroidered logo in front add sporty flair. This product is made with 100% recycled materials. By reusing materials that have already been created, we help to reduce waste and our reliance on finite resources and reduce the footprint of the products we make.
+    - variants:
+        Size: Small, XLarge, XXLarge, Small Tall, XXXLarge
+        Color: Black, Black / Black, Dark Blue
+    - offers:
+      - id: ofr_shp_43453775183932
+        seller: ShopSimon
+        price: $19.00
+        list price: $55.00 (65% off)
+        availability: in stock
+        condition: new
+        variant:
+          Size: Small
+          Color: Dark Blue
+        image: https://cdn.shopify.com/s/files/1/0291/4536/6588/files/18fe7bf087674caa9f67d2eb6e3ad967.jpg
+        page: https://shop.simon.com/products/mens-adidas-3-stripes-tricot-regular-track-jacket-1?variant=43453775183932&_gsid=U2Wa1jLa9mJ6&utm_source=shopify&utm_medium=catalog
+        checkout: https://shop.simon.com/buy/43453775183932:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=U2Wa1jLa9mJ6&_gsid=U2Wa1jLa9mJ6
+      - id: ofr_shp_43453774135356
+        seller: ShopSimon
+        price: $31.00
+        list price: $55.00 (43% off)
+        availability: in stock
+        condition: new
+        variant:
+          Size: XXXLarge
+          Color: Black / Black
+        image: https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9526f519d7cc48ea8fd6b01e9733c659.jpg
+        page: https://shop.simon.com/products/mens-adidas-3-stripes-tricot-regular-track-jacket-1?variant=43453774135356&_gsid=FvZ3KYR65YEx&utm_source=shopify&utm_medium=catalog
+        checkout: https://shop.simon.com/buy/43453774135356:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=FvZ3KYR65YEx&_gsid=FvZ3KYR65YEx
+18. adidas Men's Essentials 3-stripes woven Windbreaker
+    - id: prd_falcon_v280ff7104c8f90471d64f073f4d0198c879a6ff0a611eb05e842e9bb6fb286423
+    - brand: adidas
+    - image: https://m.media-amazon.com/images/I/51x5LWjO7VL._AC_SL1000_.jpg
+    - description: This men's hooded jacket is designed to keep you warm on chilly days. Cut in a slim fit, the full-zip design is made of recycled polyester and features a mesh lining.
+    - specs:
+        Style: Essentials 3-stripes Woven Windbreaker
+        Sleeve Type: Long Sleeve
+        Coat Silhouette Type: Rain Coat
+        Seasons: Fall
+        Pattern: Striped
+    - offers:
+      - id: ofr_falcon_30366e15b00931c3739f443b353fc4b3
+        seller: amazon.com
+        price: $88.00
+        availability: in stock
+        condition: new
+        variant:
+          Color: Black/White
+          Size: Small
+        image: https://m.media-amazon.com/images/I/51x5LWjO7VL._AC_SL1000_.jpg
+        page: https://www.amazon.com/dp/B07DWW6WWK
+19. adidas Men's Basic 3-Stripes Rain.rdy Jacket
+    - id: prd_falcon_v208d51fce019beb168649fdcec262efed1c10f488c0e38abc030b8123c7a1c725
+    - brand: adidas
+    - image: https://m.media-amazon.com/images/I/517NRdqzWdL._AC_SL1200_.jpg
+    - images:
+        https://m.media-amazon.com/images/I/51rgW8w+qUL._AC_SL1200_.jpg
+        https://m.media-amazon.com/images/I/6139Q3HKjKL._AC_SL1200_.jpg
+        https://m.media-amazon.com/images/I/71qWpdL6NmL._AC_SL1200_.jpg
+    - description: When a rainy forecast hangs over your hiking plans, this men's adidas jacket offers breathable coverage for wet-weather outdoor adventures. RAIN.RDY seals out wind and rain and keeps you comfortable. Cover up and bungee the hood so it keeps the rain out.
+    - specs:
+        Style: Bsc 3-stripes Rain.rdy Jacket
+        Sleeve Type: Long Sleeve
+        Coat Silhouette Type: Rain Coat
+        Seasons: Resort
+        Pattern: Solid
+    - offers:
+      - id: ofr_falcon_c15e5415ef38cf5b59ef116112b509f9
+        seller: amazon.com
+        price: $89.98
+        availability: in stock
+        condition: new
+        variant:
+          Color: Earth
+          Size: Small
+        image: https://m.media-amazon.com/images/I/517NRdqzWdL._AC_SL1200_.jpg
+        page: https://www.amazon.com/dp/B07RX2XWFF
+20. adidas Men's Essentials 3-Stripes Track Jacket
+    - id: prd_falcon_v2e386dcda8d9fbbc9d5d27c3639b7783e9b0cbefd14a3cc7456df2c017d4a670d
+    - brand: adidas
+    - image: https://m.media-amazon.com/images/I/81GZEQYs9yL._AC_SL1500_.jpg
+    - description: A full-zip jacket that can keep up with your off-training demands. This men's track jacket pays tribute to the sports life with sleek 3-Stripes on the sleeves. A regular fit lets you move freely, and side zip pockets stash your essentials.
+    - specs:
+        Style: Essentials 3-stripes Track Jacket
+        Coat Silhouette Type: Aviator
+        Seasons: Fall
+        Pattern: Striped
+        Fit Type: Regular
+    - offers:
+      - id: ofr_falcon_56742fb67be9052eb5ec634946f001a4
+        seller: amazon.com
+        price: $53.94
+        availability: in stock
+        condition: new
+        variant:
+          Color: Grey/Medium Solid Grey/Grey
+          Size: Small
+        image: https://m.media-amazon.com/images/I/81GZEQYs9yL._AC_SL1500_.jpg
+        page: https://www.amazon.com/dp/B07KW1X126
+
+When the user asks whether a store has a product where they would get it, such as at their local store or club or for in-store pickup, and that store sells from physical locations, check that location on the store's site: follow the store's `site-playbooks-<site>` skill when your skill catalog lists one, otherwise have a browser subagent open the product's page with their store or ZIP or postal code set, taken from memory or asked for. If you can't check it, say the catalog covers only online stock, not stock at that store.

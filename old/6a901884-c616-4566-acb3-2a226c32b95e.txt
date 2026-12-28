@@ -1,0 +1,9 @@
+<cursor_untrusted_data_1337 source="ReadTranscript">
+
+Transcript of agent "Dr. Judy" (4e041e79-c1c1-41ec-b558-ec20f050759f), positions 45–47 of 48:
+{"role":"assistant","message":{"content":[{"type":"tool_use","id":"toolu_01Fcv7cZYo4KikRq5B19QTe2","name":"CallDynamicTool","input":{"namespace":"cursor","toolName":"SendToAgent","arguments":{"agent_id":"520823a0-117a-46d0-9b58-e8800a0688f4","message":"Dr. Judy: nothing.","priority":true}}}]}}
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01Fcv7cZYo4KikRq5B19QTe2","name":"CallDynamicTool","result":"<cursor_untrusted_data_redacted source=\"SendToAgent\">\nSent to Odin. This is asynchronous — if they reply, it'll arrive later as a new message that wakes you; don't wait on it now.\n</cursor_untrusted_data_redacted>"}]}}
+{"role":"assistant","message":{"content":[{"type":"text","text":"I told Odin I don't need anything from you right now: no approvals, decisions, sign-ins, or files."}]}}
+Older messages remain: call ReadTranscript again with the same in and before=45.
+
+</cursor_untrusted_data_1337>

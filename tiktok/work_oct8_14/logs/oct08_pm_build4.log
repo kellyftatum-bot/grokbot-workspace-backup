@@ -1,0 +1,26 @@
+oct08_bird_lights: speech 61.41s inserts [0.3, 0.29] trims [] hold 0.00s; real footage 58.8%
+  A   0.00-  3.64 (3.64s) avatar :: On some nights, more than a billion birds fly over the U.S.
+  A   3.64-  5.88 (2.24s) avatar :: In one night. In the dark.
+  B   5.88- 10.12 (4.24s) stk_henchicks :: At least eighty percent of migrating bird species travel at night.
+  A  10.12- 13.12 (3.00s) avatar :: And down here? Porch light. Garage light.
+  A  13.12- 14.60 (1.48s) avatar :: Every light. All night.
+  B  14.60- 19.36 (4.76s) stk_flock :: My chickens go to bed when it gets dark. Migrating birds don't get tha
+  B  19.36- 21.68 (2.32s) stk_perched :: Artificial light pulls them off course,
+  A  21.68- 23.32 (1.64s) avatar :: right toward buildings and glass.
+  B  23.32- 26.40 (3.08s) stk_rooster :: U.S. Fish and Wildlife says more than a
+  B  26.40- 29.52 (3.12s) dogphoto :: billion birds hit glass in this country every year.
+  A  29.52- 33.72 (4.20s) avatar :: And most of the deadly hits? Homes. Buildings under four stories.
+  B  33.72- 37.48 (3.76s) ckphoto :: So this isn't a skyscraper problem. It's a my-house problem.
+  B  37.48- 42.88 (5.40s) dogphoto :: So here's your one job. Lights off, dusk to dawn, all migration season
+  A  42.88- 47.08 (4.20s) avatar :: porch light? Put it on a motion sensor or a timer. Close the blinds.
+  B  47.08- 51.84 (4.76s) stk_henclose :: Here's the good part. About ten percent of nights carry half the migra
+  A  51.84- 53.20 (1.36s) avatar :: BirdCast posts alerts
+  B  53.20- 55.00 (1.80s) stk_henchicks :: for a lot of cities, so you know
+  A  55.00- 56.24 (1.24s) avatar :: which nights matter most.
+  B  56.24- 59.44 (3.20s) ckphoto :: It's free. It's literally doing less.
+  A  59.44- 62.00 (2.56s) avatar :: So, which light are you turning off tonight?
+/workspace/tiktok/videos/oct08_bird_lights_final.mp4
+
+real	8m20.392s
+user	25m45.987s
+sys	0m30.209s

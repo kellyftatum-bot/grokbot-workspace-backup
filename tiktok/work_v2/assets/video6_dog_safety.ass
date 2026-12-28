@@ -1,0 +1,91 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins Black,147,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,8,4,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.32,0:00:01.05,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Okay.
+Dialogue: 0,0:00:01.05,0:00:01.97,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}It's fall.
+Dialogue: 0,0:00:01.97,0:00:02.56,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And I need to
+Dialogue: 0,0:00:02.56,0:00:03.30,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}talk about your
+Dialogue: 0,0:00:03.30,0:00:03.76,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}driveway,
+Dialogue: 0,0:00:03.76,0:00:04.85,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}because I am so
+Dialogue: 0,0:00:04.85,0:00:06.06,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}annoyed.
+Dialogue: 0,0:00:06.06,0:00:06.92,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}On your {\c&H0000E6FF&}dog's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.92,0:00:07.80,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}behalf.
+Dialogue: 0,0:00:07.80,0:00:08.95,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Here's the thing.
+Dialogue: 0,0:00:08.95,0:00:09.80,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Most {\c&H0000E6FF&}antifreeze{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.80,0:00:10.60,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}is made with
+Dialogue: 0,0:00:10.60,0:00:12.02,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}ethylene{\c&H00FFFFFF&} glycol.
+Dialogue: 0,0:00:12.02,0:00:13.44,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And it {\c&H0000E6FF&}tastes{\c&H00FFFFFF&}...
+Dialogue: 0,0:00:13.44,0:00:14.41,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}sweet.
+Dialogue: 0,0:00:14.41,0:00:15.22,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}So dogs and cats
+Dialogue: 0,0:00:15.22,0:00:16.32,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}will {\c&H0000E6FF&}happily{\c&H00FFFFFF&} lap it
+Dialogue: 0,0:00:16.32,0:00:16.73,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}up.
+Dialogue: 0,0:00:16.73,0:00:17.45,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And even a {\c&H0000E6FF&}small{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.45,0:00:18.27,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}amount{\c&H00FFFFFF&} can be
+Dialogue: 0,0:00:18.27,0:00:19.16,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}deadly.
+Dialogue: 0,0:00:19.16,0:00:19.94,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And this time of
+Dialogue: 0,0:00:19.94,0:00:20.49,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}year?
+Dialogue: 0,0:00:20.49,0:00:21.26,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}More {\c&H0000E6FF&}antifreeze{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.26,0:00:22.30,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}gets {\c&H0000E6FF&}poured{\c&H00FFFFFF&} into
+Dialogue: 0,0:00:22.30,0:00:22.92,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}cars.
+Dialogue: 0,0:00:22.92,0:00:23.58,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And more of it
+Dialogue: 0,0:00:23.58,0:00:24.21,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}drips{\c&H00FFFFFF&} onto
+Dialogue: 0,0:00:24.21,0:00:25.03,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}driveways.
+Dialogue: 0,0:00:25.03,0:00:25.67,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And here's the
+Dialogue: 0,0:00:25.67,0:00:26.57,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}part that really
+Dialogue: 0,0:00:26.57,0:00:27.37,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}gets me.
+Dialogue: 0,0:00:27.37,0:00:27.67,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}When the
+Dialogue: 0,0:00:27.67,0:00:28.20,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}temperature
+Dialogue: 0,0:00:28.20,0:00:28.73,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}drops,
+Dialogue: 0,0:00:28.73,0:00:29.53,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}mice move
+Dialogue: 0,0:00:29.53,0:00:30.50,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}indoors.
+Dialogue: 0,0:00:30.50,0:00:31.29,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}So {\c&H0000E6FF&}people{\c&H00FFFFFF&} put out
+Dialogue: 0,0:00:31.29,0:00:32.57,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}rodent{\c&H00FFFFFF&} poison.
+Dialogue: 0,0:00:32.57,0:00:32.91,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Which is
+Dialogue: 0,0:00:32.91,0:00:33.48,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}dangerous{\c&H00FFFFFF&} for
+Dialogue: 0,0:00:33.48,0:00:33.88,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}pets,
+Dialogue: 0,0:00:33.88,0:00:34.49,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}too.
+Dialogue: 0,0:00:34.49,0:00:35.28,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And for the owls
+Dialogue: 0,0:00:35.28,0:00:35.90,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}and {\c&H0000E6FF&}hawks{\c&H00FFFFFF&} that
+Dialogue: 0,0:00:35.90,0:00:36.86,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}eat the {\c&H0000E6FF&}poisoned{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.86,0:00:37.27,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}mice.
+Dialogue: 0,0:00:37.71,0:00:38.76,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}See this?
+Dialogue: 0,0:00:38.76,0:00:39.50,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}This is who I'm
+Dialogue: 0,0:00:39.50,0:00:40.37,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}protecting.
+Dialogue: 0,0:00:40.37,0:00:41.46,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}So here's your
+Dialogue: 0,0:00:41.46,0:00:42.39,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}one job.
+Dialogue: 0,0:00:42.39,0:00:42.84,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Clean{\c&H00FFFFFF&} up
+Dialogue: 0,0:00:42.84,0:00:44.23,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}antifreeze{\c&H00FFFFFF&} drips.
+Dialogue: 0,0:00:44.23,0:00:45.01,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Or {\c&H0000E6FF&}switch{\c&H00FFFFFF&} to one
+Dialogue: 0,0:00:45.01,0:00:45.61,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}made with
+Dialogue: 0,0:00:45.61,0:00:46.16,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}propylene
+Dialogue: 0,0:00:46.16,0:00:46.89,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}glycol.
+Dialogue: 0,0:00:46.89,0:00:47.39,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Use {\c&H0000E6FF&}traps{\c&H00FFFFFF&}
+Dialogue: 0,0:00:47.39,0:00:47.99,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}instead{\c&H00FFFFFF&} of
+Dialogue: 0,0:00:47.99,0:00:49.00,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}poison.
+Dialogue: 0,0:00:49.00,0:00:49.61,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}If your pet {\c&H0000E6FF&}might{\c&H00FFFFFF&}
+Dialogue: 0,0:00:49.61,0:00:50.31,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}have {\c&H0000E6FF&}swallowed{\c&H00FFFFFF&}
+Dialogue: 0,0:00:50.31,0:00:51.11,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}either{\c&H00FFFFFF&} one,
+Dialogue: 0,0:00:51.11,0:00:52.00,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}call your vet or
+Dialogue: 0,0:00:52.00,0:00:52.65,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}a pet {\c&H0000E6FF&}poison{\c&H00FFFFFF&}
+Dialogue: 0,0:00:52.65,0:00:53.13,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}hotline
+Dialogue: 0,0:00:53.13,0:00:54.14,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}immediately.
+Dialogue: 0,0:00:54.14,0:00:54.97,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Don't{\c&H00FFFFFF&} wait.
+Dialogue: 0,0:00:54.97,0:00:55.75,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}That's it.
+Dialogue: 0,0:00:55.75,0:00:56.67,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Honestly?
+Dialogue: 0,0:00:56.67,0:00:57.54,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}That's not a big
+Dialogue: 0,0:00:57.54,0:00:58.11,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}ask.
+Dialogue: 0,0:00:58.11,0:00:58.75,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Follow{\c&H00FFFFFF&} me,
+Dialogue: 0,0:00:58.75,0:00:59.65,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}because I'm not
+Dialogue: 0,0:00:59.65,0:01:00.29,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}done being mad
+Dialogue: 0,0:01:00.29,0:01:01.19,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}about this.

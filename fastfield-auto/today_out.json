@@ -1,0 +1,16 @@
+{
+ "mode": "dry-run",
+ "pdfs": 1,
+ "counts": {
+  "unreadable": 1
+ },
+ "writes": [],
+ "tell_kelly": [
+  {
+   "pdf": "",
+   "status": "unreadable",
+   "detail": "Command '['pdftotext', '-layout', 'today/', '-']' returned non-zero exit status 1."
+  }
+ ],
+ "quiet_customer_unit_no_match": 0
+}

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trades vs. Astronomy: The Full Math</title>
+<style>
+  @page {
+    size: 4.25in 9.2in;
+    margin: 0.38in 0.32in 0.42in 0.32in;
+
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Source Sans 3", "Liberation Sans", sans-serif;
+    color: #1c1917;
+    background: #fff;
+  }
+  h1 {
+    font-family: "Fraunces", "Libre Baskerville", serif;
+    font-size: 22pt;
+    line-height: 1.12;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.02em;
+    color: #1c1917;
+  }
+  .kicker {
+    font-size: 9.5pt;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #9a3412;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+  }
+  .lede {
+    font-size: 12pt;
+    line-height: 1.38;
+    margin: 0 0 12px 0;
+    color: #292524;
+  }
+  .legend {
+    font-size: 10.5pt;
+    line-height: 1.35;
+    background: #f5f1ea;
+    border-radius: 8px;
+    padding: 8px 10px;
+    margin: 0 0 8px 0;
+  }
+  .legend strong { font-weight: 700; }
+  .section {
+    break-inside: avoid;
+    margin: 0 0 10px 0;
+    border: 1px solid #e7e0d6;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .section h2 {
+    font-size: 12.5pt;
+    line-height: 1.25;
+    margin: 0;
+    padding: 8px 10px;
+    background: #1f2933;
+    color: #fff;
+    font-weight: 700;
+  }
+  .pair { display: block; }
+  .col {
+    padding: 9px 10px 10px 10px;
+  }
+  .col + .col { border-top: 1px solid #e7e0d6; }
+  .astro { background: #f4f7fb; }
+  .trade { background: #fbf6ef; }
+  .tag {
+    display: inline-block;
+    font-size: 9pt;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0 0 4px 0;
+  }
+  .astro .tag { color: #1e3a5f; }
+  .trade .tag { color: #9a3412; }
+  .col p {
+    font-size: 11.5pt;
+    line-height: 1.38;
+    margin: 0;
+  }
+  .verdict {
+    break-inside: avoid;
+    background: #1f2933;
+    color: #fff;
+    border-radius: 10px;
+    padding: 12px 12px 13px 12px;
+    margin: 4px 0 14px 0;
+  }
+  .verdict h2 {
+    font-size: 11pt;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin: 0 0 6px 0;
+    color: #f3d2b3;
+  }
+  .verdict p {
+    font-size: 12.5pt;
+    line-height: 1.38;
+    margin: 0;
+  }
+  .sources {
+    font-size: 9.5pt;
+    line-height: 1.38;
+    color: #44403c;
+  }
+  .sources h2 {
+    font-size: 11pt;
+    margin: 0 0 4px 0;
+    color: #1c1917;
+  }
+  .sources p { margin: 0 0 4px 0; }
+  a { color: #1e3a5f; }
+</style>
+</head>
+<body>
+  <p class="kicker">Career comparison</p>
+  <h1>Trades vs. Astronomy:<br>The Full Math</h1>
+  <p class="lede">For someone whose priority is stability and income rather than research, the skilled-trade path gets to a steady paycheck about 8 to 10 years sooner and pays while you train. Astronomy can pay more later, but only after a PhD and, for most people, a temporary postdoc.</p>
+  <p class="legend"><strong>Verified</strong> means the figure comes from the named source. <strong>Estimate</strong> means it is my calculation or judgment from those sources. The trade column uses HVAC or plumbing. Electrician and welding are similar.</p>
+
+  <div class="section">
+    <h2>1. Time from high school graduation to a first stable paycheck</h2>
+    <div class="pair">
+      <div class="col astro">
+        <p class="tag">Astronomy PhD</p>
+        <p>About 13 to 15 years. A bachelor’s is about 4 years, and the median time from bachelor’s to astronomy PhD is 7.0 years (verified, NSF Survey of Earned Doctorates, 2024). Median age at the PhD is 29.4. About two-thirds of new astronomy PhDs then take a postdoc (verified, AIP, classes of 2018–2020), and postdocs usually run 2 to 4 years (verified, American Astronomical Society). A postdoc is temporary, so the stable job often comes after it.</p>
+      </div>
+      <div class="col trade">
+        <p class="tag">Skilled trade</p>
+        <p>About 4 to 5 years to journeyman, and pay starts right away. BLS says most plumbers learn through a 4- or 5-year apprenticeship, and HVAC apprenticeships usually last several years (verified).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>2. Education cost, including lost wages</h2>
+    <div class="pair">
+      <div class="col astro">
+        <p class="tag">Astronomy PhD</p>
+        <p>Bachelor’s sticker price averages $11,950 a year at public four-year schools for in-state students, about $47,800 over 4 years. Average net tuition and fees after grants is about $2,300 a year (verified, College Board, 2025–26). Among 2023–24 bachelor’s graduates, 47% borrowed, averaging $29,560 (verified). The PhD is usually funded: 92.3% of 2024 astronomy doctorates received tuition remission (verified, NSF). Graduate stipends are about $25,000 for teaching assistants and $31,000 for research assistants (verified, AIP, physics and astronomy, classes of 2019–20). Lost wages versus a paid trade are large, on the order of $150,000 to $250,000 over the college and PhD years (estimate).</p>
+      </div>
+      <div class="col trade">
+        <p class="tag">Skilled trade</p>
+        <p>A registered apprenticeship is usually paid and often has no tuition, though tools, books, or fees can apply. A one-year HVAC or plumbing certificate at a technical college often costs about $5,000 to $9,000 (examples, not a national average). Apprentices across registered programs averaged about $18 an hour at entry and about $32 an hour at completion (verified, Illinois Economic Policy Institute, 2019–2022).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>3. Starting pay, and pay around 10 and 20 years after high school</h2>
+    <div class="pair">
+      <div class="col astro">
+        <p class="tag">Astronomy PhD</p>
+        <p>During the PhD, the stipend is about $25,000 to $31,000. Right after the PhD, median starting pay was $62,500 for academic postdocs, $67,000 for government postdocs, and $120,000 for permanent private-sector jobs (verified, AIP, classes of 2018–2020). Within 5 years of the PhD, the median is $82,000 (verified, NSF Survey of Doctorate Recipients, 2023). At 10 years after high school, most people are still in graduate school or a postdoc, so pay is roughly $25,000 to $67,000 (estimate). At 20 years after high school, about 6 to 10 years after the PhD, the median is $122,000 (verified, NSF SDR). All full-time astronomy doctorates: median $130,000.</p>
+      </div>
+      <div class="col trade">
+        <p class="tag">Skilled trade</p>
+        <p>Starting apprentice pay is about $18 an hour, roughly $37,000 a year. BLS median pay in May 2025 was $61,010 for HVAC and $63,800 for plumbers (verified). At 10 years after high school, a journeyman is likely near those medians (estimate). BLS does not publish pay by years of experience. The 75th percentile is $77,060 for HVAC and $85,110 for plumbers (verified wage spread, not a 20-year figure).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>4. Job placement within 6 months</h2>
+    <div class="pair">
+      <div class="col astro">
+        <p class="tag">Astronomy PhD</p>
+        <p>No official 6-month rate. In the winter after the PhD, 3% were unemployed and seeking work, so about 97% had a position, but about two-thirds of new PhDs were in postdocs (verified, AIP).</p>
+      </div>
+      <div class="col trade">
+        <p class="tag">Skilled trade</p>
+        <p>No official 6-month rate. The Labor Department says 93% of people who complete a registered apprenticeship stay employed, with an average salary of $77,000 (verified, all apprenticeship occupations). Only about 53% of construction apprentices finish (verified, Illinois Economic Policy Institute).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>5. Long-term unemployment or underemployment</h2>
+    <div class="pair">
+      <div class="col astro">
+        <p class="tag">Astronomy PhD</p>
+        <p>Unemployment among astronomy doctorates was 1.5% in 2023 (verified, NSF SDR). The bigger risk is temporary work and missing a permanent research job. AIP found 6% of postdocs and 22% of those in potentially permanent jobs felt underemployed.</p>
+      </div>
+      <div class="col trade">
+        <p class="tag">Skilled trade</p>
+        <p>2025 unemployment was 3.1% for plumbers and 5.0% for HVAC (verified, BLS). Trade work rises and falls with construction, but a licensed journeyman is not stuck in a temporary training job.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>6. AI or automation replacement risk, next 20–30 years</h2>
+    <div class="pair">
+      <div class="col astro">
+        <p class="tag">Astronomy PhD</p>
+        <p>Research and data side: 30% to 50%, toss-up. Full profession: 5% to 15%, very unlikely (estimate). Oxford’s 2013 score for astronomers was 4%.</p>
+      </div>
+      <div class="col trade">
+        <p class="tag">Skilled trade</p>
+        <p>HVAC: 15% to 30%, unlikely. Plumbing: 10% to 25%, unlikely (estimate). On-site physical work in messy buildings is the protection. Oxford scored HVAC at 65% and plumbers at 35%, which measures how computerizable the tasks are, not whether the jobs disappear.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>7. Physical demands and injury over a 40-year career</h2>
+    <div class="pair">
+      <div class="col astro">
+        <p class="tag">Astronomy PhD</p>
+        <p>Low. Mostly office, computer, and occasional observatory work.</p>
+      </div>
+      <div class="col trade">
+        <p class="tag">Skilled trade</p>
+        <p>High. Ladders, attics, crawl spaces, lifting, heat. In 2024, plumbing, heating, and air-conditioning contractors had 3.0 recordable injury and illness cases per 100 full-time workers, versus 2.3 for all private industry (verified, BLS).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>8. Supporting a family in your 20s and 30s</h2>
+    <div class="pair">
+      <div class="col astro">
+        <p class="tag">Astronomy PhD</p>
+        <p>Harder. At the PhD, median age 29.4, 28.5% were married and 6.8% had a child under 18 (verified, NSF SED 2024). Stipends and postdoc moves delay housing and kids.</p>
+      </div>
+      <div class="col trade">
+        <p class="tag">Skilled trade</p>
+        <p>Easier. A paycheck starts in the late teens, journeyman status comes in the early-to-mid 20s, and the work is usually local (estimate, from the training timeline and pay above).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>9. Retirement</h2>
+    <div class="pair">
+      <div class="col astro">
+        <p class="tag">Astronomy PhD</p>
+        <p>University jobs often use a 403(b) or TIAA savings plan rather than a guaranteed pension. Social Security’s full retirement age is 67 for people born in 1960 or later (verified, SSA). Retirement savings start late because full pay starts late.</p>
+      </div>
+      <div class="col trade">
+        <p class="tag">Skilled trade</p>
+        <p>Union plumbers and pipefitters can have the United Association National Pension Fund, an employer-funded pension. Coverage depends on the local and the employer. Vesting is commonly 5 years, normal retirement 65, and early retirement can start at 55 with a reduction. Non-union trades depend on a 401(k) if offered, plus Social Security. Physical wear can push an earlier exit.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>10. Geographic flexibility</h2>
+    <div class="pair">
+      <div class="col astro">
+        <p class="tag">Astronomy PhD</p>
+        <p>Limited. Jobs cluster at universities, observatories, and national labs, and postdocs often mean moving, sometimes abroad.</p>
+      </div>
+      <div class="col trade">
+        <p class="tag">Skilled trade</p>
+        <p>High. HVAC and plumbing are needed in nearly every town. A plumbing license is often state or local, so a move can mean a new license.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="verdict">
+    <h2>Bottom line</h2>
+    <p>If the priority is stability and income for a family and a secure retirement, the skilled-trade path is the better fit. It pays during training and reaches a steady paycheck in the early-to-mid 20s. Astronomy can reach a higher median later, about $122,000 six to ten years after the PhD, but that is roughly a decade after a tradesperson is already established, and the 20s are spent on stipends and temporary postdocs.</p>
+  </div>
+
+  <div class="sources">
+    <h2>Sources</h2>
+    <p>NSF Survey of Earned Doctorates, 2024. NSF Survey of Doctorate Recipients, 2023. AIP, new astronomy PhDs, classes of 2018–2020. BLS Occupational Outlook Handbook, plumbers and HVAC, May 2025 pay. BLS unemployment by occupation, 2025. College Board, Trends in College Pricing 2025. Illinois Economic Policy Institute, registered apprenticeship wages. U.S. Department of Labor, registered apprenticeship employment. Social Security Administration, full retirement age.</p>
+  </div>
+</body>
+</html>

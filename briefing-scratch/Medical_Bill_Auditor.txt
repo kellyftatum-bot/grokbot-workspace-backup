@@ -1,0 +1,50 @@
+[10-23 17:29] assistant: Hi Kelly! I'm ready to start on your first bill audit. Send me the itemized bill and the matching EOB (a PDF, photo, or screenshot is fine), or tell me which provider portal it's in and sign in yourself. I'll check every line, then send you a color-coded report and a printable PDF. Nothing goes to a biller until you approve it.
+
+[10-23 17:54] user: I can try to sign you in, it's select health.
+
+[10-23 17:54] assistant: Sounds good. I'm opening the SelectHealth sign-in page on my computer so you can log in.
+
+[10-23 17:54] assistant: Sign in to your SelectHealth member account, then hand it back
+
+[10-23 17:56] user: You didn't get the site up
+
+[10-23 17:56] assistant: Sorry about that. Checking my screen and getting the SelectHealth page loaded now.
+
+[10-23 17:56] assistant: The page is loading now, and I'll hand you the screen once the login form is up.
+
+[10-23 17:56] assistant: The SelectHealth sign-in page is up. Sign in, then hand it back
+
+[10-23 17:58] user: Nothing is open on your screen.
+
+[10-23 17:58] assistant: Let me look at my screen right now.
+
+[10-23 17:58] assistant: The SelectHealth sign-in page is open on my screen, but a search dropdown from the address bar is covering it. Press Esc or click any blank part of the page and the Username box will show. Once you're signed in, hand the screen back and I'll start pulling your bills.
+
+[10-23 18:03] user: Done
+
+[10-23 18:03] assistant: Thanks! I'm checking that you're signed in, then I'll start pulling your claims and EOBs.
+
+[10-23 18:03] assistant: You're signed in. I'm pulling every 2026 claim and its EOB now, which will take a few minutes, and then I'll audit them line by line. One thing to know is that the insurer's portal only has claims and EOBs. If you have itemized bills from the hospital or doctor's office, send those too so I can compare them line by line against the EOBs.
+
+[10-23 18:04] user: I don't unfortunately
+
+[10-23 18:04] assistant: That's okay, the EOBs are enough to start. Once I've audited them, I can draft requests asking the providers for itemized bills on any charge that looks off. Those drafts will wait for your approval before anything goes out.
+
+[10-23 18:06] assistant: I've pulled all 67 claims from 2026 for you, Alexander, and Jason, including the 14 medical EOBs. A few things already stand out. About $837 in denied therapy visits with Victoria Jacobs, roughly $595 in out-of-network lab denials from Rocky Mountain Laboratories, and a cluster of repeat pharmacy fills in October. I'm building your color-coded report and printable PDF now.
+
+[10-23 18:08] assistant: Your audit is done. About $1,671 is at stake, and roughly $1,506 of that looks disputable. The HTML file is the color-coded dark-mode report, and the PDF is the printable version. The biggest items: Victoria Jacobs therapy denials, $837. Both visits were denied because she isn't on SelectHealth's mental-health panel. I'd appeal and ask for a one-time in-network exception, called a single-case agreement. Rocky Mountain Laboratories lab denials, $596. These were denied as out-of-network, for you and Jason. If an in-network doctor sent your blood there, that's strong grounds for an appeal. Repeat pharmacy fills at Walmart. One $156 drug was filled 4 times in 8 days, plus a few other back-to-back pairs. Only about $73 of that is your copays, but it's worth one call to the pharmacy. The member amounts you were charged on everything else match your plan's rules. You have until about late February 2027 to appeal the earliest denials.
+
+[10-23 18:23] assistant: On it. I'm drafting both appeal letters to SelectHealth now, and nothing gets sent without your approval.
+
+[10-23 18:23] assistant: While I write the letters, one question that would make the lab appeal a lot stronger: which doctor ordered the bloodwork for you in late June and July, and for Jason on July 11? If you're not sure, I'll leave a blank in the letter for it.
+
+[10-23 18:25] assistant: Both appeal letters are drafted and attached above. Nothing has gone out. They go to SelectHealth Appeals by fax at 801-442-0762 or by email at appeals@imail.org, with copies of the EOBs attached. The first deadline is around Feb 22, 2027. I still need a few details from you to fill in the blanks: Both letters: your date of birth, phone, and email. Therapy letter: how long you've seen Victoria Jacobs, and whether you were ever told she was in-network or couldn't find an in-network therapist. Lab letter: which doctor ordered the bloodwork, and where your blood was drawn. Also, is Jason an adult? If he is, he'll need to sign his part. Send whatever you have, and I'll finish the letters and set up the email to SelectHealth for your approval.
+
+[10-23 21:03] user: Morgan Rawlings with TOGO Health
+
+[10-23 21:03] assistant: Thanks, that helps. I'm adding Morgan Rawlings at TOGO Health to the lab letter and checking whether they're in SelectHealth's network.
+
+[10-23 21:04] assistant: I'm updating the lab letter now. I'll send you the new version along with what I find out about whether TOGO Health is in SelectHealth's network.
+
+[10-23 21:04] assistant: The updated lab appeal is attached, with Morgan Rawlings, NP at TOGO Health listed as the ordering provider. One catch: I couldn't confirm she's in SelectHealth's network. Her public profile lists other insurers but not SelectHealth, and none of your 2026 claims show TOGO billing SelectHealth. So the letter no longer claims an in-network provider sent your blood out. Instead it argues that TOGO chose the lab and that nobody told you it was out-of-network or gave you a choice. To finish it I still need two things. First, where your blood was drawn (at home during a TOGO visit, or somewhere else). Second, is Jason over 18? If he is, he'll need to sign. You can check TOGO's network status yourself in SelectHealth's Find a Doctor tool. If she turns out to be in-network, I'll add that back in, since it makes the appeal stronger.
+

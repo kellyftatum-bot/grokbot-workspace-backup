@@ -1,0 +1,37 @@
+W = '/workspace/tiktok/work_oct8_14'
+SPEC = dict(
+    name='oct09_spider_webs',
+    render=f'{W}/heygen/oct09_spider_webs_raw.mp4',
+    words=f'{W}/heygen/oct09_spider_webs_words.json',
+    face_y=620, tail=0.6,
+    hook=(["A real OWL got stuck in", "fake Halloween web"], '🦉', (106, 27, 154, 255)),
+    inserts={},
+    segs=[
+        dict(at=0, kind='A', zoom=1.0),
+        dict(at='A real patient', kind='A', zoom=1.10),
+        dict(at='WildCare has', kind='B', src='ck', ss=18.6, speed=1.0, crop=(0.85, 0.5, 0.42)),
+        dict(at="Here's the problem", kind='A', zoom=1.0),
+        dict(at='The fake stuff', kind='A', zoom=1.10),
+        dict(at='So whatever flies', kind='B', src='ckphoto', kb=((0.30, 0.55, 0.75), (0.36, 0.52, 0.62))),
+        dict(at='Bat Conservation', kind='B', src='ck', ss=26.0, speed=1.0, crop=(1.0, 0.5, 0.5), mirror=True),
+        dict(at="And it isn't", kind='A', zoom=1.0, early=-1.0),
+        dict(at="We're talking toe", kind='B', src='ck', ss=33.0, speed=1.0, crop=(0.85, 0.45, 0.40), mirror=True),
+        dict(at="So here's your", kind='A', zoom=1.10),
+        dict(at='Stretch them on', kind='A', zoom=1.0),
+        dict(at='Still spooky from', kind='B', src='dogphoto', kb=((0.47, 0.40, 0.66), (0.50, 0.37, 0.60))),
+        dict(at='If you really', kind='B', src='ckphoto', kb=((0.46, 0.50, 0.72), (0.48, 0.48, 0.62))),
+        dict(at='Find an animal', kind='A', zoom=1.10),
+        dict(at='Cut the web', kind='B', src='dogphoto', kb=((0.55, 0.50, 0.80), (0.52, 0.45, 0.66)), mirror=True),
+        dict(at='So, are your', kind='A', zoom=1.0),
+    ],
+    pops=[
+        dict(at='from tiny hummingbirds', lines=["Hummingbirds.", "Sparrows. OWLS."], color=(20, 20, 20, 230), dur=2.6),
+        dict(at="doesn't. So", lines=["Real web: breaks.", "Fake web: doesn’t."], color=(20, 20, 20, 230), dur=2.2),
+        dict(at='toe amputations', lines=["TOE AMPUTATIONS"], emoji='😬', color=(193, 18, 31, 255), dur=2.0),
+        dict(at='Keep the fake', lines=["Fake webs go", "INSIDE"], emoji='🕸️', color=(106, 27, 154, 255), dur=2.6),
+        dict(at='Cut the web', lines=["Cut it free. Box it.", "Call a rehab."], color=(20, 20, 20, 230), dur=3.2),
+    ],
+)
+
+# Oct 8 finish: absorb end hold into safe pauses (no frozen end frame)
+SPEC['inserts'] = {44: 0.3, 82: 0.3, 86: 0.176}

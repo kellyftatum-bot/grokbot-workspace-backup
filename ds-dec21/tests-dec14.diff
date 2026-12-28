@@ -1,0 +1,252 @@
+diff --git a/tests/site.test.ts b/tests/site.test.ts
+index dddafdf..d35e49b 100644
+--- a/tests/site.test.ts
++++ b/tests/site.test.ts
+@@ -61,8 +61,8 @@ test("calculator matches published contract math", () => {
+   });
+   assert.equal(justiceText.empty, false);
+   if (justiceText.empty) return;
+-  assert.equal(justiceText.comparableCount, 8);
+-  assert.equal(justiceText.min, 13500);
++  assert.equal(justiceText.comparableCount, 10);
++  assert.equal(justiceText.min, 7600);
+   assert.equal(justiceText.max, 175000);
+   assert.equal(justiceText.median, 50000);
+   assert.equal(justiceText.perSeat.length, 2);
+@@ -83,7 +83,7 @@ test("calculator matches published contract math", () => {
+   assert.equal(unverified.empty, false);
+   if (!unverified.empty) {
+     assert.ok(unverified.rows.some((row) => row.ver === false));
+-    assert.equal(unverified.rows.filter((row) => !row.ver).length, 4);
++    assert.equal(unverified.rows.filter((row) => !row.ver).length, 5);
+     assert.equal(unverified.rows.filter((row) => row.annual !== null).length, unverified.comparableCount);
+   }
+ });
+@@ -121,23 +121,24 @@ test("indexable descriptions are unique and self-canonical paths are apex-relati
+ });
+ 
+ test("Nov 9 contract file is merged without dropping older primary rows", () => {
+-  assert.equal(DATA_AS_OF, "Dec 7, 2026");
+-  assert.equal(data.tools.length, 55);
+-  assert.equal(data.contracts.length, 49);
+-  assert.equal(data.contracts.filter((row) => row.ver).length, 45);
++  assert.equal(DATA_AS_OF, "Dec 14, 2026");
++  assert.equal(data.tools.length, 57);
++  assert.equal(data.contracts.length, 53);
++  assert.equal(data.contracts.filter((row) => row.ver).length, 48);
+   const unverified = data.contracts.filter((row) => !row.ver).map((row) => row.county);
+   assert.deepEqual(unverified, [
+     "Cumberland County, PA",
+     "Cumberland County, PA",
+     "McLean County, IL",
+     "Blair County, PA",
++    "Schoharie County, NY",
+   ]);
+   const legati = data.tools.find((tool) => tool.slug === "legati-ai");
+   assert.ok(legati);
+   assert.equal(legati.featured, false);
+   assert.equal(legati.spotlight, undefined);
+   assert.equal(legati.cjisStated, false);
+-  assert.equal(legati.lastChecked, "2026-12-07");
++  assert.equal(legati.lastChecked, "2026-12-14");
+   assert.match(legati.publicPricing, /\$200\/attorney\/mo/);
+   assert.match(legati.publicPricing, /unlimited cases/);
+   assert.match(legati.publicPricing, /month to month/);
+@@ -155,7 +156,7 @@ test("Nov 9 contract file is merged without dropping older primary rows", () =>
+   assert.ok(frame);
+   assert.match(frame.publicPricing, /\$399\/mo/);
+   assert.match(frame.publicPricing, /\$333\/mo billed annually \(\$3,990\/yr\)/);
+-  assert.equal(frame.lastChecked, "2026-12-07");
++  assert.equal(frame.lastChecked, "2026-12-14");
+   assert.match(frame.publicPricing, /\$41\/mo billed annually \(\$490\/yr\)/);
+   assert.match(frame.publicPricing, /\$124\/mo billed annually \(\$1,490\/yr\)/);
+   const casemark = data.tools.find((tool) => tool.slug === "casemark");
+@@ -164,7 +165,7 @@ test("Nov 9 contract file is merged without dropping older primary rows", () =>
+   assert.match(casemark.publicPricing, /no subscription or seat fee/);
+   assert.match(casemark.publicPricing, /transcript outputs \$5 each/);
+   assert.doesNotMatch(casemark.publicPricing, /\$5\/hr/);
+-  assert.equal(casemark.lastChecked, "2026-12-07");
++  assert.equal(casemark.lastChecked, "2026-12-14");
+   assert.equal(casemark.featured, false);
+   const regula = data.tools.find((tool) => tool.slug === "regula");
+   assert.ok(regula);
+@@ -179,7 +180,7 @@ test("Nov 9 contract file is merged without dropping older primary rows", () =>
+   assert.doesNotMatch(regula.publicPricing, /CamBrief/);
+   assert.doesNotMatch(regula.publicPricing, /no card/);
+   assert.doesNotMatch(regula.publicPricing, /20 new cases/);
+-  assert.equal(regula.lastChecked, "2026-12-07");
++  assert.equal(regula.lastChecked, "2026-12-14");
+   assert.match(regula.pricingSource, /regulalegal\.com\/pricing/);
+   assert.match(regula.cjisNote, /SOC 2 compliant/);
+   assert.equal(regula.cjisStated, false);
+@@ -215,7 +216,7 @@ test("Nov 9 contract file is merged without dropping older primary rows", () =>
+   assert.match(northCarolina.amount, /\$70\/person\/month/);
+   assert.equal(
+     data.contracts.some((row) => /allegany/i.test(row.county)),
+-    false,
++    true,
+   );
+   assert.equal(
+     data.contracts.some((row) => /st\.\s*clair/i.test(row.county)),
+@@ -247,8 +248,9 @@ test("Nov 9 contract file is merged without dropping older primary rows", () =>
+   assert.ok(deliberately);
+   assert.equal(deliberately.featured, false);
+   assert.equal(deliberately.spotlight, undefined);
+-  assert.equal(deliberately.hasPublicPrice, false);
+-  assert.match(deliberately.publicPricing, /Not published/);
++  assert.equal(deliberately.hasPublicPrice, true);
++  assert.match(deliberately.publicPricing, /\$45\/mo per active matter/);
++  assert.match(deliberately.publicPricing, /capped at \$135\/mo per matter/);
+   assert.match(deliberately.pricingSource, /deliberately\.ai\/practice-areas\/criminal-law/);
+   const napa = data.contracts.find((row) => row.county === "Napa County, CA");
+   assert.ok(napa);
+@@ -430,10 +432,10 @@ test("site copy avoids the banned descriptor", () => {
+ 
+ 
+ test("Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Briefpoint notes, list-vs-net, lastmod", () => {
+-  assert.equal(DATA_AS_OF, "Dec 7, 2026");
+-  assert.equal(data.tools.length, 55);
+-  assert.equal(data.contracts.length, 49);
+-  assert.equal(data.contracts.filter((row) => row.ver).length, 45);
++  assert.equal(DATA_AS_OF, "Dec 14, 2026");
++  assert.equal(data.tools.length, 57);
++  assert.equal(data.contracts.length, 53);
++  assert.equal(data.contracts.filter((row) => row.ver).length, 48);
+ 
+   for (const [slug, name] of [
+     ["discorev", "DiscoRev"],
+@@ -446,7 +448,7 @@ test("Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Bri
+     assert.equal(tool.featured, false);
+     assert.equal(tool.spotlight, undefined);
+     assert.equal(tool.cjisStated, false);
+-    assert.equal(tool.lastChecked, "2026-12-07");
++    assert.equal(tool.lastChecked, "2026-12-14");
+     assert.match(tool.url, /^https:\/\//);
+     assert.match(tool.pricingSource, /^https:\/\//);
+   }
+@@ -497,12 +499,123 @@ test("Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Bri
+   for (const slug of ["discorev", "casesuite-ai-casecam", "alarion"]) {
+     const entry = byUrl.get(`https://defensestackhq.com/tools/${slug}/`);
+     assert.ok(entry, slug);
+-    assert.equal(entry.lastModified, "2026-12-07");
++    assert.equal(entry.lastModified, "2026-12-14");
+   }
+-  assert.equal(byUrl.get("https://defensestackhq.com/county-prices/")?.lastModified, "2026-12-07");
++  assert.equal(byUrl.get("https://defensestackhq.com/county-prices/")?.lastModified, "2026-12-14");
+   assert.equal(byUrl.get("https://defensestackhq.com/privacy/")?.lastModified, undefined);
+ 
+   const page = readFileSync("app/county-prices/page.tsx", "utf8");
+   assert.match(page, /Cortland County \$145\.27 Premier Plus/);
+   assert.match(page, /net is 10% below list/);
+ });
++
++test("Dec 14 weekly data: two new tools, Bay County, Jacksonville, Allegany and Schoharie contracts, Deliberately.ai price, Passim AI correction, lastmod", () => {
++  assert.equal(DATA_AS_OF, "Dec 14, 2026");
++  assert.equal(data.tools.length, 57);
++  assert.equal(data.contracts.length, 53);
++  assert.equal(data.contracts.filter((row) => row.ver).length, 48);
++
++  for (const [slug, name] of [
++    ["crimson-blaze-texas-trial-strategist", "Crimson Blaze Texas Trial Strategist"],
++    ["exculpata", "Exculpata"],
++  ]) {
++    const tool = data.tools.find((item) => item.slug === slug);
++    assert.ok(tool, slug);
++    assert.equal(tool.name, name);
++    assert.equal(tool.featured, false);
++    assert.equal(tool.spotlight, undefined);
++    assert.equal(tool.cjisStated, false);
++    assert.equal(tool.lastChecked, "2026-12-14");
++    assert.match(tool.url, /^https:\/\//);
++    assert.match(tool.pricingSource, /^https:\/\//);
++  }
++  const crimson = data.tools.find((tool) => tool.slug === "crimson-blaze-texas-trial-strategist")!;
++  assert.equal(crimson.hasPublicPrice, true);
++  assert.match(crimson.publicPricing, /\$399\/mo in Potter\/Randall/);
++  assert.match(crimson.publicPricing, /\$249\/mo elsewhere/);
++  assert.match(crimson.publicPricing, /Appellate tier .*\$449\/mo/);
++  assert.match(crimson.pricingSource, /crimsonblazelegaltech\.com/);
++  const exculpata = data.tools.find((tool) => tool.slug === "exculpata")!;
++  assert.match(exculpata.publicPricing, /Free and open source/);
++  assert.match(exculpata.cjisNote, /Community beta/);
++  assert.match(exculpata.cjisNote, /synthetic material only/);
++  assert.match(exculpata.cjisNote, /not production-certified for confidential casework/);
++
++  const deliberately = data.tools.find((tool) => tool.slug === "deliberately-ai")!;
++  assert.equal(deliberately.hasPublicPrice, true);
++  assert.match(deliberately.publicPricing, /\$45\/mo per active matter/);
++  assert.match(deliberately.publicPricing, /capped at \$135\/mo per matter/);
++  assert.doesNotMatch(deliberately.publicPricing, /Not published/);
++  assert.match(deliberately.pricingSource, /deliberately\.ai\/pricing/);
++  assert.equal(
++    deliberately.cjisNote,
++    "Pricing page lists SOC 2. Security page links a Vanta trust center. CJIS not stated",
++  );
++  assert.doesNotMatch(JSON.stringify(data), /no SOC 2 claim/);
++  assert.match(deliberately.pricingSource, /deliberately\.ai\/main\/security/);
++
++  const discorev = data.tools.find((tool) => tool.slug === "discorev")!;
++  assert.match(discorev.publicPricing, /2,500 for \$125, 5,000 for \$250/);
++
++  const passim = data.tools.find((tool) => tool.slug === "passim-ai")!;
++  assert.match(
++    passim.cjisNote,
++    /full criminal code text for 46 states \(Arkansas, Georgia, Mississippi and Tennessee are directory entries only\)/,
++  );
++  assert.match(passim.cjisNote, /494,000\+ state criminal-statute opinions/);
++  assert.doesNotMatch(passim.cjisNote, /48 state criminal codes|489,000/);
++  assert.match(passim.pricingSource, /passimai\.com\/library\.html/);
++  assert.doesNotMatch(JSON.stringify(data), /48 state criminal codes|489,000\+/);
++
++  const bay = data.contracts.find((row) => row.county === "Bay County, MI");
++  assert.ok(bay);
++  assert.equal(bay.tool, "JusticeText");
++  assert.equal(bay.ver, true);
++  assert.equal(bay.annual, 7600);
++  assert.match(bay.amount, /\$7,600 per year/);
++  assert.match(bay.src, /2026-196/);
++  assert.match(bay.url, /10-20-26%20Board%20Agenda\.pdf/);
++
++  const jacksonville = data.contracts.find((row) => /Jacksonville/.test(row.county));
++  assert.ok(jacksonville);
++  assert.equal(jacksonville.tool, "JusticeText");
++  assert.equal(jacksonville.ver, true);
++  assert.equal(jacksonville.annual, 60000);
++  assert.match(jacksonville.amount, /\$60,000/);
++  assert.match(jacksonville.src, /PO 717640-27/);
++  assert.match(jacksonville.note, /PO does not name the agency/);
++  assert.match(jacksonville.note, /Only the vendor says it is the 4th Judicial Circuit Public Defender/);
++  assert.equal(jacksonville.caveat, jacksonville.note);
++
++  const allegany = data.contracts.find((row) => row.county === "Allegany County, NY");
++  assert.ok(allegany);
++  assert.equal(allegany.ver, true);
++  assert.equal(allegany.annual, 14832);
++  assert.match(allegany.src, /306-25/);
++  assert.match(allegany.amount, /\$14,832 per year/);
++
++  const schoharie = data.contracts.find((row) => row.county === "Schoharie County, NY");
++  assert.ok(schoharie);
++  assert.equal(schoharie.ver, false);
++  assert.equal(schoharie.annual, null);
++  assert.match(schoharie.note, /Approval only/);
++  assert.match(schoharie.src, /Motion #305/);
++  assert.match(schoharie.src, /approval only/);
++
++  assert.equal(data.contracts.some((row) => /st\.\s*clair/i.test(row.county)), false);
++  assert.equal(data.contracts.some((row) => /jefferson county, ny/i.test(row.county)), false);
++
++  const entries = sitemap();
++  const byUrl = new Map(entries.map((entry) => [entry.url, entry]));
++  for (const slug of ["crimson-blaze-texas-trial-strategist", "exculpata", "passim-ai", "deliberately-ai"]) {
++    const entry = byUrl.get(`https://defensestackhq.com/tools/${slug}/`);
++    assert.ok(entry, slug);
++    assert.equal(entry.lastModified, "2026-12-14");
++  }
++  assert.equal(byUrl.get("https://defensestackhq.com/county-prices/")?.lastModified, "2026-12-14");
++  assert.equal(byUrl.get("https://defensestackhq.com/")?.lastModified, "2026-12-14");
++  assert.equal(byUrl.get("https://defensestackhq.com/privacy/")?.lastModified, undefined);
++
++  const page = readFileSync("app/county-prices/page.tsx", "utf8");
++  assert.match(page, /Newest rows checked Dec 14, 2026/);
++});

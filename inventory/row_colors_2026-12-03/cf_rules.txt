@@ -1,0 +1,586 @@
+
+======== Sandy Equipment
+  range=<ConditionalFormatting N2:N1003> type=expression formula=['AND(LEN(TRIM(N2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=1
+  range=<ConditionalFormatting D2:D1003> type=expression formula=['AND(LEN(TRIM(D2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=2
+  range=<ConditionalFormatting C2:C1003> type=expression formula=['AND(LEN(TRIM(C2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=3
+  range=<ConditionalFormatting F2:F1003> type=expression formula=['AND(LEN(TRIM(F2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=4
+  range=<ConditionalFormatting E2:E1003> type=expression formula=['AND(LEN(TRIM(E2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=5
+  range=<ConditionalFormatting A268:A1003 B2:W1003> type=expression formula=['$S2="Model Group"'] color=FF585858 pri=6
+  range=<ConditionalFormatting A268:A1003 B2:W1003> type=expression formula=['$S2="Incomplete Row"'] color=FFFFF1CC pri=7
+  range=<ConditionalFormatting Q2:Q1003> type=expression formula=['ISNUMBER(SEARCH("Yellow",$Q2))'] color=FFFFF1CC pri=8
+  range=<ConditionalFormatting Q2:Q1003> type=expression formula=['ISNUMBER(SEARCH("Green",$Q2))'] color=FFD9EAD2 pri=9
+  range=<ConditionalFormatting Q2:Q1003> type=expression formula=['ISNUMBER(SEARCH("Red",$Q2))'] color=FFF4CCCC pri=10
+  range=<ConditionalFormatting B2:B1003 N2:N1003> type=expression formula=['$N2="Sold"'] color=FFF4CCCC pri=11
+  range=<ConditionalFormatting B2:B1003 N2:N1003> type=expression formula=['$N2="Review"'] color=FFFBE4CD pri=12
+  range=<ConditionalFormatting B2:B1003 N2:N1003> type=expression formula=['$N2="Pending"'] color=FFFFF1CC pri=13
+  range=<ConditionalFormatting B2:B1003 N2:N1003> type=expression formula=['$N2="On Hand"'] color=FFD9EAD2 pri=14
+  range=<ConditionalFormatting A80> type=notContainsBlanks formula=['LEN(TRIM(A80))>0'] color=FFB7E1CD pri=15
+
+======== Sandy Loose Attachments
+  range=<ConditionalFormatting L2:L1000> type=expression formula=['AND(LEN(TRIM(L2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=1
+  range=<ConditionalFormatting F2:F1000> type=expression formula=['AND(LEN(TRIM(F2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=2
+  range=<ConditionalFormatting C2:C1000> type=expression formula=['AND(LEN(TRIM(C2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=3
+  range=<ConditionalFormatting A309 A346 A350 A375:A1000 B2:T1000> type=expression formula=['$Q2="Fits Group"'] color=FF585858 pri=4
+  range=<ConditionalFormatting A309 A346 A350 A375:A1000 B2:T1000> type=expression formula=['$Q2="Part"'] color=FFECECEC pri=5
+  range=<ConditionalFormatting A309 A346 A350 A375:A1000 B2:T1000> type=expression formula=['$Q2="Incomplete Row"'] color=FFFFF1CC pri=6
+  range=<ConditionalFormatting P2:P1000> type=expression formula=['ISNUMBER(SEARCH("Yellow",$P2))'] color=FFFFF1CC pri=7
+  range=<ConditionalFormatting P2:P1000> type=expression formula=['ISNUMBER(SEARCH("Green",$P2))'] color=FFD9EAD2 pri=8
+  range=<ConditionalFormatting P2:P1000> type=expression formula=['ISNUMBER(SEARCH("Red",$P2))'] color=FFF4CCCC pri=9
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Sold"'] color=FFF4CCCC pri=10
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Review"'] color=FFFBE4CD pri=11
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Pending"'] color=FFFFF1CC pri=12
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Not On Hand"'] color=FFEEEEEE pri=13
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="On Hand"'] color=FFD9EAD2 pri=14
+
+======== Springville Equipment
+  range=<ConditionalFormatting N2:N999> type=expression formula=['AND(LEN(TRIM(N2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=1
+  range=<ConditionalFormatting D2:D999> type=expression formula=['AND(LEN(TRIM(D2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=2
+  range=<ConditionalFormatting C2:C999> type=expression formula=['AND(LEN(TRIM(C2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=3
+  range=<ConditionalFormatting F2:F999> type=expression formula=['AND(LEN(TRIM(F2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=4
+  range=<ConditionalFormatting E2:E999> type=expression formula=['AND(LEN(TRIM(E2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=5
+  range=<ConditionalFormatting A2:W999> type=expression formula=['$S2="Model Group"'] color=FF585858 pri=6
+  range=<ConditionalFormatting A2:W999> type=expression formula=['$S2="Category"'] color=FF1F3863 pri=7
+  range=<ConditionalFormatting A2:W999> type=expression formula=['$S2="Incomplete Row"'] color=FFFFF1CC pri=8
+  range=<ConditionalFormatting Q2:Q999> type=expression formula=['ISNUMBER(SEARCH("Yellow",$Q2))'] color=FFFFF1CC pri=9
+  range=<ConditionalFormatting Q2:Q999> type=expression formula=['ISNUMBER(SEARCH("Green",$Q2))'] color=FFD9EAD2 pri=10
+  range=<ConditionalFormatting Q2:Q999> type=expression formula=['ISNUMBER(SEARCH("Red",$Q2))'] color=FFF4CCCC pri=11
+  range=<ConditionalFormatting B2:B999 N2:N999> type=expression formula=['$N2="Sold"'] color=FFF4CCCC pri=12
+  range=<ConditionalFormatting B2:B999 N2:N999> type=expression formula=['$N2="Review"'] color=FFFBE4CD pri=13
+  range=<ConditionalFormatting B2:B999 N2:N999> type=expression formula=['$N2="Pending"'] color=FFFFF1CC pri=14
+  range=<ConditionalFormatting B2:B999 N2:N999> type=expression formula=['$N2="On Hand"'] color=FFD9EAD2 pri=15
+
+======== Springville Loose Attachments
+  range=<ConditionalFormatting L2:L1000> type=expression formula=['AND(LEN(TRIM(L2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=1
+  range=<ConditionalFormatting F2:F1000> type=expression formula=['AND(LEN(TRIM(F2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=2
+  range=<ConditionalFormatting C2:C1000> type=expression formula=['AND(LEN(TRIM(C2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=3
+  range=<ConditionalFormatting A2:T1000> type=expression formula=['$Q2="Fits Group"'] color=FF585858 pri=4
+  range=<ConditionalFormatting A2:T1000> type=expression formula=['$Q2="Part"'] color=FFECECEC pri=5
+  range=<ConditionalFormatting A2:T1000> type=expression formula=['$Q2="Incomplete Row"'] color=FFFFF1CC pri=6
+  range=<ConditionalFormatting P2:P1000> type=expression formula=['ISNUMBER(SEARCH("Yellow",$P2))'] color=FFFFF1CC pri=7
+  range=<ConditionalFormatting P2:P1000> type=expression formula=['ISNUMBER(SEARCH("Green",$P2))'] color=FFD9EAD2 pri=8
+  range=<ConditionalFormatting P2:P1000> type=expression formula=['ISNUMBER(SEARCH("Red",$P2))'] color=FFF4CCCC pri=9
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Sold"'] color=FFF4CCCC pri=10
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Review"'] color=FFFBE4CD pri=11
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Pending"'] color=FFFFF1CC pri=12
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Not On Hand"'] color=FFEEEEEE pri=13
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="On Hand"'] color=FFD9EAD2 pri=14
+
+======== St. George Equipment
+  range=<ConditionalFormatting N2:N1001> type=expression formula=['AND(LEN(TRIM(N2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=1
+  range=<ConditionalFormatting D2:D141 D144:D1001> type=expression formula=['AND(LEN(TRIM(D2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=2
+  range=<ConditionalFormatting C2:C141 C144:C1001> type=expression formula=['AND(LEN(TRIM(C2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=3
+  range=<ConditionalFormatting F2:F141 F144:F1001> type=expression formula=['AND(LEN(TRIM(F2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=4
+  range=<ConditionalFormatting E2:E141 E144:E1001> type=expression formula=['AND(LEN(TRIM(E2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=5
+  range=<ConditionalFormatting A2:A141 A144:A1001 B2:B1001 C2:J141 C144:J1001 K2:V1001 W2:W141 W144:W1001> type=expression formula=['$S2="Model Group"'] color=FF585858 pri=6
+  range=<ConditionalFormatting A2:A141 A144:A1001 B2:B1001 C2:J141 C144:J1001 K2:V1001 W2:W141 W144:W1001> type=expression formula=['$S2="Incomplete Row"'] color=FFFFF1CC pri=7
+  range=<ConditionalFormatting Q2:Q1001> type=expression formula=['ISNUMBER(SEARCH("Yellow",$Q2))'] color=FFFFF1CC pri=8
+  range=<ConditionalFormatting Q2:Q1001> type=expression formula=['ISNUMBER(SEARCH("Green",$Q2))'] color=FFD9EAD2 pri=9
+  range=<ConditionalFormatting Q2:Q1001> type=expression formula=['ISNUMBER(SEARCH("Red",$Q2))'] color=FFF4CCCC pri=10
+  range=<ConditionalFormatting B2:B1001 N2:N1001> type=expression formula=['$N2="Sold"'] color=FFF4CCCC pri=11
+  range=<ConditionalFormatting B2:B1001 N2:N1001> type=expression formula=['$N2="Review"'] color=FFFBE4CD pri=12
+  range=<ConditionalFormatting B2:B1001 N2:N1001> type=expression formula=['$N2="Pending"'] color=FFFFF1CC pri=13
+  range=<ConditionalFormatting B2:B1001 N2:N1001> type=expression formula=['$N2="On Hand"'] color=FFD9EAD2 pri=14
+
+======== St. George Loose Attachments
+  range=<ConditionalFormatting L2:L1000> type=expression formula=['AND(LEN(TRIM(L2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=1
+  range=<ConditionalFormatting F2:F1000> type=expression formula=['AND(LEN(TRIM(F2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=2
+  range=<ConditionalFormatting C2:C1000> type=expression formula=['AND(LEN(TRIM(C2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=3
+  range=<ConditionalFormatting A2:T1000> type=expression formula=['$Q2="Fits Group"'] color=FF585858 pri=4
+  range=<ConditionalFormatting A2:T1000> type=expression formula=['$Q2="Part"'] color=FFECECEC pri=5
+  range=<ConditionalFormatting A2:T1000> type=expression formula=['$Q2="Incomplete Row"'] color=FFFFF1CC pri=6
+  range=<ConditionalFormatting P2:P1000> type=expression formula=['ISNUMBER(SEARCH("Yellow",$P2))'] color=FFFFF1CC pri=7
+  range=<ConditionalFormatting P2:P1000> type=expression formula=['ISNUMBER(SEARCH("Green",$P2))'] color=FFD9EAD2 pri=8
+  range=<ConditionalFormatting P2:P1000> type=expression formula=['ISNUMBER(SEARCH("Red",$P2))'] color=FFF4CCCC pri=9
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Sold"'] color=FFF4CCCC pri=10
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Review"'] color=FFFBE4CD pri=11
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Pending"'] color=FFFFF1CC pri=12
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="Not On Hand"'] color=FFEEEEEE pri=13
+  range=<ConditionalFormatting K2:L1000> type=expression formula=['$L2="On Hand"'] color=FFD9EAD2 pri=14
+
+======== All Inventory
+  range=<ConditionalFormatting F2:F1000> type=expression formula=['AND(LEN(TRIM(F2))=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))'] color=FFF4CCCC pri=1
+  range=<ConditionalFormatting D2:D1000> type=expression formula=['AND(LEN(TRIM(D2))=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))'] color=FFF4CCCC pri=2
+  range=<ConditionalFormatting C2:C1000> type=expression formula=['AND(LEN(TRIM(C2))=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))'] color=FFF4CCCC pri=3
+  range=<ConditionalFormatting B2:B1000> type=expression formula=['AND(LEN(TRIM(B2))=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))'] color=FFF4CCCC pri=4
+  range=<ConditionalFormatting A2:A1000> type=expression formula=['AND(LEN(TRIM(A2))=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))'] color=FFF4CCCC pri=5
+  range=<ConditionalFormatting E2:F1000> type=expression formula=['$F2="Sold"'] color=FFF4CCCC pri=6
+  range=<ConditionalFormatting E2:F1000> type=expression formula=['$F2="Review"'] color=FFFBE4CD pri=7
+  range=<ConditionalFormatting E2:F1000> type=expression formula=['$F2="Pending"'] color=FFFFF1CC pri=8
+  range=<ConditionalFormatting E2:F1000> type=expression formula=['$F2="Not On Hand"'] color=FFEEEEEE pri=9
+  range=<ConditionalFormatting E2:F1000> type=expression formula=['$F2="On Hand"'] color=FFD9EAD2 pri=10
+
+======== All Attachments
+  range=<ConditionalFormatting H2:I870> type=expression formula=['$I2="Sold"'] color=FFF4CCCC pri=1
+  range=<ConditionalFormatting H2:I870> type=expression formula=['$I2="Review"'] color=FFFBE4CD pri=2
+  range=<ConditionalFormatting H2:I870> type=expression formula=['$I2="Pending"'] color=FFFFF1CC pri=3
+  range=<ConditionalFormatting H2:I870> type=expression formula=['$I2="On Hand"'] color=FFD9EAD2 pri=4
+
+======== Sold Sheet 
+  range=<ConditionalFormatting E2152> type=expression formula=['#REF!="On Hand"'] color=FFD9EAD2 pri=1
+  range=<ConditionalFormatting E2152> type=expression formula=['#REF!="Pending"'] color=FFFFF1CC pri=2
+  range=<ConditionalFormatting E2152> type=expression formula=['#REF!="Review"'] color=FFFBE4CD pri=3
+  range=<ConditionalFormatting E2152> type=expression formula=['#REF!="Sold"'] color=FFF4CCCC pri=4
+  range=<ConditionalFormatting F2152> type=expression formula=['AND(LEN(TRIM(F2152))=0,OR(#REF!="Unit",AND(LEN(#REF!)=0,OR(LEN(TRIM($C2152))>0,LEN(TRIM($D2152))>0))))'] color=FFF4CCCC pri=5
+  range=<ConditionalFormatting G2152> type=expression formula=['AND(LEN(TRIM(G2152))=0,OR(#REF!="Unit",AND(LEN(#REF!)=0,OR(LEN(TRIM($C2152))>0,LEN(TRIM($D2152))>0))))'] color=FFF4CCCC pri=6
+  range=<ConditionalFormatting C2152> type=expression formula=['AND(LEN(TRIM(C2152))=0,OR(#REF!="Unit",AND(LEN(#REF!)=0,OR(LEN(TRIM($C2152))>0,LEN(TRIM($D2152))>0))))'] color=FFF4CCCC pri=7
+  range=<ConditionalFormatting D2152> type=expression formula=['AND(LEN(TRIM(D2152))=0,OR(#REF!="Unit",AND(LEN(#REF!)=0,OR(LEN(TRIM($C2152))>0,LEN(TRIM($D2152))>0))))'] color=FFF4CCCC pri=8
+  range=<ConditionalFormatting A2152:K2152> type=expression formula=['#REF!="Incomplete Row"'] color=FFFFF1CC pri=9
+  range=<ConditionalFormatting A2152:K2152> type=expression formula=['#REF!="Model Group"'] color=FF585858 pri=10
+  range=<ConditionalFormatting E2147> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=11
+  range=<ConditionalFormatting C2141:F2141> type=cellIs formula=['0'] color=FFB7E1CD pri=12
+  range=<ConditionalFormatting C2141:F2141> type=cellIs formula=['0'] color=FFB7E1CD pri=13
+  range=<ConditionalFormatting C2141:F2141> type=cellIs formula=['0'] color=FFB7E1CD pri=14
+  range=<ConditionalFormatting A2141 B2141> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=15
+  range=<ConditionalFormatting C2140:D2140 E2140:F2140> type=cellIs formula=['0'] color=FFB7E1CD pri=16
+  range=<ConditionalFormatting C2140:D2140 E2140:F2140> type=cellIs formula=['0'] color=FFB7E1CD pri=17
+  range=<ConditionalFormatting C2140:D2140 E2140:F2140> type=cellIs formula=['0'] color=FFB7E1CD pri=18
+  range=<ConditionalFormatting B2134 H2134> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=19
+  range=<ConditionalFormatting D2122:F2122> type=cellIs formula=['0'] color=FFB7E1CD pri=20
+  range=<ConditionalFormatting D2122:F2122> type=cellIs formula=['0'] color=FFB7E1CD pri=21
+  range=<ConditionalFormatting D2122:F2122> type=cellIs formula=['0'] color=FFB7E1CD pri=22
+  range=<ConditionalFormatting E2105> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=23
+  range=<ConditionalFormatting C2103:F2103> type=cellIs formula=['0'] color=FFB7E1CD pri=24
+  range=<ConditionalFormatting C2103:F2103> type=cellIs formula=['0'] color=FFB7E1CD pri=25
+  range=<ConditionalFormatting C2103:F2103> type=cellIs formula=['0'] color=FFB7E1CD pri=27
+  range=<ConditionalFormatting A2103:B2103> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=26
+  range=<ConditionalFormatting B2102 E2091> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=28
+  range=<ConditionalFormatting C2089:F2089> type=cellIs formula=['0'] color=FFB7E1CD pri=29
+  range=<ConditionalFormatting C2089:F2089> type=cellIs formula=['0'] color=FFB7E1CD pri=30
+  range=<ConditionalFormatting C2089:F2089> type=cellIs formula=['0'] color=FFB7E1CD pri=32
+  range=<ConditionalFormatting A2089 B2089> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=31
+  range=<ConditionalFormatting E2076> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=33
+  range=<ConditionalFormatting C2061:E2062 F2061:F2063> type=cellIs formula=['0'] color=FFB7E1CD pri=34
+  range=<ConditionalFormatting C2061:F2061> type=cellIs formula=['0'] color=FFB7E1CD pri=35
+  range=<ConditionalFormatting C2061:F2061> type=cellIs formula=['0'] color=FFB7E1CD pri=36
+  range=<ConditionalFormatting A2061:A2063 B2061:B2062> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=37
+  range=<ConditionalFormatting A2050:A2051 B2050:B2051> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=38
+  range=<ConditionalFormatting B2043:E2043 C2045:G2045> type=cellIs formula=['0'] color=FFB7E1CD pri=39
+  range=<ConditionalFormatting B2043:E2043> type=cellIs formula=['0'] color=FFB7E1CD pri=40
+  range=<ConditionalFormatting B2043:E2043> type=cellIs formula=['0'] color=FFB7E1CD pri=41
+  range=<ConditionalFormatting A2043 A2045:B2045> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=42
+  range=<ConditionalFormatting B2042:E2042> type=cellIs formula=['0'] color=FFB7E1CD pri=43
+  range=<ConditionalFormatting B2042:E2042> type=cellIs formula=['0'] color=FFB7E1CD pri=44
+  range=<ConditionalFormatting B2042:E2042> type=cellIs formula=['0'] color=FFB7E1CD pri=45
+  range=<ConditionalFormatting A2042> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=46
+  range=<ConditionalFormatting C2014:F2014> type=cellIs formula=['0'] color=FFB7E1CD pri=47
+  range=<ConditionalFormatting C2014:F2014> type=cellIs formula=['0'] color=FFB7E1CD pri=49
+  range=<ConditionalFormatting C2014:F2014> type=cellIs formula=['0'] color=FFB7E1CD pri=50
+  range=<ConditionalFormatting A2014:B2014 A2018 I2018:J2018 R2018 Z2018> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=48
+  range=<ConditionalFormatting A2013:B2013> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=51
+  range=<ConditionalFormatting C2013:G2013> type=cellIs formula=['0'] color=FFB7E1CD pri=52
+  range=<ConditionalFormatting C2013:G2013> type=cellIs formula=['0'] color=FFB7E1CD pri=53
+  range=<ConditionalFormatting C2013:D2013 E2013:G2013> type=cellIs formula=['0'] color=FFB7E1CD pri=54
+  range=<ConditionalFormatting C2012:G2012> type=cellIs formula=['0'] color=FFB7E1CD pri=55
+  range=<ConditionalFormatting C2012:G2012> type=cellIs formula=['0'] color=FFB7E1CD pri=56
+  range=<ConditionalFormatting C2012:G2012> type=cellIs formula=['0'] color=FFB7E1CD pri=57
+  range=<ConditionalFormatting A2012:B2012> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=58
+  range=<ConditionalFormatting A2011 B2011> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=59
+  range=<ConditionalFormatting C2011:F2011> type=cellIs formula=['0'] color=FFB7E1CD pri=60
+  range=<ConditionalFormatting C2011:F2011> type=cellIs formula=['0'] color=FFB7E1CD pri=61
+  range=<ConditionalFormatting C2011:F2011> type=cellIs formula=['0'] color=FFB7E1CD pri=62
+  range=<ConditionalFormatting C2007:G2007> type=cellIs formula=['0'] color=FFB7E1CD pri=63
+  range=<ConditionalFormatting C2007:G2007> type=cellIs formula=['0'] color=FFB7E1CD pri=64
+  range=<ConditionalFormatting C2007:G2007> type=cellIs formula=['0'] color=FFB7E1CD pri=65
+  range=<ConditionalFormatting C2006:G2006> type=cellIs formula=['0'] color=FFB7E1CD pri=66
+  range=<ConditionalFormatting C2006:G2006> type=cellIs formula=['0'] color=FFB7E1CD pri=67
+  range=<ConditionalFormatting C2006:G2006> type=cellIs formula=['0'] color=FFB7E1CD pri=68
+  range=<ConditionalFormatting E1998> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=69
+  range=<ConditionalFormatting A1984:B1984> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=70
+  range=<ConditionalFormatting C1984:F1984> type=cellIs formula=['0'] color=FFB7E1CD pri=71
+  range=<ConditionalFormatting C1984:F1984> type=cellIs formula=['0'] color=FFB7E1CD pri=72
+  range=<ConditionalFormatting C1984:F1984> type=cellIs formula=['0'] color=FFB7E1CD pri=73
+  range=<ConditionalFormatting A1982:B1982> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=74
+  range=<ConditionalFormatting E1961> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=75
+  range=<ConditionalFormatting A1949:B1949> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=76
+  range=<ConditionalFormatting H1936> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=77
+  range=<ConditionalFormatting E1930> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=78
+  range=<ConditionalFormatting C1927:F1928> type=cellIs formula=['0'] color=FFB7E1CD pri=79
+  range=<ConditionalFormatting C1927:F1927> type=cellIs formula=['0'] color=FFB7E1CD pri=80
+  range=<ConditionalFormatting C1927:F1927> type=cellIs formula=['0'] color=FFB7E1CD pri=81
+  range=<ConditionalFormatting A1927:B1928> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=82
+  range=<ConditionalFormatting E1916> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=83
+  range=<ConditionalFormatting C1915:F1915> type=cellIs formula=['0'] color=FFB7E1CD pri=84
+  range=<ConditionalFormatting C1915:F1915> type=cellIs formula=['0'] color=FFB7E1CD pri=85
+  range=<ConditionalFormatting C1915:F1915> type=cellIs formula=['0'] color=FFB7E1CD pri=86
+  range=<ConditionalFormatting E1914> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=87
+  range=<ConditionalFormatting E1913> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=88
+  range=<ConditionalFormatting E1901> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=89
+  range=<ConditionalFormatting E1900> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=90
+  range=<ConditionalFormatting E1899> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=91
+  range=<ConditionalFormatting B1893:E1894 C1898:F1898> type=cellIs formula=['0'] color=FFB7E1CD pri=92
+  range=<ConditionalFormatting B1893:E1894> type=cellIs formula=['0'] color=FFB7E1CD pri=93
+  range=<ConditionalFormatting B1893:E1894> type=cellIs formula=['0'] color=FFB7E1CD pri=94
+  range=<ConditionalFormatting A1893:A1894 H1759> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=95
+  range=<ConditionalFormatting B1892:E1892> type=cellIs formula=['0'] color=FFB7E1CD pri=96
+  range=<ConditionalFormatting B1892:E1892> type=cellIs formula=['0'] color=FFB7E1CD pri=97
+  range=<ConditionalFormatting B1892:E1892> type=cellIs formula=['0'] color=FFB7E1CD pri=98
+  range=<ConditionalFormatting A1892> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=99
+  range=<ConditionalFormatting A1891> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=100
+  range=<ConditionalFormatting C1869:G1869> type=cellIs formula=['0'] color=FFB7E1CD pri=101
+  range=<ConditionalFormatting C1869:G1869> type=cellIs formula=['0'] color=FFB7E1CD pri=102
+  range=<ConditionalFormatting C1869:G1869> type=cellIs formula=['0'] color=FFB7E1CD pri=103
+  range=<ConditionalFormatting A1869:B1869> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=104
+  range=<ConditionalFormatting E1865:H1866> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=105
+  range=<ConditionalFormatting E1863:F1863> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=106
+  range=<ConditionalFormatting C1822:G1822> type=cellIs formula=['0'] color=FFB7E1CD pri=107
+  range=<ConditionalFormatting C1822:G1822> type=cellIs formula=['0'] color=FFB7E1CD pri=108
+  range=<ConditionalFormatting C1822:G1822> type=cellIs formula=['0'] color=FFB7E1CD pri=109
+  range=<ConditionalFormatting A1822:B1822 G1859:G1860> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=110
+  range=<ConditionalFormatting A1819:B1819 E1818> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=111
+  range=<ConditionalFormatting E1817> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=112
+  range=<ConditionalFormatting G1807> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=113
+  range=<ConditionalFormatting E1806> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=114
+  range=<ConditionalFormatting A1789 B1789> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=115
+  range=<ConditionalFormatting B1787:E1787 C1819:G1819> type=cellIs formula=['0'] color=FFB7E1CD pri=116
+  range=<ConditionalFormatting B1787:E1787> type=cellIs formula=['0'] color=FFB7E1CD pri=117
+  range=<ConditionalFormatting B1787:E1787> type=cellIs formula=['0'] color=FFB7E1CD pri=118
+  range=<ConditionalFormatting H9:H10> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=119
+  range=<ConditionalFormatting H11:H13> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=120
+  range=<ConditionalFormatting A1775:B1775 B1773 H1773> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=121
+  range=<ConditionalFormatting C1762:F1763 D1775:E1775> type=cellIs formula=['0'] color=FFB7E1CD pri=122
+  range=<ConditionalFormatting C1762:E1763 F1762:F1763> type=cellIs formula=['0'] color=FFB7E1CD pri=123
+  range=<ConditionalFormatting C1762:E1763 F1762:F1763> type=cellIs formula=['0'] color=FFB7E1CD pri=124
+  range=<ConditionalFormatting A1762:B1763> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=125
+  range=<ConditionalFormatting E1748:E1750 F1750:G1750 I1750:J1750> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=126
+  range=<ConditionalFormatting A1740:B1741> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=127
+  range=<ConditionalFormatting C1740:G1740> type=cellIs formula=['0'] color=FFB7E1CD pri=128
+  range=<ConditionalFormatting C1740:G1740> type=cellIs formula=['0'] color=FFB7E1CD pri=129
+  range=<ConditionalFormatting C1740:G1740> type=cellIs formula=['0'] color=FFB7E1CD pri=130
+  range=<ConditionalFormatting C1738:F1738> type=cellIs formula=['0'] color=FFB7E1CD pri=131
+  range=<ConditionalFormatting C1738:F1738> type=cellIs formula=['0'] color=FFB7E1CD pri=132
+  range=<ConditionalFormatting C1738:F1738> type=cellIs formula=['0'] color=FFB7E1CD pri=133
+  range=<ConditionalFormatting B1728 H1728> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=134
+  range=<ConditionalFormatting B1727 H1727> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=135
+  range=<ConditionalFormatting B1712:F1712> type=cellIs formula=['0'] color=FFB7E1CD pri=136
+  range=<ConditionalFormatting B1712:F1712> type=cellIs formula=['0'] color=FFB7E1CD pri=137
+  range=<ConditionalFormatting B1712:F1712> type=cellIs formula=['0'] color=FFB7E1CD pri=138
+  range=<ConditionalFormatting B1699:D1699> type=cellIs formula=['0'] color=FFB7E1CD pri=139
+  range=<ConditionalFormatting B1699:D1699> type=cellIs formula=['0'] color=FFB7E1CD pri=140
+  range=<ConditionalFormatting B1699:D1699> type=cellIs formula=['0'] color=FFB7E1CD pri=141
+  range=<ConditionalFormatting C1696:F1696> type=cellIs formula=['0'] color=FFB7E1CD pri=142
+  range=<ConditionalFormatting C1696:F1696> type=cellIs formula=['0'] color=FFB7E1CD pri=143
+  range=<ConditionalFormatting C1696:F1696> type=cellIs formula=['0'] color=FFB7E1CD pri=144
+  range=<ConditionalFormatting A1696:B1696 E1715:E1718 F1715:H1717> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=145
+  range=<ConditionalFormatting A1692> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=146
+  range=<ConditionalFormatting B1689:E1689> type=cellIs formula=['0'] color=FFB7E1CD pri=147
+  range=<ConditionalFormatting B1689:E1689> type=cellIs formula=['0'] color=FFB7E1CD pri=148
+  range=<ConditionalFormatting B1689:E1689> type=cellIs formula=['0'] color=FFB7E1CD pri=149
+  range=<ConditionalFormatting E1676:G1676> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=150
+  range=<ConditionalFormatting G1674> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=151
+  range=<ConditionalFormatting A1648 E1656> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=152
+  range=<ConditionalFormatting C1648:F1648> type=cellIs formula=['0'] color=FFB7E1CD pri=153
+  range=<ConditionalFormatting C1648:F1648> type=cellIs formula=['0'] color=FFB7E1CD pri=154
+  range=<ConditionalFormatting C1648:F1648> type=cellIs formula=['0'] color=FFB7E1CD pri=155
+  range=<ConditionalFormatting B1641:E1641> type=cellIs formula=['0'] color=FFB7E1CD pri=156
+  range=<ConditionalFormatting B1641:E1641> type=cellIs formula=['0'] color=FFB7E1CD pri=157
+  range=<ConditionalFormatting B1641:E1641> type=cellIs formula=['0'] color=FFB7E1CD pri=158
+  range=<ConditionalFormatting A1631 I1608:J1608> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=159
+  range=<ConditionalFormatting I1607:J1607> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=160
+  range=<ConditionalFormatting I1606:J1606> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=161
+  range=<ConditionalFormatting K1600> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=162
+  range=<ConditionalFormatting K1599> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=163
+  range=<ConditionalFormatting C1575:E1575 C1584:E1585> type=cellIs formula=['0'] color=FFB7E1CD pri=164
+  range=<ConditionalFormatting C1575:E1575> type=cellIs formula=['0'] color=FFB7E1CD pri=165
+  range=<ConditionalFormatting C1575:E1575> type=cellIs formula=['0'] color=FFB7E1CD pri=166
+  range=<ConditionalFormatting A1575 B1575> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=167
+  range=<ConditionalFormatting A1572 F1552:J1552> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=168
+  range=<ConditionalFormatting B1572:E1572 D1551:G1551> type=cellIs formula=['0'] color=FFB7E1CD pri=169
+  range=<ConditionalFormatting D1551:G1551> type=cellIs formula=['0'] color=FFB7E1CD pri=170
+  range=<ConditionalFormatting D1551:G1551> type=cellIs formula=['0'] color=FFB7E1CD pri=171
+  range=<ConditionalFormatting B1551 C1551> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=172
+  range=<ConditionalFormatting A1538> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=173
+  range=<ConditionalFormatting E1536> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=174
+  range=<ConditionalFormatting I1517:J1517> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=175
+  range=<ConditionalFormatting D1505 I1505:J1505> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=176
+  range=<ConditionalFormatting K1504> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=177
+  range=<ConditionalFormatting E1503 L1503> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=178
+  range=<ConditionalFormatting E1502 L1502> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=179
+  range=<ConditionalFormatting C1493> type=cellIs formula=['0'] color=FFB7E1CD pri=180
+  range=<ConditionalFormatting C1493> type=cellIs formula=['0'] color=FFB7E1CD pri=181
+  range=<ConditionalFormatting C1493> type=cellIs formula=['0'] color=FFB7E1CD pri=182
+  range=<ConditionalFormatting C1492> type=cellIs formula=['0'] color=FFB7E1CD pri=183
+  range=<ConditionalFormatting C1492> type=cellIs formula=['0'] color=FFB7E1CD pri=184
+  range=<ConditionalFormatting C1492> type=cellIs formula=['0'] color=FFB7E1CD pri=185
+  range=<ConditionalFormatting A1473:B1473 G1449> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=186
+  range=<ConditionalFormatting B1434 G1434> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=187
+  range=<ConditionalFormatting B1433 G1433> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=188
+  range=<ConditionalFormatting B1432 G1432> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=189
+  range=<ConditionalFormatting G1415> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=190
+  range=<ConditionalFormatting F1405> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=191
+  range=<ConditionalFormatting G1404> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=192
+  range=<ConditionalFormatting G1403> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=193
+  range=<ConditionalFormatting G1402> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=194
+  range=<ConditionalFormatting C1392:E1392 C1473:E1473> type=cellIs formula=['0'] color=FFB7E1CD pri=195
+  range=<ConditionalFormatting C1392:E1392> type=cellIs formula=['0'] color=FFB7E1CD pri=196
+  range=<ConditionalFormatting C1392:E1392> type=cellIs formula=['0'] color=FFB7E1CD pri=197
+  range=<ConditionalFormatting A1392> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=198
+  range=<ConditionalFormatting E1387:K1387> type=cellIs formula=['0'] color=FFB7E1CD pri=199
+  range=<ConditionalFormatting E1387:K1387> type=cellIs formula=['0'] color=FFB7E1CD pri=200
+  range=<ConditionalFormatting E1387:K1387> type=cellIs formula=['0'] color=FFB7E1CD pri=201
+  range=<ConditionalFormatting C1387:E1387> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=202
+  range=<ConditionalFormatting B1375 B1385:C1386> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=203
+  range=<ConditionalFormatting B1374 G1374> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=204
+  range=<ConditionalFormatting B1373 G1373> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=205
+  range=<ConditionalFormatting B1372> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=206
+  range=<ConditionalFormatting B1371> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=207
+  range=<ConditionalFormatting G1370> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=208
+  range=<ConditionalFormatting B1368 G1368> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=209
+  range=<ConditionalFormatting B1367 G1367> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=210
+  range=<ConditionalFormatting A1358 A1361:B1361 A1364:B1364> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=211
+  range=<ConditionalFormatting B1358:E1358 C1361:F1361 C1364:E1364 D1385:G1385> type=cellIs formula=['0'] color=FFB7E1CD pri=212
+  range=<ConditionalFormatting B1358:E1358> type=cellIs formula=['0'] color=FFB7E1CD pri=213
+  range=<ConditionalFormatting B1358:E1358> type=cellIs formula=['0'] color=FFB7E1CD pri=214
+  range=<ConditionalFormatting E476:G476 E1317 G1314> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=215
+  range=<ConditionalFormatting E983> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=216
+  range=<ConditionalFormatting F982> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=217
+  range=<ConditionalFormatting E979> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=218
+  range=<ConditionalFormatting I955:J956> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=219
+  range=<ConditionalFormatting I957:J960> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=220
+  range=<ConditionalFormatting B940> type=cellIs formula=['0'] color=FFB7E1CD pri=221
+  range=<ConditionalFormatting A940 C925:D926 C951:D951> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=222
+  range=<ConditionalFormatting C924 E923> type=cellIs formula=['0'] color=FFB7E1CD pri=223
+  range=<ConditionalFormatting E923> type=cellIs formula=['0'] color=FFB7E1CD pri=224
+  range=<ConditionalFormatting E923> type=cellIs formula=['0'] color=FFB7E1CD pri=225
+  range=<ConditionalFormatting A924:B924 D923> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=226
+  range=<ConditionalFormatting A922> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=227
+  range=<ConditionalFormatting A921 C921:D921> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=228
+  range=<ConditionalFormatting E921> type=cellIs formula=['0'] color=FFB7E1CD pri=229
+  range=<ConditionalFormatting E921> type=cellIs formula=['0'] color=FFB7E1CD pri=230
+  range=<ConditionalFormatting E921> type=cellIs formula=['0'] color=FFB7E1CD pri=231
+  range=<ConditionalFormatting A920 C920:D920> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=232
+  range=<ConditionalFormatting E920> type=cellIs formula=['0'] color=FFB7E1CD pri=233
+  range=<ConditionalFormatting E920> type=cellIs formula=['0'] color=FFB7E1CD pri=234
+  range=<ConditionalFormatting E920> type=cellIs formula=['0'] color=FFB7E1CD pri=235
+  range=<ConditionalFormatting B919:D919> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=236
+  range=<ConditionalFormatting B891 B900> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=237
+  range=<ConditionalFormatting C900 D867 F859> type=cellIs formula=['0'] color=FFB7E1CD pri=238
+  range=<ConditionalFormatting F859> type=cellIs formula=['0'] color=FFB7E1CD pri=239
+  range=<ConditionalFormatting F859> type=cellIs formula=['0'] color=FFB7E1CD pri=240
+  range=<ConditionalFormatting B867:C868 E859> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=241
+  range=<ConditionalFormatting B509> type=cellIs formula=['0'] color=FFB7E1CD pri=242
+  range=<ConditionalFormatting B509> type=cellIs formula=['0'] color=FFB7E1CD pri=243
+  range=<ConditionalFormatting B509> type=cellIs formula=['0'] color=FFB7E1CD pri=244
+  range=<ConditionalFormatting A708:B708> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=245
+  range=<ConditionalFormatting C849> type=expression formula=['AND(ISNUMBER(C849),TRUNC(C849)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=246
+  range=<ConditionalFormatting C838> type=cellIs formula=['0'] color=FFB7E1CD pri=247
+  range=<ConditionalFormatting C838> type=cellIs formula=['0'] color=FFB7E1CD pri=248
+  range=<ConditionalFormatting C838> type=cellIs formula=['0'] color=FFB7E1CD pri=249
+  range=<ConditionalFormatting A838:B838> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=250
+  range=<ConditionalFormatting C833> type=expression formula=['AND(ISNUMBER(C833),TRUNC(C833)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=251
+  range=<ConditionalFormatting D829> type=expression formula=['AND(ISNUMBER(D829),TRUNC(D829)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=252
+  range=<ConditionalFormatting A478:B478 A516> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=253
+  range=<ConditionalFormatting D816:D818 D820:D824> type=expression formula=['AND(ISNUMBER(D816),TRUNC(D816)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=254
+  range=<ConditionalFormatting D812> type=expression formula=['AND(ISNUMBER(D812),TRUNC(D812)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=255
+  range=<ConditionalFormatting D811> type=expression formula=['AND(ISNUMBER(D811),TRUNC(D811)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=256
+  range=<ConditionalFormatting B510 C478 C521 C809> type=cellIs formula=['0'] color=FFB7E1CD pri=257
+  range=<ConditionalFormatting C809> type=cellIs formula=['0'] color=FFB7E1CD pri=258
+  range=<ConditionalFormatting C809> type=cellIs formula=['0'] color=FFB7E1CD pri=259
+  range=<ConditionalFormatting A809:D809> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=260
+  range=<ConditionalFormatting C808> type=cellIs formula=['0'] color=FFB7E1CD pri=261
+  range=<ConditionalFormatting C808> type=cellIs formula=['0'] color=FFB7E1CD pri=262
+  range=<ConditionalFormatting C808> type=cellIs formula=['0'] color=FFB7E1CD pri=263
+  range=<ConditionalFormatting A808:D808> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=264
+  range=<ConditionalFormatting A804:D804> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=265
+  range=<ConditionalFormatting C803> type=cellIs formula=['0'] color=FFB7E1CD pri=266
+  range=<ConditionalFormatting C803> type=cellIs formula=['0'] color=FFB7E1CD pri=267
+  range=<ConditionalFormatting C803> type=cellIs formula=['0'] color=FFB7E1CD pri=268
+  range=<ConditionalFormatting A803:D803> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=269
+  range=<ConditionalFormatting B734> type=cellIs formula=['0'] color=FFB7E1CD pri=270
+  range=<ConditionalFormatting B734> type=cellIs formula=['0'] color=FFB7E1CD pri=271
+  range=<ConditionalFormatting B734> type=cellIs formula=['0'] color=FFB7E1CD pri=272
+  range=<ConditionalFormatting B733> type=cellIs formula=['0'] color=FFB7E1CD pri=273
+  range=<ConditionalFormatting B733> type=cellIs formula=['0'] color=FFB7E1CD pri=274
+  range=<ConditionalFormatting B733> type=cellIs formula=['0'] color=FFB7E1CD pri=275
+  range=<ConditionalFormatting A513> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=276
+  range=<ConditionalFormatting D795:D796> type=expression formula=['AND(ISNUMBER(D795),TRUNC(D795)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=277
+  range=<ConditionalFormatting D793 E794> type=expression formula=['AND(ISNUMBER(D793),TRUNC(D793)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=278
+  range=<ConditionalFormatting B790> type=cellIs formula=['0'] color=FFB7E1CD pri=279
+  range=<ConditionalFormatting B790> type=cellIs formula=['0'] color=FFB7E1CD pri=280
+  range=<ConditionalFormatting B790> type=cellIs formula=['0'] color=FFB7E1CD pri=281
+  range=<ConditionalFormatting D788> type=expression formula=['AND(ISNUMBER(D788),TRUNC(D788)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=282
+  range=<ConditionalFormatting D786> type=expression formula=['AND(ISNUMBER(D786),TRUNC(D786)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=283
+  range=<ConditionalFormatting D782:D783> type=expression formula=['AND(ISNUMBER(D782),TRUNC(D782)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=284
+  range=<ConditionalFormatting C776:F776> type=cellIs formula=['0'] color=FFB7E1CD pri=285
+  range=<ConditionalFormatting C776:F776> type=cellIs formula=['0'] color=FFB7E1CD pri=286
+  range=<ConditionalFormatting C776:F776> type=cellIs formula=['0'] color=FFB7E1CD pri=287
+  range=<ConditionalFormatting A776> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=288
+  range=<ConditionalFormatting A775> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=289
+  range=<ConditionalFormatting D773> type=expression formula=['AND(ISNUMBER(D773),TRUNC(D773)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=290
+  range=<ConditionalFormatting B775 D772> type=cellIs formula=['0'] color=FFB7E1CD pri=291
+  range=<ConditionalFormatting D772> type=expression formula=['AND(ISNUMBER(D772),TRUNC(D772)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=292
+  range=<ConditionalFormatting D771> type=expression formula=['AND(ISNUMBER(D771),TRUNC(D771)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=293
+  range=<ConditionalFormatting F304 O304 S304> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=294
+  range=<ConditionalFormatting D770> type=expression formula=['AND(ISNUMBER(D770),TRUNC(D770)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=295
+  range=<ConditionalFormatting D769> type=expression formula=['AND(ISNUMBER(D769),TRUNC(D769)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=296
+  range=<ConditionalFormatting D768> type=expression formula=['AND(ISNUMBER(D768),TRUNC(D768)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=297
+  range=<ConditionalFormatting A728:E728 C289 M289 O289> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=298
+  range=<ConditionalFormatting B519 C767> type=cellIs formula=['0'] color=FFB7E1CD pri=299
+  range=<ConditionalFormatting C767> type=cellIs formula=['0'] color=FFB7E1CD pri=300
+  range=<ConditionalFormatting C767> type=cellIs formula=['0'] color=FFB7E1CD pri=301
+  range=<ConditionalFormatting A767:B767> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=302
+  range=<ConditionalFormatting B440 B443 D425:D432 D441:D443 D766> type=expression formula=['AND(ISNUMBER(D425),TRUNC(D425)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=303
+  range=<ConditionalFormatting B706 B765> type=cellIs formula=['0'] color=FFB7E1CD pri=304
+  range=<ConditionalFormatting B765> type=cellIs formula=['0'] color=FFB7E1CD pri=305
+  range=<ConditionalFormatting B765> type=cellIs formula=['0'] color=FFB7E1CD pri=306
+  range=<ConditionalFormatting A720 A765> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=307
+  range=<ConditionalFormatting B763> type=cellIs formula=['0'] color=FFB7E1CD pri=308
+  range=<ConditionalFormatting B763> type=cellIs formula=['0'] color=FFB7E1CD pri=309
+  range=<ConditionalFormatting B763> type=cellIs formula=['0'] color=FFB7E1CD pri=310
+  range=<ConditionalFormatting B764> type=cellIs formula=['0'] color=FFB7E1CD pri=311
+  range=<ConditionalFormatting B764> type=cellIs formula=['0'] color=FFB7E1CD pri=312
+  range=<ConditionalFormatting B764> type=cellIs formula=['0'] color=FFB7E1CD pri=313
+  range=<ConditionalFormatting B761> type=cellIs formula=['0'] color=FFB7E1CD pri=314
+  range=<ConditionalFormatting B761> type=cellIs formula=['0'] color=FFB7E1CD pri=315
+  range=<ConditionalFormatting B761> type=cellIs formula=['0'] color=FFB7E1CD pri=316
+  range=<ConditionalFormatting A761> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=317
+  range=<ConditionalFormatting B249> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=318
+  range=<ConditionalFormatting B248> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=319
+  range=<ConditionalFormatting B247> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=320
+  range=<ConditionalFormatting D760> type=expression formula=['AND(ISNUMBER(D760),TRUNC(D760)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=321
+  range=<ConditionalFormatting D757> type=expression formula=['AND(ISNUMBER(D757),TRUNC(D757)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=322
+  range=<ConditionalFormatting D756> type=expression formula=['AND(ISNUMBER(D756),TRUNC(D756)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=323
+  range=<ConditionalFormatting A758:C758 B727:D727 O234:O235 O237:O240 O242> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=324
+  range=<ConditionalFormatting B226> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=325
+  range=<ConditionalFormatting D752> type=expression formula=['AND(ISNUMBER(D752),TRUNC(D752)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=326
+  range=<ConditionalFormatting D750:D751> type=expression formula=['AND(ISNUMBER(D750),TRUNC(D750)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=327
+  range=<ConditionalFormatting B440 B443 B517 B747 C758 D326 D425:D432 D441:D443 D710> type=cellIs formula=['0'] color=FFB7E1CD pri=328
+  range=<ConditionalFormatting B747> type=cellIs formula=['0'] color=FFB7E1CD pri=329
+  range=<ConditionalFormatting B747> type=cellIs formula=['0'] color=FFB7E1CD pri=330
+  range=<ConditionalFormatting B745> type=cellIs formula=['0'] color=FFB7E1CD pri=331
+  range=<ConditionalFormatting B745> type=cellIs formula=['0'] color=FFB7E1CD pri=332
+  range=<ConditionalFormatting B745> type=cellIs formula=['0'] color=FFB7E1CD pri=333
+  range=<ConditionalFormatting C742> type=cellIs formula=['0'] color=FFB7E1CD pri=334
+  range=<ConditionalFormatting C742> type=cellIs formula=['0'] color=FFB7E1CD pri=335
+  range=<ConditionalFormatting C742> type=cellIs formula=['0'] color=FFB7E1CD pri=336
+  range=<ConditionalFormatting A742:B742 M220 U220> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=337
+  range=<ConditionalFormatting B210> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=338
+  range=<ConditionalFormatting B209> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=339
+  range=<ConditionalFormatting B730 D743:D744> type=expression formula=['AND(ISNUMBER(B730),TRUNC(B730)<EDATE(TODAY(),-1)+1)'] color=FFFF0000 pri=340
+  range=<ConditionalFormatting C726:D727> type=cellIs formula=['0'] color=FFB7E1CD pri=341
+  range=<ConditionalFormatting C726:C727> type=cellIs formula=['0'] color=FFB7E1CD pri=342
+  range=<ConditionalFormatting C726:C727> type=cellIs formula=['0'] color=FFB7E1CD pri=343
+  range=<ConditionalFormatting C725> type=cellIs formula=['0'] color=FFB7E1CD pri=344
+  range=<ConditionalFormatting C725> type=cellIs formula=['0'] color=FFB7E1CD pri=345
+  range=<ConditionalFormatting C725> type=cellIs formula=['0'] color=FFB7E1CD pri=346
+  range=<ConditionalFormatting C724> type=cellIs formula=['0'] color=FFB7E1CD pri=347
+  range=<ConditionalFormatting C724> type=cellIs formula=['0'] color=FFB7E1CD pri=348
+  range=<ConditionalFormatting C724> type=cellIs formula=['0'] color=FFB7E1CD pri=349
+  range=<ConditionalFormatting C723> type=cellIs formula=['0'] color=FFB7E1CD pri=350
+  range=<ConditionalFormatting C723> type=cellIs formula=['0'] color=FFB7E1CD pri=351
+  range=<ConditionalFormatting C723> type=cellIs formula=['0'] color=FFB7E1CD pri=352
+  range=<ConditionalFormatting A723:C723> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=353
+  range=<ConditionalFormatting C721:C722> type=cellIs formula=['0'] color=FFB7E1CD pri=354
+  range=<ConditionalFormatting C721:C722> type=cellIs formula=['0'] color=FFB7E1CD pri=355
+  range=<ConditionalFormatting C721:C722> type=cellIs formula=['0'] color=FFB7E1CD pri=356
+  range=<ConditionalFormatting A721:C722> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=357
+  range=<ConditionalFormatting B716:B717 B720> type=cellIs formula=['0'] color=FFB7E1CD pri=358
+  range=<ConditionalFormatting B716:B717 B720> type=cellIs formula=['0'] color=FFB7E1CD pri=359
+  range=<ConditionalFormatting B716:B717 B720> type=cellIs formula=['0'] color=FFB7E1CD pri=360
+  range=<ConditionalFormatting B714> type=cellIs formula=['0'] color=FFB7E1CD pri=361
+  range=<ConditionalFormatting B714> type=cellIs formula=['0'] color=FFB7E1CD pri=362
+  range=<ConditionalFormatting B714> type=cellIs formula=['0'] color=FFB7E1CD pri=363
+  range=<ConditionalFormatting B713> type=cellIs formula=['0'] color=FFB7E1CD pri=364
+  range=<ConditionalFormatting B713> type=cellIs formula=['0'] color=FFB7E1CD pri=365
+  range=<ConditionalFormatting B713> type=cellIs formula=['0'] color=FFB7E1CD pri=366
+  range=<ConditionalFormatting B704:B706 B710> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=367
+  range=<ConditionalFormatting A703:A706 A710> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=368
+  range=<ConditionalFormatting B700:B702> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=369
+  range=<ConditionalFormatting A700:A702 B693> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=370
+  range=<ConditionalFormatting A693 B692> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=371
+  range=<ConditionalFormatting B680 C700:C702> type=cellIs formula=['0'] color=FFB7E1CD pri=372
+  range=<ConditionalFormatting B680> type=cellIs formula=['0'] color=FFB7E1CD pri=373
+  range=<ConditionalFormatting B680> type=cellIs formula=['0'] color=FFB7E1CD pri=374
+  range=<ConditionalFormatting B679> type=cellIs formula=['0'] color=FFB7E1CD pri=375
+  range=<ConditionalFormatting B679> type=cellIs formula=['0'] color=FFB7E1CD pri=376
+  range=<ConditionalFormatting B679> type=cellIs formula=['0'] color=FFB7E1CD pri=377
+  range=<ConditionalFormatting A691:B692 C691> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=378
+  range=<ConditionalFormatting A673:C673 B670:C670> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=379
+  range=<ConditionalFormatting A670 B663> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=380
+  range=<ConditionalFormatting A663 B659> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=381
+  range=<ConditionalFormatting A659> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=382
+  range=<ConditionalFormatting A650:C650> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=383
+  range=<ConditionalFormatting A644:C644> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=384
+  range=<ConditionalFormatting B641> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=385
+  range=<ConditionalFormatting B638> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=386
+  range=<ConditionalFormatting A638 B637> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=387
+  range=<ConditionalFormatting A637> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=388
+  range=<ConditionalFormatting A634:C634> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=389
+  range=<ConditionalFormatting A627:C627 E155> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=390
+  range=<ConditionalFormatting B626> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=391
+  range=<ConditionalFormatting A625:C625> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=392
+  range=<ConditionalFormatting C624> type=cellIs formula=['0'] color=FFB7E1CD pri=393
+  range=<ConditionalFormatting C624> type=cellIs formula=['0'] color=FFB7E1CD pri=394
+  range=<ConditionalFormatting C624> type=cellIs formula=['0'] color=FFB7E1CD pri=395
+  range=<ConditionalFormatting B622> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=396
+  range=<ConditionalFormatting B621> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=397
+  range=<ConditionalFormatting A620:B621 C620> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=398
+  range=<ConditionalFormatting A618:C618> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=399
+  range=<ConditionalFormatting B610> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=400
+  range=<ConditionalFormatting B608> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=401
+  range=<ConditionalFormatting B607> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=402
+  range=<ConditionalFormatting B606> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=403
+  range=<ConditionalFormatting B604:B605> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=404
+  range=<ConditionalFormatting B600> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=405
+  range=<ConditionalFormatting B594> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=406
+  range=<ConditionalFormatting A592:C592> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=407
+  range=<ConditionalFormatting A591:C591> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=408
+  range=<ConditionalFormatting A589:C589> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=409
+  range=<ConditionalFormatting A588:C588> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=410
+  range=<ConditionalFormatting A587:C587> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=411
+  range=<ConditionalFormatting A585:C585> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=412
+  range=<ConditionalFormatting A577:C578> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=413
+  range=<ConditionalFormatting A576:C576> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=414
+  range=<ConditionalFormatting A575:C575 A595:C595 A597 A600:C600 A604:B608 A610:B610 A613 A615:B617 A621:B624 A626:B626 A630:B634 A640:B641 A649:C649 A651:C651 B597:C598 B612:C613 B654:C657 C616:C617 C623 C634 C640> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=415
+  range=<ConditionalFormatting A572:C572> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=416
+  range=<ConditionalFormatting A571:C571> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=417
+  range=<ConditionalFormatting A568:C570 B562> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=418
+  range=<ConditionalFormatting A559:C559 A561:B562 C561> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=419
+  range=<ConditionalFormatting A552:C552 A559:B559> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=420
+  range=<ConditionalFormatting A550:C550> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=421
+  range=<ConditionalFormatting A546:A548> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=422
+  range=<ConditionalFormatting B546:B548> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=423
+  range=<ConditionalFormatting A543:C545> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=424
+  range=<ConditionalFormatting A542:C542> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=425
+  range=<ConditionalFormatting A540:C541> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=426
+  range=<ConditionalFormatting A532:C534 A539:C539> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=427
+  range=<ConditionalFormatting A525:B527 A531:C531 C526:C527 E541> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=428
+  range=<ConditionalFormatting A520> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=429
+  range=<ConditionalFormatting A518:B519 C519> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=430
+  range=<ConditionalFormatting A522:A524> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=431
+
+======== St. George  Loose Attachments o
+  range=<ConditionalFormatting C211:E211 E224:E225> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=1
+  range=<ConditionalFormatting B175 B213 C159:C160 C163:C176 C179:C180 C184:C188 C190:C191 C194 C198 C205 C210 C212:C213 C215:C217 C219:C221 D159:E198 D201:D210 D212:E221 E205:E210 F219:I219> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=2
+  range=<ConditionalFormatting F6:I6 F8:I8 F10:I10 F12:I12 F29:I29 F36:I40 F42:I42 F45:I45 F47:I47 F52:I52 F55:I55 F58:I58 F60:I60 F64:I70 F82:I82 F84:I85 F95:I95 F104:I104 F107:I107 F111:I111 F116:I116 F120:I120 F124:I124 F128:I129 F132:I132 F134:I134 F136:I136 F145:I145 F148:I148 F152:I152 F154:I154 F156:I156 F158:I158 F160:I163 F172:I175 F177:I179 F198:I198 F205:I210 F213:I218 F221:I221 F224:G225 J164:Q164> type=cellIs formula=['0'] color=FFB7E1CD pri=3
+  range=<ConditionalFormatting F6:I6 F8:I8 F10:I10 F12:I12 F29:I29 F36:I40 F42:I42 F45:I45 F47:I47 F52:I52 F55:I55 F58:I58 F60:I60 F82:I82 F84:I85 F95:I95 F104:I104 F107:I107 F111:I111 F116:I116 F120:I120 F124:I124 F128:I129 F132:I132 F134:I134 F136:I136 F145:I145 F148:I148 F152:I152 F154:I154 F156:I156 F158:I158 F172:I175 F198:I198 F205:I210 F213:I218 J164:Q164> type=cellIs formula=['0'] color=FFB7E1CD pri=4
+  range=<ConditionalFormatting F6:I6 F8:I8 F10:I10 F12:I12 F29:I29 F36:I40 F42:I42 F45:I45 F47:I47 F52:I52 F55:I55 F58:I58 F60:I60 F82:I82 F84:I85 F95:I95 F104:I104 F107:I107 F111:I111 F116:I116 F120:I120 F124:I124 F128:I129 F132:I132 F134:I134 F136:I136 F145:I145 F148:I148 F152:I152 F154:I154 F156:I156 F158:I158 F172:I175 F198:I198 F205:I210 F213:I218 J164:Q164> type=cellIs formula=['0'] color=FFB7E1CD pri=5
+
+======== Sandy Loose Attachments (old la
+  range=<ConditionalFormatting A604:D606 E352:E366 E377:F379 E381:E394 E396:E420 E429:F431 E433:E495 E497:F519 E521:F587 E590:E688 E767:F767 F352:F355 F366 F381:F420 F433:F472 F475:F495 F591:F688> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=1
+  range=<ConditionalFormatting F242 F249 F251 G9:K9 G11:K11 G16:L16 G25:K25 G27:K31 G33:K34 G55:K55 G61:K61 G102:K104 G112:K117 G132:K134 G137:K154 G240:G248 G250:K250 G252:K257 G259:K259 G261:K261 G268:K268 G270:K270 G298:K298 G302:K309 G345:K345 G352:K354 G363:K366 G377:K379 G381:H384 G389:I431 G434:H440 G442:H442 G460:K460 G470:K472 G475:K527 G529:H727 G729:H742 G758:K759 G767:K767 H240:K241 H243:K248 I381:K386 I434:K442 I529:J737 I739:J742 I765 I783:K784 J57:K57 J390:J397 J399:J431 K389:K394 K396:K431 K529:K742 K765 L389:M389 L395 L398:M398 L443:M453> type=cellIs formula=['0'] color=FFB7E1CD pri=2
+  range=<ConditionalFormatting F242 F249 F251 G9:K9 G11:K11 G16:L16 G25:K25 G27:K31 G33:K34 G55:K55 G61:K61 G102:K104 G112:K117 G132:K134 G137:K154 G240:G248 G250:K250 G252:K257 G259:K259 G261:K261 G268:K268 G270:K270 G298:K298 G302:K309 G345:K345 G352:K354 G363:K366 G377:K379 G381:H384 G389:I431 G434:H440 G442:H442 G460:K460 G470:K472 G475:K519 G521:K527 G529:K587 G590:H727 G729:H742 G758:K759 G767:K767 H240:K241 H243:K248 I381:K386 I434:K442 I590:J737 I739:J742 I765 I783:K784 J57:K57 J390:J397 J399:J431 K389:K394 K396:K431 K590:K742 K765 L389:M389 L395 L398:M398 L443:M453> type=cellIs formula=['0'] color=FFB7E1CD pri=3
+  range=<ConditionalFormatting F242 F249 F251 G9:K9 G11:K11 G16:L16 G25:K25 G27:K31 G33:K34 G55:K55 G61:K61 G102:K104 G112:K117 G132:K134 G137:K154 G240:G248 G250:K250 G252:K257 G259:K259 G261:K261 G268:K268 G270:K270 G298:K298 G302:K309 G345:K345 G352:K354 G363:K366 G377:K379 G381:H384 G389:I431 G434:H440 G442:H442 G460:K460 G470:K472 G475:K519 G521:K527 G529:K587 G590:H727 G729:H742 G758:K759 G767:K767 H240:K241 H243:K248 I381:K386 I434:K442 I590:J737 I739:J742 I765 I783:K784 J57:K57 J390:J397 J399:J431 K389:K394 K396:K431 K590:K742 K765 L389:M389 L395 L398:M398 L443:M453> type=cellIs formula=['0'] color=FFB7E1CD pri=4
+
+======== Sandy Equipment (old layout)
+  range=<ConditionalFormatting H85:K91 H93:H115 K219> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=1
+  range=<ConditionalFormatting H199:K199> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=2
+  range=<ConditionalFormatting H244:H248 I245:I248 J244:K248> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=3
+
+======== Springville Equipment (old layo
+  range=<ConditionalFormatting F79:F85 I89 L79:L81 L83:L85> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=1
+
+======== Springville Loose Attachments (
+  range=<ConditionalFormatting E170:F170 F173> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=1
+
+======== St George  Equipment (old layou
+  range=<ConditionalFormatting I116:L116> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=1
+  range=<ConditionalFormatting L78> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=2
+  range=<ConditionalFormatting L157> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=3
+  range=<ConditionalFormatting L80:L89> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=4
+  range=<ConditionalFormatting L120:L121> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=5
+
+======== St. George  Loose Attachments (
+  range=<ConditionalFormatting B177:B182 C177:C183 D177 D179:D182 E177:E183 F177:F179 F183> type=expression formula=['"COUNTIF"'] color=FFFF0000 pri=1
+  range=<ConditionalFormatting G6:K6 G8:K8 G11:I11 G16:K16 G18:K18 G20:K20 G22:K22 G44:K44 G47:K47 G56:K56 G59:K59 G61:K61 G101:K101 G108:K110 G116:K116 G120:K120 G122:K122 G130:K132 G140:K140 G167:K167 G169:H169 G177:H178 G180:K183 G207:G216 H185:H205 I31:K33 I53:K53 I178:K178 I207 I227:I235 J169:K169 K11> type=cellIs formula=['0'] color=FFB7E1CD pri=2
+  range=<ConditionalFormatting G6:K6 G8:K8 G11:I11 G16:K16 G18:K18 G20:K20 G22:K22 G44:K44 G47:K47 G56:K56 G59:K59 G61:K61 G101:K101 G108:K110 G116:K116 G120:K120 G122:K122 G130:K132 G140:K140 G167:K167 G169:H169 G177:H178 G180:K183 G207:G216 H185:H205 I31:K33 I53:K53 I178:K178 I207 I227:I235 J169:K169 K11> type=cellIs formula=['0'] color=FFB7E1CD pri=3
+  range=<ConditionalFormatting G6:K6 G8:K8 G11:I11 G16:K16 G18:K18 G20:K20 G22:K22 G44:K44 G47:K47 G56:K56 G59:K59 G61:K61 G101:K101 G108:K110 G116:K116 G120:K120 G122:K122 G130:K132 G140:K140 G167:K167 G169:H169 G177:H178 G180:K183 G207:G216 H185:H205 I31:K33 I53:K53 I178:K178 I207 I227:I235 J169:K169 K11> type=cellIs formula=['0'] color=FFB7E1CD pri=4

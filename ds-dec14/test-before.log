@@ -1,0 +1,96 @@
+
+> test
+> tsx --test tests/*.test.ts
+
+✔ unknown tool and county slugs return 404 and known slugs return 200 (5812.419601ms)
+✔ /api/health and /county-prices.csv return 200 without a trailing-slash redirect (38.746656ms)
+✔ canonical host redirects to apex https and keeps the path (1.204344ms)
+✖ calculator matches published contract math (1.478276ms)
+✔ county price csv keeps source urls, verification, and the public-record note (0.997833ms)
+✔ indexable descriptions are unique and self-canonical paths are apex-relative (1.567719ms)
+✖ Nov 9 contract file is merged without dropping older primary rows (0.784028ms)
+✔ canonical metadata, sitemap, and robots use the apex https origin (1.794445ms)
+✔ published source has no grok.me or non-apex site origin (2.764702ms)
+✔ missing pages stay out of the sitemap and do not get a canonical (0.591521ms)
+✔ dynamic routes reject unknown params and the not-found page stays out of the index (0.918655ms)
+✔ site copy avoids the banned descriptor (1.900542ms)
+✖ Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Briefpoint notes, list-vs-net, lastmod (0.548864ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 10
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6135.016016
+
+✖ failing tests:
+
+test at tests/site.test.ts:55:1
+✖ calculator matches published contract math (1.478276ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  10 !== 8
+  
+      at TestContext.<anonymous> (/workspace/ds-dec14/repo/tests/site.test.ts:64:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 10,
+    expected: 8,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/site.test.ts:123:1
+✖ Nov 9 contract file is merged without dropping older primary rows (0.784028ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Dec 14, 2026'
+  - 'Dec 7, 2026'
+         ^
+  
+      at TestContext.<anonymous> (/workspace/ds-dec14/repo/tests/site.test.ts:124:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Dec 14, 2026',
+    expected: 'Dec 7, 2026',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/site.test.ts:432:1
+✖ Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Briefpoint notes, list-vs-net, lastmod (0.548864ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Dec 14, 2026'
+  - 'Dec 7, 2026'
+         ^
+  
+      at TestContext.<anonymous> (/workspace/ds-dec14/repo/tests/site.test.ts:433:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Dec 14, 2026',
+    expected: 'Dec 7, 2026',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

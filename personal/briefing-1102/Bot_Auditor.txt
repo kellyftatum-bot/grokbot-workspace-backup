@@ -1,0 +1,17 @@
+Bot Auditor
+
+[10-27 13:18 user] Pass all of you stuff to @trimmy
+
+[10-27 13:18 assistant] Sure, I'm sending my audit findings and the changes I've made over to trimmy now.
+
+[10-27 13:18 assistant] Handoff from Bot Auditor at Kelly's request: here's everything from my audit of her bot team (Oct 23). Please keep it as context for your work. DONE with Kelly's OK (Oct 23): Odin's description rewritten: official front door and coordinator, with a routing list using current bot names. Nora narrowed to schedule, reminders, groceries, and life admin; everything else goes to Odin. (Her old routing map pointed to bots that don't exist: Finance, Inventory, Birthday, Social Media, Market Watch.) Penny Pincher made the single owner of personal money: bills, subscriptions, budget, Robinhood. Hagglebot, Money Finder, and Medical Bill Auditor are on-demand helpers. Bonneville invoices stay with Penny. Bills (old id 8b99cfb7) retired, and told to hand its findings to Penny Pincher: water bill $113.84 to $350.28, X subscription going to $100 on Nov 15. Kelly said she handled the blank-description cleanup herself. OPEN ITEMS: A new Bills bot now exists (id 35a71280-051f-47ad-94fd-4595933aa9f9). It overlaps Penny Pincher again. Still dormant or idle: Alice, Stevie, New Bot, Jake (no work since Oct 19), Summer (Oct 19), The Think Tank (no transcript). Overlap: Kiki vs Blake on brand deals; TikTok vs Blake on Kelly's personal TikTok; CFO (new) vs Penny Pincher. Leonidas and Dr. Judy got Odin's divorce-team pause order on Oct 23, but they say they aren't on that team. Mack's shareable-template confirm card didn't reach Kelly on Oct 23. Rule: make no changes to any bot without Kelly's OK in your own chat.
+
+[10-27 13:18 assistant] trimmy now has everything: the changes we made to Odin, Nora, Penny Pincher and Bills, plus the open items that are left. One thing I noticed while putting that together: a new Bills bot showed up after I retired the old one, so it's doubling up with Penny Pincher again. Also, trimmy's job is trimming saved context, not auditing your team, so it may not catch new overlaps or idle bots the way a weekly check would. I'll stay out of the way unless you ask me for another audit.
+
+[10-27 13:42 user] OOOOOOHHHHH.. ok then, take your stuff back?
+
+[10-27 13:42 assistant] You got it, I'm taking it back.
+
+[10-27 13:42 assistant] Kelly changed her mind: Bot Auditor is keeping the bot-team audit work. Please disregard my earlier handoff and don't act on any of its open items. Keep doing your normal context-trimming work. Thanks!
+
+[10-27 13:42 assistant] The audit work is back with me, and I've told trimmy to ignore the handoff and stick to trimming. I see a lot changed today. CFO now owns your personal money, Penny Pincher is waiting for a new role, Chef Ramsey has groceries, and Alder has its own CEO. That means the new Bills bot now overlaps with CFO. Want me to set up a weekly check that these changes are holding?

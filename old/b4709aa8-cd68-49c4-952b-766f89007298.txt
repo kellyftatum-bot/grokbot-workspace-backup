@@ -1,0 +1,1451 @@
+{
+  "threads": [
+    {
+      "id": "1a154212f2981b5f",
+      "messages": [
+        {
+          "id": "1a154212f2981b5f",
+          "snippet": "Order #6769 Thank you for your purchase! We&#39;re getting your order ready to be shipped. We will notify you when it has been sent. View your order or Visit our store Order summary The Flo Caddy × 1",
+          "subject": "Order #6769 confirmed",
+          "sender": "support@babbleroo.shop",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-10-19T12:27:02Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a154212f2981b5f",
+          "historyId": "449968",
+          "internalDate": "1792412822000",
+          "sizeEstimate": 43088,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1879481068643949407|msg-f:1879481068643949407"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1879481068643949407",
+      "messageCount": 1
+    },
+    {
+      "id": "1a15315224fd8efe",
+      "messages": [
+        {
+          "id": "1a15315224fd8efe",
+          "snippet": "Awin You are invited! Hi Chaos.in.a.camper, Eydology has invited you to partner with them. Before you accept, review the attached terms and conditions for this program. These cover the rules and",
+          "subject": "Eydology has invited you to join their program",
+          "sender": "help@awin.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-10-19T07:34:15Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a15315224fd8efe",
+          "historyId": "450323",
+          "internalDate": "1792395255000",
+          "sizeEstimate": 55043,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1879462648374726398|msg-f:1879462648374726398"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1879462648374726398",
+      "messageCount": 1
+    },
+    {
+      "id": "1a136728a1d88b1d",
+      "messages": [
+        {
+          "id": "1a136728a1d88b1d",
+          "snippet": "Testosterone isn&#39;t just a men&#39;s hormone. Here&#39;s why it deserves a place in women&#39;s health conversations.",
+          "subject": "Kelly, Let's Talk About Testosterone. Yes, for Women. 🫆",
+          "sender": "info@joiandblokesmarketing.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-10-13T17:58:06Z",
+          "labelIds": [
+            "CATEGORY_PROMOTIONS",
+            "INBOX"
+          ],
+          "threadId": "1a136728a1d88b1d",
+          "historyId": "436488",
+          "internalDate": "1791914286000",
+          "sizeEstimate": 64960,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1878958893755304733|msg-f:1878958893755304733"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1878958893755304733",
+      "messageCount": 1
+    },
+    {
+      "id": "19ea9026b6399674",
+      "messages": [
+        {
+          "id": "19ff6a9eebf9a94a",
+          "snippet": "Hey! Here are some photos! I&#39;m working on some more stuff too... Also, I am in love with this clothing line, the pants hug in all the right places, the clothing is thick and durable.. very good",
+          "subject": "Re: Off The Grid Surplus Opportunity - Getting Started",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "marty@offthegridsurplus.com"
+          ],
+          "date": "2026-08-12T15:49:19Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "19ea9026b6399674",
+          "historyId": "419101",
+          "internalDate": "1786549759000",
+          "sizeEstimate": 26661558,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-a:r349108543931386936|msg-a:r3920485669734513171"
+        },
+        {
+          "id": "1a0e9f6a2c53e3cb",
+          "snippet": "Hey Kelly! My apologies; this got buried in my inbox, and I just saw them. These are great! I do want to ask where you got the design for the logo I see on your mug and truck as I am not familiar with",
+          "subject": "Re: Off The Grid Surplus Opportunity - Getting Started",
+          "sender": "marty@offthegridsurplus.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-09-28T21:40:37Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "19ea9026b6399674",
+          "historyId": "419101",
+          "internalDate": "1790631637000",
+          "sizeEstimate": 27802,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-a:r349108543931386936|msg-f:1877613373019120587"
+        },
+        {
+          "id": "1a0f8c105c9981de",
+          "snippet": "Oh, you don&#39;t like it do you? I&#39;m sorry, I will remove it, it is just something I created to help make an impression, I should have asked. On Mon, Sep 28, 2026 at 3:40 PM Marty O &lt;marty@",
+          "subject": "Re: Off The Grid Surplus Opportunity - Getting Started",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "marty@offthegridsurplus.com"
+          ],
+          "date": "2026-10-01T18:36:34Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "19ea9026b6399674",
+          "historyId": "425396",
+          "internalDate": "1790879794000",
+          "sizeEstimate": 22031,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-a:r349108543931386936|msg-a:r-4105167014637939663"
+        },
+        {
+          "id": "1a117e7e75c45fcb",
+          "snippet": "Hey Kelly, No worries! I have attached a logo file for you to use if you like! Best, -Martin On Thu, Oct 1, 2026 at 12:36 PM Kelly Ferguson &lt;chaos.in.a.camper@gmail.com&gt; wrote: Oh, you don&#39;t",
+          "subject": "Re: Off The Grid Surplus Opportunity - Getting Started",
+          "sender": "marty@offthegridsurplus.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-10-07T19:47:02Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "19ea9026b6399674",
+          "historyId": "419101",
+          "internalDate": "1791402422000",
+          "sizeEstimate": 64119,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-a:r349108543931386936|msg-f:1878421601196990411"
+        },
+        {
+          "id": "1a11c7c13dbb5b38",
+          "snippet": "Awesome, thank you so much! I will work on this and send you some updates. On Wed, Oct 7, 2026 at 1:47 PM Marty O &lt;marty@offthegridsurplus.com&gt; wrote: Hey Kelly, No worries! I have attached a",
+          "subject": "Re: Off The Grid Surplus Opportunity - Getting Started",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "marty@offthegridsurplus.com"
+          ],
+          "date": "2026-10-08T17:07:35Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "19ea9026b6399674",
+          "historyId": "420736",
+          "internalDate": "1791479255000",
+          "sizeEstimate": 23984,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-a:r349108543931386936|msg-a:r-7061900172145252142"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-a:r349108543931386936",
+      "messageCount": 15
+    },
+    {
+      "id": "1a10fcaba7c30dda",
+      "messages": [
+        {
+          "id": "1a10fcaba7c30dda",
+          "snippet": "Hi Kelly, Welcome to the BabbleRoo family! We&#39;re so excited to have you on board and can&#39;t wait to see how you bring our bags to life for your audience. 💛 Here&#39;s what happens next: 🎁",
+          "subject": "Congratulations, you're officially a BabbleRoo Creator!",
+          "sender": "notifications@outreach.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-10-06T05:58:26Z",
+          "labelIds": [
+            "CATEGORY_PROMOTIONS",
+            "IMPORTANT",
+            "INBOX"
+          ],
+          "threadId": "1a10fcaba7c30dda",
+          "historyId": "419855",
+          "internalDate": "1791266306000",
+          "sizeEstimate": 18941,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1878278858797682138|msg-f:1878278858797682138"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1878278858797682138",
+      "messageCount": 1
+    },
+    {
+      "id": "1a104d0c1186ab80",
+      "messages": [
+        {
+          "id": "1a104d0c1186ab80",
+          "snippet": "Awin Dear Kelly Ferguson, You are now approved onto the Yiwu Rock Sports Goods Co., Ltd. Affiliate program! To view the profile simply click on the following link: https://ui.awin.com/affiliate/2920211",
+          "subject": "Membership active with advertiser Yiwu Rock Sports Goods Co., Ltd. (aid: 58007)",
+          "sender": "no-reply@awin.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-10-04T02:49:11Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a104d0c1186ab80",
+          "historyId": "401739",
+          "internalDate": "1791082151000",
+          "sizeEstimate": 14721,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1878085758842481536|msg-f:1878085758842481536"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1878085758842481536",
+      "messageCount": 1
+    },
+    {
+      "id": "1a104c6d9da26f6d",
+      "messages": [
+        {
+          "id": "1a104c6d9da26f6d",
+          "snippet": "Awin You are invited! Hi Chaos.in.a.camper, Yiwu Rock Sports Goods Co., Ltd. has invited you to partner with them. Before you accept, review the attached terms and conditions for this program. These",
+          "subject": "Yiwu Rock Sports Goods Co., Ltd. has invited you to join their program",
+          "sender": "help@awin.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-10-04T02:38:22Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a104c6d9da26f6d",
+          "historyId": "401893",
+          "internalDate": "1791081502000",
+          "sizeEstimate": 69905,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1878085078293311341|msg-f:1878085078293311341"
+        },
+        {
+          "id": "1a104f909db567dd",
+          "snippet": "Hi ROCKBROS Team, Thank you for reaching out! I&#39;d love to join the ROCKBROS Awin program and explore a partnership with the brand. My content focuses on camping, outdoor adventures, RV travel,",
+          "subject": "Re: Yiwu Rock Sports Goods Co., Ltd. has invited you to join their program",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "help@awin.com"
+          ],
+          "date": "2026-10-04T03:33:11Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a104c6d9da26f6d",
+          "historyId": "403135",
+          "internalDate": "1791084791000",
+          "sizeEstimate": 18755,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1878085078293311341|msg-a:r5475159067487144091"
+        },
+        {
+          "id": "1a104f94b5621018",
+          "snippet": "Your message to help@awin.com couldn&#39;t be delivered. The group help only accepts messages from people in its organization or on its allowed senders list, and your email address isn&#39;t on the",
+          "subject": "Undeliverable: Re: Yiwu Rock Sports Goods Co., Ltd. has invited you to join their program",
+          "sender": "postmaster@zanox.onmicrosoft.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-10-04T03:33:26Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a104c6d9da26f6d",
+          "historyId": "401893",
+          "internalDate": "1791084806000",
+          "sizeEstimate": 86520,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1878085078293311341|msg-f:1878088544730353688"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1878085078293311341",
+      "messageCount": 3
+    },
+    {
+      "id": "1a0ec4d0ddd162cf",
+      "messages": [
+        {
+          "id": "1a0ec4d0ddd162cf",
+          "snippet": "Hi Kelly, We loved your content and think your audience would love BabbleRoo — bags built for parents, parents-to-be, and anyone on the go with little ones. With 2M+ units sold worldwide, we&#39;re",
+          "subject": "Free BabbleRoo Bag + 20% Commission — Interested?",
+          "sender": "notifications@outreach.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-09-29T08:34:26Z",
+          "labelIds": [
+            "CATEGORY_PROMOTIONS",
+            "IMPORTANT",
+            "INBOX"
+          ],
+          "threadId": "1a0ec4d0ddd162cf",
+          "historyId": "410272",
+          "internalDate": "1790670866000",
+          "sizeEstimate": 13776,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1877654496013804239|msg-f:1877654496013804239"
+        },
+        {
+          "id": "1a0f8ccaa7e2684b",
+          "snippet": "Hi Siti, Thank you so much for reaching out! I&#39;d love to work with BabbleRoo and participate in the Free Sample + 20% Commission campaign. I especially like that BabbleRoo&#39;s bags are designed",
+          "subject": "Re: Free BabbleRoo Bag + 20% Commission — Interested?",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "siti@babbleroo.shop"
+          ],
+          "date": "2026-10-01T18:49:17Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a0ec4d0ddd162cf",
+          "historyId": "410272",
+          "internalDate": "1790880557000",
+          "sizeEstimate": 14804,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1877654496013804239|msg-a:r-3696627853144568221"
+        },
+        {
+          "id": "1a0f8d27e9a070d7",
+          "snippet": "I have applied via impact. On Thu, Oct 1, 2026 at 12:49 PM Kelly Ferguson &lt;chaos.in.a.camper@gmail.com&gt; wrote: Hi Siti, Thank you so much for reaching out! I&#39;d love to work with BabbleRoo and",
+          "subject": "Re: Free BabbleRoo Bag + 20% Commission — Interested?",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "siti@babbleroo.shop"
+          ],
+          "date": "2026-10-01T18:55:40Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a0ec4d0ddd162cf",
+          "historyId": "410272",
+          "internalDate": "1790880940000",
+          "sizeEstimate": 15634,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1877654496013804239|msg-a:r-5573100800745619108"
+        },
+        {
+          "id": "1a10f3875aafbe12",
+          "snippet": "Hi Kelly, Thanks for letting me know. I&#39;ve received your application and will review it shortly. I&#39;ll be in touch soon with the next steps! Best, Siti On Fri, 2 Oct 2026 at 02:55, Kelly",
+          "subject": "Re: Free BabbleRoo Bag + 20% Commission — Interested?",
+          "sender": "siti@babbleroo.shop",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-10-06T03:18:28Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a0ec4d0ddd162cf",
+          "historyId": "410272",
+          "internalDate": "1791256708000",
+          "sizeEstimate": 23373,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1877654496013804239|msg-f:1878268807281098258"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1877654496013804239",
+      "messageCount": 4
+    },
+    {
+      "id": "1a0aab8a4b5a9426",
+      "messages": [
+        {
+          "id": "1a0ca53fe82ec804",
+          "snippet": "Hi Inês, That sounds like a great arrangement! I&#39;d love to move forward with this and am happy to provide the content and Amazon reviews for both models. What details do you need from me to get",
+          "subject": "Re: Shifter & Trekker Wide - Pre Order | Ready to Promote",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "ines@8000kicks.com"
+          ],
+          "date": "2026-09-22T18:14:57Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a0aab8a4b5a9426",
+          "historyId": "418393",
+          "internalDate": "1790100897000",
+          "sizeEstimate": 21966,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1876500805211296806|msg-a:r7365273794560750624"
+        },
+        {
+          "id": "1a0cedabbcd339f8",
+          "snippet": "Hi Kelly! That&#39;s great, we&#39;re really excited to move forward with this! To get everything ready, could you please send me the following details for both the Shifter and the Trekker Wide?",
+          "subject": "Re: Shifter & Trekker Wide - Pre Order | Ready to Promote",
+          "sender": "ines@8000kicks.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-09-23T15:20:24Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a0aab8a4b5a9426",
+          "historyId": "418393",
+          "internalDate": "1790176824000",
+          "sizeEstimate": 31775,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1876500805211296806|msg-f:1877136466569804280"
+        },
+        {
+          "id": "1a0cf045b27c8f16",
+          "snippet": "Preferred size and color for each model - Shifter Size 8 Dark Green / Trekker size 8 Beige Full shipping address - Kelly Ferguson 3790 W. 3200 S., West Valley City, UT 84120 Phone number for the",
+          "subject": "Re: Shifter & Trekker Wide - Pre Order | Ready to Promote",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "ines@8000kicks.com"
+          ],
+          "date": "2026-09-23T16:06:04Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a0aab8a4b5a9426",
+          "historyId": "418393",
+          "internalDate": "1790179564000",
+          "sizeEstimate": 27616,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1876500805211296806|msg-a:r-9120863252093878756"
+        },
+        {
+          "id": "1a11ba8ed354c708",
+          "snippet": "Hi Kelly, We were registering everything and noticed that some information was not clear. Regarding the size 8, could you please confirm whether you mean US Women&#39;s 8 (EU 38) or US Men&#39;s 8 (EU",
+          "subject": "Re: Shifter & Trekker Wide - Pre Order | Ready to Promote",
+          "sender": "ines@8000kicks.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-10-08T13:16:45Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a0aab8a4b5a9426",
+          "historyId": "418393",
+          "internalDate": "1791465405000",
+          "sizeEstimate": 35986,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1876500805211296806|msg-f:1878487642183878408"
+        },
+        {
+          "id": "1a11c7b8a5c951a9",
+          "snippet": "Oh I apologize, 8 in womens. On Thu, Oct 8, 2026 at 7:16 AM Inês Piteira &lt;ines@8000kicks.com&gt; wrote: Hi Kelly, We were registering everything and noticed that some information was not clear.",
+          "subject": "Re: Shifter & Trekker Wide - Pre Order | Ready to Promote",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "ines@8000kicks.com"
+          ],
+          "date": "2026-10-08T17:07:00Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a0aab8a4b5a9426",
+          "historyId": "420737",
+          "internalDate": "1791479220000",
+          "sizeEstimate": 30333,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1876500805211296806|msg-a:r-1547107027749148161"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1876500805211296806",
+      "messageCount": 8
+    },
+    {
+      "id": "1a0814f0d16512bf",
+      "messages": [
+        {
+          "id": "1a0814f0d16512bf",
+          "snippet": "Awin Hi Kelly Ferguson, Welcome to the WILDGUARDER Affiliate Programme. We are pleased to have you join us as an approved publisher. WILDGUARDER is an outdoor optics brand focused on night vision",
+          "subject": "Welcome to WILDGUARDER – Promote Night Vision Gear",
+          "sender": "no-reply@awin.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-09-08T13:57:16Z",
+          "labelIds": [
+            "CATEGORY_PROMOTIONS",
+            "INBOX"
+          ],
+          "threadId": "1a0814f0d16512bf",
+          "historyId": "330609",
+          "internalDate": "1788875836000",
+          "sizeEstimate": 16819,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875772269337580223|msg-f:1875772269337580223"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875772269337580223",
+      "messageCount": 1
+    },
+    {
+      "id": "1a05e17d576eca8c",
+      "messages": [
+        {
+          "id": "1a05e17d576eca8c",
+          "snippet": "Hi, Welcome to the ZBANX Creator Community! ❤️ 🎉 You&#39;re ready to get started! 💰 Your first POI video = $8 We&#39;re currently offering Ready to Post opportunities. To qualify: ⏱️ Video must be 20+",
+          "subject": "🎉 Welcome to ZBANX — Your First POI Video Can Earn $8",
+          "sender": "joanna@mg.zbx-message.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-09-01T17:50:12Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a05e17d576eca8c",
+          "historyId": "302125",
+          "internalDate": "1788285012000",
+          "sizeEstimate": 1792761,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875152748323719820|msg-f:1875152748323719820"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875152748323719820",
+      "messageCount": 1
+    },
+    {
+      "id": "1a05dd31bb59846f",
+      "messages": [
+        {
+          "id": "1a05dd31bb59846f",
+          "snippet": "Hi ,Great to hear you&#39;re interested! 😊 🎉 We&#39;re excited to welcome you to the ZBANX Creator Community! We&#39;re currently working with creators on Hotels, Attractions, Dine-In, Travel, and",
+          "subject": "You can Say Yes!",
+          "sender": "joanna@mg.zbx-message.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-09-01T16:35:08Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a05dd31bb59846f",
+          "historyId": "301673",
+          "internalDate": "1788280508000",
+          "sizeEstimate": 2312229,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875148025536021615|msg-f:1875148025536021615"
+        },
+        {
+          "id": "1a05dd7727879e52",
+          "snippet": "1️⃣ Your TikTok username - chaos_in_a_camper 2️⃣ Your preferred contact method - email 3️⃣ Your city/state and Zip code - Salt Lake City UT 84120 On Tue, Sep 1, 2026 at 10:35 AM joanna &lt;joanna@mg.",
+          "subject": "Re: You can Say Yes!",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "reply+aaaabevcqd5ktmeureoq@mg.zbx-message.com"
+          ],
+          "date": "2026-09-01T16:39:56Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a05dd31bb59846f",
+          "historyId": "302872",
+          "internalDate": "1788280796000",
+          "sizeEstimate": 10768,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875148025536021615|msg-a:r-2283716240849648210"
+        },
+        {
+          "id": "1a05dd93353c944a",
+          "snippet": "Hi ! we have already sent you an invitation — could you check your TikTok notifications to see if you&#39;ve received it? If not, no worries — I&#39;ll go ahead and resend the request from our side",
+          "subject": "Re: You can Say Yes!",
+          "sender": "joanna@mg.zbx-message.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-09-01T16:41:48Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a05dd31bb59846f",
+          "historyId": "301673",
+          "internalDate": "1788280908000",
+          "sizeEstimate": 738941,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875148025536021615|msg-f:1875148444192773194"
+        },
+        {
+          "id": "1a05ddf866891468",
+          "snippet": "I accepted, how do I let your admin know? On Tue, Sep 1, 2026 at 10:41 AM joanna &lt;joanna@mg.zbx-message.com&gt; wrote: Hi ! we have already sent you an invitation — could you check your TikTok",
+          "subject": "Re: You can Say Yes!",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "reply+aaaabgncqcfjrymureoq@mg.zbx-message.com"
+          ],
+          "date": "2026-09-01T16:48:45Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a05dd31bb59846f",
+          "historyId": "345096",
+          "internalDate": "1788281325000",
+          "sizeEstimate": 23668,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875148025536021615|msg-a:r-502802552708598076"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875148025536021615",
+      "messageCount": 4
+    },
+    {
+      "id": "1a05c5ab4998ac04",
+      "messages": [
+        {
+          "id": "1a05c5ab4998ac04",
+          "snippet": "Awin You are invited! Hi Chaos.in.a.camper, EasyClaw has invited you to partner with them. Before you accept, review the attached terms and conditions for this program. These cover the rules and",
+          "subject": "EasyClaw has invited you to join their program",
+          "sender": "help@awin.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-09-01T09:44:02Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a05c5ab4998ac04",
+          "historyId": "298858",
+          "internalDate": "1788255842000",
+          "sizeEstimate": 74549,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875122159334501380|msg-f:1875122159334501380"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875122159334501380",
+      "messageCount": 1
+    },
+    {
+      "id": "1a056a1ca4b0b8db",
+      "messages": [
+        {
+          "id": "1a056a1ca4b0b8db",
+          "snippet": "Dear Anker DE Affiliate Publisher, As part of our ongoing efforts to optimize our partnership and streamline our brand presence in the DE region, we are excited to share an important upgrade regarding",
+          "subject": "Action Required: Anker DE Affiliate Program is Moving from Impact to Awin!",
+          "sender": "notifications@outreach.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "ccRecipients": [
+            "helios.li@anker.com"
+          ],
+          "date": "2026-08-31T07:03:58Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a056a1ca4b0b8db",
+          "historyId": "293772",
+          "internalDate": "1788159838000",
+          "sizeEstimate": 13473,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875021491124353243|msg-f:1875021491124353243"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875021491124353243",
+      "messageCount": 1
+    },
+    {
+      "id": "1a055b0f711bd3e9",
+      "messages": [
+        {
+          "id": "1a055b0f711bd3e9",
+          "snippet": "Awin You are invited! Hi Chaos.in.a.camper, AMZCHEF ELECTRIC CO., LIMITED has invited you to partner with them. Before you accept, review the attached terms and conditions for this program. These cover",
+          "subject": "AMZCHEF ELECTRIC CO., LIMITED has invited you to join their program",
+          "sender": "help@awin.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-31T02:40:55Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a055b0f711bd3e9",
+          "historyId": "293846",
+          "internalDate": "1788144055000",
+          "sizeEstimate": 46944,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875004941749965801|msg-f:1875004941749965801"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1875004941749965801",
+      "messageCount": 1
+    },
+    {
+      "id": "1a050e80bb8102ca",
+      "messages": [
+        {
+          "id": "1a050e80bb8102ca",
+          "snippet": "Awin You are invited! Hi Chaos.in.a.camper, HelloSafe has invited you to partner with them. Before you accept, review the attached terms and conditions for this program. These cover the rules and",
+          "subject": "HelloSafe has invited you to join their program",
+          "sender": "help@awin.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-30T04:22:58Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a050e80bb8102ca",
+          "historyId": "293894",
+          "internalDate": "1788063778000",
+          "sizeEstimate": 51103,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874920765934076618|msg-f:1874920765934076618"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874920765934076618",
+      "messageCount": 1
+    },
+    {
+      "id": "1a03fb7f4e577626",
+      "messages": [
+        {
+          "id": "1a03fb7f4e577626",
+          "snippet": "Order #1200942 Thank you for your order! We&#39;re getting your order ready to be shipped. We will notify you when it has been sent. View your order or Visit our store Order summary Ruff H2O, K9",
+          "subject": "Order #1200942 confirmed",
+          "sender": "support@ruffgreens.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-26T20:16:54Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a03fb7f4e577626",
+          "historyId": "289713",
+          "internalDate": "1787775414000",
+          "sizeEstimate": 42749,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874618394110031398|msg-f:1874618394110031398"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874618394110031398",
+      "messageCount": 1
+    },
+    {
+      "id": "1a03cba9f2f43b72",
+      "messages": [
+        {
+          "id": "1a03cba9f2f43b72",
+          "snippet": "Awin You are invited! Hi Chaos.in.a.camper, Dima Eyewear (US) has invited you to partner with them. Before you accept, review the attached terms and conditions for this program. These cover the rules",
+          "subject": "Dima Eyewear (US) has invited you to join their program",
+          "sender": "help@awin.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-26T06:20:57Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a03cba9f2f43b72",
+          "historyId": "295145",
+          "internalDate": "1787725257000",
+          "sizeEstimate": 60016,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874565800702262130|msg-f:1874565800702262130"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874565800702262130",
+      "messageCount": 1
+    },
+    {
+      "id": "1a03aa6fdaaa2ccc",
+      "messages": [
+        {
+          "id": "1a03e651d02945e1",
+          "snippet": "Hi Kelly, That sounds great! I&#39;ll get that flavor sent out to you shortly. Can you let me know the best shipping address? -- Best, Audrey Jones Affiliate Manager audrey@purebredmarketing.com On Tue",
+          "subject": "Re: New Ruff Greens H2O — We'd Love to Send You One!",
+          "sender": "audrey@purebredmarketing.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-26T14:06:37Z",
+          "labelIds": [
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a03aa6fdaaa2ccc",
+          "historyId": "410634",
+          "internalDate": "1787753197000",
+          "sizeEstimate": 23975,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874529267302935756|msg-f:1874595108975363553"
+        },
+        {
+          "id": "1a03ec087e51a31a",
+          "snippet": "Thank you so much! Kelly Ferguson 3790 W 3200 S West Valley City, UT 84120 On Wed, Aug 26, 2026 at 8:06 AM Audrey Jones &lt;audrey@purebredmarketing.com&gt; wrote: Hi Kelly, That sounds great! I&#39;ll",
+          "subject": "Re: New Ruff Greens H2O — We'd Love to Send You One!",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "audrey@purebredmarketing.com"
+          ],
+          "date": "2026-08-26T15:46:40Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "1a03aa6fdaaa2ccc",
+          "historyId": "410634",
+          "internalDate": "1787759200000",
+          "sizeEstimate": 18179,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874529267302935756|msg-a:r8462596824873897376"
+        },
+        {
+          "id": "1a03fb8a8669e588",
+          "snippet": "Thanks Kelly! I have submitted that sample request! -- Best, Audrey Jones Affiliate Manager audrey@purebredmarketing.com On Wed, Aug 26, 2026 at 10:46 AM Kelly Ferguson &lt;chaos.in.a.camper@gmail.com",
+          "subject": "Re: New Ruff Greens H2O — We'd Love to Send You One!",
+          "sender": "audrey@purebredmarketing.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-26T20:17:30Z",
+          "labelIds": [
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a03aa6fdaaa2ccc",
+          "historyId": "410634",
+          "internalDate": "1787775450000",
+          "sizeEstimate": 26567,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874529267302935756|msg-f:1874618442295403912"
+        },
+        {
+          "id": "1a044c6893dc92e7",
+          "snippet": "Hi Kelly, Here is the tracking link for your samples https://www.cirrotrack.com/parcelTracking?id=GFUS01069710872771 -- Best, Audrey Jones Affiliate Manager audrey@purebredmarketing.com On Wed, Aug 26,",
+          "subject": "Re: New Ruff Greens H2O — We'd Love to Send You One!",
+          "sender": "audrey@purebredmarketing.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-27T19:50:43Z",
+          "labelIds": [
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a03aa6fdaaa2ccc",
+          "historyId": "410634",
+          "internalDate": "1787860243000",
+          "sizeEstimate": 28479,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874529267302935756|msg-f:1874707356933984999"
+        },
+        {
+          "id": "1a10cf5efd7989cf",
+          "snippet": "Hi Kelly, I hope you&#39;re doing well. I wanted to touch base to see what you thought of your Ruff Greens sample and if you have any content to share! -- Best, Audrey Jones Affiliate Manager audrey@",
+          "subject": "Re: New Ruff Greens H2O — We'd Love to Send You One!",
+          "sender": "audrey@purebredmarketing.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-10-05T16:46:37Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a03aa6fdaaa2ccc",
+          "historyId": "410634",
+          "internalDate": "1791218797000",
+          "sizeEstimate": 30404,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874529267302935756|msg-f:1878229051499973071"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874529267302935756",
+      "messageCount": 7
+    },
+    {
+      "id": "1a03758299733e05",
+      "messages": [
+        {
+          "id": "1a03758299733e05",
+          "snippet": "Awin You are invited! Hi Chaos.in.a.camper, youngelectricbikes has invited you to partner with them. Before you accept, review the attached terms and conditions for this program. These cover the rules",
+          "subject": "youngelectricbikes has invited you to join their program",
+          "sender": "help@awin.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-25T05:15:19Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a03758299733e05",
+          "historyId": "295600",
+          "internalDate": "1787634919000",
+          "sizeEstimate": 62314,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874471073696923141|msg-f:1874471073696923141"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874471073696923141",
+      "messageCount": 1
+    },
+    {
+      "id": "1a020546620337ef",
+      "messages": [
+        {
+          "id": "1a020546620337ef",
+          "snippet": "Summer Sale: up to 50% OFF + exclusive affiliate code IMPC10. Boost your recovery &amp; earnings. PLUNGE CHILL Affiliate Partner Update Summer Sale 50% OFF Hi Partner, The Plunge Chill Summer Sale is",
+          "subject": "Save $1,000+ on the Backyard Ice Bath",
+          "sender": "notifications@outreach.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-20T17:59:56Z",
+          "labelIds": [
+            "CATEGORY_PROMOTIONS",
+            "INBOX"
+          ],
+          "threadId": "1a020546620337ef",
+          "historyId": "280904",
+          "internalDate": "1787248796000",
+          "sizeEstimate": 60280,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874066194789775343|msg-f:1874066194789775343"
+        },
+        {
+          "id": "1a020546789f3b8c",
+          "snippet": "Summer Sale: up to 50% OFF + exclusive affiliate code IMPC10. Boost your recovery &amp; earnings. PLUNGE CHILL Affiliate Partner Update Summer Sale 50% OFF Hi Partner, The Plunge Chill Summer Sale is",
+          "subject": "Save $1,000+ on the Backyard Ice Bath",
+          "sender": "notifications@outreach.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-20T17:59:56Z",
+          "labelIds": [
+            "CATEGORY_PROMOTIONS",
+            "INBOX"
+          ],
+          "threadId": "1a020546620337ef",
+          "historyId": "280904",
+          "internalDate": "1787248796000",
+          "sizeEstimate": 60136,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874066194789775343|msg-f:1874066195169098636"
+        },
+        {
+          "id": "1a0205931c4b27c3",
+          "snippet": "Summer Sale: up to 50% OFF + exclusive affiliate code IMPC10. Boost your recovery &amp; earnings. PLUNGE CHILL Affiliate Partner Update Summer Sale 50% OFF Hi Partner, The Plunge Chill Summer Sale is",
+          "subject": "Save $1,000+ on the Backyard Ice Bath",
+          "sender": "notifications@outreach.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-20T18:05:09Z",
+          "labelIds": [
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a020546620337ef",
+          "historyId": "280904",
+          "internalDate": "1787249109000",
+          "sizeEstimate": 60092,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874066194789775343|msg-f:1874066524332566467"
+        },
+        {
+          "id": "1a0205b17321399a",
+          "snippet": "Summer Sale: up to 50% OFF + exclusive affiliate code IMPC10. Boost your recovery &amp; earnings. PLUNGE CHILL Affiliate Partner Update Summer Sale 50% OFF Hi Partner, The Plunge Chill Summer Sale is",
+          "subject": "Save $1,000+ on the Backyard Ice Bath",
+          "sender": "notifications@outreach.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-20T18:07:14Z",
+          "labelIds": [
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a020546620337ef",
+          "historyId": "280904",
+          "internalDate": "1787249234000",
+          "sizeEstimate": 60008,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874066194789775343|msg-f:1874066654638455194"
+        },
+        {
+          "id": "1a0205b1914fb67e",
+          "snippet": "Summer Sale: up to 50% OFF + exclusive affiliate code IMPC10. Boost your recovery &amp; earnings. PLUNGE CHILL Affiliate Partner Update Summer Sale 50% OFF Hi Partner, The Plunge Chill Summer Sale is",
+          "subject": "Save $1,000+ on the Backyard Ice Bath",
+          "sender": "notifications@outreach.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-20T18:07:14Z",
+          "labelIds": [
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "1a020546620337ef",
+          "historyId": "280904",
+          "internalDate": "1787249234000",
+          "sizeEstimate": 60142,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874066194789775343|msg-f:1874066655144818302"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1874066194789775343",
+      "messageCount": 5
+    },
+    {
+      "id": "1a00fdc19ecb4340",
+      "messages": [
+        {
+          "id": "1a00fdc19ecb4340",
+          "snippet": "Awin You are invited! Hi Chaos.in.a.camper, WILDGUARDER has invited you to partner with them. Before you accept, review the attached terms and conditions for this program. These cover the rules and",
+          "subject": "WILDGUARDER has invited you to join their program",
+          "sender": "help@awin.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-17T13:14:37Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a00fdc19ecb4340",
+          "historyId": "275572",
+          "internalDate": "1786972477000",
+          "sizeEstimate": 57791,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873776453020762944|msg-f:1873776453020762944"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873776453020762944",
+      "messageCount": 1
+    },
+    {
+      "id": "1a00e4596ae5a3d5",
+      "messages": [
+        {
+          "id": "1a00e4596ae5a3d5",
+          "snippet": "Plunge Chill Plunge Chill (7509625) Plunge Chill (56066) Plunge Chill Contract Proposed Hi Kelly, Plunge Chill has proposed a contract for their program, Plunge Chill. Please review the changes by",
+          "subject": "Plunge Chill Contract Proposed",
+          "sender": "notifications@app.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-17T05:50:36Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "1a00e4596ae5a3d5",
+          "historyId": "273416",
+          "internalDate": "1786945836000",
+          "sizeEstimate": 21769,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873748517682783189|msg-f:1873748517682783189"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873748517682783189",
+      "messageCount": 1
+    },
+    {
+      "id": "19ffdc639efd3c15",
+      "messages": [
+        {
+          "id": "19ffdc639efd3c15",
+          "snippet": "Plunge Chill Plunge Chill (7509625) Plunge Chill (56066) Plunge Chill Contract Proposed Hi Kelly, Plunge Chill has proposed a contract for their program, Plunge Chill. Please review the changes by",
+          "subject": "Plunge Chill Contract Proposed",
+          "sender": "notifications@app.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-14T00:57:33Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "19ffdc639efd3c15",
+          "historyId": "273109",
+          "internalDate": "1786669053000",
+          "sizeEstimate": 21130,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873458290436684821|msg-f:1873458290436684821"
+        },
+        {
+          "id": "19ffdcafa5a613a9",
+          "snippet": "Plunge Chill Plunge Chill (7509625) Plunge Chill (56066) Plunge Chill Contract Proposed Hi Kelly, Plunge Chill has proposed a contract for their program, Plunge Chill. Please review the changes by",
+          "subject": "Plunge Chill Contract Proposed",
+          "sender": "notifications@app.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-14T01:02:44Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "19ffdc639efd3c15",
+          "historyId": "273109",
+          "internalDate": "1786669364000",
+          "sizeEstimate": 21145,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873458290436684821|msg-f:1873458616965927849"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873458290436684821",
+      "messageCount": 2
+    },
+    {
+      "id": "19ff8616ddcc2e12",
+      "messages": [
+        {
+          "id": "19ff8616ddcc2e12",
+          "snippet": "House of Math House of Math (7250942) House of Math (52164) House of Math Insertion Order Proposed Hi Kelly, House of Math has proposed a contract for their campaign, House of Math. This request will",
+          "subject": "House of Math Contract Proposed",
+          "sender": "notifications@app.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-12T23:49:21Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "19ff8616ddcc2e12",
+          "historyId": "268755",
+          "internalDate": "1786578561000",
+          "sizeEstimate": 20226,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873363402777964050|msg-f:1873363402777964050"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873363402777964050",
+      "messageCount": 1
+    },
+    {
+      "id": "19ff7f55fb0ace72",
+      "messages": [
+        {
+          "id": "19ff7f55fb0ace72",
+          "snippet": "Loop Earplugs Loop Earplugs (3517047) Loop Earplugs - Creator (42552) Loop Earplugs - Creator Contract Terms Changed Hi Kelly, Loop Earplugs has changed the contract on the Loop Earplugs - Creator",
+          "subject": "Loop Earplugs - Creator Contract Terms Changed",
+          "sender": "notifications@app.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-12T21:51:19Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "19ff7f55fb0ace72",
+          "historyId": "267271",
+          "internalDate": "1786571479000",
+          "sizeEstimate": 19260,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873355977270152818|msg-f:1873355977270152818"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873355977270152818",
+      "messageCount": 1
+    },
+    {
+      "id": "19fee4e0c3942061",
+      "messages": [
+        {
+          "id": "19fee4e0c3942061",
+          "snippet": "Bailey&#39;s CBD Bailey&#39;s CBD For Pets (5739766) Bailey&#39;s CBD For Pets (27443) Bailey&#39;s CBD For Pets Insertion Order Proposed Hi Kelly, Bailey&#39;s CBD For Pets has proposed a contract for",
+          "subject": "Bailey's CBD For Pets Contract Proposed",
+          "sender": "notifications@app.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-11T00:51:59Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "19fee4e0c3942061",
+          "historyId": "261083",
+          "internalDate": "1786409519000",
+          "sizeEstimate": 18953,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873186149037776993|msg-f:1873186149037776993"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873186149037776993",
+      "messageCount": 1
+    },
+    {
+      "id": "19fec2b0920dcce4",
+      "messages": [
+        {
+          "id": "19fec2b0920dcce4",
+          "snippet": "Hey hey, Desert Does It affiliate partners! Our affiliates are truly our partners, so we&#39;re excited to share an upcoming update to one of our most popular product lines: the Desert Does It Multi-",
+          "subject": "Desert Does It New Product Announcement! - Utility and Premium MMPs",
+          "sender": "notifications@outreach.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-10T14:54:30Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "19fec2b0920dcce4",
+          "historyId": "261245",
+          "internalDate": "1786373670000",
+          "sizeEstimate": 46767,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873148558653115620|msg-f:1873148558653115620"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1873148558653115620",
+      "messageCount": 1
+    },
+    {
+      "id": "19fde622f811126b",
+      "messages": [
+        {
+          "id": "19fde622f811126b",
+          "snippet": "Congratulations on taking the first step to feeling your best. Your order is currently processing. If you purchased a lab, be on the lookout for next step instructions via text and email. If you",
+          "subject": "Thank You For Your Order!",
+          "sender": "info@joiandblokesorders.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-07T22:40:03Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "19fde622f811126b",
+          "historyId": "261759",
+          "internalDate": "1786142403000",
+          "sizeEstimate": 35816,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1872906057921139307|msg-f:1872906057921139307"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1872906057921139307",
+      "messageCount": 1
+    },
+    {
+      "id": "19faa01d306967b9",
+      "messages": [
+        {
+          "id": "19faa01d306967b9",
+          "snippet": "Dear Kelly Ferguson, The products you selected from the lookbook &quot;Biom Back-to-School &quot; from Biom have shipped! You can track the status of your package here.",
+          "subject": "Biom has shipped your products.",
+          "sender": "hello@shopmy.us",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-07-28T18:34:33Z",
+          "labelIds": [
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "19faa01d306967b9",
+          "historyId": "238920",
+          "internalDate": "1785263673000",
+          "sizeEstimate": 7391,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1871984642352572345|msg-f:1871984642352572345"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1871984642352572345",
+      "messageCount": 1
+    },
+    {
+      "id": "19fa931c58addc3f",
+      "messages": [
+        {
+          "id": "19fa931c58addc3f",
+          "snippet": "Hi Kelly, Biom would like to gift you product from their lookbook: Biom Back-to-School . Check out their lookbook below and make a selection and your items will be shipped out to you. Make Selections",
+          "subject": "Biom Gifting",
+          "sender": "hello@shopmy.us",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-07-28T14:47:18Z",
+          "labelIds": [
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "19fa931c58addc3f",
+          "historyId": "248486",
+          "internalDate": "1785250038000",
+          "sizeEstimate": 9009,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1871970345082018879|msg-f:1871970345082018879"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1871970345082018879",
+      "messageCount": 1
+    },
+    {
+      "id": "19f3632c7d1cb58f",
+      "messages": [
+        {
+          "id": "19ff269413b2aef5",
+          "snippet": "Hi Kelly, Just following up — you mentioned getting us the unboxing video last weekend, but we&#39;re now a couple of weeks out and haven&#39;t heard back. Could you share an updated timeline? Happy to",
+          "subject": "Re: Vantecable Contract Proposed",
+          "sender": "business@vantecable.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-11T20:00:00Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "19f3632c7d1cb58f",
+          "historyId": "269725",
+          "internalDate": "1786478400000",
+          "sizeEstimate": 55817,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1869947313017632143|msg-f:1873258387436908277"
+        },
+        {
+          "id": "19ff695e060ea31b",
+          "snippet": "Here are some photos, I am still working on the video. On Tue, Aug 11, 2026 at 2:00 PM Lea &lt;business@vantecable.com&gt; wrote: Hi Kelly, Just following up — you mentioned getting us the unboxing",
+          "subject": "Re: Vantecable Contract Proposed",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "business@vantecable.com"
+          ],
+          "date": "2026-08-12T15:27:25Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "19f3632c7d1cb58f",
+          "historyId": "269725",
+          "internalDate": "1786548445000",
+          "sizeEstimate": 23072319,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1869947313017632143|msg-a:r4007826113777484896"
+        },
+        {
+          "id": "19ff9a0a6ef22da9",
+          "snippet": "Hi Kelly, Thank you for sending these over. However, I have to be direct — the photos you&#39;ve shared are clearly AI-generated. The product packaging and the item itself do not match any of our",
+          "subject": "Re: Vantecable Contract Proposed",
+          "sender": "business@vantecable.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-08-13T05:37:50Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_PERSONAL",
+            "INBOX"
+          ],
+          "threadId": "19f3632c7d1cb58f",
+          "historyId": "269725",
+          "internalDate": "1786599470000",
+          "sizeEstimate": 63934,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1869947313017632143|msg-f:1873385339611131305"
+        },
+        {
+          "id": "19ffbac49afffdc1",
+          "snippet": "Ok, first off... talking to me like that is absolutely unacceptable... These photos are very much actual photos, they are ran through a software to edit them. Do not call me dishonest about anything, I",
+          "subject": "Re: Vantecable Contract Proposed",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "business@vantecable.com"
+          ],
+          "date": "2026-08-13T15:10:03Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "19f3632c7d1cb58f",
+          "historyId": "270456",
+          "internalDate": "1786633803000",
+          "sizeEstimate": 54634,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1869947313017632143|msg-a:r5526915312697177260"
+        },
+        {
+          "id": "19ffbb5bde727ee5",
+          "snippet": "Hi Lea, I am following up specifically regarding the statement in your email that Vantecable will be taking &quot;appropriate steps to address this matter.&quot; The partnership has already been",
+          "subject": "Re: Vantecable Contract Proposed",
+          "sender": "chaos.in.a.camper@gmail.com",
+          "toRecipients": [
+            "business@vantecable.com"
+          ],
+          "date": "2026-08-13T15:20:19Z",
+          "labelIds": [
+            "SENT"
+          ],
+          "threadId": "19f3632c7d1cb58f",
+          "historyId": "270456",
+          "internalDate": "1786634419000",
+          "sizeEstimate": 58422,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1869947313017632143|msg-a:r-6552115590332500613"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1869947313017632143",
+      "messageCount": 14
+    },
+    {
+      "id": "19f8d4dbb4caea04",
+      "messages": [
+        {
+          "id": "19f8d4dbb4caea04",
+          "snippet": "Awin You are invited! Hi Chaos.in.a.camper, Wavytalk has invited you to partner with them. Before you accept, review the attached terms and conditions for this program. These cover the rules and",
+          "subject": "Wavytalk has invited you to join their program",
+          "sender": "help@awin.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-07-23T04:48:29Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "19f8d4dbb4caea04",
+          "historyId": "230145",
+          "internalDate": "1784782109000",
+          "sizeEstimate": 32778,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1871479685268564484|msg-f:1871479685268564484"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1871479685268564484",
+      "messageCount": 1
+    },
+    {
+      "id": "19f8a867f5b45e44",
+      "messages": [
+        {
+          "id": "19f8a867f5b45e44",
+          "snippet": "QEEQ.COM Qompass Voyage Limited (6812274) Qompass Voyage Limited (46932) Qompass Voyage Limited Contract Terms Changed Hi Kelly, Qompass Voyage Limited has changed the contract on the Qompass Voyage",
+          "subject": "Qompass Voyage Limited Contract Terms Changed",
+          "sender": "notifications@app.impact.com",
+          "toRecipients": [
+            "chaos.in.a.camper@gmail.com"
+          ],
+          "date": "2026-07-22T15:51:36Z",
+          "labelIds": [
+            "IMPORTANT",
+            "CATEGORY_UPDATES",
+            "INBOX"
+          ],
+          "threadId": "19f8a867f5b45e44",
+          "historyId": "233172",
+          "internalDate": "1784735496000",
+          "sizeEstimate": 19642,
+          "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1871430809629777476|msg-f:1871430809629777476"
+        }
+      ],
+      "viewUrl": "https://mail.google.com/mail/?authuser=chaos.in.a.camper@gmail.com#all/thread-f:1871430809629777476",
+      "messageCount": 1
+    }
+  ],
+  "resultCountEstimate": "34"
+}

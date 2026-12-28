@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ROHA Brewing Project is a Salt Lake City brewery and taproom built around fresh beer, live music, and real neighborhood energy.">
+    <title>ROHA Brewing Project | Salt Lake City Brewery & Taproom</title>
+    <link rel="canonical" href="https://rohabrewing.com/">
+    <link rel="icon" href="assets/media/roha-icon-v2.svg?v=white-backed-2" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/brand-logos-v2.css?v=header-20261026b">
+  <link rel="stylesheet" href="assets/css/mobile-logo-scroll-v1.css">
+    <link rel="stylesheet" href="assets/css/brewers-story.css?v=20261026a">
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand-lockup" href="#top" aria-label="RoHa Brewing Project home">
+          <img class="logo-roha" src="assets/media/roha-horizontal-v2.svg?v=white-backed-2" width="522" height="190" alt="ROHA Brewing Project">
+        </a>
+        <div class="header-evidence"><img class="logo-evidence" src="assets/media/evidence-horizontal-v2.svg" width="612" height="176" alt="Evidence Based Brewing"></div>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="nav-links" id="site-nav" data-nav>
+          <a aria-current="page" href="#top">Home</a>
+          <a href="menu.html">Beer</a>
+          <a href="#events">Events</a>
+          <a href="#visit">Visit</a>
+        </nav>
+      </div>
+    </header>
+    <div class="mobile-evidence"><img class="logo-evidence" src="assets/media/evidence-horizontal-v2.svg" width="612" height="176" alt="Evidence Based Brewing"></div>
+
+    <main>
+      <section class="hero hero--right-copy" data-media-bg="hero">
+        <div class="hero-media" aria-hidden="true">
+          <span class="hero-media__image is-active"></span>
+          <span class="hero-media__image"></span>
+        </div>
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">Salt Lake City Beer &amp; Cocktails</p>
+            <h1>Refined Origins.<br>High Altitude.</h1>
+            <p class="hero-subhead">Serious beer. Exceptional cocktails.</p>
+            <div class="hero-actions">
+              <a class="button" href="#events">Happening Now</a>
+              <a class="button secondary" href="#beer">What’s Pouring</a>
+            </div>
+            <p class="hero-note">
+              <span class="hero-note__status" data-today-status></span>
+              <span class="hero-note__rotator" data-hero-rotator>Tonight starts here.</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-strip feature-strip--transition" aria-label="RoHa offerings">
+        <div class="feature-strip__inner">Craft Beer <span>•</span> Cocktails <span>•</span> Full Bar <span>•</span> Live Music <span>•</span> Events</div>
+      </section>
+
+      <section class="feature-band feature-band--side-panel" id="events" aria-label="Patio and community video">
+        <video data-media-src="patioVideo" muted autoplay loop playsinline preload="metadata" poster="assets/media/group.jpeg"></video>
+        <div class="section feature-band__intro-section">
+          <div class="feature-band__intro-copy">
+            <h2>WHAT’S HAPPENING</h2>
+            <p>Live music, events, and everything worth showing up for.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--events" id="whats-coming-up">
+        <div class="events-editorial">
+          <div class="events-feature next-event-row__content" data-next-event-content data-events-reveal hidden>
+            <img
+              class="events-feature__sr-image"
+              data-next-event-image
+              src="assets/media/group.jpeg"
+              alt="Featured RoHa event"
+              loading="lazy"
+            >
+            <div class="events-feature__overlay"></div>
+            <div class="events-feature__content">
+              <p class="eyebrow" data-next-event-kicker>Up Next At RoHa</p>
+              <h3 data-next-event-title></h3>
+              <div class="events-feature__schedule">
+                <p class="events-feature__date" data-next-event-date></p>
+                <p class="next-event-row__time" data-next-event-time></p>
+              </div>
+              <p class="next-event-row__description" data-next-event-description hidden></p>
+            </div>
+          </div>
+          <div class="events-secondary events-grid">
+            <div class="happening-subsection events-editorial__upcoming events-left-column" data-events-reveal>
+              <h3>Upcoming Events</h3>
+              <div class="event-grid happening-list happening-list--rows" data-events data-events-limit="5" data-events-variant="list"></div>
+            </div>
+            <div class="events-secondary__rail events-right-column">
+              <div class="happening-subsection events-editorial__food" id="food-trucks" data-events-reveal>
+                <h3>Food Trucks</h3>
+                <div class="event-grid food-truck-grid happening-list happening-list--food-trucks" data-food-trucks></div>
+              </div>
+              <!-- Bookings CTA: intentionally inside events right column below food trucks -->
+              <div class="events-inquiry events-inquiry--rail events-secondary__inquiry bookings-inquiry-card" data-events-reveal>
+                <div class="events-inquiry__content">
+                  <p class="eyebrow">Bookings &amp; Inquiries</p>
+                  <h3>Bring Something to RoHa</h3>
+                  <p>Bands, comics, food trucks, private parties, community groups, and good ideas start here.</p>
+                </div>
+                <a class="button" href="inquiries.html">Start an Inquiry</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-band feature-band--pour-video" id="beer" aria-label="Fresh pours video">
+        <div class="section">
+          <div class="pouring-hero-layout">
+            <div class="pouring-hero-media">
+              <video data-media-src="pourVideo" muted autoplay loop playsinline preload="metadata" poster="assets/media/beer.jpeg"></video>
+            </div>
+            <div class="content-panel pouring-hero-panel">
+              <div class="pouring-hero-panel__intro">
+                <h2>DRINK ABOVE THE ORDINARY</h2>
+                <p class="pouring-hero-panel__subhead">Flights worth taking. Drinks worth the landing.</p>
+              </div>
+              <div class="pouring-offering-list" aria-label="RoHa offerings overview">
+                <article class="pouring-offering">
+                  <p class="pouring-offering__label">On Tap</p>
+                  <p>12 rotating beers including IPAs, lagers, sours, seltzers, and seasonal releases</p>
+                </article>
+                <article class="pouring-offering">
+                  <p class="pouring-offering__label">From The Bar</p>
+                  <p>House cocktails, spirits, wine, cider, and non-alcoholic options</p>
+                </article>
+                <article class="pouring-offering">
+                  <p class="pouring-offering__label">Take It With You</p>
+                  <p>High-point cans and packaged beer available to-go</p>
+                </article>
+                <article class="pouring-offering">
+                  <p class="pouring-offering__label">Find Us Around Utah</p>
+                  <p>Available across Utah — 10+ beers on shelves and taps statewide</p>
+                </article>
+              </div>
+              <div class="pouring-preview-actions">
+                <a class="button" href="menu.html">EXPLORE THE MENU</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="brewers-story section" id="brewers-select" aria-labelledby="brewers-story-title">
+        <a class="brewers-story__photo" href="/brewers-select/" aria-label="Explore Brewer’s Select beer stories">
+          <img src="assets/media/brewers-select-flight.jpeg" alt="A colorful parachute above the mountains and city at sunset" width="1440" height="1800" loading="lazy">
+          <span class="brewers-story__caption">A little altitude. A lot of story.</span>
+        </a>
+        <div class="brewers-story__copy">
+          <p class="eyebrow">Brewer’s Select</p>
+          <h2 id="brewers-story-title">Every beer<br>has a <em>story.</em></h2>
+          <p class="brewers-story__intro">Meet the beers. Get the backstory. See what inspired the next pour.</p>
+          <a class="brewers-story__link" href="/brewers-select/">Explore Brewer’s Select <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+    </main>
+
+    <aside class="age-gate" data-age-gate hidden aria-label="Age verification">
+      <div class="age-gate__panel">
+        <span class="logo-pair logo-pair--age"><img class="logo-roha" src="assets/media/roha-horizontal-v2.svg?v=white-backed-2" width="522" height="190" alt="ROHA Brewing Project"><img class="logo-evidence" src="assets/media/evidence-horizontal-v2.svg" width="612" height="176" alt="Evidence Based Brewing"></span>
+        <h2>Are you 21 or older?</h2>
+        <p>Please confirm before entering.</p>
+        <div class="age-gate__actions">
+          <button class="button" type="button" data-age-yes>Yes</button>
+          <button class="button secondary" type="button" data-age-no>No</button>
+        </div>
+        <p class="age-gate__blocked" hidden>No worries. We are redirecting you to a neutral responsible drinking resource.</p>
+      </div>
+    </aside>
+
+    <footer class="site-footer" id="visit">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-pair logo-pair--footer"><img class="logo-roha" src="assets/media/roha-horizontal-v2.svg?v=white-backed-2" width="522" height="190" alt="ROHA Brewing Project"><img class="logo-evidence" src="assets/media/evidence-horizontal-v2.svg" width="612" height="176" alt="Evidence Based Brewing"></span>
+          <p class="footer-tagline">Worth the Landing.</p>
+        </div>
+        <div id="taproom">
+          <p class="eyebrow">Visit</p>
+          <p><a data-href="contact.mapsUrl" target="_blank" rel="noopener"><span data-contact="addressLines"></span></a></p>
+          <p><a data-href="contact.phoneHref" data-contact="phone"></a><br><a data-href="contact.emailHref" data-contact="email"></a></p>
+          <p><a data-href="contact.mapsUrl" target="_blank" rel="noopener">Get Directions</a></p>
+        </div>
+        <div>
+          <p class="eyebrow">Hours</p>
+          <div class="footer-hours" data-footer-hours></div>
+        </div>
+        <div>
+          <p class="eyebrow">Follow</p>
+          <div class="footer-links">
+            <a href="https://www.instagram.com/rohabrewing/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/RoHaBrewingProject/" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+      </div>
+      <p class="smallprint">Please drink responsibly.</p>
+    </footer>
+
+    <script src="assets/js/config.js?v=brand-20261026b"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/beer-data.js"></script>
+    <script src="assets/js/main.js?v=brand-20261026b"></script>
+  </body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl507838'},{'dcenter':'p3'},{'cp_id':'10907292'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>

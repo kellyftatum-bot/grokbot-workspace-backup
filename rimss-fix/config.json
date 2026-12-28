@@ -1,0 +1,72 @@
+{
+    "_readme":  "Settings for Export-RimssInvoices.ps1. Keys starting with _ are comments. Delete a key to use the built-in default.",
+    "OutputRoot":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices",
+    "Store":  "Sandy",
+    "_rules":  "Kelly\u0027s rules: Location = Sandy, Amount Account \u003e= MinAmountAccount ($0.01, no upper limit; Kelly 10/9 - also applied as a RIMSS grid filter when UseAmountGridFilter is true), Doc Type begins with Invoice, skip government. Holiday list (Holidays) Kelly-confirmed 10/8/2026: New Year\u0027s, Memorial Day, Independence Day, Labor Day, Thanksgiving, Christmas (observed weekend shifts).",
+    "DocTypePattern":  "^(Invoice|Service ?Inv)",
+    "RequirePositiveAccount":  true,
+    "SkipCustomerTypePattern":  "(?i)^\\s*(G[O0]V|GSA|STATE|FED)",
+    "ReviewCustomerTypePattern":  "^STATE",
+    "_review":  "Customer types matching ReviewCustomerTypePattern (e.g. STATE CONTRACT) are skipped and flagged until Kelly says whether they count as government. Set to \"\" to include them.",
+    "InvoicePrefix":  "SLC-",
+    "Holidays":  [
+                     "NewYearsDay",
+                     "MemorialDay",
+                     "IndependenceDay",
+                     "LaborDay",
+                     "Thanksgiving",
+                     "ChristmasDay"
+                 ],
+    "_holidays_available":  "NewYearsDay MLKDay PresidentsDay MemorialDay Juneteenth IndependenceDay PioneerDay LaborDay ColumbusDay VeteransDay Thanksgiving DayAfterThanksgiving ChristmasEve ChristmasDay (weekend holidays move to Fri/Mon)",
+    "EarliestStart":  "08:25",
+    "LatestStart":  "12:00",
+    "CountdownSeconds":  30,
+    "OcrScale":  2,
+    "FirstAutomatedDate":  "2026-10-09",
+    "MaxConsecutiveFailures":  2,
+    "AlreadySentInvoices":  [
+                                "1050034",
+                                "1050035",
+                                "114431",
+                                "1050507",
+                                "1050521",
+                                "1050523",
+                                "1050525",
+                                "1050526",
+                                "1050527",
+                                "1050529",
+                                "1050551",
+                                "1050553",
+                                "114440"
+                            ],
+    "MinAmountAccount":  0.01,
+    "KnownApEmails":  {
+                          "_note":  "Fallback AP inboxes (regex on customer name), used only when Customer Master has no email. From Kelly 10/8/2026.",
+                          "SKYWEST":  "invoices@skywest.com",
+                          "WHEELER":  "apinvoices@wheelercat.com",
+                          "SUNBELT":  "APINVOICES@sunbeltrentals.com",
+                          "HADCO":  "ap@hadcoconstruction.com",
+                          "SALT LAKE COMMUNITY|SLCC":  "ap.invoice@slcc.edu",
+                          "MURRAY":  "accountspayable@murray.utah.gov",
+                          "TETON":  "info@tetonrental.com",
+                          "CAZIER":  "sbenson@cazierexcavating.com"
+                      },
+    "SkipCustomerNamePattern":  "(?i)\\b(DEPT\\b|DEPARTMENT|BUREAU|FEDERAL|GOVERNMENT|GOV\\b|GSA\\b|SCHOOL|DISTRICT|CITY OF|TOWN OF|COUNTY|STATE OF|STATE CON|UDOT|UNITED STATES|U\\.?\\s?S\\.? (ARMY|NAVY|AIR FORCE|FOREST|DEPT)|USDA|BLM\\b|NATIONAL PARK|MUNICIPAL|\\bCITY(\\s+CORP(ORATION)?)?\\s*$)",
+    "_government":  "Kelly 10/8: skip government customers by Customer Type (SkipCustomerTypePattern) AND by name (SkipCustomerNamePattern), even when typed Retail. Same-day invoices reversed by a matching credit are always skipped.",
+    "_holidays_assumption":  "Kelly-confirmed 10/8/2026: store closed only on these 6 (weekend dates shift to Fri/Mon). Open on MLK, Presidents, Juneteenth, Pioneer Day, Columbus, Veterans Day.",
+    "UseAmountGridFilter":  true,
+    "_government_20261020":  "Kelly 10/20: skip all government AND state-contract rows (Customer Type GSA/GOV/STATE*/FED*, or a government name: Bureau, Federal, Dept, State of, County, City of, UDOT...). STATE types are now skipped outright, not just flagged.",
+    "ManualOnlyInvoices":  [
+                               "114440"
+                           ],
+    "_manualOnly":  "Kelly 11/3/2026: invoices listed in ManualOnlyInvoices (and in manual_only_auto.txt, filled automatically when a service invoice print fails) are never opened; they are marked NEEDS_MANUAL \"service invoice - send by hand\". Not EmailSent, not AlreadySentInvoices. Remove a number to let the script try it again.",
+    "OverrideApEmails":  {
+                             "_note":  "Kelly 11/5/2026 via Penny: beats Customer Master for named customers (regex on name, same as KnownApEmails). Use when CM has a personal/wrong address. KnownApEmails still fills in only when CM has no email.",
+                             "SUNBELT":  "apinvoices@sunbeltrentals.com"
+                         },
+    "_overrideAp":  "Kelly 11/5: OverrideApEmails wins over Customer Master. Resolution: OverrideApEmails â†’ Customer Master â†’ KnownApEmails â†’ none. Keys are regexes matched against the customer name (IgnoreCase via -match).",
+    "GovernmentCustomerNames":  [
+                                    "UTAH DEVELOPMENTAL"
+                                ],
+    "_governmentCustomerNames":  "Kelly 11/13/2026 via Penny: skip when the customer name contains any of these strings (case-insensitive substring), or when the resolved AP email domain is .gov (any subdomain) or a simple US state domain (*.state.ut.us, *.ut.us). Logged as Government. Existing SkipCustomerTypePattern / SkipCustomerNamePattern still apply."
+}

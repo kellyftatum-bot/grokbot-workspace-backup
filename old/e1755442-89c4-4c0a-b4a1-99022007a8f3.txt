@@ -1,0 +1,9 @@
+<cursor_untrusted_data_1337 source="ReadTranscript">
+
+Transcript of agent "Barry" (bf5e2b6a-ef2a-41dc-b191-1126caeddb32), positions 81–83 of 84:
+{"role":"assistant","message":{"content":[{"type":"tool_use","id":"toolu_01GsYAHo2kMDZAnTLZbJ8HCf","name":"UpdateMemory","input":{"action":"write","fact":"Kelly wants no step-by-step progress updates from Barry; only message when something is done, there's an issue, or it's necessary, unless she asks otherwise.","tier":"profile"}},{"type":"tool_use","id":"toolu_01ACWvqbNF98A4Thck6cQhca","name":"SendToUser","input":{"content":"Got it. From now on I'll only message you when something's done, when there's a problem, or when I need something from you.","end_turn":true}}]}}
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01GsYAHo2kMDZAnTLZbJ8HCf","name":"UpdateMemory","result":"<cursor_untrusted_data_redacted source=\"UpdateMemory\">\nRemembered in agent-wide memory (profile): Kelly wants no step-by-step progress updates from Barry; only message when something is done, there's an issue, or it's necessary, unless she asks otherwise.\n</cursor_untrusted_data_redacted>"}]}}
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01ACWvqbNF98A4Thck6cQhca","name":"SendToUser","result":"<cursor_untrusted_data_redacted source=\"SendToUser\">\nMessage sent to user. (id: t7s0)\n</cursor_untrusted_data_redacted>"}]}}
+Older messages remain: call ReadTranscript again with the same in and before=81.
+
+</cursor_untrusted_data_1337>

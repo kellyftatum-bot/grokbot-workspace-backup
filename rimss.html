@@ -1,0 +1,24 @@
+<html><head><meta charset="utf-8"><style>body{font-family:Arial,sans-serif;margin:40px;line-height:1.5;font-size:13pt}h1{font-size:20pt}code{background:#eee;padding:2px 5px;border-radius:3px}li{margin-bottom:8px}.note{background:#f3f6fa;padding:12px;border-left:4px solid #4a7bd0}</style></head><body>
+<h1>Fixing the RIMSS "Unhandled WinNetStar Error"</h1>
+<h2>The error</h2>
+<p><b>Error name:</b> Unhandled WinNetStar Error</p>
+<p><b>Technical detail:</b> <code>System.Configuration.ConfigurationErrorsException: Configuration system failed to initialize</code></p>
+<p>The message also says <code>'.', hexadecimal value 0x00, is an invalid character. Line 9, position 1.</code> It points to RIMSS's <code>user.config</code> file (version <code>8.0.0.1819</code>) inside <code>AppData\Local\Apps\2.0\Data</code>.</p>
+<p><b>What's wrong:</b> RIMSS has a damaged settings file (<code>user.config</code>). This usually happens when the computer shuts off or crashes while the program is saving. The fix is to rename that file so RIMSS can make a fresh one.</p>
+<p class="note">Only RIMSS's own preferences (like window size or saved logins) go back to default. Your work data isn't stored in this file.</p>
+<h2>Steps</h2>
+<ol>
+<li>Click <b>OK</b> on the error and make sure RIMSS is fully closed.</li>
+<li>Press the <b>Windows key + R</b>, paste <code>%LocalAppData%\Apps\2.0\Data</code> and press <b>Enter</b>.</li>
+<li>In the search box at the top right of that window, type <code>user.config</code> and wait for the results.</li>
+<li>Find the one whose folder path has <code>rims</code> and <code>8.0.0.1819</code> in it, matching the path in the error message.</li>
+<li>Right-click it and rename it to <code>user.config.old</code> (renaming is safer than deleting).</li>
+<li>Open RIMSS again.</li>
+</ol>
+<h2>If it still doesn't work</h2>
+<ul>
+<li>If more than one RIMSS <code>user.config</code> shows up, rename them all.</li>
+<li>If you see a new error, take a photo of it.</li>
+<li>On a work computer where you don't have permission to change files, your IT person can do this same fix in about a minute.</li>
+</ul>
+</body></html>

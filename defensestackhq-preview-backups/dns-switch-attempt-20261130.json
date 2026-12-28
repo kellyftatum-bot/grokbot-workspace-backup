@@ -1,0 +1,104 @@
+{
+  "apexAttach": {
+    "ok": false,
+    "error": "Error: Cloudflare API error: PUT /accounts/a288af43db93bdcf70073a55c7f5feea/workers/domains returned HTTP 409 (Ray ID a62ba6d76e5f7ce5-IAD).\n\n{\n  \"result\": null,\n  \"success\": false,\n  \"errors\": [\n    {\n      \"code\": 100117,\n      \"message\": \"Hostname 'defensestackhq.com' already has externally managed DNS records (A, CNAME, etc). Delete them first or try a different hostname.\"\n    }\n  ],\n  \"messages\": []\n}"
+  },
+  "wwwAttach": {
+    "ok": false,
+    "error": "Error: Cloudflare API error: PUT /accounts/a288af43db93bdcf70073a55c7f5feea/workers/domains returned HTTP 409 (Ray ID a62ba6deed6d7ce5-IAD).\n\n{\n  \"result\": null,\n  \"success\": false,\n  \"errors\": [\n    {\n      \"code\": 100117,\n      \"message\": \"Hostname 'www.defensestackhq.com' already has externally managed DNS records (A, CNAME, etc). Delete them first or try a different hostname.\"\n    }\n  ],\n  \"messages\": []\n}"
+  },
+  "dns_before": [
+    {
+      "id": "c95f4773d592b58f2bc1ca2541c9ab67",
+      "type": "A",
+      "name": "defensestackhq.com",
+      "content": "216.150.1.1",
+      "proxied": false,
+      "ttl": 300,
+      "comment": "New Grok app 2026-10-30"
+    },
+    {
+      "id": "b394ba8a01ce25c751dc723ac7631d4d",
+      "type": "A",
+      "name": "www.defensestackhq.com",
+      "content": "216.150.1.1",
+      "proxied": false,
+      "ttl": 300,
+      "comment": "New Grok app 2026-10-30"
+    },
+    {
+      "id": "0a58639ad9809bbb0beff6238a65b84e",
+      "type": "TXT",
+      "name": "defensestackhq.com",
+      "content": "\"google-site-verification=2rGgSHZ4IU5-0HHAPupKG3dU62dkO-vu3BIv4uT5dy4\"",
+      "proxied": false,
+      "ttl": 1,
+      "comment": null
+    }
+  ],
+  "dns_after": [
+    {
+      "id": "c95f4773d592b58f2bc1ca2541c9ab67",
+      "type": "A",
+      "name": "defensestackhq.com",
+      "content": "216.150.1.1",
+      "proxied": false,
+      "ttl": 300,
+      "comment": "New Grok app 2026-10-30"
+    },
+    {
+      "id": "b394ba8a01ce25c751dc723ac7631d4d",
+      "type": "A",
+      "name": "www.defensestackhq.com",
+      "content": "216.150.1.1",
+      "proxied": false,
+      "ttl": 300,
+      "comment": "New Grok app 2026-10-30"
+    },
+    {
+      "id": "0a58639ad9809bbb0beff6238a65b84e",
+      "type": "TXT",
+      "name": "defensestackhq.com",
+      "content": "\"google-site-verification=2rGgSHZ4IU5-0HHAPupKG3dU62dkO-vu3BIv4uT5dy4\"",
+      "proxied": false,
+      "ttl": 1,
+      "comment": null
+    }
+  ],
+  "domains_before": [
+    {
+      "id": "6f8f2fd9e4af78f04c4c1924df7d5adbf184330c",
+      "hostname": "patchworkslc.com",
+      "service": "patchwork",
+      "zone_name": "patchworkslc.com",
+      "enabled": true,
+      "previews_enabled": false
+    },
+    {
+      "id": "afbed1af7001e1a12d08715a6219f5d452169560",
+      "hostname": "www.patchworkslc.com",
+      "service": "patchwork",
+      "zone_name": "patchworkslc.com",
+      "enabled": true,
+      "previews_enabled": false
+    }
+  ],
+  "domains_after": [
+    {
+      "id": "6f8f2fd9e4af78f04c4c1924df7d5adbf184330c",
+      "hostname": "patchworkslc.com",
+      "service": "patchwork",
+      "zone_name": "patchworkslc.com",
+      "enabled": true,
+      "previews_enabled": false
+    },
+    {
+      "id": "afbed1af7001e1a12d08715a6219f5d452169560",
+      "hostname": "www.patchworkslc.com",
+      "service": "patchwork",
+      "zone_name": "patchworkslc.com",
+      "enabled": true,
+      "previews_enabled": false
+    }
+  ]
+}

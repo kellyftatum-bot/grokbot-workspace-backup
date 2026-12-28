@@ -1,0 +1,417 @@
+Walmart 2026 YTD item categorization
+================================================================
+  Rows: 1663   shopping lines: 1612   excluded: 51
+  Orders: 120   charged (excl. cancelled-not-charged): 120
+  Shopping total (net of refunds): $11294.68
+
+YTD by category (net of refunds)
+----------------------------------------------------------------
+  groceries                          $6115.73   54.1%  (1095 lines)
+  household/cleaning                 $1139.10   10.1%  (105 lines)
+  personal care & health             $1234.06   10.9%  (142 lines)
+  clothes                             $140.87    1.2%  (15 lines)
+  kids/Alex                           $335.01    3.0%  (44 lines)
+  pets                                $780.91    6.9%  (63 lines)
+  chickens/farm                       $209.49    1.9%  (19 lines)
+  electronics                         $151.63    1.3%  (9 lines)
+  gifts/seasonal & holiday decor      $189.04    1.7%  (11 lines)
+  impulse/fun                         $316.64    2.8%  (46 lines)
+  subscriptions/digital                 $0.00    0.0%  (0 lines)
+  other                               $682.20    6.0%  (63 lines)
+
+Excluded from shopping (not in category totals)
+----------------------------------------------------------------
+  fuel                                $640.52  (17 lines)
+  walmart_cash_load                   $137.81  (15 lines)
+  parse_artifact_ordered_price         $84.01  (10 lines)
+  canceled                             $20.91  (3 lines)
+  parse_artifact_weight_duplicate      $14.56  (6 lines)
+  fuel orders (order totals):         $622.05  (17 orders)
+
+Monthly shopping totals (net)
+----------------------------------------------------------------
+  2026-01  $939.78
+  2026-02  $1085.18
+  2026-03  $821.95
+  2026-04  $1044.61
+  2026-05  $1284.08
+  2026-06  $731.39
+  2026-07  $1277.82
+  2026-08  $1157.13
+  2026-09  $864.53
+  2026-10  $1090.39
+  2026-11  $997.82
+
+Top 15 most-repeated shopping items (by number of line purchases)
+----------------------------------------------------------------
+   1.  33x     $34.35  Maruchan Ramen Noodle Soup, Pork Flavor Instant Noodles, 3 oz
+   2.  25x     $75.38  Great Value Whole Vitamin D Milk, Gallon
+   3.  14x    $173.01  Snake River Giant Meal Worms Live Fish Bait, 30 Count
+   4.  11x    $237.36  Miller High Life American Beer, 30 Pack, 12 fl oz Aluminum Cans, 4.6% ABV
+   5.   9x     $68.18  Dr Pepper Strawberries and Cream Soda Pop, 12 fl oz, 12 Pack Cans
+   6.   9x     $40.76  Great Value Root Beer Soda Pop, 12 fl oz, 12 Pack Cans
+   7.   9x     $40.52  Milo's Lemonade, Refrigerated Juice Drink, 128 fl oz Gallon, 100% Natural, No Preservatives, Made Fresh Daily
+   8.   8x     $62.44  Fresh Honeydew Melon, Each
+   9.   8x     $40.37  Ocean Spray® Cran-Watermelon™ Cranberry Watermelon Juice Drink, 64 fl oz Bottle
+  10.   8x     $39.68  Ocean Spray® White Cran-Strawberry Juice Drink, 3L Bottle
+  11.   8x     $36.31  Ocean Spray® White Cran-Peach Juice Drink, 64 fl oz Bottle
+  12.   8x     $35.82  Coffee mate Toll House Non Dairy Brown Butter Chocolate Chip Cookie Flavored Liquid Coffee Creamer, 32 fl oz
+  13.   8x     $35.76  Grandma Sycamore's White Bread, 24 oz
+  14.   8x     $23.68  Lender's Original Plain Bagels, 6 count, Pre-sliced Refrigerated Bagels, 17.1 oz Bag
+  15.   8x     $17.48  Fresh Iceberg Lettuce, Each
+
+Reconciliation vs Finance-posted Walmart gross
+----------------------------------------------------------------
+  Finance-posted Walmart gross: $12562.64
+  Scraped charged order totals (all charged orders, incl. tax & later-refunded): $12622.10
+  Scraped order totals excluding fuel: $12000.05
+  Scraped shopping item lines (no tax, no fuel/canceled/cash/artifacts): $11294.68
+  Gap (scraped charged order totals − Finance gross): $59.46
+
+Amazon 2026 YTD item categorization
+================================================================
+  Rows: 901   shopping lines: 827   excluded: 74
+  Orders: 492   charged (excl. cancelled-not-charged): 479
+  Shopping total (net of refunds): $19611.97
+  Refunds / returns (netted out): $1797.79  across 24 orders
+  Gross merchandise (shopping + later refunded): $21409.76
+
+YTD by category (net of refunds)
+----------------------------------------------------------------
+  groceries                           $373.69    1.9%  (21 lines)
+  household/cleaning                 $2937.11   15.0%  (124 lines)
+  personal care & health             $1223.28    6.2%  (59 lines)
+  clothes                            $2276.57   11.6%  (158 lines)
+  kids/Alex                           $780.68    4.0%  (26 lines)
+  pets                               $1712.60    8.7%  (65 lines)
+  chickens/farm                      $1513.27    7.7%  (54 lines)
+  electronics                        $2835.24   14.5%  (57 lines)
+  gifts/seasonal & holiday decor     $1518.48    7.7%  (38 lines)
+  impulse/fun                        $1559.94    8.0%  (49 lines)
+  subscriptions/digital               $274.78    1.4%  (35 lines)
+  other                              $2606.33   13.3%  (141 lines)
+
+Refunds by category
+----------------------------------------------------------------
+  groceries                            $16.77  (2 lines)
+  household/cleaning                  $837.43  (31 lines)
+  personal care & health               $79.19  (4 lines)
+  clothes                             $172.94  (6 lines)
+  electronics                         $127.41  (6 lines)
+  impulse/fun                          $52.63  (2 lines)
+  subscriptions/digital                $12.88  (1 lines)
+  other                               $498.54  (9 lines)
+
+Excluded from shopping (not in category totals)
+----------------------------------------------------------------
+  refund                             $1797.79  (61 lines)
+  cancelled_not_charged                 $0.00  (13 lines)
+
+Monthly shopping totals (net)
+----------------------------------------------------------------
+  2026-01  $762.98
+  2026-02  $1643.70
+  2026-03  $3291.10
+  2026-04  $1722.69
+  2026-05  $1430.34
+  2026-06  $1073.43
+  2026-07  $2905.94
+  2026-08  $1235.35
+  2026-09  $1138.52
+  2026-10  $2054.31
+  2026-11  $2353.61
+
+Top 15 most-repeated shopping items (by number of line purchases)
+----------------------------------------------------------------
+   1.  10x    $137.41  Amazon Music Unlimited (subscription)
+   2.   8x     $17.12  Wish List By Name,Mens Waffle Knit Polo Shirts Shirt Textured Long Sleeve Shirts
+   3.   7x     $58.73  AMC+ Ad Free (subscription)
+   4.   7x     $57.96  Audible Standard (Audiobook)
+   5.   4x    $178.72  Purina ONE Small Bites Beef and Rice Formula Small High Protein Dry Dog Food Natural With Added Vitamins, Minerals and Nutrients - 31.1 lb. Bag
+   6.   3x    $153.61  Purina Start and Grow | Non-Medicated Chick Feed Crumbles | Nutritionally Complete - 25 Pound (25 lb.) Bag
+   7.   3x    $134.70  Diamond Naturals Skin & Coat Real Salmon and Potato Recipe Dry Dog Food with Quality Protein, Omega Fatty Acids, Probiotics and Essential Nutrients to Promote Healthy Skin and Coat 30lb
+   8.   3x     $41.20  Wonka Spree Original Hard Candy, Resealable Bag, 12 Ounce Bag
+   9.   3x      $9.98  Grocery Subscription
+  10.   3x      $6.42  Mens Quarter Zip Up Pullover Lightweight Mock Neck Sweatshirt | Half Zip,Lightweight,Mock Neck,Long Sleeve Pullover,Casual,Soft fabric,Loose Fit, Collared, Casual Travel Golf,Fall Winter
+  11.   3x      $3.21  Christmas Pajamas For Men Satin Long Sleeve Shirts And Pant 2 Piece Sets | Smooth Silky Skin-Friendly Fabric,Fall & Winter Outfits,Cozy Warm Christmas Holiday Loungewear,Trendy Casual,Daily Wear
+  12.   3x      $3.21  Flannel Shirt for Men Plaid Fleece Jacket Long Sleeve Button Down Shirts | Casual lightweight,Regular Fit,Button Down Collared,Soft,Warm Thermal,Outdoor,2026 Fall Winter Outfits with Pockets
+  13.   2x    $188.41  autobrush Electric Toothbrush, U-Shaped, Whole Mouth Clean, ADA Accepted | sonic clean in 30 seconds, removes up to 5.1x more plaque, simple routines for busy hands or those needing extra help
+  14.   2x    $128.35  MIULEE 100% Blackout Linen Curtains for Bedroom 52x84 Inches Natural Beige
+  15.   2x    $100.04  Under Armour Men's Charged Surge 4, (002) Black/Black/Black, 9, US
+
+Reconciliation vs Finance-posted Amazon gross
+----------------------------------------------------------------
+  Finance-posted Amazon gross: $17141.28
+  Scraped charged order totals (all charged orders, incl. tax & later-refunded): $21409.76
+  Scraped shopping allocated (net of refunds, incl. tax/shipping allocation): $19611.97
+  Scraped refunds allocated: $1797.79
+  Gap (scraped charged order totals − Finance gross): $4268.48
+
+Walmart + Amazon 2026 YTD shopping summary
+Date range: January 1, 2026 – November 24, 2026 (America/Denver)
+========================================================================
+
+YTD per store per category (net of refunds / returns)
+------------------------------------------------------------------------
+  category                            Walmart $    WM %     Amazon $    Am %   Combined $  Comb %
+  groceries                             6115.73   54.1%       373.69    1.9%      6489.42   21.0%
+  household/cleaning                    1139.10   10.1%      2937.11   15.0%      4076.21   13.2%
+  personal care & health                1234.06   10.9%      1223.28    6.2%      2457.34    8.0%
+  clothes                                140.87    1.2%      2276.57   11.6%      2417.44    7.8%
+  kids/Alex                              335.01    3.0%       780.68    4.0%      1115.69    3.6%
+  pets                                   780.91    6.9%      1712.60    8.7%      2493.51    8.1%
+  chickens/farm                          209.49    1.9%      1513.27    7.7%      1722.76    5.6%
+  electronics                            151.63    1.3%      2835.24   14.5%      2986.87    9.7%
+  gifts/seasonal & holiday decor         189.04    1.7%      1518.48    7.7%      1707.52    5.5%
+  impulse/fun                            316.64    2.8%      1559.94    8.0%      1876.58    6.1%
+  subscriptions/digital                    0.00    0.0%       274.78    1.4%       274.78    0.9%
+  other                                  682.20    6.0%      2606.33   13.3%      3288.53   10.6%
+  TOTAL                                11294.68  100.0%     19611.97  100.0%     30906.65  100.0%
+
+Monthly shopping totals per store (net of refunds)
+------------------------------------------------------------------------
+  month           Walmart       Amazon     Combined
+  2026-01          939.78       762.98      1702.76
+  2026-02         1085.18      1643.70      2728.88
+  2026-03          821.95      3291.10      4113.05
+  2026-04         1044.61      1722.69      2767.30
+  2026-05         1284.08      1430.34      2714.42
+  2026-06          731.39      1073.43      1804.82
+  2026-07         1277.82      2905.94      4183.76
+  2026-08         1157.13      1235.35      2392.48
+  2026-09          864.53      1138.52      2003.05
+  2026-10         1090.39      2054.31      3144.70
+  2026-11          997.82      2353.61      3351.43
+  YTD            11294.68     19611.97     30906.65
+
+Top repeat shopping items by store (net, by line-purchase count)
+------------------------------------------------------------------------
+  Walmart:
+     1.  33x     $34.35  Maruchan Ramen Noodle Soup, Pork Flavor Instant Noodles, 3 oz
+     2.  25x     $75.38  Great Value Whole Vitamin D Milk, Gallon
+     3.  14x    $173.01  Snake River Giant Meal Worms Live Fish Bait, 30 Count
+     4.  11x    $237.36  Miller High Life American Beer, 30 Pack, 12 fl oz Aluminum Cans, 4.6% ABV
+     5.   9x     $68.18  Dr Pepper Strawberries and Cream Soda Pop, 12 fl oz, 12 Pack Cans
+     6.   9x     $40.76  Great Value Root Beer Soda Pop, 12 fl oz, 12 Pack Cans
+     7.   9x     $40.52  Milo's Lemonade, Refrigerated Juice Drink, 128 fl oz Gallon, 100% Natural, No Preservatives, Made Fresh Daily
+     8.   8x     $62.44  Fresh Honeydew Melon, Each
+     9.   8x     $40.37  Ocean Spray® Cran-Watermelon™ Cranberry Watermelon Juice Drink, 64 fl oz Bottle
+    10.   8x     $39.68  Ocean Spray® White Cran-Strawberry Juice Drink, 3L Bottle
+    11.   8x     $36.31  Ocean Spray® White Cran-Peach Juice Drink, 64 fl oz Bottle
+    12.   8x     $35.82  Coffee mate Toll House Non Dairy Brown Butter Chocolate Chip Cookie Flavored Liquid Coffee Creamer, 32 fl oz
+    13.   8x     $35.76  Grandma Sycamore's White Bread, 24 oz
+    14.   8x     $23.68  Lender's Original Plain Bagels, 6 count, Pre-sliced Refrigerated Bagels, 17.1 oz Bag
+    15.   8x     $17.48  Fresh Iceberg Lettuce, Each
+  Amazon:
+     1.  10x    $137.41  Amazon Music Unlimited (subscription)
+     2.   8x     $17.12  Wish List By Name,Mens Waffle Knit Polo Shirts Shirt Textured Long Sleeve Shirts
+     3.   7x     $58.73  AMC+ Ad Free (subscription)
+     4.   7x     $57.96  Audible Standard (Audiobook)
+     5.   4x    $178.72  Purina ONE Small Bites Beef and Rice Formula Small High Protein Dry Dog Food Natural With Added Vitamins, Minerals and Nutrients - 31.1 lb. Bag
+     6.   3x    $153.61  Purina Start and Grow | Non-Medicated Chick Feed Crumbles | Nutritionally Complete - 25 Pound (25 lb.) Bag
+     7.   3x    $134.70  Diamond Naturals Skin & Coat Real Salmon and Potato Recipe Dry Dog Food with Quality Protein, Omega Fatty Acids, Probiotics and Essential Nutrients to Promote Healthy Skin and Coat 30lb
+     8.   3x     $41.20  Wonka Spree Original Hard Candy, Resealable Bag, 12 Ounce Bag
+     9.   3x      $9.98  Grocery Subscription
+    10.   3x      $6.42  Mens Quarter Zip Up Pullover Lightweight Mock Neck Sweatshirt | Half Zip,Lightweight,Mock Neck,Long Sleeve Pullover,Casual,Soft fabric,Loose Fit, Collared, Casual Travel Golf,Fall Winter
+    11.   3x      $3.21  Christmas Pajamas For Men Satin Long Sleeve Shirts And Pant 2 Piece Sets | Smooth Silky Skin-Friendly Fabric,Fall & Winter Outfits,Cozy Warm Christmas Holiday Loungewear,Trendy Casual,Daily Wear
+    12.   3x      $3.21  Flannel Shirt for Men Plaid Fleece Jacket Long Sleeve Button Down Shirts | Casual lightweight,Regular Fit,Button Down Collared,Soft,Warm Thermal,Outdoor,2026 Fall Winter Outfits with Pockets
+    13.   2x    $188.41  autobrush Electric Toothbrush, U-Shaped, Whole Mouth Clean, ADA Accepted | sonic clean in 30 seconds, removes up to 5.1x more plaque, simple routines for busy hands or those needing extra help
+    14.   2x    $128.35  MIULEE 100% Blackout Linen Curtains for Bedroom 52x84 Inches Natural Beige
+    15.   2x    $100.04  Under Armour Men's Charged Surge 4, (002) Black/Black/Black, 9, US
+
+Refunds / returns (netted out of category totals above)
+------------------------------------------------------------------------
+  Walmart item-level canceled (not charged): see exclusions; bank refunds are in Finance only.
+  Amazon refunds/returns allocated: $1797.79 across 24 orders
+    groceries                            $16.77
+    household/cleaning                  $837.43
+    personal care & health               $79.19
+    clothes                             $172.94
+    electronics                         $127.41
+    impulse/fun                          $52.63
+    subscriptions/digital                $12.88
+    other                               $498.54
+
+Walmart exclusions (not in shopping totals)
+------------------------------------------------------------------------
+  fuel                                $640.52  (17 lines)
+  walmart_cash_load                   $137.81  (15 lines)
+  parse_artifact_ordered_price         $84.01  (10 lines)
+  canceled                             $20.91  (3 lines)
+  parse_artifact_weight_duplicate      $14.56  (6 lines)
+  fuel order totals (17 fuel trips):  $622.05
+
+Amazon exclusions (not in shopping totals)
+------------------------------------------------------------------------
+  refund                             $1797.79  (61 lines)
+  cancelled_not_charged                 $0.00  (13 lines)
+
+
+Biggest purchases
+------------------------------------------------------------------------
+  Named Amazon bank charges:
+  • Finance Jul 21, 2026 charge $667.82 (AMAZON MKTPL*DR15J7MX3) is Amazon order
+    111-5442531-4421065 placed Jul 17, 2026: T.J. Watt Authentic Signed Black
+    Pro Style Framed Jersey Autographed BAS Witness (item $574.99; tax/shipping
+    bring the order total to $667.82). Categorized as gifts/seasonal & holiday decor.
+  • Finance Nov 1, 2026 Visa charge $386.76 (AMAZON MKTPL*CX1RL4Z23) is Amazon order
+    114-6929167-6189034 placed Oct 31, 2026:
+      – AMD Ryzen 7 5800X3D 8-core desktop processor, $339.95 → $365.28 allocated
+        (electronics)
+      – CAFELE solar-powered car aromatherapy diffuser, $19.99 → $21.48 allocated
+        (household/cleaning)
+  • Also notable, already matched in Finance on Nov 21: order 111-0714336-0656210
+    placed Nov 20, $413.00 — Samsung Galaxy Tab S10 FE 128GB ($349.99 → $376.06
+    allocated) plus a case ($19.99 → $21.48) and screen protector ($14.39 → $15.46),
+    all electronics.
+
+  Largest kept Amazon orders (allocated, net of refunds):
+    $667.82  Jul 17  T.J. Watt signed framed jersey (gifts)
+    $413.00  Nov 20  Samsung Galaxy Tab S10 FE + case + screen protector (electronics)
+    $386.76  Oct 31  AMD Ryzen 7 5800X3D + car diffuser (electronics / household)
+    $256.57  Mar 25  GCI camping rocker chair + On Cloudsurfer Trail 2 shoes
+    $237.38  Oct 16  Window insulation + mixed household/farm/clothes basket
+    $216.11  Jul 7   Nautica boys' school uniform polos (kids/Alex)
+    $204.14  Nov 4   KING BIRD 5th-wheel RV cover (other — vehicle/RV)
+    $204.14  Jun 1   Furrion Vision S RV backup camera (other — vehicle/RV)
+    $200.36  Oct 21  autobrush electric toothbrushes (personal care)
+    $184.03  Jul 17  Bartesian cocktail mixer capsules (impulse/fun)
+    $181.58  Oct 16  Soundcore Sleep A30 earbuds (electronics)
+    $171.86  Nov 4   Bronco Sport / Escape cabin organizers (mostly other — auto)
+    $167.15  Oct 1   Chicken nesting herbs + mixed farm/electronics
+    $158.92  Mar 22  Gaming chair with Bluetooth speakers (impulse/fun)
+    $151.51  Jul 17  More Bartesian cocktail capsules (impulse/fun)
+
+  Largest kept Walmart shopping trips (item dollars, net; order total is higher by tax):
+    $382.11  Aug 20  in-store  (order $401.21, 56 lines — mostly groceries)
+    $358.31  May 23  in-store  (order $379.81, 56 lines — mostly groceries)
+    $346.05  Aug 12  delivery  (order $365.73, 38 lines — mostly groceries)
+    $317.48  Apr 4   in-store  (order $331.71, 43 lines)
+    $316.45  Mar 18  delivery  (order $286.59, 53 lines; item sum can differ from order total)
+    $306.62  Feb 28  in-store  (order $322.27)
+    $300.05  Jan 30  in-store  (order $316.39)
+
+Impulse / duplicate patterns
+------------------------------------------------------------------------
+  Repeat staples at Walmart: Maruchan pork ramen 33 times ($34.35), Great Value
+  whole milk 25× ($75.38), Ocean Spray juices and sodas many times, Grandma
+  Sycamore bread and Lender's bagels weekly-ish. Beer is a high-dollar repeat:
+  Miller High Life 30-packs 11× for $237.36. Chicken feed via meal worms 14×
+  for $173.01 (chickens/farm).
+  Amazon subscriptions recur monthly: Music Unlimited 10 kept charges ($137.41
+  net after a $12.88 Sep 20 return-complete), Audible, AMC+ Ad-Free, plus two
+  $4.99 Grocery Subscription charges (Apr 18, May 18) and Kindle+ $1.06.
+  Amazon dog food repeats: Purina ONE Small Bites 4× $178.72; Diamond Naturals
+  3× $134.70. Chick feed (Purina Start and Grow) 3× $153.61.
+  Nov 16 marketplace clothing binge: 90 lines across 17 orders, all flagged
+  'Attempting to Cancel', totaling $155.99 allocated (mostly $1–$2 shirts,
+  sweaters, pajamas). These still have order totals so they are treated as
+  charged and included in clothes, not as cancelled-not-charged.
+  April Amazon return wave: $1,122.58 of later-refunded order totals, largely a
+  camper/RV and household outfitting basket (sheets, hitch, backup camera,
+  compostable plates, hiking pants bought in multiples) that came back.
+  Candy / fun: Walmart Takis and Little Debbie; Amazon Wonka Spree, Haribo,
+  Bartesian cocktail capsules (two mid-July orders ~$335 combined), a gaming
+  chair, Steelers merch including the $667.82 jersey.
+  Whole Foods Market delivery Mar 19, order 113-6879132-9524211, $33.65, only
+  2 of 7 lines captured (Sumo Citrus + organic mint); entire allocated order
+  total is groceries as specified.
+
+Other-category notes
+------------------------------------------------------------------------
+  Walmart other $682.20 includes about $469.94 of
+  unnamed parse artifacts (Your preference, Count:/Color:/Wt/Finish/Shape lines
+  from substitutions) and about
+  $146.69 of auto/RV supplies (wiper blades, antifreeze, cabin filter, steering
+  wheel cover, Chemical Guys kit, Camco RV toilet treatment). There is no auto
+  category in the requested list, so those stay in other.
+  Amazon other $2606.33: about $1178.61 (27 lines) is
+  clearly vehicle/RV (5th-wheel cover, backup cameras, king-pin/jack blocks,
+  Bronco Sport / Maverick organizers, wheel chocks). That is a real spending
+  pattern, not unlabeled leftover. Remaining other is tools, hardware, camping,
+  and items that do not fit the named categories.
+
+Walmart prescriptions
+------------------------------------------------------------------------
+  43 prescription / Rx lines totaling $449.68,
+  categorized as personal care & health. 7 of those are $0.00 lines
+  (insurance applied); they are counted as health with $0 dollars.
+
+Reconciliation vs Finance-posted totals
+------------------------------------------------------------------------
+  Finance figures (Cyprus Credit Union Plaid; cash YTD + Visa from Oct 1 only;
+  no pending). Amazon gross $17,141.28 / bank refunds $538.86 / net $16,602.42.
+  Walmart gross $12,562.64 / bank refunds $10.05 / net $12,552.59.
+  Combined Finance gross $29,703.92 / bank refunds $548.91 / net $29,155.01.
+
+  Amazon order history (charged order totals, tax included, later-refunded
+  orders included): $21409.76
+    Refunds/returns allocated (24 orders): $1797.79
+    Net allocated shopping: $19611.97
+    Gap vs Finance gross: $4268.48 scrape higher
+    Gap vs Finance net:   $3009.55 scrape higher
+  Monthly charged order totals vs Finance Amazon gross:
+    month     scrape OT    refunds   net shop  Finance $     gap OT
+    2026-01      762.98       0.00     762.98     304.80     458.18
+    2026-02     1643.70       0.00    1643.70    1603.08      40.62
+    2026-03     3528.98     237.88    3291.10    3342.45     186.53
+    2026-04     2845.27    1122.58    1722.69    1665.83    1179.44
+    2026-05     1487.58      57.24    1430.34    1415.58      72.00
+    2026-06     1093.28      19.85    1073.43     546.41     546.87
+    2026-07     3014.44     108.50    2905.94    2210.73     803.71
+    2026-08     1305.17      69.82    1235.35    1151.57     153.60
+    2026-09     1225.52      87.00    1138.52    1117.03     108.49
+    2026-10     2149.23      94.92    2054.31    1453.24     695.99
+    2026-11     2353.61       0.00    2353.61    2330.56      23.05
+
+  What the Amazon gap is, based only on known facts:
+  • Visa Platinum history in Finance starts Oct 1, 2026. Jan–Sep Visa Amazon
+    charges are missing from Finance, so Finance YTD is a floor. The April
+    scrape-vs-Finance gap ($1,179.44) is close to April's later-refunded
+    order totals ($1,122.58) — those original charges may have been on Visa.
+    January ($458.18), June ($546.87) and July ($803.71) also have large gaps
+    in months when Visa is incomplete.
+  • October's $695.99 gap is not explained by missing Visa (Visa is in Finance
+    from Oct 1). Payment method is not in the scrape; this gap is unexplained.
+  • Amazon Prime (~$7.51/month, Finance Prime spend $108.37) is not in the
+    order-history CSV. Digital items that are in the scrape (Music, Audible,
+    AMC+, Prime Video rentals, Kindle+, Grocery Subscription, Epix) net to
+    $274.78 after a $12.88 Music refund.
+  • 13 cancelled-not-charged orders were excluded (no order totals).
+  • 12 item lines sit on $0.00 or '1 Audible credit' order totals and were
+    allocated $0 so spend is not invented (includes some Kindle/Audible and
+    six physical orders whose payment is not on the order total).
+  • Nov 23–24 charged order totals are $166.16; November's monthly gap
+    vs Finance is only $23.05 (Finance Amazon activity was current through
+    about Nov 22).
+  • Scrape refunds ($1,797.79) exceed Finance bank refunds ($538.86). Some
+    returns were likely credited to Visa (Jan–Sep missing) or to an Amazon
+    gift-card / account balance rather than a Cyprus account.
+
+  Walmart order history: all order totals $12,622.10 (120 orders) vs Finance
+  gross $12,562.64 — scrape is $59.46 higher.
+    Non-fuel order totals: $12000.05
+    Fuel: 17 trips, item/line $640.52, order totals $622.05 (excluded from shopping; CFO).
+    Shopping item lines (no tax, no fuel/canceled/cash/artifacts): $11294.68
+    Excluded: Walmart Cash added $137.81 (15 lines; would double-count),
+    Ordered-price parse dups $84.01 (10), canceled lines $20.91 (3),
+    Final-weight parse dups $14.56 (6).
+  Finance Walmart gross includes some Supercenter charges that were fuel and
+  Walmart+ $14.83 (Nov 19); those are not in the shopping item total. Bank
+  refunds $10.05 (2, both Oct 11) are in Finance only. Two Walmart Balance
+  refunds (Cheez-It $3.99, OJ $14.38) were not in the bank extract.
+  The scrape has 17 fuel orders (not 24); 34 'Fuel purchase' mentions in the
+  raw page look like duplicates. CSV order_type is the authoritative count.
+
+Method notes
+------------------------------------------------------------------------
+  Walmart item_price is the line total. Amazon item_price is per-unit; dollars
+  use qty × unit, then each order_total (which includes tax/shipping) is
+  allocated across items in proportion to those extended amounts. Whole Foods
+  captured lines were already line totals. Refunded / Return complete / Return
+  received items are reported separately and netted out of category totals.
+  Files: /workspace/shopping/walmart_categorized_2026.csv
+         /workspace/shopping/amazon_categorized_2026.csv
+         /workspace/shopping/categorize_orders.py (reusable pipeline)
+         /workspace/shopping/combined_summary_2026.txt
+

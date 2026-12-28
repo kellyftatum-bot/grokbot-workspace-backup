@@ -1,0 +1,41 @@
+{
+  "uploaded": 3336,
+  "uploaded_pdfs_in_log": 3335,
+  "uploaded_non_pdfs_in_log": [
+    {
+      "filename": "Sales training for Movement forms Fast Field.pptx",
+      "drive_file_id": "109ItdJe35qluZaxNAdDXtxBwy4JeiQ4W"
+    }
+  ],
+  "skipped": 19,
+  "failures": 0,
+  "remaining": 0,
+  "attachments_inventoried": 3355,
+  "local_pdfs": 0,
+  "live_folder_id": "1Rv8mQYbNbKUAunW-Dtn_XyNjqr3DluuV",
+  "live_folder_link": "https://drive.google.com/drive/folders/1Rv8mQYbNbKUAunW-Dtn_XyNjqr3DluuV",
+  "live_total_items": 3336,
+  "live_pdfs": 3335,
+  "live_non_pdfs": [
+    {
+      "id": "109ItdJe35qluZaxNAdDXtxBwy4JeiQ4W",
+      "name": "Sales training for Movement forms Fast Field.pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": "1454497"
+    }
+  ],
+  "pdf_count_matches_logged_pdfs": true,
+  "logged_pdfs_missing_from_live_after_typo_fix": [],
+  "live_pdfs_not_in_log_after_typo_fix": [],
+  "size_mismatches": [],
+  "log_typo_corrected": {
+    "messageId": "19fddd61639174d9",
+    "dest_filename": "Sandy,KX057-5R3A,19953,-100-R26$subform_1$_2026-08-07.pdf",
+    "sizeBytes": 1646244,
+    "wrong_logged_id": "1IDWz5ZuDogdKrc3rMwBiUYlldqdksC3E",
+    "correct_live_id": "1IDWz5ZuDogdKrc3rMwBiUYyldqdksC3E",
+    "note": "Local upload_log (and drive_listing if present) had a one-character typo (UYll vs UYyl). The logged id 404s in Drive. The live file is in the FastField folder, same dest_filename and size, created 2026-11-18 15:46:52 America/Denver. Local logs were corrected; Drive was not modified."
+  },
+  "name_differences": "248 logged PDF records use the unsuffixed original filename while Drive has the collision-avoidance date (and sometimes messageId) suffix. All 248 are suffix-only; sizes match. Not missing files.",
+  "pptx_note": "Folder also contains 'Sales training for Movement forms Fast Field.pptx' (id 109ItdJe35qluZaxNAdDXtxBwy4JeiQ4W), which is also in the upload log. It is excluded from the PDF count."
+}

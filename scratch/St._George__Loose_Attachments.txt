@@ -1,0 +1,302 @@
+1: B1=datetime.datetime(2026, 6, 6, 0, 0) | C1=datetime.datetime(2026, 7, 15, 0, 0) | D1=datetime.datetime(2026, 8, 27, 0, 0) | E1='Attachments' | F1='Description' | G1='QOO' | H1='QTY' | I1='Salesman' | J1='Customer and Sale Order Number' | K1='Sale Status ' | L1='Notes'
+2: A2='K008 / U10'
+3: E3='ST01-2' | F3='Amulet Thumb Kit '
+4: C4=True | F4='ST01-2-31900'
+5: E5='K7759' | F5="8'' Pin on Bucket "
+7: E7='K7760' | F7="10'' Pin on Bucket"
+9: E9='K7768' | F9="12'' Pin on Bucket "
+10: E10='K9776' | F10='14" Pin on Bucket'
+12: E12='K7769' | F12="16'' Pin on Bucket"
+13: E13='BT1950A' | F13='10" Backhoe Bucket'
+15: E15='BT1951' | F15='12" Backhoe Bucket'
+17: E17='BT1952' | F17='16" Backhoe Bucket '
+19: E19='BT2931' | F19='12" BackHoe Bucket '
+20: E20='BT2937'
+21: E21='BT4554' | F21='18" Backhoe bucket'
+22: E22='BT4555' | F22='24" QUICK ATTACH BUCKET'
+23: A23='KX018 / U17'
+24: E24='K7911' | F24='Hyd. Thumb '
+25: E25='HK01-3' | F25='Amulet Thumb Kit '
+26: C26=True | D26=True | F26='HK01-3-32079' | H26=1.0
+27: C27=True | D27=True | F27='HK01-3-32077' | H27=1.0
+28: C28=True | D28=True | F28='HK01-3-31977' | H28=1.0 | I28='JORDAN' | J28='PLANE AROUND / Mark Droped at Sandy' | K28='SOLD ' | L28=datetime.datetime(2026, 9, 25, 0, 0)
+29: C29=True | D29=True | F29='HK01-3-31893' | H29=1.0 | I29='CHRIS ' | J29='RIVERVIEW FINANCIAL CORP' | K29='SOLD ' | L29=datetime.datetime(2026, 1, 31, 0, 0)
+30: E30='K7966' | F30='KX41, KX18, U17 Quick Attach Coupler'
+31: C31=True | D31=True | F31='K7966-1000STG' | L31=datetime.datetime(2026, 6, 25, 0, 0)
+32: C32=True | D32=True | F32='K7966-1001STG' | L32=datetime.datetime(2026, 6, 25, 0, 0)
+33: C33=True | D33=True | F33='K7966-1002STG' | L33=datetime.datetime(2026, 6, 25, 0, 0)
+34: E34='K7968' | F34="12'' Trenching bucket. "
+35: E35='K7969' | F35="16'' Trenching Bucket "
+36: E36='K7970' | F36="18'' Trenching Bucket"
+37: C37=True | D37=True | F37='K7970-2004'
+38: C38=True | D38=True | F38='K7970-2005'
+39: C39=True | D39=True | F39='K7970-2006'
+40: C40=True | D40=True | F40='K7970-2007'
+42: E42='K7779' | F42='9" Pin on Bucket'
+44: E44='K7780' | F44='12" Pin on Bucket'
+45: E45='K7785' | F45='18" Pin on Bucket'
+47: A47='U27'
+48: E48='K7131' | F48='Thumb Kit U25'
+49: E49='K7130' | F49='U27 Coupler'
+50: C50=True | D50=True | F50='K7130-108'
+51: E51='K7975' | F51="9''"
+53: E53='K7976' | F53='12"' | J53='C'
+54: E54='K7977' | F54='K7977'
+56: E56='K7978' | F56="18'' Trenching U27"
+57: C57=True | D57=True | E57='K7979' | F57="24'' Grading Bucket." | J57='No SN'
+59: E59='K7428' | F59='36" Trenching Bucket Tooth'
+61: A61='KX033 / KX040 / U35'
+62: E62='K7910B' | F62='Thumb Kit KX033, KX040, U35'
+63: C63=True | E63='K7910' | F63='1000stg' | J63='On U35 sn: 27791'
+64: C64=True | E64='K7910' | F64=1102.0 | J64='On KX040 sn: 12147'
+65: C65=True | D65=True | E65='K7910' | F65=1013.0 | J65='Trans from Sandy 1/27/2026'
+66: C66=True | D66=True | E66='K7910' | F66=1014.0 | J66='Trans from Sandy 1/27/2026'
+67: C67=True | D67=True | E67='K7910' | F67=1002.0
+68: E68='K7870' | F68='Quick Attach Coupler KX033, KX040, U35'
+69: C69=True | E69='K7870' | F69='2000STG' | J69='ON U35 sn: 27846'
+70: C70=True | E70='K7870' | F70='2001STG' | J70='On U35 sn: 27791'
+71: C71=True | D71=True | E71='K7870' | F71='2002STG'
+72: C72=True | D72=True | E72='K7870' | F72='2003STG'
+73: E73='K7872A' | F73='12" Trenching Bu KX033, KX040, U35'
+74: B74=True | C74=True | D74=True | E74='K7872A' | F74=2494281.0
+75: B75=True | C75=True | D75=True | E75='K7872A' | F75=2494282.0
+76: B76=True | C76=True | E76='K7872A' | F76=2494284.0 | J76='On U35 sn 27846'
+77: B77=True | C77=True | D77=True | E77='K7872A' | F77=2494283.0
+78: C78=True | D78=True | E78='K7872A' | F78='K7872A-2494075'
+79: C79=True | D79=True | E79='K7872A' | F79='K7872A-2494073'
+80: F80='K7872A-2494074' | I80='David' | J80='RS Restoration' | K80=datetime.datetime(2026, 6, 24, 0, 0)
+81: E81='K7873' | F81="16'' Trenching Bucket"
+82: D82='x' | F82='K7873A-24231' | J82="This is a take off from one of Chris's deals"
+83: E83='K7874' | F83="18'' Trenching Bucket"
+86: E86='K7875A' | F86='24" Bucket for KX033, KX040, U35'
+87: B87=False | C87=True | D87=True | F87='K7875A-2493752'
+88: B88=True | C88=True | D88=True | F88='K7875A-2493690'
+89: B89=True | C89=True | F89='K7875A-2493691' | J89='On U35-27791'
+90: B90=True | C90=True | D90=True | F90='K7855A-2493605'
+91: B91=True | C91=True | D91=True | F91='K7875A-2493604'
+92: C92=True | D92=True | F92='K7875A-2493753'
+93: F93='K7875A-2493752'
+94: E94='K7876' | F94="30'' KX040 "
+95: C95=True | D95=True | F95='K7876-1002'
+96: D96=True | F96='K7876-1003'
+97: E97='K7877' | F97='36" Grading Bucket'
+98: C98=True | D98=True | E98='K7877' | F98='K7877-1004STG'
+99: F99='k7877-1000STG'
+100: C100=True | D100=True | F100='K7877-1003STG'
+101: A101='U48 '
+102: F102='Thumb Kit U48'
+104: E104='K7915' | F104='Quick Attach Coupler U48, U55, KX057' | L104='See 57 inventory'
+105: C105=True | D105=True | F105='K7915-2003'
+106: C106=True | D106=True | F106='K7915-2004'
+107: C107=True | D107=True | F107='K7915-1000STG'
+108: C108=True | D108=True | F108='K7915-1001STG'
+109: C109=True | D109=True | F109='K7915-1002STG'
+110: C110=True | D110=True | E110='K7252' | F110="12'' Trenching U48" | J110='NO SN:'
+111: E111='K7253' | F111="18'' Bucket U48"
+112: E112='K7254' | F112="24'' Bucket U48 "
+113: E113='K7255' | F113="30'' Bucket U48"
+114: E114='K7256' | F114="36'' Bucket U48"
+116: A116='  U55, KX057'
+117: E117='K7915' | F117='Quick Attach Coupler U48, U55, KX057' | J117='SEE U48 INVENTORY'
+118: E118='K6124' | F118='Hydraulic Thumb Pin Grabber '
+120: E120='K6131' | F120='Pin Grabber Coupler'
+122: F122="K7917 12'' Trenching Bucket"
+123: C123=True | D123=True | E123='K7917A' | F123='4358 15787'
+124: B124='x' | C124=True | D124=True | E124='K7917A' | F124=2522127.0
+125: B125='x' | C125=True | D125=True | E125='K7917A' | F125=2522128.0
+126: B126='x' | C126=True | D126=True | E126='K7917A' | F126=2522130.0
+127: B127='x' | C127=True | D127=True | E127='K7917A' | F127=2522129.0
+128: E128='K7918' | F128='18" Trenching Bucket U55, KX057'
+129: F129='K7919A 24" Trenching Bucket'
+130: B130='x' | C130=True | D130=True | E130='K7919A' | F130=2522195.0
+131: B131='x' | C131=True | D131=True | E131='K7919A' | F131=2522196.0
+132: F132='K7920A 30" Trenching Bucket'
+133: B133='x' | C133=True | D133=True | E133='K7920A' | F133=2520824.0
+134: B134='x' | C134=True | D134=True | E134='K7920A' | F134=2520823.0
+135: F135='K7921A'
+136: B136='x' | C136=True | E136='K7921A' | F136=2522215.0
+137: B137='x' | C137=True | E137='K7921A' | F137=2522220.0
+138: E138='K7924' | F138="48'' grading Bucket w K7878 cutting "
+140: E140='K7937B' | F140='Curved Thumb Kit U55, KX057, KX161'
+141: C141=True | D141=True | F141='K7937-1000STG'
+142: C142=True | D142=True | F142='K7937-1001STG'
+143: C143=True | D143=True | F143='K7937-1002STG'
+144: A144='KX080'
+145: E145='K7405B' | F145='Hydraulic Thumb'
+146: C146=True | F146='K7405-1000STG' | J146='On KX080 sn 13828'
+147: C147=True | D147=True | F147='K7405-1001STG'
+148: E148='K7402 ' | F148='Quick Attach Coupler KX080'
+149: C149=True | F149='K7402-1000STG' | J149='On KX080 sn:13828'
+150: C150=True | D150=True | F150='K7402-1001STG'
+151: E151='K7426A' | F151="18'' Trenching Bucket KX080" | L151=datetime.datetime(2026, 5, 13, 0, 0)
+152: B152=False | C152=True | D152=True | F152='K7425-2522262'
+153: B153=False | C153=True | D153=True | F153='K7426-2522261'
+154: B154=True | C154=True | D154=True | F154='K7425-WC-155'
+155: E155='K7427' | F155='24" Trenching Bucket KX080'
+157: E157='K7429' | F157="36'' trenching Bucket KX080"
+158: C158=True | D158=True | F158='K74293A-2522431' | K158=datetime.datetime(2026, 7, 28, 0, 0)
+159: C159=True | D159=True | F159='K7429A-2522422' | K159=datetime.datetime(2026, 7, 28, 0, 0)
+160: E160='K7428A' | F160='30" Trenching Bucket'
+161: C161=True | D161=True | E161='K7428A' | F161=2522371.0
+162: F162='K7426-2000'
+163: E163='K7441' | F163="48'' Grading Bucket KX080"
+164: F164='K7441-100' | J164='MISSING??'
+165: E165='K7422' | F165="52'' "
+167: E167='K7433' | F167="60'' Grading Bucket"
+168: F168='K7433-no sn, ' | I168='Chris' | J168='WE Owe,- Red Hills Aluminum' | L168=datetime.datetime(2026, 5, 8, 0, 0)
+169: F169='k7491 Counter Weight' | I169='Chris' | J169='WE Owe,- Red Hills Aluminum' | L169=datetime.datetime(2026, 5, 8, 0, 0)
+170: A170='R640'
+171: E171='K7164' | F171='Hydraulic Thumb'
+172: C172=True | D172=True | E172='K7175' | F172='Bucket R640-50000-5'
+173: F173='13185-20000-8 Bucket For R640'
+174: C174=True | D174=True | E174='K7176' | F174='BOCE FOR 74" BUCKET'
+175: A175='SCL1000'
+176: D176='X' | E176='AP-CL142LC' | F176='42" SCL-Series Blade Bucket' | H176=3.0
+177: D177='X' | E177='AP-CL136LC' | F177='36" SCL-Series Blade Bucket' | H177=8.0
+178: E178='AP-CL148HC' | F178='48" High Capacity SCL Bucket'
+179: E179='AP-CPF1242 ' | F179='1189587K' | I179='KENNY' | J179='SOLD Ramirez Brother' | L179='Cory to TJ in Fillmore to delivery 6/17'
+180: E180='AP-CPF1242 ' | F180='1189588K' | I180='CORY' | J180='WILLIMA FISHER'
+181: C181=True | D181='X' | E181='C6720' | F181='sCL-Series Coupling Plate' | H181=8.0 | J181='No SN'
+182: A182='Tractor B, BX, L, LX Series '
+183: C183=False | E183='BX2414' | L183=datetime.datetime(2026, 8, 18, 0, 0)
+184: C184=False | D184=True | E184='BX2506' | F184='BX 3-PT Hitch' | H184=1.0 | J184='System ID # 24234' | L184=datetime.datetime(2026, 8, 19, 0, 0)
+185: C185=True | D185=True | E185='BX6316' | F185='BX Thumb' | L185=datetime.datetime(2026, 7, 16, 0, 0)
+186: C186=True | D186=True | E186='BX6316' | F186='BX Thumb' | L186=datetime.datetime(2026, 7, 16, 0, 0)
+187: C187=True | D187=True | E187='LA1065A' | F187='E6549' | J187='Take off from MX6000'
+188: C188=True | D188=True | E188='AMXR6896' | F188='WGID#-22997 TIRES' | H188='1 set' | J188='Take off from MX6000'
+189: C189=True | D189=True | E189='AMXR6897' | F189='WGID#-22998 TIRES' | H189='1set' | J189='Take off from MX6000'
+190: C190=True | D190=True | E190='BS20' | F190=2479384.0 | K190=datetime.datetime(2026, 2, 26, 0, 0)
+191: C191=True | D191=True | E191='BS30' | F191=2487368.0
+192: C192=True | D192=True | E192='BS30' | F192=2435178.0
+193: C193=True | D193=True | E193='QH05' | F193=2363991.0 | J193='BX Quick Hitch'
+194: C194=True | D194=True | E194='QH05' | F194=2363992.0 | J194='BX Quick Hitch'
+195: C195=True | D195=True | E195='QH05' | F195=2363989.0 | J195='transferred from sandy '
+196: C196=True | D196=True | E196='QH16' | F196=2019143.0 | J196='transferred from sandy'
+197: C197=True | D197=True | E197='QH20' | F197='2430054 Cat II QA'
+198: C198=True | D198=True | E198='BB1248' | F198=2478347.0
+199: C199=True | E199='BB1248' | F199=2478346.0 | I199='Cory' | J199='Sold to: Fred and Kathy Sorensen'
+200: B200='x' | C200=True | E200='BB1248' | F200=2378486.0 | J200='Sold to: Greg McCallon'
+201: C201=True | D201=True | E201='BB1254' | F201=2505378.0
+202: C202=True | D202=True | E202='BB1254' | F202=2505379.0
+203: B203='x' | C203=True | D203=True | E203='BB1260' | F203=2394519.0 | J203='Trans From Sandy 6/3/2026'
+204: C204=True | D204=True | E204='BB1260' | F204=2456061.0 | K204=datetime.datetime(2026, 2, 26, 0, 0)
+205: C205=True | D205=True | E205='BB1260' | F205=2456062.0 | K205=datetime.datetime(2026, 2, 26, 0, 0)
+206: C206=True | E206='BB1260' | F206=2032134.0 | J206='Sold to Brandon Stiles' | K206=datetime.datetime(2026, 8, 13, 0, 0) | L206='SEND TO ST GEORGE NEXT TRUCK'
+207: C207=True | D207=True | E207='BB1266' | F207=2489261.0
+208: C208=True | D208=True | E208='BB1266' | F208=2489262.0
+209: C209=True | D209=True | E209='RB0560' | F209=2450045.0
+210: C210=True | D210=True | E210='RB0560' | F210=2514491.0
+211: C211=True | D211=True | E211='RB0560' | F211=2514492.0
+212: B212='x' | C212=True | D212=True | E212='RB0560' | F212=2457324.0 | J212='Trans from Sandy 6/3/2026'
+213: D213=True | E213='BB2572' | F213=2487292.0
+214: B214='x' | C214=True | D214=True | E214='GS0548' | F214=2531934.0 | K214=datetime.datetime(2026, 6, 26, 0, 0)
+215: B215='x' | E215='GS0548' | F215=2531935.0 | I215='Cory' | J215='Sold to: Steve Biggs ' | K215=datetime.datetime(2026, 6, 26, 0, 0) | L215=datetime.datetime(2026, 7, 13, 0, 0)
+216: C216=True | D216=True | E216='STB1596' | F216=2516676.0 | J216='Snow Blade' | K216=datetime.datetime(2026, 8, 19, 0, 0)
+217: C217=False | D217='x' | E217='sA10' | F217=2497299.0 | K217=datetime.datetime(2026, 9, 23, 0, 0)
+218: C218=True | D218=True | E218='SA10' | F218=2438595.0
+220: E220='RCR1248' | F220=2379185.0
+221: D221=True | F221=2379186.0
+222: C222=True | D222=True | E222='RCR1260' | F222=2373843.0
+223: D223=True | E223='RCR1272' | F223=2224368.0 | K223='Trans from Sandy'
+224: B224='x' | C224=True | D224=True | E224='RTA1258' | F224=2461665.0 | J224='Trans from Sandy 6/3/2026'
+225: B225='x' | C225=True | D225=True | E225='RB1672' | F225=2338112.0 | J225='Trans from Sandy 6/3/2026'
+226: E226='TL2381' | F226='B0279-3rd Ldr Remote L47'
+227: E227='L2236' | F227='72" MX Loader BU' | J227='Extra'
+228: E228='L2236' | F228='72" MX Loader BU' | J228='Extra'
+229: C229=True | D229=True | E229='PD10-09' | F229=2514327.0
+230: C230=True | D230=True | E230='PD10-09' | F230=2514328.0
+231: C231=True | D231=True | E231='PD15' | F231=2489898.0
+232: C232=True | D232=True | E232='PD15' | F232=2489899.0
+233: C233=True | D233=True | E233='PD15' | F233=2011747.0
+234: C234=True | D234=True | E234='HD25' | F234=2505177.0
+235: C235=True | D235=True | E235='BH70' | F235='B5709' | L235='BH1627 Mount, BT1951A BU, BH1976 Thumb, BX9468 Flip Pads' | N235=datetime.datetime(2025, 7, 15, 0, 0)
+236: B236='x' | C236=True | D236=True | E236='BH77' | F236='G0473' | L236='BT1952A Bucket' | N236=datetime.datetime(2026, 1, 17, 0, 0)
+237: B237='x' | C237=True | D237=True | E237='BH77' | F237='F8991' | L237='BT1951A & BT1952A Bu' | N237=datetime.datetime(2026, 1, 22, 0, 0)
+238: D238=True | E238='BH77' | F238='G0447' | L238='BH1976 Thumb, Bucket from another Inv. ' | N238=datetime.datetime(2026, 8, 6, 0, 0)
+239: D239='x' | E239='BH4988' | F239='subframe-E1891' | N239=datetime.datetime(2026, 9, 25, 0, 0)
+240: A240='SSV65 / SSV75 / SVL65 / SVL75 / SVL97' | M240='SSV65 / SSV75 / SVL65 / SVL75 / SVL97'
+241: B241=True | C241=True | D241=True | E241='AP-HD80LC' | F241=2382276.0 | I241='Chris' | J241='Sold to Hurricane City' | K241=datetime.datetime(2026, 9, 1, 0, 0) | L241='On Used SVL95 sn 33351'
+242: B242=True | C242=True | D242=True | E242='AP-HD80LC' | F242=2382273.0
+243: B243=True | C243=True | D243=True | E243='AP-HD80LC' | F243=2382271.0
+244: B244=True | C244=True | D244=True | E244='AP-HD80LC' | F244=2382275.0
+245: B245=True | C245=True | D245=True | E245='AP-HD80LC' | F245=2382274.0
+246: B246=True | C246=True | D246=True | E246='AP-HD80LC' | F246=2382272.0
+247: E247='AP-HD80LC' | F247='80"  Bucket sn 2166288'
+248: E248='AP-HD80LC' | F248=23811039.0
+249: E249='AP-HD80LC' | F249=2381038.0
+250: B250='x' | E250='AP-HD80LC' | F250=2381049.0 | J250='Trans for Sandy 6/3/2026' | K250=datetime.datetime(2026, 6, 25, 0, 0) | L250='Installed on SVL110-10609'
+251: B251='x' | E251='AP-HD80LC' | F251=2381051.0 | J251='Trans for Sandy 6/3/2026' | L251='Installed on AP-HD80LC-2381051'
+252: E252='AP-HD80LC' | F252=2381039.0 | J252='Moved onto SVL110 sn 10116'
+253: B253=True | C253=True | D253=True | E253='AP-HD74LC' | F253=2396788.0
+254: B254=True | C254=True | D254=True | E254='AP-HD74LC' | F254=2396790.0 | J254='ap-c'
+255: B255=True | C255=True | D255=True | E255='AP-HD74LC' | F255=2396651.0
+256: B256=True | C256=True | D256=True | E256='AP-HD74LC' | F256=2495541.0
+257: B257=True | C257=True | D257=True | E257='AP-HD74LC' | F257=2396787.0
+258: B258=True | C258=True | D258=True | E258='AP-HD74LC' | F258=2396789.0
+259: B259=True | C259=True | D259=True | E259='AP-HD74LC' | F259=2396652.0
+260: B260=True | C260=True | D260=True | E260='AP-HD74LC' | F260=2495542.0
+261: B261=True | C261=True | D261=True | E261='AP-HD74LC' | F261=2396934.0
+262: B262=True | C262=True | E262='AP-HD74LC' | F262=2396933.0
+263: E263='AP-HD74LC' | F263=2398588.0 | J263='TRANSFERRED FROM SANDY'
+264: E264='AP-HD74LC' | F264=2398595.0 | J264='Trans from Sandy 6/3/2026' | L264='Moveed over to: SSV75-45451'
+265: E265='AP-HD74LC' | F265=2398596.0 | J265='Trans from Sandy 6/3/2026 (Wrong sn 2358596)' | L265='Moved to SVL75-3HC-45509'
+266: B266='x' | C266=True | D266=True | E266='AP-HD74LC' | F266=2441834.0 | J266='Trans from Sandy 6/3/2026'
+267: B267='x' | C267=True | D267=True | E267='AP-HD74LC' | F267=2441833.0 | J267='Trans from Sandy 6/3/2026'
+268: E268='AP-HD74LC' | F268=2441832.0
+269: E269='AP-HD74LT ' | F269='74" Heavy Duty Toothed Bucket'
+270: F270='74" Heavy Duty Large Capacity Bucket '
+271: E271='AP-HD74LLC' | F271=2380371.0 | K271='REC 9/4/2025'
+272: F272='68" Heavy Duty Large Capacity Bucket '
+273: E273='AP-68LC' | F273=2529951.0 | K273=datetime.datetime(2026, 9, 23, 0, 0)
+274: D274='x' | E274='AP-68LC' | F274=2529952.0 | K274=datetime.datetime(2026, 9, 23, 0, 0)
+275: D275='x' | E275='AP-HD68LC' | F275=2381597.0 | J275='INTERMOUNTAIN HEALTHCARE' | K275='REC 9/4/2025'
+276: E276='AP-HD68LC' | F276=2397470.0 | J276='SOLD WAYNE MULLEN  ' | K276='REC 9/4/2025'
+277: F277=2394502.0 | J277='GARYN MCANALLY '
+278: E278='AP-HD68LC' | F278=2460092.0 | J278='Trans from Sandy 6/3/2026' | L278='Installed onto  SVL65-2 sn50952'
+279: E279='AP-HD68LC' | F279=2460091.0 | J279='Trans from Sandy 6/3/2026' | L279='Installed onto  SSV65-28720'
+280: E280='AP-CL142LC' | F280='42" SCL-Series Blade Bucket' | J280='SUMMERHAYS LANDSCAPE & FARMS ' | K280=datetime.datetime(2026, 9, 21, 0, 0) | L280='PLEASE TRANSFER TO SANDY - JORDAN '
+281: E281='AP-CL136LC' | F281='36" SCL-Series Blade Bucket'
+282: E282='AP-CL236LC' | F282='No SN' | J282='SS Coupler' | K282=datetime.datetime(2026, 5, 13, 0, 0)
+283: B283=True | C283=True | D283=True | E283='PFL1242' | F283=2515434.0
+284: B284=True | C284=True | D284=True | E284='PFL1242' | F284=2515433.0
+285: B285=True | C285=True | D285=True | E285='PFL1242' | F285=2515435.0
+286: C286=True | D286=True | E286='PFL1242' | F286=2474616.0 | K286=datetime.datetime(2026, 2, 26, 0, 0)
+287: C287=True | D287=True | E287='PFL1242' | F287=2449972.0
+288: C288=True | D288=True | E288='PFL1242' | F288=2474617.0 | K288=datetime.datetime(2026, 2, 26, 0, 0)
+289: C289=True | D289=True | E289='PFL1242' | F289=2474618.0 | K289=datetime.datetime(2026, 2, 26, 0, 0)
+290: B290=False | C290=True | D290=True | E290='PFL1242' | F290=2449973.0
+291: B291=False | C291=True | D291=True | E291='PFL1242' | F291=2449974.0
+292: B292='x' | C292=True | E292='PFL2042 ' | F292=2455268.0 | I292='Cory' | J292='Sold to Brandon stiles' | K292=datetime.datetime(2026, 8, 13, 0, 0)
+293: B293='x' | C293=True | D293=True | E293='PFL2042 ' | F293=2455269.0
+294: C294=True | D294=True | E294='PFL3048' | F294=2450076.0 | K294=datetime.datetime(2026, 2, 26, 0, 0)
+295: C295=True | D295=True | E295='PFL3048' | F295=2450077.0 | K295=datetime.datetime(2026, 2, 26, 0, 0)
+296: E296='PFL3048' | F296=2450078.0 | J296='Sold to Tripple L Ranch' | K296=datetime.datetime(2026, 2, 26, 0, 0)
+297: B297='x' | C297=True | D297=True | E297='AP-PFL4648' | F297='1190638K' | J297='Trans from Sandy 6/3/2026'
+298: B298='x' | C298=True | D298=True | E298='AP-PFL4648' | F298='1190640K' | J298='Trans from Sandy 6/3/2026'
+299: B299='x' | C299=True | D299=True | E299='AP-PFL4648' | F299='1190656K' | J299='Trans from Sandy 6/3/2026'
+300: B300='x' | C300=True | D300=True | E300='AP-PFL4648' | F300='1190657K' | J300='Trans from Sandy 6/3/2026'
+301: B301='x' | C301=True | D301=True | E301='AP-PFL4648' | F301='1190658K' | J301='Trans from Sandy 6/3/2026'
+302: B302='x' | C302=True | D302=True | E302='AP-PFL4648' | F302='1190639K' | J302='Trans from Sandy 6/3/2026'
+303: B303='x' | C303=True | D303=True | E303='AP-PFL4648 ' | F303='1189547K' | I303='Chris' | J303='Sold to Hurricane City' | K303=datetime.datetime(2026, 9, 1, 0, 0)
+304: C304=True | D304=True | E304='AP-PFL4648 ' | F304='1189546K' | L304='On Display in Showroom'
+305: C305=True | D305=True | E305='AP-PFL4648' | F305='1201700K' | K305=datetime.datetime(2026, 2, 26, 0, 0)
+306: C306=True | D306=True | E306='AP-PFL4648' | F306='1201701K' | K306=datetime.datetime(2026, 2, 26, 0, 0)
+307: C307=True | D307=True | E307='AP-PFL4648' | F307='1201702K' | K307=datetime.datetime(2026, 2, 26, 0, 0)
+308: C308=True | D308=True | E308='AP-PFL4648 ' | F308='1201697K' | K308=datetime.datetime(2026, 2, 26, 0, 0)
+309: C309=True | D309=True | E309='AP-PFL4648 ' | F309='1201698K' | K309=datetime.datetime(2026, 2, 26, 0, 0)
+310: C310=True | D310=True | E310='AP-PFL4648 ' | F310='1201699K' | K310=datetime.datetime(2026, 2, 26, 0, 0)
+311: C311=True | D311=True | E311='AP-PFL4648 ' | F311='1201688K' | K311=datetime.datetime(2026, 2, 26, 0, 0)
+312: C312=True | D312=True | E312='AP-PFL4648 ' | F312='1201689K' | K312=datetime.datetime(2026, 2, 26, 0, 0)
+313: C313=True | D313=True | E313='AP-PFL4648 ' | F313='1201690K' | K313=datetime.datetime(2026, 2, 26, 0, 0)
+314: C314=True | D314=True | E314='AP-PFL4648 ' | F314='1201577K' | K314=datetime.datetime(2026, 2, 26, 0, 0)
+315: C315=True | D315=True | E315='AP-PFL4648 ' | F315='1201578K' | K315=datetime.datetime(2026, 2, 26, 0, 0)
+316: C316=True | D316=True | E316='AP-PFL4648 ' | F316='1201579K' | K316=datetime.datetime(2026, 2, 26, 0, 0)
+317: E317='AP-SC6072' | F317='1208409K' | J317='Sale Pending: Kolob Canyon' | K317=datetime.datetime(2026, 2, 26, 0, 0)
+318: E318='AP-SRB1574' | F318='1139758K   Rock Bucket' | J318='Provident Agriculture, LLC ' | K318=datetime.datetime(2026, 5, 7, 0, 0) | L318='Transferred to Sandy'
+319: D319='x' | E319='AP-SRB1572' | F319='1140541K' | K319=datetime.datetime(2026, 9, 23, 0, 0)
+320: B320='x' | D320='x' | E320='AP-SRB1572' | F320='1140542K' | K320=datetime.datetime(2026, 9, 23, 0, 0)
+321: E321='15MHD18' | F321='18" HD BUCKET'
+322: C322=True | D322=True | E322='SB60' | F322='60" SNOW BLOWER SN:40949' | J322='Consign, Randy Fields'
+323: B323='x' | E323='AP-TH35' | F323='Tilt Hitch sn 1213172K' | I323='Cory' | J323='SO Ryan Southwell' | L323='Sent E-Mail to let him know that it is here'
+324: A324='BOCE'
+325: D325=True | E325='B2372' | F325='WGID 24151' | J325='Bolt on Cutting Edge for B-series' | L325='Take off of Invoice # 9001438733'

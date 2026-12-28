@@ -1,0 +1,2159 @@
+{
+ "6abd7de49b58fd09c0599e9e": {
+  "id": "6abd7de49b58fd09c0599e9e",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "Snow's coming. Will your crew be ready? ❄️\n\nNeed extra muscle for the season? Our Kubota rental fleet includes the R640 wheel loader, SSV75 skid steer, and SVL compact track loaders, with daily, weekly, monthly, and long-term options. Ask our team about the right attachments for snow.\n\nRather own? Get 0% APR up to 60 months OR save up to $12,000* on select Kubota equipment.\n\nRequest a rental quote at https://www.bec1.com/rentals/rental-request or call (801) 566-8891.\n\n*On select equipment at participating dealers. Offer ends 12/31/26.\n\n#Kubota #SnowRemoval",
+  "dueAt": "2026-10-16T15:30:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-09-30T21:23:48.932Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://drive.google.com/uc?export=download&id=14xkuPrtzgJYvQ_4_XWB5gCiUENOp1ZpI",
+    "thumbnail": "https://drive.google.com/uc?export=download&id=14xkuPrtzgJYvQ_4_XWB5gCiUENOp1ZpI",
+    "image": {
+     "width": 2160,
+     "height": 1616,
+     "altText": "Kubota excavator promo: Performance That Pays You Back. #1 selling compact excavator in the world. 0% APR up to 60 months or save up to $12,000 on select equipment.",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd7de29b58fd09c0599e76": {
+  "id": "6abd7de29b58fd09c0599e76",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "Performance That Pays You Back. 💪 The Kubota KX033-4 compact excavator is sized for backyards and tight job sites: drainage, utility lines, stump removal, and fall landscaping before the ground freezes.\n\nRight now: 0% APR up to 60 months OR save up to $5,400* on select KX033-4 series.\n\nCall Sales at (801) 566-8891 or visit https://www.bec1.com/offers/save-on-select-kubota-construction-equipment\n\n*On select equipment at participating dealers. Offer ends 12/31/26.\n\n#Kubota #CompactExcavator",
+  "dueAt": "2026-10-14T15:30:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-09-30T21:23:46.915Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://drive.google.com/uc?export=download&id=1prreos9PwvzGzOjqM56PiKsN6gqWMKCj",
+    "thumbnail": "https://drive.google.com/uc?export=download&id=1prreos9PwvzGzOjqM56PiKsN6gqWMKCj",
+    "image": {
+     "width": 3628,
+     "height": 1200,
+     "altText": "Kubota KX033-4 compact excavator promo: Performance That Pays You Back. 0% APR up to 60 months or save up to $5,400 on select KX033-4 series.",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd7de0c6f337a779f4965a": {
+  "id": "6abd7de0c6f337a779f4965a",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "Shorter days, same chores. 🚜 Hauling hay and feed, fixing fence before the snow flies, cleaning out corrals: a Kubota tractor or RTV utility vehicle makes the cold-weather work go quicker.\n\nBrowse the Kubota lineup at https://www.bec1.com/equipment/kubota or stop by our Sandy, Springville, or Washington store. Questions? Call (801) 566-8891.\n\n#Kubota #UtahFarm",
+  "dueAt": "2026-10-12T15:30:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-09-30T21:23:44.350Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": []
+ },
+ "6abd7ddf5feb60d6345c78eb": {
+  "id": "6abd7ddf5feb60d6345c78eb",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "Fall cleanup season is here. 🍂 Leaves, brush, storm debris, and end-of-season site cleanup go a lot faster with a Kubota SVL75-3 compact track loader.\n\nBuy Kubota Now, Save Come Tax Time: 0% APR up to 60 months OR save up to $4,500* on select SVL75-3 series, plus Section 179 tax savings.\n\nGet the details at https://www.bec1.com/offers/save-on-select-kubota-construction-equipment or call Sales at (801) 566-8891.\n\n*On select equipment at participating dealers. Offer ends 12/31/26. Section 179: consult your tax advisor.\n\n#Kubota #CompactTrackLoader",
+  "dueAt": "2026-10-09T15:30:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-09-30T21:23:43.889Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://drive.google.com/uc?export=download&id=1ZuPrkCiPaWED_Q4weGeVFaLzVrGpOdcJ",
+    "thumbnail": "https://drive.google.com/uc?export=download&id=1ZuPrkCiPaWED_Q4weGeVFaLzVrGpOdcJ",
+    "image": {
+     "width": 2160,
+     "height": 1616,
+     "altText": "Kubota SVL75-3 compact track loader promo: Buy Kubota Now, Save Come Tax Time. 0% APR up to 60 months or save up to $4,500 on select SVL75-3 series, plus Section 179 tax savings.",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd7dde9b58fd09c0599de6": {
+  "id": "6abd7dde9b58fd09c0599de6",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "Before the first big storm rolls in, give your Kubota a little TLC. 🔧 Fresh fluids and filters, grease, and a battery and tire check now mean fewer headaches on a cold January morning.\n\nOur Kubota Certified technicians can get your tractor, mower, or machine winter-ready. Request a service appointment at https://www.bec1.com/service or call:\nSandy (801) 566-8891\nSpringville (801) 489-0593\nSt. George/Washington (435) 218-7283\n\n#Kubota #WinterReady",
+  "dueAt": "2026-10-07T15:30:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-09-30T21:23:42.623Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": []
+ },
+ "6abd7dd804278f16f2f8db41": {
+  "id": "6abd7dd804278f16f2f8db41",
+  "status": "draft",
+  "allowedActions": [
+   "addPostToQueue",
+   "publishPostNow",
+   "updatePost",
+   "publishPostNext",
+   "updatePostSchedule",
+   "removePostScheduledTime",
+   "updatePostTags",
+   "addPostNote",
+   "duplicatePost",
+   "deletePost",
+   "updateShopGridLink"
+  ],
+  "via": "buffer",
+  "text": "The ground's still workable, but not for long. ❄️ Now's the time to dig footings, water lines, and drainage trenches before the freeze sets in.\n\nBuy Kubota Now, Save Come Tax Time: 0% APR up to 60 months OR save up to $12,000* on select Kubota excavators, plus Section 179 tax savings.\n\nStop by our Sandy, Springville, or Washington store, or call Sales at (801) 566-8891.\n👉 https://www.bec1.com/offers/save-on-select-kubota-construction-equipment\n\n*On select equipment at participating dealers. Offer ends 12/31/26. Section 179: consult your tax advisor.\n\n#Kubota #UtahContractors",
+  "dueAt": "2026-10-05T15:30:00.000Z",
+  "sentAt": null,
+  "createdAt": "2026-09-30T21:23:36.703Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://drive.google.com/uc?export=download&id=1X5OdDKlBhgOv11vPz1HoLvZmknQSrAOs",
+    "thumbnail": "https://drive.google.com/uc?export=download&id=1X5OdDKlBhgOv11vPz1HoLvZmknQSrAOs",
+    "image": {
+     "width": 2160,
+     "height": 1616,
+     "altText": "Kubota excavator promo: Buy Kubota Now, Save Come Tax Time. 0% APR up to 60 months or save up to $12,000 on select Kubota excavators, plus Section 179 tax savings.",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb58d": {
+  "id": "6abd3a077ed0d928bdadb58d",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "No matter when the snow ❄️ flies, we've got the right tools for the job! 💪 #KubotaSnow #Kubota #SVL",
+  "dueAt": "2025-02-14T20:31:56.000Z",
+  "sentAt": "2025-02-14T20:31:56.000Z",
+  "createdAt": "2025-02-14T20:31:56.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb58d_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb58d_thumbnail.jpg",
+    "image": {
+     "width": 960,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb581": {
+  "id": "6abd3a077ed0d928bdadb581",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Heads up! We will be closed for Labor Day weekend. We'll be back on Tuesday, September 02, ready to serve you! \n#KubotaCountry #restday #thankyouforyoursupport #KubotaStrong",
+  "dueAt": "2025-08-29T23:02:35.000Z",
+  "sentAt": "2025-08-29T23:02:35.000Z",
+  "createdAt": "2025-08-29T23:02:35.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb581_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb581_thumbnail.jpg",
+    "image": {
+     "width": 859,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb57e": {
+  "id": "6abd3a077ed0d928bdadb57e",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "What's New? \n#newinventory\n#KubotaKX080 #kubotausa #excavator #KubotaStrong",
+  "dueAt": "2025-11-04T20:14:22.000Z",
+  "sentAt": "2025-11-04T20:14:22.000Z",
+  "createdAt": "2025-11-04T20:14:22.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb57e_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb57e_thumbnail.jpg",
+    "image": {
+     "width": 960,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb57c": {
+  "id": "6abd3a077ed0d928bdadb57c",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Part of an order flying out for Delta today! #RTV #kubotausa #rtvx #KubotaCountry",
+  "dueAt": "2025-11-04T21:28:00.000Z",
+  "sentAt": "2025-11-04T21:28:00.000Z",
+  "createdAt": "2025-11-04T21:28:00.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb57c_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb57c_thumbnail.jpg",
+    "image": {
+     "width": 960,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb57a": {
+  "id": "6abd3a077ed0d928bdadb57a",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "We would Dig it if you would join us for our Annual Orange Days! Let us thank you by trying out new equipment and having lunch with us! #thankyou #kubotacountry #kubotatractor #KubotaStrong #BBQ #customerappreciation\n\nSPRINGVILLE: Thursday, September 11, 2025\nSANDY: Friday, September 12, 2025\n\nST. GEORGE: Friday, October 17, 2025 - *Spooktacular event details  to come! 🦇🎃",
+  "dueAt": "2025-08-20T17:18:05.000Z",
+  "sentAt": "2025-08-20T17:18:05.000Z",
+  "createdAt": "2025-08-20T17:18:05.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb57a_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb57a_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 1018,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb578": {
+  "id": "6abd3a077ed0d928bdadb578",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Kubota Tractor Corporation & the many colors of Autumn!",
+  "dueAt": "2025-10-10T21:31:33.000Z",
+  "sentAt": "2025-10-10T21:31:33.000Z",
+  "createdAt": "2025-10-10T21:31:33.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb578_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb578_thumbnail.jpg",
+    "image": {
+     "width": 1478,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb576": {
+  "id": "6abd3a077ed0d928bdadb576",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "🚜💥🚜💥🚜💥🚜💥\n\n🔥 New Blog Post Alert! 🔥\n\nFrom Kubota tractors 🚜 to construction equipment 🛠️🏗️, see what our amazing customers have been buying! 👀📦\n\nhttps://www.bec1.com/blog/kubota-b2601-tlb-stallings-svl75-3\n\n💡 Don’t miss out on your New Year's Purchase—check out the full Kubota lineup at https://www.bec1.com/equipment/kubota\n\n🚜💥🚜💥🚜💥🚜💥",
+  "dueAt": "2025-12-09T19:38:10.000Z",
+  "sentAt": "2025-12-09T19:38:10.000Z",
+  "createdAt": "2025-12-09T19:38:10.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb576_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb576_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb574": {
+  "id": "6abd3a077ed0d928bdadb574",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "We are pleased to announce the grand opening of our new Kubota store in St. George, Utah! \nJoin us to explore the Kubota Tractor Corporation line up in tractors, construction equipment, and utility vehicles. For more details, follow us at www.bec1.com for updates!\nWe look forward to welcoming you! See you in the red rocks! \n#KubotaCountry #stgeorgeutah #grandopening #kubota",
+  "dueAt": "2025-04-10T21:46:43.000Z",
+  "sentAt": "2025-04-10T21:46:43.000Z",
+  "createdAt": "2025-04-10T21:46:43.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb574_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb574_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb572": {
+  "id": "6abd3a077ed0d928bdadb572",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Check out what's new 💫at Bonneville Equipment and learn🙌 how to trade in your older model Kubota 🚜for a new \"baby\"🤩 by visiting one of our locations🏢.    \n",
+  "dueAt": "2025-11-12T18:18:22.000Z",
+  "sentAt": "2025-11-12T18:18:22.000Z",
+  "createdAt": "2025-11-12T18:18:22.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb572_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb572_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb570": {
+  "id": "6abd3a077ed0d928bdadb570",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Join our Spooktacular team NEXT FRIDAY, October 17, 2025, for our First Annual Orange Days in St. George!  \n\nWe have celebrated our Kubota Orange days in Sandy and Springville for several years and are very excited to be bringing a little more orange to the red rocks!! \n\nFriday, October 17, 2025\n11am-2PM\n1260 W. Red Hills Pkwy\nWashington, UT 84780\np. 435-218-7283\n\nKubota swag door prizes, demo of new machines and Topcon laser level kits, and lunch provided by Seven Brothers! \n\n#KubotaCountry #kubota #KubotaStrong #redrocks #sevenbrothers #StGeorge #kubotausa",
+  "dueAt": "2025-10-10T21:40:32.000Z",
+  "sentAt": "2025-10-10T21:40:32.000Z",
+  "createdAt": "2025-10-10T21:40:32.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb570_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb570_thumbnail.jpg",
+    "image": {
+     "width": 314,
+     "height": 161,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb56e": {
+  "id": "6abd3a077ed0d928bdadb56e",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "It's not always easy to find the machine you're looking for.  If we don't have it- we will try to recommend some of our partners who might.  \nAt least share some interesting stories!  \n\nWinter Rental Reservations available now! \n801-566-8891\nNovember 01- March 01 (Must Rent full Season for Discount) \nSVL65/SVL75: $1,500.00\nSVL95/SVL97: $1,500.00 \nSSV65/SSV75:$1,200.00 \nR640R43: $1,500.00\n\n#KubotaCountry #KubotaStrong #JetEngines #rentals #KubotaRental #rocketmanvibes",
+  "dueAt": "2025-08-07T21:04:26.000Z",
+  "sentAt": "2025-08-07T21:04:26.000Z",
+  "createdAt": "2025-08-07T21:04:26.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb56e_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb56e_thumbnail.jpg",
+    "image": {
+     "width": 476,
+     "height": 476,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb56c": {
+  "id": "6abd3a077ed0d928bdadb56c",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "🎄 Season’s Greetings from Bonneville Equipment 🎄\n\nIn observance of Christmas, Bonneville Equipment will be closed beginning at noon on December 24 through December 25.\n\nWe will reopen and resume regular business hours on December 26.\n\nWe sincerely thank you for your continued trust and partnership and wish you a joyful Christmas and a prosperous New Year.",
+  "dueAt": "2025-12-23T19:56:57.000Z",
+  "sentAt": "2025-12-23T19:56:57.000Z",
+  "createdAt": "2025-12-23T19:56:57.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb56c_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb56c_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 960,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb56a": {
+  "id": "6abd3a077ed0d928bdadb56a",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "🎄 Season’s Greetings from Kubota Construction Equipment 🎄\n\nAs we wrap up the year, we’re proud to spotlight some of Kubota Tractor Corporation’s most popular and award-winning machines—built to perform and trusted on jobsites everywhere.\n\nFrom KX-Series Excavators and the SVL75-3 Compact Track Loader to versatile RTV utility vehicles and industry-leading attachments, Kubota delivers power, reliability, and innovation you can count on—season after season.\n\nHere’s to a strong finish this year and an even stronger start ahead.\n\n#kubota #kubotatractor #KubotaConstruction\n#awardwinning #BuiltToWork #ProvenPerformance\n#constructionequipment #seasonalgreetings",
+  "dueAt": "2025-12-23T18:55:32.000Z",
+  "sentAt": "2025-12-23T18:55:32.000Z",
+  "createdAt": "2025-12-23T18:55:32.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb56a_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb56a_thumbnail.jpg",
+    "image": {
+     "width": 931,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb568": {
+  "id": "6abd3a077ed0d928bdadb568",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "This Thanksgiving, we’re thankful for the simple things: good food, warm company, and our amazing community. We wish you and yours a day filled with joy and gratitude.\n\nBonneville Equipment Company will be closed for the following holiday dates: \n\nThanksgiving: \nThursday, November 27 - CLOSED \nFriday, November 28- CLOSED \nOpen Monday, December 1 @ 7:30AM\n\nChristmas: \nWednesday, December 24- CHECK STORE HOURS \n(p. 801-566-8891)\nThursday, December 25 - CLOSED \n\nNew Years: \nThursday, January 01, 2026- CLOSED \nOpen Friday, January 02, 2026 @ 7:30AM\n\nWe are very grateful for our team at Bonneville Equipment- but know we wouldn't be here without our wonderful customers!  Wishing all of you a safe and warm holiday season! \n\nCheers! \n#grateful #thankful #blessed #kubota #KubotaStrong",
+  "dueAt": "2025-11-22T00:11:06.000Z",
+  "sentAt": "2025-11-22T00:11:06.000Z",
+  "createdAt": "2025-11-22T00:11:06.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb568_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb568_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 977,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb566": {
+  "id": "6abd3a077ed0d928bdadb566",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Welcome to the \"Do it Right\" video series from Kubota Tractor Corporation launched in 2024! Created to provide clear, practical product insights that support your success!  Check out the first installment here: https://www.youtube.com/watch?v=mR-ialntr4M\n\nThis marks the beginning of a much larger series, with additonal episodes in development and scheduled to release soon! \n\nReach out to our dealership and talk to our Service manager or Parts manager today with any questions! \n\n#Kubota #RTV #airfilter #MaintenanceTips #GenuineParts #KubotaCountry",
+  "dueAt": "2026-01-30T23:07:55.000Z",
+  "sentAt": "2026-01-30T23:07:55.000Z",
+  "createdAt": "2026-01-30T23:07:55.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb566_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb566_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb564": {
+  "id": "6abd3a077ed0d928bdadb564",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "🎄✨ Happy Holidays from Bonneville Equipment! ✨🎄\n\nAs we celebrate the season, our Sandy, Springville, and St. George stores will be closed Friday, December 19th at 1PM so our Bonneville Equipment team can enjoy time with family and friends.\n\nWe wish you a very merry holiday season filled with joy, warmth, and cheer! 🎁❄️\n\n📅 We’ll be back and ready to help with all your Parts, Service, and Sales needs on Monday, December 22nd at 7:30 AM.\n\nThank you for being part of the Bonneville Equipment family—happy holidays! 🎅🌟",
+  "dueAt": "2025-12-18T22:35:23.000Z",
+  "sentAt": "2025-12-18T22:35:23.000Z",
+  "createdAt": "2025-12-18T22:35:23.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb564_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb564_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 1018,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a077ed0d928bdadb562": {
+  "id": "6abd3a077ed0d928bdadb562",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "💪⭐️🚜The SVL110-3 is Kubota’s newest track loader & ready to tackle the toughest of tasks with ease.  Work all day in comfort in the sealed one-piece cab, enjoy the air ride suspension high back seat,  adjust the machine controls through the 7” LCD screen, and multifunction grips. \nThe SVL110-3 is also packed with features like creep mode, auto downshift. and an auxiliary performance system. \nBreak new ground in the SVL110-3. #1 Selling Compact Track Loader in the USA #kubotausa #KubotaCountry",
+  "dueAt": "2026-04-03T20:34:27.000Z",
+  "sentAt": "2026-04-03T20:34:27.000Z",
+  "createdAt": "2026-04-03T20:34:27.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb562_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a077ed0d928bdadb562_thumbnail.jpg",
+    "image": {
+     "width": 1080,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb55a": {
+  "id": "6abd3a067ed0d928bdadb55a",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Maintenance Special!  Get your Unit Running LIke New!! \n\nWhether you're due for an oil change or need repairs, come in and see us today! We’re here to keep your machine in top condition.\n\nWhat we’re offering:\n\n• 10% OFF Labor\n• FREE Machine Health Inspection\n• FREE Wash for your Unit\n\nThis offer is valid until March 31, 2025 and is available at our Sandy and Springville locations. \n\nDon't wait—your machine deserves the best care! Visit us now for professional service and unbeatable savings.",
+  "dueAt": "2025-01-24T18:36:22.000Z",
+  "sentAt": "2025-01-24T18:36:22.000Z",
+  "createdAt": "2025-01-24T18:36:22.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb55a_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb55a_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 932,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb557": {
+  "id": "6abd3a067ed0d928bdadb557",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "GRAND OPENING! THURSDAY, MAY 01, 2025\nOur newest location: St. George, UT \nPlease join us in celebrating our newest store opening this Thursday! \n#KubotaCountry #kubotatractor #NewOpening #redrocks",
+  "dueAt": "2025-04-29T21:39:42.000Z",
+  "sentAt": "2025-04-29T21:39:42.000Z",
+  "createdAt": "2025-04-29T21:39:42.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb557_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb557_thumbnail.jpg",
+    "image": {
+     "width": 1274,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb54d": {
+  "id": "6abd3a067ed0d928bdadb54d",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Guess What St. George!  We are ready to paint those red rocks Kubota Orange!  Stop by and meet our St. George team & check out our new location!  \nExcited to be part of the beauty and growth in Southern Utah! \n\n#stgeorgeutah #kubotausa #kubota #weareopen #southernutah #ivansut #cedarcityutah #washintonut #excavator #tractor #skidsteer #trackloader #wheelloader #RTV",
+  "dueAt": "2025-05-01T20:00:19.000Z",
+  "sentAt": "2025-05-01T20:00:19.000Z",
+  "createdAt": "2025-05-01T20:00:19.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb54d_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb54d_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 932,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb549": {
+  "id": "6abd3a067ed0d928bdadb549",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "",
+  "dueAt": "2025-06-03T15:16:13.000Z",
+  "sentAt": "2025-06-03T15:16:13.000Z",
+  "createdAt": "2025-06-03T15:16:13.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb549_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb549_thumbnail.jpg",
+    "image": {
+     "width": 1080,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb53e": {
+  "id": "6abd3a067ed0d928bdadb53e",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "",
+  "dueAt": "2025-10-31T22:15:21.000Z",
+  "sentAt": "2025-10-31T22:15:21.000Z",
+  "createdAt": "2025-10-31T22:15:21.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "video",
+    "mimeType": "video/mp4",
+    "source": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQP_wuWW7XgdYPre6hsMdBznQ81y7mlMpzljPlRLsDghONUZXXK5BUeZ7WeqHVnTHRt5r95n8VYeqiwA13zxgc8U2XjKknUY9zfdOx3yhA.mp4?_nc_cat=100&_nc_sid=8bf8fe&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=1PenQgpwdBQQ7kNvwECePIn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6ODA4OTg3NDMxODc2MTE0LCJhc3NldF9hZ2VfZGF5cyI6MzMzLCJ2aV91c2VjYXNlX2lkIjoxMDEyMiwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=0tHjnxS7Hzsm99lQVd8ctQ&edm=APCh5TUEAAAA&_nc_zt=28&_nc_tpa=Q5bMBQL2K4c_Jpv7lFtcIBBI8ChXNJFJiLhT-yox3zQHljdxTdbaTy1sgm1fLaQftTc4vkdcmzAGai6V&oh=00_AQPTmzr2hLCbUHICjtoPyU0B6YnHm54BNq631m_jmsYeww&oe=6AC32606&bitrate=148034&tag=sve_sd",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb53e_thumbnail.jpg",
+    "video": {
+     "durationMs": 0,
+     "containerFormat": null,
+     "videoCodec": null,
+     "frameRate": null,
+     "title": null,
+     "thumbnailOffset": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb53c": {
+  "id": "6abd3a067ed0d928bdadb53c",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Welcoming our new St. George location & the spring season!  If you are in the area - please stop by our new store: \n\n1260 W. Red Hills Parkway \nSt. George, UT 84780\n\nP. 435-218-7283",
+  "dueAt": "2025-05-01T20:07:50.000Z",
+  "sentAt": "2025-05-01T20:07:50.000Z",
+  "createdAt": "2025-05-01T20:07:50.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb53c_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb53c_thumbnail.jpg",
+    "image": {
+     "width": 851,
+     "height": 315,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb53a": {
+  "id": "6abd3a067ed0d928bdadb53a",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Fire up your appetite!  Join us for a delicious BBQ Lunch at our Annual Kubota Orange Days Event! \n*Demo the NEW SVL97-3 and other new Kubota  \n*Win Door Prizes\n*Kubota Hats while they last \nDIG IN!!! #customerappreciation #trackloader #kubota #KubotaCountry \n\nSpringville Store Event: \nThursday, September 11, 2025\n11am-2pm \n\nSandy Store Event: \nFriday, September 12, 2025 \n11am-2pm \n\nhttps://www.instagram.com/p/DN5a-ItDpED/?utm_source=ig_web_copy_link",
+  "dueAt": "2025-08-29T17:38:14.000Z",
+  "sentAt": "2025-08-29T17:38:14.000Z",
+  "createdAt": "2025-08-29T17:38:14.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb53a_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb53a_thumbnail.jpg",
+    "image": {
+     "width": 476,
+     "height": 476,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb538": {
+  "id": "6abd3a067ed0d928bdadb538",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Kubota to roll out first fuel cell tractor in 2025, eyeing U.S. and Europe. Kubota Tractor Corporation - looking towards the future of egineering and agriculture. #diesel  #electric #tractor #kubotausa #kubotajapan",
+  "dueAt": "2025-07-03T16:49:14.000Z",
+  "sentAt": "2025-07-03T16:49:14.000Z",
+  "createdAt": "2025-07-03T16:49:14.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb538_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb538_thumbnail.jpg",
+    "image": {
+     "width": 1279,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb535": {
+  "id": "6abd3a067ed0d928bdadb535",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Spring is in the air! Utah canyons are beautiful to play and work in!  Help us keep them safe! #wildutah #trailutah #utahhiking #littlecottonwoodcanyon #trailmaintenance",
+  "dueAt": "2025-04-10T21:46:43.000Z",
+  "sentAt": "2025-04-10T21:46:43.000Z",
+  "createdAt": "2025-04-10T21:46:43.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb535_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb535_thumbnail.jpg",
+    "image": {
+     "width": 900,
+     "height": 599,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb533": {
+  "id": "6abd3a067ed0d928bdadb533",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Happy Halloween! 🦇🎃☠️\nHave a bootiful night and spooktacular weekend! Check out our Bonneville Equipment team getting into the spririt today and over the years!! #halloween2025 Kubota Tractor Corporation #spookyseason #CommitToTheBit #funny #KubotaCountry",
+  "dueAt": "2025-10-31T22:13:06.000Z",
+  "sentAt": "2025-10-31T22:13:06.000Z",
+  "createdAt": "2025-10-31T22:13:06.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 960,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_1_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_1_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 960,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_2_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_2_thumbnail.jpg",
+    "image": {
+     "width": 960,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_3_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_3_thumbnail.jpg",
+    "image": {
+     "width": 960,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_4_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_4_thumbnail.jpg",
+    "image": {
+     "width": 480,
+     "height": 640,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_5_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_5_thumbnail.jpg",
+    "image": {
+     "width": 960,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_6_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_6_thumbnail.jpg",
+    "image": {
+     "width": 480,
+     "height": 640,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_7_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_7_thumbnail.jpg",
+    "image": {
+     "width": 480,
+     "height": 640,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_8_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_8_thumbnail.jpg",
+    "image": {
+     "width": 481,
+     "height": 640,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_9_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_9_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 1011,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_10_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_10_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 960,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_11_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_11_thumbnail.jpg",
+    "image": {
+     "width": 709,
+     "height": 945,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_12_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb533_12_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb530": {
+  "id": "6abd3a067ed0d928bdadb530",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "🚜✨ Exciting News! ✨🚜\n\nKubota has over 100 years of experience in engine innovation and performance. For the past 30 years, Bonneville Equipment Co. has proudly partnered with Kubota Tractor Corporation, working with their diesel engines.  \n\nNow, we're thrilled to announce that we're expanding our offerings to include Kubota’s reliable gasoline engine line! \n\nStay tuned for more details, stories, and updates!  \n\n#Kubota #BonnevilleEquipment #EngineInnovation #NewArrivals\n\nCheck out the historey of Kubota Tractor Corporation's Engine Story! \n",
+  "dueAt": "2025-09-10T17:57:15.000Z",
+  "sentAt": "2025-09-10T17:57:15.000Z",
+  "createdAt": "2025-09-10T17:57:15.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb530_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb530_thumbnail.jpg",
+    "image": {
+     "width": 630,
+     "height": 630,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb52b": {
+  "id": "6abd3a067ed0d928bdadb52b",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "\"🚨 Attention, awesome customers! 🚨 We know you have great taste (you chose us, after all 😉). So, we'd LOVE to hear about your experience with our company, your favorite team members, or maybe a memory that still makes you smile! 🤩\n\nWas it the time Jess or TJ made you laugh so hard you almost dropped your coffee? Or that one time we went above and beyond to make your day? Drop your review below and let us know! 📝 Your feedback helps us get better—and who doesn’t want to feel like a hero for sharing a good story? 💪🏼\n\nBonus points for making us laugh! 🤣 #CustomerLove #TeamShoutout #MemoriesMade\"\n\n",
+  "dueAt": "2025-03-07T17:32:58.000Z",
+  "sentAt": "2025-03-07T17:32:58.000Z",
+  "createdAt": "2025-03-07T17:32:58.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb52b_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb52b_thumbnail.jpg",
+    "image": {
+     "width": 341,
+     "height": 341,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb529": {
+  "id": "6abd3a067ed0d928bdadb529",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "“In the truest sense, freedom cannot be bestowed; it must be achieved.” – Franklin D. Roosevelt\n\nHowever you and yours celebrate this holiday, we wish you the freedom to enjoy the time with family and friends!  We'll see you on Monday to get back at achieving all our business goals!! \n#kubota #4thofJuly #freedom #achieve",
+  "dueAt": "2025-07-03T17:34:25.000Z",
+  "sentAt": "2025-07-03T17:34:25.000Z",
+  "createdAt": "2025-07-03T17:34:25.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb529_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb529_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 932,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb526": {
+  "id": "6abd3a067ed0d928bdadb526",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "\"Four things support the world: the learning of the wise, the justice of the great, the prayers of the good, and the valor of the brave\"\n\nThank you for your service, a debt that cannot be repaid, but will ever be respected.\n\nWe will be CLOSED:\nMonday, May 26, 2025\nTo remember and honor those we have lost.\n\n#MemorialDay #rememberanceday #kubota #kubotausa #kubotatractor",
+  "dueAt": "2025-05-19T22:12:51.000Z",
+  "sentAt": "2025-05-19T22:12:51.000Z",
+  "createdAt": "2025-05-19T22:12:51.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb526_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb526_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb524": {
+  "id": "6abd3a067ed0d928bdadb524",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "❤️ Fall in love with the B-Series this Valentine’s season! ❤️\nDiscover the Kubota Sub-Compact and Compact Tractors, offering 16 to 39 horsepower to suit your needs. Whether it’s for work or play, we’ve got you covered!\n💰 Take advantage of exclusive financing or cash rebate incentives this February!\nReach out today for more details! 🚜✨\n\n#KubotaTractors #BSeries #TractorLove #ValentinesSpecial #FarmLife #Kubota",
+  "dueAt": "2025-02-14T16:13:45.000Z",
+  "sentAt": "2025-02-14T16:13:45.000Z",
+  "createdAt": "2025-02-14T16:13:45.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb524_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb524_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb522": {
+  "id": "6abd3a067ed0d928bdadb522",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "RTVx fitted with HEAT, AC, and CAB! Ready for work in any season! \n#kubotausa #KubotaStrong #KubotaRTV #kubota",
+  "dueAt": "2025-10-30T21:37:02.000Z",
+  "sentAt": "2025-10-30T21:37:02.000Z",
+  "createdAt": "2025-10-30T21:37:02.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb522_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb522_thumbnail.jpg",
+    "image": {
+     "width": 960,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb522_1_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb522_1_thumbnail.jpg",
+    "image": {
+     "width": 960,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb522_2_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb522_2_thumbnail.jpg",
+    "image": {
+     "width": 960,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   },
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb522_3_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb522_3_thumbnail.jpg",
+    "image": {
+     "width": 709,
+     "height": 945,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb520": {
+  "id": "6abd3a067ed0d928bdadb520",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "",
+  "dueAt": "2025-12-10T23:25:29.000Z",
+  "sentAt": "2025-12-10T23:25:29.000Z",
+  "createdAt": "2025-12-10T23:25:29.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb520_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb520_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 900,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb51e": {
+  "id": "6abd3a067ed0d928bdadb51e",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "💥The next generation of Kubota's SVL65 track loader is here! The SVL65-2s will replace the popular SVL65-2. \nThe SVL65-2s delivers the same proven specs you know and trust, now with updated operator comfort and performance features. \nNew features that upgrade what matters most - the operator experience. 💪\n\n#KubotaConstruction #slv65 #KubotaStrong",
+  "dueAt": "2026-01-23T16:54:33.000Z",
+  "sentAt": "2026-01-23T16:54:33.000Z",
+  "createdAt": "2026-01-23T16:54:33.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb51e_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb51e_thumbnail.jpg",
+    "image": {
+     "width": 851,
+     "height": 315,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb51c": {
+  "id": "6abd3a067ed0d928bdadb51c",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "We like our tractors tough… and our deals SWEET! 😄🍯\nRight now Kubota is serving up:\n💰 Cash Rebates\n0️⃣% Interest Options\n📉 2025 Section 179 Tax Deduction eligibility\n\nYour future equipment is basically waving at you 👋🚜✨",
+  "dueAt": "2025-12-04T20:28:44.000Z",
+  "sentAt": "2025-12-04T20:28:44.000Z",
+  "createdAt": "2025-12-04T20:28:44.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb51c_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb51c_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 900,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb51a": {
+  "id": "6abd3a067ed0d928bdadb51a",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "A big THANK YOU to Mario's Plumbing & Heating company on their new Kubota KX033-4R3A! What got them excited about their new machine!  \n\n🚜The Kubota KX033 delivers big performance with a smaller footprint than the KX040 — and even better, they share the same coupler and bucket sizes for added versatility on the job.\n\n✨ Features & Options Include:\n• Angle blade with float position\n• Comfortable suspension seat\n• 2-speed travel switch\n• ISO/SAE pattern selector to switch between operating styles\n• Kubota’s signature user-friendly design for easy engine access\n\nWhether you’re tackling tight spaces or taking on tough jobs, the KX033 is built to get it done. 💪\n\n#kubota #KX033 #constructionequipment #BuiltForWork #CompactExcavator",
+  "dueAt": "2025-12-10T23:49:18.000Z",
+  "sentAt": "2025-12-10T23:49:18.000Z",
+  "createdAt": "2025-12-10T23:49:18.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb51a_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb51a_thumbnail.jpg",
+    "image": {
+     "width": 512,
+     "height": 384,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb518": {
+  "id": "6abd3a067ed0d928bdadb518",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "https://youtu.be/VZgOE_emUeA",
+  "dueAt": "2025-12-11T17:38:13.000Z",
+  "sentAt": "2025-12-11T17:38:13.000Z",
+  "createdAt": "2025-12-11T17:38:13.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb518_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb518_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb516": {
+  "id": "6abd3a067ed0d928bdadb516",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Snow season? More like GO season.\nThe SSV75PHRC + 96\" Snow Pusher = Winter doesn’t stand a chance! ❄️🚜🔥",
+  "dueAt": "2025-12-04T19:32:42.000Z",
+  "sentAt": "2025-12-04T19:32:42.000Z",
+  "createdAt": "2025-12-04T19:32:42.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb516_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb516_thumbnail.jpg",
+    "image": {
+     "width": 1080,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb514": {
+  "id": "6abd3a067ed0d928bdadb514",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Holiday Hours: \n\nNew Years: \nThursday, January 01, 2026- CLOSED \nOpen Friday, January 02, 2026 @ 7:30AM\n\nFrom Bonneville Equipment Company, Happy New Year!",
+  "dueAt": "2025-12-31T20:18:05.000Z",
+  "sentAt": "2025-12-31T20:18:05.000Z",
+  "createdAt": "2025-12-31T20:18:05.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": []
+ },
+ "6abd3a067ed0d928bdadb512": {
+  "id": "6abd3a067ed0d928bdadb512",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "Our staff will be celebrating with a Thanksgiving Luncheon tomorrow, Friday November 21st from Noon-1PM.  We will be back to help with any Kubota service, parts, or sales needs at 1PM. \nWe are grateful for all of your Bonneville Equipment customers! \n\n#thanksgivinglunch #kubotausa #thankful #KubotaStrong",
+  "dueAt": "2025-11-21T00:30:57.000Z",
+  "sentAt": "2025-11-21T00:30:57.000Z",
+  "createdAt": "2025-11-21T00:30:57.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb512_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb512_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 1018,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb510": {
+  "id": "6abd3a067ed0d928bdadb510",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "🎄✨ Some of us got what we wanted for Christmas!\nBut if Santa missed your house this year, don’t worry — Bonneville Equipment Company has you covered. 💪\n\nStart the new year strong with the equipment you need to tackle new projects and get more done in 2026. From dependable power to trusted performance, we’re ready when you are.\n\nStop by and let’s make this your most productive year yet! 🚜⚡️\n*Shout out to R&D Excavation with their Very Merry K008!",
+  "dueAt": "2026-01-06T20:19:50.000Z",
+  "sentAt": "2026-01-06T20:19:50.000Z",
+  "createdAt": "2026-01-06T20:19:50.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb510_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb510_thumbnail.jpg",
+    "image": {
+     "width": 709,
+     "height": 945,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb50e": {
+  "id": "6abd3a067ed0d928bdadb50e",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "They make great music together AND we are very excited to see both Post Malone & Blake Sheltonriding in orange for Kubota Tractor Corporation  Raise a glass!  Cheers! \n#postmaloneconcert #blakeshelton #KubotaCountry #KubotaCountry",
+  "dueAt": "2025-04-18T23:33:50.000Z",
+  "sentAt": "2025-04-18T23:33:50.000Z",
+  "createdAt": "2025-04-18T23:33:50.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "image",
+    "mimeType": "image/jpeg",
+    "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb50e_thumbnail.jpg",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb50e_thumbnail.jpg",
+    "image": {
+     "width": 720,
+     "height": 720,
+     "altText": "",
+     "isAnimated": false,
+     "animatedThumbnail": null,
+     "userTags": null
+    }
+   }
+  ]
+ },
+ "6abd3a067ed0d928bdadb50c": {
+  "id": "6abd3a067ed0d928bdadb50c",
+  "status": "sent",
+  "allowedActions": [
+   "viewPost",
+   "sharePostLink",
+   "copyPostLink",
+   "updatePostTags",
+   "addPostNote",
+   "updateShopGridLink"
+  ],
+  "via": "network",
+  "text": "⚡ Power you can count on! ⚡\n\nBonneville Equipment Company is happy to help with your purchase of a new Kubota generator! 🔧\n\nOur expert Service Team is here to help with maintenance, and our Parts Team has everything you need to keep your generator running strong for years to come. 💪\n\nWhether you're powering your worksite, farm, or home, we've got you covered from purchase to long-term support.\n\nLearn more or find sales & service here:\n\nhttps://www.kubotaengine.com/find-sales-service/\n\n#Kubota #KubotaGenerator #BonnevilleEquipment #PowerYouCanTrust #EquipmentSupport #ServiceAndParts #WorksitePower",
+  "dueAt": "2026-04-15T22:30:45.000Z",
+  "sentAt": "2026-04-15T22:30:45.000Z",
+  "createdAt": "2026-04-15T22:30:45.000Z",
+  "channelId": "6abd39edea19ca0bde355156",
+  "channelService": "facebook",
+  "shareMode": "customScheduled",
+  "tags": [],
+  "error": null,
+  "assets": [
+   {
+    "id": null,
+    "type": "video",
+    "mimeType": "video/mp4",
+    "source": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM88CRBf7B9WBhSIhBlIULhtQsKC5P_vu8xQUFG6nPstsxuj3YMVUnOydHavpnH351cOUhxjS6gMiAjCsBawZONBku8AvbxuOk-j_7RvdnDbw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=EVjyKhrYW5EQ7kNvwE9EImK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5NDEyODg2OTM0MTQzOTcsImFzc2V0X2FnZV9kYXlzIjoxNjcsInZpX3VzZWNhc2VfaWQiOjEwMTIyLCJkdXJhdGlvbl9zIjo1MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dbe97714fb97a7e9&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNDQ2QkVDRDdGQjRCQjE3MTk4MTYwMzQ1N0I5Rjc4NV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0QwNDdCQ0U1RDE0MEIxQjY0NzBCMDM2MThDQTFGREIxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwKIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRUAACb659Hv7-XyBhUCKAJDMywXQEnGyLQ5WBAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZZSeAQA&_nc_gid=lUL_yYBOFbKOk1sha8xosQ&edm=APCh5TUEAAAA&_nc_zt=28&_nc_tpa=Q5bMBQJ0AupO9uxjS2dqJeq67WX-tZ3kW8DmTstUxtY53fr5RbgpU89SAfRvlLD6cbAOG9KkSFde7N3v&oh=00_AQN8XK37-H5Cdr7lzSe-Y1YiRr1Nsl9FkeulkCU7_P-62w&oe=6AC318E4&bitrate=1150528&tag=dash_h264-basic-gen2_720p",
+    "thumbnail": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6abd37969cba7c32aaedf676/6abd39edea19ca0bde355156/6abd3a067ed0d928bdadb50c_thumbnail.jpg",
+    "video": {
+     "durationMs": 0,
+     "containerFormat": null,
+     "videoCodec": null,
+     "frameRate": null,
+     "title": null,
+     "thumbnailOffset": null
+    }
+   }
+  ]
+ }
+}

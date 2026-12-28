@@ -1,0 +1,187 @@
+#,Issue Type,Tab,Row,Branch,Model / Part
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+9,Unit listed on another store's tab,St. George Equipment,81,Sandy,SVL75-3HCC
+10,Unit listed on another store's tab,St. George Equipment,155,Sandy,MX5400HST
+19,Possible duplicate serial (one character different),St. George Equipment,62,St. George,SSV75P
+20,Possible duplicate serial (one character different),St. George Equipment,64,St. George,SSV75PHRC
+21,Unit also on Sold Sheet,Sandy Equipment,9,Sandy,KX018-4R1
+22,Unit also on Sold Sheet,Sandy Equipment,142,Sandy,RTVX2C-PKLH-1
+23,Unit also on Sold Sheet,St. George Equipment,14,St. George,KX040
+25,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,18,Sandy,K7769
+26,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,83,Sandy,K7130
+27,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,107,Sandy,K7976
+28,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,108,Sandy,K7976
+29,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,152,Sandy,K7910
+31,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,204,Sandy,K7873
+32,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,257,Sandy,K7255
+33,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,270,Sandy,K7917
+34,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,272,Sandy,K7918
+35,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,306,Sandy,K7937
+36,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,466,Sandy,PFL6448
+37,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,493,Sandy,AP-EA20
+39,Attachment on Sold Sheet but listed on hand,Springville Loose Attachments,99,Springville,K7875
+40,Attachment on Sold Sheet but listed on hand,Springville Loose Attachments,152,Springville,K7919
+41,Attachment on Sold Sheet but listed on hand,Springville Loose Attachments,229,Springville,ERSKIN
+42,Attachment on Sold Sheet but listed on hand,St. George Loose Attachments,143,St. George,K7441
+46,Same attachment ID listed more than once,Sandy Loose Attachments,157,Sandy,K7870
+50,Same attachment ID listed more than once,Springville Loose Attachments,42,Springville,K7130
+51,Same attachment ID listed more than once,Springville Loose Attachments,67,Springville,K7870
+52,Same attachment ID listed more than once,Springville Loose Attachments,176,Springville,K7426
+63,Same attachment ID listed more than once,St. George Loose Attachments,40,St. George,K7130
+64,Same attachment ID listed more than once,St. George Loose Attachments,72,St. George,K7875A
+65,Same attachment ID listed more than once,St. George Loose Attachments,78,St. George,K7875A
+66,Same attachment ID listed more than once,St. George Loose Attachments,141,St. George,K7428A
+67,Status unclear,Springville Equipment,68,Springville,SSV75PHRC
+68,Status unclear,Springville Equipment,83,Springville,SVL75-3HFCC
+70,Status unclear,Springville Loose Attachments,99,Springville,K7875
+71,Status unclear,St. George Equipment,50,St. George,SCL1000
+72,Status unclear,St. George Loose Attachments,66,St. George,K7872A
+73,Status unclear,St. George Loose Attachments,137,St. George,K7429
+74,Status unclear,St. George Loose Attachments,138,St. George,K7429
+75,Status unclear,St. George Loose Attachments,157,St. George,AP-CPF1242
+76,Status unclear,St. George Loose Attachments,175,St. George,QH16
+77,Status unclear,St. George Loose Attachments,178,St. George,BB1248
+78,Status unclear,St. George Loose Attachments,179,St. George,BB1248
+79,Status unclear,St. George Loose Attachments,203,St. George,RCR1272
+80,Status unclear,St. George Loose Attachments,260,St. George,AP-HD68LC
+81,Transfer note on unit,Sandy Equipment,182,Sandy,RTVX2C-SKLH-1
+82,Transfer note on unit,Sandy Equipment,205,Sandy,B2601HSD
+83,Transfer note on unit,Springville Equipment,85,Springville,SVL75-3HFCC
+84,Transfer note on unit,St. George Equipment,59,St. George,SSV75PHRC
+85,Transfer note on unit,St. George Equipment,60,St. George,SSV75PHRC
+86,Transfer note on unit,St. George Equipment,63,St. George,SSV75PHRC
+87,Transfer note on unit,St. George Equipment,64,St. George,SSV75PHRC
+88,Transfer note on unit,St. George Equipment,80,St. George,SVL75
+90,Transfer note on unit,St. George Equipment,81,Sandy,SVL75-3HCC
+91,Transfer note on unit,St. George Equipment,142,St. George,L4802HST
+93,Hold / do-not-sell note,Sandy Equipment,22,Sandy,KX040-5R3A
+94,Hold / do-not-sell note,Sandy Equipment,58,Sandy,KX080-5R3A
+95,Unit missing serial number,St. George Equipment,47,St. George,SCL1000
+96,Branch blank in source,St. George Equipment,37,St. George,R630/R640
+97,Branch blank in source,St. George Equipment,47,St. George,SCL1000
+98,Branch blank in source,St. George Equipment,105,St. George,BX2680V-1
+100,Spot entered in Branch column,St. George Equipment,103,St. George,BX23S
+101,Spot entered in Branch column,St. George Equipment,104,St. George,BX23S
+102,Row without model or serial,Sandy Equipment,16
+103,Row without model or serial,Sandy Equipment,61
+104,Row without model or serial,Sandy Equipment,207
+105,Row without model or serial,Sandy Equipment,240
+106,Row without model or serial,St. George Equipment,12
+107,Row without model or serial,St. George Equipment,94
+108,Row without model or serial,St. George Equipment,107
+110,Row without model or serial,St. George Equipment,164
+111,Row without model or serial,St. George Equipment,165
+112,Row without model or serial,St. George Equipment,166
+113,Row without part number or serial,Sandy Loose Attachments,43,Sandy
+114,Row without part number or serial,Sandy Loose Attachments,46,Sandy
+115,Row without part number or serial,Sandy Loose Attachments,57,Sandy
+116,Row without part number or serial,Sandy Loose Attachments,232,Sandy
+117,Row without part number or serial,Sandy Loose Attachments,234,Sandy
+118,Row without part number or serial,Sandy Loose Attachments,237,Sandy
+119,Row without part number or serial,Sandy Loose Attachments,290,Sandy
+120,Row without part number or serial,Sandy Loose Attachments,296,Sandy
+121,Row without part number or serial,Sandy Loose Attachments,341,Sandy
+122,Row without part number or serial,Sandy Loose Attachments,354,Sandy
+123,Row without part number or serial,Sandy Loose Attachments,437,Sandy
+124,Non-date value in date column,Springville Equipment,5,Springville,U17-5
+125,Non-date value in date column,Springville Equipment,6,Springville,U17-5
+126,Non-date value in date column,Springville Equipment,8,Springville,KX018-4R1
+127,Non-date value in date column,Springville Equipment,9,Springville,KX018-4R1
+129,Non-date value in date column,Springville Equipment,11,Springville,U27-4R2
+130,Non-date value in date column,Springville Equipment,13,Springville,KX030-4R2
+131,Non-date value in date column,Springville Equipment,15,Springville,KX033-4R3A
+132,Non-date value in date column,Springville Equipment,17,Springville,U35-4R3A
+133,Non-date value in date column,Springville Equipment,18,Springville,U35-4R3A
+134,Non-date value in date column,Springville Equipment,20,Springville,KX040-5R3A
+135,Non-date value in date column,Springville Equipment,21,Springville,KX040-5R3A
+136,Non-date value in date column,Springville Equipment,22,Springville,KX040-5R3A
+137,Non-date value in date column,Springville Equipment,23,Springville,KX040-5R3T
+138,Non-date value in date column,Springville Equipment,24,Springville,KX040-5R3A
+139,Non-date value in date column,Springville Equipment,25,Springville,KX040-5R3A
+140,Non-date value in date column,Springville Equipment,26,Springville,KX040-5R3A
+141,Non-date value in date column,Springville Equipment,27,Springville,KX040-5R3A
+142,Non-date value in date column,Springville Equipment,28,Springville,KX040-5R3A
+143,Non-date value in date column,Springville Equipment,29,Springville,KX040-5R3A
+144,Non-date value in date column,Springville Equipment,30,Springville,KX040-5R3A
+145,Non-date value in date column,Springville Equipment,31,Springville,KX040-5R3A
+146,Non-date value in date column,Springville Equipment,32,Springville,KX040-5R3A
+147,Non-date value in date column,Springville Equipment,33,Springville,KX040-5R3A
+148,Non-date value in date column,Springville Equipment,34,Springville,KX040-5R1A
+149,Non-date value in date column,Springville Equipment,35,Springville,KX040-5R1A
+150,Non-date value in date column,Springville Equipment,36,Springville,KX040-5R1A
+151,Non-date value in date column,Springville Equipment,40,Springville,U55-5R3A
+152,Non-date value in date column,Springville Equipment,41,Springville,U55-5R3A
+153,Non-date value in date column,Springville Equipment,42,Springville,U55-5R3A
+154,Non-date value in date column,Springville Equipment,45,Springville,KX057-5R3A
+155,Non-date value in date column,Springville Equipment,46,Springville,KX057-5R3A
+156,Non-date value in date column,Springville Equipment,47,Springville,KX057-5R3A
+157,Non-date value in date column,Springville Equipment,49,Springville,KX080-5R3A
+158,Non-date value in date column,Springville Equipment,50,Springville,KX080-5R3A
+159,Non-date value in date column,Springville Equipment,52,Springville,R640R43
+160,Non-date value in date column,Springville Equipment,53,Springville,R640R43
+161,Non-date value in date column,Springville Equipment,55,Springville,SCL1000
+162,Non-date value in date column,Springville Equipment,56,Springville,SCL1000
+163,Non-date value in date column,Springville Equipment,57,Springville,SCL1000
+164,Non-date value in date column,Springville Equipment,58,Springville,SCL1000
+165,Non-date value in date column,Springville Equipment,59,Springville,SCL1000
+166,Non-date value in date column,Springville Equipment,60,Springville,SCL1000
+167,Non-date value in date column,Springville Equipment,61,Springville,SCL1000
+168,Non-date value in date column,St. George Equipment,53,St. George,SSV65PHRC
+169,Non-date value in date column,St. George Equipment,94,St. George
+171,Non-checkbox mark in inventory column,Springville Loose Attachments,79,Springville,K7872
+172,Non-checkbox mark in inventory column,St. George Equipment,35,St. George,KX080-5R3A
+173,Non-checkbox mark in inventory column,St. George Equipment,38,St. George,R640R43
+174,Non-checkbox mark in inventory column,St. George Equipment,39,St. George,R640R43
+175,Non-checkbox mark in inventory column,St. George Equipment,54,St. George,SSV65PHRC
+176,Non-checkbox mark in inventory column,St. George Equipment,88,St. George,SVL97-3HFTCC
+177,Non-checkbox mark in inventory column,St. George Equipment,97,St. George,RTVX2C-PDLHS-1
+178,Non-checkbox mark in inventory column,St. George Equipment,115,St. George,LX2620HSD
+179,Non-checkbox mark in inventory column,St. George Equipment,145,St. George,L4470PRMC
+180,Non-checkbox mark in inventory column,St. George Equipment,157,St. George,M5-111
+181,Non-checkbox mark in inventory column,St. George Equipment,158,St. George,M7040HSD12
+182,Non-checkbox mark in inventory column,St. George Loose Attachments,12,St. George,BT1952
+183,Non-checkbox mark in inventory column,St. George Loose Attachments,68,St. George,K7873
+184,Non-checkbox mark in inventory column,St. George Loose Attachments,154,St. George,AP-CL142LC
+185,Non-checkbox mark in inventory column,St. George Loose Attachments,155,St. George,AP-CL136LC
+186,Non-checkbox mark in inventory column,St. George Loose Attachments,160,St. George,C6720
+187,Non-checkbox mark in inventory column,St. George Loose Attachments,198,St. George,sA10
+188,Non-checkbox mark in inventory column,St. George Loose Attachments,207,St. George,RB2684
+189,Non-checkbox mark in inventory column,St. George Loose Attachments,208,St. George,RB2684
+190,Non-checkbox mark in inventory column,St. George Loose Attachments,224,St. George,BH4988
+191,Non-checkbox mark in inventory column,St. George Loose Attachments,259,St. George,AP-68LC
+192,Non-checkbox mark in inventory column,St. George Loose Attachments,260,St. George,AP-HD68LC
+193,Non-checkbox mark in inventory column,St. George Loose Attachments,304,St. George,AP-SRB1572
+194,Non-checkbox mark in inventory column,St. George Loose Attachments,305,St. George,AP-SRB1572
+195,Unlabeled column in source,Sandy Equipment,,Sandy
+196,Out Date column,Sandy Equipment,,Sandy
+197,Unlabeled column in source,Sandy Equipment,,Sandy
+198,Notes in Salesman / Customer columns,Sandy Equipment,,Sandy
+199,Year assumed for inventory headers,Sandy Equipment / Sandy Loose Attachments,,Sandy
+200,Inventory header dated after today,Sandy Equipment / Sandy Loose Attachments,,Sandy
+201,Empty rows not carried over,Sandy Loose Attachments
+202,Unlabeled column in source,Springville Equipment,,Springville
+203,Unlabeled column in source,Springville Loose Attachments,,Springville
+204,Serial kept in Customer column,Springville Loose Attachments,,Springville
+205,Empty rows not carried over,Springville Loose Attachments
+206,Unlabeled column in source,St. George Equipment,,St. George
+207,Empty rows not carried over,St. George Equipment
+208,Header was a number,St. George Equipment,,St. George
+209,Inventory columns were dates,St. George Equipment,,St. George
+210,Unlabeled column in source,St. George Loose Attachments,,St. George
+211,Dates in Sale Status column,St. George Loose Attachments,,St. George
+212,Description and serial in mixed positions,St. George Loose Attachments,,St. George
+213,Empty rows not carried over,St. George Loose Attachments
+214,Value not on dropdown list,Sandy Equipment,231,Sandy,L6060HSTC-1

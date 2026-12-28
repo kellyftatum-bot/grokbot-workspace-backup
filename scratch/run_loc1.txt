@@ -1,0 +1,7 @@
+Wrote /workspace/inventory/BEC_Inventory_Tracker.xlsx
+at-a-glance variants (our part -> row) [('K7875A', 'K7875'), ('K7919A', 'K7919')]
+at-a-glance per location {'listed': {'Sandy': (288, 36), 'Springville': (114, 14), 'St. George': (127, 15)}, 'other': {'Sandy': (340, 199), 'Springville': (5, 16), 'St. George': (64, 173)}, 'mach_groups': {'Sandy': (82, 82), 'Springville': (80, 69), 'St. George': (44, 58)}, 'mach_other': {'Sandy': (97, 75), 'Springville': (0, 0), 'St. George': (35, 43)}, 'att_ok': True, 'mach_ok': True}
+on-order files [('kubota_on_order_batch1.xlsx', 'Export', 1135, 'Est Delivery Date'), ('landpride_on_order_batch1.csv', '(csv)', 26, 'PEG_DATE')]
+file-line status Counter({('Kubota order file', 'On order - no delivery date'): 930, ('Kubota order file', 'On order - has delivery date (today or later)'): 120, ('Kubota order file', 'Cancelled - not counted'): 57, ('Kubota order file', 'Delivery date passed - not counted'): 28, ('LandPride order file', 'Delivery date passed - not counted'): 18, ('LandPride order file', 'On order - has delivery date (today or later)'): 8})
+sold-still-listed 63 Counter({('Loose attachment', 'Sandy'): 25, ('Loose attachment', 'St. George'): 19, ('Loose attachment', 'Springville'): 6, ('Machine', 'Springville'): 6, ('Machine', 'Sandy'): 5, ('Machine', 'St. George'): 2})
+equipment 338 | attachments 971 | on_order 1191 | used 19 | compat compact 125 | compat rows 2654 | compat map 398 | issues 409

@@ -1,0 +1,342 @@
+1. Columbia Kids' Puffect II Jacket
+   - id: prd_ggl_14390678235454962435
+   - brand: Columbia
+   - rating: 4.7 (62 reviews)
+   - image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQlAwMe19q31W27lzdECredH-895lNvQwjLHRXLc_haKqtVL01kCyEt6VRX_33XOc32NYkFYClBE_FsRwFQloinO0dxWplUDA
+   - images:
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT0C9pMJA94BWll8fC489aKmg6txBiY18yOXDeyi6srTU05wySJZowvCNtfdbsvja-UhlMbtHT_wd76sqowjAR6R4oCDxJfOr4Ty2suGh_sla_esAUxp4-r
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR3PjsbJsPvlDF9RT4NGGWTzXcCvX0ALNobNrVFJq_ou5Fc0iDqvj4VwaiqwYht-yMHBT3UoY1gx7PhfnwKjsh7EKa9NN7185lIPHU1Zvc7b2qfhScC_aCGkw
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSxMeGKBZ6-Avp5oPCzym7f8txPFWIQPaaa5XuujyqJ-9E8jlZqosiDVy95atxnuzL7p4Qk4rwOhB1kL1SLWZusNzCsHux5tSH6pj7lgwrqQFFHK73ZO0d2
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSvg4kf9cm-NEM6ZKgnEdbMKGaAxT1d7afTjYXQUX3LyeK7O-PH-EId_LYa1ZPqBV0FQrJzdH6twTIodr8Z3bpnZwGF0Oio
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSVGybXznLBcYrxf-ezz4NcYAR7DjORVl28JkUquqpBmBVrexlFcbzXf8HAvSJ3t3doRUKHKKbfuorTCufTubmLZ4w21nN8SxGhdm7FrqcZ
+   - description: The Boys Puffect II Jacket in black is designed for comfort and practicality. Its chin guard prevents chafing for all-day wear, while zippered hand pockets keep valuables safe and secure. Elastic cuffs offer a flexible fit that adapts to active movements, making this jacket an ideal choice for every adventure.
+   - specs:
+       brand: Columbia
+       material: Nylon
+       material: Polyester
+       material: Taffeta
+       columbia product line: Puffect
+   - variants:
+       Color: Black, Crushed Blue / Black, Lavender Pearl / Black, Mountain Blue / Collegiate Navy, Mountain Red / Black, Stone Green / Greenscape
+       Size: XXS, XS, S, M, L, XL
+   - offers:
+     - id: ofr_ggl_14390678235454962435scdc78415b893d378
+       seller: Columbia Sportswear
+       seller rating: 4.6 (91 ratings)
+       price: $80.00
+       availability: in stock
+       shipping: + $9.00
+       variant:
+         Size: L
+       page: https://www.columbia.com/p/kids-puffect-ii-jacket-2089991.html?color=011&size=L&srsltid=AY6E962LYxJhSru2lKNoTOEE1aWm3MjHSgtQZbFUpvFk0jmwsJze4TvjMTQ
+     - id: ofr_ggl_14390678235454962435sd708ebe5d780a172
+       seller: Sports Basement
+       seller rating: 4.6 (3,034 ratings)
+       price: $62.40
+       availability: in stock
+       shipping: Free
+       variant:
+         Color: Black
+       page: https://www.sportsbasement.com/products/y-puffect-ii-jacket?srsltid=AY6E963Z78WBp0rT291F1ywDmAwhLgQkM3mPJ7qSwzHz5dEbGvx_sF0gyFA
+     - id: ofr_ggl_14390678235454962435s52a5a70ad148a2b4
+       seller: All Sports
+       seller rating: 3.6 (99 ratings)
+       price: $69.95
+       list price: $83.00 (15% off)
+       availability: in stock
+       condition: new
+       shipping: + $19.45
+       variant:
+         Color: Black
+         Size: S
+       page: https://www.allsportstore.com/en/us/Columbia-Puffect-II-Puffer-Jacket---Youth---Black---Youth-S---Black/s-63924-228546.aspx?srsltid=AY6E960we36ZLQ-yhd-B-696uxjA-0tloWNclOh65otJLhwmu07sxRuqJBA
+2. Columbia Youth Powder Lite II Hooded Jacket
+   - id: prd_shp_VB1aqo751vYr0IQAj0Fu3
+   - image: https://cdn.shopify.com/s/files/1/0240/0529/files/354161013.jpg
+   - description: 100% polyester Lining is 100% polyester with Omni-Heat™ thermal reflective 100% recycled polyester Thermarator™ insulation Water-resistant fabric Regular fit Attached adjustable storm hood with drawcord Chin guard Hand pockets Drawcord adjustable hem Embroidered Columbia branding on left chest Woven label <span style="text-decoration:…
+   - variants:
+       Size: Extra small (XS), Small (S), Medium (M), Large (L), Extra large (XL)
+       Color: Black
+   - offers:
+     - id: ofr_shp_44139558469692
+       seller: League Outfitters
+       price: $76.86
+       list price: $87.99 (12% off)
+       availability: in stock
+       condition: new
+       variant:
+         Size: Large (L)
+         Color: Black
+       image: https://cdn.shopify.com/s/files/1/0240/0529/files/354161013.jpg
+       page: https://www.leagueoutfitters.com/products/columbia-youth-powder-lite-ii-hooded-jacket?variant=44139558469692&_gsid=3Wc82GbRMS7T&utm_source=shopify&utm_medium=catalog
+       checkout: https://www.leagueoutfitters.com/buy/44139558469692:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=3Wc82GbRMS7T&_gsid=3Wc82GbRMS7T
+3. Columbia Kids' Puffect Hooded Jacket Iron/Black / Large
+   - id: prd_falcon_v27e6f4b94c4a52ebacf6b9cfd12cd3f9dd94cce606b4e5607f38d0918ac78c593
+   - brand: Columbia
+   - image: https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTKbi8rM9Ms19z5dZbko3r0v6WuKVIu55TUUcmD-4P3teHuyglE7qw5LFLAPg3v4_fdE-oG3UD3O8Xp18Q6jWxKBTyWGQaEo8RP7IaVh0vqBesWyjPHJecy
+   - specs:
+       Age Group: kids
+       Condition: New
+       For: Kids
+       Hooded: Yes
+       Type: Jackets and coats
+   - offers:
+     - id: ofr_falcon_0eb3106d508fd510ca471f86605576f1
+       seller: lowestat.com
+       price: $100.00
+       availability: not shown
+       condition: new
+       variant:
+         Color: Iron/Black
+         Size: Large
+       image: https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTKbi8rM9Ms19z5dZbko3r0v6WuKVIu55TUUcmD-4P3teHuyglE7qw5LFLAPg3v4_fdE-oG3UD3O8Xp18Q6jWxKBTyWGQaEo8RP7IaVh0vqBesWyjPHJecy
+       page: https://lowestat.com/product/columbia-kids-puffect-hooded-jacket-iron-black-large/g-4089943602849086103
+4. Columbia Girls' Powder Lite II Hooded Jacket
+   - id: prd_ggl_16418953096357791393
+   - brand: Columbia
+   - rating: 4.6 (62 reviews)
+   - image: https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQKCiCAyppwa27DP2HuwU1Min23kH_jjT4tRqKt56TaMnpKCyYVVzJeqhlyZZeZUGnXvXZpgxCvFnLEjSc1SCUdVJVz1knN520l-N2kJpY86LpShyeIwOoU
+   - images:
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSShyvE4QDA7BQsOuqSrR--c4MklF_HzBY9HIAFHjUAZS_dAg0RfCFKRNwuYkhaGR25_T7rhzc4QJQ9wrSWShW4Md-zBweHRA0f8L5UxHT3kyFUNqRNYX-2CA
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS6WYy451ILZ6Ggia1xeuHJvtkXk6gSTurQEahpMby6qRT2oV0ryQHWaZHLxyjmKo7Ei-sgvuSccbmMvv-JJnHcqoikWJU4PY1k8TQSfhpqvuVtf0YXoqg2uA
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT_V_M3OZGUYgDjWU050eRuf_r0Dt_eHktGoCCuSusn7b1lPIVdA1tZJYhcb8QKMeWb0yl8s5yGFBcm7qlhMkQ11ehKjQMnQISCgqZj-q_-m980ReZ4I00erg
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQJM93CXNU2PTkBsFJ7KBqztPCaijo6AeAfjEtj1ySRBN7OwWNSzpKqM7Jswee4ODgluv4YHa2cBu4csD_dFvntMye1ypva7F6ipDYQGyWo8Dq55_fPiusH6CM
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS1QfiS2IVt2yajDUHWJ5wMu7kmNtQGgiZtOCldbZ-JeH6wvbsh91I64NmwCwRb5XhGIUoHaLwVJFxPBwmSM6w_Y02TBBU1
+   - description: Crafted with thermal-reflective lining, synthetic, recycled insulation, and light-rain-resistant fabric, this hooded puffer is a must-have for cold days outdoors. Omni-Heat thermal-reflective breathable lining retains warmth using silver dots that reflect body heat, so you stay warm and comfortable as temps drop. 100% recycled polyester Thermarator insulation keeps you warm with lightweight synthetic fibers that retain heat even when wet, so you stay comfortable on cold, damp days.…
+   - specs:
+       brand: Columbia
+       department: Kids'
+       season: Spring
+       season: Fall
+       season: Winter
+   - variants:
+       Color: Black, Chalk / Dark Stone, Guava Pink, Mineral Pink / Antique Mauve, Rainy Day, Tea Light
+       Size: XXS, XS, S, M, L, XL
+   - offers:
+     - id: ofr_ggl_16418953096357791393scdc78415b893d378
+       seller: Columbia Sportswear
+       seller rating: 4.6 (91 ratings)
+       price: $69.00
+       availability: in stock
+       shipping: + $9.00
+       variant:
+         Color: Black
+       page: https://www.columbia.com/p/girls-powder-lite-ii-hooded-jacket-2090041.html?color=010&size=XXS&srsltid=AY6E962GjZ2yNDJZf98DULzpuPq6X6yudDyWWqSzVWEQE82Suih5eMnNXnI
+     - id: ofr_ggl_16418953096357791393s1942196f13361aa3
+       seller: Kohl's
+       seller rating: 4.7 (738 ratings)
+       price: $69.00
+       availability: in stock
+       shipping: Free
+       variant:
+         Color: Black
+       page: https://www.kohls.com/product/prd-8567131/girls-4-16-columbia-powder-lite-ii-hooded-jacket.jsp?skuid=58463852&CID=seo_offers&utm_campaign=SAG&utm_medium=organic&utm_source=google&utm_product=58463852
+     - id: ofr_ggl_16418953096357791393s23516379e992e422
+       seller: eBay
+       price: $69.99
+       availability: in stock
+       condition: new
+       variant:
+         Color: Black
+       page: https://www.ebay.com/itm/920223674227?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item
+     - id: ofr_ggl_16418953096357791393sfea6ee91978c4056
+       seller: Scheels
+       seller rating: 4.8 (121 ratings)
+       price: $80.50
+       availability: in stock
+       shipping: Free
+       variant:
+         Color: Black
+       page: https://www.scheels.com/p/19598108806?utm_source=google&utm_medium=cpc&utm_campaign=unpaidlistings&srsltid=AY6E962SnSJqM7L7tSrdbp2gJ2Hv0H30OnxQGG5s6fQXOoVwEoA4EoIrrq4
+5. Columbia Kids' Puffect Jacket
+   - id: prd_ggl_188321787116949664
+   - brand: Columbia
+   - rating: 4.0 (26 reviews)
+   - image: https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcThj86ZzBhXrj02S0Cs_cRk6UZAXkK6TCiGh095Yfzhs8UV94fworrXRP_SUtj4Fxog1WrzF9G27oxNjI_e_6_nrfR0ONHnqOsaLOjMlHs
+   - images:
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQuXyAmNwCDx_MheHd0r5cr3dpXQmrPSq460JAbQCu3GlW4iWY-CeuEYx-gHop8Cqa1ZGjk1Vt7Z-Q71663NZDRhwLDH89y8E8_aawBSci-LKiLmCsAeMpgpA
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTnsAoT4RAgKUMHaMSX1vKLUFBKg-O02C7px6mwbPbYxH6EbdZZQiFViMroBeIk-pXKNZKwJ0yzutSAMCyQECVCBCPEi-wvisIvF7Q9Y8WU-Y8UZZGGhsfjWA
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSqn_5ozWhkVqvZMQr29Z7MlYtfFSzFX7cPpfMIfqPdKC56jw3Y_DNjZRdbMBZt9zsUcGyfo-Ks3AMSdxuDsm3Unq54Rxyj4pKghT-07sJVDFnBNzpp4f-j
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRXaXbLBRvA_sJ0EBv2a_jXYikapcfugByB-4-jf_s0lsWk7N-XAdF2G03D-ieJHpt-9XAmL9Nh8xdvePvcn0vJy6Re1bpo5d21z3rFFEZUtW_Yrfe4lmJl
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ4crd9OnYsiMTglWAw7JwuVkNgqHQFrqUN8G4FvYMs8YVpFTKvuHbM18TfgxTkG4aHR9n4Ss7EhqFDUA4qYikM2V1GIb6rCQ
+   - description: Midlayer jackets are a staple for adventure all 4-seasons of the year, regardless of the size of the adventurer. The Columbia Puffect Jacket is made for mini-adventurers who dream big and need the warmth and comfort of the synthetic insulation and fleece lining to take them toward their dreams.
+   - specs:
+       brand: Columbia
+       season: Spring
+       season: Fall
+       season: Winter
+       material: Nylon
+   - variants:
+       Color: Black, Blue, BluePink, Grey, Pink, Red
+       Size: XS, S, M, L, XL
+   - offers:
+     - id: ofr_ggl_188321787116949664s23516379e992e422
+       seller: eBay
+       price: $59.99
+       availability: in stock
+       condition: new
+       shipping: + $8.99
+       variant:
+         Color: Black
+       page: https://www.ebay.com/itm/366298963916?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item
+     - id: ofr_ggl_188321787116949664s6b49c58a4621283e
+       seller: Poshmark
+       price: $80.00
+       availability: in stock
+       shipping: + $6.49
+       variant:
+         Color: Black
+       page: https://poshmark.com/listing/Columbia-Black-Quilted-Puffer-Jacket-69f775517ac629d77fcb4510?srsltid=AY6E963YChUfN4wXV4588Ma9L9staX9FKBjz6K_ZrCxLly1j-2yninJOxUI#utm_source=gdm_unpaid
+     - id: ofr_ggl_188321787116949664s53db0ecac6abbf06
+       seller: Editorialist
+       seller rating: 4.6 (661 ratings)
+       price: $201.00
+       availability: in stock
+       shipping: Free
+       variant:
+         Color: Black
+       page: https://editorialist.com/p/columbia-puffect-iv-quilted-puffer-jacket-46018361/?size=M&sku=176332089_42778999&pla=true&utm_source=google&utm_medium=organic&utm_campaign=organicshopping
+6. Kids' Puffect Hooded Jacket
+   - id: prd_shp_31OE3gpvv44NCbpE6ImPNe
+   - image: https://cdn.shopify.com/s/files/1/0859/8283/9095/files/2096271_632_1.jpg
+   - description: The perfect puffer for cold, dry winters packed with synthetic insulation to keep them toasty and featuring must-have features like a cozy hood and zippered pockets to secure their essentials. ___________________ 100% recycled polyester Thermarator™ insulation keeps you warm with lightweight synthetic fibers that retain heat even when wet, so you stay comfy on cold, damp days <li…
+   - variants:
+       Color: Iron/Black, Phoenix Blue/Black, Red Oxide/Black
+       Size: X-Small, Small, Medium, Large, X-Large
+   - offers:
+     - id: ofr_shp_52729650118967
+       seller: Ramsey Outdoor
+       price: $100.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Red Oxide/Black
+         Size: X-Small
+       image: https://cdn.shopify.com/s/files/1/0859/8283/9095/files/2096271_632_1.jpg
+       page: https://ramseyoutdoor.com/products/kids-puffect-hooded-jacket-red-oxide-black?variant=52729650118967&_gsid=3Wc82GbRMS7T&utm_source=shopify&utm_medium=catalog
+       checkout: https://ramseyoutdoor.com/buy/52729650118967:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=3Wc82GbRMS7T&_gsid=3Wc82GbRMS7T
+7. Columbia Youth XL Black Puffer Jacket Hooded Quilted Full Zip Lined Pockets
+   - id: prd_ggl_12689614867813669566
+   - brand: Columbia
+   - image: https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR3M_EQaip9Y2dXaZJ36ABD_pH6rOnAhIVNeb170rQLZphZzmSPlp8tDp7g_ku8cvF1OmmkRwbEB6HAxabHsCpzktZQowz-vFyVlVwC4X1uu_X53iOPE-zmNQ
+   - specs:
+       size: Size XL
+       brand: Columbia
+       department: Kids'
+       fastener type: Zipper
+       style: Casual
+   - offers:
+     - id: ofr_ggl_12689614867813669566s6b49c58a4621283e
+       seller: Poshmark
+       price: $24.00
+       availability: not shown
+       condition: used
+       shipping: + $6.49
+       page: https://poshmark.com/listing/Columbia-Youth-XL-Black-Puffer-Jacket-Hooded-Quilted-Full-Zip-Lined-Pockets-6a9d72b9db9420c687a426fb?srsltid=AY6E9636bV083cCKuxNKLH40wAFP9ndeIL4pBh6ulH4M4h-FcTJoQkGv748#utm_source=gdm_unpaid
+8. Columbia Youth Girls Nordic Strider II Jacket, Black, Large
+   - id: prd_falcon_v232dbe1a8bd84f7ef8c897aff233f1d3a51b0adb60d0c9c06599ebf2975c954c7
+   - brand: Columbia
+   - image: https://m.media-amazon.com/images/I/71+4b-UmlhL._AC_SL1500_.jpg
+   - images:
+       https://m.media-amazon.com/images/I/71DRngk7uJL._AC_SL1500_.jpg
+       https://m.media-amazon.com/images/I/81g0-Uz6++L._AC_SL1500_.jpg
+   - description: Waterproof-breathable and thermally insulated, this storm-fighting Columbia girls’ jacket is up for anything. Snow day or school day, it delivers warmth with a fleece-lined hood, removeable faux fur trim, and cuffs that can extend as your kid grows. Columbia offers this jacket in multiple colors and sizes. Regular fit.
+   - specs:
+       Color: Black
+       Style: Nordic Strider II Jacket
+       Sleeve Type: Long Sleeve
+       Coat Silhouette Type: Anorak
+       Seasons: Fall
+   - offers:
+     - id: ofr_falcon_06df441c2f593c16e3806506e0c55173
+       seller: amazon.com
+       price: $164.08
+       availability: in stock
+       condition: new
+       image: https://m.media-amazon.com/images/I/71+4b-UmlhL._AC_SL1500_.jpg
+       page: https://www.amazon.com/dp/B0CLRBWPL6
+9. Columbia Winter Powder III Quilted Kids’ Jacket
+   - id: prd_shp_3rYoZr1kPvn98lCEvwFfiU
+   - rating: 5.0 (1 reviews)
+   - image: https://cdn.shopify.com/s/files/1/0697/5252/0918/files/columbia-winter-powder-iii-quilted-kids-jacket_pr5a25204_432e.jpg
+   - description: This warm and comfortable ski jacket will have them ready to shred the mountain, featuring thermal-reflective lining, insulation, and pockets for all the essentials, like his ski pass and goggles.
+   - variants:
+       Color: Black_2, Crushed Blue, E, Crushed Blue, E_2, Snowdrift, Zing, Black
+       Size: Small (S), M, Medium (M), L, XL
+   - offers:
+     - id: ofr_shp_47769792610518
+       seller: ERIK'S Bike Board & Ski
+       price: $35.99
+       list price: $120.00 (70% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: Crushed Blue, E
+         Size: L
+       image: https://cdn.shopify.com/s/files/1/0697/5252/0918/files/columbia-winter-powder-iii-quilted-kids-jacket_pr5a25204_432e.jpg
+       page: https://www.eriksbikeshop.com/products/columbia-winter-powder-iii-quilted-kids-jacket-pr5a25204?variant=47769792610518&_gsid=3Wc82GbRMS7T&utm_source=shopify&utm_medium=catalog
+       checkout: https://www.eriksbikeshop.com/buy/47769792610518:1?ucp/version=2026-08-25&attribution/utm_source=shopify&attribution/utm_medium=catalog&attribution/click_id_tag=_gsid&attribution/click_id_value=3Wc82GbRMS7T&_gsid=3Wc82GbRMS7T
+10. Columbia Boys' Powder Lite II Hooded Jacket
+    - id: prd_ggl_13723763613303419461
+    - brand: Columbia
+    - rating: 4.6 (184 reviews)
+    - image: https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTSXTk8vS_pC88jj4S0WlAXx-xf8Q0VsIhYN8l5U845AfCvTOLX5JZfv-jSiN_W6ASNP4wgi7I2SkmN89pbAwbsWbqh8mfr2rppYuq_ksi2EPwvL4GRqs9E
+    - images:
+        https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRm_Z7lurAyYKJNnEsMPTmEuIVtxoXGXKn_A-kC4EshRBBA0hVR1KgTz1gEofSimeCmVPLw7Kx4IA5mRgkrwPfcqk4QrdKJ1OK9N_VK3rV7roF5aR-X_vyppw
+        https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQpXF_0EBVDpmisNoJb15GTuMh3LU37hWAHjhl5FTE8LjTvskhRVvX1-b-QuAKQ4Scq3AS4HgRYNEbU9O6cQB9dKAhZnwQi6gNhlcNvo3tt2aRx32J8igCrzw
+        https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTBfh19eMwPBFtQvvpmxtianm4OLZxGc5HJjts_04GDKvmGDE2D9ENv0mHoLmmIvCiHK0IikWpPI_egWtqgcq_sSGyKHlNa
+        https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ9z8uAVKP8wGMVhIFSQe-_fFZzRL-bQJTHdOH5V4VJAqJF-9DIMkwU-rkrX8x-xIxJIs_pYaB7CuWvh91gPoXe6W0jEzdFLRBUIos0gVd3DcmpmVnDKEEtt00
+        https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS20sLY1HZlx0TziJxFccQ3sgp0hpDsPg2ns-35WsqacXp_wxljWn3VgJEsD_IqJsRXA1EU_o-zy2YKEyhp4A6Zomd4bXVY4Q
+    - description: Crafted with thermal-reflective lining, synthetic, recycled insulation, and light-rain-resistant fabric, this hooded puffer is a must-have for cold days outdoors. Omni-Heat thermal-reflective breathable lining retains warmth using silver dots that reflect body heat, so you stay warm and comfortable as temps drop. 100% recycled polyester Thermarator insulation keeps you warm with lightweight synthetic fibers that retain heat even when wet, so you stay comfortable on cold, damp days.…
+    - specs:
+        brand: Columbia
+        department: Kids'
+        season: Spring
+        season: Fall
+        season: Winter
+    - variants:
+        Color: Black, Black / Grey, City Grey / Black, Delta / Black, Forest, Mountain Blue / Collegiate Navy, Phoenix Blue / Black, Spicy / Black, Super Sonic / Black
+        Size: XXS, XS, S, M, L, XL
+    - offers:
+      - id: ofr_ggl_13723763613303419461s25476e21c479b6d3
+        seller: Dillard's
+        seller rating: 4.7 (664 ratings)
+        price: $85.00
+        availability: in stock
+        shipping: + $9.95
+        variant:
+          Color: Black / Grey
+        page: https://www.dillards.com/p/columbia-big-boys-8-20-powder-lite-ii-hooded-jacket/518897724?sku=0162416&googleShop=Y&srsltid=AY6E962j5GMEmayar2Qdq9K4JJ5VFczx65zxN2cmxzHhU9oD6O4F_cEEj98
+      - id: ofr_ggl_13723763613303419461saf488629df7dd364
+        seller: ShirtSpace
+        seller rating: 4.8 (18,117 ratings)
+        price: $89.54
+        list price: $101.00 (11% off)
+        availability: in stock
+        condition: new
+        shipping: + $10.45
+        variant:
+          Color: Black / Grey
+        page: https://www.shirtspace.com/columbia/jackets-coats/22996-columbia-209002-youth-powder-lite-ii-hooded-jacket?variant_id=750812
+      - id: ofr_ggl_13723763613303419461sa48abda7c8bd1c4f
+        seller: Macy's
+        seller rating: 4.6 (980 ratings)
+        price: $69.00
+        availability: in stock
+        shipping: Free
+        variant:
+          Size: M
+        page: https://www.macys.com/shop/product/columbia-big-boys-powder-lite-ii-quilted-colorblocked-full-zip-hooded-jacket?ID=17631665&pla_country=US&CAGPSPN=pla&swatchColor=Black&swatchSize=M
+      - id: ofr_ggl_13723763613303419461sfea6ee91978c4056
+        seller: Scheels
+        seller rating: 4.8 (121 ratings)
+        price: $80.50
+        availability: in stock
+        shipping: Free
+        variant:
+          Size: XL
+        page: https://www.scheels.com/p/19598105073?utm_source=google&utm_medium=cpc&utm_campaign=unpaidlistings&srsltid=AY6E961RzIRCRCkFPoC66UXAMGF7Qdt5S_dz-BdO464Oc5jf3uUO71kVAvk
+
+When the user asks whether a store has a product where they would get it, such as at their local store or club or for in-store pickup, and that store sells from physical locations, check that location on the store's site: follow the store's `site-playbooks-<site>` skill when your skill catalog lists one, otherwise have a browser subagent open the product's page with their store or ZIP or postal code set, taken from memory or asked for. If you can't check it, say the catalog covers only online stock, not stock at that store.
+
+An offer with availability not shown has no stock state in the catalog: leave its availability off any card and don't call it in or out of stock. Check its stock on its page only when the user asks about it or picks that offer to buy.

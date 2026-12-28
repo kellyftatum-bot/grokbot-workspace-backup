@@ -1,0 +1,2620 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <!-- Consent Mode v2 (notice / implied grant) — Google tags load on first visit unless
+     the visitor has opted out (usc_cookie_consent.advertising !== true) or the browser
+     sends Global Privacy Control with no later OK.
+
+     Returning advertising grants (or first-visit implied grant) load here in <head>
+     so conversion pages can attribute before the body consent engine runs.
+
+     SCOPE: only the Google tag / Google Ads (GT-5TJNZMD6, AW-613516917) may load here.
+     Google Tag Manager (GTM-NF8TFM8Z), Bing UET (187157885) and CallRail are injected
+     by navigate/_cookie_consent.html after an implied or stored advertising grant. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+
+  // 1) Deny all storage by default, then immediately update if not opted out
+  //    (wait_for_update avoids a denied flash before this IIFE runs).
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+
+  gtag('set', 'ads_data_redaction', true);
+  gtag('set', 'url_passthrough', true);
+
+  (function () {
+    // Prior choice, if any. Keep the cookie name + version (v === 1) in sync with
+    // the VERSION constant in _cookie_consent.html.
+    var c = null;
+    try {
+      var m = document.cookie.match(/(?:^|;\s*)usc_cookie_consent=([^;]+)/);
+      if (m) { var p = JSON.parse(decodeURIComponent(m[1])); if (p && p.v === 1) c = p; }
+    } catch (e) {}
+
+    var gpc = false;
+    try { gpc = navigator.globalPrivacyControl === true; } catch (e) {}
+
+    // Notice mode: no cookie = implied grant, unless GPC. Explicit advertising
+    // opt-out (or a Manage-era cookie with advertising !== true) stays denied.
+    var adsOk = c ? c.advertising === true : !gpc;
+    var analyticsOk = c ? c.analytics === true : !gpc;
+
+    if (!adsOk) {
+      if (analyticsOk) gtag('consent', 'update', { analytics_storage: 'granted' });
+      return;
+    }
+
+    gtag('consent', 'update', {
+      ad_storage: 'granted',
+      ad_user_data: 'granted',
+      ad_personalization: 'granted',
+      analytics_storage: analyticsOk ? 'granted' : 'denied'
+    });
+    gtag('set', 'ads_data_redaction', false);
+
+    gtag('js', new Date());
+    gtag('config', 'GT-5TJNZMD6');
+    gtag('config', 'AW-613516917');
+
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=GT-5TJNZMD6';
+    (document.head || document.documentElement).appendChild(s);
+  })();
+
+  // Shared gate for conversion / YouTube / gclid scripts. Missing consent object
+  // falls back to the cookie so mid-page scripts that run before the body engine
+  // still honor an explicit opt-out.
+  window.uscReadConsent = function () {
+    try {
+      var m = document.cookie.match(/(?:^|;\s*)usc_cookie_consent=([^;]+)/);
+      if (!m) return null;
+      var p = JSON.parse(decodeURIComponent(m[1]));
+      return (p && p.v === 1) ? p : null;
+    } catch (e) { return null; }
+  };
+  window.uscAdsAllowed = function (c) {
+    if (!c) {
+      c = (window.USCCookieConsent && window.USCCookieConsent.consent) || window.uscReadConsent();
+    }
+    if (c) return !!c.advertising;
+    try { return navigator.globalPrivacyControl !== true; } catch (e) { return true; }
+  };
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>Simple &amp; Direct Cremation in Salt Lake City, UT | From $995 | Utah Simple Cremations</title>
+  <meta name="description" content="Affordable direct cremation in Salt Lake City, Utah and all cities within 50 miles. $995 simple cremation. 24/7 service. Call (801) 910-5317 for immediate help." />
+  <meta name="keywords" content="direct cremation, simple cremation, cremation Salt Lake City, Utah, Murray, West Valley City, Sandy, affordable cremation, $995 cremation, funeral home, cremation services" />
+  <meta name="author" content="Utah Simple Cremations" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://www.utahsimplecremations.com/" />
+
+      <!-- Open Graph Tags for Social Media -->
+    <meta property="og:title" content="Simple &amp; Direct Cremation in Salt Lake City, UT | From $995 | Utah Simple Cremations" />
+    <meta property="og:description" content="Affordable direct cremation in Salt Lake City, Utah and all cities within 50 miles. $995 simple cremation. 24/7 service." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.utahsimplecremations.com/" />
+  <meta property="og:image" content="https://storage.googleapis.com/www.utahsimplecremations.com/static/navigate/homepage-banner.jpg" />
+  <meta property="og:image:alt" content="Utah Simple Cremations - Direct Cremation Services" />
+  <meta property="og:site_name" content="Utah Simple Cremations" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Simple &amp; Direct Cremation in Salt Lake City, UT | From $995" />
+  <meta name="twitter:description" content="Affordable direct cremation in Salt Lake City, Utah and all cities within 50 miles. $995 simple cremation. 24/7 service." />
+  <meta name="twitter:image" content="https://storage.googleapis.com/www.utahsimplecremations.com/static/navigate/homepage-banner.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://storage.googleapis.com/www.utahsimplecremations.com/static/navigate/usc.jpg">
+
+  <!-- Preconnect for Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+  <!-- Stylesheets -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Zen+Kaku+Gothic+Antique:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/navigate/main.ea98b2bfd8ad.css" />
+  <link rel="stylesheet" href="/static/navigate/service-area-map.ac7acada1f75.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FuneralHome",
+    "@id": "https://www.utahsimplecremations.com/#funeralhome",
+    "name": "Utah Simple Cremations",
+    "description": "Direct cremation in Salt Lake City, Utah and all cities within 50 miles. Affordable, professional, and compassionate cremation services.",
+    "url": "https://www.utahsimplecremations.com",
+    "logo": "https://storage.googleapis.com/www.utahsimplecremations.com/static/navigate/usc.jpg",
+    "image": "https://storage.googleapis.com/www.utahsimplecremations.com/static/navigate/homepage-banner.jpg",
+    "telephone": "+1-801-910-5317",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2350 E 1300 S",
+      "addressLocality": "Salt Lake City",
+      "addressRegion": "UT",
+      "postalCode": "84108",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.7227,
+      "longitude": -111.84
+    },
+    "openingHours": "Mo-Su 00:00-23:59",
+    "priceRange": "$835",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "97",
+      "bestRating": "5"
+    },
+    "areaServed": {
+      "@type": "State",
+      "name": "Utah"
+    },
+    "serviceArea": {
+      "@type": "GeoCircle",
+      "geoMidpoint": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.7608,
+        "longitude": -111.8910
+      },
+      "geoRadius": "50000"
+    },
+    "hasMap": "https://maps.google.com/?q=2350+E+1300+S+Salt+Lake+City+UT+84108",
+    "sameAs": [
+      "https://share.google/6X6RPSyy4aeHqlzk7",
+      "https://www.facebook.com/UtahSimpleCremations/"
+    ]
+  }
+  </script>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+  <!-- Progressive-enhancement flag: scroll-reveal hidden states apply ONLY when JS is present,
+       so content is fully visible if JavaScript is disabled (WCAG: no content trapped hidden). -->
+  <script>document.documentElement.classList.add('usc-js');</script>
+
+  <style>
+    /* ============================================================
+       UTAH SIMPLE CREMATIONS — Home page design system
+       "Quiet Sanctuary": warm editorial calm. Playfair Display
+       headlines + Zen Kaku Gothic Antique body, olive-on-paper
+       palette with a soft gold accent, dignified motion-safe reveals.
+       ============================================================ */
+    :root {
+      --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-body: 'Zen Kaku Gothic Antique', sans-serif;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+      --olive: #556B2F;
+      --olive-deep: #3C4A22;
+      --forest: #2C3A1B;
+      --leaf: #6B8E23;
+      --sage: #9CB079;
+      --sage-pale: #E9F0E2;
+      --sage-tint: #EEF3E7;
+
+      --paper: #FAF9F4;
+      --paper-soft: #F2EFE6;
+
+      --ink: #26301A;        /* primary text — ~13:1 on paper */
+      --ink-soft: #54603F;   /* muted text — ~6:1 on paper   */
+
+      --gold: #C9A86A;       /* accent on DARK backgrounds */
+      --gold-deep: #6F5626;  /* accent/stars on LIGHT backgrounds (~6.5:1 on paper) */
+
+      --hairline: rgba(85, 107, 47, 0.16);
+      --shadow-sm: 0 2px 16px rgba(43, 51, 32, 0.07);
+      --shadow-md: 0 18px 48px -20px rgba(43, 51, 32, 0.30);
+      --shadow-lg: 0 30px 70px -28px rgba(43, 51, 32, 0.40);
+      --radius: 20px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--paper);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ---- Visible keyboard focus (WCAG 2.4.7 / 2.4.13) ---- */
+    a:focus-visible, button:focus-visible, input:focus-visible,
+    textarea:focus-visible, select:focus-visible, [tabindex]:focus-visible {
+      outline: 3px solid var(--olive);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+    .usc-hero a:focus-visible, .usc-cta-band a:focus-visible {
+      outline-color: #fff;
+    }
+
+    /* ---- Typography helpers ---- */
+    .usc-display { font-family: var(--font-display); }
+    .usc-eyebrow {
+      font-family: var(--font-body);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--olive);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1.1rem;
+    }
+    .usc-eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background: var(--gold-deep);
+      display: inline-block;
+    }
+    .usc-h2 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: clamp(1.85rem, 4vw, 2.85rem);
+      line-height: 1.14;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      margin: 0 0 0.6rem;
+    }
+    .usc-h2 em { font-style: italic; color: var(--olive); }
+    .usc-lead {
+      font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+      line-height: 1.65;
+      color: var(--ink-soft);
+      max-width: 62ch;
+    }
+    .usc-section { padding: clamp(3.25rem, 8vw, 6rem) 0; }
+    .usc-bg-sage { background: var(--sage-tint); }
+    .usc-bg-soft { background: var(--paper-soft); }
+
+    /* ---- Buttons ---- */
+    .usc-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 1.04rem;
+      line-height: 1.1;
+      padding: 0.95rem 1.7rem;
+      min-height: 54px;
+      border-radius: 999px;
+      border: 1.5px solid transparent;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform .3s var(--ease-out), box-shadow .3s var(--ease-out),
+                  background .3s ease, color .3s ease, border-color .3s ease;
+    }
+    .usc-btn i { font-size: 0.95em; }
+    .usc-btn--primary {
+      background: var(--olive);
+      color: #fff;
+      box-shadow: 0 12px 26px -10px rgba(85, 107, 47, 0.65);
+    }
+    .usc-btn--primary:hover, .usc-btn--primary:focus-visible {
+      background: var(--olive-deep);
+      color: #fff;
+      transform: translateY(-3px);
+      box-shadow: 0 18px 34px -12px rgba(60, 74, 34, 0.7);
+    }
+    /* Ghost on dark backgrounds (hero, CTA band) */
+    .usc-btn--ghost {
+      background: rgba(255,255,255,0.06);
+      color: #fff;
+      border-color: rgba(255,255,255,0.7);
+    }
+    .usc-btn--ghost:hover, .usc-btn--ghost:focus-visible {
+      background: rgba(255,255,255,0.16);
+      border-color: #fff;
+      color: #fff;
+      transform: translateY(-3px);
+    }
+    /* Ghost on light backgrounds */
+    .usc-btn--olive-ghost {
+      background: transparent;
+      color: var(--olive-deep);
+      border-color: rgba(85,107,47,0.45);
+    }
+    .usc-btn--olive-ghost:hover, .usc-btn--olive-ghost:focus-visible {
+      background: var(--sage-pale);
+      border-color: var(--olive);
+      color: var(--olive-deep);
+      transform: translateY(-3px);
+    }
+
+    /* ============================================================
+       HERO
+       ============================================================ */
+    .usc-hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      color: #fff;
+      padding: clamp(4.5rem, 11vw, 8rem) 0 clamp(7rem, 12vw, 9.5rem);
+    }
+    .usc-hero__bg {
+      position: absolute;
+      inset: 0;
+      z-index: -3;
+      background: url('https://storage.googleapis.com/www.utahsimplecremations.com/static/navigate/homepage-banner.jpg') center 35% / cover no-repeat;
+      transform: scale(1.04);
+      animation: uscKenBurns 28s ease-in-out infinite alternate;
+    }
+    .usc-hero__scrim {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(120% 100% at 12% 0%, rgba(85,107,47,0.55) 0%, rgba(44,58,27,0) 55%),
+        radial-gradient(110% 110% at 88% 8%, rgba(107,142,35,0.40) 0%, rgba(44,58,27,0) 50%),
+        linear-gradient(155deg, rgba(38,48,26,0.92) 0%, rgba(44,58,27,0.78) 45%, rgba(60,74,34,0.62) 100%);
+    }
+    .usc-hero__glow {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      z-index: -2;
+      pointer-events: none;
+      animation: uscGlowPulse 9s ease-in-out infinite alternate;
+    }
+    .usc-hero__glow--a {
+      width: 460px; height: 460px;
+      top: -120px; left: -80px;
+      background: radial-gradient(circle, rgba(156,176,121,0.40), rgba(156,176,121,0) 70%);
+    }
+    .usc-hero__glow--b {
+      width: 380px; height: 380px;
+      bottom: -100px; right: -60px;
+      background: radial-gradient(circle, rgba(201,168,106,0.34), rgba(201,168,106,0) 70%);
+      animation-delay: -4s;
+    }
+    /* Drifting gold "motes" — atmosphere only, decorative */
+    .usc-hero__motes { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+    .usc-mote {
+      position: absolute;
+      bottom: -8%;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(235,217,168,0.95), rgba(201,168,106,0.2) 70%, transparent);
+      opacity: 0;
+      animation: uscMoteRise var(--dur, 14s) linear infinite;
+      animation-delay: var(--delay, 0s);
+    }
+    .usc-hero__inner { position: relative; max-width: 880px; }
+    .usc-hero .usc-eyebrow { color: var(--gold); }
+    .usc-hero .usc-eyebrow::before { background: var(--gold); }
+    .usc-hero__title {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: clamp(2.5rem, 6.2vw, 4.6rem);
+      line-height: 1.06;
+      letter-spacing: -0.015em;
+      margin: 0 0 1.4rem;
+      text-shadow: 0 2px 30px rgba(0,0,0,0.35);
+    }
+    .usc-hero__title .line { display: block; overflow: hidden; }
+    .usc-hero__title .line > span { display: block; will-change: transform; }
+    .usc-hero__title em { font-style: italic; color: #EAD9A8; }
+    .usc-hero__sub {
+      font-size: clamp(1.1rem, 1.7vw, 1.4rem);
+      line-height: 1.6;
+      max-width: 60ch;
+      color: rgba(255,255,255,0.94);
+      margin: 0 0 2rem;
+      text-shadow: 0 1px 12px rgba(0,0,0,0.4);
+    }
+    .usc-hero__cta { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-bottom: 1.4rem; }
+    .usc-hero__phone {
+      font-size: 1.02rem;
+      color: rgba(255,255,255,0.95);
+      margin: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    .usc-hero__phone a {
+      color: #fff;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: rgba(255,255,255,0.5);
+    }
+    .usc-hero__phone a:hover { text-decoration-color: #fff; }
+    .usc-pulse-dot {
+      width: 9px; height: 9px; border-radius: 50%;
+      background: #8Fd17a;
+      box-shadow: 0 0 0 0 rgba(143,209,122,0.7);
+      animation: uscPulseDot 2.4s ease-out infinite;
+      flex: none;
+    }
+
+    /* ---- Hero entrance (CSS-only; visible even without JS) ---- */
+    .usc-hero__title .line > span { transform: translateY(115%); animation: uscLineUp 0.9s var(--ease-out) forwards; }
+    .usc-hero__title .line:nth-child(1) > span { animation-delay: 0.15s; }
+    .usc-hero__title .line:nth-child(2) > span { animation-delay: 0.32s; }
+    .reveal-load { opacity: 0; animation: uscHeroFade 0.8s var(--ease-out) forwards; }
+    .reveal-load[data-d="1"] { animation-delay: 0.05s; }
+    .reveal-load[data-d="2"] { animation-delay: 0.55s; }
+    .reveal-load[data-d="3"] { animation-delay: 0.72s; }
+    .reveal-load[data-d="4"] { animation-delay: 0.88s; }
+
+    /* ============================================================
+       TRUST / STAT STRIP (overlaps hero on desktop)
+       ============================================================ */
+    .usc-stats-wrap { position: relative; z-index: 5; }
+    .usc-stats {
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--hairline);
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+    }
+    .usc-stat { text-align: center; padding: 0.5rem 0.4rem; }
+    .usc-stat + .usc-stat { border-left: 1px solid var(--hairline); }
+    .usc-stat__big {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: clamp(1.7rem, 3.4vw, 2.5rem);
+      line-height: 1;
+      color: var(--olive);
+      display: block;
+    }
+    .usc-stat__label { font-size: 0.9rem; color: var(--ink-soft); margin-top: 0.45rem; display: block; line-height: 1.35; }
+    .usc-stars { color: var(--gold-deep); letter-spacing: 1px; }
+    @media (min-width: 992px) {
+      .usc-stats-wrap { margin-top: clamp(-6rem, -7vw, -4.5rem); }
+    }
+    @media (max-width: 575.98px) {
+      .usc-stats { grid-template-columns: repeat(2, 1fr); gap: 0.5rem 0.75rem; }
+      .usc-stat:nth-child(3) { border-left: none; }
+      .usc-stat:nth-child(odd) { border-left: none; }
+      .usc-stat:nth-child(even) { border-left: 1px solid var(--hairline); }
+      .usc-stat { border-top: 1px solid transparent; }
+      .usc-stat:nth-child(n+3) { padding-top: 1rem; border-top: 1px solid var(--hairline); }
+    }
+
+    /* ============================================================
+       PILLAR CARDS  (Why families choose us)
+       ============================================================ */
+    .usc-card {
+      background: #fff;
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+      padding: 2rem 1.75rem;
+      height: 100%;
+      box-shadow: var(--shadow-sm);
+      transition: transform .35s var(--ease-out), box-shadow .35s var(--ease-out);
+    }
+    .usc-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+    .usc-card__icon {
+      width: 60px; height: 60px;
+      border-radius: 16px;
+      display: grid; place-items: center;
+      background: var(--sage-pale);
+      color: var(--olive);
+      font-size: 1.5rem;
+      margin-bottom: 1.15rem;
+    }
+    .usc-card h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.4rem;
+      color: var(--ink);
+      margin-bottom: 0.6rem;
+    }
+    .usc-card p { color: var(--ink-soft); margin: 0; line-height: 1.6; }
+    .usc-card__price { color: var(--olive); font-weight: 700; }
+
+    /* ============================================================
+       HOW IT WORKS — 3 steps
+       ============================================================ */
+    .usc-step { text-align: center; padding: 0.5rem; position: relative; }
+    .usc-step__num {
+      width: 78px; height: 78px;
+      margin: 0 auto 1.25rem;
+      border-radius: 50%;
+      display: grid; place-items: center;
+      background: #fff;
+      border: 2px solid var(--olive);
+      color: var(--olive);
+      font-size: 1.7rem;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+    }
+    .usc-step__num span {
+      position: absolute;
+      top: -8px; right: -8px;
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: var(--gold-deep);
+      color: #fff;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 600;
+      display: grid; place-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    }
+    .usc-step h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.3rem;
+      color: var(--ink);
+      margin-bottom: 0.55rem;
+    }
+    .usc-step p { color: var(--ink-soft); line-height: 1.6; max-width: 34ch; margin: 0 auto; }
+    .usc-steps-row { position: relative; }
+    /* connecting line behind step circles on desktop */
+    @media (min-width: 768px) {
+      .usc-steps-row::before {
+        content: "";
+        position: absolute;
+        top: 39px; left: 16.66%; right: 16.66%;
+        height: 2px;
+        background: linear-gradient(90deg, var(--olive), var(--sage), var(--olive));
+        opacity: 0.4;
+        z-index: 0;
+      }
+    }
+
+    /* ============================================================
+       FEATURE PANELS (planning ahead / what is direct cremation)
+       ============================================================ */
+    .usc-panel {
+      background: linear-gradient(150deg, #fff 0%, var(--sage-pale) 100%);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+      padding: clamp(1.75rem, 3vw, 2.5rem);
+      box-shadow: var(--shadow-sm);
+    }
+    .usc-checklist { list-style: none; padding: 0; margin: 0; }
+    .usc-checklist li {
+      position: relative;
+      padding-left: 2rem;
+      margin-bottom: 0.85rem;
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .usc-checklist li::before {
+      content: "\f00c"; /* fa-check */
+      font-family: "Font Awesome 6 Free";
+      font-weight: 900;
+      position: absolute;
+      left: 0; top: 0.15rem;
+      color: var(--olive);
+      font-size: 0.95rem;
+    }
+    .usc-feature-img {
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      width: 100%;
+      height: auto;
+    }
+    .usc-mini { display: flex; gap: 0.9rem; align-items: flex-start; }
+    .usc-mini__icon { color: var(--olive); font-size: 1.4rem; flex: none; margin-top: 0.15rem; }
+    .usc-mini strong { display: block; color: var(--ink); }
+    .usc-mini span { color: var(--ink-soft); font-size: 0.92rem; }
+
+    /* ---- Video frame ---- */
+    .usc-video {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--hairline);
+    }
+    .usc-video iframe { border: 0; }
+
+    /* Click-to-load facade (consent-gated YouTube) */
+    .usc-video__facade {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      padding: 0; border: 0; cursor: pointer;
+      background-color: #2C3A1B; background-size: cover; background-position: center;
+      display: flex; align-items: center; justify-content: center;
+      transition: filter .25s var(--usc-ease, ease);
+    }
+    .usc-video__facade::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(44,58,27,.15), rgba(44,58,27,.45));
+    }
+    .usc-video__facade:hover { filter: brightness(1.05); }
+    .usc-video__play {
+      position: relative; z-index: 1;
+      transition: transform .25s var(--usc-ease, ease);
+    }
+    .usc-video__facade:hover .usc-video__play { transform: scale(1.08); }
+    .usc-video__play-bg { fill: #2C3A1B; opacity: .85; }
+    .usc-video__facade:hover .usc-video__play-bg { fill: #556B2F; opacity: .95; }
+    .usc-video__facade:focus-visible { outline: 3px solid #C9A86A; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) {
+      .usc-video__facade, .usc-video__play { transition: none; }
+    }
+
+    /* ---- Service-area cards ---- */
+    .usc-area {
+      background: #fff;
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 1.25rem 1.35rem;
+      height: 100%;
+      box-shadow: var(--shadow-sm);
+      transition: transform .3s var(--ease-out), box-shadow .3s var(--ease-out), border-color .3s ease;
+    }
+    .usc-area:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--olive);
+    }
+    .usc-area h4 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.18rem;
+      color: var(--olive);
+      margin-bottom: 0.4rem;
+    }
+    .usc-area p { color: var(--ink-soft); font-size: 0.92rem; line-height: 1.5; margin: 0; }
+
+    /* ---- Learn-more cards ---- */
+    .usc-link-card {
+      display: block;
+      background: #fff;
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+      padding: 1.85rem 1.5rem;
+      height: 100%;
+      text-decoration: none;
+      color: var(--ink);
+      transition: transform .35s var(--ease-out), box-shadow .35s var(--ease-out), border-color .35s ease;
+    }
+    .usc-link-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: var(--olive); color: var(--ink); }
+    .usc-link-card__icon { font-size: 1.6rem; color: var(--olive); margin-bottom: 0.9rem; }
+    .usc-link-card h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; margin-bottom: 0.5rem; }
+    .usc-link-card p { color: var(--ink-soft); margin-bottom: 1rem; line-height: 1.55; }
+    .usc-link-card__more { color: var(--olive); font-weight: 700; display: inline-flex; align-items: center; gap: 0.4rem; }
+    .usc-link-card:hover .usc-link-card__more i { transform: translateX(4px); }
+    .usc-link-card__more i { transition: transform .3s var(--ease-out); }
+
+    /* ============================================================
+       FINAL CTA BAND
+       ============================================================ */
+    .usc-cta-band {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      color: #fff;
+      background: linear-gradient(150deg, var(--forest) 0%, var(--olive-deep) 55%, var(--olive) 100%);
+      border-radius: var(--radius);
+      padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1.5rem, 5vw, 4rem);
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+    }
+    .usc-cta-band::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(80% 120% at 15% 0%, rgba(156,176,121,0.35), transparent 55%),
+        radial-gradient(70% 110% at 90% 100%, rgba(201,168,106,0.30), transparent 55%);
+    }
+    .usc-cta-band h2 {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: clamp(1.9rem, 4.5vw, 3rem);
+      line-height: 1.12;
+      margin-bottom: 0.75rem;
+    }
+    .usc-cta-band p { font-size: 1.15rem; color: rgba(255,255,255,0.92); max-width: 58ch; margin: 0 auto 2rem; }
+    .usc-cta-band .usc-btn--olive-ghost { background: rgba(255,255,255,0.95); border-color: transparent; color: var(--olive-deep); }
+    .usc-cta-band .usc-btn--olive-ghost:hover { background: #fff; color: var(--olive-deep); }
+
+    /* ---- Moved-office banner ---- */
+    .usc-banner {
+      background: var(--sage-tint);
+      border-bottom: 1px solid var(--hairline);
+      color: var(--ink);
+      font-size: 0.95rem;
+    }
+    .usc-banner .alert-link { color: var(--olive-deep); font-weight: 700; }
+
+    .usc-areas__lede { max-width: 640px; margin: 0.75rem auto 0; color: var(--ink-soft); }
+    .usc-areas { display: grid; grid-template-columns: 1fr; gap: 0 2rem; }
+    @media (min-width: 768px) { .usc-areas { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.5rem 2rem; } }
+    .usc-areas__group summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.6rem 0; border-bottom: 1px solid rgba(60, 74, 34, 0.18); }
+    .usc-areas__group summary::-webkit-details-marker { display: none; }
+    .usc-areas__group summary::after { content: '+'; font-size: 1.25rem; line-height: 1; color: var(--olive-deep); }
+    .usc-areas__group[open] summary::after { content: '\2212'; }
+    .usc-areas__group summary:focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; border-radius: 4px; }
+    .usc-areas__group h3 { font-family: var(--font-display); font-size: 1.2rem; margin: 0; color: var(--olive-deep); }
+    .usc-areas__group ul { margin-top: 0.6rem !important; }
+    .usc-areas__hub a { font-weight: 600; color: var(--olive-deep) !important; text-decoration: underline !important; text-underline-offset: 3px; }
+    .usc-areas__all { color: var(--olive-deep); text-decoration: underline; text-underline-offset: 3px; }
+    @media (min-width: 768px) {
+      .usc-areas__group summary { cursor: default; pointer-events: none; border-bottom: 0; padding: 0; }
+      .usc-areas__group summary::after,
+      .usc-areas__group[open] summary::after { content: none; }
+    }
+    .usc-areas__group li.usc-areas__hub { column-span: all; padding-bottom: 0.35rem; }
+    .usc-areas__group ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 1rem; }
+    .usc-areas__group li { break-inside: avoid; padding: 0.2rem 0; }
+    .usc-areas__group li a { color: var(--ink); text-decoration: none; font-size: 0.95rem; display: inline-block; padding: 0.15rem 0; }
+    .usc-areas__group li a:hover, .usc-areas__group li a:focus-visible { color: var(--olive); text-decoration: underline; }
+    .usc-areas__all { font-weight: 600; }
+    .internal-link { color: var(--olive); text-decoration: none; font-weight: 500; }
+    .internal-link:hover { color: var(--olive-deep); text-decoration: underline; }
+
+    /* ============================================================
+       SCROLL REVEAL  (only hidden when JS is on — see usc-js flag)
+       ============================================================ */
+    .usc-js [data-reveal] {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .8s var(--ease-out), transform .8s var(--ease-out);
+      transition-delay: var(--d, 0s);
+    }
+    [data-reveal].is-visible { opacity: 1; transform: none; }
+
+    /* ============================================================
+       KEYFRAMES
+       ============================================================ */
+    @keyframes uscKenBurns { from { transform: scale(1.04); } to { transform: scale(1.13); } }
+    @keyframes uscGlowPulse { from { opacity: 0.5; transform: scale(1); } to { opacity: 0.9; transform: scale(1.12); } }
+    @keyframes uscLineUp { to { transform: translateY(0); } }
+    @keyframes uscHeroFade { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    @keyframes uscMoteRise {
+      0%   { transform: translateY(0) translateX(0); opacity: 0; }
+      12%  { opacity: var(--peak, 0.7); }
+      85%  { opacity: var(--peak, 0.7); }
+      100% { transform: translateY(-104vh) translateX(var(--drift, 24px)); opacity: 0; }
+    }
+    @keyframes uscPulseDot {
+      0%   { box-shadow: 0 0 0 0 rgba(143,209,122,0.7); }
+      70%  { box-shadow: 0 0 0 12px rgba(143,209,122,0); }
+      100% { box-shadow: 0 0 0 0 rgba(143,209,122,0); }
+    }
+
+    /* ============================================================
+       MOTION SAFETY (WCAG 2.3.3) — reduce all motion, keep visible
+       ============================================================ */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+      }
+      [data-reveal], .reveal-load { opacity: 1 !important; transform: none !important; }
+      .usc-hero__title .line > span { transform: none !important; }
+      .usc-hero__motes, .usc-hero__glow { display: none !important; }
+      .usc-hero__bg { transform: scale(1.04) !important; }
+    }
+
+    @media (max-width: 991.98px) {
+      .usc-stat__big { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+
+<body>
+  
+
+<!-- Google Tag Manager (noscript) intentionally removed: a <noscript> iframe cannot
+     honor an opt-out. No-JS visitors therefore receive no third-party tracking. -->
+
+<!-- Material Symbols Font -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+
+<style>
+  body {
+    font-family: 'Zen Kaku Gothic Antique', sans-serif;
+  }
+  
+  .navbar-custom {
+    background-color: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(85, 107, 47, 0.1);
+    transition: all 0.3s ease;
+  }
+  
+  .navbar-custom .navbar-brand img {
+    height: 64px;
+    transition: all 0.3s ease;
+  }
+
+  .navbar-custom .nav-link {
+    color: #2c3e50 !important;
+    font-weight: 500;
+    font-size: 0.98rem;
+    padding: 0.5rem 0.7rem !important;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+    white-space: nowrap;
+  }
+
+  /* Normalize <button class="nav-link"> so it visually matches the legacy <a class="nav-link"> */
+  .navbar-custom button.nav-link,
+  .mobile-menu button.nav-link {
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    text-align: left;
+    font-family: inherit;
+  }
+  
+  .navbar-custom .nav-link:hover {
+    color: #556B2F !important;
+    background-color: rgba(85, 107, 47, 0.1);
+    transform: translateY(-1px);
+  }
+  
+  .navbar-custom .dropdown-menu {
+    border: none;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    border-radius: 12px;
+    padding: 0.5rem 0;
+    margin-top: 0.5rem;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+  }
+  
+  .navbar-custom .dropdown-item {
+    color: #2c3e50;
+    padding: 0.75rem 1.5rem;
+    font-weight: 400;
+    transition: all 0.2s ease;
+    border-radius: 8px;
+    margin: 0 0.5rem;
+  }
+  
+  .navbar-custom .dropdown-item:hover {
+    background-color: rgba(85, 107, 47, 0.1);
+    color: #556B2F;
+    transform: translateX(5px);
+  }
+  
+  .phone-section {
+    background: #fff;
+    color: #556B2F;
+    padding: 0.55rem 1rem;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-weight: 600;
+    border: 1px solid rgba(85, 107, 47, 0.35);
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+    line-height: 1.1;
+  }
+  
+  .phone-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #556B2F 0%, #6B8E23 100%);
+    transition: left 0.3s ease;
+    z-index: 1;
+  }
+  
+  .phone-section:hover::before {
+    left: 0;
+  }
+  
+  .phone-section:hover {
+    color: white;
+    text-decoration: none;
+    border-color: #556B2F;
+    box-shadow: 0 4px 14px rgba(85, 107, 47, 0.25);
+  }
+
+  .phone-section .phone-icon {
+    width: 16px;
+    height: 16px;
+    position: relative;
+    z-index: 2;
+    transition: all 0.3s ease;
+  }
+  
+  .phone-section:hover .phone-icon {
+    transform: scale(1.1);
+  }
+  
+  .phone-section .phone-content {
+    position: relative;
+    z-index: 2;
+  }
+  
+  .phone-section .phone-text {
+    font-size: 0.72rem; /* >= 11px; full opacity keeps #556B2F at 5.9:1 on white (WCAG AA) */
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .phone-section .phone-number {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-top: 0.05rem;
+    white-space: nowrap;
+    letter-spacing: 0.2px;
+  }
+  
+  .navbar-toggler {
+    border: none;
+    padding: 0.5rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+
+  /* Keep keyboard focus visible (WCAG 2.4.7).
+     Mouse focus is suppressed via :focus-visible — :focus alone is not used. */
+  .navbar-toggler:focus-visible {
+    box-shadow: 0 0 0 3px rgba(85, 107, 47, 0.5);
+    outline: 3px solid #ffbf47;
+    outline-offset: 2px;
+  }
+  
+  .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(85, 107, 47, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  }
+  
+  /* Mobile Styles */
+  .mobile-nav {
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(85, 107, 47, 0.1);
+  }
+  
+  .mobile-nav .navbar-brand img {
+    height: 60px;
+  }
+  
+  .mobile-nav .phone-button {
+    background: linear-gradient(135deg, #556B2F 0%, #6B8E23 100%);
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(85, 107, 47, 0.3);
+    transition: all 0.3s ease;
+  }
+  
+  .mobile-nav .phone-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(85, 107, 47, 0.4);
+  }
+  
+  .mobile-nav .phone-button svg {
+    width: 20px;
+    height: 20px;
+    fill: white;
+  }
+  
+  .mobile-menu {
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(85, 107, 47, 0.1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .mobile-menu .nav-link {
+    color: #2c3e50;
+    font-weight: 500;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid rgba(85, 107, 47, 0.1);
+    transition: all 0.3s ease;
+  }
+  
+  .mobile-menu .nav-link:hover {
+    background-color: rgba(85, 107, 47, 0.1);
+    color: #556B2F;
+    padding-left: 2rem;
+  }
+  
+  .mobile-menu .dropdown-menu {
+    background: rgba(248, 249, 250, 0.95);
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .mobile-menu .dropdown-item {
+    color: #2c3e50;
+    padding: 0.75rem 2.5rem;
+    border-bottom: 1px solid rgba(85, 107, 47, 0.05);
+    font-size: 0.9rem;
+  }
+  
+  .mobile-menu .dropdown-item:hover {
+    background-color: rgba(85, 107, 47, 0.1);
+    color: #556B2F;
+  }
+  
+  .mobile-menu .dropdown-toggle::after {
+    margin-left: auto;
+    transition: transform 0.3s ease;
+  }
+  
+  .mobile-menu .dropdown-toggle[aria-expanded="true"]::after {
+    transform: rotate(180deg);
+  }
+  
+  /* Mobile Action Buttons */
+  .mobile-menu .btn-danger,
+  .mobile-menu .btn-success {
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    border: none;
+  }
+  
+  .mobile-menu .material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 1.5rem;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  .mobile-menu .btn-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+  }
+  
+  .mobile-menu .btn-danger:hover {
+    background: linear-gradient(135deg, #c82333 0%, #bd2130 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(220, 53, 69, 0.4);
+  }
+  
+  .mobile-menu .btn-success {
+    background: linear-gradient(135deg, #556B2F 0%, #6B8E23 100%);
+  }
+  
+  .mobile-menu .btn-success:hover {
+    background: linear-gradient(135deg, #6B8E23 0%, #556B2F 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(85, 107, 47, 0.4);
+  }
+  
+  @media (max-width: 991.98px) {
+    .navbar-custom .navbar-brand img {
+      height: 60px;
+    }
+    
+    .phone-section {
+      padding: 0.55rem 1rem;
+      font-size: 0.8rem;
+    }
+    
+    .phone-section .phone-number {
+      font-size: 0.9rem;
+    }
+  }
+</style>
+
+<!-- Skip to main content (WCAG 2.4.1) -->
+<a class="skip-to-main" href="#main-content">Skip to main content</a>
+
+<!-- Desktop Navigation -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-custom" id="desktopNav" aria-label="Primary">
+  <div class="container">
+    <!-- Admin Button -->
+    
+
+    <!-- Logo -->
+    <a class="navbar-brand" href="/" aria-label="Utah Simple Cremations — Home">
+      <img src="https://storage.googleapis.com/www.utahsimplecremations.com/static/navigate/usc.jpg" alt="Utah Simple Cremations">
+    </a>
+
+    <!-- Phone Section -->
+    <div class="d-none d-lg-block">
+      <a href="tel:8019105317" class="phone-section" aria-label="Call us, available 24/7, at (801) 910-5317">
+        <svg class="phone-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+          <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+        </svg>
+        <div class="phone-content">
+          <div class="phone-text">Available 24/7</div>
+          <div class="phone-number">(801) 910-5317</div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav" aria-controls="navbarNav"
+            aria-expanded="false" aria-label="Toggle navigation menu">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    
+    <!-- Navigation Menu -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <!-- Services Dropdown -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            Services
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/overview/">Overview</a></li>
+            <li><a class="dropdown-item" href="/cremation-packages/">Cremation Packages</a></li>
+            
+            <li><hr class="dropdown-divider"></li>
+            
+            <li><a class="dropdown-item" href="https://www.utahsimplecremations.com/plan/" target="_blank" rel="noopener"><i class="fas fa-heart me-2" aria-hidden="true"></i>Immediate Need<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            
+            
+            <li><a class="dropdown-item" href="https://www.utahsimplecremations.com/plan/pre-plan/" target="_blank" rel="noopener"><i class="fas fa-calendar-check me-2" aria-hidden="true"></i>Pre-Plan Today<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            
+            
+          </ul>
+        </li>
+
+        <!-- Our Pricing Dropdown -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            Our Pricing
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/our-pricing/">Our Pricing</a></li>
+            <li><a class="dropdown-item" href="/cost-comparison/">Cost Comparison</a></li>
+          </ul>
+        </li>
+
+        <!-- Our Products Dropdown -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            Our Products
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/products/urns/">Urns</a></li>
+            <li><a class="dropdown-item" href="/products/jewelry/">Jewelry</a></li>
+            <li><a class="dropdown-item" href="/products/containers/">Cremation Containers</a></li>
+          </ul>
+        </li>
+
+        <!-- Service Areas Dropdown -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            Service Areas
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/cremation-services-in-salt-lake-county-ut/">Salt Lake County</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-davis-county-ut/">Davis County</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-weber-county-ut/">Weber County</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-utah-county-ut/">Utah County</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-summit-county-ut/">Summit County (Park City)</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-wasatch-county-ut/">Wasatch County (Heber City)</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-tooele-county-ut/">Tooele County</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/service-areas/">All Service Areas</a></li>
+          </ul>
+        </li>
+
+        <!-- About Us Dropdown -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            About Us
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/about-us/">About Us</a></li>
+            <li><a class="dropdown-item" href="/premier-cremation-services-utah/">Why Choose Us</a></li>
+            <li><a class="dropdown-item" href="/facilities/">Facilities</a></li>
+            <li><a class="dropdown-item" href="/contact-us/">Contact Us</a></li>
+            <li><a class="dropdown-item" href="/our-code-of-ethics/">Our Code of Ethics</a></li>
+          </ul>
+        </li>
+
+        <!-- Resources Dropdown -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            Resources
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/when-death-occurs/">When Death Occurs</a></li>
+            <li><a class="dropdown-item" href="/cremation-qa/">Cremation Q&A</a></li>
+            <li><a class="dropdown-item" href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </li>
+
+        <!-- Obituaries -->
+        <li class="nav-item">
+          <a class="nav-link" href="/obituaries/">Obituaries</a>
+        </li>
+
+        <!-- Contact Us -->
+        <li class="nav-item">
+          <a class="nav-link" href="/contact-us/">Contact Us</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Navigation -->
+<nav class="navbar navbar-expand-lg fixed-top mobile-nav d-lg-none" id="mobileNav" style="display: none;" aria-label="Primary (mobile)">
+  <div class="container">
+    <!-- Phone Button -->
+    <a href="tel:8019105317" class="phone-button" aria-label="Call us, available 24/7, at (801) 910-5317">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+        <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+      </svg>
+    </a>
+
+    <!-- Logo -->
+    <a class="navbar-brand mx-auto" href="/" aria-label="Utah Simple Cremations — Home">
+      <img src="https://storage.googleapis.com/www.utahsimplecremations.com/static/navigate/usc.jpg" alt="Utah Simple Cremations">
+    </a>
+
+    <!-- Menu Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#mobileNavbarNav" aria-controls="mobileNavbarNav"
+            aria-expanded="false" aria-label="Toggle navigation menu">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+
+    <!-- Mobile Menu -->
+    <div class="collapse navbar-collapse mobile-menu" id="mobileNavbarNav">
+      <ul class="navbar-nav">
+        <!-- Services -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            Services
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/overview/">Overview</a></li>
+            <li><a class="dropdown-item" href="/cremation-packages/">Cremation Packages</a></li>
+            
+            <li><hr class="dropdown-divider"></li>
+            
+            <li><a class="dropdown-item" href="https://www.utahsimplecremations.com/plan/" target="_blank" rel="noopener"><i class="fas fa-heart me-2" aria-hidden="true"></i>Immediate Need<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            
+            
+            <li><a class="dropdown-item" href="https://www.utahsimplecremations.com/plan/pre-plan/" target="_blank" rel="noopener"><i class="fas fa-calendar-check me-2" aria-hidden="true"></i>Pre-Plan Today<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            
+            
+          </ul>
+        </li>
+
+        <!-- Our Pricing -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            Our Pricing
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/our-pricing/">Our Pricing</a></li>
+            <li><a class="dropdown-item" href="/cost-comparison/">Cost Comparison</a></li>
+          </ul>
+        </li>
+
+        <!-- Our Products -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            Our Products
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/products/urns/">Urns</a></li>
+            <li><a class="dropdown-item" href="/products/jewelry/">Jewelry</a></li>
+            <li><a class="dropdown-item" href="/products/containers/">Cremation Containers</a></li>
+          </ul>
+        </li>
+
+        <!-- Service Areas -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            Service Areas
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/cremation-services-in-salt-lake-county-ut/">Salt Lake County</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-davis-county-ut/">Davis County</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-weber-county-ut/">Weber County</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-utah-county-ut/">Utah County</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-summit-county-ut/">Summit County (Park City)</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-wasatch-county-ut/">Wasatch County (Heber City)</a></li>
+            <li><a class="dropdown-item" href="/cremation-services-in-tooele-county-ut/">Tooele County</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/service-areas/">All Service Areas</a></li>
+          </ul>
+        </li>
+
+        <!-- About Us -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            About Us
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/about-us/">About Us</a></li>
+            <li><a class="dropdown-item" href="/premier-cremation-services-utah/">Why Choose Us</a></li>
+            <li><a class="dropdown-item" href="/facilities/">Facilities</a></li>
+            <li><a class="dropdown-item" href="/contact-us/">Contact Us</a></li>
+            <li><a class="dropdown-item" href="/our-code-of-ethics/">Our Code of Ethics</a></li>
+          </ul>
+        </li>
+
+        <!-- Resources -->
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            Resources
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/when-death-occurs/">When Death Occurs</a></li>
+            <li><a class="dropdown-item" href="/cremation-qa/">Cremation Q&A</a></li>
+            <li><a class="dropdown-item" href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </li>
+
+        <!-- Obituaries -->
+        <li class="nav-item">
+          <a class="nav-link" href="/obituaries/">Obituaries</a>
+        </li>
+
+        <!-- Contact Us -->
+        <li class="nav-item">
+          <a class="nav-link" href="/contact-us/">Contact Us</a>
+        </li>
+
+        <!-- Action Buttons -->
+        
+        <li class="nav-item mt-3 px-3 mb-4">
+          <div class="d-grid gap-3">
+            
+            <a href="/plan/current-need/" class="btn btn-success btn-lg shadow-sm">
+              <span class="material-symbols-outlined" style="font-size: 1.2rem; vertical-align: middle;" aria-hidden="true">favorite</span>
+              Immediate Need
+            </a>
+            
+            
+            <a href="/plan/pre-plan/" class="btn btn-success btn-lg shadow-sm">
+              <span class="material-symbols-outlined" style="font-size: 1.2rem; vertical-align: middle;" aria-hidden="true">event_available</span>
+              Plan Ahead Today
+            </a>
+            
+          </div>
+        </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  // Responsive navigation handling
+  function handleResize() {
+    const isMobile = window.innerWidth < 992;
+    const desktopNav = document.getElementById('desktopNav');
+    const mobileNav = document.getElementById('mobileNav');
+    
+    if (isMobile) {
+      desktopNav.style.display = 'none';
+      mobileNav.style.display = 'block';
+      document.body.style.paddingTop = mobileNav.offsetHeight + 'px';
+    } else {
+      desktopNav.style.display = 'block';
+      mobileNav.style.display = 'none';
+      document.body.style.paddingTop = desktopNav.offsetHeight + 'px';
+    }
+  }
+  
+  // Run now, while the nav has just been parsed and before first paint. This
+  // used to wait for window 'load', so on slow phones the whole page jumped
+  // down by the nav's height late in loading (Search Console flagged mobile
+  // CLS > 0.1 on every URL, 2026-11-27).
+  handleResize();
+  document.addEventListener('DOMContentLoaded', handleResize);
+  window.addEventListener('load', handleResize);
+
+  // Handle resize events, and nav height changes (e.g. when web fonts swap in)
+  window.addEventListener('resize', handleResize);
+  if ('ResizeObserver' in window) {
+    const navObserver = new ResizeObserver(function () {
+      const nav = window.innerWidth < 992 ? document.getElementById('mobileNav') : document.getElementById('desktopNav');
+      const h = nav.offsetHeight + 'px';
+      if (document.body.style.paddingTop !== h) document.body.style.paddingTop = h;
+    });
+    navObserver.observe(document.getElementById('mobileNav'));
+    navObserver.observe(document.getElementById('desktopNav'));
+  }
+  
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        target.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
+    });
+  });
+  
+  // Close mobile menu when clicking outside
+  document.addEventListener('click', function(event) {
+    const mobileNav = document.getElementById('mobileNavbarNav');
+    const mobileToggle = document.querySelector('.mobile-nav .navbar-toggler');
+    
+    if (mobileNav && mobileNav.classList.contains('show') && 
+        !mobileNav.contains(event.target) && 
+        !mobileToggle.contains(event.target)) {
+      mobileNav.classList.remove('show');
+    }
+  });
+</script>
+
+
+  <main id="main-content" tabindex="-1">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="usc-hero" aria-labelledby="hero-heading">
+    <div class="usc-hero__bg" aria-hidden="true"></div>
+    <div class="usc-hero__scrim" aria-hidden="true"></div>
+    <div class="usc-hero__glow usc-hero__glow--a" aria-hidden="true"></div>
+    <div class="usc-hero__glow usc-hero__glow--b" aria-hidden="true"></div>
+    <div class="usc-hero__motes" aria-hidden="true">
+      <span class="usc-mote" style="left:8%;  --dur:15s; --delay:-2s;  --drift:26px;  --peak:.8;  width:5px; height:5px;"></span>
+      <span class="usc-mote" style="left:18%; --dur:18s; --delay:-9s;  --drift:-20px; --peak:.6;  width:7px; height:7px;"></span>
+      <span class="usc-mote" style="left:28%; --dur:13s; --delay:-5s;  --drift:30px;  --peak:.9;"></span>
+      <span class="usc-mote" style="left:38%; --dur:17s; --delay:-12s; --drift:-26px; --peak:.55; width:4px; height:4px;"></span>
+      <span class="usc-mote" style="left:52%; --dur:14s; --delay:-3s;  --drift:22px;  --peak:.85;"></span>
+      <span class="usc-mote" style="left:62%; --dur:16s; --delay:-7s;  --drift:-30px; --peak:.7;  width:5px; height:5px;"></span>
+      <span class="usc-mote" style="left:72%; --dur:12s; --delay:-1s;  --drift:24px;  --peak:.9;  width:7px; height:7px;"></span>
+      <span class="usc-mote" style="left:82%; --dur:18s; --delay:-10s; --drift:-22px; --peak:.5;  width:4px; height:4px;"></span>
+      <span class="usc-mote" style="left:90%; --dur:15s; --delay:-6s;  --drift:20px;  --peak:.75;"></span>
+    </div>
+
+    <div class="container usc-hero__inner">
+      <p class="usc-eyebrow reveal-load" data-d="1">Salt Lake City &middot; Serving all of Northern Utah</p>
+      <h1 class="usc-hero__title" id="hero-heading">
+        <span class="line"><span>Honoring every life</span></span>
+        <span class="line"><span>with <em>simple, dignified</em> care.</span></span>
+      </h1>
+      <p class="usc-hero__sub reveal-load" data-d="2">
+        Affordable direct cremation, handled with warmth and complete transparency —
+        one honest $995 price, available to your family any hour of the day or night.
+      </p>
+      <div class="usc-hero__cta reveal-load" data-d="3">
+        
+        <a href="/plan/" class="usc-btn usc-btn--primary">
+          <i class="fas fa-feather" aria-hidden="true"></i> Make Arrangements Online
+        </a>
+        
+        <a href="/our-pricing/" class="usc-btn usc-btn--ghost">
+          See What's Included <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+      <p class="usc-hero__phone reveal-load" data-d="4">
+        <span class="usc-pulse-dot" aria-hidden="true"></span>
+        We answer 24/7 —
+        <a href="tel:8019105317" aria-label="Call us any time at (801) 910-5317">(801) 910-5317</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== TRUST / STATS ===================== -->
+  <div class="container usc-stats-wrap">
+    <div class="usc-stats" data-reveal>
+      <div class="usc-stat">
+        <span class="usc-stat__big">$995</span>
+        <span class="usc-stat__label">Starting price<br>direct cremation</span>
+      </div>
+      <div class="usc-stat">
+        <span class="usc-stat__big">4.9<span class="usc-stars" aria-hidden="true"> ★</span></span>
+        <span class="usc-stat__label">4.9 out of 5 from<br>97 Google reviews</span>
+      </div>
+      <div class="usc-stat">
+        <span class="usc-stat__big">24/7</span>
+        <span class="usc-stat__label">Someone answers,<br>day or night</span>
+      </div>
+      <button type="button" class="usc-stat usc-stat--map" data-usc-map-open
+              aria-haspopup="dialog" aria-controls="usc-service-map">
+        <span class="usc-stat__big">50 mi</span>
+        <span class="usc-stat__label">Across Northern Utah,<br>no distance surcharge</span>
+        <span class="usc-stat__hint">
+          <span class="material-symbols-outlined" aria-hidden="true">map</span>
+          View map
+        </span>
+      </button>
+    </div>
+  </div>
+
+  
+
+<dialog id="usc-service-map" class="usc-map-dialog"
+        aria-labelledby="usc-map-title"
+        aria-describedby="usc-map-desc">
+  <div class="usc-map-dialog__panel">
+    <header class="usc-map-dialog__head">
+      <div>
+        <p class="usc-eyebrow" style="margin-bottom:0.5rem;">Service area</p>
+        <h2 id="usc-map-title" class="usc-map-dialog__title">
+          Our 50-mile service area
+        </h2>
+        <p id="usc-map-desc" class="usc-map-dialog__lead">
+          No distance surcharge within 50 miles of Salt Lake City.
+        </p>
+      </div>
+      <button type="button" class="usc-map-dialog__close" data-usc-map-close
+              aria-label="Close service area map">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div class="usc-map-dialog__figure">
+      <figure class="usc-map-figure">
+        <img class="usc-utah-map"
+             src="/static/navigate/northern-utah-service-area.aa2f2310edee.png"
+             width="1024" height="1024"
+             alt="Map of Northern Utah showing a 50-mile service radius around Salt Lake City, including Ogden, Layton, Bountiful, West Jordan, Sandy, Lehi, Orem, Provo, Park City, Heber City, Tooele, and Grantsville."
+             decoding="async"
+             loading="lazy">
+      </figure>
+    </div>
+
+    <footer class="usc-map-dialog__foot">
+      <p class="usc-map-dialog__note">
+        <span class="material-symbols-outlined" aria-hidden="true">verified</span>
+        We serve all of Northern Utah within 50 miles of Salt Lake City with no distance surcharge.
+      </p>
+      <a class="usc-map-dialog__link" href="/service-areas/">
+        View all service areas
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </footer>
+  </div>
+</dialog>
+
+
+  <!-- ===================== WHY FAMILIES CHOOSE US ===================== -->
+  <section class="usc-section" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="text-center mb-5" data-reveal>
+        <p class="usc-eyebrow justify-content-center" style="display:inline-flex;">Why families choose us</p>
+        <h2 class="usc-h2" id="why-heading">Compassion you can feel.<br><em>Honesty you can trust.</em></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4" data-reveal style="--d:0s;">
+          <div class="usc-card">
+            <div class="usc-card__icon"><i class="fas fa-hand-holding-dollar" aria-hidden="true"></i></div>
+            <h3>One honest price</h3>
+            <p>From <span class="usc-card__price">$995</span> for individuals up to 200 lbs, with every charge listed on our price list. (Heavier individuals require a larger container at a higher price.)</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal style="--d:.12s;">
+          <div class="usc-card">
+            <div class="usc-card__icon"><i class="fas fa-fingerprint" aria-hidden="true"></i></div>
+            <h3>Our ID Guarantee</h3>
+            <p>Peace of mind, every step of the way. Your loved one never leaves our care — and we verify their identity at each stage of the process.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal style="--d:.24s;">
+          <div class="usc-card">
+            <div class="usc-card__icon"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
+            <h3>Local &amp; available 24/7</h3>
+            <p>Salt Lake City's trusted cremation specialists, ready whenever you need us — serving every community within 50 miles.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="usc-section usc-bg-sage" aria-labelledby="how-heading">
+    <div class="container">
+      <div class="text-center mb-5" data-reveal>
+        <p class="usc-eyebrow" style="display:inline-flex;">A gentle, guided process</p>
+        <h2 class="usc-h2" id="how-heading">Three simple steps. <em>We carry the rest.</em></h2>
+        <p class="usc-lead mx-auto">When you call, you don't have to know what to do next. We'll walk with you through every step.</p>
+      </div>
+      <div class="row g-4 usc-steps-row">
+        <div class="col-md-4" data-reveal style="--d:0s;">
+          <div class="usc-step">
+            <div class="usc-step__num"><i class="fas fa-phone" aria-hidden="true"></i><span>1</span></div>
+            <h3>Reach out, anytime</h3>
+            <p>Call us day or night. We answer in person and guide you through the first steps — calmly, with no pressure.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal style="--d:.12s;">
+          <div class="usc-step">
+            <div class="usc-step__num"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i><span>2</span></div>
+            <h3>We bring them into our care</h3>
+            <p>Our team transports your loved one from any location and keeps them safely in our care, backed by our ID guarantee.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal style="--d:.24s;">
+          <div class="usc-step">
+            <div class="usc-step__num"><i class="fas fa-dove" aria-hidden="true"></i><span>3</span></div>
+            <h3>Everything handled, ashes returned</h3>
+            <p>We complete all permits and paperwork and return your loved one's ashes to you with dignity and care.</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5" data-reveal>
+        
+        <a href="/plan/" class="usc-btn usc-btn--primary">
+          <i class="fas fa-feather" aria-hidden="true"></i> Make Arrangements Online
+        </a>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PLANNING AHEAD ===================== -->
+  <section class="usc-section" aria-labelledby="plan-heading">
+    <div class="container">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-6" data-reveal>
+          <p class="usc-eyebrow" style="display:inline-flex;">Plan ahead</p>
+          <h2 class="usc-h2" id="plan-heading">Peace of mind, <em>for the people you love.</em></h2>
+          <p class="usc-lead">Pre-planning your cremation ensures your wishes are known and lifts the burden from your family during a difficult time — a final, quiet act of love.</p>
+          <ul class="usc-checklist mt-4">
+            <li><strong>Lock in today's prices</strong> — protect against future increases</li>
+            <li><strong>Reduce family stress</strong> — decisions made calmly, in advance</li>
+            <li><strong>Express your wishes</strong> — ensure your preferences are honored</li>
+            <li><strong>Flexible payment options</strong> — pay in full or over time</li>
+            <li><strong>Easy to update</strong> — make changes anytime</li>
+          </ul>
+          <div class="mt-4">
+            
+            <a href="/plan/" class="usc-btn usc-btn--primary">
+              <i class="fas fa-calendar-check" aria-hidden="true"></i> Start Planning Ahead
+            </a>
+            
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-reveal style="--d:.12s;">
+          <div class="usc-panel">
+            <h3 class="usc-display text-center mb-4" style="color:var(--olive); font-weight:600; font-size:1.5rem;">
+              <i class="fas fa-heart me-2" aria-hidden="true"></i>Why pre-plan?
+            </h3>
+            <div class="row text-center g-4">
+              <div class="col-sm-4">
+                <i class="fas fa-shield-halved fa-2x" style="color:var(--olive);" aria-hidden="true"></i>
+                <p class="mb-0 mt-3"><strong>Protected pricing</strong></p>
+                <p class="mb-0" style="color:var(--ink-soft); font-size:0.88rem;">Lock in today's rates</p>
+              </div>
+              <div class="col-sm-4">
+                <i class="fas fa-users fa-2x" style="color:var(--olive);" aria-hidden="true"></i>
+                <p class="mb-0 mt-3"><strong>Reduce stress</strong></p>
+                <p class="mb-0" style="color:var(--ink-soft); font-size:0.88rem;">Decisions made ahead</p>
+              </div>
+              <div class="col-sm-4">
+                <i class="fas fa-clipboard-check fa-2x" style="color:var(--olive);" aria-hidden="true"></i>
+                <p class="mb-0 mt-3"><strong>Your wishes</strong></p>
+                <p class="mb-0" style="color:var(--ink-soft); font-size:0.88rem;">Preferences honored</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHAT IS DIRECT CREMATION ===================== -->
+  <section class="usc-section usc-bg-soft" aria-labelledby="what-heading">
+    <div class="container">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-6 order-lg-2" data-reveal style="--d:.12s;">
+          <img src="https://storage.googleapis.com/www.utahsimplecremations.com/static/navigate/homepage-urn.jpg"
+               alt="A hammered copper cremation urn"
+               class="usc-feature-img" loading="lazy">
+        </div>
+        <div class="col-lg-6 order-lg-1" data-reveal>
+          <p class="usc-eyebrow" style="display:inline-flex;">Understanding your options</p>
+          <h2 class="usc-h2" id="what-heading">What is direct cremation?</h2>
+          <p class="usc-lead">Direct cremation is the simplest, most affordable option for families who want to avoid the cost and complexity of a traditional funeral — dignified care, and the return of ashes, with nothing you don't need.</p>
+          <ul class="usc-checklist mt-4">
+            <li>No embalming required</li>
+            <li>No formal viewing (available for an additional cost)</li>
+            <li>Direct cremation after death</li>
+            <li>Urn and personalization options available</li>
+          </ul>
+          <a href="/cremation-qa/" class="usc-btn usc-btn--olive-ghost mt-3">
+            Learn more about cremation <i class="fas fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VIDEO ===================== -->
+  <section class="usc-section" aria-labelledby="video-heading">
+    <div class="container">
+      <div class="text-center mb-4" data-reveal>
+        <p class="usc-eyebrow" style="display:inline-flex;">In their words</p>
+        <h2 class="usc-h2" id="video-heading">You can depend on us</h2>
+      </div>
+      <div class="row justify-content-center" data-reveal>
+        <div class="col-lg-9">
+          {# YouTube: auto-embeds unless the visitor opted out (or GPC).
+             Explicit click always loads it. Cookieless nocookie domain. #}
+          <div class="usc-video ratio ratio-16x9">
+            <button type="button" class="usc-video__facade" id="usc-video-FWprQfwmzu8"
+                    data-yt="FWprQfwmzu8"
+                    style="background-image:url('https://i.ytimg.com/vi/FWprQfwmzu8/hqdefault.jpg');"
+                    aria-label="Play video: Utah Simple Cremations — You Can Depend On Us">
+              <span class="usc-video__play" aria-hidden="true">
+                <svg viewBox="0 0 68 48" width="68" height="48" focusable="false">
+                  <path class="usc-video__play-bg" d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z"></path>
+                  <path d="M 45,24 27,14 27,34" fill="#fff"></path>
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+  (function () {
+    var facade = document.getElementById("usc-video-FWprQfwmzu8");
+    if (!facade) return;
+    var loaded = false;
+
+    function loadVideo(autoplay) {
+      if (loaded) return; loaded = true;
+      var id = facade.getAttribute("data-yt");
+      var iframe = document.createElement("iframe");
+      iframe.src = "https://www.youtube-nocookie.com/embed/" + id +
+        "?rel=0" + (autoplay ? "&autoplay=1" : "");
+      iframe.title = facade.getAttribute("aria-label").replace(/^Play video:\s*/, "");
+      iframe.setAttribute("allow", "accelerated-sensors; autoplay; encrypted-media; fullscreen; picture-in-picture");
+      iframe.setAttribute("allowfullscreen", "");
+      iframe.style.border = "0";
+      facade.replaceWith(iframe);
+      if (autoplay) iframe.focus();
+    }
+
+    /* Explicit click always loads it (user intent), nocookie domain. */
+    facade.addEventListener("click", function () { loadVideo(true); });
+
+    /* Auto-load unless the visitor opted out (or GPC with no later OK).
+       Read the cookie here — this script runs before the footer consent engine. */
+    function consentAllows(c) {
+      return window.uscAdsAllowed ? window.uscAdsAllowed(c) : !!(c && c.advertising);
+    }
+    if (consentAllows(window.USCCookieConsent && window.USCCookieConsent.consent)) {
+      loadVideo(false);
+    } else {
+      document.addEventListener("usc-consent", function (e) {
+        if (consentAllows(e.detail)) loadVideo(false);
+      });
+    }
+  })();
+  </script>
+
+  <!-- ===================== TRUSTED SERVICE + SERVICE AREAS ===================== -->
+  <section class="usc-section usc-bg-sage" aria-labelledby="trusted-heading">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-10 mx-auto">
+          <div class="text-center mb-5" data-reveal>
+            <p class="usc-eyebrow" style="display:inline-flex;">Utah's most trusted direct cremation service</p>
+            <h2 class="usc-h2" id="trusted-heading">Compassionate, professional care<br><em>throughout Utah.</em></h2>
+          </div>
+
+          <div class="row g-4 mb-5">
+            <div class="col-md-6" data-reveal>
+              <div class="usc-card">
+                <h3>What we do</h3>
+                <p class="mb-3">Utah Simple Cremations handles every aspect of the process with care and professionalism:</p>
+                <ul class="usc-checklist">
+                  <li>24/7 immediate response and care</li>
+                  <li>Professional transportation from any location</li>
+                  <li>Complete documentation and permits</li>
+                  <li>Dignified cremation process</li>
+                  <li>Return of ashes</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6" data-reveal style="--d:.12s;">
+              <div class="usc-card">
+                <h3>Why we're the best choice</h3>
+                <p class="mb-3">Families choose Utah Simple Cremations because we offer:</p>
+                <ul class="usc-checklist">
+                  <li><strong>Transparent pricing:</strong> $995 base price for individuals up to 200 lbs, with every charge on our General Price List (heavier individuals require a larger container at a higher price)</li>
+                  <li><strong>ID Guarantee:</strong> your loved one never leaves our care</li>
+                  <li><strong>Local expertise:</strong> deep understanding of Utah regulations</li>
+                  <li><strong>Compassionate service:</strong> professional and caring staff</li>
+                  <li><strong>Immediate availability:</strong> 24/7 when you need us most</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mb-4" data-reveal>
+            <h3 class="usc-display" style="font-weight:600; font-size:1.6rem; color:var(--ink);">Serving all of Northern Utah</h3>
+            <p class="usc-lead mx-auto">We provide direct cremation throughout Utah, with special focus on these areas:</p>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-md-4 col-sm-6" data-reveal>
+              <div class="usc-area">
+                <h4>Salt Lake Valley</h4>
+                <p>Salt Lake City, Murray, West Valley City, Sandy, West Jordan, Taylorsville, Midvale, Riverton, South Jordan, Bluffdale, Herriman, Draper, and surrounding communities.</p>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-6" data-reveal style="--d:.06s;">
+              <div class="usc-area">
+                <h4>Utah County</h4>
+                <p>Provo, Orem, Lehi, American Fork, Pleasant Grove, Spanish Fork, Springville, and all Utah County communities.</p>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-6" data-reveal style="--d:.12s;">
+              <div class="usc-area">
+                <h4>Davis County</h4>
+                <p>Layton, Clearfield, Kaysville, Farmington, Bountiful, Centerville, and all Davis County areas.</p>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-6" data-reveal style="--d:.06s;">
+              <div class="usc-area">
+                <h4>Weber County</h4>
+                <p>Ogden, Roy, North Ogden, South Ogden, Hooper, West Haven, Farr West, Plain City, and all Weber County communities.</p>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-6" data-reveal style="--d:.12s;">
+              <div class="usc-area">
+                <h4>Summit &amp; Wasatch</h4>
+                <p>Park City, Heber City, Midway, Coalville, Kamas, Oakley, Francis, Charleston, and surrounding communities.</p>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-6" data-reveal style="--d:.18s;">
+              <div class="usc-area">
+                <h4>Tooele &amp; Morgan</h4>
+                <p>Tooele, Grantsville, Stansbury Park, Erda, Stockton, Morgan, Mountain Green, Peterson, and surrounding areas.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-5" data-reveal>
+            <p class="mb-3"><strong>We serve all of Northern Utah within 50 miles of Salt Lake City with no distance surcharge.</strong></p>
+            <a href="/contact-us/" class="usc-btn usc-btn--primary">
+              <i class="fas fa-envelope" aria-hidden="true"></i> Contact us for service in your area
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LEARN MORE ===================== -->
+  <section class="usc-section" aria-labelledby="learn-heading">
+    <div class="container">
+      <div class="text-center mb-5" data-reveal>
+        <p class="usc-eyebrow" style="display:inline-flex;">Helpful resources</p>
+        <h2 class="usc-h2" id="learn-heading">Learn more about our services</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4" data-reveal>
+          <a href="/cremation-packages/" class="usc-link-card">
+            <div class="usc-link-card__icon"><i class="fas fa-box-open" aria-hidden="true"></i></div>
+            <h3>Cremation packages</h3>
+            <p>Explore our transparent pricing and comprehensive cremation packages.</p>
+            <span class="usc-link-card__more">View packages <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+        </div>
+        <div class="col-md-4" data-reveal style="--d:.12s;">
+          <a href="/cremation-qa/" class="usc-link-card">
+            <div class="usc-link-card__icon"><i class="fas fa-circle-question" aria-hidden="true"></i></div>
+            <h3>Frequently asked questions</h3>
+            <p>Find clear answers to common questions about cremation services.</p>
+            <span class="usc-link-card__more">View FAQ <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+        </div>
+        <div class="col-md-4" data-reveal style="--d:.24s;">
+          <a href="/when-death-occurs/" class="usc-link-card">
+            <div class="usc-link-card__icon"><i class="fas fa-circle-info" aria-hidden="true"></i></div>
+            <h3>When a death occurs</h3>
+            <p>Learn what to do when a death occurs, and how we can help right away.</p>
+            <span class="usc-link-card__more">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMMUNITIES WE SERVE ===================== -->
+  <section class="usc-section usc-bg-soft" aria-labelledby="areas-heading">
+    <div class="container">
+      <div class="text-center mb-4" data-reveal>
+        <p class="usc-eyebrow" style="display:inline-flex;">Service area</p>
+        <h2 class="usc-h2" id="areas-heading">Communities we serve</h2>
+        <p class="usc-areas__lede">Direct cremation starting at $995 across Northern Utah, with no travel surcharge within 50 miles of our Salt Lake City crematory. Choose your city for local details.</p>
+      </div>
+      <div class="usc-areas">
+        
+        <details class="usc-areas__group" open>
+          <summary><h3>Salt Lake County</h3></summary>
+          <ul>
+            <li class="usc-areas__hub"><a href="/cremation-services-in-salt-lake-county-ut/">All of Salt Lake County</a></li>
+            <li><a href="/cremations-bluffdale-ut/">Bluffdale</a></li><li><a href="/cremations-draper-ut/">Draper</a></li><li><a href="/cremations-herriman-ut/">Herriman</a></li><li><a href="/cremations-kearns-ut/">Kearns</a></li><li><a href="/cremations-magna-ut/">Magna</a></li><li><a href="/cremations-midvale-ut/">Midvale</a></li><li><a href="/cremations-murray-ut/">Murray</a></li><li><a href="/cremations-riverton-ut/">Riverton</a></li><li><a href="/cremations-salt-lake-city-ut/">Salt Lake City</a></li><li><a href="/cremations-sandy-ut/">Sandy</a></li><li><a href="/cremations-south-jordan-ut/">South Jordan</a></li><li><a href="/cremations-south-salt-lake-ut/">South Salt Lake</a></li><li><a href="/cremations-taylorsville-ut/">Taylorsville</a></li><li><a href="/cremations-west-jordan-ut/">West Jordan</a></li><li><a href="/cremations-west-valley-city-ut/">West Valley City</a></li>
+          </ul>
+        </details>
+        
+        <details class="usc-areas__group" open>
+          <summary><h3>Davis County</h3></summary>
+          <ul>
+            <li class="usc-areas__hub"><a href="/cremation-services-in-davis-county-ut/">All of Davis County</a></li>
+            <li><a href="/cremations-bountiful-ut/">Bountiful</a></li><li><a href="/cremations-centerville-ut/">Centerville</a></li><li><a href="/cremations-clearfield-ut/">Clearfield</a></li><li><a href="/cremations-clinton-ut/">Clinton</a></li><li><a href="/cremations-farmington-ut/">Farmington</a></li><li><a href="/cremations-fruit-heights-ut/">Fruit Heights</a></li><li><a href="/cremations-kaysville-ut/">Kaysville</a></li><li><a href="/cremations-layton-ut/">Layton</a></li><li><a href="/cremations-north-salt-lake-ut/">North Salt Lake</a></li><li><a href="/cremations-south-weber-ut/">South Weber</a></li><li><a href="/cremations-syracuse-ut/">Syracuse</a></li><li><a href="/cremations-west-bountiful-ut/">West Bountiful</a></li><li><a href="/cremations-woods-cross-ut/">Woods Cross</a></li>
+          </ul>
+        </details>
+        
+        <details class="usc-areas__group" open>
+          <summary><h3>Weber County</h3></summary>
+          <ul>
+            <li class="usc-areas__hub"><a href="/cremation-services-in-weber-county-ut/">All of Weber County</a></li>
+            <li><a href="/cremations-harrisville-ut/">Harrisville</a></li><li><a href="/cremations-hooper-ut/">Hooper</a></li><li><a href="/cremations-north-ogden-ut/">North Ogden</a></li><li><a href="/cremations-ogden-ut/">Ogden</a></li><li><a href="/cremations-plain-city-ut/">Plain City</a></li><li><a href="/cremations-pleasant-view-ut/">Pleasant View</a></li><li><a href="/cremations-roy-ut/">Roy</a></li><li><a href="/cremations-south-ogden-ut/">South Ogden</a></li><li><a href="/cremations-west-haven-ut/">West Haven</a></li>
+          </ul>
+        </details>
+        
+        <details class="usc-areas__group" open>
+          <summary><h3>Utah County</h3></summary>
+          <ul>
+            <li class="usc-areas__hub"><a href="/cremation-services-in-utah-county-ut/">All of Utah County</a></li>
+            <li><a href="/cremations-alpine-ut/">Alpine</a></li><li><a href="/cremations-american-fork-ut/">American Fork</a></li><li><a href="/cremations-eagle-mountain-ut/">Eagle Mountain</a></li><li><a href="/cremations-fairfield-ut/">Fairfield</a></li><li><a href="/cremations-highland-ut/">Highland</a></li><li><a href="/cremations-lehi-ut/">Lehi</a></li><li><a href="/cremations-lindon-ut/">Lindon</a></li><li><a href="/cremations-mapleton-ut/">Mapleton</a></li><li><a href="/cremations-orem-ut/">Orem</a></li><li><a href="/cremations-payson-ut/">Payson</a></li><li><a href="/cremations-pleasant-grove-ut/">Pleasant Grove</a></li><li><a href="/cremations-provo-ut/">Provo</a></li><li><a href="/cremations-salem-ut/">Salem</a></li><li><a href="/cremations-saratoga-springs-ut/">Saratoga Springs</a></li><li><a href="/cremations-spanish-fork-ut/">Spanish Fork</a></li><li><a href="/cremations-springville-ut/">Springville</a></li><li><a href="/cremations-vineyard-ut/">Vineyard</a></li>
+          </ul>
+        </details>
+        
+        <details class="usc-areas__group" open>
+          <summary><h3>Tooele County</h3></summary>
+          <ul>
+            <li class="usc-areas__hub"><a href="/cremation-services-in-tooele-county-ut/">All of Tooele County</a></li>
+            <li><a href="/cremations-erda-ut/">Erda</a></li><li><a href="/cremations-grantsville-ut/">Grantsville</a></li><li><a href="/cremations-stansbury-park-ut/">Stansbury Park</a></li><li><a href="/cremations-tooele-ut/">Tooele</a></li>
+          </ul>
+        </details>
+        
+        <details class="usc-areas__group" open>
+          <summary><h3>Summit County</h3></summary>
+          <ul>
+            <li class="usc-areas__hub"><a href="/cremation-services-in-summit-county-ut/">All of Summit County</a></li>
+            <li><a href="/cremations-coalville-ut/">Coalville</a></li><li><a href="/cremations-kamas-ut/">Kamas</a></li><li><a href="/cremations-kimball-junction-ut/">Kimball Junction</a></li><li><a href="/cremations-oakley-ut/">Oakley</a></li><li><a href="/cremations-park-city-ut/">Park City</a></li><li><a href="/cremations-summit-park-ut/">Summit Park</a></li>
+          </ul>
+        </details>
+        
+        <details class="usc-areas__group" open>
+          <summary><h3>Wasatch County</h3></summary>
+          <ul>
+            <li class="usc-areas__hub"><a href="/cremation-services-in-wasatch-county-ut/">All of Wasatch County</a></li>
+            <li><a href="/cremations-heber-city-ut/">Heber City</a></li><li><a href="/cremations-midway-ut/">Midway</a></li>
+          </ul>
+        </details>
+        
+        <details class="usc-areas__group" open>
+          <summary><h3>Other communities</h3></summary>
+          <ul>
+            
+            <li><a href="/cremations-morgan-ut/">Morgan</a></li><li><a href="/cremations-willard-ut/">Willard</a></li>
+          </ul>
+        </details>
+        
+      </div>
+      <script>
+        /* Collapse the county lists on phones before first paint; desktop and no-JS keep them open. */
+        if (window.matchMedia('(max-width: 767.98px)').matches) {
+          document.querySelectorAll('.usc-areas__group').forEach(function (d) { d.removeAttribute('open'); });
+        }
+      </script>
+      <p class="text-center mt-4 mb-0"><a class="usc-areas__all" href="/service-areas/">See all service areas</a></p>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL CTA ===================== -->
+  <section class="usc-section" aria-labelledby="cta-heading">
+    <div class="container">
+      <div class="usc-cta-band" data-reveal>
+        <h2 id="cta-heading">Here for your family, <em>whenever you need us.</em></h2>
+        <p>Reach out today to talk through your needs and learn more about our affordable, dignified direct cremation services. There's no pressure — only care.</p>
+        <div class="usc-hero__cta" style="justify-content:center;">
+          <a href="tel:8019105317" class="usc-btn usc-btn--ghost" style="background:rgba(255,255,255,0.95); color:var(--olive-deep); border-color:transparent;">
+            <i class="fas fa-phone" aria-hidden="true"></i> Call (801) 910-5317
+          </a>
+          <a href="/contact-us/" class="usc-btn usc-btn--ghost">
+            <i class="fas fa-envelope" aria-hidden="true"></i> Contact us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  </main>
+
+  
+<footer class="footer mt-5" role="contentinfo">
+  <h2 class="visually-hidden">Site footer</h2>
+  <div class="container-fluid py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); border-top: 1px solid #dee2e6;">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Logo and Company Info -->
+        <div class="col-lg-4 col-xl-4 text-center text-lg-start mb-4 mb-lg-0">
+          <a href="/accounts/login/" class="text-decoration-none" aria-label="Staff login">
+            <img src="https://storage.googleapis.com/www.utahsimplecremations.com/static/navigate/usc.jpg"
+                 alt="Utah Simple Cremations"
+                 style="height: 100px; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+          </a>
+          <div class="mt-3">
+            <h3 class="h5 text-success mb-1" style="font-weight: 600;">Utah Simple Cremations</h3>
+            <p class="text-muted mb-1" style="font-size: 0.9rem;">
+              <i class="fas fa-map-marker-alt me-2" aria-hidden="true"></i>2350 E 1300 S, Salt Lake City, UT 84108
+            </p>
+            <p class="text-muted mb-0" style="font-size: 0.9rem;">
+              <i class="fas fa-phone me-2" aria-hidden="true"></i><a href="tel:8019105317" class="text-decoration-none text-muted" aria-label="Call us at (801) 910-5317">(801) 910-5317</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <nav class="col-lg-3 text-center mb-4 mb-lg-0" aria-labelledby="footer-quick-links-heading">
+          <h3 id="footer-quick-links-heading" class="h6 text-success mb-3" style="font-weight: 600;">Quick Links</h3>
+          <div class="d-flex flex-column gap-2">
+            <a href="/privacy-policy/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">
+              <i class="fas fa-shield-alt me-2" aria-hidden="true"></i>Privacy Policy
+            </a>
+            <a href="#" class="text-decoration-none text-muted" style="font-size: 0.9rem;"
+               onclick="if(window.USCCookieConsent){window.USCCookieConsent.open();return false;}">
+              <i class="fas fa-cookie-bite me-2" aria-hidden="true"></i>Cookie Preferences
+            </a>
+            <a href="/contact-us/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">
+              <i class="fas fa-envelope me-2" aria-hidden="true"></i>Contact Us
+            </a>
+            <a href="/cremation-qa/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">
+              <i class="fas fa-question-circle me-2" aria-hidden="true"></i>Cremation Q&amp;A
+            </a>
+            <a href="/our-pricing/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">
+              <i class="fas fa-dollar-sign me-2" aria-hidden="true"></i>Our Pricing
+            </a>
+            <a href="/online-cremation-utah/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">
+              <i class="fas fa-laptop me-2" aria-hidden="true"></i>Online Cremation
+            </a>
+            <a href="/direct-cremation-vs-traditional-funeral-utah/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">
+              <i class="fas fa-balance-scale me-2" aria-hidden="true"></i>Cremation vs. Funeral
+            </a>
+            <a href="/when-death-occurs/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">
+              <i class="fas fa-info-circle me-2" aria-hidden="true"></i>When a Death Occurs
+            </a>
+            <a href="/resources/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">
+              <i class="fas fa-book-open me-2" aria-hidden="true"></i>Resources &amp; Guides
+            </a>
+          </div>
+        </nav>
+
+        <!-- Service Areas -->
+        <nav class="col-lg-3 text-center mb-4 mb-lg-0" aria-labelledby="footer-service-areas-heading">
+          <h3 id="footer-service-areas-heading" class="h6 text-success mb-3" style="font-weight: 600;">Service Areas</h3>
+          <div class="d-flex flex-column gap-2">
+            <a href="/cremation-services-in-salt-lake-county-ut/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">Salt Lake County</a>
+            <a href="/cremation-services-in-davis-county-ut/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">Davis County</a>
+            <a href="/cremation-services-in-weber-county-ut/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">Weber County</a>
+            <a href="/cremation-services-in-utah-county-ut/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">Utah County</a>
+            <a href="/cremation-services-in-summit-county-ut/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">Summit County</a>
+            <a href="/cremation-services-in-wasatch-county-ut/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">Wasatch County</a>
+            <a href="/cremation-services-in-tooele-county-ut/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">Tooele County</a>
+            <a href="/service-areas/" class="text-decoration-none text-muted" style="font-size: 0.9rem;">All service areas</a>
+          </div>
+        </nav>
+
+        <!-- Contact Info -->
+        <div class="col-lg-2 text-center text-lg-end">
+          <h3 class="h6 text-success mb-3" style="font-weight: 600;">Contact Information</h3>
+          <div class="d-flex flex-column gap-2">
+            <p class="text-muted mb-1" style="font-size: 0.85rem;">
+              <i class="fas fa-clock me-2" aria-hidden="true"></i>Available 24/7
+            </p>
+            <p class="text-muted mb-0" style="font-size: 0.85rem;">
+              <i class="fas fa-heart me-2" aria-hidden="true"></i>Compassionate Care
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copyright Bar -->
+  <div class="container-fluid py-3" style="background-color: #556B2F; color: white;">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0" style="font-size: 0.9rem;">
+            &copy; 2026 Utah Simple Cremations. All rights reserved.
+          </p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="mb-0" style="font-size: 0.9rem;">
+            <i class="fas fa-star me-1" aria-hidden="true"></i>Utah's Trusted Direct Cremation Service
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+.footer .fb-icon:hover {
+  transform: scale(1.1);
+}
+
+.footer a:hover {
+  color: #556B2F !important;
+}
+
+.footer .text-success {
+  color: #556B2F !important;
+}
+</style>
+
+<!-- CallRail is injected by the cookie-consent engine below on implied grant,
+     or after OK; it stays off after an explicit opt-out or GPC. -->
+
+
+<section id="usc-cc" class="usc-cc" role="region" aria-label="Cookie consent"
+         data-gtm-id="GTM-NF8TFM8Z"
+         data-gtag-id="GT-5TJNZMD6"
+         data-ads-id="AW-613516917"
+         data-uet-id="187157885"
+         data-callrail-src="//cdn.callrail.com/companies/307342272/566eeb3519d5269c5ddc/12/swap.js" hidden>
+  <div class="usc-cc__inner">
+    <p class="usc-cc__text" data-cc-text="notice">
+      We use cookies and similar technologies to understand how our site is used and
+      to improve our services. By continuing to use this site, you acknowledge this.
+      You can opt out at any time. See our
+      <a class="usc-cc__link" href="/privacy-policy/">Privacy&nbsp;Policy</a>.
+    </p>
+    <p class="usc-cc__text" data-cc-text="opted-out" hidden>
+      You&rsquo;ve opted out of analytics and marketing cookies on this site.
+      Choose &ldquo;OK&rdquo; to allow them again. See our
+      <a class="usc-cc__link" href="/privacy-policy/">Privacy&nbsp;Policy</a>.
+    </p>
+    <p class="usc-cc__text" data-cc-text="paused" hidden>
+      We use cookies and similar technologies to understand how our site is used and
+      to improve our services. Your browser&rsquo;s privacy settings have them
+      switched off for now; choose &ldquo;OK&rdquo; to allow them. See our
+      <a class="usc-cc__link" href="/privacy-policy/">Privacy&nbsp;Policy</a>.
+    </p>
+    <div class="usc-cc__actions">
+      <button type="button" class="usc-cc__btn usc-cc__btn--optout" data-cc="reject">Opt out</button>
+      <button type="button" class="usc-cc__btn usc-cc__btn--olive" data-cc="accept">OK</button>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Quiet Sanctuary tokens, hardcoded so the bar works on every page
+     (including LPs that do not load usc-design.css variables). */
+  .usc-cc {
+    --cc-olive: #556B2F;
+    --cc-olive-deep: #3C4A22;
+    --cc-forest: #2C3A1B;
+    --cc-paper: #FAF9F4;
+    --cc-ink: #26301A;
+    --cc-link: #6F5626;
+    --cc-hairline: rgba(85, 107, 47, 0.22);
+
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1100000;
+    background: var(--cc-paper);
+    color: var(--cc-ink);
+    border-top: 3px solid var(--cc-olive);
+    box-shadow: 0 -6px 24px -8px rgba(43, 51, 32, 0.28);
+    font-family: "Zen Kaku Gothic Antique", "Segoe UI", Tahoma, sans-serif;
+    transform: translateY(100%);
+    transition: transform .42s cubic-bezier(.22, 1, .36, 1);
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+  .usc-cc[hidden] { display: none; }
+  .usc-cc.is-visible { transform: none; }
+
+  .usc-cc__inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .85rem 1.5rem;
+  }
+
+  .usc-cc__text {
+    flex: 1 1 24rem;
+    margin: 0;
+    font-size: .9375rem;
+    line-height: 1.55;
+    color: var(--cc-ink);
+    max-width: 68ch;
+  }
+  .usc-cc__text[hidden] { display: none; }
+
+  .usc-cc__link {
+    color: var(--cc-link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    font-weight: 600;
+  }
+  .usc-cc__link:hover { color: var(--cc-forest); text-decoration: none; }
+  .usc-cc__link:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--cc-paper), 0 0 0 4px var(--cc-forest);
+    border-radius: 4px;
+  }
+
+  .usc-cc__actions {
+    flex: 0 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    align-items: center;
+  }
+
+  .usc-cc__btn {
+    appearance: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: .9375rem;
+    line-height: 1.2;
+    min-height: 44px;
+    padding: .62rem 1.35rem;
+    border-radius: 6px;
+    border: 1.5px solid transparent;
+    transition: background-color .18s ease, color .18s ease, border-color .18s ease;
+  }
+  .usc-cc__btn:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--cc-paper), 0 0 0 4px var(--cc-forest);
+  }
+  .usc-cc__btn--olive {
+    background: var(--cc-olive);
+    color: #fff;
+    border-color: var(--cc-olive);
+  }
+  .usc-cc__btn--olive:hover { background: var(--cc-olive-deep); border-color: var(--cc-olive-deep); }
+  .usc-cc__btn--optout {
+    background: transparent;
+    color: var(--cc-ink);
+    border-color: transparent;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    font-weight: 500;
+    padding-left: .75rem;
+    padding-right: .75rem;
+  }
+  .usc-cc__btn--optout:hover { text-decoration: none; background: rgba(85, 107, 47, .08); }
+
+  @media (max-width: 575.98px) {
+    .usc-cc__actions { width: 100%; }
+    .usc-cc__btn { flex: 1 1 auto; text-align: center; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .usc-cc { transition: none; transform: none; }
+  }
+</style>
+
+<script>
+(function () {
+  "use strict";
+
+  var COOKIE  = "usc_cookie_consent";
+  var VERSION = 1;                 /* keep in sync with tag-managers.html */
+  var OPTIONAL_COOKIE = /^(?:_ga|_gid|_gat|_gcl|_fbp|_fbc|_uetsid|_uetvid|_clck|_clsk|gclid|calltrk)/;
+
+  var el = document.getElementById("usc-cc");
+  if (!el) return;
+
+  function isOn(v) { return !!v && v !== "off"; }
+  var GTM_ID  = el.getAttribute("data-gtm-id");
+  var GTAG_ID = el.getAttribute("data-gtag-id");
+  var ADS_ID  = el.getAttribute("data-ads-id");
+  var UET_ID  = el.getAttribute("data-uet-id");
+  var CALLRAIL_SRC = el.getAttribute("data-callrail-src");
+
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var hideTimer = null;
+  var hideFinish = null;
+
+  function hasGpc() {
+    try { return navigator.globalPrivacyControl === true; } catch (e) { return false; }
+  }
+
+  function gtag() {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(arguments);
+  }
+
+  function readConsent() {
+    try {
+      var m = document.cookie.match(/(?:^|;\s*)usc_cookie_consent=([^;]+)/);
+      if (!m) return null;
+      var d = JSON.parse(decodeURIComponent(m[1]));
+      return (d && d.v === VERSION) ? d : null;
+    } catch (e) { return null; }
+  }
+  function writeConsent(c) {
+    c.v = VERSION;
+    c.t = Date.now();
+    var secure = location.protocol === "https:" ? "; Secure" : "";
+    document.cookie = COOKIE + "=" + encodeURIComponent(JSON.stringify(c)) +
+      "; Max-Age=" + (60 * 60 * 24 * 365) + "; Path=/; SameSite=Lax" + secure;
+    var written = readConsent();
+    return !!(written && written.advertising === c.advertising && written.analytics === c.analytics);
+  }
+
+  function clearOptionalCookies() {
+    var host = location.hostname || "";
+    var roots = [host];
+    var bits = host.split(".");
+    if (bits.length >= 2) roots.push(bits.slice(-2).join("."));
+    var parts = document.cookie.split(";");
+    for (var i = 0; i < parts.length; i++) {
+      var name = parts[i].split("=")[0].trim();
+      if (!OPTIONAL_COOKIE.test(name)) continue;
+      document.cookie = name + "=; Max-Age=0; Path=/";
+      for (var r = 0; r < roots.length; r++) {
+        document.cookie = name + "=; Max-Age=0; Path=/; Domain=" + roots[r];
+        document.cookie = name + "=; Max-Age=0; Path=/; Domain=." + roots[r];
+      }
+    }
+  }
+
+  var gtmLoaded = false, googleLoaded = false, bingLoaded = false, callrailLoaded = false;
+
+  function loadGTM() {
+    if (gtmLoaded || !isOn(GTM_ID)) return; gtmLoaded = true;
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+      var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != "dataLayer" ? "&l=" + l : "";
+      j.async = true; j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", "dataLayer", GTM_ID);
+  }
+
+  function loadGoogleTags() {
+    if (googleLoaded) return;
+    var already = isOn(GTAG_ID) && document.querySelector(
+      'script[src*="googletagmanager.com/gtag/js?id=' + GTAG_ID + '"]'
+    );
+    googleLoaded = true;
+    if (already || !isOn(GTAG_ID)) return;
+
+    gtag("js", new Date());
+    gtag("config", GTAG_ID);
+    if (isOn(ADS_ID)) gtag("config", ADS_ID);
+
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GTAG_ID;
+    (document.head || document.documentElement).appendChild(s);
+  }
+
+  function loadBing() {
+    if (bingLoaded || !isOn(UET_ID)) return; bingLoaded = true;
+    (function (w, d, t, r, u) {
+      var f, n, i; w[u] = w[u] || [], f = function () {
+        var o = { ti: UET_ID, enableAutoSpaTracking: true };
+        o.q = w[u], w[u] = new UET(o), w[u].push("pageLoad");
+      }, n = d.createElement(t), n.src = r, n.async = 1,
+        n.onload = n.onreadystatechange = function () {
+          var st = this.readyState; st && st !== "loaded" && st !== "complete" || (f(), n.onload = n.onreadystatechange = null);
+        }, i = d.getElementsByTagName(t)[0], i.parentNode.insertBefore(n, i);
+    })(window, document, "script", "//bat.bing.com/bat.js", "uetq");
+  }
+
+  function loadCallRail() {
+    if (callrailLoaded || !isOn(CALLRAIL_SRC)) return; callrailLoaded = true;
+    var s = document.createElement("script");
+    s.type = "text/javascript"; s.async = true; s.src = CALLRAIL_SRC;
+    (document.body || document.head || document.documentElement).appendChild(s);
+  }
+
+  function apply(c) {
+    gtag("consent", "update", {
+      analytics_storage:   c.analytics   ? "granted" : "denied",
+      ad_storage:          c.advertising ? "granted" : "denied",
+      ad_user_data:        c.advertising ? "granted" : "denied",
+      ad_personalization:  c.advertising ? "granted" : "denied"
+    });
+
+    gtag("set", "ads_data_redaction", c.advertising ? false : true);
+
+    if (c.analytics || c.advertising) loadGTM();
+    if (c.advertising) {
+      loadGoogleTags();
+      loadBing();
+      loadCallRail();
+    }
+
+    if (window.USCCookieConsent) window.USCCookieConsent.consent = c;
+    try { document.dispatchEvent(new CustomEvent("usc-consent", { detail: c })); } catch (e) {}
+  }
+
+  function currentVariant() {
+    var c = window.USCCookieConsent && window.USCCookieConsent.consent;
+    if (c && c.advertising) return "notice";
+    if (c && c.advertising === false) return "opted-out";
+    return "paused";
+  }
+
+  function syncNoticeText() {
+    var variant = currentVariant();
+    var nodes = el.querySelectorAll("[data-cc-text]");
+    for (var i = 0; i < nodes.length; i++) {
+      nodes[i].hidden = nodes[i].getAttribute("data-cc-text") !== variant;
+    }
+  }
+
+  function show() {
+    if (hideTimer) { clearTimeout(hideTimer); hideTimer = null; }
+    if (hideFinish) {
+      el.removeEventListener("transitionend", hideFinish);
+      hideFinish = null;
+    }
+    syncNoticeText();
+    el.hidden = false;
+    if (reduceMotion) {
+      el.classList.add("is-visible");
+      return;
+    }
+    requestAnimationFrame(function () { el.classList.add("is-visible"); });
+  }
+  function hide() {
+    el.classList.remove("is-visible");
+    hideFinish = function () {
+      el.hidden = true;
+      el.removeEventListener("transitionend", hideFinish);
+      hideFinish = null;
+      hideTimer = null;
+    };
+    if (reduceMotion) { hideFinish(); return; }
+    el.addEventListener("transitionend", hideFinish);
+    hideTimer = setTimeout(hideFinish, 500);
+  }
+
+  function commit(c) {
+    var prev = (window.USCCookieConsent && window.USCCookieConsent.consent) || readConsent();
+    var persisted = writeConsent(c);
+
+    var adsOff = !c.advertising && (!prev || prev.advertising !== false);
+    var adsOnAfterReject = !!(c.advertising && prev && prev.advertising === false);
+    var analyticsRevoked = !!(prev && prev.analytics && !c.analytics);
+    if (adsOff) clearOptionalCookies();
+    if (persisted && (adsOff || adsOnAfterReject || analyticsRevoked)) {
+      location.reload();
+      return;
+    }
+
+    apply(c);
+    hide();
+  }
+
+  el.addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-cc]");
+    if (!btn) return;
+    switch (btn.getAttribute("data-cc")) {
+      case "accept":
+        commit({ necessary: true, analytics: true, advertising: true });
+        break;
+      case "reject":
+        commit({ necessary: true, analytics: false, advertising: false });
+        break;
+    }
+  });
+
+  window.USCCookieConsent = {
+    consent: null,
+    open: function () {
+      show();
+    }
+  };
+
+  var existing = readConsent();
+  if (existing) {
+    apply(existing);
+  } else if (hasGpc()) {
+    show();
+  } else {
+    apply({ necessary: true, analytics: true, advertising: true });
+    show();
+  }
+})();
+</script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"></script>
+  <script src="/static/navigate/service-area-map.0988a10251ff.js" defer></script>
+
+  <!-- Scroll-reveal: dignified fade-and-rise, honoring reduced-motion -->
+  <script>
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var items = document.querySelectorAll('[data-reveal]');
+      if (reduce || !('IntersectionObserver' in window)) {
+        items.forEach(function (el) { el.classList.add('is-visible'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+
+</html>

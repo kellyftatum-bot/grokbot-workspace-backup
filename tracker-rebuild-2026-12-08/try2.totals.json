@@ -1,0 +1,42 @@
+{
+ "built_at": "2026-12-08T15:56:41",
+ "source": "live_input.xlsx",
+ "file": "try2.xlsx",
+ "bytes": 807885,
+ "machines": {
+  "Sandy": {
+   "on_hand": 198,
+   "on_order": 123
+  },
+  "Springville": {
+   "on_hand": 99,
+   "on_order": 29
+  },
+  "St. George": {
+   "on_hand": 106,
+   "on_order": 86
+  }
+ },
+ "attachments": {
+  "Sandy": {
+   "on_hand": 656,
+   "on_order": 225
+  },
+  "Springville": {
+   "on_hand": 144,
+   "on_order": 27
+  },
+  "St. George": {
+   "on_hand": 195,
+   "on_order": 187
+  }
+ },
+ "rows": {
+  "equipment": 403,
+  "attachments": 1036,
+  "on_order": 1102,
+  "used": 17,
+  "sold_still_listed": 76,
+  "issues": 676
+ }
+}

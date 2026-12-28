@@ -1,0 +1,165 @@
+Inventoried Date,Status,Machine Model,Owned,Aged,Serial Number,Branch,Location,Wholegood Attachments,Salesman,Customer / Sales Order,FastField,Notes,Out Date,Intake Date,Hours at Last Inventory,Status Group,KEY,PDI Done,Highlight in Source,Model Group,Row Type,Source Row,Original Status Text,Other Data (unlabeled columns),Inventory Check History
+,,K008,,,,,,,,,,,,,,,,,,,Model Group
+,,U10,,,,,,,,,,,,,,,,,,,Model Group
+,,U17,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,U17-5,,,KBCAZ26CPT3F12233,St. George,Yard,"K7970-2007, K7966-sn 1000STG",,,,,,,,On Hand,,,,U17,Unit,7,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,U17-5,,,KBCAZ26CAT3F12224,St. George,Yard,"K7970-2004 BU, K7966 coupler sn???",,,,,,,,On Hand,,,,U17,Unit,8,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-10-26: Yes
+,,KX018,,,,,,,,,,,,,,,,,,,Model Group
+,,U27,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,U27-4R2,,,KBCGH12CJTZE48014,St. George,Yard,K7130 coupler,,,,,,2026-08-06,,On Hand,,,,U27,Unit,12,,,2026-08-14: Yes; 2026-10-26: Yes
+,,KX030,,,,,,,,,,,,,,,,,,,Model Group
+,,KX033,,,,,,,,,,,,,,,,,,,Model Group
+,,,,,,,,,,,,,,,,,,,,,Incomplete Row,16
+,,KX040,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,KX040,,,12147,St. George,Yard,"Bucket, Coupler and Thumb, This unit has some hours, (Rental Confusion)",,,,,,,,On Hand,RTG,,,KX040,Unit,18,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,KX040-5R3A,,,KBCDZ18CCT3C16761,St. George,Yard,Blank,,,,,,2026-06-08,,On Hand,,,,KX040,Unit,19,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+
+2026-12-11,On Hand,KX040-5R3A,,,KBCDZ18CPT3C16844,St. George,Yard,Blank,,,,,,2026-06-08,,On Hand,,,,KX040,Unit,21,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,KX040-5R3A,,,KBCDZ18CPT3C16763,St. George,Yard,Blank,,,,,,2026-06-08,,On Hand,,,,KX040,Unit,22,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,KX040-5R3T,,,16233,St. George,Yard,"Blank, 6-Way Blade",,,,,,2026-05-22,,On Hand,,,,KX040,Unit,23,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,KX040-5R3T,,,16111,St. George,Yard,"Bland, 6-Way Blade, K7875A-2493604, K7910-",,,,,,2026-05-22,,On Hand,,,,KX040,Unit,24,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,KX040-53A,,,17915,St. George,Yard,"Blank, Camera, Mirrors",,,,,,2026-09-28,,On Hand,,,,KX040,Unit,25,,,2026-08-14: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,KX040-53A,,,17985,St. George,Yard,"Blank, Camera, Mirrors",,,,,,2026-09-28,,On Hand,,,,KX040,Unit,26,,,2026-08-14: Yes; 2026-10-26: Yes
+,On Hand,KX040-4,,,54458,St. George,Yard,"Thumb 1029, Bucket 1046, Coupler 1039",,,,RENTAL UNIT,,,,On Hand,,,Green,KX040,Unit,28
+,On Hand,KX040-4,,,54696,St. George,Yard,"Thumb 1023, Bucket 1035, Coupler 1010",,,,RENTAL UNIT,,,,On Hand,,,Green,KX040,Unit,29
+,,U35,,,,,,,,,,,,,,,,,,,Model Group
+
+,,U48,,,,,,,,,,,,,,,,,,,Model Group
+,,U55,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,U55-5R3A,,,KBCDZ57CPT3F16232,St. George,Yard,Blank,,,,,,2026-09-23,,On Hand,,,,U55,Unit,36,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+,,KX057,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,KX057-5R3AP,,,KBCDZ37CHT3F25981,St. George,Yard,"k7920A-2520824, K7915,thumb K7937 sn 177076-50060-3",,,,,,2026-09-02,,On Hand,,,,KX057,Unit,38,,,2026-08-14: Yes; 2026-10-26: Yes
+,,KX080,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,KX080-5R3A,,,KBCDZ85CCT3B13828,St. George,Yard,"K7402-1000, K7405-1000,",,,,,,2026-06-22,,On Hand,,,,KX080,Unit,42,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: x; 2026-10-26: Yes
+2026-12-11,On Hand,KX080-5R3A,,,13834,St. George,Yard,Blank,,,,,,2026-05-22,,On Hand,,,,KX080,Unit,43,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,R640R43,,,KBC5Z63CPTZE13115,St. George,Yard,"K7164 Coupler, K7175 Bucket",,,,,,2026-08-05,,On Hand,,,,KX080,Unit,45,,,2026-07-15: x; 2026-08-14: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,R640R43,,,KBC5Z63CVTZC13017,St. George,Yard,"K7164 Coupler, K7175 Bucket",,,,,,2026-08-05,,On Hand,,,,KX080,Unit,46,,,2026-07-15: x; 2026-08-14: Yes; 2026-10-26: Yes
+,,SCL1000,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,SCL1000,,,KBXLCA1UTTLF23797,St. George,Yard,AP-CL136LC,,,,,,2026-10-26,,On Hand,,,,SCL1000,Unit,48,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SCL1000,,,KBXLCA1UHTLF23794,St. George,Yard,AP-CL136LC,,,,,,2026-10-26,,On Hand,,,,SCL1000,Unit,49,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SCL1000,,,KBXLCA1UKTLF23785,St. George,Yard,AP-CL136LC,,,,,,2026-10-26,,On Hand,,,,SCL1000,Unit,50,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SCL1000,,,KBXLCA1UATLD23494,St. George,Yard,AP-CL136LC,,,,,,2026-10-26,,On Hand,,,,SCL1000,Unit,51,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SCL1000,,,KBXLCA1ULTLD23495,St. George,Yard,AP-CL136LC,,,,,,2026-10-26,,On Hand,,,,SCL1000,Unit,52,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SCL1000,,,21985,St. George,Yard,AP-CL136LC,,,,,,2026-07-13,,On Hand,,,,SCL1000,Unit,55,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SCL1000,,,21757,St. George,Yard,"C6720 SS Coupler, bucket APCL136LC",,,,,,2026-07-13,,On Hand,,,,SCL1000,Unit,56,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes
+
+,,SSV65,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,SSV65P,,,KBCZ131CETGG29208,St. George,Yard,AP-HD68LC-2529951,,,,,,2026-09-28,,On Hand,,,,SSV65,Unit,59,,,2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-08,Dealer transfer,SSV65PHRC,,,KBCZ131CJTGB28777,St. George,Yard,AP-HD68LC-2529952,,Picked up by TJ for David-Door was not taken,"Moved 2026-12-08: out of St. George yard, Branch Transfer (Machine Movement)",,Nov 18th,2026-07-15,,On Hand,,,,SSV65,Unit,60,,,2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes
+2026-12-14,On Hand,SSV65PHRC,,,KBCZ131CTTGB28807,St. George,Yard,AP-HD74LC-2495542,,,,,,2026-08-05,,On Hand,,,,SSV65,Unit,61,,,2026-07-15: x; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes
+
+
+,,SSV75,,,,,,,,,,,,,,,,,,,Model Group
+
+
+
+2026-12-11,On Hand,SSV75PHRC,,,45451,St. George,Yard,AP-HD74TL-2398595,,,,,,2026-03-31,,On Hand,,,,SSV75,Unit,68,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,SSV75P,,,KBCZ141CCSGF43877,St. George,Yard,AP-HD74LC-2441834,,,,Oil Leak,,,,On Hand,,,,SSV75,Unit,69,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-10-26: Yes
+
+
+,,SVL65,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-15,On Hand,SVL65-2SHCC,,,KBCZ022CCTLH52034,St. George,Yard,Blank,,,,,,2026-10-16,,On Hand,,,,SVL65,Unit,73,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-15,On Hand,SVL65-2SHCC,,,KBCZ022CTTLH52092,St. George,Yard,AP-HD74LC-2441833,,,,,,2026-10-16,,On Hand,,,,SVL65,Unit,74,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SVL65-2SHCC,,,KBCZ022CCTLJ52183,St. George,Yard,AP-HD68LC-2529952,,,,,,2026-10-12,,On Hand,,,,SVL65,Unit,75,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SVL65-2SHCC,,,KBCZ022CCTLA50952,St. George,Yard,AP-HD68LC-2460092,,,,,,,,On Hand,,,,SVL65,Unit,76,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,SVL65-2SHCC,,,KBCZ022CLSLM50727,St. George,Yard,USED: AP-HD74SL-2441899,,,,PAINT BU,,,,On Hand,,,,SVL65,Unit,77,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+,,SVL75,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,SVL75-3HFVRCC,,,KBCZ053CKT1H59218,St. George,Yard,blank
+2026-12-11,On Hand,SVL75-3HFCC,,,KBCZ053CVT1J59834,St. George,Yard,Blank
+2026-12-11,Quoted,SVL75-3HCC,,,KBCZ053CAS1M50933,St. George,Yard,AP-HD74LC-2396652,Chris,TRIPLE S,,,,2026-10-28,,On Hand,,,,SVL75,Unit,80,Quoted,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SVL75-3HCC,,,KBCZ053CCT1H58203,St. George,Yard,AP-HD74LC-2396788,,,,,,2026-10-28,,On Hand,,,,SVL75,Unit,81,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SVL75-3HCC,,,KBCZ053CCT1G57008,St. George,Yard,AP-HD74LC-2396787,,,,,,2026-10-28,,On Hand,,,,SVL75,Unit,82,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SVL75-3HCC,,,KBCZ053CCS1M49827,St. George,Yard,AP-HD74LC-2396790,,,,,,2026-10-28,,On Hand,,,,SVL75,Unit,83,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,SVL75-3HCC,,,KBCZ053CLS1M50822,St. George,Yard,AP-HD74LC-2398597,,,,,,2026-10-29,,On Hand,,,,SVL75,Unit,84,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-14,On Hand,SVL75-3HWCC,,,KBCZ053CHT1H58725,St. George,Yard,blank,Kenny,Kipos Landscapes,Approved waiting customer docs,,,2026-12-14,,On Hand,,,,SVL75,Unit
+
+2026-12-11,On Hand,SVL75,,,52460,St. George,Yard,AP-HD74LC-2495558,,Transfer,,,,,,On Hand,,,,SVL75,Unit,87,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+,,SVL97,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,SVL97-3HFCC,,,KBCZ065CAT1J25851,St. George,Yard,blank
+2026-12-11,On Hand,SVL97-3HFCC,,,KBCZ065CLT1J25933,St. George,Yard,blank
+2026-12-11,On Hand,SVL97-3HFCC,,,KBCZ065CVT1J26044,St. George,Yard,AP-HD80LC-2382271
+2026-12-11,On Hand,SVL97-3HTCC,,,KBCZ065CET1H25289,St. George,Yard,AP-HD80LC-2166294,,,,,,2026-10-22,,On Hand,,,,SVL97,Unit,91,,,2026-07-15: No; 2026-08-14: No; 2026-10-26: Yes
+2026-10-26,Pending - Docs Sent to Customer,SVL97-3HTCC,,,KBCZ065CHT1H25209,St. George,Yard,AP-HD80Cl-2166288,Chris,Sold to:,,,,2026-10-22,,Pending,,,,SVL97,Unit,92,Doc sent to Customer,,2026-07-15: No; 2026-08-14: No; 2026-10-26: Yes
+2026-12-11,On Hand,SVL97-3HCC,,,KBCZ065CAT1H25188,St. George,Yard,SP-HD80LC-2382273,Chris,,,,,2026-10-12,,On Hand,,,,SVL97,Unit,93,,,2026-07-15: No; 2026-08-14: No; 2026-10-26: Yes
+2026-12-11,On Hand,SVL97-3HCC,,,KBCZ065CJT1G25099,St. George,Yard,AP-HD80LC-2382274,,,,,,2026-10-12,,On Hand,,,,SVL97,Unit,94,,,2026-07-15: No; 2026-08-14: No; 2026-10-26: Yes
+2026-12-11,On Hand,SVL97-3HCC,,,KBCZ065CCT1C21804,St. George,Yard,AP-HD80LC-2382272,,,,,,,,On Hand,,,,SVL97,Unit,95,,,2026-07-15: No; 2026-08-14: No; 2026-10-26: Yes
+2026-12-11,On Hand,SVL97-3HFTCC,,,KBCZ065CJT1B20843,St. George,Yard,AP-HD80LC-2381051,,,,,,,,On Hand,,,,SVL97,Unit,96,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: x; 2026-10-26: Yes
+,,SVL110,,,,,,,SKIP,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,SVL110-3HFCC,,,KBCZ071CAT1F10860,St. George,Yard,AP-HD2382275,,Demo: Hurricane Fire Dpt.,,,,2026-08-14,,On Hand,,,,SVL110,Unit,98,,,2026-08-14: Yes; 2026-10-26: Yes
+,,RTV-520,,,,,,,,,,,,,,,,,,,Model Group
+,,RTV-850,,,,,,,,,,,,,,,,,,,Model Group
+,,RTV-X1100,,,,,,,,,,,,,,,,,,,Model Group
+,,,,,,,,Xfer to SPV,,,,2025-07-08,TRUE,,,,,,,,Incomplete Row,104
+,,RTVX2,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,RTVX2-SKLH-1,,,A5KP1HDBKTG026174,St. George,Yard
+2026-12-11,On Hand,RTVX2C-PDLHS-1,,,A5KC2HDBETG025080,St. George,Yard,"Cab, Prem, Sand,Pro K, Dump, Alloy",,,,,,,,On Hand,,,,RTVX2,Unit,106,,,2026-10-26: Yes
+2026-12-11,On Hand,RTVX2C-PDLHS-1,,,A5KC2HDBTTG025065,St. George,Yard,,,,,,,2026-09-18,,On Hand,,,,RTVX2,Unit,107,,,2026-08-14: x; 2026-10-26: Yes
+,,RTV-X,,,,,,,,,,,,,,,,,,,Model Group
+,,BX23S,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,BX23SLSB-R-1,,,KBUC1DHRATGJD2682,St. George,Yard,"BX2414 BOCE, BT2931A 12"" BU",,,,,,2026-10-06,,On Hand,,,,BX23S,Unit,111,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,BX23SLSB-R-1,,,KBUC1DHRKTGFD0925,St. George,Yard,"BX2414 BOCE, BT2931A 12"" BU",,,,,,2026-06-22,,On Hand,,,,BX23S,Unit,112,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,BX23SLSB-R-1,,,KBUC1DHRHTGFD1260,St. George,Yard,"BX2414 BOCE, BT2931A 12"" BU",,,,,,2026-06-22,,On Hand,,,,BX23S,Unit,113,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+,On Hand,BX2680V-1,,,KBUC1CHRVS6AH9563,St. George,Front Lot,LA344-J2377,,,,,,,,On Hand,,,,BX23S,Unit,116,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No
+,,BX1880,,,,,,,,,,,,,,,,,,,Model Group
+2026-09-29,,,,,,,,,,,,,,,,,,,,,Incomplete Row,118,,,2026-07-15: Yes; 2026-09-29: Yes
+,,BX2680,,,,,,,,,,,,,,,,,,,Model Group
+2026-10-26,On Hand,BX2680V-1,,,KBUC1CHRCS6CJ0003,St. George,Yard,"LA344S-J45576, BX2414 BOCE",,,"Moved 2026-12-09: out of St. George yard, Machine Sale (Machine Movement)",,,2026-09-18,,On Hand,,,,BX2680,Unit,120,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+,On Hand,BX2680V-1,,,KBUC1CHRHT6CJ1649,St. George,Yard,"LA344S-J4726, BX2414 BOCE",,,,,,,,On Hand,,,,BX2680,Unit,121,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No
+,,B2301,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,B2301HSD-1,,,KBUB6AHRPT1A68643,St. George,Yard,"R-4, LA435 Loader sn F3385, B2371 54"" BU BOCE",,,,,,2026-07-15,,On Hand,,,,B2301,Unit,123,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes
+,,B2601,,,,,,,,,,,,,,,,,,,Model Group
+,,LX2620,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,Pending - Waiting on Attachments,LX2620HSD,,,21925,St. George,Yard,"LA535-F4983, BB1260-2568417",Cory,Kelly Walker,,,,2026-12-07
+
+2026-12-11,On Hand,LX2620HSDC,,,KBUBFAHCCT1B19597,St. George,Yard-Crated,LA535 SN F3414,,,,,,2026-07-21,,On Hand,,,,LX2620,Unit,131,,,2026-07-15: No; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes
+2026-09-29,On Hand,LX2620HSDC,,,KBUBFAHCTT1B19679,St. George,Yard-Crated,LA535-F2639 in Crate,,,,,,,,On Hand,,,,LX2620,Unit,132,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes
+2026-10-26,Pending - Waiting on Customer Docs,LX2620HSDC,,,KBUBFAHCVT1C20034,St. George,Yard-Crated,LA535-F3001 in Crate,Cory,Joshua Dewey,,,,,,Pending,,,,LX2620,Unit,133,Waiting on Customer Docs,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+2026-09-29,On Hand,LX2620HSDC,,,KBUBFAHCPS1H17366,St. George,Showroom,LA535 sn F0168,,,,,,2025-10-27,,On Hand,,,,LX2620,Unit,134,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes
+,,LX3520,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,LX3520HSD,,,KBUBDAHRCT1C13277,St. George,Yard,LA545-B1605,,,,,,2026-08-17,,On Hand,Crate,,,LX3520,Unit,136,,,2026-08-14: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,LX3520HSDC,,,KBUBDAHCTT1B13158,St. George,Yard,LA545-B1608,,,,,,2026-08-17,,On Hand,Crate,,,LX3520,Unit,137,,,2026-08-14: Yes; 2026-10-26: Yes
+2026-10-26,On Hand,LX3520HSDC,,,KBUBDAHCCT1C13203,St. George,Yard,LA545-B1609,,,,,,2026-08-17,,On Hand,,,,LX3520,Unit,138,,,2026-08-14: Yes; 2026-10-26: Yes
+,,LX4020,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,LX4020HSD,,,KBUBDBHRAT1H13052,St. George,Yard-Crated,"LA545-B2327, B2372 Bucket R4 Tires",,,,,,,,On Hand
+2026-12-11,On Hand,LX4020HSDC,,,KBUBDBHCTT1A12403,St. George,Yard,"In Crate, LA545 sn B1277",,,,,,,,On Hand,Crate,,,LX4020,Unit,140,,,2026-08-14: Yes; 2026-10-26: Yes
+,,L2502,,,,,,,,,,,,,,,,,,,Model Group
+,,L3302,,,,,,,,,,,,,,,,,,,Model Group
+
+,,L3560,,,,,,,,,,,,,,,,,,,Model Group
+,,L3902,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,L3902HST-1,,,KBULVBHRATGLF1635,St. George,Yard-Crated,LA526-H2473
+2026-12-11,Pending - Waiting on Attachments,L3902HST-1,,,29328,St. George,Yard,"LA526-G8464 L2248, BH77-G0447",Cory,Allan Staker,,Need BH4988 Subframe-on order,,,,,,,,,Incomplete Row,147,,,2026-07-15: Yes; 2026-09-29: Yes
+,,L3770,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,L3770DLXT,,,KBULSFHCHT8B10397,St. George,Yard,LA806-A0314-Bucket on Seperate invoice,,,,,,,,On Hand,,,,L3902,Unit,149,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,L3770DLXT,,,KBULSFHCAT8C10786,St. George,Assembly,"R4, LA806 LDR sn: A0962 -Bucket on Seperate invoice",,,,,,2026-05-22,,On Hand,,,,L3902,Unit,150,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+2026-12-11,Pending - Waiting on Attachments,L3970PRMC,,,10322,St. George,Yard,LA806-A1382,Cory,Robert Stinson,,,,2026-12-07
+,,L4060,,,,,,,,,,,,,,,,,,,Model Group
+
+,,L4802,,,,,,,,,,,,,,,,,,,Model Group
+
+2026-12-11,On Hand,L4802HST,,,KBULMCHRHTGL17498,St. George,Yard,"LA766-B2092, L2290 Bucket",,,,,,2025-07-31,,Sold,In Set up,,,L4802,Unit,154,Sold Not delivered
+2026-12-11,On Hand,L4802HST,,,KBULMCHRTTGB16224,St. George,Front Lot,"LA766: B0119, L2291: A3156",,,,,,2026-03-06,,Pending,,,,L4802,Unit,155,Waiting on Customer Docs,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+,,L6060,,,,,,,,,,,,,,,,,,,Model Group
+,,L4470,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,L4470PRMC,,,KBULSBHCVT8D10426,St. George,Yard-Crated,LA806-A2185 L2290 BU,,,,,,2026-09-23,,On Hand,,,,L4470,Unit,159,,,2026-08-14: x; 2026-10-26: Yes
+,,L6070,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,L7060PRMC,,,KBULSDHCTT8B10604,St. George,Yard-Crated,LA1065-A1159 Bucket L2290 BU,,,,,,2026-09-18,,On Hand,,,,L6070,Unit,161,,,2026-07-15: No; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes
+2026-12-11,On Hand,L6070PRMC-CWP,,,KBULSDHCVT8D10745,St. George,Yard-Crated,LA1065-A0748-Bucket on Seperate invoice,,,,,,,,On Hand,,,,L6070,Unit,162,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+2026-12-11,On Hand,L6070PRMCWP,,,KBULSDHCJT8A10331,St. George,Yard-Crated,"R4 Tires, LA1056- A0128-Bucket on Seperate invoice",,,,,,2026-05-22,,On Hand,,,,L6070,Unit,163,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+,,MX4900,,,,,,,,,,,,,,,,,,,Model Group
+,,MX5400,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,MX6000HSTC,,,KBUL3CHCPS8E29802,St. George,Yard,LA1065A sn: G1496 L2296 BU BOCE,Cory,,,,,2026-08-28,,On Hand,,,,MX5400,Unit,167,Waiting items to complete sale,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes
+
+
+,On Hand,MX5400HST,,,KBUL3BHRPR8F35014,Sandy,Front Lot,"LA1065A SN: E1949, L2236-H4265",,Age discount john nelson,,,,2025-11-07,,On Hand,,Yes,,MX5400,Unit,170,,,2026-07-15: No; 2026-08-14: No; 2026-09-29: No
+,,M-Series,,,,,,,,,,,,,,,,,,,Model Group
+,On Hand,M5-111,,,74432,St. George,Yard,LA1854 sn D0836,Cory,Seamus Egan,,,,,,On Hand,,,,M-Series,Unit,172,,,2026-10-26: x
+2026-12-14,On Hand,M7040HSD12,,,KBUMFCDCJT8BA6920,St. George,Yard,LA1154A-F4722,,,,,,2026-09-28,,On Hand,,,,M-Series,Unit,173,,,2026-08-14: x; 2026-10-26: Yes
+,,F3710,,,,,,,,,,,,,,,,,,,Model Group
+,,M62,,,,,,,,,,,,,,,,,,,Model Group
+,,WHF14,,,,,,,,,,,,,,,,,,,Model Group
+,,Zero Turn Mower,,,,,,,,,,,,,,,,,,,Model Group
+2026-12-11,On Hand,Z452KWTI-60,,,10958,St. George,Showroom,Tranfered to STG,,,,,,,,On Hand,RTG,,,Zero Turn Mower,Unit,182,,,2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes
+,,,,,,,,,,,,,,,,,,,,,Incomplete Row,183
+,,,,,,,,,,,,,,,,,,,,,Incomplete Row,184
+,,,,,,,,,,,,,,,,,,,,,Incomplete Row,185

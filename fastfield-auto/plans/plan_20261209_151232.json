@@ -1,0 +1,89 @@
+{
+ "mode": "write",
+ "pdfs": 10,
+ "counts": {
+  "attachment_only": 1,
+  "match": 1,
+  "no_match": 8
+ },
+ "writes": [
+  {
+   "tab": "St. George Equipment",
+   "sheetId": 1610182319,
+   "cell": "J109",
+   "row": 109,
+   "value": "Moved 2026-12-09: out of St. George yard, Machine Sale (Machine Movement)",
+   "previous": "",
+   "check_cell": "D109",
+   "expect_serial": "KBUC1CHRCS6CJ0003"
+  }
+ ],
+ "tell_kelly": [
+  {
+   "pdf": "Springville,svl65-2,38316,2342405.pdf",
+   "moved_date": "2026-12-09",
+   "yard": "Springville",
+   "direction": "out",
+   "department": "Loaner",
+   "model": "svl65-2",
+   "serial": "38316",
+   "submitted_by": "warranty@bec1.com",
+   "attachments": "hd74lc 2342405",
+   "flag": "Moved 2026-12-09: out of Springville yard, Loaner (Machine Movement)",
+   "status": "no_match"
+  },
+  {
+   "pdf": "Sandy,KX057-5R3A,19953,K7919-100-R26$subform_1$.pdf",
+   "moved_date": "2026-12-09",
+   "yard": "Sandy",
+   "direction": "in",
+   "department": "Rental",
+   "model": "KX057-5R3A",
+   "serial": "19953",
+   "submitted_by": "jess@bec1.com",
+   "attachments": "K7919 K7919-100-R26",
+   "flag": "Moved 2026-12-09: into Sandy yard, Rental (Machine Movement)",
+   "status": "no_match"
+  },
+  {
+   "pdf": "Sandy,KX040-3R3A,26640,na.pdf",
+   "moved_date": "2026-12-09",
+   "yard": "Sandy",
+   "direction": "out",
+   "department": "Machine Sale",
+   "model": "KX040-3R3A",
+   "serial": "26640",
+   "submitted_by": "tj@bec1.com",
+   "attachments": "3 buckets na",
+   "flag": "Moved 2026-12-09: out of Sandy yard, Machine Sale (Machine Movement)",
+   "status": "no_match"
+  },
+  {
+   "pdf": "Sandy,SVL65-2HC,37955,2343182.pdf",
+   "moved_date": "2026-12-09",
+   "yard": "Sandy",
+   "direction": "out",
+   "department": "Machine Sale",
+   "model": "SVL65-2HC",
+   "serial": "37955",
+   "submitted_by": "tj@bec1.com",
+   "attachments": "aphd74lc 2343182",
+   "flag": "Moved 2026-12-09: out of Sandy yard, Machine Sale (Machine Movement)",
+   "status": "no_match"
+  },
+  {
+   "pdf": "Sandy,svl97-2,hc,87600,2363366.pdf",
+   "moved_date": "2026-12-09",
+   "yard": "Sandy",
+   "direction": "out",
+   "department": "Demo",
+   "model": "svl97-2,hc",
+   "serial": "87600",
+   "submitted_by": "warranty@bec1.com",
+   "attachments": "hd74lc 2363366",
+   "flag": "Moved 2026-12-09: out of Sandy yard, Demo (Machine Movement)",
+   "status": "no_match"
+  }
+ ],
+ "quiet_customer_unit_no_match": 3
+}

@@ -1,0 +1,43 @@
+﻿2026-11-19 11:36:28.849 [INFO] ==== Odin RIMSS invoices start  DryRun=False MaxInvoices=0 RowSource=Auto Scheduled=False Force=False PreflightOnly=False
+2026-11-19 11:36:28.866 [INFO] Invoice date overridden: 2026-11-18
+2026-11-19 11:36:28.883 [INFO] Target invoice date: Wednesday 2026-11-18 (typed into RIMSS as 11/18/2026). Output folder: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-18
+2026-11-19 11:36:29.130 [WARN] Earlier invoice days without a completed run: 2026-11-17 (rerun with -InvoiceDate)
+2026-11-19 11:36:29.175 [INFO] RIMSS pid 18816: 'RIMSS.WinNetStar v8.0.0.1819     Enterprise:The Enterprise  Company:Sandy K LLC (2)  Location:St George (13632)'
+2026-11-19 11:36:29.175 [WARN] RIMSS is logged into a different location than Sandy - continuing (the report is filtered by the Location column).
+2026-11-19 11:36:29.242 [INFO] Open RIMSS tabs: Customer Sales Report | RIMSS WinNetStar | Telephony
+2026-11-19 11:36:29.254 [INFO] Primary screen 1920x1080 (calibrated for 1920x1080 at 100% scaling). Idle for 17 s.
+2026-11-19 11:36:29.254 [INFO] RIMSS window: rect=(-8,-8)-(1928,1040) monitor=\\.\DISPLAY1 primary=True maximized=True minimized=False
+2026-11-19 11:36:29.275 [INFO] RIMSS window before run: rect=(-8,-8)-(1928,1040) monitor=\\.\DISPLAY1 primary=True maximized=True minimized=False
+2026-11-19 11:36:30.052 [INFO] Customer Sales Report is active (hwnd 985810).
+2026-11-19 11:36:30.511 [INFO] Grid is missing column(s) AmountAccount - selecting layout 'Odin'.
+2026-11-19 11:36:30.589 [INFO] Click at 130,86 Layouts menu
+2026-11-19 11:36:41.870 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261119_113641_712_layouts_menu.png
+2026-11-19 11:36:41.872 [INFO] Keys: {ESC} close Layouts menu
+2026-11-19 11:36:41.979 [WARN] Layout 'Odin' not found in the Layouts menu (screenshot layouts_menu saved) - keeping the current grid layout; the column check below decides.
+2026-11-19 11:36:42.156 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261119_113641_988_report_before.png
+2026-11-19 11:36:42.180 [INFO] Period shows 'i:Last Fiscal Year' - switching to Custom
+2026-11-19 11:36:42.180 [INFO] Click at 129,199 Period dropdown arrow
+2026-11-19 11:36:57.761 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261119_113657_613_period_dropdown_open.png
+2026-11-19 11:36:57.765 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:36:58.166 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:36:58.577 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:36:59.000 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:36:59.398 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:36:59.798 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:37:00.199 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:37:00.650 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:37:01.056 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:37:01.448 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:37:01.886 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:37:02.284 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:37:02.684 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:37:03.089 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:37:03.498 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:37:03.904 [INFO] Keys: {UP} Period list: scroll up
+2026-11-19 11:37:07.970 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261119_113707_797_period_dropdown_top.png
+2026-11-19 11:37:07.970 [INFO] Keys: {ESC} close dropdown
+2026-11-19 11:37:08.084 [ERROR] RUN FAILED: 'Custom' not found in the Period list.
+2026-11-19 11:37:08.084 [ERROR] at <ScriptBlock>, C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\Export-RimssInvoices.ps1: line 1371
+2026-11-19 11:37:08.252 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261119_113708_094_run_failed.png
+2026-11-19 11:37:08.252 [WARN] Unwinding: closing dialogs/previews/tabs this run opened.
+2026-11-19 11:37:23.705 [WARN] EXIT 1 (Failed): 'Custom' not found in the Period list.

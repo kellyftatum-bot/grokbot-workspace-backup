@@ -1,0 +1,57 @@
+{
+ "count_date": "2026-10-22",
+ "location": "Springville",
+ "source": "Kelly Ferguson physical update 10/22/2026 3:42 PM MT: Springville K7968 12'' Bucket on hand = 7",
+ "rule": "Kelly's count wins for K7968 at Springville. Keyed by store + tracker ID (left value, looks like a WGID; SN in Alt Tag). K7968-23301 (SN 2001SP) is NOT on hand: it stays on Sold - Still Listed. Sandy and other stores untouched.",
+ "entries": [
+  {
+   "location": "Springville",
+   "part": "K7968",
+   "serial": "K7968-23300",
+   "sn": "2000SP",
+   "qty": 1
+  },
+  {
+   "location": "Springville",
+   "part": "K7968",
+   "serial": "K7968-23303",
+   "sn": "2003SP",
+   "qty": 1
+  },
+  {
+   "location": "Springville",
+   "part": "K7968",
+   "serial": "K7968-23304",
+   "sn": "2004SP",
+   "qty": 1
+  },
+  {
+   "location": "Springville",
+   "part": "K7968",
+   "serial": "K7968-23305",
+   "sn": "2005SP",
+   "qty": 1
+  },
+  {
+   "location": "Springville",
+   "part": "K7968",
+   "serial": "K7968-23306",
+   "sn": "2006SP",
+   "qty": 1
+  },
+  {
+   "location": "Springville",
+   "part": "K7968",
+   "serial": "K7968-23307",
+   "sn": "2007SP",
+   "qty": 1
+  },
+  {
+   "location": "Springville",
+   "part": "K7968",
+   "serial": "K7968-23308",
+   "sn": "2008SP",
+   "qty": 1
+  }
+ ]
+}

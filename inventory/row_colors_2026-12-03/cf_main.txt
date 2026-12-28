@@ -1,0 +1,127 @@
+
+======== Sandy Equipment
+  headers: A=Inventoried Date | B=Status | C=Machine Model | D=Serial Number | E=Branch | F=Location | G=Wholegood Attachments | H=Salesman | I=Customer / Sales Order | J=Notes | K=Out Date | L=Intake Date | M=Hours at Last Inventory | N=Status Group | O=KEY | P=PDI Done | Q=Highlight in Source | R=Model Group | S=Row Type | T=Source Row | U=Original Status Text | V=Other Data (unlabeled columns) | W=Inventory Check History
+  range=N2:N1003 type=expression formula=['AND(LEN(TRIM(N2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=1
+  range=D2:D1003 type=expression formula=['AND(LEN(TRIM(D2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=2
+  range=C2:C1003 type=expression formula=['AND(LEN(TRIM(C2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=3
+  range=F2:F1003 type=expression formula=['AND(LEN(TRIM(F2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=4
+  range=E2:E1003 type=expression formula=['AND(LEN(TRIM(E2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=5
+  range=A268:A1003 B2:W1003 type=expression formula=['$S2="Model Group"'] color=FF585858 pri=6
+  range=A268:A1003 B2:W1003 type=expression formula=['$S2="Incomplete Row"'] color=FFFFF1CC pri=7
+  range=Q2:Q1003 type=expression formula=['ISNUMBER(SEARCH("Yellow",$Q2))'] color=FFFFF1CC pri=8
+  range=Q2:Q1003 type=expression formula=['ISNUMBER(SEARCH("Green",$Q2))'] color=FFD9EAD2 pri=9
+  range=Q2:Q1003 type=expression formula=['ISNUMBER(SEARCH("Red",$Q2))'] color=FFF4CCCC pri=10
+  range=B2:B1003 N2:N1003 type=expression formula=['$N2="Sold"'] color=FFF4CCCC pri=11
+  range=B2:B1003 N2:N1003 type=expression formula=['$N2="Review"'] color=FFFBE4CD pri=12
+  range=B2:B1003 N2:N1003 type=expression formula=['$N2="Pending"'] color=FFFFF1CC pri=13
+  range=B2:B1003 N2:N1003 type=expression formula=['$N2="On Hand"'] color=FFD9EAD2 pri=14
+  range=A80 type=notContainsBlanks formula=['LEN(TRIM(A80))>0'] color=FFB7E1CD pri=15
+
+======== Sandy Loose Attachments
+  headers: A=Inventoried Date | B=Inventory Check History | C=Branch | D=Location | E=Fits (Machine Group) | F=Attachment Part Number | G=Description | H=Serial / ID | I=QTY | J=QOO | K=Status | L=Status Group | M=Salesman | N=Customer / Sales Order | O=Notes | P=Highlight in Source | Q=Row Type | R=Source Row | S=Original Status Text | T=Other Data (unlabeled columns)
+  range=L2:L1000 type=expression formula=['AND(LEN(TRIM(L2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=1
+  range=F2:F1000 type=expression formula=['AND(LEN(TRIM(F2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=2
+  range=C2:C1000 type=expression formula=['AND(LEN(TRIM(C2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=3
+  range=A309 A346 A350 A375:A1000 B2:T1000 type=expression formula=['$Q2="Fits Group"'] color=FF585858 pri=4
+  range=A309 A346 A350 A375:A1000 B2:T1000 type=expression formula=['$Q2="Part"'] color=FFECECEC pri=5
+  range=A309 A346 A350 A375:A1000 B2:T1000 type=expression formula=['$Q2="Incomplete Row"'] color=FFFFF1CC pri=6
+  range=P2:P1000 type=expression formula=['ISNUMBER(SEARCH("Yellow",$P2))'] color=FFFFF1CC pri=7
+  range=P2:P1000 type=expression formula=['ISNUMBER(SEARCH("Green",$P2))'] color=FFD9EAD2 pri=8
+  range=P2:P1000 type=expression formula=['ISNUMBER(SEARCH("Red",$P2))'] color=FFF4CCCC pri=9
+  range=K2:L1000 type=expression formula=['$L2="Sold"'] color=FFF4CCCC pri=10
+  range=K2:L1000 type=expression formula=['$L2="Review"'] color=FFFBE4CD pri=11
+  range=K2:L1000 type=expression formula=['$L2="Pending"'] color=FFFFF1CC pri=12
+  range=K2:L1000 type=expression formula=['$L2="Not On Hand"'] color=FFEEEEEE pri=13
+  range=K2:L1000 type=expression formula=['$L2="On Hand"'] color=FFD9EAD2 pri=14
+
+======== Springville Equipment
+  headers: A=Inventoried Date | B=Status | C=Machine Model | D=Serial Number | E=Branch | F=Location | G=Wholegood Attachments | H=Salesman | I=Customer / Sales Order | J=Notes | K=Out Date | L=Intake Date | M=Hours at Last Inventory | N=Status Group | O=KEY | P=PDI Done | Q=Highlight in Source | R=Model Group | S=Row Type | T=Source Row | U=Original Status Text | V=Other Data (unlabeled columns) | W=Inventory Check History
+  range=N2:N999 type=expression formula=['AND(LEN(TRIM(N2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=1
+  range=D2:D999 type=expression formula=['AND(LEN(TRIM(D2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=2
+  range=C2:C999 type=expression formula=['AND(LEN(TRIM(C2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=3
+  range=F2:F999 type=expression formula=['AND(LEN(TRIM(F2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=4
+  range=E2:E999 type=expression formula=['AND(LEN(TRIM(E2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=5
+  range=A2:W999 type=expression formula=['$S2="Model Group"'] color=FF585858 pri=6
+  range=A2:W999 type=expression formula=['$S2="Category"'] color=FF1F3863 pri=7
+  range=A2:W999 type=expression formula=['$S2="Incomplete Row"'] color=FFFFF1CC pri=8
+  range=Q2:Q999 type=expression formula=['ISNUMBER(SEARCH("Yellow",$Q2))'] color=FFFFF1CC pri=9
+  range=Q2:Q999 type=expression formula=['ISNUMBER(SEARCH("Green",$Q2))'] color=FFD9EAD2 pri=10
+  range=Q2:Q999 type=expression formula=['ISNUMBER(SEARCH("Red",$Q2))'] color=FFF4CCCC pri=11
+  range=B2:B999 N2:N999 type=expression formula=['$N2="Sold"'] color=FFF4CCCC pri=12
+  range=B2:B999 N2:N999 type=expression formula=['$N2="Review"'] color=FFFBE4CD pri=13
+  range=B2:B999 N2:N999 type=expression formula=['$N2="Pending"'] color=FFFFF1CC pri=14
+  range=B2:B999 N2:N999 type=expression formula=['$N2="On Hand"'] color=FFD9EAD2 pri=15
+
+======== Springville Loose Attachments
+  headers: A=Inventoried Date | B=Inventory Check History | C=Branch | D=Location | E=Fits (Machine Group) | F=Attachment Part Number | G=Description | H=Serial / ID | I=QTY | J=QOO | K=Status | L=Status Group | M=Salesman | N=Customer / Sales Order | O=Notes | P=Highlight in Source | Q=Row Type | R=Source Row | S=Original Status Text | T=Other Data (unlabeled columns)
+  range=L2:L1000 type=expression formula=['AND(LEN(TRIM(L2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=1
+  range=F2:F1000 type=expression formula=['AND(LEN(TRIM(F2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=2
+  range=C2:C1000 type=expression formula=['AND(LEN(TRIM(C2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=3
+  range=A2:T1000 type=expression formula=['$Q2="Fits Group"'] color=FF585858 pri=4
+  range=A2:T1000 type=expression formula=['$Q2="Part"'] color=FFECECEC pri=5
+  range=A2:T1000 type=expression formula=['$Q2="Incomplete Row"'] color=FFFFF1CC pri=6
+  range=P2:P1000 type=expression formula=['ISNUMBER(SEARCH("Yellow",$P2))'] color=FFFFF1CC pri=7
+  range=P2:P1000 type=expression formula=['ISNUMBER(SEARCH("Green",$P2))'] color=FFD9EAD2 pri=8
+  range=P2:P1000 type=expression formula=['ISNUMBER(SEARCH("Red",$P2))'] color=FFF4CCCC pri=9
+  range=K2:L1000 type=expression formula=['$L2="Sold"'] color=FFF4CCCC pri=10
+  range=K2:L1000 type=expression formula=['$L2="Review"'] color=FFFBE4CD pri=11
+  range=K2:L1000 type=expression formula=['$L2="Pending"'] color=FFFFF1CC pri=12
+  range=K2:L1000 type=expression formula=['$L2="Not On Hand"'] color=FFEEEEEE pri=13
+  range=K2:L1000 type=expression formula=['$L2="On Hand"'] color=FFD9EAD2 pri=14
+
+======== St. George Equipment
+  headers: A=Inventoried Date | B=Status | C=Machine Model | D=Serial Number | E=Branch | F=Location | G=Wholegood Attachments | H=Salesman | I=Customer / Sales Order | J=Notes | K=Out Date | L=Intake Date | M=Hours at Last Inventory | N=Status Group | O=KEY | P=PDI Done | Q=Highlight in Source | R=Model Group | S=Row Type | T=Source Row | U=Original Status Text | V=Other Data (unlabeled columns) | W=Inventory Check History
+  range=N2:N1001 type=expression formula=['AND(LEN(TRIM(N2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=1
+  range=D2:D141 D144:D1001 type=expression formula=['AND(LEN(TRIM(D2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=2
+  range=C2:C141 C144:C1001 type=expression formula=['AND(LEN(TRIM(C2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=3
+  range=F2:F141 F144:F1001 type=expression formula=['AND(LEN(TRIM(F2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=4
+  range=E2:E141 E144:E1001 type=expression formula=['AND(LEN(TRIM(E2))=0,OR($S2="Unit",AND(LEN($S2)=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))))'] color=FFF4CCCC pri=5
+  range=A2:A141 A144:A1001 B2:B1001 C2:J141 C144:J1001 K2:V1001 W2:W141 W144:W1001 type=expression formula=['$S2="Model Group"'] color=FF585858 pri=6
+  range=A2:A141 A144:A1001 B2:B1001 C2:J141 C144:J1001 K2:V1001 W2:W141 W144:W1001 type=expression formula=['$S2="Incomplete Row"'] color=FFFFF1CC pri=7
+  range=Q2:Q1001 type=expression formula=['ISNUMBER(SEARCH("Yellow",$Q2))'] color=FFFFF1CC pri=8
+  range=Q2:Q1001 type=expression formula=['ISNUMBER(SEARCH("Green",$Q2))'] color=FFD9EAD2 pri=9
+  range=Q2:Q1001 type=expression formula=['ISNUMBER(SEARCH("Red",$Q2))'] color=FFF4CCCC pri=10
+  range=B2:B1001 N2:N1001 type=expression formula=['$N2="Sold"'] color=FFF4CCCC pri=11
+  range=B2:B1001 N2:N1001 type=expression formula=['$N2="Review"'] color=FFFBE4CD pri=12
+  range=B2:B1001 N2:N1001 type=expression formula=['$N2="Pending"'] color=FFFFF1CC pri=13
+  range=B2:B1001 N2:N1001 type=expression formula=['$N2="On Hand"'] color=FFD9EAD2 pri=14
+
+======== St. George Loose Attachments
+  headers: A=Inventoried Date | B=Inventory Check History | C=Branch | D=Location | E=Fits (Machine Group) | F=Attachment Part Number | G=Description | H=Serial / ID | I=QTY | J=QOO | K=Status | L=Status Group | M=Salesman | N=Customer / Sales Order | O=Notes | P=Highlight in Source | Q=Row Type | R=Source Row | S=Original Status Text | T=Other Data (unlabeled columns)
+  range=L2:L1000 type=expression formula=['AND(LEN(TRIM(L2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=1
+  range=F2:F1000 type=expression formula=['AND(LEN(TRIM(F2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=2
+  range=C2:C1000 type=expression formula=['AND(LEN(TRIM(C2))=0,OR($Q2="Unit",$Q2="Single-Line Item",$Q2="Count Line",AND(LEN($Q2)=0,OR(LEN(TRIM($F2))>0,LEN(TRIM($H2))>0))))'] color=FFF4CCCC pri=3
+  range=A2:T1000 type=expression formula=['$Q2="Fits Group"'] color=FF585858 pri=4
+  range=A2:T1000 type=expression formula=['$Q2="Part"'] color=FFECECEC pri=5
+  range=A2:T1000 type=expression formula=['$Q2="Incomplete Row"'] color=FFFFF1CC pri=6
+  range=P2:P1000 type=expression formula=['ISNUMBER(SEARCH("Yellow",$P2))'] color=FFFFF1CC pri=7
+  range=P2:P1000 type=expression formula=['ISNUMBER(SEARCH("Green",$P2))'] color=FFD9EAD2 pri=8
+  range=P2:P1000 type=expression formula=['ISNUMBER(SEARCH("Red",$P2))'] color=FFF4CCCC pri=9
+  range=K2:L1000 type=expression formula=['$L2="Sold"'] color=FFF4CCCC pri=10
+  range=K2:L1000 type=expression formula=['$L2="Review"'] color=FFFBE4CD pri=11
+  range=K2:L1000 type=expression formula=['$L2="Pending"'] color=FFFFF1CC pri=12
+  range=K2:L1000 type=expression formula=['$L2="Not On Hand"'] color=FFEEEEEE pri=13
+  range=K2:L1000 type=expression formula=['$L2="On Hand"'] color=FFD9EAD2 pri=14
+
+======== Used Equipment
+  headers: A=TRADE-INS | B=None | C=None | D=None | E=None | F=None | G=None | H=None | I=None | J=None | K=None | L=None | M=None | N=None | O=None | P=None | Q=None | R=None | S=None | T=None | U=None | V=None | W=None | X=None | Y=None | Z=None | AA=None
+
+======== All Inventory
+  headers: A=Branch | B=Location | C=Machine Model | D=Serial Number | E=Status | F=Status Group | G=Wholegood Attachments | H=Salesman | I=Customer / Sales Order | J=Notes | K=Intake Date | L=Out Date | M=Last Inventory Check | N=Model Group | O=Source Tab | P=Source Row
+  range=F2:F1000 type=expression formula=['AND(LEN(TRIM(F2))=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))'] color=FFF4CCCC pri=1
+  range=D2:D1000 type=expression formula=['AND(LEN(TRIM(D2))=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))'] color=FFF4CCCC pri=2
+  range=C2:C1000 type=expression formula=['AND(LEN(TRIM(C2))=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))'] color=FFF4CCCC pri=3
+  range=B2:B1000 type=expression formula=['AND(LEN(TRIM(B2))=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))'] color=FFF4CCCC pri=4
+  range=A2:A1000 type=expression formula=['AND(LEN(TRIM(A2))=0,OR(LEN(TRIM($C2))>0,LEN(TRIM($D2))>0))'] color=FFF4CCCC pri=5
+  range=E2:F1000 type=expression formula=['$F2="Sold"'] color=FFF4CCCC pri=6
+  range=E2:F1000 type=expression formula=['$F2="Review"'] color=FFFBE4CD pri=7
+  range=E2:F1000 type=expression formula=['$F2="Pending"'] color=FFFFF1CC pri=8
+  range=E2:F1000 type=expression formula=['$F2="Not On Hand"'] color=FFEEEEEE pri=9
+  range=E2:F1000 type=expression formula=['$F2="On Hand"'] color=FFD9EAD2 pri=10
+
+======== All Attachments
+  headers: A=Branch | B=Location | C=Fits (Machine Group) | D=Attachment Part Number | E=Description | F=Serial / ID | G=QTY | H=Status | I=Status Group | J=Salesman | K=Customer / Sales Order | L=Notes | M=Last Inventory Check | N=Source Tab | O=Source Row
+  range=H2:I870 type=expression formula=['$I2="Sold"'] color=FFF4CCCC pri=1
+  range=H2:I870 type=expression formula=['$I2="Review"'] color=FFFBE4CD pri=2
+  range=H2:I870 type=expression formula=['$I2="Pending"'] color=FFFFF1CC pri=3
+  range=H2:I870 type=expression formula=['$I2="On Hand"'] color=FFD9EAD2 pri=4

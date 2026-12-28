@@ -1,0 +1,149 @@
+{
+ "name": "Brady",
+ "url": "https://bradyai.app/",
+ "category": "Body-cam/jail-call evidence review",
+ "public_pricing": "First 3 videos free (no card); Basic $45/attorney/mo (up to 15 videos / 20 hrs, 15 Ask Wilson credits, 150 doc pages/mo); Advanced $85/attorney/mo (up to 30 videos / 40 hrs, 30 Ask Wilson credits, 400 doc pages/mo); billed monthly; bundle pricing for firms and PD offices of 5+ attorneys",
+ "cjis_confidentiality_note": "States encrypted vault (in transit and at rest), signed links expiring within 1 hour, SHA-256 chain-of-custody log, footage never used to train models (Anthropic + Deepgram with training opt-out), hosted on SOC 2 Type II audited providers (Brady itself not stated as certified). CJIS not stated",
+ "pricing_source": "https://bradyai.app/ ; https://bradyai.app/security",
+ "url_status": "200 OK 2026-12-21",
+ "cjis_stated": "no",
+ "last_checked": "2026-12-21"
+}
+
+{
+ "name": "Deliberately.ai",
+ "url": "https://www.deliberately.ai/practice-areas/criminal-law",
+ "category": "Criminal defense research assistant",
+ "public_pricing": "Usage-based, billed per active matter: from $45/mo per active matter, capped at $135/mo per matter; quiet matters (no AI activity that month) $5/mo; first matter free for its first month; unlimited users; month to month, no minimum",
+ "cjis_confidentiality_note": "SOC 2 compliant (stated on both pricing page and security page, updated Dec 2026; report available via Vanta Trust Center https://app.vanta.com/deliberately.ai/trust/b27qfpem0zf0dm5rhle2d); states client data is never used to train AI models and firms control data retention. CJIS not stated. Criminal-defense page: discovery organization, timelines, inconsistency flags, hearing/trial prep, client calls",
+ "pricing_source": "https://www.deliberately.ai/pricing ; https://www.deliberately.ai/practice-areas/criminal-law ; https://www.deliberately.ai/main/security",
+ "url_status": "200 OK 2026-12-21",
+ "cjis_stated": "no",
+ "last_checked": "2026-12-21"
+}
+
+{
+ "name": "CaseSuite.ai (CaseCam)",
+ "url": "https://casesuite.ai/",
+ "category": "Body-cam/jail-call evidence review",
+ "public_pricing": "Solo $44/mo ($42/mo annual), 1 user, 20 AI credits; Firm $199/mo ($183 annual), up to 5 users, 50 credits; Practice $629/mo ($583 annual), up to 20 users, 200 credits; Enterprise custom; free trial, no card",
+ "cjis_confidentiality_note": "Case management with CaseCam body-cam Q&A (answers cite timestamps) and deposition summarizer; says footage stored in US regions only and never used to train or fine-tune models. CJIS not stated",
+ "pricing_source": "https://casesuite.ai/pricing ; https://casesuite.ai/",
+ "url_status": "200 OK 2026-12-21",
+ "cjis_stated": "no",
+ "last_checked": "2026-12-21"
+}
+
+{
+ "name": "Saruman Legal AI",
+ "url": "https://app.sarumanlegal.com/",
+ "category": "Criminal eDiscovery",
+ "public_pricing": "Not published (access by request and short call; no self-service sign-up)",
+ "cjis_confidentiality_note": "Ohio only at launch (Ohio state courts + N.D. Ohio / S.D. Ohio federal; federal sentencing listed as coming). Bar number verified on access request. States each office gets a private workspace, MFA required for all attorney roles, and pilot files deleted on request with certificate of deletion. SOC 2 and CJIS not stated",
+ "pricing_source": "https://app.sarumanlegal.com/public-defender-ai ; https://app.sarumanlegal.com/",
+ "url_status": "200 OK 2026-12-21",
+ "cjis_stated": "no",
+ "last_checked": "2026-12-21"
+}
+
+{
+ "name": "First Chair",
+ "url": "https://firstchairdefense.com/",
+ "category": "Criminal defense research assistant",
+ "public_pricing": "Attorney plans: Solo Practitioner $149/mo (up to 15 active cases); Law Practice $299/mo (unlimited active cases). Per-case plans (consumer/defendant): Free $0 to start, $39.98/mo or $350/yr per case",
+ "cjis_confidentiality_note": "Covers all 50 states + DC; Clio integration; launched Oct 20, 2026. Primarily consumer-facing (defendants/families) with secondary attorney plans. States data encrypted in transit/at rest, never sold, never used to train AI. CAVEAT: Terms Section 4 and FAQ state user inputs may not be covered by attorney-client privilege. SOC 2 and CJIS not stated",
+ "pricing_source": "https://firstchairdefense.com/ (Pricing section; /pricing returns 404)",
+ "url_status": "200 OK 2026-12-21",
+ "cjis_stated": "no",
+ "last_checked": "2026-12-21"
+}
+
+{
+ "name": "Acquittify",
+ "url": "https://acquittify.io/",
+ "category": "Criminal defense research assistant",
+ "public_pricing": "Explore $0 (limited monthly questions); Standard $19.99/mo; Pro $199/mo; Enterprise custom (marked coming soon)",
+ "cjis_confidentiality_note": "Federal criminal law only; defense-only (states it does not work with prosecutors or government). Generates structured memoranda with Bluebook citations. States SOC 2 and GDPR compliant. CJIS not stated",
+ "pricing_source": "https://acquittify.io/#pricing",
+ "url_status": "200 OK 2026-12-21",
+ "cjis_stated": "no",
+ "last_checked": "2026-12-21"
+}
+
+=== contracts header county_state,agency,vendor_tool,category,contract_amount,term,seats_or_attorneys,date,source_description,source_url,primary_verified,notes
+
+{
+ "county_state": "Allegany County, NY",
+ "agency": "Conflict Defender",
+ "vendor_tool": "LexisNexis Prot\u00e9g\u00e9",
+ "category": "Legal research / AI",
+ "contract_amount": "Max $14,832 per year ($1,236/month)",
+ "term": "From execution through Jun 30, 2027 (2-year access)",
+ "seats_or_attorneys": "5 attorney + 5 support licenses",
+ "date": "2025-07-17",
+ "source_description": "Resolution No. 306-25, adopted by roll call 14 ayes, 0 noes, 1 absent at the Jul 17, 2025 Board of Legislators regular session (2025 Legislative Board Minutes, PDF pp. 278-279); price/seats also in Jul 17, 2025 board packet and Jul 2, 2025 Public Safety memo",
+ "source_url": "https://www.alleganyco.gov/wp-content/uploads/2025-Legislative-Board-Minutes.pdf ; https://www.alleganyco.gov/wp-content/uploads/July-17-2025-Board-Packet-1.pdf",
+ "primary_verified": "yes",
+ "notes": "ADOPTION CONFIRMED 2026-12-14 in the official 2025 Legislative Board Minutes (moved Fanton, seconded Bessette; blocked with Res. 305-25). Minutes text: maximum sum of $14,832 per year, term from execution through June 30, 2027. Seats (5 attorney + 5 support) from the board packet/committee memo. Funded by DCJS Aid to Defense Discovery Grant. Committee memo: https://www.alleganyco.gov/wp-content/uploads/07.02.25-Public-Safety-Agenda.pdf"
+}
+
+{
+ "county_state": "St. Clair County, IL",
+ "agency": "Public Defender",
+ "vendor_tool": "Karpel DEFENDERbyKarpel (hosted case management)",
+ "category": "Case management",
+ "contract_amount": "$223,046 over 3 years: $46,750/yr annual fees (subscription up to 20 users $40,000; eJail interface $3,000; court eFiling interface $5,000; 10 TB storage $3,750; less $5,000 discount) + $82,796 one-time",
+ "term": "3 years",
+ "seats_or_attorneys": "Up to 20 users + 5 view-only (no cost)",
+ "date": "2026-11-30",
+ "source_description": "County Board packet Nov 30, 2026, Management Information Committee item 9-e-1 (PD memo Oct 15, 2026; Karpel quote dated Oct 1, 2026)",
+ "source_url": "https://www.stclaircountyil.gov/webdocuments/meetings/County%20Board%20Packet%2011-30-26.pdf",
+ "primary_verified": "approval-only",
+ "notes": "On the Nov 30, 2026 7:30 PM County Board agenda; vote not yet confirmed. Replaces PD module in Jano Clercus Magnus, which the PD memo says cannot receive or store discovery. Subscription works out to $2,000 per user per year. Recheck minutes next week. Checked 2026-11-30 Rechecked 2026-12-07: Nov 30 County Board minutes not yet posted (Minutes/2026/Nov folder has only Finance 11-23); still unconfirmed. Rechecked 2026-12-14: Minutes/2026/Nov folder has Economic Development, ETSB, Finance, Grants, Parks, Transportation only; no Nov 30 County Board minutes; Dec folder empty. Still unconfirmed."
+}
+
+{
+ "county_state": "Jefferson County, NY",
+ "agency": "Public Defender",
+ "vendor_tool": "New York State Defenders Association PDCMS Pro (case management)",
+ "category": "Case management",
+ "contract_amount": "Not to exceed $17,720 first year (software, 17 user licenses, cloud storage, one-time setup); $12,240/yr after, plus storage if needed",
+ "term": "12 months from go-live, auto-renews annually (60 days notice)",
+ "seats_or_attorneys": "17 users",
+ "date": "2026-11-10",
+ "source_description": "Resolution No. 317, Nov 10, 2026 Board of Legislators session agenda (roll-call vote item 37); also Nov 4 General Services Committee agenda",
+ "source_url": "https://www.jeffersoncountyny.gov/meetingfiles/102403/agendas/bfee56226a324b8491bf18fa0f8b311a.pdf",
+ "primary_verified": "approval-only",
+ "notes": "Funded by ILS Hurrell-Harring grant (CSTWIDE222) with $35,683.30 of computer equipment (total budget amendment $53,403.30). Resolution numbered 317 but Nov 10 minutes not posted yet, so adoption vote unconfirmed. Committee agenda: https://www.jeffersoncountyny.gov/media/Administration/2026%20Board%20and%20Committee%20Agendas/REVISED%20General%20Services%20Committee%20Agenda%20October.pdf . Checked 2026-11-30 Rechecked 2026-12-07: Nov 10 minutes still not posted on agendasandminutes2026; still unconfirmed. Rechecked 2026-12-14: Nov 10 Board Session minutes still not posted (agendasandminutes2026 lists Nov 4 committee minutes but no November Board Session minutes). New primary detail: Nov 4 General Services Committee minutes show the committee agreed to sponsor the NYSDA case-management resolution (motion Boulio, second Potter): https://www.jeffersoncountyny.gov/media/Administration/2026%20Board%20and%20Committee%20Minutes/November%204%20General%20Services%20Minutes.pdf . Full-board adoption still unconfirmed."
+}
+
+{
+ "county_state": "Allegany County, NY",
+ "agency": "Public Defender",
+ "vendor_tool": "New York State Defenders Association PDCMS Pro (upgrade)",
+ "category": "Public defense case management",
+ "contract_amount": "$33,360 total ($13,680 annual + $19,680 one-time upgrade)",
+ "term": "Term not stated",
+ "seats_or_attorneys": "Not stated",
+ "date": "2026-10-28",
+ "source_description": "Resolution No. 425-26 (numbered 432-26 in packet), adopted 14-0 (1 absent) by roll call on Oct 28, 2026; Oct 28 Board Meeting Minutes & Board Packet",
+ "source_url": "https://www.alleganyco.gov/wp-content/uploads/102826-Board-Meeting-Minutes-final.pdf ; https://www.alleganyco.gov/wp-content/uploads/October-28-2026-Board-Packet.pdf",
+ "primary_verified": "yes",
+ "notes": "Funded by ILS Hurrell-Harring grant at no cost to the county. Separate from Allegany County's LexisNexis Prot\u00e9g\u00e9 contract (Res. 306-25). Checked 2026-12-21"
+}
+
+{
+ "county_state": "Humboldt County, CA",
+ "agency": "Public Defender",
+ "vendor_tool": "Journal Technologies eDefender (license, maintenance, hosting, storage)",
+ "category": "Public defense case management",
+ "contract_amount": "$83,811 in FY26/27 rising to $101,873 in FY30/31 ($463,110 sum over 5 fiscal years: $83,811 / $88,002 / $92,402 / $97,022 / $101,873)",
+ "term": "5 fiscal years (FY2026/27 through FY2030/31); current contract includes 1.05% annual CPI increase",
+ "seats_or_attorneys": "38 users ($1,551.34/user license & maintenance + $498.67/user hosting + $5,911.01 for 1 TB storage)",
+ "date": "2026-04-15",
+ "source_description": "Humboldt County Community Corrections Partnership Executive Committee minutes (Apr 15, 2026, unanimous approval) and Public Defender funding memo/invoice",
+ "source_url": "https://humboldtgov.org/AgendaCenter/ViewFile/Minutes/_04152026-2815 ; https://humboldtgov.org/AgendaCenter/ViewFile/Item/9197?fileID=170910",
+ "primary_verified": "yes",
+ "notes": "CAVEAT: AB109 realignment funding approval by the Community Corrections Partnership Executive Committee, not a Board of Supervisors contract award; label accordingly. Checked 2026-12-21"
+}
+

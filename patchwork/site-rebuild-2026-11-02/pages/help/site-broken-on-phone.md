@@ -1,0 +1,2 @@
+# /help/site-broken-on-phone — My website looks wrong on a phone
+Tiny text, buttons you can't tap, pictures running off the edge. That's a desktop layout on a small screen. Check it yourself: open your site on your phone, try to call you in one tap, and find your hours in five seconds. If you can't, neither can your customers. The fix is a layout that resizes, a big call button at the top, and your hours where people expect them. [Show us what's broken]

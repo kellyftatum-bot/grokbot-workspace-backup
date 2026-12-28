@@ -1,0 +1,42 @@
+{
+ "built_at": "2026-12-01T16:05:07",
+ "source": "/workspace/inventory-qc/sheet_live_2026-12-01.xlsx",
+ "file": "/workspace/inventory-qc/rebuild_from_live_1201.xlsx",
+ "bytes": 786832,
+ "machines": {
+  "Sandy": {
+   "on_hand": 196,
+   "on_order": 117
+  },
+  "Springville": {
+   "on_hand": 102,
+   "on_order": 38
+  },
+  "St. George": {
+   "on_hand": 98,
+   "on_order": 76
+  }
+ },
+ "attachments": {
+  "Sandy": {
+   "on_hand": 661,
+   "on_order": 146
+  },
+  "Springville": {
+   "on_hand": 105,
+   "on_order": 26
+  },
+  "St. George": {
+   "on_hand": 201,
+   "on_order": 152
+  }
+ },
+ "rows": {
+  "equipment": 396,
+  "attachments": 1001,
+  "on_order": 1142,
+  "used": 17,
+  "sold_still_listed": 81,
+  "issues": 691
+ }
+}

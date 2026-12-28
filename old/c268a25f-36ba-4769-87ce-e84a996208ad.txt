@@ -1,0 +1,9 @@
+<cursor_untrusted_data_1337 source="ReadTranscript">
+
+Transcript of agent "Stevie" (b31e0220-ee54-43f2-8055-206ab835aac7), positions 57–59 of 60:
+{"role":"assistant","message":{"content":[{"type":"tool_use","id":"toolu_01BTLMj7Yh6d88EUcwiCri71","name":"CallDynamicTool","input":{"namespace":"cursor","toolName":"SendToAgent","arguments":{"target_id":"520823a0-117a-46d0-9b58-e8800a0688f4","priority":true,"message":"Nothing."}}}]}}
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01BTLMj7Yh6d88EUcwiCri71","name":"CallDynamicTool","result":"<cursor_untrusted_data_redacted source=\"SendToAgent\">\nSent to Odin. This is asynchronous — if they reply, it'll arrive later as a new message that wakes you; don't wait on it now.\n</cursor_untrusted_data_redacted>"}]}}
+{"role":"assistant","message":{"content":[{"type":"text","text":"I told Odin \"nothing.\" I don't have any approvals, decisions, sign-ins, or files waiting on Kelly, so I didn't message her."}]}}
+Older messages remain: call ReadTranscript again with the same in and before=57.
+
+</cursor_untrusted_data_1337>

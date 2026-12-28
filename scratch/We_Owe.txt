@@ -1,0 +1,22 @@
+1: A1='BEC WHOLEGOODS ON ORDER WITH WE OWE DOCUMENT' | J1=0.0
+2: A2='Attachments' | B2='Description' | C2='Sales order Date ' | D2='Sales Order Number ' | E2='Sales person' | F2='Customer ' | G2='Notes ' | H2='Service Notes - Scheduled? ' | I2='Status Notes ' | K2=0.0
+3: A3='BX2822 ' | B3='FRONT SNOW BLOWER ' | C3=datetime.datetime(2026, 7, 8, 0, 0) | D3=17546.0 | E3='VICTOR' | F3='Zach Hartman' | G3='BX2680 SN# H9561' | I3='Installed 9-17-26, Ordered 7-27-26 -arrived'
+4: A4='BX2810' | B4='4-POINT HITCH ' | C4=datetime.datetime(2026, 7, 8, 0, 0) | D4=17546.0 | E4='VICTOR' | F4='Zach Hartman' | G4='BX2680 SN# H9561' | I4='Installed 9-17-26, Ordered 7-27-26 -arrived'
+5: A5='BX2811' | B5='K-CONNECT PTO ' | C5=datetime.datetime(2026, 7, 8, 0, 0) | D5=17546.0 | E5='VICTOR' | F5='Zach Hartman' | G5='BX2680 SN# H9561' | I5='Installed 9-17-26, Ordered 7-27-26 -arrived'
+6: A6='MX2140' | B6='Level Rod Indicator ' | C6=datetime.datetime(2026, 9, 11, 0, 0) | E6='Cory ' | F6='Don Grady' | G6='MX5400 SN#36780' | I6='Ordered 9-11-26'
+7: A7='GX1572' | B7='LP Grading Scraper ' | C7=datetime.datetime(2026, 9, 11, 0, 0) | E7='Cory ' | F7='Rob Brinkerhoff' | G7='L3302 SN# F0254' | I7='Ordered 9-11-26'
+15: A15='Attachments on order '
+16: A16='K7311 ' | B16='Strut Kit ' | C16=datetime.datetime(2026, 8, 10, 0, 0) | D16=17712.0 | E16='Victor' | F16='Dave Winburn' | G16='RTV-520'
+17: A17='77700-V4364' | B17='Metal Canopy ' | C17=datetime.datetime(2026, 8, 11, 0, 0) | D17=17712.0 | E17='Victor' | F17='Dave Winburn' | G17='RTV-520' | I17='Arrived waiting on unit to arrive '
+18: A18='K7321' | B18='Front grill guad kit ' | C18=datetime.datetime(2026, 8, 12, 0, 0) | D18=17712.0 | E18='Victor' | F18='Dave Winburn' | G18='RTV-520'
+19: A19='77700-11552' | B19='warn Winch kit ' | C19=datetime.datetime(2026, 8, 13, 0, 0) | D19=17712.0 | E19='Victor' | F19='Dave Winburn' | G19='RTV-520' | I19='Arrived waiting on unit to arrive '
+20: A20='77700-11933 ' | B20='Front LED light kit ' | C20=datetime.datetime(2026, 8, 14, 0, 0) | D20=17712.0 | E20='Victor' | F20='Dave Winburn' | G20='RTV-520' | I20='Arrived waiting on unit to arrive '
+21: A21='77700-11934' | B21='Rear LED light kit ' | C21=datetime.datetime(2026, 8, 15, 0, 0) | D21=17712.0 | E21='Victor' | F21='Dave Winburn' | G21='RTV-520' | I21='Arrived waiting on unit to arrive '
+22: A22='V4308B' | B22="60''' Front snow blade e" | C22=datetime.datetime(2026, 8, 16, 0, 0) | D22=17712.0 | E22='Victor' | F22='Dave Winburn' | G22='RTV-520'
+26: A26='Need to order once Sales Docs are complete. '
+34: A34='Key'
+35: A35='Black' | B35='waiting to arrive'
+36: A36='Yellow' | B36='arrived; waiting to be delivered '
+37: A37='Blue' | B37='Invoiced In Rimss'
+38: A38='Green' | B38='Move to sold sheet'
+48: I48=0.0

@@ -1,0 +1,3 @@
+date,business,city,problem,email,email_source_url,checked_url
+2026-10-13,"Melange Liquid Catering (O.M. Hutton, LLC)",Salt Lake City,"Website down: HTTPS connection dropped during TLS handshake (rechecked), HTTP returns 502 Bad Gateway",info@melangeliquidcatering.com,https://www.alignable.com/salt-lake-city-ut/melange-llc-events-for-everyone,https://www.melangeliquidcatering.com/
+2026-10-13,Busy Beez Handyman Services,West Jordan,"Website down: Cloudflare error 525 (SSL handshake failed) on busy-beez.com, 520 on www.busy-beez.com (rechecked)",info@busy-beez.com,https://exa.ai/library/place/lvk15rjznrj,https://busy-beez.com/

@@ -1,0 +1,20 @@
+{
+    "RunStart": "2026-11-18T11:02:12",
+    "RunEnd": "2026-11-18T11:02:53",
+    "InvoiceDate": "2026-11-17",
+    "Result": "Partial",
+    "Message": "0 invoice(s) exported, 0 skipped, 0 error(s) for Tue 11/17. ROW LIST INCOMPLETE: the grid is full (28 rows on screen) and no full Print-preview export succeeded, so rows below may be missing. Invoices further down the report may be missing - Kelly should check the report or rerun.",
+    "Candidates": 0,
+    "Exported": 0,
+    "Skipped": 0,
+    "Errors": 0,
+    "DryRun": false,
+    "Manifest": "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\2026-11-17\\manifest.csv",
+    "Log": "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\_automation\\logs\\run_20261118_110212.log",
+    "MissedDays": [],
+    "RowsRead": 28,
+    "RowsFile": "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\_automation\\work\\rows_2026-11-17.csv",
+    "RowsComplete": false,
+    "RowsIncomplete": "the grid is full (28 rows on screen) and no full Print-preview export succeeded, so rows below may be missing",
+    "Note": "Reverted from false Success on 2026-11-18: Print-preview CSV export failed, clipboard returned 1 row, and the visible-page cross-check filled 28 rows. The page was full, so rows below 28 may have been missed."
+}

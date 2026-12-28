@@ -1,0 +1,254 @@
+Eddie Bauer men's CirrusLite down jacket
+1. Eddie Bauer Men's CirrusLite Down Jacket
+   - id: prd_ggl_4685103209734213931
+   - brand: Eddie Bauer
+   - rating: 4.3 (44 reviews)
+   - image: https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR7FIYx8tzQt95hqblftQV4-5MkFLzXAoucG1gmDucWCH2oJXdAA8sbT_dTTm14pHc4eyNsGmAeMnn1PZ5CbYkbc1e2Gdf0J4OPyuOI-Wz_MGlBIuvpisaLLA
+   - images:
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSfMHiPzWbyJnxWuEvJOibHJRyMTJpDKSG5_EI2JDa4BvDPkQ29JYw39PyIAd9kPNlxLHW9Zt46uQ2YgxM7SKREe8yWIJ7wVuCXVSo3
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTAgjYKTlyeXPz-NQ5ZPAkd_gE8HHEaRTMDfTVLgake89gzZEMcKeMK4qENYog5xqKBzACyAj6jD6eq4BxlSz71T6IYEon5J_6dkGc_Y1-3wk_vyHLCIUiSkn4
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRXOPZsGJLERtAtjO8qfzIJApG4VknuN2LYHF6xewtiXCnfn5qIYfQdQ4NrxAHykPq80HEgBdMz2yAJDPRmrdiJeC9GwHyl
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQteohsxugz-GU9arHn6fczlisa0G88z5xvJ4GO4SohpWWbWFMi8V3JHFy4bYh0CEpvDG6JSQECs2bfhmsB_MlhnBSYZsdWCcgi3E5qbtBo3cKQ2AETtAuAjA
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQzgE3OsWv0JJCOZXSF1Y6QuC4NCOSeuk5EYUZ4aB8CXyNhlhTv9mvjS4CSp2x29DFvVbbu6l-rEc-n0j1gV6XQOiTjcE0g
+   - description: StormRepel DWR treatment offers a moisture-shedding finish 650-fill down provides premium warmth Responsible Down Standard (RDS) certified by Control Union 851564. More About RDS Secure zip side pockets Center-back, length, medium 27.5 inches Ultralight and packable, our Cirruslite Down Jacket is a consummate traveler whether your destination is across town or far off the beaten path. It's nylon shell has a durable, water-repellent finish that causes moisture to bead and roll off rather than…
+   - specs:
+       brand: Eddie Bauer
+       season: Winter
+       material: Nylon
+       material: Polyester
+       material: Down
+   - variants:
+       Size: L, XL
+   - offers:
+     - id: ofr_falcon_6fd1e49221b55aa0973302bc7c7e0b15
+       seller: amazon.com
+       price: $72.98
+       availability: in stock
+       condition: new
+       image: https://prod-iad-renders.kokkiri.media.amazon.dev/VIVID_IMAGE!c3f5b99a-7ef0-45ca-a318-e1ad0efc7338!0/ASIN!1!B0B5FS177P!asin1/00000000-0000-0000-000000000000/00000000-0000-0000-000000000000/-2087176061/4hdgjc44lwfonfs3oz2t8j1rsmtivts63cz0.png
+       page: https://www.amazon.com/dp/B0B5FS177P?ref_=ptw_spv01_876efeb89f87a7ebd2f1ad604f20cd46
+     - id: ofr_ggl_4685103209734213931s6b49c58a4621283e
+       seller: Poshmark
+       price: $177.00
+       availability: in stock
+       condition: new
+       shipping: + $6.49
+       page: https://poshmark.com/listing/Mens-CirrusLite-Down-Jacket-6b194ef9f09fc8fcc00acff5?srsltid=AY6E962Ej1UJDcmkFMx2DCNXZsfy7HPLK6E7H6UJTHO_SpyqayW04K9eWZE#utm_source=gdm_unpaid
+     - id: ofr_ggl_4685103209734213931s8b75d2861c0ec01a
+       seller: Walmart - UBRETAIL. L. L. C
+       price: $129.99
+       availability: in stock
+       shipping: Free
+       page: https://www.walmart.com/ip/Eddie-Bauer-Men-s-CirrusLite-Down-Jacket/712697639?wmlspartner=wlpa&selectedSellerId=101627346&veh=seo_fpl&cn=google
+2. Men's Cirruslite Down Hooded Jacket
+   - id: prd_falcon_v2aed86d5368b2399419c1c59a74635f316123c12d337f3642047ea7dd17b6054a
+   - brand: Eddie Bauer
+   - image: https://www.eddiebauer.com/cdn/shop/files/EB000658_BROK_C1.jpg?v=1786752266&width=1920
+   - description: Real warmth, almost no weight. This ultralight down jacket packs 650 fill power into a layer you will forget you are wearing, with a StormRepel finish to shrug off light moisture and secure zip pockets for the essentials. Wear it on its own in the shoulder season or slip it under a shell when the temperature drops. Easy to pack, easy to live in.
+   - specs:
+       Gender: male
+       Age Group: adult
+       Fit: Regular
+       Fill Power: 650
+   - variants:
+       Color: Cedar, Dark Mint
+       Option 2: Regular
+       Size: S
+   - offers:
+     - id: ofr_falcon_b0a3ff3666788bcc3b2be6df05565011
+       seller: eddiebauer.com
+       price: $59.99
+       availability: in stock
+       condition: new
+       variant:
+         Color: Cedar
+         Option 2: Regular
+         Size: S
+       image: https://www.eddiebauer.com/cdn/shop/files/EB000658_BROK_C1.jpg?v=1786752266&width=1920
+       page: https://www.eddiebauer.com/products/cirruslite-down-hooded-jacket-eb000658m?variant=43669756248131
+     - id: ofr_falcon_b4206023701f026bc272188c6c66a1ef
+       seller: eddiebauer.com
+       price: $59.99
+       availability: in stock
+       condition: new
+       variant:
+         Color: Dark Mint
+         Option 2: Regular
+         Size: S
+       image: https://www.eddiebauer.com/cdn/shop/files/EB000658_BROK_C1.jpg?v=1786752266&width=1920
+       page: https://www.eddiebauer.com/products/cirruslite-down-hooded-jacket-eb000658m?variant=43669756248131
+3. 0567 EDDIE BAUER MEN'S CIRRUSLITE DOWN JACKET M - HOODED - DARK SMOKE - Brand New
+   - id: prd_falcon_v2774d50514bc3859d40e8406dd024ad885f5e401d13509c95ef436b0df317794e
+   - brand: Eddie Bauer
+   - image: https://retailking.com/cdn/shop/files/cf508da6-49fa-526c-853a-cd51b980257b_1024x.jpg?v=1751290822
+   - images:
+       https://retailking.com/cdn/shop/files/b92f8d07-01ce-543e-b42f-064208797373.jpg?v=1751290822
+       https://retailking.com/cdn/shop/files/137f2f65-3fc7-5910-b902-8b59a700ac2a.jpg?v=1751290822
+       https://retailking.com/cdn/shop/files/42770277-dba5-5d4d-aeaa-f4b74ecf2999_98c3c867-79a8-4592-ac6b-4d7e7dcdd810.jpg?v=1751290822
+   - description: The item in this listing is a brand new sealed product in its original manufacture retail packaging. This product will come with a Minimum 1 year warranty.• Eddie Bauer Men's Cirruslite Down Jacket• Size MediumProduct Specifications MPN 0010567685000050 BRAND Eddie Bauer MANUFACTURER Eddie Bauer PRODUCT TYPE athletic-insulated-jackets UPC 196442864673 NUMBER OF ITEMS 1 MATERIAL Solid Color] 100% Recycled Nylon COLOR Dk Smoke Htr Recycled SIZE Medium PATTERN Solid STYLE Cirruslite Down Hooded…
+   - specs:
+       Material: Solid Color] 100% Recycled Nylon
+       Pattern: Solid
+       Gender: male
+       MPN: 0010567685000050
+       BRAND: Eddie Bauer
+   - offers:
+     - id: ofr_falcon_fe498dbfd73679037c51989dd82f8731
+       seller: amazon.com
+       price: $116.75
+       list price: $149.00 (21% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: Dk Smoke Htr Recycled
+         Size: Medium
+       image: https://m.media-amazon.com/images/I/81xaqklr4IL._AC_SL1500_.jpg
+       page: https://www.amazon.com/dp/B0B6R2PP9V
+4. Eddie Bauer Men's CirrusLite Down Jacket Dk Smoke Htr Recycled
+   - id: prd_falcon_v2f380dcc4e481efa13741e39e226a2f21b5126fc976dfe0c82ef15c9b15c00901
+   - brand: Eddie Bauer
+   - image: https://www.eddiebauerjacket.com/Eddie_Bauer_Mens_CirrusLite_Down_Jacket_Dk_Smoke_Htr_Recycled/p/241838/images/2026/11/3256/241838_0_34f6b2.jpg
+   - images:
+       https://www.eddiebauerjacket.com/images/2026/11/3256/241838_0_34f6b2.jpg
+       https://www.eddiebauerjacket.com/Eddie_Bauer_Mens_CirrusLite_Down_Jacket_Dk_Smoke_Htr_Recycled/p/241838/images/2026/11/3256/241838_1_e15a23.jpg
+       https://www.eddiebauerjacket.com/Eddie_Bauer_Mens_CirrusLite_Down_Jacket_Dk_Smoke_Htr_Recycled/p/241838/images/2026/11/3256/241838_2_e286f3.jpg
+       https://www.eddiebauerjacket.com/Eddie_Bauer_Mens_CirrusLite_Down_Jacket_Dk_Smoke_Htr_Recycled/p/241838/images/2026/11/3256/241838_3_eb55ef.jpg
+       https://www.eddiebauerjacket.com/Eddie_Bauer_Mens_CirrusLite_Down_Jacket_Dk_Smoke_Htr_Recycled/p/241838/images/2026/11/3256/241838_4_cf7a4e.jpg
+   - description: Buy Eddie Bauer Men's CirrusLite Down Jacket, Dk Smoke Htr Recycled, Small and other Insulated at. Our wide selection is elegible for free shipping and free returns.
+   - specs:
+       Material: Solid Color: 100% Recycled Nylon. Shell, Printed Color: 100% Recycled Polyester. Lining: 100% Recycled Nylon.
+       Pattern: Solid
+       Gender: male
+       Age Group: adult
+       Style: Cirruslite Down Jacket
+   - offers:
+     - id: ofr_falcon_79ce6bd8a19805b9fd7173b9e1c44602
+       seller: eddiebauerjacket.com
+       price: $64.28
+       list price: $94.53 (32% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: Dk Smoke Htr Recycled
+         Size: Small
+       image: https://www.eddiebauerjacket.com/Eddie_Bauer_Mens_CirrusLite_Down_Jacket_Dk_Smoke_Htr_Recycled/p/241838/images/2026/11/3256/241838_0_34f6b2.jpg
+       page: https://www.eddiebauerjacket.com/Eddie_Bauer_Mens_CirrusLite_Down_Jacket_Dk_Smoke_Htr_Recycled/p/241838/
+     - id: ofr_falcon_f1bca5c1c782baefaac4f074d37afbf5
+       seller: retailking.com
+       price: $64.60
+       list price: $96.90 (33% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: Dk Smoke Htr Recycled
+         Size: Small
+       image: https://retailking.com/cdn/shop/files/944df353-424a-5633-8252-e0d55501c734_b1b486ab-cdf2-4e0f-8efd-38f697630b6b_1024x.jpg?v=1774344023
+       page: https://retailking.com/products/0010564-eddie-bauer-mens-cirruslite-down-jacket-men-s-gray-dk-smoke-like-new
+     - id: ofr_falcon_9988ddd5487a3a6042a355ed0c6972fd
+       seller: amazon.com
+       price: $89.49
+       availability: in stock
+       condition: new
+       variant:
+         Color: Dk Smoke Htr Recycled
+         Size: Small
+       image: https://m.media-amazon.com/images/I/61lXnUWbiIL._AC_SL1500_.jpg
+       page: https://www.amazon.com/dp/B0B5FSGDW1
+5. 0567 EDDIE BAUER MEN'S CIRRUSLITE DOWN JACKET SAGE SIZE XL - Brand New
+   - id: prd_falcon_v21709200f0fc168d757319c678754ba80cff79de873715f1d7e39b3329dcf4578
+   - brand: Eddie Bauer
+   - image: https://retailking.com/cdn/shop/files/ed31b962-5f14-5a9c-935d-b9a31ddecf4f_1024x.jpg?v=1751217337
+   - images:
+       https://retailking.com/cdn/shop/files/a0ae33ba-9f74-51f9-b97f-1631ebc6dfda.jpg?v=1751217337
+       https://retailking.com/cdn/shop/files/42770277-dba5-5d4d-aeaa-f4b74ecf2999.jpg?v=1751217337
+       https://retailking.com/cdn/shop/files/d82b3b9f-f399-55d0-90d9-da3f07125649.jpg?v=1751217337
+   - description: The item in this listing is a brand new sealed product in its original manufacture retail packaging. This product will come with a Minimum 1 year warranty.• Eddie Bauer Men's Cirruslite Down Jacket• Size XLProduct Specifications MPN 0010567732000070 BRAND Eddie Bauer MANUFACTURER Eddie Bauer PRODUCT TYPE down-outerwear-coats UPC 196953275890 NUMBER OF ITEMS 1 MATERIAL Solid Color] 100% Recycled Nylon COLOR Sage SIZE X-Large PATTERN Solid STYLE Cirruslite Down Jacket
+   - specs:
+       Material: Solid Color] 100% Recycled Nylon
+       Pattern: Solid
+       Gender: male
+       MPN: 0010567732000070
+       BRAND: Eddie Bauer
+   - offers:
+     - id: ofr_falcon_c56f8980f57a01e04bea1514138ae5b3
+       seller: retailking.com
+       price: $99.59
+       availability: in stock
+       condition: new
+       variant:
+         Color: Sage
+         Size: X-Large
+       image: https://retailking.com/cdn/shop/files/ed31b962-5f14-5a9c-935d-b9a31ddecf4f_1024x.jpg?v=1751217337
+       page: https://retailking.com/products/0567-eddie-bauer-mens-cirruslite-down-jacket-sage-size-xl-brand-new
+6. Men's Cirruslite Down Jacket
+   - id: prd_falcon_v2b907fc8b5726bcdac690059e37f60924b0e647879e9e0a440b9699521173685e
+   - brand: Eddie Bauer
+   - image: https://www.eddiebauer.com/cdn/shop/files/EB000659M_BLK_C1_701.jpg?v=1793127770&width=1920
+   - description: Real warmth, almost no weight. This ultralight down jacket packs 650 fill power into a layer you will forget you are wearing, with a StormRepel finish to shrug off light moisture and secure zip pockets for the essentials. Wear it on its own in the shoulder season or slip it under a shell when the temperature drops. Easy to pack, easy to live in.
+   - specs:
+       Gender: male
+       Age Group: adult
+       Fit: Regular
+       Fill Power: 650
+   - offers:
+     - id: ofr_falcon_5b3567287283f7c33c84ac8d728a5599
+       seller: eddiebauer.com
+       price: $49.99
+       availability: in stock
+       condition: new
+       variant:
+         Color: Jute
+         Option 2: Regular
+         Size: S
+       image: https://www.eddiebauer.com/cdn/shop/files/EB000659M_BLK_C1_701.jpg?v=1793127770&width=1920
+       page: https://www.eddiebauer.com/products/cirruslite-down-jacket-eb000659m?variant=43597460308035
+7. Eddie Bauer Men's Cirruslite Down Jacket
+   - id: prd_ggl_6537927362643339389
+   - brand: Eddie Bauer
+   - rating: 3.5 (9 reviews)
+   - image: https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSbIK6JNKJ3sSGLXlrdkaHCehhTySqFbXbuoB1KCys7vo-T_Pbdm4wPx5RV32pQWHTbF31UjhBEUEGPcJl6c4vIwc1mSs2VXxGSwt2rYmprmkSkRjpmpZ7HbQ
+   - images:
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTWDjXjCprPQezAUIXSUwr7gpaHcFcGYcd5AimXjfs8HFoLqtjNFfra49RO56SJ4-pO0jgGuxZkNMN181JF-KMjkC-SuS_nL-wclbw
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS2ogUL-mtaB75TOUmOaV-UEtvcbbKfCzDoeVtiSWiNGMmabcJ2hPaM-rBn44UibsESHLirnavzBOwTdIXmhU_b0YPMLqgb5pSYKD7a_V5DKifZpk0Cnu1t0A
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRRIcgz0f73YvIttx5MyJptGZX7oTUBDX55EnN-zc9NIGEj-vX4qBCyKjVlK0l1hmIji0LqkuESG4EjwdSAL119a5XNC9OD
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRqIDO423LrpjPZ13xjhrU2KcLWCgANeg4QTGA1mQKNTOg8b3gwj24rKBRr8frpRoNaCtIt2G0wvSts5MnXWPq8peVAETJyes42GfBb-W4kKpstZjiBxW_7kg
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS-aenaiYNfWzR0pB3sDslwUmqRfgDiWghbEwY-uKzmeZvSNt9JiWuh8QIdLdgwMSxWo0C0CuHdYXxijT1OIh9-DZk3xHsfAJ6d0zgb_5lHnJdttlDgGZlUVg
+   - description: Real warmth, almost no weight. This ultralight down jacket packs 650 fill power into a layer you will forget you are wearing, with a StormRepel finish to shrug off light moisture and secure zip pockets for the essentials. Wear it on its own in the shoulder season or slip it under a shell when the temperature drops. Easy to pack, easy to live in.
+   - specs:
+       brand: Eddie Bauer
+       season: Winter
+       material: Polyester
+       material: Down
+       Eddie Bauer product line: CirrusLite
+   - variants:
+       Color: Atlantic, Black
+       Size: S, M, L, XL, XXL
+   - offers:
+     - id: ofr_ggl_6537927362643339389s2c268296c908b1de
+       seller: Eddie Bauer
+       seller rating: 3.9 (46 ratings)
+       price: $49.99
+       availability: in stock
+       condition: new
+       shipping: + $10.00
+       variant:
+         Size: M
+       page: https://www.eddiebauer.com/products/cirruslite-down-jacket-eb000659m?variant=43597490356291&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E962i3IGkONW7IbOJNxb0ZK6GOw40g9IxdG6vFtKJh1_jR_WE5rpIhrE
+     - id: ofr_ggl_6537927362643339389s2470b570906ad209
+       seller: eBay - outofthebleu11
+       price: $44.10
+       availability: in stock
+       shipping: + $8.99
+       variant:
+         Color: Black
+       page: https://www.ebay.com/itm/117393070886?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E961T_Z1JXkWPZrV_5kq1h0xQaXWT1Gc3B-uuR_0lRLrz9u8Jje7tqsI
+     - id: ofr_ggl_6537927362643339389s8b75d2861c0ec01a
+       seller: Walmart - UBRETAIL. L. L. C
+       price: $65.00
+       availability: in stock
+       shipping: Free
+       variant:
+         Color: Atlantic
+       page: https://www.walmart.com/ip/Eddie-Bauer-Men-s-Cirruslite-Down-Jacket-Atlantic-XX-Large/17515711692?wmlspartner=wlpa&selectedSellerId=101627346&selectedOfferId=188533CAB9A93E61AFB92B7FC09E84CE&conditionGroupCode=1&veh=seo_fpl&cn=google
+
+When the user asks whether a store has a product where they would get it, such as at their local store or club or for in-store pickup, and that store sells from physical locations, check that location on the store's site: follow the store's `site-playbooks-<site>` skill when your skill catalog lists one, otherwise have a browser subagent open the product's page with their store or ZIP or postal code set, taken from memory or asked for. If you can't check it, say the catalog covers only online stock, not stock at that store.

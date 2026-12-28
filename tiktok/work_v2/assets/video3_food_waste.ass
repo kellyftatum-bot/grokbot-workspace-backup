@@ -1,0 +1,92 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins Black,147,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,8,4,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.32,0:00:01.19,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Okay.
+Dialogue: 0,0:00:01.19,0:00:01.76,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}We need to talk
+Dialogue: 0,0:00:01.76,0:00:02.29,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}about food
+Dialogue: 0,0:00:02.29,0:00:02.68,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}waste,
+Dialogue: 0,0:00:02.68,0:00:03.64,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}because I am so
+Dialogue: 0,0:00:03.64,0:00:04.56,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}annoyed{\c&H00FFFFFF&} right
+Dialogue: 0,0:00:04.56,0:00:05.14,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}now.
+Dialogue: 0,0:00:05.14,0:00:05.59,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Like,
+Dialogue: 0,0:00:05.59,0:00:06.41,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}genuinely,
+Dialogue: 0,0:00:06.41,0:00:07.66,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}deeply {\c&H0000E6FF&}annoyed{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.66,0:00:08.58,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}On {\c&H0000E6FF&}nature's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.58,0:00:09.20,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}behalf.
+Dialogue: 0,0:00:09.73,0:00:10.74,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Here's the thing.
+Dialogue: 0,0:00:10.74,0:00:11.67,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Roughly{\c&H00FFFFFF&} a third
+Dialogue: 0,0:00:11.67,0:00:12.49,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}of all the food
+Dialogue: 0,0:00:12.49,0:00:12.98,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}the {\c&H0000E6FF&}world{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.98,0:00:13.86,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}produces{\c&H00FFFFFF&} gets
+Dialogue: 0,0:00:13.86,0:00:15.37,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}lost or {\c&H0000E6FF&}wasted{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:15.37,0:00:16.36,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}A {\c&H0000E6FF&}third{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:16.36,0:00:16.82,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}That's like
+Dialogue: 0,0:00:16.82,0:00:17.45,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}walking{\c&H00FFFFFF&} out of
+Dialogue: 0,0:00:17.45,0:00:18.24,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}the {\c&H0000E6FF&}grocery{\c&H00FFFFFF&} store
+Dialogue: 0,0:00:18.24,0:00:18.94,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}with {\c&H0000E6FF&}three{\c&H00FFFFFF&} bags
+Dialogue: 0,0:00:18.94,0:00:19.68,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}and just {\c&H0000E6FF&}leaving{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.68,0:00:20.12,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}one in the
+Dialogue: 0,0:00:20.12,0:00:21.04,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}parking{\c&H00FFFFFF&} lot.
+Dialogue: 0,0:00:21.45,0:00:21.86,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And it {\c&H0000E6FF&}doesn't{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.86,0:00:23.11,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}just {\c&H0000E6FF&}disappear{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:23.11,0:00:23.93,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}When food rots
+Dialogue: 0,0:00:23.93,0:00:24.83,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}in a {\c&H0000E6FF&}landfill{\c&H00FFFFFF&},
+Dialogue: 0,0:00:24.83,0:00:25.63,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}it {\c&H0000E6FF&}gives{\c&H00FFFFFF&} off
+Dialogue: 0,0:00:25.63,0:00:26.15,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}methane,
+Dialogue: 0,0:00:26.15,0:00:27.28,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}which is a {\c&H0000E6FF&}potent{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.28,0:00:28.68,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}greenhouse{\c&H00FFFFFF&} gas.
+Dialogue: 0,0:00:28.68,0:00:29.30,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}So that sad,
+Dialogue: 0,0:00:29.30,0:00:29.92,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}forgotten
+Dialogue: 0,0:00:29.92,0:00:30.70,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}lettuce?
+Dialogue: 0,0:00:30.70,0:00:31.30,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}It's out there
+Dialogue: 0,0:00:31.30,0:00:31.91,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}warming{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:31.91,0:00:32.63,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}planet.
+Dialogue: 0,0:00:32.63,0:00:33.73,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Out of {\c&H0000E6FF&}spite{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:33.73,0:00:34.39,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And here's the
+Dialogue: 0,0:00:34.39,0:00:35.29,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}part that really
+Dialogue: 0,0:00:35.29,0:00:36.07,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}gets me.
+Dialogue: 0,0:00:36.07,0:00:36.93,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Those "best by"
+Dialogue: 0,0:00:36.93,0:00:37.58,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}dates?
+Dialogue: 0,0:00:37.58,0:00:38.11,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}They're{\c&H00FFFFFF&} mostly
+Dialogue: 0,0:00:38.11,0:00:39.02,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}about {\c&H0000E6FF&}quality{\c&H00FFFFFF&},
+Dialogue: 0,0:00:39.02,0:00:40.26,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}not {\c&H0000E6FF&}safety{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:40.26,0:00:40.78,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}So a lot of
+Dialogue: 0,0:00:40.78,0:00:41.45,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}perfectly
+Dialogue: 0,0:00:41.45,0:00:42.10,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}good food gets
+Dialogue: 0,0:00:42.10,0:00:42.69,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}tossed
+Dialogue: 0,0:00:42.69,0:00:43.55,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}just because of a
+Dialogue: 0,0:00:43.55,0:00:44.20,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}date.
+Dialogue: 0,0:00:44.20,0:00:44.92,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}So here's your
+Dialogue: 0,0:00:44.92,0:00:45.58,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}one job.
+Dialogue: 0,0:00:45.58,0:00:46.68,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Use your {\c&H0000E6FF&}freezer{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:46.68,0:00:47.17,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Bread,
+Dialogue: 0,0:00:47.17,0:00:47.92,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}bananas,
+Dialogue: 0,0:00:47.92,0:00:48.98,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}leftovers.
+Dialogue: 0,0:00:48.98,0:00:49.43,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Freeze{\c&H00FFFFFF&} them
+Dialogue: 0,0:00:49.43,0:00:50.13,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}before they go
+Dialogue: 0,0:00:50.13,0:00:50.67,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}bad.
+Dialogue: 0,0:00:50.67,0:00:51.32,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}That's it.
+Dialogue: 0,0:00:51.32,0:00:52.05,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}That's the {\c&H0000E6FF&}whole{\c&H00FFFFFF&}
+Dialogue: 0,0:00:52.05,0:00:52.53,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}job.
+Dialogue: 0,0:00:52.53,0:00:53.33,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Future{\c&H00FFFFFF&} you gets
+Dialogue: 0,0:00:53.33,0:00:53.81,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}toast
+Dialogue: 0,0:00:53.81,0:00:54.56,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}and {\c&H0000E6FF&}smoothies{\c&H00FFFFFF&},
+Dialogue: 0,0:00:54.56,0:00:55.35,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}and the {\c&H0000E6FF&}planet{\c&H00FFFFFF&}
+Dialogue: 0,0:00:55.35,0:00:56.38,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}gets a {\c&H0000E6FF&}break{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:56.38,0:00:57.21,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Honestly?
+Dialogue: 0,0:00:57.21,0:00:58.49,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Fair {\c&H0000E6FF&}trade{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:58.49,0:00:59.06,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Follow{\c&H00FFFFFF&} me,
+Dialogue: 0,0:00:59.06,0:00:59.86,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}because I'm not
+Dialogue: 0,0:00:59.86,0:01:00.36,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}done being mad
+Dialogue: 0,0:01:00.36,0:01:01.01,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}about this.

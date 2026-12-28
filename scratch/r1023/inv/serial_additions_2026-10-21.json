@@ -1,0 +1,177 @@
+{
+ "count_date": "2026-10-21",
+ "source": "Kelly's 10/21/2026 handwritten Land Pride stock-list count (01M5FC8BZ7KJ1FMQMTP0T7KMXM.pdf): serials not on any tracker tab",
+ "entries": [
+  {
+   "part": "AP-CSA10",
+   "serial": "1158005K",
+   "location": "St. George",
+   "loc_source": "RIMSS",
+   "wgid": "18058",
+   "rimss_model": "AP-CSA10",
+   "pdf_page": 1
+  },
+  {
+   "part": "AP-EA20",
+   "serial": "1217456K",
+   "location": "Sandy",
+   "loc_source": "RIMSS",
+   "wgid": "23903",
+   "rimss_model": "APEA20",
+   "pdf_page": 1
+  },
+  {
+   "part": "AP-HD74LC",
+   "serial": "2398594",
+   "location": "Sandy",
+   "loc_source": "RIMSS",
+   "wgid": "22391",
+   "rimss_model": "AP-HD74LC",
+   "pdf_page": 2
+  },
+  {
+   "part": "AP-HD74LC",
+   "serial": "2380395",
+   "location": "Sandy",
+   "loc_source": "default Sandy (count sheet is the Sandy account)",
+   "wgid": "",
+   "rimss_model": null,
+   "pdf_page": 4
+  },
+  {
+   "part": "AP-HD74LT",
+   "serial": "2458564",
+   "location": "Sandy",
+   "loc_source": "RIMSS",
+   "wgid": "22461",
+   "rimss_model": "AP-HD74LT",
+   "pdf_page": 4
+  },
+  {
+   "part": "AP-HD80LC",
+   "serial": "2397927",
+   "location": "Sandy",
+   "loc_source": "default Sandy (count sheet is the Sandy account)",
+   "wgid": "",
+   "rimss_model": null,
+   "pdf_page": 5
+  },
+  {
+   "part": "AP-HD84LC",
+   "serial": "1140456K",
+   "location": "Sandy",
+   "loc_source": "default Sandy (count sheet is the Sandy account)",
+   "wgid": "",
+   "rimss_model": null,
+   "pdf_page": 5
+  },
+  {
+   "part": "AP-HD84LC",
+   "serial": "1140457K",
+   "location": "Sandy",
+   "loc_source": "default Sandy (count sheet is the Sandy account)",
+   "wgid": "",
+   "rimss_model": null,
+   "pdf_page": 5
+  },
+  {
+   "part": "AP-PFL4648",
+   "serial": "1190654K",
+   "location": "Sandy",
+   "loc_source": "RIMSS",
+   "wgid": "22320",
+   "rimss_model": "AP-PFL4648",
+   "pdf_page": 6
+  },
+  {
+   "part": "AP-PFL4648",
+   "serial": "1190655K",
+   "location": "Sandy",
+   "loc_source": "default Sandy (count sheet is the Sandy account)",
+   "wgid": "",
+   "rimss_model": null,
+   "pdf_page": 6
+  },
+  {
+   "part": "AP-PFL4648",
+   "serial": "1210526K",
+   "location": "Sandy",
+   "loc_source": "default Sandy (count sheet is the Sandy account)",
+   "wgid": "",
+   "rimss_model": null,
+   "pdf_page": 6
+  },
+  {
+   "part": "AP-SBL3574",
+   "serial": "1159657K",
+   "location": "Sandy",
+   "loc_source": "RIMSS",
+   "wgid": "18251",
+   "rimss_model": "AP-SBL2574",
+   "pdf_page": 7
+  },
+  {
+   "part": "AP-SC2560",
+   "serial": "1217148K",
+   "location": "Sandy",
+   "loc_source": "RIMSS",
+   "wgid": "24492",
+   "rimss_model": "AP-SC2560",
+   "pdf_page": 7
+  },
+  {
+   "part": "BB2572",
+   "serial": "2551482",
+   "location": "Sandy",
+   "loc_source": "RIMSS",
+   "wgid": "24467",
+   "rimss_model": "BB2572",
+   "pdf_page": 7
+  },
+  {
+   "part": "GS1572",
+   "serial": "2564135",
+   "location": "Sandy",
+   "loc_source": "RIMSS",
+   "wgid": "24493",
+   "rimss_model": "GS1572",
+   "pdf_page": 8
+  },
+  {
+   "part": "RB0548",
+   "serial": "2553013",
+   "location": "Sandy",
+   "loc_source": "RIMSS",
+   "wgid": "24462",
+   "rimss_model": "RB0548",
+   "pdf_page": 10
+  },
+  {
+   "part": "RB0548",
+   "serial": "2553014",
+   "location": "Sandy",
+   "loc_source": "RIMSS",
+   "wgid": "24463",
+   "rimss_model": "RB0548",
+   "pdf_page": 10
+  },
+  {
+   "part": "RGR1274",
+   "serial": "2553925",
+   "location": "Sandy",
+   "loc_source": "default Sandy (count sheet is the Sandy account)",
+   "wgid": "",
+   "rimss_model": null,
+   "pdf_page": 10
+  },
+  {
+   "part": "RGR1274",
+   "serial": "2553927",
+   "location": "Sandy",
+   "loc_source": "RIMSS",
+   "wgid": "24466",
+   "rimss_model": "RGR1274",
+   "pdf_page": 11
+  }
+ ]
+}

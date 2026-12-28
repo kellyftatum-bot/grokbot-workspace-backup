@@ -1,0 +1,10 @@
+HTTP/2 200 
+date: Fri, 30 Oct 2026 20:12:45 GMT
+content-type: text/html; charset=utf-8
+cache-control: public, max-age=300
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=SX1J5ymvx12X51atqWvLstO6FUEbiDDLQ2SvxVFjNQtMvG0fKRAhB2d%2BdziQYNKjWxvty5q1xwf%2FU%2BIRtW2hDK35jnWITNoMbRFwrjfjPduSwImpovdp9VdvXuf3NKWn1qGjIIQ61MuOKiFpLSUs3p0%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a52d139df81a302c-PDX
+alt-svc: h3=":443"; ma=86400
+

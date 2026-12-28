@@ -1,0 +1,432 @@
+
+======== Sandy Loose Attachments Single-Line Item ========
+r31	fits=K008 / U10	part=BT2937	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r347	fits=R640	part=K7164	DESC=Hydraulic Coupler	SER=	status=QTY 0 - Not On Hand	notes=
+r348	fits=R640	part=K7175	DESC=74" Light Meterial Bucket R640	SER=	status=QTY 0 - Not On Hand	notes=
+r349	fits=R640	part=K7176	DESC=BOCE FOR 74" BUCKET	SER=	status=QTY 0 - Not On Hand	notes=
+r351	fits=SCL1000	part=AP-CL142LC	DESC=42" SCL-Series Blade Bucket	SER=	status=On Hand	notes=
+r352	fits=SCL1000	part=AP-CL136LC	DESC=36" SCL-Series Blade Bucket	SER=	status=On Hand	notes=
+r353	fits=SCL1000	part=AP-CL236LC	DESC=	SER=	status=On Hand	notes=Corey Took one 9/17
+r365	fits=SCL1000	part=C6720	DESC=SCL-Series Coupling Plate	SER=	status=On Hand	notes=
+r376	fits=RTV	part=9PM5	DESC=Side View Mirror Set w/ Bracket	SER=	status=QTY 0 - Not On Hand	notes=
+r388	fits=Tractor B, BX, L, LX Series	part=RTA1258	DESC=2461657	SER=	status=QTY 0 - Not On Hand	notes=Victor sold
+r391	fits=Tractor B, BX, L, LX Series	part=RGA1250	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r392	fits=Tractor B, BX, L, LX Series	part=RCR1248	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r393	fits=Tractor B, BX, L, LX Series	part=RCR1260	DESC=2373880	SER=	status=On Hand	notes=
+r394	fits=Tractor B, BX, L, LX Series	part=RCR1272	DESC=72" Rotary Cutter	SER=	status=QTY 0 - Not On Hand	notes=
+r402	fits=Tractor B, BX, L, LX Series	part=QH10	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r408	fits=Tractor B, BX, L, LX Series	part=PD25	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r411	fits=Tractor B, BX, L, LX Series	part=FSP1000	DESC=Missing Parts - 1155519	SER=	status=On Hand	notes=
+r412	fits=Tractor B, BX, L, LX Series	part=FSP700	DESC=2067628	SER=	status=On Hand	notes=
+r417	fits=Tractor B, BX, L, LX Series	part=MX2131	DESC=	SER=	status=On Hand	notes=
+r418	fits=Tractor B, BX, L, LX Series	part=MX2132	DESC=LOADER VALVE FOR CAB MODELS	SER=	status=On Hand	notes=
+r419	fits=Tractor B, BX, L, LX Series	part=MX6801	DESC=Side Mirror	SER=	status=On Hand	notes=
+r420	fits=Tractor B, BX, L, LX Series	part=MX8068	DESC=	SER=	status=On Hand	notes=
+r421	fits=Tractor B, BX, L, LX Series	part=RB1660	DESC=2295553	SER=	status=On Hand	notes=
+r465	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=done line	DESC=1210525K	SER=	status=On Hand	notes=
+r492	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=Erskine	DESC=8' Snowpush Utility SN:1175229	SER=	status=On Hand	notes=
+r493	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-CSA10	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r507	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B2373	DESC=BOLT ON CUTTING EDGE	SER=	status=QTY 0 - Not On Hand	notes=
+r508	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B2378	DESC=3 pc self leveling kit for LA545	SER=	status=On Hand	notes=
+r509	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B2516	DESC=Elec Chute Defl kit	SER=	status=On Hand	notes=
+r510	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B2726	DESC=Trans. reinforcement kit	SER=	status=On Hand	notes=
+r511	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B2766	DESC=RUBBER CUTTING EDGE	SER=	status=QTY 0 - Not On Hand	notes=
+r512	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B3401	DESC=4-PT FRONT HITCH	SER=	status=QTY 0 - Not On Hand	notes=
+r513	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B3410	DESC=B01 subframe	SER=	status=QTY 0 - Not On Hand	notes=
+r514	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B3411	DESC=K-CONNECT FOR PTO	SER=	status=QTY 0 - Not On Hand	notes=
+r515	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B4573	DESC=STEERING STOP KIT FOR B50	SER=	status=QTY 0 - Not On Hand	notes=
+r516	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B7337	DESC=rear worklight	SER=	status=On Hand	notes=
+r517	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B7345	DESC=LED Work Light	SER=	status=On Hand	notes=
+r521	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BB1260	DESC=2394522	SER=	status=On Hand	notes=
+r522	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BB1272	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r527	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BH1627	DESC=backhoe mounting kit	SER=	status=QTY 0 - Not On Hand	notes=going on 68675
+r528	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BH1976	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r529	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BH4946	DESC=L4600 backhoe subframe	SER=	status=QTY 0 - Not On Hand	notes=
+r530	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BH4948	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r531	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BH4980	DESC=SUBFRAME KIT FO LX20 CAB	SER=	status=QTY 0 - Not On Hand	notes=
+r532	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BH4985	DESC=backhoe subframe	SER=	status=On Hand	notes=
+r533	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BH4988	DESC=BACKHOE MOUNT KIT (bh77 on L--02)	SER=	status=QTY 0 - Not On Hand	notes=
+r534	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BH70	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r535	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BH77	DESC=Backhoe	SER=	status=On Hand	notes=
+r536	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BL2666	DESC=hyd chute deflector kit	SER=	status=QTY 0 - Not On Hand	notes=
+r537	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BL7522	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r538	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BL8013	DESC=BOLT KIT FOR BL8069	SER=	status=QTY 0 - Not On Hand	notes=
+r539	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BL8014	DESC=	SER=	status=On Hand	notes=
+r540	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BL8049	DESC=BOLT KIT FOR BL8069	SER=	status=QTY 0 - Not On Hand	notes=
+r541	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BL8069	DESC=FRONT SUITCASE WEIGHTS	SER=	status=QTY 0 - Not On Hand	notes=
+r542	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BT4550	DESC=BH92 Coupler	SER=	status=QTY 0 - Not On Hand	notes=
+r543	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BT4552	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r544	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BT4554	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r545	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BT4598	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r546	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX2412	DESC=	SER=	status=On Hand	notes=
+r547	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX2414	DESC=BOLT ON CUTTING EDGE	SER=	status=On Hand	notes=
+r548	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX2420	DESC=DECK RAMP KIT FOR BX23S	SER=	status=On Hand	notes=
+r549	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX2448	DESC=48" TWO LEVER BUCKET	SER=	status=On Hand	notes=
+r550	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX2506	DESC=3 POINT HITCH KIT	SER=	status=On Hand	notes=
+r551	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX2761	DESC=	SER=	status=On Hand	notes=
+r552	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX2762	DESC=	SER=	status=On Hand	notes=
+r553	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX2810	DESC=4-POINT HITCH	SER=	status=On Hand	notes=
+r554	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX2811	DESC=K-CONNECT PTO FOR BX2810	SER=	status=On Hand	notes=
+r555	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX2814A	DESC=22606529	SER=	status=On Hand	notes=
+r558	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX2825	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r559	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX4073	DESC=BX-80-Series Cab Rear Wiper	SER=	status=On Hand	notes=
+r560	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX4075	DESC=BX-80-Series Rear LED Lights	SER=	status=On Hand	notes=
+r561	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX5442	DESC=Electric Rotation KUB	SER=	status=On Hand	notes=
+r562	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX6316	DESC=BX Mechanical Thumb for Backhoe	SER=	status=On Hand	notes=
+r563	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX6714	DESC=BX Telematics Wire Harness	SER=	status=QTY 0 - Not On Hand	notes=
+r564	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX7330	DESC=	SER=	status=On Hand	notes=
+r565	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX7356A	DESC=	SER=	status=On Hand	notes=
+r566	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX8064A	DESC=Weight Bracket	SER=	status=QTY 0 - Not On Hand	notes=
+r567	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX8113	DESC=50 lbs Wheel Weight	SER=	status=QTY 0 - Not On Hand	notes=
+r568	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=BX9468	DESC=backhoe skid shoe	SER=	status=QTY 0 - Not On Hand	notes=
+r569	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=E1133	DESC=	SER=	status=On Hand	notes=
+r570	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=E1138	DESC=Universal Canopy Work Light	SER=	status=On Hand	notes=
+r571	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=E1176	DESC=Light Kit	SER=	status=On Hand	notes=
+r572	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F2523B	DESC=	SER=	status=On Hand	notes=
+r573	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F2524	DESC=half drive line	SER=	status=On Hand	notes=
+r574	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F2535D	DESC=blower: 22102737	SER=	status=On Hand	notes=
+r575	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F5206	DESC=F series cab	SER=	status=QTY 0 - Not On Hand	notes=
+r576	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F5209	DESC=Completion Kit	SER=	status=On Hand	notes=
+r577	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F5212A	DESC=MALE QUICK HITCH	SER=	status=QTY 0 - Not On Hand	notes=
+r578	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F5216	DESC=Hose Kit	SER=	status=On Hand	notes=
+r579	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F5220B	DESC=51" kubota snowblower	SER=	status=QTY 0 - Not On Hand	notes=
+r580	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F5237	DESC=Cold Weather Kit	SER=	status=QTY 0 - Not On Hand	notes=
+r581	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F5254	DESC=F series sealing kit	SER=	status=On Hand	notes=
+r582	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F5311	DESC=Heater	SER=	status=QTY 0 - Not On Hand	notes=
+r583	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F5314	DESC=REARVIEW MIRROR	SER=	status=QTY 0 - Not On Hand	notes=
+r584	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F5313	DESC=ROOF MOUNTED LED STROBE LIGHT	SER=	status=QTY 0 - Not On Hand	notes=
+r585	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F6610	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r586	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F8280	DESC=SUSPENSION SEAT	SER=	status=On Hand	notes=
+r587	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F8283	DESC=1st aux Hydr valve	SER=	status=On Hand	notes=
+r588	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=F8284	DESC=HYD. VALVE KIT	SER=	status=QTY 0 - Not On Hand	notes=
+r589	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=FH2510	DESC=4 POINT HITCH KIT	SER=	status=QTY 0 - Not On Hand	notes=
+r590	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K6407	DESC=TELEMATICS HARNESS	SER=	status=QTY 0 - Not On Hand	notes=
+r591	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K6706	DESC=U17, KX080, R430 - Telematics Harness	SER=	status=On Hand	notes=
+r592	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K6707	DESC=K008-5/U10-5 Telematics	SER=	status=QTY 0 - Not On Hand	notes=
+r593	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K6745	DESC=KX40 buzzer kit	SER=	status=On Hand	notes=
+r594	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K6748	DESC=KX40 Camera Kit	SER=	status=On Hand	notes=
+r595	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7113	DESC=Aux hyd conv Kit K008	SER=	status=On Hand	notes=
+r596	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7226	DESC=	SER=	status=On Hand	notes=
+r597	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7277	DESC=travel alarm	SER=	status=On Hand	notes=
+r598	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7278	DESC=	SER=	status=On Hand	notes=
+r599	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7284	DESC=Rearview Camera Kit	SER=	status=On Hand	notes=
+r600	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7474	DESC=36"CUTTING EDGE	SER=	status=On Hand	notes=
+r601	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7479	DESC=MIRROR KIT	SER=	status=QTY 0 - Not On Hand	notes=
+r602	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7545	DESC=thumb kit	SER=	status=On Hand	notes=
+r603	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7799	DESC=U17 Canopy worklight	SER=	status=QTY 0 - Not On Hand	notes=
+r604	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7801	DESC=u17 travel alarm	SER=	status=On Hand	notes=
+r605	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7813	DESC=K7849 hose completion kit	SER=	status=On Hand	notes=
+r606	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7878A	DESC=48" BOLT ON CUTTING EDGE	SER=	status=QTY 0 - Not On Hand	notes=
+r607	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7916	DESC=BUCKET HANGERS U55/KX057-4	SER=	status=QTY 0 - Not On Hand	notes=
+r608	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K7940	DESC=KX057 Canopy Light	SER=	status=On Hand	notes=
+r609	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K8264	DESC=4 Cab Mirror Kit	SER=	status=On Hand	notes=
+r610	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K9163A	DESC=62" R420 bucket	SER=	status=On Hand	notes=
+r611	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K9773	DESC=	SER=	status=On Hand	notes=
+r612	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K9926	DESC=KX041 3" Seatbelt	SER=	status=On Hand	notes=
+r613	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=K9943	DESC=	SER=	status=On Hand	notes=
+r615	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L2236	DESC=H1241	SER=	status=On Hand	notes=
+r621	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L2271	DESC=B0017	SER=	status=On Hand	notes=
+r631	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L2471	DESC=Tivar Cutting Edge	SER=	status=On Hand	notes=
+r632	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L3951	DESC=3-Point Hitch Link	SER=	status=Sold	notes=MISSING SECOND BOX ONLY HAS 1 OF 2 BOXES - VB
+r633	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L3961	DESC=3P Link Kit	SER=	status=QTY 0 - Not On Hand	notes=
+r634	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L4433	DESC=snowblower completion kit	SER=	status=QTY 0 - Not On Hand	notes=
+r635	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L4476	DESC=72" Front Blade	SER=	status=QTY 0 - Not On Hand	notes=
+r636	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L4455A	DESC=4 POINT HITCH	SER=	status=QTY 0 - Not On Hand	notes=
+r637	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L4477	DESC=72" Rotary Broom	SER=	status=QTY 0 - Not On Hand	notes=
+r638	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L4484	DESC=4 cyl. driveline kit	SER=	status=QTY 0 - Not On Hand	notes=
+r639	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L4608	DESC=MID PTO KIT	SER=	status=On Hand	notes=
+r640	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L5534	DESC=alternator kit	SER=	status=On Hand	notes=
+r641	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L6035	DESC=CLOTH BASE SEAT	SER=	status=On Hand	notes=
+r642	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L6832	DESC=Heater Kit	SER=	status=On Hand	notes=
+r643	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L7233A	DESC=SELF CANCELLING DETENT VALVE	SER=	status=QTY 0 - Not On Hand	notes=
+r644	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L7291	DESC=1ST POS LEVER & BASE KIT	SER=	status=QTY 0 - Not On Hand	notes=
+r645	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L8067A	DESC=wheel weight bolt kit	SER=	status=On Hand	notes=
+r646	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L8315	DESC=	SER=	status=On Hand	notes=
+r647	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L8330	DESC=Rear Defogger	SER=	status=On Hand	notes=
+r648	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L8334	DESC=Rear Wiper	SER=	status=On Hand	notes=
+r649	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L8340	DESC=	SER=	status=On Hand	notes=
+r650	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L8393	DESC=2nd VLV lever	SER=	status=QTY 0 - Not On Hand	notes=
+r651	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L8396	DESC=VLV Base Assy	SER=	status=QTY 0 - Not On Hand	notes=
+r652	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L9467	DESC=rubber stabilizer flip pads	SER=	status=QTY 0 - Not On Hand	notes=
+r653	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=L9475	DESC=Drawbar Hitch	SER=	status=QTY 0 - Not On Hand	notes=
+r654	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=LA344	DESC=J4598	SER=	status=On Hand	notes=
+r655	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=LA435	DESC=F4475	SER=	status=QTY 0 - Not On Hand	notes=
+r666	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=LA806	DESC=	SER=	status=On Hand	notes=
+r672	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=LR1672	DESC=2455307	SER=	status=On Hand	notes=
+r673	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=LX2945	DESC=SKID SHOES & CUTTING EDGE	SER=	status=QTY 0 - Not On Hand	notes=
+r674	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=LX2953	DESC=Hose support kit	SER=	status=On Hand	notes=
+r675	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=LX2954	DESC=T-FITTING KIT	SER=	status=On Hand	notes=
+r676	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=LX2980	DESC=64" snowblower	SER=	status=QTY 0 - Not On Hand	notes=
+r677	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=LX6971	DESC=4-POINT HITCH & SUBFRAME	SER=	status=QTY 0 - Not On Hand	notes=
+r678	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=LX6972	DESC=MID PTO DRIVELINE KIT	SER=	status=QTY 0 - Not On Hand	notes=
+r679	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M1808	DESC=3-POINT HITCH	SER=	status=On Hand	notes=
+r680	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M4029	DESC=m5 backhoe mounting kit	SER=	status=QTY 0 - Not On Hand	notes=
+r681	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M7377	DESC=LED Work Light	SER=	status=On Hand	notes=
+r682	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M7649	DESC=Rear Wiper Kit	SER=	status=QTY 0 - Not On Hand	notes=
+r683	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M7964	DESC=Front Work Light	SER=	status=On Hand	notes=
+r684	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M7965	DESC=	SER=	status=On Hand	notes=
+r685	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M7992	DESC=	SER=	status=On Hand	notes=
+r686	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M7993	DESC=KSR ACCUMULATOR	SER=	status=On Hand	notes=
+r687	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M6902	DESC=VALVE KIT	SER=	status=On Hand	notes=
+r688	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M6906	DESC=3RD FUNCTION VALVE	SER=	status=QTY 0 - Not On Hand	notes=all 3 installed on M5s
+r689	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M6909	DESC=GRILLE GUARD	SER=	status=QTY 0 - Not On Hand	notes=all 3 installed on M5s
+r690	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M9119	DESC=rear defogger	SER=	status=On Hand	notes=
+r691	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M9129	DESC=Instructor Seat	SER=	status=On Hand	notes=
+r692	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M9205	DESC=air ride seat wiring harness	SER=	status=On Hand	notes=
+r693	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M9270	DESC=Suspension Set	SER=	status=QTY 0 - Not On Hand	notes=
+r694	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=B1673	DESC=QUICK COUPLER	SER=	status=QTY 0 - Not On Hand	notes=
+r695	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6619C	DESC=forestry radiator guard	SER=	status=QTY 0 - Not On Hand	notes=
+r696	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6624	DESC=Hydraulic Quick Hitch	SER=	status=On Hand	notes=
+r697	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6676	DESC=	SER=	status=On Hand	notes=
+r698	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6708	DESC=SVL75-3 Telematics Kit	SER=	status=On Hand	notes=
+r699	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6763	DESC=SVL/SSV hose guide bracket	SER=	status=On Hand	notes=
+r700	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6764	DESC=LED Lamp Kit	SER=	status=On Hand	notes=
+r701	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6780	DESC=backup cam	SER=	status=On Hand	notes=
+r702	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6855	DESC=Grip Kit	SER=	status=On Hand	notes=
+r703	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6856	DESC=REVERSE FAN SVL97-3/110-3	SER=	status=QTY 0 - Not On Hand	notes=
+r704	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6966	DESC=	SER=	status=On Hand	notes=
+r705	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6967	DESC=	SER=	status=On Hand	notes=
+r706	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6973	DESC=	SER=	status=On Hand	notes=
+r707	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=S6976	DESC=	SER=	status=On Hand	notes=
+r708	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=SD-600-1	DESC=DROP SPREADER	SER=	status=QTY 0 - Not On Hand	notes=
+r709	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=TL1810	DESC=	SER=	status=Sold	notes=
+r710	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=TL1811 (bucket)	DESC=3RD FUNCTION VALVE (bucket)	SER=	status=On Hand	notes=
+r711	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=TL1748	DESC=Bolt On Cutting Edge	SER=	status=On Hand	notes=
+r712	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=TL1756	DESC=Bolt On Cutting Edge	SER=	status=On Hand	notes=
+r713	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=TL3431A	DESC=Bolt On Cutting Edge	SER=	status=QTY 0 - Not On Hand	notes=
+r714	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=TPR-020-1	DESC=3-PT RECEIVER HITCH	SER=	status=QTY 0 - Not On Hand	notes=
+r715	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V4236	DESC=	SER=	status=On Hand	notes=
+r716	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V4286	DESC=	SER=	status=On Hand	notes=
+r717	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V4308B	DESC=60" FRONT STRAIGHT BLADE	SER=	status=QTY 0 - Not On Hand	notes=
+r718	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V4322A	DESC=	SER=	status=On Hand	notes=
+r719	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V4407	DESC=Material Flow Control Kit	SER=	status=On Hand	notes=
+r720	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5002	DESC=3 cu ft spreader	SER=	status=On Hand	notes=
+r721	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5003-1	DESC=	SER=	status=QTY 0 - Not On Hand	notes=missing 2/4 - INSTALLED ON RTV FOR SKIP
+r722	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5004	DESC=Drop Spreader	SER=	status=QTY 0 - Not On Hand	notes=
+r723	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5005	DESC=Spreader	SER=	status=On Hand	notes=1 INSTALLED ON INTERMOUNTAIN HEALTHCARE
+r724	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5007	DESC=Blade-Hyd. Angulation Kit	SER=	status=Sold	notes=
+r727	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5060	DESC=246340	SER=	status=QTY 0 - Not On Hand	notes=
+r728	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5232	DESC=2nd Function hyd. valve kit	SER=	status=On Hand	notes=one missing 8/5
+r729	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5233	DESC=hydraulic control conversion kit	SER=	status=On Hand	notes=
+r730	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5250	DESC=Broom & Blade edge poles	SER=	status=QTY 0 - Not On Hand	notes=
+r731	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5266	DESC=66" Broom (PTO)	SER=	status=On Hand	notes=
+r732	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5269	DESC=BRUSH KIT	SER=	status=On Hand	notes=
+r733	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5272	DESC=Auxiliary Hydraulic Pump D1105	SER=	status=Sold	notes=
+r734	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5273	DESC=	SER=	status=Sold	notes=
+r735	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5289	DESC=Front Quick Hitch	SER=	status=On Hand	notes=
+r742	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5292A	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r748	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V5296	DESC=66" SNOW BLOWER	SER=	status=QTY 0 - Not On Hand	notes=
+r751	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=V6721	DESC=telematics harness rtv900/1100/1120/1140	SER=	status=On Hand	notes=
+r755	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-BB3096	DESC=1170542K	SER=	status=On Hand	notes=
+r757	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-BR3501	DESC=1218901K	SER=	status=On Hand	notes=
+r758	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-BR3504	DESC=1218922K	SER=	status=On Hand	notes=
+r759	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=R07P Breaker	DESC=07pa0589	SER=	status=On Hand	notes=
+r760	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=STB0554	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r761	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=STB1596	DESC=	SER=	status=QTY 0 - Not On Hand	notes=
+r762	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=32200	DESC=Spreader 250709301472	SER=	status=On Hand	notes=
+r763	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=35133-1	DESC=RTV MOUNT	SER=	status=On Hand	notes=
+r764	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=35162	DESC=	SER=	status=On Hand	notes=
+r765	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=77760	DESC=STRAIGHT BLADE 6'	SER=	status=QTY 0 - Not On Hand	notes=
+r766	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=77765	DESC=BLADE ASSEMBLY	SER=	status=On Hand	notes=
+r767	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=77860	DESC=UTV STRAIGHT BIG BOX	SER=	status=QTY 0 - Not On Hand	notes=
+r768	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=77865	DESC=RTV V- PLOW	SER=	status=QTY 0 - Not On Hand	notes=
+r769	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=SP-225	DESC=ACCUSPREAD	SER=	status=QTY 0 - Not On Hand	notes=
+r770	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=84988	DESC=Shoe Assembly Kit	SER=	status=QTY 0 - Not On Hand	notes=
+r771	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=85219	DESC=POLY CUTTING EDGE 6'	SER=	status=On Hand	notes=
+r772	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=85800	DESC=POWER GRIP CONTROL	SER=	status=QTY 0 - Not On Hand	notes=
+r775	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=WB306AN	DESC=Kx57 24" Frost Ripper	SER=	status=On Hand	notes=Serial: 175046-40120-1
+r776	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=317-095A	DESC=9X2 AUGER BIT	SER=	status=On Hand	notes=
+r777	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=317-098A	DESC=12X2 AUGER BIT	SER=	status=QTY 0 - Not On Hand	notes=
+r778	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=317-266A	DESC=18x2 Hex Hub Rock Auger	SER=	status=QTY 0 - Not On Hand	notes=
+r779	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=317-264A	DESC=12X2 ROCK AUGER ASSY	SER=	status=QTY 0 - Not On Hand	notes=
+r780	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=M4029	DESC=BACKHOE MOUNTING KIT - M5	SER=	status=QTY 0 - Not On Hand	notes=
+r781	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=76MHD185291	DESC=18" HD BUCKET	SER=	status=On Hand	notes=SN: 186652-80340-1
+r782	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=1MHD245292	DESC=24" HD BUCKET	SER=	status=On Hand	notes=SN: 186652-100380-1
+r783	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=WBR05862315292AN	DESC=24" FROST RIPPER KX040	SER=	status=On Hand	notes=SN: 189194-10000-1
+r784	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=WBR05862315306AN	DESC=24" FROST RIPPER KX057-5	SER=	status=On Hand	notes=SN: 189194-20040-1
+
+======== Springville Loose Attachments Single-Line Item ========
+r3	fits=K008	part=ST01-2	DESC=Amulet Thumb Kit	SER=	status=QTY 0 - Not On Hand	notes=
+r4	fits=K008	part=K7759	DESC=8'' Pin on bucket	SER=	status=QTY 0 - Not On Hand	notes=
+r5	fits=K008	part=K7760	DESC=10'' Pin on bucket	SER=	status=QTY 0 - Not On Hand	notes=
+r9	fits=K008	part=K7769	DESC=16'' Pin on bucket	SER=	status=QTY 0 - Not On Hand	notes=
+r11	fits=KX018 / U17	part=HK01-3	DESC=Amulet Thumb Kit	SER=	status=QTY 0 - Not On Hand	notes=
+r40	fits=U27	part=K7131	DESC=Thumb kit U25	SER=	status=QTY 0 - Not On Hand	notes=
+r43	fits=U27	part=K7975	DESC=9''	SER=	status=QTY 0 - Not On Hand	notes=
+r44	fits=U27	part=K7976	DESC=12''	SER=	status=QTY 0 - Not On Hand	notes=
+r45	fits=U27	part=K7977	DESC=16''	SER=	status=QTY 0 - Not On Hand	notes=
+r46	fits=U27	part=K7978	DESC=18'' trenching U27	SER=	status=QTY 0 - Not On Hand	notes=
+r47	fits=U27	part=K7979	DESC=24''	SER=	status=QTY 0 - Not On Hand	notes=
+r48	fits=U27	part=K7428	DESC=36" trenching bucket tooth	SER=	status=QTY 0 - Not On Hand	notes=
+r71	fits=KX033 / KX040 / U35	part=K7873	DESC=16'' Trenching Bucket	SER=	status=QTY 0 - Not On Hand	notes=
+r72	fits=KX033 / KX040 / U35	part=K7874	DESC=18'' Trenching Bucket	SER=	status=QTY 0 - Not On Hand	notes=
+r80	fits=KX033 / KX040 / U35	part=K7876	DESC=30'' BUCKET	SER=	status=QTY 0 - Not On Hand	notes=
+r210	fits=MISC	part=BT2416	DESC=16" BUCKET SN:B3082	SER=	status=On Hand	notes=BENT MOUNT , Can you get this warrantied.
+
+======== St. George Loose Attachments Single-Line Item ========
+r12	fits=K008 / U10	part=BT1952	DESC=16" Backhoe Bucket sn: 1001	SER=	status=On Hand	notes=
+r44	fits=U27	part=K7976	DESC=12"	SER=	status=On Hand	notes=
+r47	fits=U27	part=K7979	DESC=24'' Grading Bucket.	SER=	status=On Hand	notes=
+r51	fits=KX033 / KX040 / U35	part=K7910	DESC=1000stg	SER=	status=On Hand	notes=
+r52	fits=KX033 / KX040 / U35	part=K7910	DESC=1102	SER=	status=On Hand	notes=
+r53	fits=KX033 / KX040 / U35	part=K7910	DESC=1013	SER=	status=On Hand	notes=
+r54	fits=KX033 / KX040 / U35	part=K7910	DESC=1014	SER=	status=On Hand	notes=
+r55	fits=KX033 / KX040 / U35	part=K7910	DESC=1002	SER=	status=On Hand	notes=
+r57	fits=KX033 / KX040 / U35	part=K7870	DESC=2000STG	SER=	status=On Hand	notes=
+r58	fits=KX033 / KX040 / U35	part=K7870	DESC=2001STG	SER=	status=On Hand	notes=
+r59	fits=KX033 / KX040 / U35	part=K7870	DESC=2002STG	SER=	status=On Hand	notes=
+r60	fits=KX033 / KX040 / U35	part=K7870	DESC=2003STG	SER=	status=On Hand	notes=
+r62	fits=KX033 / KX040 / U35	part=K7872A	DESC=2494281	SER=	status=On Hand	notes=
+r63	fits=KX033 / KX040 / U35	part=K7872A	DESC=2494282	SER=	status=On Hand	notes=
+r64	fits=KX033 / KX040 / U35	part=K7872A	DESC=2494284	SER=	status=On Hand	notes=
+r96	fits=U48	part=K7252	DESC=12'' Trenching U48	SER=	status=On Hand	notes=
+r102	fits=U55, KX057	part=K7915	DESC=Quick Attach Coupler U48, U55, KX057	SER=	status=On Hand	notes=
+r106	fits=U55, KX057	part=K7917A	DESC=4358 15787	SER=	status=On Hand	notes=
+r107	fits=U55, KX057	part=K7917A	DESC=2522127	SER=	status=On Hand	notes=
+r108	fits=U55, KX057	part=K7917A	DESC=2522128	SER=	status=On Hand	notes=
+r109	fits=U55, KX057	part=K7917A	DESC=2522130	SER=	status=On Hand	notes=
+r110	fits=U55, KX057	part=K7917A	DESC=2522129	SER=	status=On Hand	notes=
+r113	fits=U55, KX057	part=K7919A	DESC=2522195	SER=	status=On Hand	notes=
+r116	fits=U55, KX057	part=K7920A	DESC=2520824	SER=	status=On Hand	notes=
+r119	fits=U55, KX057	part=K7921A	DESC=2522215	SER=	status=On Hand	notes=
+r120	fits=U55, KX057	part=K7921A	DESC=2522220	SER=	status=On Hand	notes=
+r154	fits=R640	part=K7176	DESC=BOCE FOR 74" BUCKET	SER=	status=On Hand	notes=
+r156	fits=SCL1000	part=AP-CL142LC	DESC=42" SCL-Series Blade Bucket	SER=	status=Unclear - Date in Status Column	notes=(2) Two buckets Deliver to Sandy store
+r157	fits=SCL1000	part=AP-CL136LC	DESC=36" SCL-Series Blade Bucket	SER=	status=On Hand	notes=
+r159	fits=SCL1000	part=AP-CPF1242	DESC=1189587K	SER=	status=Needs Review / Missing	notes=Cory to TJ in Fillmore to delivery 6/17
+r160	fits=SCL1000	part=AP-CPF1242	DESC=1189588K	SER=	status=On Hand	notes=
+r161	fits=SCL1000	part=AP-CPF-1236	DESC=1220971K	SER=	status=On Hand	notes=
+r162	fits=SCL1000	part=C6720	DESC=SCL-Series Coupling Plate	SER=	status=On Hand	notes=
+r164	fits=Tractor B, BX, L, LX Series	part=BX2414	DESC=	SER=	status=On Hand	notes=2026-08-18
+r165	fits=Tractor B, BX, L, LX Series	part=BX2506	DESC=BX 3-PT Hitch	SER=	status=On Hand	notes=2026-08-19
+r166	fits=Tractor B, BX, L, LX Series	part=BX6316	DESC=BX Thumb	SER=	status=On Hand	notes=2026-07-16
+r167	fits=Tractor B, BX, L, LX Series	part=BX6316	DESC=BX Thumb	SER=	status=On Hand	notes=2026-07-16
+r168	fits=Tractor B, BX, L, LX Series	part=LA1065A	DESC=G1496	SER=	status=On Hand	notes=
+r169	fits=Tractor B, BX, L, LX Series	part=AMXR6896	DESC=WGID#-22997 TIRES	SER=	status=On Hand	notes=
+r170	fits=Tractor B, BX, L, LX Series	part=AMXR6897	DESC=WGID#-22998 TIRES	SER=	status=On Hand	notes=
+r171	fits=Tractor B, BX, L, LX Series	part=BS20	DESC=2479384	SER=	status=Unclear - Date in Status Column	notes=
+r172	fits=Tractor B, BX, L, LX Series	part=BS30	DESC=2487368	SER=	status=On Hand	notes=
+r173	fits=Tractor B, BX, L, LX Series	part=BS30	DESC=2435178	SER=	status=On Hand	notes=
+r174	fits=Tractor B, BX, L, LX Series	part=QH05	DESC=2363991	SER=	status=On Hand	notes=
+r175	fits=Tractor B, BX, L, LX Series	part=QH05	DESC=2363992	SER=	status=On Hand	notes=
+r176	fits=Tractor B, BX, L, LX Series	part=QH05	DESC=2363989	SER=	status=On Hand	notes=
+r177	fits=Tractor B, BX, L, LX Series	part=QH16	DESC=2019143	SER=	status=Needs Review / Missing	notes=
+r178	fits=Tractor B, BX, L, LX Series	part=QH20	DESC=2430054 Cat II QA	SER=	status=On Hand	notes=
+r179	fits=Tractor B, BX, L, LX Series	part=BB1248	DESC=2478347	SER=	status=On Hand	notes=
+r180	fits=Tractor B, BX, L, LX Series	part=BB1248	DESC=2478346	SER=	status=Needs Review / Missing	notes=
+r181	fits=Tractor B, BX, L, LX Series	part=BB1248	DESC=2378486	SER=	status=Needs Review / Missing	notes=
+r182	fits=Tractor B, BX, L, LX Series	part=BB1254	DESC=2505378	SER=	status=On Hand	notes=
+r183	fits=Tractor B, BX, L, LX Series	part=BB1254	DESC=2505379	SER=	status=On Hand	notes=
+r184	fits=Tractor B, BX, L, LX Series	part=BB1260	DESC=2394519	SER=	status=On Hand	notes=
+r185	fits=Tractor B, BX, L, LX Series	part=BB1260	DESC=2456061	SER=	status=Unclear - Date in Status Column	notes=
+r186	fits=Tractor B, BX, L, LX Series	part=BB1260	DESC=2456062	SER=	status=Unclear - Date in Status Column	notes=
+r187	fits=Tractor B, BX, L, LX Series	part=BB1260	DESC=2032134	SER=	status=Unclear - Date in Status Column	notes=SEND TO ST GEORGE NEXT TRUCK
+r188	fits=Tractor B, BX, L, LX Series	part=BB1266	DESC=2489261	SER=	status=On Hand	notes=
+r189	fits=Tractor B, BX, L, LX Series	part=BB1266	DESC=2489262	SER=	status=On Hand	notes=
+r190	fits=Tractor B, BX, L, LX Series	part=RB0548	DESC=2553014	SER=	status=On Hand	notes=
+r191	fits=Tractor B, BX, L, LX Series	part=RB0548	DESC=2553013	SER=	status=On Hand	notes=
+r192	fits=Tractor B, BX, L, LX Series	part=RB0560	DESC=2450045	SER=	status=On Hand	notes=
+r193	fits=Tractor B, BX, L, LX Series	part=RB0560	DESC=2514491	SER=	status=On Hand	notes=
+r194	fits=Tractor B, BX, L, LX Series	part=RB0560	DESC=2514492	SER=	status=On Hand	notes=
+r195	fits=Tractor B, BX, L, LX Series	part=RB0560	DESC=2457324	SER=	status=On Hand	notes=
+r196	fits=Tractor B, BX, L, LX Series	part=BB2572	DESC=2487292	SER=	status=On Hand	notes=
+r197	fits=Tractor B, BX, L, LX Series	part=GS0548	DESC=2531934	SER=	status=Unclear - Date in Status Column	notes=
+r198	fits=Tractor B, BX, L, LX Series	part=GS0548	DESC=2531935	SER=	status=Unclear - Date in Status Column	notes=2026-07-13
+r199	fits=Tractor B, BX, L, LX Series	part=STB1596	DESC=2516676	SER=	status=Unclear - Date in Status Column	notes=
+r200	fits=Tractor B, BX, L, LX Series	part=sA10	DESC=2497299	SER=	status=Unclear - Date in Status Column	notes=
+r201	fits=Tractor B, BX, L, LX Series	part=SA10	DESC=2438595	SER=	status=On Hand	notes=
+r204	fits=Tractor B, BX, L, LX Series	part=RCR1260	DESC=2373843	SER=	status=On Hand	notes=
+r205	fits=Tractor B, BX, L, LX Series	part=RCR1272	DESC=2224368	SER=	status=Unclear - See Original Status	notes=
+r206	fits=Tractor B, BX, L, LX Series	part=RGR1274	DESC=2553927	SER=	status=On Hand	notes=
+r207	fits=Tractor B, BX, L, LX Series	part=RTA1258	DESC=2461665	SER=	status=On Hand	notes=
+r208	fits=Tractor B, BX, L, LX Series	part=RB1672	DESC=2338112	SER=	status=On Hand	notes=
+r209	fits=Tractor B, BX, L, LX Series	part=RB2684	DESC=2552464	SER=	status=On Hand	notes=
+r210	fits=Tractor B, BX, L, LX Series	part=RB2684	DESC=2552463	SER=	status=On Hand	notes=
+r212	fits=Tractor B, BX, L, LX Series	part=L2236	DESC=72" MX Loader BU	SER=	status=On Hand	notes=
+r213	fits=Tractor B, BX, L, LX Series	part=L2236	DESC=72" MX Loader BU	SER=	status=On Hand	notes=
+r214	fits=Tractor B, BX, L, LX Series	part=PD10-09	DESC=2514327	SER=	status=On Hand	notes=
+r215	fits=Tractor B, BX, L, LX Series	part=PD10-09	DESC=2514328	SER=	status=On Hand	notes=
+r216	fits=Tractor B, BX, L, LX Series	part=PD15	DESC=2489898	SER=	status=Sold	notes=
+r217	fits=Tractor B, BX, L, LX Series	part=PD15	DESC=2489899	SER=	status=On Hand	notes=
+r218	fits=Tractor B, BX, L, LX Series	part=PD15	DESC=2011747	SER=	status=On Hand	notes=
+r219	fits=Tractor B, BX, L, LX Series	part=HD25	DESC=2505177	SER=	status=On Hand	notes=
+r220	fits=Tractor B, BX, L, LX Series	part=BH70	DESC=B5709	SER=	status=On Hand	notes=BH1627 Mount, BT1951A BU, BH1976 Thumb, BX9468 Flip Pads
+r221	fits=Tractor B, BX, L, LX Series	part=BH77	DESC=G0473	SER=	status=On Hand	notes=BT1952A Bucket
+r222	fits=Tractor B, BX, L, LX Series	part=BH77	DESC=F8991	SER=	status=On Hand	notes=BT1951A & BT1952A Bu
+r223	fits=Tractor B, BX, L, LX Series	part=BH77	DESC=G0447	SER=	status=On Hand	notes=BH1976 Thumb, Bucket from another Inv.
+r224	fits=Tractor B, BX, L, LX Series	part=BH92	DESC=C6077	SER=	status=On Hand	notes=
+r225	fits=Tractor B, BX, L, LX Series	part=BH92	DESC=C5185	SER=	status=On Hand	notes=BH4982, BT300A
+r226	fits=Tractor B, BX, L, LX Series	part=Ell34&1136	DESC=NA	SER=	status=On Hand	notes=
+r227	fits=Tractor B, BX, L, LX Series	part=BH4988	DESC=subframe-E1891	SER=	status=On Hand	notes=
+r229	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD80LC	DESC=2382276	SER=	status=Unclear - Date in Status Column	notes=On Used SVL95 sn 33351
+r230	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD80LC	DESC=2382273	SER=	status=On Hand	notes=
+r231	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD80LC	DESC=2382271	SER=	status=On Hand	notes=
+r232	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD80LC	DESC=2382275	SER=	status=On Hand	notes=
+r233	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD80LC	DESC=2382274	SER=	status=On Hand	notes=
+r234	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD80LC	DESC=2382272	SER=	status=On Hand	notes=
+r238	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD80LC	DESC=	SER=	status=Unclear - Date in Status Column	notes=Installed on SVL110-10609
+r239	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD80LC	DESC=2381051	SER=	status=On Hand	notes=Installed on AP-HD80LC-2381051
+r240	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD80LC	DESC=2381039	SER=	status=On Hand	notes=
+r241	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2396788	SER=	status=On Hand	notes=
+r242	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2396790	SER=	status=On Hand	notes=
+r243	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2396651	SER=	status=On Hand	notes=
+r244	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2495541	SER=	status=On Hand	notes=
+r245	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2396787	SER=	status=On Hand	notes=
+r246	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2396789	SER=	status=On Hand	notes=
+r247	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2396652	SER=	status=On Hand	notes=
+r248	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2495542	SER=	status=On Hand	notes=
+r249	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2396934	SER=	status=On Hand	notes=
+r250	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2396933	SER=	status=On Hand	notes=
+r251	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2398588	SER=	status=On Hand	notes=
+r252	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2398595	SER=	status=On Hand	notes=Moveed over to: SSV75-45451
+r253	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2398596	SER=	status=On Hand	notes=Moved to SVL75-3HC-45509
+r254	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2441834	SER=	status=On Hand	notes=
+r255	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD74LC	DESC=2441833	SER=	status=On Hand	notes=
+r261	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-68LC	DESC=2529951	SER=	status=Unclear - Date in Status Column	notes=
+r262	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-68LC	DESC=2529952	SER=	status=Unclear - Date in Status Column	notes=
+r263	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD68LC	DESC=2381597	SER=	status=Unclear - See Original Status	notes=
+r266	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD68LC	DESC=2460092	SER=	status=On Hand	notes=Installed onto  SVL65-2 sn50952
+r267	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-HD68LC	DESC=2460091	SER=	status=On Hand	notes=Installed onto  SSV65-28720
+r268	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-CL142LC	DESC=42" SCL-Series Blade Bucket	SER=	status=Unclear - Date in Status Column	notes=PLEASE TRANSFER TO SANDY - JORDAN
+r270	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-CL236LC	DESC=No SN	SER=	status=Unclear - Date in Status Column	notes=
+r271	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL1242	DESC=2515434	SER=	status=On Hand	notes=
+r272	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL1242	DESC=2515433	SER=	status=On Hand	notes=
+r273	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL1242	DESC=2515435	SER=	status=On Hand	notes=
+r274	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL1242	DESC=2474616	SER=	status=Unclear - Date in Status Column	notes=
+r275	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL1242	DESC=2449972	SER=	status=On Hand	notes=
+r276	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL1242	DESC=2474617	SER=	status=Unclear - Date in Status Column	notes=
+r277	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL1242	DESC=2474618	SER=	status=Unclear - Date in Status Column	notes=
+r278	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL1242	DESC=2449973	SER=	status=On Hand	notes=
+r279	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL1242	DESC=2449974	SER=	status=On Hand	notes=
+r280	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL2042	DESC=2455268	SER=	status=Unclear - Date in Status Column	notes=
+r281	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL2042	DESC=2455269	SER=	status=On Hand	notes=
+r282	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL3048	DESC=2450076	SER=	status=Unclear - Date in Status Column	notes=
+r283	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL3048	DESC=2450077	SER=	status=Unclear - Date in Status Column	notes=
+r284	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=PFL3048	DESC=2450078	SER=	status=Unclear - Date in Status Column	notes=
+r285	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1190638K	SER=	status=On Hand	notes=
+r286	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1190640K	SER=	status=On Hand	notes=
+r287	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1190656K	SER=	status=On Hand	notes=
+r288	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1190657K	SER=	status=On Hand	notes=
+r289	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1190658K	SER=	status=On Hand	notes=
+r290	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1190639K	SER=	status=On Hand	notes=
+r291	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1189547K	SER=	status=Unclear - Date in Status Column	notes=
+r292	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1189546K	SER=	status=On Hand	notes=On Display in Showroom
+r293	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201700K	SER=	status=Unclear - Date in Status Column	notes=
+r294	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201701K	SER=	status=Unclear - Date in Status Column	notes=
+r295	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201702K	SER=	status=Unclear - Date in Status Column	notes=
+r296	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201697K	SER=	status=Unclear - Date in Status Column	notes=
+r297	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201698K	SER=	status=Unclear - Date in Status Column	notes=
+r298	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201699K	SER=	status=Unclear - Date in Status Column	notes=
+r299	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201688K	SER=	status=Unclear - Date in Status Column	notes=
+r300	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201689K	SER=	status=Unclear - Date in Status Column	notes=
+r301	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201690K	SER=	status=Unclear - Date in Status Column	notes=
+r302	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201577K	SER=	status=Unclear - Date in Status Column	notes=
+r303	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201578K	SER=	status=Unclear - Date in Status Column	notes=
+r304	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-PFL4648	DESC=1201579K	SER=	status=Unclear - Date in Status Column	notes=
+r305	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-SC6072	DESC=1208409K	SER=	status=Unclear - Date in Status Column	notes=
+r306	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-SRB1574	DESC=1139758K   Rock Bucket	SER=	status=Unclear - Date in Status Column	notes=Transferred to Sandy
+r307	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-SRB1572	DESC=1140541K	SER=	status=Unclear - Date in Status Column	notes=
+r308	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-SRB1572	DESC=1140542K	SER=	status=Unclear - Date in Status Column	notes=
+r310	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=SB60	DESC=60" SNOW BLOWER SN:40949	SER=	status=On Hand	notes=
+r311	fits=SSV65 / SSV75 / SVL65 / SVL75 / SVL97	part=AP-TH35	DESC=Tilt Hitch sn 1213172K	SER=	status=On Hand	notes=Sent E-Mail to let him know that it is here
+r313	fits=BOCE	part=B2372	DESC=WGID 24151	SER=	status=On Hand	notes=Take off of Invoice # 9001438733

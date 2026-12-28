@@ -1,0 +1,6530 @@
+{
+"tab1": [
+{
+"wg": 23769,
+"loc": "Sandy",
+"model": "05MDCG305290",
+"ser": "181653",
+"stk": "181653",
+"note": "",
+"hits": []
+},
+{
+"wg": 20685,
+"loc": "Sandy",
+"model": "10186",
+"ser": "10186",
+"stk": "10186",
+"note": "",
+"hits": []
+},
+{
+"wg": 19508,
+"loc": "Sandy",
+"model": "1CS9",
+"ser": "1CS9-1",
+"stk": "1CS9-1",
+"note": "",
+"hits": []
+},
+{
+"wg": 23719,
+"loc": "Sandy",
+"model": "55Z1",
+"ser": "27522JCB48Z",
+"stk": "CB48Z",
+"note": "Tracker issue IS-0109: 27522JCB48Z",
+"hits": [
+[
+"Issues",
+"IS-0109"
+]
+]
+},
+{
+"wg": 21194,
+"loc": "Sandy",
+"model": "76MDCG365291BN",
+"ser": "157683-2",
+"stk": "157683-2",
+"note": "",
+"hits": []
+},
+{
+"wg": 22959,
+"loc": "Sandy",
+"model": "77765",
+"ser": "250722203258",
+"stk": "03258A",
+"note": "Part is on our sheet (AT-0616 Sandy qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 24016,
+"loc": "Sandy",
+"model": "77860",
+"ser": "250605106833",
+"stk": "106833",
+"note": "Part is on our sheet (AT-0617 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 24017,
+"loc": "Sandy",
+"model": "77860",
+"ser": "250605106834",
+"stk": "106834",
+"note": "Part is on our sheet (AT-0617 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 24018,
+"loc": "Sandy",
+"model": "77860",
+"ser": "260505105399",
+"stk": "105399",
+"note": "Part is on our sheet (AT-0617 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 24019,
+"loc": "Sandy",
+"model": "77860",
+"ser": "260505105400",
+"stk": "105400",
+"note": "Part is on our sheet (AT-0617 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19687,
+"loc": "Sandy",
+"model": "901611",
+"ser": "1174643",
+"stk": "1174643",
+"note": "",
+"hits": []
+},
+{
+"wg": 22945,
+"loc": "Sandy",
+"model": "ALR6802",
+"ser": "ALR6802-1001",
+"stk": "ALR6802-1001",
+"note": "",
+"hits": []
+},
+{
+"wg": 22944,
+"loc": "Sandy",
+"model": "ALR8708A",
+"ser": "ALR8708A-1001",
+"stk": "ALR8708A-1001",
+"note": "",
+"hits": []
+},
+{
+"wg": 22356,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2458552",
+"stk": "2458552",
+"note": "Only in tracker as mounted-attachment text on EQ-0088 SVL75-3HCC KBCZ053CLS1M50111 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0088"
+]
+]
+},
+{
+"wg": 22366,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2363597",
+"stk": "2363597",
+"note": "Only in tracker as mounted-attachment text on EQ-0252 SVL75-3HFCC KBCZ053CHS1L48955 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0252"
+]
+]
+},
+{
+"wg": 22367,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2458542",
+"stk": "2458542",
+"note": "Only in tracker as mounted-attachment text on EQ-0238 SVL75-3HWCC KBCZ053CLS1G43944 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0238"
+]
+]
+},
+{
+"wg": 22372,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2458545",
+"stk": "2458545",
+"note": "Only in tracker as mounted-attachment text on EQ-0066 SVL75-3HCC KBCZ053CVS1M50915 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0066"
+]
+]
+},
+{
+"wg": 22373,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2458547",
+"stk": "2458547",
+"note": "Only in tracker as mounted-attachment text on EQ-0061 SSV75P KBCZ141CHRGJ42164 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0061"
+]
+]
+},
+{
+"wg": 22374,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2441899",
+"stk": "2441899",
+"note": "Only in tracker as mounted-attachment text on EQ-0307 SVL65-2SHCC KBCZ022CLSLM50727 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0307"
+]
+]
+},
+{
+"wg": 22378,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2442229",
+"stk": "2442229",
+"note": "",
+"hits": []
+},
+{
+"wg": 22379,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2398597",
+"stk": "2398597",
+"note": "Only in tracker as mounted-attachment text on EQ-0293 SSV75PHRC KBCZ141CCSGF43807 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0293"
+]
+]
+},
+{
+"wg": 22383,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2398598",
+"stk": "2398598",
+"note": "Only in tracker as mounted-attachment text on EQ-0292 SSV75PHRC KBCZ141CCSGF43894 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0292"
+]
+]
+},
+{
+"wg": 22384,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2442221",
+"stk": "2442221",
+"note": "Only in tracker as mounted-attachment text on EQ-0069 SVL75-3 KBCZ053CKS1D40803 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0069"
+]
+]
+},
+{
+"wg": 22391,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2398594",
+"stk": "2398594",
+"note": "",
+"hits": []
+},
+{
+"wg": 22392,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2441583",
+"stk": "2441583",
+"note": "Only in tracker as mounted-attachment text on EQ-0065 SVL75-3HCC KBCZ053CPS1M50231 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0065"
+]
+]
+},
+{
+"wg": 22393,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2441584",
+"stk": "2441584",
+"note": "Only in tracker as mounted-attachment text on EQ-0062 SSV75P KBCZ141CHSGJ44406 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0062"
+]
+]
+},
+{
+"wg": 23806,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2503177",
+"stk": "2503177",
+"note": "Only in tracker as mounted-attachment text on EQ-0079 SVL75-3HCC KBCZ053CPT1D54734 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0079"
+]
+]
+},
+{
+"wg": 23807,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2503176",
+"stk": "2503176",
+"note": "Only in tracker as mounted-attachment text on EQ-0068 SVL75-3HCC KBCZ053CAT1A51718 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0068"
+]
+]
+},
+{
+"wg": 23810,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2503160",
+"stk": "2503160",
+"note": "Only in tracker as mounted-attachment text on EQ-0063 SSV75P KBCZ141CJSGK44725 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0063"
+]
+]
+},
+{
+"wg": 23839,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2442223",
+"stk": "2442223",
+"note": "Only in tracker as mounted-attachment text on EQ-0221 SSV75HRC KBCZ141CHPJK33693 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0221"
+]
+]
+},
+{
+"wg": 23840,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2396935",
+"stk": "2396935",
+"note": "Only in tracker as mounted-attachment text on EQ-0234 SSV65P KBCZ131CCTGF29126 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0234"
+]
+]
+},
+{
+"wg": 23841,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2442225",
+"stk": "2442225",
+"note": "Only in tracker as mounted-attachment text on EQ-0250 SVL65-2SHCC KBCZ022CCTLE51711 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0250"
+]
+]
+},
+{
+"wg": 23843,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2442226",
+"stk": "2442226",
+"note": "Only in tracker as mounted-attachment text on EQ-0228 SSV75PHRC KBCZ141CETGA45137 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0228"
+]
+]
+},
+{
+"wg": 23844,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2441590",
+"stk": "2441590",
+"note": "Only in tracker as mounted-attachment text on EQ-0233 SSV75P KBCZ141CJTGC45507 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0233"
+]
+]
+},
+{
+"wg": 23845,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2503165",
+"stk": "2503165",
+"note": "Only in tracker as mounted-attachment text on EQ-0256 SVL75-3HCC KBCZ053CVS1M50297 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0256"
+]
+]
+},
+{
+"wg": 23846,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2441600",
+"stk": "2441600",
+"note": "Only in tracker as mounted-attachment text on EQ-0231 SSV75PHRC KBCZ141CCTGB45367 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0231"
+]
+]
+},
+{
+"wg": 23848,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2441589",
+"stk": "2441589",
+"note": "Only in tracker as mounted-attachment text on EQ-0230 SSV75PHRC KBCZ141CATGA45134 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0230"
+]
+]
+},
+{
+"wg": 23849,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2503187",
+"stk": "2503187",
+"note": "Only in tracker as mounted-attachment text on EQ-0242 SVL75-3HFCC KBCZ053CVS1K47605 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0242"
+]
+]
+},
+{
+"wg": 23850,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2441599",
+"stk": "2441599",
+"note": "Only in tracker as mounted-attachment text on EQ-0232 SSV75PHRC KBCZ141CTTGB45435 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0232"
+]
+]
+},
+{
+"wg": 23851,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2441591",
+"stk": "2441591",
+"note": "Only in tracker as mounted-attachment text on EQ-0255 SVL75-3HCC KBCZ053CKT1D54699 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0255"
+]
+]
+},
+{
+"wg": 23859,
+"loc": "Sandy",
+"model": "AP-HD74LC",
+"ser": "2442224",
+"stk": "2442224",
+"note": "Only in tracker as mounted-attachment text on EQ-0229 SSV75PHRC KBCZ141CLTGB45316 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0229"
+]
+]
+},
+{
+"wg": 22461,
+"loc": "Sandy",
+"model": "AP-HD74LT",
+"ser": "2458564",
+"stk": "2458564",
+"note": "",
+"hits": []
+},
+{
+"wg": 23480,
+"loc": "Sandy",
+"model": "AP-HD74LT",
+"ser": "AP-HD74LT-1002",
+"stk": "AP-HD74LT-1002",
+"note": "",
+"hits": []
+},
+{
+"wg": 21976,
+"loc": "Sandy",
+"model": "AP-HD80HC",
+"ser": "AP-HD80HC-1002",
+"stk": "AP-HD80HC-1002",
+"note": "",
+"hits": []
+},
+{
+"wg": 22336,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2397936",
+"stk": "2397936",
+"note": "Only in tracker as mounted-attachment text on EQ-0259 SVL97-3HFCC KBCZ065CES1M19012 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0259"
+]
+]
+},
+{
+"wg": 22339,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2397938",
+"stk": "2397938",
+"note": "Only in tracker as mounted-attachment text on EQ-0081 SVL97-3HCC KBCZ065CCT1D22608 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0081"
+]
+]
+},
+{
+"wg": 22341,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2397933",
+"stk": "2397933",
+"note": "Only in tracker as mounted-attachment text on EQ-0258 SVL97-3HFTCC KBCZ065CKT1C21590 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0258"
+]
+]
+},
+{
+"wg": 23793,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2396940",
+"stk": "2396940",
+"note": "Only in tracker as mounted-attachment text on EQ-0076 SVL97-3HFCC KBCZ065CCS1L18397 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0076"
+]
+]
+},
+{
+"wg": 23794,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2397992",
+"stk": "2397992",
+"note": "Only in tracker as mounted-attachment text on EQ-0083 SVL97-3HCC KBCZ065CPT1C21801 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0083"
+]
+]
+},
+{
+"wg": 23795,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2396937",
+"stk": "2396937",
+"note": "Only in tracker as mounted-attachment text on EQ-0078 SVL97-3HFCC KBCZ065CPT1C21524 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0078"
+]
+]
+},
+{
+"wg": 23796,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2396939",
+"stk": "2396939",
+"note": "Only in tracker as mounted-attachment text on EQ-0080 SVL97-3HFCC KBCZ065CLT1D22586 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0080"
+]
+]
+},
+{
+"wg": 23797,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2397991",
+"stk": "2397991",
+"note": "Only in tracker as mounted-attachment text on EQ-0082 SVL97-3HCC KBCZ065CKT1D22970 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0082"
+]
+]
+},
+{
+"wg": 23815,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2381590",
+"stk": "2381590",
+"note": "Only in tracker as mounted-attachment text on EQ-0087 SVL97-3HCC KBCZ065CHT1C21808 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0087"
+]
+]
+},
+{
+"wg": 23817,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2397984",
+"stk": "2397984",
+"note": "Only in tracker as mounted-attachment text on EQ-0085 SVL97-3HCC KBCZ065CPT1G24919 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0085"
+]
+]
+},
+{
+"wg": 23818,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2381589",
+"stk": "2381589",
+"note": "Only in tracker as mounted-attachment text on EQ-0086 SVL97-3HCC KBCZ065CPT1G24810 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0086"
+]
+]
+},
+{
+"wg": 24487,
+"loc": "Sandy",
+"model": "AP-HD80LC",
+"ser": "2397983",
+"stk": "2397983",
+"note": "Only in tracker as mounted-attachment text on EQ-0077 SVL97-3HFCC KBCZ065CTT1C21179 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0077"
+]
+]
+},
+{
+"wg": 17567,
+"loc": "Sandy",
+"model": "AP-PFL4648",
+"ser": "1149328K",
+"stk": "1149328K",
+"note": "",
+"hits": []
+},
+{
+"wg": 18095,
+"loc": "Sandy",
+"model": "AP-PFL4648",
+"ser": "1153851K",
+"stk": "1153851K",
+"note": "",
+"hits": []
+},
+{
+"wg": 19356,
+"loc": "Sandy",
+"model": "AP-PFL4648",
+"ser": "1174219K",
+"stk": "1174219K",
+"note": "",
+"hits": []
+},
+{
+"wg": 22320,
+"loc": "Sandy",
+"model": "AP-PFL4648",
+"ser": "1190654K",
+"stk": "1190654K",
+"note": "",
+"hits": []
+},
+{
+"wg": 22327,
+"loc": "Sandy",
+"model": "AP-PFL4648",
+"ser": "1190643K",
+"stk": "1190643K",
+"note": "",
+"hits": []
+},
+{
+"wg": 21945,
+"loc": "Sandy",
+"model": "AP-PFL5660",
+"ser": "1195667K",
+"stk": "1195667K",
+"note": "",
+"hits": []
+},
+{
+"wg": 18251,
+"loc": "Sandy",
+"model": "AP-SBL2574",
+"ser": "1159657K",
+"stk": "1159657K",
+"note": "Tracker issue IS-0102: 1159657K",
+"hits": [
+[
+"Issues",
+"IS-0102"
+]
+]
+},
+{
+"wg": 24492,
+"loc": "Sandy",
+"model": "AP-SC2560",
+"ser": "1217148K",
+"stk": "1217148K",
+"note": "",
+"hits": []
+},
+{
+"wg": 23903,
+"loc": "Sandy",
+"model": "APEA20",
+"ser": "1217456K",
+"stk": "1217456K",
+"note": "",
+"hits": []
+},
+{
+"wg": 21854,
+"loc": "Sandy",
+"model": "APHD68LC",
+"ser": "2440410",
+"stk": "2440410",
+"note": "Only in tracker as mounted-attachment text on EQ-0264 SVL65-2HC KBCZ021CKSLJ39891 (Springville); Also written in mounted attachments on EQ-0303: 'AP-HD68LC-2440410'",
+"hits": [
+[
+"Equipment",
+"EQ-0264"
+],
+[
+"Equipment",
+"EQ-0303"
+]
+]
+},
+{
+"wg": 19609,
+"loc": "Sandy",
+"model": "APHD74LC",
+"ser": "2166329",
+"stk": "2166329",
+"note": "",
+"hits": []
+},
+{
+"wg": 21466,
+"loc": "Sandy",
+"model": "APHD74LC",
+"ser": "2380394",
+"stk": "AP-HD74LC-100-R6",
+"note": "",
+"hits": []
+},
+{
+"wg": 21467,
+"loc": "Sandy",
+"model": "APHD74LC",
+"ser": "2380392",
+"stk": "2380392",
+"note": "Only in tracker as mounted-attachment text on EQ-0225 SSV75PHRC KBCZ141CCSGJ44375 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0225"
+]
+]
+},
+{
+"wg": 20043,
+"loc": "Sandy",
+"model": "APHD80LC",
+"ser": "2166294",
+"stk": "2166294",
+"note": "Only in tracker as mounted-attachment text on EQ-0302 SSV75P KBCZ141CCSGF43877 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0302"
+]
+]
+},
+{
+"wg": 21369,
+"loc": "Sandy",
+"model": "APHD80LC",
+"ser": "2381036",
+"stk": "2381036",
+"note": "Only in tracker as mounted-attachment text on EQ-0075 SVL97-3HFTCC KBCZ065CCT1B20853 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0075"
+]
+]
+},
+{
+"wg": 20224,
+"loc": "Sandy",
+"model": "B2276",
+"ser": "B2776-1000",
+"stk": "B2776-1000",
+"note": "",
+"hits": []
+},
+{
+"wg": 23785,
+"loc": "Sandy",
+"model": "B4573",
+"ser": "B4573-19251201",
+"stk": "B4573-19251201",
+"note": "Part is on our sheet (AT-0381 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 24467,
+"loc": "Sandy",
+"model": "BB2572",
+"ser": "2551482",
+"stk": "2551482",
+"note": "",
+"hits": []
+},
+{
+"wg": 22995,
+"loc": "Sandy",
+"model": "BR510",
+"ser": "BR510-1001",
+"stk": "BR510-1001",
+"note": "",
+"hits": []
+},
+{
+"wg": 22996,
+"loc": "Sandy",
+"model": "BR510",
+"ser": "BR510-1002",
+"stk": "BR510-1002",
+"note": "",
+"hits": []
+},
+{
+"wg": 19104,
+"loc": "Sandy",
+"model": "BS50",
+"ser": "2294593",
+"stk": "2294593",
+"note": "",
+"hits": []
+},
+{
+"wg": 24479,
+"loc": "Sandy",
+"model": "BT1951",
+"ser": "BH1951A-1001",
+"stk": "BH1951A-1001",
+"note": "",
+"hits": []
+},
+{
+"wg": 19843,
+"loc": "Sandy",
+"model": "BT2416",
+"ser": "BT2416-101",
+"stk": "BT2416-101",
+"note": "",
+"hits": []
+},
+{
+"wg": 17473,
+"loc": "Sandy",
+"model": "BX2411",
+"ser": "BX2411-2",
+"stk": "BX2411-2",
+"note": "",
+"hits": []
+},
+{
+"wg": 23698,
+"loc": "Sandy",
+"model": "BX6315",
+"ser": "BX6315-1001",
+"stk": "BX6315-1001",
+"note": "",
+"hits": []
+},
+{
+"wg": 22212,
+"loc": "Sandy",
+"model": "BX8064A",
+"ser": "BX8064A-1925111",
+"stk": "BX8064A-1925111",
+"note": "Part is on our sheet (AT-0427 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 17476,
+"loc": "Sandy",
+"model": "E1123",
+"ser": "E1123-4",
+"stk": "E1123-4",
+"note": "",
+"hits": []
+},
+{
+"wg": 17477,
+"loc": "Sandy",
+"model": "E1123",
+"ser": "E1123-5",
+"stk": "E1123-5",
+"note": "",
+"hits": []
+},
+{
+"wg": 17478,
+"loc": "Sandy",
+"model": "E1123",
+"ser": "E1123-6",
+"stk": "E1123-6",
+"note": "",
+"hits": []
+},
+{
+"wg": 17479,
+"loc": "Sandy",
+"model": "E1123",
+"ser": "E1123-7",
+"stk": "E1123-7",
+"note": "",
+"hits": []
+},
+{
+"wg": 23996,
+"loc": "Sandy",
+"model": "E1133",
+"ser": "E1133-2026673",
+"stk": "E1133-2026673",
+"note": "Part is on our sheet (AT-0430 Sandy qty 3) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 22199,
+"loc": "Sandy",
+"model": "F5212A",
+"ser": "F5212A-1925101",
+"stk": "F5212A-1925101",
+"note": "Part is on our sheet (AT-0438 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 22168,
+"loc": "Sandy",
+"model": "F5311",
+"ser": "F5311-1925105",
+"stk": "F5311-1925105",
+"note": "Part is on our sheet (AT-0443 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19426,
+"loc": "Sandy",
+"model": "FCM-59",
+"ser": "B3883",
+"stk": "B3883",
+"note": "",
+"hits": []
+},
+{
+"wg": 19465,
+"loc": "Sandy",
+"model": "FCM-59",
+"ser": "B3709",
+"stk": "B3709",
+"note": "",
+"hits": []
+},
+{
+"wg": 21958,
+"loc": "Sandy",
+"model": "FH2510",
+"ser": "FH2510-192585",
+"stk": "FH2510-192585",
+"note": "Part is on our sheet (AT-0450 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 24493,
+"loc": "Sandy",
+"model": "GS1572",
+"ser": "2564135",
+"stk": "2564135",
+"note": "",
+"hits": []
+},
+{
+"wg": 21761,
+"loc": "Sandy",
+"model": null,
+"ser": "TL1810-101",
+"stk": "TL1810-101",
+"note": "",
+"hits": []
+},
+{
+"wg": 20215,
+"loc": "Sandy",
+"model": "K6164",
+"ser": "K6164-1000",
+"stk": "K6164-1000",
+"note": "",
+"hits": []
+},
+{
+"wg": 23782,
+"loc": "Sandy",
+"model": "K6707",
+"ser": "K6707-2026551",
+"stk": "K6707-2026551",
+"note": "Part is on our sheet (AT-0453 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 23784,
+"loc": "Sandy",
+"model": "K6707",
+"ser": "K6707-2026552",
+"stk": "K6707-2026552",
+"note": "Part is on our sheet (AT-0453 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 21943,
+"loc": "Sandy",
+"model": "K6748",
+"ser": "K6748-1925877",
+"stk": "K6748-1925877",
+"note": "Part is on our sheet (AT-0455 Sandy qty 2) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 20024,
+"loc": "Sandy",
+"model": "K7130",
+"ser": "K7130-110",
+"stk": "K7130-110",
+"note": "",
+"hits": []
+},
+{
+"wg": 24283,
+"loc": "Sandy",
+"model": "K7131",
+"ser": "K7131-3004",
+"stk": "K7131-3004",
+"note": "",
+"hits": []
+},
+{
+"wg": 24284,
+"loc": "Sandy",
+"model": "K7131",
+"ser": "K7131-3005",
+"stk": "K7131-3005",
+"note": "",
+"hits": []
+},
+{
+"wg": 24285,
+"loc": "Sandy",
+"model": "K7131",
+"ser": "K7131-3006",
+"stk": "K7131-3006",
+"note": "",
+"hits": []
+},
+{
+"wg": 24286,
+"loc": "Sandy",
+"model": "K7131",
+"ser": "K7131-3007",
+"stk": "K7131-3007",
+"note": "",
+"hits": []
+},
+{
+"wg": 24287,
+"loc": "Sandy",
+"model": "K7131",
+"ser": "K7131-3008",
+"stk": "K7131-3008",
+"note": "",
+"hits": []
+},
+{
+"wg": 24288,
+"loc": "Sandy",
+"model": "K7131",
+"ser": "K7131-3009",
+"stk": "K7131-3009",
+"note": "",
+"hits": []
+},
+{
+"wg": 24289,
+"loc": "Sandy",
+"model": "K7131",
+"ser": "K7131-3010",
+"stk": "K7131-3010",
+"note": "",
+"hits": []
+},
+{
+"wg": 24290,
+"loc": "Sandy",
+"model": "K7131",
+"ser": "K7131-3011",
+"stk": "K7131-3011",
+"note": "",
+"hits": []
+},
+{
+"wg": 18785,
+"loc": "Sandy",
+"model": "K7171",
+"ser": "K7171",
+"stk": "K7171",
+"note": "",
+"hits": []
+},
+{
+"wg": 19937,
+"loc": "Sandy",
+"model": "K7252",
+"ser": "K7252-108",
+"stk": "K7252-108",
+"note": "Part is on our sheet (AT-0826 St. George qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19938,
+"loc": "Sandy",
+"model": "K7252",
+"ser": "K7252-1001",
+"stk": "K7252-1001",
+"note": "Part is on our sheet (AT-0826 St. George qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 21794,
+"loc": "Sandy",
+"model": "K7252",
+"ser": "K7252-1002",
+"stk": "K7252-1002",
+"note": "Part is on our sheet (AT-0826 St. George qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19941,
+"loc": "Sandy",
+"model": "K7254",
+"ser": "K7254-107",
+"stk": "K7254-107",
+"note": "Part is on our sheet (AT-0694 Springville qty 1, AT-0695 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19942,
+"loc": "Sandy",
+"model": "K7254",
+"ser": "K7254-108",
+"stk": "K7254-108",
+"note": "Part is on our sheet (AT-0694 Springville qty 1, AT-0695 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19943,
+"loc": "Sandy",
+"model": "K7254",
+"ser": "K7254-109",
+"stk": "K7254-109",
+"note": "Part is on our sheet (AT-0694 Springville qty 1, AT-0695 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19944,
+"loc": "Sandy",
+"model": "K7254",
+"ser": "K7254-110",
+"stk": "K7254-110",
+"note": "Part is on our sheet (AT-0694 Springville qty 1, AT-0695 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19945,
+"loc": "Sandy",
+"model": "K7254",
+"ser": "K7254-111",
+"stk": "K7254-111",
+"note": "Part is on our sheet (AT-0694 Springville qty 1, AT-0695 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 21795,
+"loc": "Sandy",
+"model": "K7254",
+"ser": "K7254-112",
+"stk": "K7254-112",
+"note": "Part is on our sheet (AT-0694 Springville qty 1, AT-0695 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19817,
+"loc": "Sandy",
+"model": "K7255",
+"ser": "K7255-101",
+"stk": "K7255-101",
+"note": "",
+"hits": []
+},
+{
+"wg": 19982,
+"loc": "Sandy",
+"model": "K7255",
+"ser": "K7255-102",
+"stk": "K7255-102",
+"note": "",
+"hits": []
+},
+{
+"wg": 19790,
+"loc": "Sandy",
+"model": "K7262",
+"ser": "K7262-103",
+"stk": "K7262-103",
+"note": "Part is on our sheet (AT-0691 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19791,
+"loc": "Sandy",
+"model": "K7262",
+"ser": "K7262-104",
+"stk": "K7262-104",
+"note": "Part is on our sheet (AT-0691 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19792,
+"loc": "Sandy",
+"model": "K7262",
+"ser": "K7262-105",
+"stk": "K7262-105",
+"note": "Part is on our sheet (AT-0691 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19793,
+"loc": "Sandy",
+"model": "K7262",
+"ser": "K7262-106",
+"stk": "K7262-106",
+"note": "Part is on our sheet (AT-0691 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19794,
+"loc": "Sandy",
+"model": "K7262",
+"ser": "K7262-107",
+"stk": "K7262-107",
+"note": "Part is on our sheet (AT-0691 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19979,
+"loc": "Sandy",
+"model": "K7262",
+"ser": "K7262-108",
+"stk": "K7262-108",
+"note": "Part is on our sheet (AT-0691 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19980,
+"loc": "Sandy",
+"model": "K7262",
+"ser": "K7262-109",
+"stk": "K7262-109",
+"note": "Part is on our sheet (AT-0691 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 19981,
+"loc": "Sandy",
+"model": "K7262",
+"ser": "K7262-110",
+"stk": "K7262-110",
+"note": "Part is on our sheet (AT-0691 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 22741,
+"loc": "Sandy",
+"model": "K7402",
+"ser": "K7402-4005",
+"stk": "K7402-4005",
+"note": "Only in tracker as mounted-attachment text on EQ-0024 KX080-5R3A KBCDZ85CTT3B13807 (Sandy); Also written in mounted attachments on EQ-0025: 'NO DCU DONT SELL K7405-5003, k7402-4005, K7429-4005'",
+"hits": [
+[
+"Equipment",
+"EQ-0024"
+],
+[
+"Equipment",
+"EQ-0025"
+]
+]
+},
+{
+"wg": 22744,
+"loc": "Sandy",
+"model": "K7402",
+"ser": "K7402-4002",
+"stk": "K7402-4002",
+"note": "Part is on our sheet (AT-0774 Springville qty 1, AT-0775 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 23546,
+"loc": "Sandy",
+"model": "K7402",
+"ser": "K7426-5001",
+"stk": "K7426-5001",
+"note": "Serial appears more than once in RIMSS; Part is on our sheet (AT-0774 Springville qty 1, AT-0775 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted; Same ID as our AT-0216, which is already matched to RIMSS WGID 23558 - RIMSS has one more unit than our row; ID also appears on our Attachments AT-0216 (Serial / ID (raw)): 'K7426-5001' - not the same unit by part/location rules, check",
+"hits": [
+[
+"Attachments",
+"AT-0216"
+]
+]
+},
+{
+"wg": 23547,
+"loc": "Sandy",
+"model": "K7402",
+"ser": "K7426-5002",
+"stk": "K7426-5002",
+"note": "Serial appears more than once in RIMSS; Part is on our sheet (AT-0774 Springville qty 1, AT-0775 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted; Same ID as our AT-0217, which is already matched to RIMSS WGID 23559 - RIMSS has one more unit than our row; ID also appears on our Attachments AT-0217 (Serial / ID (raw)): 'K7426-5002' - not the same unit by part/location rules, check",
+"hits": [
+[
+"Attachments",
+"AT-0217"
+]
+]
+},
+{
+"wg": 23548,
+"loc": "Sandy",
+"model": "K7402",
+"ser": "K7426-5003",
+"stk": "K7426-5003",
+"note": "Serial appears more than once in RIMSS; Part is on our sheet (AT-0774 Springville qty 1, AT-0775 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted; Same ID as our AT-0218, which is already matched to RIMSS WGID 23560 - RIMSS has one more unit than our row; ID also appears on our Attachments AT-0218 (Serial / ID (raw)): 'K7426-5003' - not the same unit by part/location rules, check",
+"hits": [
+[
+"Attachments",
+"AT-0218"
+]
+]
+},
+{
+"wg": 23549,
+"loc": "Sandy",
+"model": "K7402",
+"ser": "K7426-5004",
+"stk": "K7426-5004",
+"note": "Part is on our sheet (AT-0774 Springville qty 1, AT-0775 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 22733,
+"loc": "Sandy",
+"model": "K7405",
+"ser": "K7405-4004",
+"stk": "K7405-4004",
+"note": "Only in tracker as mounted-attachment text on EQ-0042 KX080-5 KBCDZ85CTT3B13757 (Sandy); Tracker issue IS-0051: Date-In held 'DCU6770-866226066480595 , K7405-4004 , K7402-5003' instead of a date; that text was moved to Notes and Date-In left blank.",
+"hits": [
+[
+"Equipment",
+"EQ-0042"
+],
+[
+"Issues",
+"IS-0051"
+]
+]
+},
+{
+"wg": 22734,
+"loc": "Sandy",
+"model": "K7405",
+"ser": "K7405-4005",
+"stk": "K7405-4005",
+"note": "Only in tracker as mounted-attachment text on EQ-0024 KX080-5R3A KBCDZ85CTT3B13807 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0024"
+]
+]
+},
+{
+"wg": 22735,
+"loc": "Sandy",
+"model": "K7405",
+"ser": "K7405-4006",
+"stk": "K7405-4006",
+"note": "Only in tracker as mounted-attachment text on EQ-0023 KX080-5R3A KBCDZ85CKT3C13862 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0023"
+]
+]
+},
+{
+"wg": 23555,
+"loc": "Sandy",
+"model": "K7405",
+"ser": "K7405-5003",
+"stk": "K7405-5003",
+"note": "Only in tracker as mounted-attachment text on EQ-0025 KX080-5R3A KBCDZ85CCT3B13806 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0025"
+]
+]
+},
+{
+"wg": 23556,
+"loc": "Sandy",
+"model": "K7405",
+"ser": "K7405-5001",
+"stk": "K7405-5001",
+"note": "Only in tracker as mounted-attachment text on EQ-0022 KX080-5R3A KBCDZ85CPT3C13861 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0022"
+]
+]
+},
+{
+"wg": 22025,
+"loc": "Sandy",
+"model": "K7426",
+"ser": "K7426-2001",
+"stk": "K7426-2001",
+"note": "",
+"hits": []
+},
+{
+"wg": 22911,
+"loc": "Sandy",
+"model": "K7426",
+"ser": "K7426-3001-RETNAL",
+"stk": "K7426-3001 - RENTAL",
+"note": "",
+"hits": []
+},
+{
+"wg": 23047,
+"loc": "Sandy",
+"model": "K7426",
+"ser": "K7426-4002",
+"stk": "K7426-4002",
+"note": "",
+"hits": []
+},
+{
+"wg": 23338,
+"loc": "Sandy",
+"model": "K7426",
+"ser": "K7426-1000SP",
+"stk": "K7426-1000SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23339,
+"loc": "Sandy",
+"model": "K7426",
+"ser": "K7426-1001SP",
+"stk": "K7426-1001SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23561,
+"loc": "Sandy",
+"model": "K7426",
+"ser": "K7426-5000",
+"stk": "K7426-5000",
+"note": "",
+"hits": []
+},
+{
+"wg": 22878,
+"loc": "Sandy",
+"model": "K7427",
+"ser": "K7427-3000",
+"stk": "K7427-3000",
+"note": "Part is on our sheet (AT-0219 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 22879,
+"loc": "Sandy",
+"model": "K7427",
+"ser": "K7427-3001",
+"stk": "K7427-3001",
+"note": "Only in tracker as mounted-attachment text on EQ-0042 KX080-5 KBCDZ85CTT3B13757 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0042"
+]
+]
+},
+{
+"wg": 19795,
+"loc": "Sandy",
+"model": "K7428",
+"ser": "K7428-101",
+"stk": "K7428-101",
+"note": "",
+"hits": []
+},
+{
+"wg": 19796,
+"loc": "Sandy",
+"model": "K7428",
+"ser": "K7428-102",
+"stk": "K7428-102",
+"note": "",
+"hits": []
+},
+{
+"wg": 22818,
+"loc": "Sandy",
+"model": "K7429",
+"ser": "K7429 - 3004",
+"stk": "K7429 - 3004",
+"note": "Part is on our sheet (AT-0221 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 23054,
+"loc": "Sandy",
+"model": "K7429",
+"ser": "K7429-4005",
+"stk": "K7429-4005",
+"note": "Only in tracker as mounted-attachment text on EQ-0025 KX080-5R3A KBCDZ85CCT3B13806 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0025"
+]
+]
+},
+{
+"wg": 23055,
+"loc": "Sandy",
+"model": "K7429",
+"ser": "K7429-4006",
+"stk": "K7429-4006",
+"note": "Part is on our sheet (AT-0221 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 23341,
+"loc": "Sandy",
+"model": "K7429",
+"ser": "K7429-1001SP",
+"stk": "K7429-1001SP",
+"note": "Part is on our sheet (AT-0221 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 22027,
+"loc": "Sandy",
+"model": "K7441",
+"ser": "K7441-2001",
+"stk": "K7441-2001",
+"note": "",
+"hits": []
+},
+{
+"wg": 20026,
+"loc": "Sandy",
+"model": "K7545",
+"ser": "K7545-102",
+"stk": "K7545-102",
+"note": "Part is on our sheet (AT-0459 Sandy qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 20027,
+"loc": "Sandy",
+"model": "K7545",
+"ser": "K7545-103",
+"stk": "K7545-103",
+"note": "Part is on our sheet (AT-0459 Sandy qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 21759,
+"loc": "Sandy",
+"model": "K7545",
+"ser": "K7545-104",
+"stk": "K7545-104",
+"note": "Part is on our sheet (AT-0459 Sandy qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 20019,
+"loc": "Sandy",
+"model": "K7759",
+"ser": "K7759-101",
+"stk": "K7759-101",
+"note": "",
+"hits": []
+},
+{
+"wg": 24345,
+"loc": "Sandy",
+"model": "K7870",
+"ser": "K7870-6009",
+"stk": "K7870-6009",
+"note": "Only in tracker as mounted-attachment text on EQ-0035 KX040-5R1A KBCDZ18CHT3F18502 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0035"
+]
+]
+},
+{
+"wg": 24365,
+"loc": "Sandy",
+"model": "K7870",
+"ser": "K7870-7009",
+"stk": "K7870-7009",
+"note": "Only in tracker as mounted-attachment text on EQ-0037 KX040-5R1A KBCDZ18CVT3D17467 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0037"
+]
+]
+},
+{
+"wg": 23157,
+"loc": "Sandy",
+"model": "K7872",
+"ser": "K7872-4011",
+"stk": "K7872-4011",
+"note": "",
+"hits": []
+},
+{
+"wg": 23530,
+"loc": "Sandy",
+"model": "K7872",
+"ser": "K7872-5002",
+"stk": "K7872-5002",
+"note": "",
+"hits": []
+},
+{
+"wg": 23535,
+"loc": "Sandy",
+"model": "K7872",
+"ser": "K7872-5007",
+"stk": "K7872-5007",
+"note": "Only in tracker as mounted-attachment text on EQ-0267 U35-4R3A 27791 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0267"
+]
+]
+},
+{
+"wg": 24217,
+"loc": "Sandy",
+"model": "K7872A",
+"ser": "K7872A-17482",
+"stk": "K7872A-17482",
+"note": "",
+"hits": []
+},
+{
+"wg": 23544,
+"loc": "Sandy",
+"model": "K7873",
+"ser": "K7873-1000",
+"stk": "K7873-1000",
+"note": "",
+"hits": []
+},
+{
+"wg": 23545,
+"loc": "Sandy",
+"model": "K7873",
+"ser": "K7873-1001",
+"stk": "K7873-1001",
+"note": "",
+"hits": []
+},
+{
+"wg": 24218,
+"loc": "Sandy",
+"model": "K7874",
+"ser": "K7874A-17482",
+"stk": "K7874A-17482",
+"note": "Part is on our sheet (AT-0144 Sandy qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 23073,
+"loc": "Sandy",
+"model": "K7875",
+"ser": "K7875-5017",
+"stk": "K7875-5017",
+"note": "",
+"hits": []
+},
+{
+"wg": 23081,
+"loc": "Sandy",
+"model": "K7875",
+"ser": "K7875-5025",
+"stk": "K7875-5025",
+"note": "",
+"hits": []
+},
+{
+"wg": 24118,
+"loc": "Sandy",
+"model": "K7875",
+"ser": "K7875-6001",
+"stk": "K7875-6001",
+"note": "Only in tracker as mounted-attachment text on EQ-0182 KX030-4R1 KBCGN12CJTZB42049 (Springville); Also written in mounted attachments on EQ-0214: 'K7875-6001 K7910-1005SP / K7870-5015'",
+"hits": [
+[
+"Equipment",
+"EQ-0182"
+],
+[
+"Equipment",
+"EQ-0214"
+]
+]
+},
+{
+"wg": 21053,
+"loc": "Sandy",
+"model": "K7876",
+"ser": "K7876-2000",
+"stk": "K7876-2000",
+"note": "",
+"hits": []
+},
+{
+"wg": 21055,
+"loc": "Sandy",
+"model": "K7876",
+"ser": "K7876-2002",
+"stk": "K7876-2002",
+"note": "",
+"hits": []
+},
+{
+"wg": 23037,
+"loc": "Sandy",
+"model": "K7877",
+"ser": "K7877-5002",
+"stk": "K7877-5002",
+"note": "",
+"hits": []
+},
+{
+"wg": 23039,
+"loc": "Sandy",
+"model": "K7877",
+"ser": "K7877-5004",
+"stk": "K7877-5004",
+"note": "",
+"hits": []
+},
+{
+"wg": 23040,
+"loc": "Sandy",
+"model": "K7877",
+"ser": "K7877-5005",
+"stk": "K7877-5005",
+"note": "",
+"hits": []
+},
+{
+"wg": 23041,
+"loc": "Sandy",
+"model": "K7877",
+"ser": "K7877-5006",
+"stk": "K7877-5006",
+"note": "",
+"hits": []
+},
+{
+"wg": 23042,
+"loc": "Sandy",
+"model": "K7877",
+"ser": "K7877-5007",
+"stk": "K7877-5007- RENTAL",
+"note": "",
+"hits": []
+},
+{
+"wg": 22776,
+"loc": "Sandy",
+"model": "K7910",
+"ser": "K7910-7019",
+"stk": "K7910-7019",
+"note": "",
+"hits": []
+},
+{
+"wg": 24425,
+"loc": "Sandy",
+"model": "K7910",
+"ser": "K7910B-9006",
+"stk": "K7910B-9006",
+"note": "Only in tracker as mounted-attachment text on EQ-0035 KX040-5R1A KBCDZ18CHT3F18502 (Sandy)",
+"hits": []
+},
+{
+"wg": 24426,
+"loc": "Sandy",
+"model": "K7910",
+"ser": "K7910B-9007",
+"stk": "K7910B-9007",
+"note": "Only in tracker as mounted-attachment text on EQ-0037 KX040-5R1A KBCDZ18CVT3D17467 (Sandy)",
+"hits": []
+},
+{
+"wg": 24428,
+"loc": "Sandy",
+"model": "K7910",
+"ser": "K7910B-9009",
+"stk": "K7910B-9009",
+"note": "Only in tracker as mounted-attachment text on EQ-0039 KX040-5R1A KBCDZ18CKT3D17500 (Sandy)",
+"hits": []
+},
+{
+"wg": 23979,
+"loc": "Sandy",
+"model": "K7911",
+"ser": "K7911-2026703",
+"stk": "K7911-2026703",
+"note": "",
+"hits": []
+},
+{
+"wg": 24098,
+"loc": "Sandy",
+"model": "K7911",
+"ser": "K7911-184008-30090-4",
+"stk": "K7911-184008-30090-4",
+"note": "",
+"hits": []
+},
+{
+"wg": 24099,
+"loc": "Sandy",
+"model": "K7911",
+"ser": "K7911-184008-30090-5",
+"stk": "K7911-184008-30090-5",
+"note": "",
+"hits": []
+},
+{
+"wg": 24100,
+"loc": "Sandy",
+"model": "K7911",
+"ser": "K7911-184008-30090-6",
+"stk": "K7911-184008-30090-6",
+"note": "",
+"hits": []
+},
+{
+"wg": 24163,
+"loc": "Sandy",
+"model": "K7911",
+"ser": "K7911-2000",
+"stk": "K7911-2000",
+"note": "",
+"hits": []
+},
+{
+"wg": 24439,
+"loc": "Sandy",
+"model": "K7911",
+"ser": "K7911-184785-1000-1",
+"stk": "K7911-184785-1000-1",
+"note": "",
+"hits": []
+},
+{
+"wg": 24440,
+"loc": "Sandy",
+"model": "K7911",
+"ser": "K7911-184785-1000-2",
+"stk": "K7911-184785-1000-2",
+"note": "",
+"hits": []
+},
+{
+"wg": 24441,
+"loc": "Sandy",
+"model": "K7911",
+"ser": "K7911-184785-1000-3",
+"stk": "K7911-184785-1000-3",
+"note": "",
+"hits": []
+},
+{
+"wg": 22723,
+"loc": "Sandy",
+"model": "K7915",
+"ser": "K7915-3000",
+"stk": "K7915-3000",
+"note": "Part is on our sheet (AT-0697 Springville qty 1, AT-0698 Springville qty 1, AT-0699 Springville qty 1, AT-0700 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 22724,
+"loc": "Sandy",
+"model": "K7915",
+"ser": "K7915-3001",
+"stk": "K7915-3001",
+"note": "Part is on our sheet (AT-0697 Springville qty 1, AT-0698 Springville qty 1, AT-0699 Springville qty 1, AT-0700 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 22725,
+"loc": "Sandy",
+"model": "K7915",
+"ser": "K7915-3002",
+"stk": "K7915-3002",
+"note": "Only in tracker as mounted-attachment text on EQ-0029 U55-5 KBCDZ57CKT3D16131 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0029"
+]
+]
+},
+{
+"wg": 22726,
+"loc": "Sandy",
+"model": "K7915",
+"ser": "K7915-3004",
+"stk": "K7915-3004",
+"note": "Part is on our sheet (AT-0697 Springville qty 1, AT-0698 Springville qty 1, AT-0699 Springville qty 1, AT-0700 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 22727,
+"loc": "Sandy",
+"model": "K7915",
+"ser": "K7915-3005",
+"stk": "K7915-3005",
+"note": "Only in tracker as mounted-attachment text on EQ-0028 U55-5 KBCDZ57CCT3C16095 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0028"
+]
+]
+},
+{
+"wg": 22730,
+"loc": "Sandy",
+"model": "K7915",
+"ser": "K7915-3003",
+"stk": "K7915-3003",
+"note": "Only in tracker as mounted-attachment text on EQ-0030 U55-5 KBCDZ57CCT3D16125 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0030"
+]
+]
+},
+{
+"wg": 21576,
+"loc": "Sandy",
+"model": "K7917",
+"ser": "K7917-3003",
+"stk": "K7917-3003",
+"note": "",
+"hits": []
+},
+{
+"wg": 21577,
+"loc": "Sandy",
+"model": "K7917",
+"ser": "K7917-3004",
+"stk": "K7917-3004",
+"note": "",
+"hits": []
+},
+{
+"wg": 22644,
+"loc": "Sandy",
+"model": "K7917",
+"ser": "K7917-3005",
+"stk": "K7917-3005",
+"note": "",
+"hits": []
+},
+{
+"wg": 23317,
+"loc": "Sandy",
+"model": "K7917",
+"ser": "K7917-1005SP",
+"stk": "K7917-1005SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23318,
+"loc": "Sandy",
+"model": "K7917",
+"ser": "K7917-1004SP",
+"stk": "K7917-1004SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23319,
+"loc": "Sandy",
+"model": "K7917",
+"ser": "K7917-1003SP",
+"stk": "K7917-1003SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23320,
+"loc": "Sandy",
+"model": "K7917",
+"ser": "K7917-1002SP",
+"stk": "K7917-1002SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23335,
+"loc": "Sandy",
+"model": "K7918",
+"ser": "k7918-1001SP",
+"stk": "k7918-1001SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 20247,
+"loc": "Sandy",
+"model": "K7918C",
+"ser": "K7918-1000",
+"stk": "K7918-1000",
+"note": "",
+"hits": []
+},
+{
+"wg": 20248,
+"loc": "Sandy",
+"model": "K7918C",
+"ser": "K7918-1001",
+"stk": "K7918-1001",
+"note": "",
+"hits": []
+},
+{
+"wg": 20564,
+"loc": "Sandy",
+"model": "K7918C",
+"ser": "K7918-1002",
+"stk": "K7918-1002",
+"note": "",
+"hits": []
+},
+{
+"wg": 20647,
+"loc": "Sandy",
+"model": "K7918C",
+"ser": "K7918-1004",
+"stk": "K7918-1004",
+"note": "",
+"hits": []
+},
+{
+"wg": 23328,
+"loc": "Sandy",
+"model": "K7919",
+"ser": "K7919-1006SP",
+"stk": "K7919-1006SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23329,
+"loc": "Sandy",
+"model": "K7919",
+"ser": "K7919-1005SP",
+"stk": "K7919-1005SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23330,
+"loc": "Sandy",
+"model": "K7919",
+"ser": "K7919-1004SP",
+"stk": "K7919-1004SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23331,
+"loc": "Sandy",
+"model": "K7919",
+"ser": "K7919-1003SP",
+"stk": "K7919-1003SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23337,
+"loc": "Sandy",
+"model": "K7921",
+"ser": "K7921-1000SP",
+"stk": "K7921-1000SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23733,
+"loc": "Sandy",
+"model": "K7921",
+"ser": "K7921-202694",
+"stk": "K7921-202694",
+"note": "",
+"hits": []
+},
+{
+"wg": 22827,
+"loc": "Sandy",
+"model": "K7922",
+"ser": "K7922 - 4000",
+"stk": "K7922 - 4000",
+"note": "",
+"hits": []
+},
+{
+"wg": 22344,
+"loc": "Sandy",
+"model": "K7924/K7878A",
+"ser": null,
+"stk": null,
+"note": "No serial in RIMSS",
+"hits": []
+},
+{
+"wg": 23312,
+"loc": "Sandy",
+"model": "K7937",
+"ser": "K7937-1003SP",
+"stk": "K7937-1003SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23313,
+"loc": "Sandy",
+"model": "K7937",
+"ser": "K7937-1004SP",
+"stk": "K7937-1004SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23314,
+"loc": "Sandy",
+"model": "K7937",
+"ser": "K7937-1005SP",
+"stk": "K7937-1005SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23315,
+"loc": "Sandy",
+"model": "K7937",
+"ser": "K7937-1006SP",
+"stk": "K7937-1006SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 21051,
+"loc": "Sandy",
+"model": "K7937B",
+"ser": "K7937B-1012",
+"stk": "K7937B-1012",
+"note": "",
+"hits": []
+},
+{
+"wg": 21052,
+"loc": "Sandy",
+"model": "K7937B",
+"ser": "K7937B-1013",
+"stk": "K7937B-1013",
+"note": "",
+"hits": []
+},
+{
+"wg": 22711,
+"loc": "Sandy",
+"model": "K7966",
+"ser": null,
+"stk": null,
+"note": "No serial in RIMSS",
+"hits": []
+},
+{
+"wg": 22712,
+"loc": "Sandy",
+"model": "K7966",
+"ser": null,
+"stk": null,
+"note": "No serial in RIMSS",
+"hits": []
+},
+{
+"wg": 22713,
+"loc": "Sandy",
+"model": "K7966",
+"ser": null,
+"stk": null,
+"note": "No serial in RIMSS",
+"hits": []
+},
+{
+"wg": 22714,
+"loc": "Sandy",
+"model": "K7966",
+"ser": null,
+"stk": null,
+"note": "No serial in RIMSS",
+"hits": []
+},
+{
+"wg": 22715,
+"loc": "Sandy",
+"model": "K7966",
+"ser": null,
+"stk": null,
+"note": "No serial in RIMSS",
+"hits": []
+},
+{
+"wg": 22720,
+"loc": "Sandy",
+"model": "K7966",
+"ser": "K7966 - 2014",
+"stk": "K7966 - 2014",
+"note": "",
+"hits": []
+},
+{
+"wg": 24093,
+"loc": "Sandy",
+"model": "K7966",
+"ser": "K7966 - 3000",
+"stk": "K7966 - 3000",
+"note": "Only in tracker as mounted-attachment text on EQ-0033 U17-5 KBCAZ26CET3G12621 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0033"
+]
+]
+},
+{
+"wg": 24094,
+"loc": "Sandy",
+"model": "K7966",
+"ser": "K7966 - 3001",
+"stk": "K7966 - 3001",
+"note": "",
+"hits": []
+},
+{
+"wg": 23290,
+"loc": "Sandy",
+"model": "K7967",
+"ser": "K7967 - 1000SP",
+"stk": "K7967 - 1000SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 22855,
+"loc": "Sandy",
+"model": "K7968",
+"ser": "K7968-2002",
+"stk": "K7968-2002",
+"note": "",
+"hits": []
+},
+{
+"wg": 23301,
+"loc": "Sandy",
+"model": "K7968",
+"ser": "K7968-2001SP",
+"stk": "K7968-2001SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23303,
+"loc": "Sandy",
+"model": "K7968",
+"ser": "K7968-2003SP",
+"stk": "K7968-2003SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23304,
+"loc": "Sandy",
+"model": "K7968",
+"ser": "K7968-2004SP",
+"stk": "K7968-2004SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23305,
+"loc": "Sandy",
+"model": "K7968",
+"ser": "K7968-2005SP",
+"stk": "K7968-2005SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23306,
+"loc": "Sandy",
+"model": "K7968",
+"ser": "K7968-2006SP",
+"stk": "K7968-2006SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23307,
+"loc": "Sandy",
+"model": "K7968",
+"ser": "K7968-2007SP",
+"stk": "K7968-2007SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23308,
+"loc": "Sandy",
+"model": "K7968",
+"ser": "K7968-2008SP",
+"stk": "K7968-2008SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23694,
+"loc": "Sandy",
+"model": "K7968",
+"ser": "K7968-10723",
+"stk": "K7968-10723",
+"note": "",
+"hits": []
+},
+{
+"wg": 23433,
+"loc": "Sandy",
+"model": null,
+"ser": "K7968-1001",
+"stk": "K7968-1001",
+"note": "",
+"hits": []
+},
+{
+"wg": 21043,
+"loc": "Sandy",
+"model": "K7970",
+"ser": "K7970-2009",
+"stk": "K7970-2009",
+"note": "",
+"hits": []
+},
+{
+"wg": 22861,
+"loc": "Sandy",
+"model": "K7970",
+"ser": "K7970-3001",
+"stk": "K7970-3001",
+"note": "",
+"hits": []
+},
+{
+"wg": 22864,
+"loc": "Sandy",
+"model": "K7970",
+"ser": "K7970-3004",
+"stk": "K7970-3004",
+"note": "On our Sold-Still-Listed SL-004 (Sold Sheet Entry): U17-5 | KBCAZ26CAT3F12353 | Sandy | Front Lot | RANDY | ELEVATED FENCE | Approved | DCU6770-866226065946414, K7966, K7911-2026701, K7976-2520937, K797; Tracker issue IS-0027: Counted loose here, but Sold Sheet row 1954 lists it with a sold machine: U17-5 | KBCAZ26CAT3F12353 | Sandy | Front Lot | RANDY | ELEVATED FENCE | Approved | DCU6770-8662",
+"hits": [
+[
+"Issues",
+"IS-0027"
+],
+[
+"Sold - Still Listed",
+"SL-004"
+]
+]
+},
+{
+"wg": 23827,
+"loc": "Sandy",
+"model": "K7976A",
+"ser": "2520926",
+"stk": "2520926",
+"note": "",
+"hits": []
+},
+{
+"wg": 24104,
+"loc": "Sandy",
+"model": "K7978",
+"ser": "K7978 - 2004",
+"stk": "K7978 - 2004",
+"note": "",
+"hits": []
+},
+{
+"wg": 24368,
+"loc": "Sandy",
+"model": "K7978",
+"ser": "K7978-3006",
+"stk": "K7978-3006",
+"note": "",
+"hits": []
+},
+{
+"wg": 20156,
+"loc": "Sandy",
+"model": "K9784",
+"ser": "K9784-101",
+"stk": "K9784-101",
+"note": "",
+"hits": []
+},
+{
+"wg": 19708,
+"loc": "Sandy",
+"model": "KW-85-27700",
+"ser": "1524",
+"stk": "1524",
+"note": "",
+"hits": []
+},
+{
+"wg": 20595,
+"loc": "Sandy",
+"model": "L2236",
+"ser": "L2236-101",
+"stk": "L2236-101",
+"note": "Part is on our sheet (AT-0900 St. George qty 0, AT-0901 St. George qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 17265,
+"loc": "Sandy",
+"model": "L2248",
+"ser": "L2248-3",
+"stk": "L2248-3",
+"note": "",
+"hits": []
+},
+{
+"wg": 24042,
+"loc": "Sandy",
+"model": "L2290",
+"ser": "L2290-2026801",
+"stk": "L2290-2026801",
+"note": "",
+"hits": []
+},
+{
+"wg": 24043,
+"loc": "Sandy",
+"model": "L2290",
+"ser": "L2290-2026802",
+"stk": "L2290-2026802",
+"note": "",
+"hits": []
+},
+{
+"wg": 24044,
+"loc": "Sandy",
+"model": "L2291",
+"ser": "L2291-2026801",
+"stk": "L2291-2026801",
+"note": "",
+"hits": []
+},
+{
+"wg": 24045,
+"loc": "Sandy",
+"model": "L2291",
+"ser": "L2291-2026802",
+"stk": "L2291-2026802",
+"note": "",
+"hits": []
+},
+{
+"wg": 24046,
+"loc": "Sandy",
+"model": "L2291",
+"ser": "L2291-2026803",
+"stk": "L2291-2026803",
+"note": "",
+"hits": []
+},
+{
+"wg": 24047,
+"loc": "Sandy",
+"model": "L2291",
+"ser": "L2291-2026804",
+"stk": "L2291-2026804",
+"note": "",
+"hits": []
+},
+{
+"wg": 24049,
+"loc": "Sandy",
+"model": "L2291",
+"ser": "L2291-2026805",
+"stk": "L2291-2026805",
+"note": "",
+"hits": []
+},
+{
+"wg": 24050,
+"loc": "Sandy",
+"model": "L2291",
+"ser": "L2291-2026806",
+"stk": "L2291-2026806",
+"note": "",
+"hits": []
+},
+{
+"wg": 2779,
+"loc": "Sandy",
+"model": "L3560HSTC",
+"ser": "40329",
+"stk": "40329",
+"note": "",
+"hits": []
+},
+{
+"wg": 20000,
+"loc": "Sandy",
+"model": "L3951",
+"ser": "L3951-01",
+"stk": "L3951-01",
+"note": "",
+"hits": []
+},
+{
+"wg": 20222,
+"loc": "Sandy",
+"model": "L4446",
+"ser": "L4446-1000",
+"stk": "L4446-1000",
+"note": "",
+"hits": []
+},
+{
+"wg": 23471,
+"loc": "Sandy",
+"model": "LA1056",
+"ser": "A0087",
+"stk": "A0087",
+"note": "Only in tracker as mounted-attachment text on EQ-0155 L6070PRMC-CWP KBULSDHCPT8D10769 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0155"
+]
+]
+},
+{
+"wg": 23472,
+"loc": "Sandy",
+"model": "LA1056",
+"ser": "A0257",
+"stk": "A0257",
+"note": "Only in tracker as mounted-attachment text on EQ-0156 L6070PRMC-CWP KBULSDHCPT8D10755 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0156"
+]
+]
+},
+{
+"wg": 20320,
+"loc": "Sandy",
+"model": "LA1065A",
+"ser": "E8697",
+"stk": "E8697",
+"note": "",
+"hits": []
+},
+{
+"wg": 22435,
+"loc": "Sandy",
+"model": "LA1065A",
+"ser": "G1496",
+"stk": "G1496",
+"note": "Only in tracker as mounted-attachment text on EQ-0148 MX6000HSTC KBUL3CHCKS8B29193 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0148"
+]
+]
+},
+{
+"wg": 22436,
+"loc": "Sandy",
+"model": "LA1065A",
+"ser": "G1492",
+"stk": "G1492",
+"note": "",
+"hits": []
+},
+{
+"wg": 24125,
+"loc": "Sandy",
+"model": "LA1065A",
+"ser": "G4972",
+"stk": "G4972",
+"note": "Only in tracker as mounted-attachment text on EQ-0169 MX6000HSTC KBUL3CHCTT8C32144 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0169"
+]
+]
+},
+{
+"wg": 23980,
+"loc": "Sandy",
+"model": "LA1154A",
+"ser": "F3352",
+"stk": "F3352",
+"note": "",
+"hits": []
+},
+{
+"wg": 24024,
+"loc": "Sandy",
+"model": "LA1154A",
+"ser": "F3336",
+"stk": "F3336",
+"note": "Only in tracker as mounted-attachment text on EQ-0171 M7060HDC12 KBUMFCDCJT8DA7345 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0171"
+]
+]
+},
+{
+"wg": 24388,
+"loc": "Sandy",
+"model": "LA1154A",
+"ser": "F4722",
+"stk": "F4722",
+"note": "Only in tracker as mounted-attachment text on EQ-0338 M7040HSD12 KBUMFCDCJT8BA6920 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0338"
+]
+]
+},
+{
+"wg": 24501,
+"loc": "Sandy",
+"model": "LA1854",
+"ser": "D2475",
+"stk": "D2475",
+"note": "Only in tracker as mounted-attachment text on EQ-0172 M5  (Sandy); Tracker issue IS-0047: Cell M235 is formatted as a date but holds ?, which is outside Excel's date range (shows as #VALUE!). Row: M5 | Sandy | Overflow | LA1854-D2475, M6902, M6909-F5797, M1811",
+"hits": [
+[
+"Equipment",
+"EQ-0172"
+],
+[
+"Issues",
+"IS-0047"
+]
+]
+},
+{
+"wg": 20272,
+"loc": "Sandy",
+"model": "LA344S",
+"ser": "I4397",
+"stk": "I4397",
+"note": "Only in tracker as mounted-attachment text on EQ-0147 BX1880V-1 KBUC1AHRLS6CH5946 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0147"
+]
+]
+},
+{
+"wg": 21922,
+"loc": "Sandy",
+"model": "LA526",
+"ser": "G1836",
+"stk": "G1836",
+"note": "Only in tracker as mounted-attachment text on EQ-0149 L2502HST KBULMDHRLSGJ28997 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0149"
+]
+]
+},
+{
+"wg": 23409,
+"loc": "Sandy",
+"model": "LA526",
+"ser": "G8464",
+"stk": "G8464",
+"note": "Only in tracker as mounted-attachment text on EQ-0154 L3902HST KBULMBHRTTGD29328 (Sandy); Tracker issue IS-0430: G8464",
+"hits": [
+[
+"Equipment",
+"EQ-0154"
+],
+[
+"Issues",
+"IS-0430"
+]
+]
+},
+{
+"wg": 23147,
+"loc": "Sandy",
+"model": "LA545",
+"ser": "B1001",
+"stk": "B1001",
+"note": "Only in tracker as mounted-attachment text on EQ-0150 LX3520HSDC KBUBDAHCLT1B13137 (Sandy)",
+"hits": [
+[
+"Equipment",
+"EQ-0150"
+]
+]
+},
+{
+"wg": 23943,
+"loc": "Sandy",
+"model": "LA545",
+"ser": "B0817",
+"stk": "B0817",
+"note": "",
+"hits": []
+},
+{
+"wg": 22890,
+"loc": "Sandy",
+"model": "LA766",
+"ser": "B0119",
+"stk": "B0119",
+"note": "Only in tracker as mounted-attachment text on EQ-0324 L4802HST KBULMCHRTTGB16224 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0324"
+]
+]
+},
+{
+"wg": 21129,
+"loc": "Sandy",
+"model": "LA805",
+"ser": "D6344",
+"stk": "D6344",
+"note": "",
+"hits": []
+},
+{
+"wg": 19764,
+"loc": "Sandy",
+"model": "MRTMBOSCE3",
+"ser": "0946122",
+"stk": "946122",
+"note": "",
+"hits": []
+},
+{
+"wg": 18885,
+"loc": "Sandy",
+"model": "MX6892",
+"ser": "MX6892-01",
+"stk": "MX6892-01",
+"note": "",
+"hits": []
+},
+{
+"wg": 16482,
+"loc": "Sandy",
+"model": "PD10",
+"ser": "2094536",
+"stk": "2094536",
+"note": "",
+"hits": []
+},
+{
+"wg": 21712,
+"loc": "Sandy",
+"model": "R02P",
+"ser": "07PA0589",
+"stk": "07PA0589",
+"note": "Tracker issue IS-0103: 07PA0589",
+"hits": [
+[
+"Issues",
+"IS-0103"
+]
+]
+},
+{
+"wg": 24462,
+"loc": "Sandy",
+"model": "RB0548",
+"ser": "2553013",
+"stk": "2553013",
+"note": "",
+"hits": []
+},
+{
+"wg": 24463,
+"loc": "Sandy",
+"model": "RB0548",
+"ser": "2553014",
+"stk": "2553014",
+"note": "",
+"hits": []
+},
+{
+"wg": 21891,
+"loc": "Sandy",
+"model": "RB0560",
+"ser": "2450046",
+"stk": "2450046",
+"note": "",
+"hits": []
+},
+{
+"wg": 23652,
+"loc": "Sandy",
+"model": "RCK72R-F36",
+"ser": "14474",
+"stk": "14474",
+"note": "",
+"hits": []
+},
+{
+"wg": 22158,
+"loc": "Sandy",
+"model": "RCR1248",
+"ser": "2379124",
+"stk": "2379124",
+"note": "Part is on our sheet (AT-0268 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 20917,
+"loc": "Sandy",
+"model": "RD37899860",
+"ser": "24ZS120",
+"stk": "24ZS120",
+"note": "",
+"hits": []
+},
+{
+"wg": 22895,
+"loc": "Sandy",
+"model": "REYSUN TRAILER HITCH",
+"ser": "60267-1",
+"stk": "60267-1",
+"note": "",
+"hits": []
+},
+{
+"wg": 22896,
+"loc": "Sandy",
+"model": "REYSUN TRAILER HITCH",
+"ser": "60267-2",
+"stk": "60267-2",
+"note": "",
+"hits": []
+},
+{
+"wg": 22897,
+"loc": "Sandy",
+"model": "REYSUN TRAILER HITCH",
+"ser": "60267-3",
+"stk": "60267-3",
+"note": "",
+"hits": []
+},
+{
+"wg": 22898,
+"loc": "Sandy",
+"model": "REYSUN TRAILER HITCH",
+"ser": "60267-4",
+"stk": "60267-4",
+"note": "",
+"hits": []
+},
+{
+"wg": 22899,
+"loc": "Sandy",
+"model": "REYSUN TRAILER HITCH",
+"ser": "60267-5",
+"stk": "60267-5",
+"note": "",
+"hits": []
+},
+{
+"wg": 24466,
+"loc": "Sandy",
+"model": "RGR1274",
+"ser": "2553927",
+"stk": "2553927",
+"note": "",
+"hits": []
+},
+{
+"wg": 24478,
+"loc": "Sandy",
+"model": "RGR1274",
+"ser": "25539325",
+"stk": "25539325",
+"note": "",
+"hits": []
+},
+{
+"wg": 19221,
+"loc": "Sandy",
+"model": "RTR1242",
+"ser": "2266870",
+"stk": "2266870",
+"note": "",
+"hits": []
+},
+{
+"wg": 22180,
+"loc": "Sandy",
+"model": "S6606",
+"ser": "S6606-1002",
+"stk": "S6606-1002",
+"note": "",
+"hits": []
+},
+{
+"wg": 19740,
+"loc": "Sandy",
+"model": "S6624",
+"ser": "S6624-03",
+"stk": "S6624-03",
+"note": "Part is on our sheet (AT-0554 Sandy qty 2) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 20869,
+"loc": "Sandy",
+"model": "S6651",
+"ser": "S6651-01",
+"stk": "S6651-01",
+"note": "",
+"hits": []
+},
+{
+"wg": 22285,
+"loc": "Sandy",
+"model": "S6699A",
+"ser": null,
+"stk": null,
+"note": "No serial in RIMSS",
+"hits": []
+},
+{
+"wg": 15487,
+"loc": "Sandy",
+"model": "SBX-6",
+"ser": "2204-08325",
+"stk": "2204-08325",
+"note": "",
+"hits": []
+},
+{
+"wg": 18401,
+"loc": "Sandy",
+"model": "SFL-27",
+"ser": "A0669",
+"stk": "A0669",
+"note": "",
+"hits": []
+},
+{
+"wg": 22960,
+"loc": "Sandy",
+"model": "SP-225",
+"ser": "251202302588",
+"stk": "02588A",
+"note": "Part is on our sheet (AT-0619 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 23015,
+"loc": "Sandy",
+"model": "SP-225-1",
+"ser": "260129306008-1",
+"stk": "06008-1",
+"note": "",
+"hits": []
+},
+{
+"wg": 23017,
+"loc": "Sandy",
+"model": "SP-225-1",
+"ser": "260203306926",
+"stk": "06926",
+"note": "",
+"hits": []
+},
+{
+"wg": 21221,
+"loc": "Sandy",
+"model": "TL1310",
+"ser": "TL1310-101",
+"stk": "TL1310-101",
+"note": "",
+"hits": []
+},
+{
+"wg": 24384,
+"loc": "Sandy",
+"model": "TL1800",
+"ser": "TL1811-2026129",
+"stk": "TL1811-2026129",
+"note": "",
+"hits": []
+},
+{
+"wg": 21869,
+"loc": "Sandy",
+"model": "V5004",
+"ser": "V5004-192586",
+"stk": "V5004-192586",
+"note": "Part is on our sheet (AT-0579 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 23647,
+"loc": "Sandy",
+"model": "V5232A",
+"ser": "V5232-12",
+"stk": "V5232-12",
+"note": "",
+"hits": []
+},
+{
+"wg": 23649,
+"loc": "Sandy",
+"model": "V5233A",
+"ser": "V5233-07",
+"stk": "V5233-07",
+"note": "",
+"hits": []
+},
+{
+"wg": 23651,
+"loc": "Sandy",
+"model": "V5233A",
+"ser": "V5233-09",
+"stk": "V5233-09",
+"note": "",
+"hits": []
+},
+{
+"wg": 21321,
+"loc": "Sandy",
+"model": null,
+"ser": "V5272-03",
+"stk": "V5272-03",
+"note": "",
+"hits": []
+},
+{
+"wg": 21324,
+"loc": "Sandy",
+"model": null,
+"ser": "V5272-05",
+"stk": "V5272-05",
+"note": "",
+"hits": []
+},
+{
+"wg": 23640,
+"loc": "Sandy",
+"model": "V5289",
+"ser": "V5289-11",
+"stk": "V5289-11",
+"note": "Part is on our sheet (AT-0592 Sandy qty 2) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 23689,
+"loc": "Sandy",
+"model": "V5289",
+"ser": "V5289-12",
+"stk": "V5289-12",
+"note": "Part is on our sheet (AT-0592 Sandy qty 2) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 23098,
+"loc": "Sandy",
+"model": "V5291",
+"ser": "22210711",
+"stk": "22210711",
+"note": "",
+"hits": []
+},
+{
+"wg": 23671,
+"loc": "Sandy",
+"model": "V5291",
+"ser": "V5291-1009",
+"stk": "V5291-1009",
+"note": "",
+"hits": []
+},
+{
+"wg": 23775,
+"loc": "Sandy",
+"model": "WBR05862315292AN",
+"ser": "183582",
+"stk": "183582",
+"note": "",
+"hits": []
+},
+{
+"wg": 24310,
+"loc": "Sandy",
+"model": "B2301HSD-1",
+"ser": "KBUB6AHRAT1G69073",
+"stk": "69073",
+"note": "",
+"hits": []
+},
+{
+"wg": 20330,
+"loc": "Sandy",
+"model": "BX23SLSB-R-1",
+"ser": "KBUC1DHRVRGK98289",
+"stk": "98289",
+"note": "Tracker issue IS-0048: Cell H309 is formatted as a date but holds 6685927.0, which is outside Excel's date range (shows as #VALUE!). Row: BX23SLSB-R-1 | KBUC1DHRVRGK98289 | Sandy | Front Lot | ",
+"hits": [
+[
+"Issues",
+"IS-0048"
+]
+]
+},
+{
+"wg": 20332,
+"loc": "Sandy",
+"model": "BX23SLSB-R-1",
+"ser": "KBUC1DHRTSGB99585",
+"stk": "99585",
+"note": "",
+"hits": []
+},
+{
+"wg": 22069,
+"loc": "Sandy",
+"model": "K732111000",
+"ser": "A5KA1DGAJSG029979",
+"stk": "29979",
+"note": "",
+"hits": []
+},
+{
+"wg": 21278,
+"loc": "Sandy",
+"model": "KX018-4R1",
+"ser": "KBCGF15CLSZD48579",
+"stk": "48579",
+"note": "",
+"hits": []
+},
+{
+"wg": 20084,
+"loc": "Sandy",
+"model": "L4060HSTC-LE",
+"ser": "KBUL5BHCER8L54722",
+"stk": "54722",
+"note": "Tracker issue IS-0106: RIMSS paid-inventory report (WGID 20095, stock D5332, Sandy K LLC/Sandy, status AFS) has no matching row on the equipment, loose-attachment or used tabs. It does appear o",
+"hits": [
+[
+"Issues",
+"IS-0106"
+]
+]
+},
+{
+"wg": 20722,
+"loc": "Sandy",
+"model": "LX2620HSDC",
+"ser": "KBUBFAHCKR1F14358",
+"stk": "14358",
+"note": "",
+"hits": []
+},
+{
+"wg": 23947,
+"loc": "Sandy",
+"model": "LX2620HSDC",
+"ser": "KBUBFAHCLT1D20427",
+"stk": "20427",
+"note": "",
+"hits": []
+},
+{
+"wg": 23731,
+"loc": "Sandy",
+"model": "LX4020HSDC",
+"ser": "KBUBDBHCJT1A12406",
+"stk": "12406",
+"note": "",
+"hits": []
+},
+{
+"wg": 24502,
+"loc": "Sandy",
+"model": "M5-091HDC-1",
+"ser": "KBUM4DDCAT8G60656",
+"stk": "60656",
+"note": "",
+"hits": []
+},
+{
+"wg": 18402,
+"loc": "Sandy",
+"model": "R630R43",
+"ser": "KBC5Z61CLLZE12025",
+"stk": "12025",
+"note": "",
+"hits": []
+},
+{
+"wg": 22661,
+"loc": "Sandy",
+"model": "RTVX2C-SKLH-1",
+"ser": "A5KC2HDBETG020204",
+"stk": "20204",
+"note": "",
+"hits": []
+},
+{
+"wg": 22662,
+"loc": "Sandy",
+"model": "RTVX2C-SKLH-1",
+"ser": "A5KC2HDBJTG020291",
+"stk": "20291",
+"note": "",
+"hits": []
+},
+{
+"wg": 22663,
+"loc": "Sandy",
+"model": "RTVX2C-SKLH-1",
+"ser": "A5KC2HDBPTG020286",
+"stk": "20286",
+"note": "",
+"hits": []
+},
+{
+"wg": 23395,
+"loc": "Sandy",
+"model": "RTVX2C-SKLH-1",
+"ser": "A5KC2HDBCTG022544",
+"stk": "22544",
+"note": "",
+"hits": []
+},
+{
+"wg": 23954,
+"loc": "Sandy",
+"model": "RTVX2C-SKLH-1",
+"ser": "A5KC2HDBJTG023983",
+"stk": "23983",
+"note": "",
+"hits": []
+},
+{
+"wg": 23957,
+"loc": "Sandy",
+"model": "RTVX2C-SKLH-1",
+"ser": "A5KC2HDBVTG023842",
+"stk": "23842",
+"note": "AMBIGUOUS: several tracker rows share this serial: EQ-0128 (Sandy), EQ-0129 (Sandy); ID also appears on our Equipment EQ-0128 (Serial #): 'A5KC2HDBVTG023842' - not the same unit by part/location rules, check; ID also appears on our Equipment EQ-0129 (Serial #): 'A5KC2HDBVTG023842' - not the same unit by part/location rules, check; Tracker issue IS-0012: A5KC2HDBVTG023842",
+"hits": [
+[
+"Equipment",
+"EQ-0128"
+],
+[
+"Equipment",
+"EQ-0129"
+],
+[
+"Issues",
+"IS-0012"
+]
+]
+},
+{
+"wg": 24022,
+"loc": "Sandy",
+"model": "RTVX2L-SKLH-1",
+"ser": "A5KN2GDBJTG011416",
+"stk": "11416",
+"note": "",
+"hits": []
+},
+{
+"wg": 22918,
+"loc": "Sandy",
+"model": "RTVX4-SKLH-1",
+"ser": "A5KD2HDBCTG019258",
+"stk": "19258",
+"note": "",
+"hits": []
+},
+{
+"wg": 22919,
+"loc": "Sandy",
+"model": "RTVX4-SKLH-1",
+"ser": "A5KD2HDBCTG019227",
+"stk": "19227",
+"note": "",
+"hits": []
+},
+{
+"wg": 22920,
+"loc": "Sandy",
+"model": "RTVX4-SKLH-1",
+"ser": "A5KD2HDBCTG019244",
+"stk": "19244",
+"note": "",
+"hits": []
+},
+{
+"wg": 22268,
+"loc": "Sandy",
+"model": "SSV75PHRC",
+"ser": "KBCZ141CCLJJ26714",
+"stk": "26714A",
+"note": "",
+"hits": []
+},
+{
+"wg": 22241,
+"loc": "Sandy",
+"model": "SVL65-2HC",
+"ser": "KBCZ021CKSLJ39891",
+"stk": "39891",
+"note": "AMBIGUOUS: several tracker rows share this serial: EQ-0264 (Springville), EQ-0303 (St. George); ID also appears on our Equipment EQ-0264 (Serial #): 'KBCZ021CKSLJ39891' - not the same unit by part/location rules, check; ID also appears on our Equipment EQ-0303 (Serial #): 'KBCZ021CKSLJ39891' - not the same unit by part/location rules, check; Tracker issue IS-0015: KBCZ021CKSLJ39891",
+"hits": [
+[
+"Equipment",
+"EQ-0264"
+],
+[
+"Equipment",
+"EQ-0303"
+],
+[
+"Issues",
+"IS-0015"
+]
+]
+},
+{
+"wg": 21086,
+"loc": "Sandy",
+"model": "V021525110",
+"ser": "KBCZ021CTSLE39043",
+"stk": "39043",
+"note": "",
+"hits": []
+},
+{
+"wg": 20430,
+"loc": "Sandy",
+"model": "Z452KWTI-60",
+"ser": "KBGHGCN0HSGC11219",
+"stk": "11219",
+"note": "Tracker issue IS-0104: RIMSS paid-inventory report (WGID 20430, stock 11219, Sandy K LLC/Sandy, status AFS) has no matching row on the equipment, loose-attachment or used tabs. It does appear o",
+"hits": [
+[
+"Issues",
+"IS-0104"
+]
+]
+},
+{
+"wg": 22657,
+"loc": "Springville",
+"model": "123070",
+"ser": "173363",
+"stk": "173363",
+"note": "",
+"hits": []
+},
+{
+"wg": 23013,
+"loc": "Springville",
+"model": "AP-CL142LC",
+"ser": "AP-CL142LC-1003",
+"stk": "AP-CL142LC-1003",
+"note": "Part is on our sheet (AT-0236 Sandy qty 0, AT-0858 St. George qty 1, AT-0941 St. George qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 23258,
+"loc": "Springville",
+"model": "AP-HD74LC",
+"ser": "2495560",
+"stk": "2495560",
+"note": "Only in tracker as mounted-attachment text on EQ-0254 SVL75-3HFCC KBCZ053CET1B52178 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0254"
+]
+]
+},
+{
+"wg": 23259,
+"loc": "Springville",
+"model": "AP-HD74LC",
+"ser": "2495558",
+"stk": "2495558",
+"note": "Only in tracker as mounted-attachment text on EQ-0253 SVL75-3HFCC KBCZ053CTT1B52460 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0253"
+]
+]
+},
+{
+"wg": 23260,
+"loc": "Springville",
+"model": "AP-HD74LC",
+"ser": "2495552",
+"stk": "2495552",
+"note": "Only in tracker as mounted-attachment text on EQ-0245 SVL75-3HFCC KBCZ053CLS1M50920 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0245"
+]
+]
+},
+{
+"wg": 23264,
+"loc": "Springville",
+"model": "AP-HD74LC",
+"ser": "2495551",
+"stk": "2495551",
+"note": "Only in tracker as mounted-attachment text on EQ-0246 SVL75-3HFCC KBCZ053CLS1K48580 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0246"
+]
+]
+},
+{
+"wg": 23265,
+"loc": "Springville",
+"model": "AP-HD74LC",
+"ser": "2495549",
+"stk": "2495549",
+"note": "Only in tracker as mounted-attachment text on EQ-0244 SVL75-3HFCC KBCZ053CTS1K47810 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0244"
+]
+]
+},
+{
+"wg": 23254,
+"loc": "Springville",
+"model": "AP-HD74LLC",
+"ser": "2498726",
+"stk": "2498726",
+"note": "Only in tracker as mounted-attachment text on EQ-0243 SVL75-3HFCC KBCZ053CKS1L48798 (Springville)",
+"hits": [
+[
+"Equipment",
+"EQ-0243"
+]
+]
+},
+{
+"wg": 23459,
+"loc": "Springville",
+"model": "K7262",
+"ser": "K7262-80290-2",
+"stk": "K7262-80290-2",
+"note": "Part is on our sheet (AT-0691 Springville qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 22052,
+"loc": "Springville",
+"model": null,
+"ser": "K7479-12553",
+"stk": "K7479-12553",
+"note": "",
+"hits": []
+},
+{
+"wg": 23440,
+"loc": "Springville",
+"model": "K7768",
+"ser": "K7768-1000SPR",
+"stk": "K7768-1000SPR",
+"note": "",
+"hits": []
+},
+{
+"wg": 22422,
+"loc": "Springville",
+"model": "K7874",
+"ser": "K7874-2002",
+"stk": "K7874-2002",
+"note": "Part is on our sheet (AT-0144 Sandy qty 1) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 22421,
+"loc": "Springville",
+"model": "K7902",
+"ser": "K7902-102",
+"stk": "K7902-102",
+"note": "",
+"hits": []
+},
+{
+"wg": 23455,
+"loc": "Springville",
+"model": "K7910",
+"ser": "K7910B-1003SP",
+"stk": "K7910B-1003SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23456,
+"loc": "Springville",
+"model": "K7910",
+"ser": "K7910B-1004SP",
+"stk": "K7910B-1004SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23457,
+"loc": "Springville",
+"model": "K7910",
+"ser": "K7910B-1005SP",
+"stk": "K7910B-1005SP",
+"note": "Only in tracker as mounted-attachment text on EQ-0182 KX030-4R1 KBCGN12CJTZB42049 (Springville)",
+"hits": []
+},
+{
+"wg": 23442,
+"loc": "Springville",
+"model": "K7966",
+"ser": "K7966-1001SP",
+"stk": "K7966-1001SP",
+"note": "Same ID as our AT-0783, which is already matched to RIMSS WGID 23221 - RIMSS has one more unit than our row; ID also appears on our Attachments AT-0783 (Serial / ID (raw)): 'K7966-1001STG' - not the same unit by part/location rules, check",
+"hits": [
+[
+"Attachments",
+"AT-0783"
+]
+]
+},
+{
+"wg": 23445,
+"loc": "Springville",
+"model": "K7966",
+"ser": "K7966-1004SP",
+"stk": "K7966-1004SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 23446,
+"loc": "Springville",
+"model": "K7966",
+"ser": "K7966-1005SP",
+"stk": "K7966-1005SP",
+"note": "",
+"hits": []
+},
+{
+"wg": 22420,
+"loc": "Springville",
+"model": "K9784",
+"ser": "K9784-102",
+"stk": "K9784-102",
+"note": "",
+"hits": []
+},
+{
+"wg": 21832,
+"loc": "Springville",
+"model": "LA1055",
+"ser": "C4266",
+"stk": "C4266",
+"note": "Only in tracker as mounted-attachment text on EQ-0323 L6060HSTC KBUL5FHCJR8B55669 (St. George); Tracker issue IS-0431: C4266",
+"hits": [
+[
+"Equipment",
+"EQ-0323"
+],
+[
+"Issues",
+"IS-0431"
+]
+]
+},
+{
+"wg": 22587,
+"loc": "Springville",
+"model": "LX2980",
+"ser": "22300727",
+"stk": "22300727",
+"note": "",
+"hits": []
+},
+{
+"wg": 23372,
+"loc": "Springville",
+"model": "K008-5",
+"ser": "KBCAZ05CJT3A11884",
+"stk": "11884",
+"note": "POSSIBLE TYPO: our EQ-0185 K008-5 (Springville) has serial KBCAZ05CJR3A11884",
+"hits": []
+},
+{
+"wg": 22838,
+"loc": "Springville",
+"model": "KX040-5R3A",
+"ser": "KBCDZ18CHT3A15990",
+"stk": "15990",
+"note": "POSSIBLE TYPO: our EQ-0180 KX040-5R3A (Springville) has serial KBCDZ18CHR3A15990",
+"hits": []
+},
+{
+"wg": 16413,
+"loc": "Springville",
+"model": "SVL75-2HC",
+"ser": "KBCZ052CEN1H70184",
+"stk": "70184",
+"note": "Tracker issue IS-0110: RIMSS paid-inventory report (WGID 16413, stock 70184, Sandy K LLC/Springville, status AFS) has no matching row on the equipment, loose-attachment or used tabs.",
+"hits": [
+[
+"Issues",
+"IS-0110"
+]
+]
+},
+{
+"wg": 23367,
+"loc": "Springville",
+"model": "SVL75-3HFCC",
+"ser": "KBCZ053CPS1K47517",
+"stk": "47517",
+"note": "",
+"hits": []
+},
+{
+"wg": 20794,
+"loc": "Springville",
+"model": "U35-4R3A",
+"ser": "KBCCZ78CJS3C27522",
+"stk": "27522",
+"note": "",
+"hits": []
+},
+{
+"wg": 22964,
+"loc": "St. George",
+"model": "108015-25",
+"ser": "205249",
+"stk": "205249",
+"note": "",
+"hits": []
+},
+{
+"wg": 24227,
+"loc": "St. George",
+"model": "AP-CL142LC",
+"ser": "AP-CL142LC-2026242",
+"stk": "AP-CL142LC-2026242",
+"note": "Part is on our sheet (AT-0236 Sandy qty 0, AT-0858 St. George qty 1, AT-0941 St. George qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 24228,
+"loc": "St. George",
+"model": "AP-CL142LC",
+"ser": "AP-CL142LC-2026243",
+"stk": "AP-CL142LC-2026243",
+"note": "Part is on our sheet (AT-0236 Sandy qty 0, AT-0858 St. George qty 1, AT-0941 St. George qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 18058,
+"loc": "St. George",
+"model": "AP-CSA10",
+"ser": "1158005K",
+"stk": "1158005K",
+"note": "Part is on our sheet (AT-0359 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 23928,
+"loc": "St. George",
+"model": "B4573",
+"ser": "B4573-1925120",
+"stk": "B4573-1925120",
+"note": "Part is on our sheet (AT-0381 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 24500,
+"loc": "St. George",
+"model": "BH4988",
+"ser": "BH4999-2026128",
+"stk": "BH4999-2026128",
+"note": "Part is on our sheet (AT-0397 Sandy qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 24459,
+"loc": "St. George",
+"model": "BH92",
+"ser": "C6077",
+"stk": "C6077",
+"note": "",
+"hits": []
+},
+{
+"wg": 24499,
+"loc": "St. George",
+"model": "BH92",
+"ser": "C5185",
+"stk": "C5185",
+"note": "",
+"hits": []
+},
+{
+"wg": 22921,
+"loc": "St. George",
+"model": "E1134",
+"ser": "E1134-1001",
+"stk": "E1134-1001",
+"note": "",
+"hits": []
+},
+{
+"wg": 24299,
+"loc": "St. George",
+"model": "E1134",
+"ser": "E1134-2026124",
+"stk": "E1134-2026124",
+"note": "",
+"hits": []
+},
+{
+"wg": 23984,
+"loc": "St. George",
+"model": "K7141",
+"ser": "K7141-202624",
+"stk": "K7141-202624",
+"note": "",
+"hits": []
+},
+{
+"wg": 21421,
+"loc": "St. George",
+"model": "K7870",
+"ser": "K7870-1015STG",
+"stk": "K7870-1015STG",
+"note": "",
+"hits": []
+},
+{
+"wg": 21422,
+"loc": "St. George",
+"model": "K7870",
+"ser": "K7870-1014STG",
+"stk": "K7870-1014STG",
+"note": "",
+"hits": []
+},
+{
+"wg": 24231,
+"loc": "St. George",
+"model": "K7873A",
+"ser": "K7873A-1002",
+"stk": "K7873A-1002",
+"note": "",
+"hits": []
+},
+{
+"wg": 21430,
+"loc": "St. George",
+"model": "K7910",
+"ser": "K7910-1008STG",
+"stk": "K7910-1008STG",
+"note": "",
+"hits": []
+},
+{
+"wg": 23274,
+"loc": "St. George",
+"model": "K7917",
+"ser": "K7917-22621",
+"stk": "K7917-22621",
+"note": "",
+"hits": []
+},
+{
+"wg": 21438,
+"loc": "St. George",
+"model": "K7975",
+"ser": "K7875 -1001STG",
+"stk": "K7875 -1001STG",
+"note": "",
+"hits": []
+},
+{
+"wg": 23909,
+"loc": "St. George",
+"model": "K7976",
+"ser": "K7976-202688",
+"stk": "K7976-202688",
+"note": "Part is on our sheet (AT-0790 St. George qty 0) but every counted unit there is already matched - RIMSS has more of this part than we counted",
+"hits": []
+},
+{
+"wg": 24371,
+"loc": "St. George",
+"model": "L2130",
+"ser": "L2130-2026124",
+"stk": "L2130-2026124",
+"note": "",
+"hits": []
+},
+{
+"wg": 24037,
+"loc": "St. George",
+"model": "L2290",
+"ser": "L2290-2026791",
+"stk": "L2290-2026791",
+"note": "",
+"hits": []
+},
+{
+"wg": 24039,
+"loc": "St. George",
+"model": "L2290",
+"ser": "L2290-2026792",
+"stk": "L2290-2026792",
+"note": "",
+"hits": []
+},
+{
+"wg": 24038,
+"loc": "St. George",
+"model": "L2291",
+"ser": "L2291-2026791",
+"stk": "L2291-2026791",
+"note": "",
+"hits": []
+},
+{
+"wg": 24040,
+"loc": "St. George",
+"model": "L2291",
+"ser": "L2291-2026792",
+"stk": "L2291-2026792",
+"note": "",
+"hits": []
+},
+{
+"wg": 19640,
+"loc": "St. George",
+"model": "L2296",
+"ser": "L2296-101",
+"stk": "L2296-101",
+"note": "",
+"hits": []
+},
+{
+"wg": 23425,
+"loc": "St. George",
+"model": "LA1056",
+"ser": "A0128",
+"stk": "A0128",
+"note": "Only in tracker as mounted-attachment text on EQ-0326 L6070PRMCWP KBULSDHCJT8A10331 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0326"
+]
+]
+},
+{
+"wg": 23499,
+"loc": "St. George",
+"model": "LA1056",
+"ser": "A0748",
+"stk": "A0748",
+"note": "Also written in mounted attachments on EQ-0343: 'LA1065-A0748-Bucket on Seperate invoice' - NOTE model there differs from RIMSS LA1056, check which is right",
+"hits": [
+[
+"Equipment",
+"EQ-0343"
+]
+]
+},
+{
+"wg": 24297,
+"loc": "St. George",
+"model": "LA1056",
+"ser": "A1159",
+"stk": "A1159",
+"note": "Also written in mounted attachments on EQ-0335: 'LA1065-A1159 Bucket L2290 BU' - NOTE model there differs from RIMSS LA1056, check which is right",
+"hits": [
+[
+"Equipment",
+"EQ-0335"
+]
+]
+},
+{
+"wg": 24178,
+"loc": "St. George",
+"model": "LA1065A",
+"ser": "G6632",
+"stk": "G6632",
+"note": "Only in tracker as mounted-attachment text on EQ-0334 MX6000HSTC KBUL3CHCPS8E29802 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0334"
+]
+]
+},
+{
+"wg": 24180,
+"loc": "St. George",
+"model": "LA1065A",
+"ser": "G6633",
+"stk": "G6633",
+"note": "On our Sold-Still-Listed SL-065 (Mounted Attachments): LA1065A sn G6633 L2296 Bu and BOCE; Tracker issue IS-0024: Status reads 'Sold / Delivered' (sale status: -; customer: SOLD TO mALCOLM tONNESON; attachments/notes: LA1065A sn G6633 L2296 Bu and BOCE).",
+"hits": [
+[
+"Issues",
+"IS-0024"
+],
+[
+"Sold - Still Listed",
+"SL-065"
+]
+]
+},
+{
+"wg": 24294,
+"loc": "St. George",
+"model": "LA344S",
+"ser": "J5576",
+"stk": "J5576",
+"note": "",
+"hits": []
+},
+{
+"wg": 23764,
+"loc": "St. George",
+"model": "LA435",
+"ser": "F3385",
+"stk": "F3385",
+"note": "Only in tracker as mounted-attachment text on EQ-0327 B2301HSD-1 KBUB6AHRPT1A68643 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0327"
+]
+]
+},
+{
+"wg": 23498,
+"loc": "St. George",
+"model": "LA535",
+"ser": "F3001",
+"stk": "F3001",
+"note": "Only in tracker as mounted-attachment text on EQ-0340 LX2620HSDC KBUBFAHCVT1C20034 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0340"
+]
+]
+},
+{
+"wg": 23932,
+"loc": "St. George",
+"model": "LA535",
+"ser": "F3414",
+"stk": "F3414",
+"note": "Only in tracker as mounted-attachment text on EQ-0329 LX2620HSDC KBUBFAHCCT1B19597 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0329"
+]
+]
+},
+{
+"wg": 24300,
+"loc": "St. George",
+"model": "LA535",
+"ser": "F4008",
+"stk": "F4008",
+"note": "Only in tracker as mounted-attachment text on EQ-0336 LX2620HSD KBUBFAHRCT1H21878 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0336"
+]
+]
+},
+{
+"wg": 23934,
+"loc": "St. George",
+"model": "LA545",
+"ser": "B1277",
+"stk": "B1277",
+"note": "Only in tracker as mounted-attachment text on EQ-0341 LX4020HSDC KBUBDBHCTT1A12403 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0341"
+]
+]
+},
+{
+"wg": 24081,
+"loc": "St. George",
+"model": "LA545",
+"ser": "B1605",
+"stk": "B1605",
+"note": "Only in tracker as mounted-attachment text on EQ-0330 LX3520HSD KBUBDAHRCT1C13277 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0330"
+]
+]
+},
+{
+"wg": 24083,
+"loc": "St. George",
+"model": "LA545",
+"ser": "B1609",
+"stk": "B1609",
+"note": "Only in tracker as mounted-attachment text on EQ-0332 LX3520HSDC KBUBDAHCCT1C13203 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0332"
+]
+]
+},
+{
+"wg": 24085,
+"loc": "St. George",
+"model": "LA545",
+"ser": "B1608",
+"stk": "B1608",
+"note": "Only in tracker as mounted-attachment text on EQ-0331 LX3520HSDC KBUBDAHCTT1B13158 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0331"
+]
+]
+},
+{
+"wg": 23416,
+"loc": "St. George",
+"model": "LA806",
+"ser": "A0962",
+"stk": "A0962",
+"note": "Only in tracker as mounted-attachment text on EQ-0325 L3770DLXT KBULSFHCAT8C10786 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0325"
+]
+]
+},
+{
+"wg": 23591,
+"loc": "St. George",
+"model": "LA806",
+"ser": "A0314",
+"stk": "A0314",
+"note": "Only in tracker as mounted-attachment text on EQ-0342 L3770DLXT KBULSFHCHT8B10397 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0342"
+]
+]
+},
+{
+"wg": 24302,
+"loc": "St. George",
+"model": "LA806",
+"ser": "A2185",
+"stk": "A2185",
+"note": "Only in tracker as mounted-attachment text on EQ-0337 L4470PRMC KBULSBHCVT8D10426 (St. George)",
+"hits": [
+[
+"Equipment",
+"EQ-0337"
+]
+]
+},
+{
+"wg": 21302,
+"loc": "St. George",
+"model": "LR1660",
+"ser": "2391098",
+"stk": "2391098",
+"note": "",
+"hits": []
+},
+{
+"wg": 24165,
+"loc": "St. George",
+"model": "M3792",
+"ser": "M3792-202696",
+"stk": "M3792-202696",
+"note": "",
+"hits": []
+},
+{
+"wg": 21306,
+"loc": "St. George",
+"model": "SVL65-2HC",
+"ser": null,
+"stk": null,
+"note": "No serial in RIMSS",
+"hits": []
+},
+{
+"wg": 21403,
+"loc": "St. George",
+"model": "TL2381",
+"ser": "TL2381-101",
+"stk": "TL2381-101",
+"note": "",
+"hits": []
+},
+{
+"wg": 24469,
+"loc": "St. George",
+"model": "BX23SLSB-R-1",
+"ser": "KBUC1DHRATGJD2682",
+"stk": "D2682",
+"note": "",
+"hits": []
+},
+{
+"wg": 18203,
+"loc": "St. George",
+"model": "RTVXG850RLA24",
+"ser": "A5KH1RGNERG054737",
+"stk": "54737",
+"note": "Tracker issue IS-0112: A5KH1RGNERG054737",
+"hits": [
+[
+"Issues",
+"IS-0112"
+]
+]
+},
+{
+"wg": 24485,
+"loc": "St. George",
+"model": "SVL65-2SHCC",
+"ser": "KBCZ022CCTLJ52183",
+"stk": "52183",
+"note": "",
+"hits": []
+},
+{
+"wg": 24497,
+"loc": "St. George",
+"model": "SVL65-2SHCC",
+"ser": "KBCZ022CCTLH52034",
+"stk": "52034",
+"note": "",
+"hits": []
+},
+{
+"wg": 24498,
+"loc": "St. George",
+"model": "SVL65-2SHCC",
+"ser": "KBCZ022CTTLH52092",
+"stk": "52092",
+"note": "",
+"hits": []
+},
+{
+"wg": 24482,
+"loc": "St. George",
+"model": "SVL97-3HCC",
+"ser": "KBCZ065CJT1G25099",
+"stk": "25099",
+"note": "",
+"hits": []
+},
+{
+"wg": 24483,
+"loc": "St. George",
+"model": "SVL97-3HCC",
+"ser": "KBCZ065CAT1H25188",
+"stk": "25188",
+"note": "",
+"hits": []
+},
+{
+"wg": 24484,
+"loc": "St. George",
+"model": "SVL97-3HCC",
+"ser": "KBCZ065CCT1C21804",
+"stk": "21804",
+"note": "",
+"hits": []
+}
+],
+"tab2": [
+{
+"id": "US-014",
+"loc": null,
+"part": null,
+"ser": null,
+"note": "No serial on our sheet",
+"hits": []
+},
+{
+"id": "US-003",
+"loc": null,
+"part": "55Z-1",
+"ser": "28909",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-007",
+"loc": null,
+"part": "???",
+"ser": "???",
+"note": "No serial on our sheet",
+"hits": []
+},
+{
+"id": "US-010",
+"loc": null,
+"part": "B3030HSDC",
+"ser": "50556",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-008",
+"loc": null,
+"part": "F2690",
+"ser": "13447",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-017",
+"loc": null,
+"part": "KX018-4R1",
+"ser": "47335",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-012",
+"loc": null,
+"part": "KX040-4R1A",
+"ser": "49329",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-011",
+"loc": null,
+"part": "KX040-4R3A",
+"ser": "26640",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-020",
+"loc": null,
+"part": "KX080-4S2R3A",
+"ser": "14918",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-019",
+"loc": null,
+"part": "R640R43",
+"ser": "11134",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-009",
+"loc": null,
+"part": "SSV75PHRC",
+"ser": "43583",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-001",
+"loc": null,
+"part": "SVL75-2HC",
+"ser": "space paws",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-013",
+"loc": null,
+"part": "SVL75-3HFC",
+"ser": "14405",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-015",
+"loc": null,
+"part": "SVL97-2C",
+"ser": "76520",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-016",
+"loc": null,
+"part": "SVL97-2HC",
+"ser": "81836",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "US-018",
+"loc": null,
+"part": "U55-5R1",
+"ser": "11404",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "AT-0612",
+"loc": "Sandy",
+"part": "32200",
+"ser": "250709301472",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0358",
+"loc": "Sandy",
+"part": "AP-AB84",
+"ser": "1221593K",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0324",
+"loc": "Sandy",
+"part": "AP-HD74LT",
+"ser": "44127",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0325",
+"loc": "Sandy",
+"part": "AP-HD74LT",
+"ser": "2450564",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0347",
+"loc": "Sandy",
+"part": "AP-SBL3084",
+"ser": "1197596K",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0361",
+"loc": "Sandy",
+"part": "B2371",
+"ser": "E9509",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0362",
+"loc": "Sandy",
+"part": "B2371",
+"ser": "E9508",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0363",
+"loc": "Sandy",
+"part": "B2371",
+"ser": "F0696",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0364",
+"loc": "Sandy",
+"part": "B2372",
+"ser": "E6376",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0365",
+"loc": "Sandy",
+"part": "B2372",
+"ser": "E6373",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0366",
+"loc": "Sandy",
+"part": "B2372",
+"ser": "E8445",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0367",
+"loc": "Sandy",
+"part": "B2372",
+"ser": "E9302",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0368",
+"loc": "Sandy",
+"part": "B2372",
+"ser": "E7875",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0369",
+"loc": "Sandy",
+"part": "B2372",
+"ser": "E7892",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0370",
+"loc": "Sandy",
+"part": "B2372",
+"ser": "F0242",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0386",
+"loc": "Sandy",
+"part": "BB1260",
+"ser": "2394522",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0009",
+"loc": "Sandy",
+"part": "BT1950A",
+"ser": "B1037",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0010",
+"loc": "Sandy",
+"part": "BT1951",
+"ser": "C8458",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0012",
+"loc": "Sandy",
+"part": "BT2931",
+"ser": "N0659",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0013",
+"loc": "Sandy",
+"part": "BT2931",
+"ser": "O4347",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0014",
+"loc": "Sandy",
+"part": "BT2931",
+"ser": "O4348",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0015",
+"loc": "Sandy",
+"part": "BT2931",
+"ser": "O3503",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0017",
+"loc": "Sandy",
+"part": "BT4554",
+"ser": "B0472",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0418",
+"loc": "Sandy",
+"part": "BX2822A",
+"ser": "22218074",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0285",
+"loc": "Sandy",
+"part": "FSP1000",
+"ser": "1155519",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0028",
+"loc": "Sandy",
+"part": "K7131",
+"ser": "K7131-2000",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0041",
+"loc": "Sandy",
+"part": "K7131",
+"ser": "K7131-4004",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0042",
+"loc": "Sandy",
+"part": "K7131",
+"ser": "K7131-4005",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0043",
+"loc": "Sandy",
+"part": "K7131",
+"ser": "K7131-4006",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0044",
+"loc": "Sandy",
+"part": "K7131",
+"ser": "K7131-4007",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0045",
+"loc": "Sandy",
+"part": "K7131",
+"ser": "K7131-4008",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0046",
+"loc": "Sandy",
+"part": "K7131",
+"ser": "K7131-4009",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0047",
+"loc": "Sandy",
+"part": "K7131",
+"ser": "K7131-4010",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0048",
+"loc": "Sandy",
+"part": "K7131",
+"ser": "K7131-4011",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0220",
+"loc": "Sandy",
+"part": "K7248",
+"ser": "K7248-2001",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0164",
+"loc": "Sandy",
+"part": "K7252",
+"ser": "K7252-102",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0169",
+"loc": "Sandy",
+"part": "K7252",
+"ser": "K7252-101",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0171",
+"loc": "Sandy",
+"part": "K7254",
+"ser": "K7254-100",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0172",
+"loc": "Sandy",
+"part": "K7254",
+"ser": "K7254-101",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0173",
+"loc": "Sandy",
+"part": "K7254",
+"ser": "K7254-102",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0174",
+"loc": "Sandy",
+"part": "K7254",
+"ser": "K7254-103",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0176",
+"loc": "Sandy",
+"part": "K7254",
+"ser": "K7254-1000",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0207",
+"loc": "Sandy",
+"part": "K7402",
+"ser": "K7402-3004",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0208",
+"loc": "Sandy",
+"part": "K7402",
+"ser": "K7402-4000",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0202",
+"loc": "Sandy",
+"part": "K7405",
+"ser": "K7405-3001",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0222",
+"loc": "Sandy",
+"part": "K7429",
+"ser": "K7429-3000",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0223",
+"loc": "Sandy",
+"part": "K7429",
+"ser": "K7429-3001",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0226",
+"loc": "Sandy",
+"part": "K7429",
+"ser": "K7429-4002",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0027",
+"loc": "Sandy",
+"part": "K7780",
+"ser": "K7780-2000",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0139",
+"loc": "Sandy",
+"part": "K7873",
+"ser": "K7873-2001",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0145",
+"loc": "Sandy",
+"part": "K7875",
+"ser": "K7875-5007",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0146",
+"loc": "Sandy",
+"part": "K7875",
+"ser": "K7875-5008",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0148",
+"loc": "Sandy",
+"part": "K7875",
+"ser": "K7875-5010",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0149",
+"loc": "Sandy",
+"part": "K7875",
+"ser": "K7875-5011",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0018",
+"loc": "Sandy",
+"part": "K7911",
+"ser": "K7911-24097",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0019",
+"loc": "Sandy",
+"part": "K7911",
+"ser": "K7911-24098",
+"note": "Number also equals RIMSS Wholegood Id of WGID 24098 (K7911 K7911-184008-30090-4) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0020",
+"loc": "Sandy",
+"part": "K7911",
+"ser": "K7911-24099",
+"note": "Number also equals RIMSS Wholegood Id of WGID 24099 (K7911 K7911-184008-30090-5) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0021",
+"loc": "Sandy",
+"part": "K7911",
+"ser": "24101",
+"note": "Number also equals RIMSS Wholegood Id of WGID 24101 (K7978 K7978 - 2000) - a different item, not a match",
+"hits": [
+[
+"Sheet",
+"24101"
+]
+]
+},
+{
+"id": "AT-0022",
+"loc": "Sandy",
+"part": "K7911",
+"ser": "24102",
+"note": "Number also equals RIMSS Wholegood Id of WGID 24102 (K7978 K7978 - 2001) - a different item, not a match",
+"hits": [
+[
+"Sheet",
+"24102"
+]
+]
+},
+{
+"id": "AT-0023",
+"loc": "Sandy",
+"part": "K7911",
+"ser": "K7911-184785-10000-1",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0177",
+"loc": "Sandy",
+"part": "K7915",
+"ser": "K7915-1017",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0196",
+"loc": "Sandy",
+"part": "K7937",
+"ser": "K7937-1009",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0197",
+"loc": "Sandy",
+"part": "K7937",
+"ser": "K7937-1010",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0198",
+"loc": "Sandy",
+"part": "K7937",
+"ser": "K7937-4004",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0199",
+"loc": "Sandy",
+"part": "K7937",
+"ser": "K7937-4005",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0025",
+"loc": "Sandy",
+"part": "K7967",
+"ser": "K7967-2026107",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0080",
+"loc": "Sandy",
+"part": "K7978",
+"ser": "K7978-2002",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0470",
+"loc": "Sandy",
+"part": "L2236",
+"ser": "H4236",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0471",
+"loc": "Sandy",
+"part": "L2236",
+"ser": "H1214",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0472",
+"loc": "Sandy",
+"part": "L2236",
+"ser": "H1241",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0473",
+"loc": "Sandy",
+"part": "L2236",
+"ser": "H4237",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0474",
+"loc": "Sandy",
+"part": "L2236",
+"ser": "H4763",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0475",
+"loc": "Sandy",
+"part": "L2248",
+"ser": "G6015",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0476",
+"loc": "Sandy",
+"part": "L2248",
+"ser": "F3330",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0477",
+"loc": "Sandy",
+"part": "L2271",
+"ser": "B0017",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0478",
+"loc": "Sandy",
+"part": "L2290",
+"ser": "A1585",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0479",
+"loc": "Sandy",
+"part": "L2290",
+"ser": "A1584",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0480",
+"loc": "Sandy",
+"part": "L2290",
+"ser": "A3227",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0481",
+"loc": "Sandy",
+"part": "L2291",
+"ser": "A4775",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0482",
+"loc": "Sandy",
+"part": "L2291",
+"ser": "A4776",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0483",
+"loc": "Sandy",
+"part": "L2291",
+"ser": "A4453",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0484",
+"loc": "Sandy",
+"part": "L2291",
+"ser": "A4454",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0485",
+"loc": "Sandy",
+"part": "L2291",
+"ser": "A4455",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0486",
+"loc": "Sandy",
+"part": "L2291",
+"ser": "A4456",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0487",
+"loc": "Sandy",
+"part": "L2296",
+"ser": "F9384",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0520",
+"loc": "Sandy",
+"part": "LA766",
+"ser": "B1464",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0342",
+"loc": "Sandy",
+"part": "PFL2042",
+"ser": "2451098",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0299",
+"loc": "Sandy",
+"part": "RB0560",
+"ser": "2475034",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0298",
+"loc": "Sandy",
+"part": "RB1672",
+"ser": "2514786",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0573",
+"loc": "Sandy",
+"part": "V4308B",
+"ser": "22605719",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0574",
+"loc": "Sandy",
+"part": "V4308B",
+"ser": "22605720",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0623",
+"loc": "Sandy",
+"part": "WB306AN",
+"ser": "175046-40120-1",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0165",
+"loc": "Sandy",
+"part": "B2601HSD-1",
+"ser": "KBUB6BHRPT1D94044",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0026",
+"loc": "Sandy",
+"part": "KX008-5",
+"ser": "11084",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "EQ-0031",
+"loc": "Sandy",
+"part": "KX018-4R1",
+"ser": "KBCZ053CVS1L48918",
+"note": "Serial is in RIMSS as WGID 23369 KBCZ053CVS1L48918 (Springville): RIMSS matched it to our EQ-0240 Springville (SVL75-3HFCC) instead - same serial is on both our rows",
+"hits": [
+[
+"Sheet",
+"23369"
+]
+]
+},
+{
+"id": "EQ-0041",
+"loc": "Sandy",
+"part": "KX018-4R1",
+"ser": "KBCGF15CATZD48873",
+"note": "Serial is in RIMSS as WGID 24174 KBCGF15CATZD48873 (Springville): RIMSS matched it to our EQ-0215 Springville (KX018-4R1) instead - same serial is on both our rows",
+"hits": [
+[
+"Sheet",
+"24174"
+]
+]
+},
+{
+"id": "EQ-0170",
+"loc": "Sandy",
+"part": "L4802HST",
+"ser": null,
+"note": "No serial on our sheet",
+"hits": []
+},
+{
+"id": "EQ-0172",
+"loc": "Sandy",
+"part": "M5",
+"ser": null,
+"note": "No serial on our sheet",
+"hits": []
+},
+{
+"id": "EQ-0168",
+"loc": "Sandy",
+"part": "MX6000HST",
+"ser": "KBUL3CHCPT8C32145",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0097",
+"loc": "Sandy",
+"part": "RTV520-H",
+"ser": "A5KA1DGAPTG031827",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0128",
+"loc": "Sandy",
+"part": "RTVX2C-SKLH-1",
+"ser": "A5KC2HDBVTG023842",
+"note": "Serial is in RIMSS as WGID 23957 A5KC2HDBVTG023842 (Sandy): left unmatched: several tracker rows share this serial: EQ-0128 (Sandy), EQ-0129 (Sandy)",
+"hits": [
+[
+"Sheet",
+"23957"
+]
+]
+},
+{
+"id": "EQ-0129",
+"loc": "Sandy",
+"part": "RTVX2C-SKLH-1",
+"ser": "A5KC2HDBVTG023842",
+"note": "Serial is in RIMSS as WGID 23957 A5KC2HDBVTG023842 (Sandy): left unmatched: several tracker rows share this serial: EQ-0128 (Sandy), EQ-0129 (Sandy)",
+"hits": [
+[
+"Sheet",
+"23957"
+]
+]
+},
+{
+"id": "EQ-0064",
+"loc": "Sandy",
+"part": "SSV65PHFRC",
+"ser": "KBCZ131CPSGL28454",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0075",
+"loc": "Sandy",
+"part": "SVL97-3HFTCC",
+"ser": "KBCZ065CCT1B20853",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0033",
+"loc": "Sandy",
+"part": "U17-5",
+"ser": "KBCAZ26CET3G12621",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0748",
+"loc": "Springville",
+"part": "AP-HD80HC",
+"ser": "2404715",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0761",
+"loc": "Springville",
+"part": "AP-PFL4648 48\"",
+"ser": "1189550K",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0766",
+"loc": "Springville",
+"part": "BT2416",
+"ser": "B3082",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0765",
+"loc": "Springville",
+"part": "ERSKINE SCL PLOW",
+"ser": "1187506",
+"note": "Serial is in RIMSS as WGID 22163 1187506 (Sandy): RIMSS matched it to our AT-0256 Sandy (Erskine) instead - same serial is on both our rows",
+"hits": [
+[
+"Sheet",
+"22163"
+]
+]
+},
+{
+"id": "AT-0770",
+"loc": "Springville",
+"part": "K7164",
+"ser": "K7164-708834",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0772",
+"loc": "Springville",
+"part": "K7175",
+"ser": "K7175-172324-100000-2",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0773",
+"loc": "Springville",
+"part": "K7175",
+"ser": "K7175-172324-100000-5",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0687",
+"loc": "Springville",
+"part": "K7262",
+"ser": "K7262-103920-51-3",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0688",
+"loc": "Springville",
+"part": "K7262",
+"ser": "K7262-103920-51-4",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0689",
+"loc": "Springville",
+"part": "K7262",
+"ser": "K7262-23458",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23458 (K7262 K7262-80290-1) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0690",
+"loc": "Springville",
+"part": "K7262",
+"ser": "K7262-23459",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23459 (K7262 K7262-80290-2) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0731",
+"loc": "Springville",
+"part": "K7426",
+"ser": "K7426-23339",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23339 (K7426 K7426-1001SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0732",
+"loc": "Springville",
+"part": "K7426",
+"ser": "K7426-23338",
+"note": "Serial is in RIMSS as WGID 23666 A5KC2HDBVTG023338 (Sandy): RIMSS matched it to our EQ-0109 Sandy (RTVX2C-SKLH-1) instead - same serial is on both our rows; Number also equals RIMSS Wholegood Id of WGID 23338 (K7426 K7426-1000SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0733",
+"loc": "Springville",
+"part": "K7426",
+"ser": "K7426-2000",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0634",
+"loc": "Springville",
+"part": "K7768",
+"ser": "K7768-23440",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23440 (K7768 K7768-1000SPR) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0668",
+"loc": "Springville",
+"part": "K7870",
+"ser": "K7870-6000",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0669",
+"loc": "Springville",
+"part": "K7870",
+"ser": "K7870-6002",
+"note": "Serial is in RIMSS as WGID 24338 K7870-6002 (Sandy): RIMSS matched it to our AT-0106 Sandy (K7870) instead - same serial is on both our rows",
+"hits": [
+[
+"Sheet",
+"24338"
+]
+]
+},
+{
+"id": "AT-0670",
+"loc": "Springville",
+"part": "K7870",
+"ser": "K7870-6005",
+"note": "Serial is in RIMSS as WGID 24341 K7870-6005 (Sandy): RIMSS matched it to our AT-0109 Sandy (K7870) instead - same serial is on both our rows",
+"hits": [
+[
+"Sheet",
+"24341"
+]
+]
+},
+{
+"id": "AT-0671",
+"loc": "Springville",
+"part": "K7870",
+"ser": "K7870-6006",
+"note": "Serial is in RIMSS as WGID 24342 K7870-6006 (Sandy): RIMSS matched it to our AT-0110 Sandy (K7870) instead - same serial is on both our rows",
+"hits": [
+[
+"Sheet",
+"24342"
+]
+]
+},
+{
+"id": "AT-0680",
+"loc": "Springville",
+"part": "K7872",
+"ser": "K7872A-4009",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0686",
+"loc": "Springville",
+"part": "K7877",
+"ser": "K7877-4002",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0661",
+"loc": "Springville",
+"part": "K7910",
+"ser": "K7910-23455",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23455 (K7910 K7910B-1003SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0662",
+"loc": "Springville",
+"part": "K7910",
+"ser": "K7910-23456",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23456 (K7910 K7910B-1004SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0696",
+"loc": "Springville",
+"part": "K7915",
+"ser": "K7915-136",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0707",
+"loc": "Springville",
+"part": "K7917",
+"ser": "K7917-23317",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23317 (K7917 K7917-1005SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0708",
+"loc": "Springville",
+"part": "K7917",
+"ser": "K7917-23318",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23318 (K7917 K7917-1004SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0709",
+"loc": "Springville",
+"part": "K7917",
+"ser": "K7917-23319",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23319 (K7917 K7917-1003SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0710",
+"loc": "Springville",
+"part": "K7917",
+"ser": "K7917-23320",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23320 (K7917 K7917-1002SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0711",
+"loc": "Springville",
+"part": "K7919",
+"ser": "K7919-23326",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0712",
+"loc": "Springville",
+"part": "K7919",
+"ser": "K7919-23327",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0713",
+"loc": "Springville",
+"part": "K7919",
+"ser": "K7919-23328",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23328 (K7919 K7919-1006SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0714",
+"loc": "Springville",
+"part": "K7919",
+"ser": "K7919-23329",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23329 (K7919 K7919-1005SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0715",
+"loc": "Springville",
+"part": "K7919",
+"ser": "K7919-23331",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23331 (K7919 K7919-1003SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0716",
+"loc": "Springville",
+"part": "K7919",
+"ser": "K7919-23332",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0717",
+"loc": "Springville",
+"part": "K7919",
+"ser": "K7919-3000",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0718",
+"loc": "Springville",
+"part": "K7919",
+"ser": "K7919-110",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0719",
+"loc": "Springville",
+"part": "K7919",
+"ser": "K7919-23330",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23330 (K7919 K7919-1004SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0720",
+"loc": "Springville",
+"part": "K7924",
+"ser": "K7924-1003",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0721",
+"loc": "Springville",
+"part": "K7937",
+"ser": "K7937B-23309",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0722",
+"loc": "Springville",
+"part": "K7937",
+"ser": "K7937B-23310",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0723",
+"loc": "Springville",
+"part": "K7937",
+"ser": "K7937B-23311",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0724",
+"loc": "Springville",
+"part": "K7937",
+"ser": "K7937B-23312",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23312 (K7937 K7937-1003SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0725",
+"loc": "Springville",
+"part": "K7937",
+"ser": "K7937B-23313",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23313 (K7937 K7937-1004SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0726",
+"loc": "Springville",
+"part": "K7937",
+"ser": "K7937B-23314",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23314 (K7937 K7937-1005SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0727",
+"loc": "Springville",
+"part": "K7937",
+"ser": "K7937B-23315",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23315 (K7937 K7937-1006SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0728",
+"loc": "Springville",
+"part": "K7937",
+"ser": "K7937B-1005",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0637",
+"loc": "Springville",
+"part": "K7966",
+"ser": "K7966-23341",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23341 (K7429 K7429-1001SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0638",
+"loc": "Springville",
+"part": "K7966",
+"ser": "K7966-23342",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0639",
+"loc": "Springville",
+"part": "K7966",
+"ser": "K7966-23343",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0640",
+"loc": "Springville",
+"part": "K7966",
+"ser": "K7966-23344",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0641",
+"loc": "Springville",
+"part": "K7966",
+"ser": "K7966-23345",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0642",
+"loc": "Springville",
+"part": "K7966",
+"ser": "K7966-23346",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0644",
+"loc": "Springville",
+"part": "K7968",
+"ser": "K7968-23300",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0645",
+"loc": "Springville",
+"part": "K7968",
+"ser": "K7968-23303",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23303 (K7968 K7968-2003SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0646",
+"loc": "Springville",
+"part": "K7968",
+"ser": "K7968-23304",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23304 (K7968 K7968-2004SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0647",
+"loc": "Springville",
+"part": "K7968",
+"ser": "K7968-23305",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23305 (K7968 K7968-2005SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0648",
+"loc": "Springville",
+"part": "K7968",
+"ser": "K7968-23306",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23306 (K7968 K7968-2006SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0649",
+"loc": "Springville",
+"part": "K7968",
+"ser": "K7968-23307",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23307 (K7968 K7968-2007SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0650",
+"loc": "Springville",
+"part": "K7968",
+"ser": "K7968-23308",
+"note": "Number also equals RIMSS Wholegood Id of WGID 23308 (K7968 K7968-2008SP) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0651",
+"loc": "Springville",
+"part": "K7969",
+"ser": "K7969-3000",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0652",
+"loc": "Springville",
+"part": "K7969",
+"ser": "K7969-23292",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0653",
+"loc": "Springville",
+"part": "K7969",
+"ser": "K7969-23291",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0740",
+"loc": "Springville",
+"part": "S6606",
+"ser": "J000177629-11",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0185",
+"loc": "Springville",
+"part": "K008-5",
+"ser": "KBCAZ05CJR3A11884",
+"note": "POSSIBLE TYPO: RIMSS WGID 23372 K008-5 (Springville) has serial KBCAZ05CJT3A11884",
+"hits": []
+},
+{
+"id": "EQ-0182",
+"loc": "Springville",
+"part": "KX030-4R1",
+"ser": "KBCGN12CJTZB42049",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0211",
+"loc": "Springville",
+"part": "KX040-5R1A",
+"ser": "KBCDZ18CJT3D17191",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0179",
+"loc": "Springville",
+"part": "KX040-5R3A",
+"ser": "KBCDZ18CPS3J14813",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0180",
+"loc": "Springville",
+"part": "KX040-5R3A",
+"ser": "KBCDZ18CHR3A15990",
+"note": "POSSIBLE TYPO: RIMSS WGID 22838 KX040-5R3A (Springville) has serial KBCDZ18CHT3A15990",
+"hits": []
+},
+{
+"id": "EQ-0221",
+"loc": "Springville",
+"part": "SSV75HRC",
+"ser": "KBCZ141CHPJK33693",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0222",
+"loc": "Springville",
+"part": "SSV75PHRC",
+"ser": "KBCZ141CLSGH44148",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0224",
+"loc": "Springville",
+"part": "SSV75PHRC",
+"ser": "KBCZ141CVSGJ44336",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0264",
+"loc": "Springville",
+"part": "SVL65-2HC",
+"ser": "KBCZ021CKSLJ39891",
+"note": "Serial is in RIMSS as WGID 22241 KBCZ021CKSLJ39891 (Sandy): left unmatched: several tracker rows share this serial: EQ-0264 (Springville), EQ-0303 (St. George)",
+"hits": [
+[
+"Sheet",
+"22241"
+]
+]
+},
+{
+"id": "EQ-0255",
+"loc": "Springville",
+"part": "SVL75-3HCC",
+"ser": "KBCZ053CKT1D54699",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0265",
+"loc": "Springville",
+"part": "SVL75-3HCC",
+"ser": "KBCZ053CCT1D54740",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0241",
+"loc": "Springville",
+"part": "SVL75-3HFCC",
+"ser": "KBCZ053CJS1L49449",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0236",
+"loc": "Springville",
+"part": "SVL97-2",
+"ser": "KBCZ064CJR1C84278",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0237",
+"loc": "Springville",
+"part": "SVL97-2HCC",
+"ser": "KBCZ064CCR1J89380",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0205",
+"loc": "Springville",
+"part": "U17-5",
+"ser": "KBCAZ26CKT3G12625",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0178",
+"loc": "Springville",
+"part": "U55-5R3A",
+"ser": "KBCDZ57CHR3E14576",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0930",
+"loc": "St. George",
+"part": "AP-HD74LC",
+"ser": "2396934",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0931",
+"loc": "St. George",
+"part": "AP-HD74LC",
+"ser": "2396933",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0959",
+"loc": "St. George",
+"part": "AP-PFL4648",
+"ser": "1190658K",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0979",
+"loc": "St. George",
+"part": "AP-TH35",
+"ser": "1213172K",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0876",
+"loc": "St. George",
+"part": "BB1248",
+"ser": "2478347",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0879",
+"loc": "St. George",
+"part": "BB1260",
+"ser": "2394519",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0880",
+"loc": "St. George",
+"part": "BB1260",
+"ser": "2456061",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0881",
+"loc": "St. George",
+"part": "BB1260",
+"ser": "2456062",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0882",
+"loc": "St. George",
+"part": "BB1266",
+"ser": "2489261",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0883",
+"loc": "St. George",
+"part": "BB1266",
+"ser": "2489262",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0888",
+"loc": "St. George",
+"part": "BB2572",
+"ser": "2487292",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0911",
+"loc": "St. George",
+"part": "BH4988",
+"ser": "subframe-E1891",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0909",
+"loc": "St. George",
+"part": "BH77",
+"ser": "F8991",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0789",
+"loc": "St. George",
+"part": "K7130",
+"ser": "K7130-108",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0847",
+"loc": "St. George",
+"part": "K7426A",
+"ser": "K7425-2522262",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0848",
+"loc": "St. George",
+"part": "K7426A",
+"ser": "K7426-2522261",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0849",
+"loc": "St. George",
+"part": "K7426A",
+"ser": "K7425-WC-155",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0852",
+"loc": "St. George",
+"part": "K7428A",
+"ser": "2522371",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0803",
+"loc": "St. George",
+"part": "K7872A",
+"ser": "2494284",
+"note": "Serial is in RIMSS as WGID 23888 2494284 (Sandy): RIMSS matched it to our AT-0134 Sandy (K7872) instead - same serial is on both our rows",
+"hits": [
+[
+"Sheet",
+"23888"
+]
+]
+},
+{
+"id": "AT-0805",
+"loc": "St. George",
+"part": "K7872A",
+"ser": "K7872A-2494075",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0808",
+"loc": "St. George",
+"part": "K7873",
+"ser": "K7873A-24231",
+"note": "Number also equals RIMSS Wholegood Id of WGID 24231 (K7873A K7873A-1002) - a different item, not a match",
+"hits": []
+},
+{
+"id": "AT-0810",
+"loc": "St. George",
+"part": "K7875A",
+"ser": "K7875A-2493690",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0817",
+"loc": "St. George",
+"part": "K7876",
+"ser": "K7876-1003",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0820",
+"loc": "St. George",
+"part": "K7877",
+"ser": "K7877-1003STG",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0793",
+"loc": "St. George",
+"part": "K7910",
+"ser": "1102",
+"note": "Number also equals RIMSS Cost of WGID 23335 (K7918 k7918-1001SP) - a different item, not a match",
+"hits": [
+[
+"Sheet",
+"23335"
+]
+]
+},
+{
+"id": "AT-0794",
+"loc": "St. George",
+"part": "K7910",
+"ser": "1013",
+"note": "Serial is in RIMSS as WGID 21052 K7937B-1013 (Sandy): different part (K7937B) - not the same unit",
+"hits": [
+[
+"Sheet",
+"21052"
+]
+]
+},
+{
+"id": "AT-0795",
+"loc": "St. George",
+"part": "K7910",
+"ser": "1014",
+"note": "Serial is in RIMSS as WGID 21422 K7870-1014STG (St. George): different part (K7870) - not the same unit",
+"hits": [
+[
+"Sheet",
+"21422"
+],
+[
+"Sheet",
+"24487"
+]
+]
+},
+{
+"id": "AT-0840",
+"loc": "St. George",
+"part": "K7937B",
+"ser": "K7937-1000STG",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0785",
+"loc": "St. George",
+"part": "K7970",
+"ser": "K7970-2004",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0904",
+"loc": "St. George",
+"part": "PD15",
+"ser": "2489898",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0952",
+"loc": "St. George",
+"part": "PFL2042",
+"ser": "2455269",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0894",
+"loc": "St. George",
+"part": "RCR1260",
+"ser": "2373843",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0978",
+"loc": "St. George",
+"part": "SB60",
+"ser": "40949",
+"note": "",
+"hits": []
+},
+{
+"id": "AT-0890",
+"loc": "St. George",
+"part": "STB1596",
+"ser": "2516676",
+"note": "Serial is in RIMSS as WGID 24131 2516676 (Sandy): RIMSS matched it to our AT-0611 Sandy (STB1596) instead - same serial is on both our rows",
+"hits": [
+[
+"Sheet",
+"24131"
+]
+]
+},
+{
+"id": "EQ-0328",
+"loc": "St. George",
+"part": "B2601HSD-1",
+"ser": "KBUB6BHRHT1D94037",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0315",
+"loc": "St. George",
+"part": "BX23S",
+"ser": "C3671",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "EQ-0316",
+"loc": "St. George",
+"part": "BX2680V-1",
+"ser": "KBUC1CHRVS6AH9563",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0317",
+"loc": "St. George",
+"part": "BX2680V-1",
+"ser": "KBUC1CHRHT6CJ1649",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0285",
+"loc": "St. George",
+"part": "KX040-4",
+"ser": "54458",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "EQ-0286",
+"loc": "St. George",
+"part": "KX040-4",
+"ser": "54696",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "EQ-0281",
+"loc": "St. George",
+"part": "KX040-53A",
+"ser": "17915",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "EQ-0282",
+"loc": "St. George",
+"part": "KX040-53A",
+"ser": "17985",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "EQ-0333",
+"loc": "St. George",
+"part": "L3302HST",
+"ser": "KBULVAHRCTGGF0254",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0318",
+"loc": "St. George",
+"part": "L4060HSTC-LE",
+"ser": "KBUL5BHCVR8L54651",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0320",
+"loc": "St. George",
+"part": "L4802HST",
+"ser": "KBULMCHRJTGD16475",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0321",
+"loc": "St. George",
+"part": "LX2620HSDC",
+"ser": "KBUBFAHCPS1H17366",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0339",
+"loc": "St. George",
+"part": "LX2620HSDC",
+"ser": "KBUBFAHCTT1B19679",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0322",
+"loc": "St. George",
+"part": "MX5400HST",
+"ser": "KBUL3BHRPR8F35014",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0319",
+"loc": "St. George",
+"part": "MX5400HSTC",
+"ser": "KBUL3BHCES8B36780",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0289",
+"loc": "St. George",
+"part": "SCL1000",
+"ser": "21577",
+"note": "Short / partial serial - can't be matched reliably; Number also equals RIMSS Wholegood Id of WGID 21577 (K7917 K7917-3004) - a different item, not a match",
+"hits": [
+[
+"Sheet",
+"21577"
+]
+]
+},
+{
+"id": "EQ-0301",
+"loc": "St. George",
+"part": "SSV65PHRC",
+"ser": "KBCZ131CVTGB28720",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0303",
+"loc": "St. George",
+"part": "SVL65-2HC",
+"ser": "KBCZ021CKSLJ39891",
+"note": "Serial is in RIMSS as WGID 22241 KBCZ021CKSLJ39891 (Sandy): left unmatched: several tracker rows share this serial: EQ-0264 (Springville), EQ-0303 (St. George)",
+"hits": [
+[
+"Sheet",
+"22241"
+]
+]
+},
+{
+"id": "EQ-0304",
+"loc": "St. George",
+"part": "SVL75-3HCC",
+"ser": "KBCZ053CES1H45246",
+"note": "",
+"hits": []
+},
+{
+"id": "EQ-0267",
+"loc": "St. George",
+"part": "U35-4R3A",
+"ser": "27791",
+"note": "Short / partial serial - can't be matched reliably",
+"hits": []
+},
+{
+"id": "EQ-0266",
+"loc": "St. George",
+"part": "U55-5R3A",
+"ser": "KBCDZ57CAS3E1539",
+"note": "",
+"hits": []
+}
+]
+}

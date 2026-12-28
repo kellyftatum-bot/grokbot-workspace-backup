@@ -1,0 +1,11 @@
+['Summary', 'At-A-Glance', 'Equipment Master', 'Bucket Master', 'Masters - Flags']
+data rows 2.. 135
+137 ['TOTALS (each unit counted once)', None, 'Total OH', 'Total OO', 'Sandy\nOH', 'Sandy\nOO', 'Springville\nOH', 'Springville\nOO']
+138 ['Attachments on this list', None, '=E138+G138+I138', '=F138+H138+J138', '=SUM(E3:E135)', '=SUM(F3:F135)', '=SUM(G3:G135)', '=SUM(H3:H135)']
+139 ['Other attachments (not on this list)', None, '=E139+G139+I139', '=F139+H139+J139', '340', '199', '5', '16']
+140 ['All attachments', None, '=E140+G140+I140', '=F140+H140+J140', '=E138+E139', '=F138+F139', '=G138+G139', '=H138+H139']
+141 ['Machines in the groups above', None, None, None, None, None, None, None]
+142 ['Other machines (no group above)', None, None, None, None, None, None, None]
+143 ['All machines', None, None, None, None, None, None, None]
+145 ['Live counts from BEC Wholegoods + the Kubota / LandPride / Werk Brau o', None, None, None, None, None, None, None]
+per-part mismatches vs Bucket Master: [('K7966', 'no BM row with same #', 13, 0), ('K7978', 'no BM row with same #', 11, 2), ('K7870', 'no BM row with same #', 29, 14), ('K7910', 'no BM row with same #', 29, 11), ('K7872', 'no BM row with same #', 25, 11), ('K7873', 'no BM row with same #', 3, 0), ('K7874', 'no BM row with same #', 4, 2), ('K7875', 'no BM row with same #', 27, 7), ('K7877', 'no BM row with same #', 3, 0), ('K7474', 'no BM row with same #', 0, 9), ('K7937B', 'no BM row with same #', 20, 4), ('K7917', 'no BM row with same #', 9, 4), ('K7918', 'no BM row with same #', 3, 6), ('K7919', (21, 0), [(19, 0)]), ('K7402', 'no BM row with same #', 9, 0), ('K7405', 'no BM row with same #', 7, 0), ('K7545', 'no BM row with same #', 4, 0), ('K7426', 'no BM row with same #', 12, 0), ('AP-PFL2042', (3, 0), [(0, 0)]), ('AP-PFL6448', (2, 0), [(0, 0)])]

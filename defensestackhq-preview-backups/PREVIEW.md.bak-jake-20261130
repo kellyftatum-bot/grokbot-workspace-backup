@@ -1,0 +1,67 @@
+# DefenseStack Workers preview (local only)
+
+This is a review copy of the GitHub/Next.js site (`kellyftatum-bot/defensestackhq`): **`main` @ `093658f` plus the unmerged soft-404 PR #4** (https://github.com/kellyftatum-bot/defensestackhq/pull/4, branch `cursor/real-404-dynamic-routes-bd86`, head `c804d73`). It is set up for Cloudflare Workers with `@opennextjs/cloudflare`. It is **not** the Grok/Vite app that currently serves defensestackhq.com.
+
+Nothing here has been deployed or uploaded. No DNS, routes, custom domains, or Cloudflare production settings are touched. None of these changes are committed to or pushed to GitHub. The local `.git` here is a scratch snapshot with no remote.
+
+## Deploy (only after Kelly OKs it and the Cloudflare connection is back)
+
+```bash
+cd /workspace/defensestackhq-preview
+export CLOUDFLARE_ACCOUNT_ID=<Kelly's account id>   # confirm at deploy time
+export CLOUDFLARE_API_TOKEN=<token with Workers Scripts:Edit>   # never write it to a file here
+npx opennextjs-cloudflare build && npx opennextjs-cloudflare deploy
+# same as: npm run cf:deploy
+```
+
+- Worker name: `defensestackhq-preview` (from `wrangler.jsonc`)
+- Expected URL: `https://defensestackhq-preview.<account-workers-subdomain>.workers.dev`. It was `kelly-f-tatum` before, which would give `https://defensestackhq-preview.kelly-f-tatum.workers.dev`. Use whatever URL wrangler prints at deploy time.
+- `wrangler.jsonc` sets `workers_dev: true`, `preview_urls: false`, and **no** `routes`/`custom_domains`, so a deploy only creates the workers.dev URL.
+- Don't use `npx @opennextjs/cloudflare migrate`. It can create an R2 bucket in the account.
+
+Deploy also runs OpenNext's cache population step. With the static-assets cache used here, that step only copies `.open-next/cache` into `.open-next/assets/cdn-cgi/_next_cache` on disk, and the copy is uploaded as part of the normal assets. No R2, KV, or D1 is created. For local testing, run `npx opennextjs-cloudflare populateCache local` before `npx wrangler dev`, or use `npm run cf:preview`.
+
+## What PR #4 adds to this preview
+
+The preview includes PR #4's 6 changed files, copied from the PR head `c804d73`: `app/categories/[slug]/page.tsx`, `app/not-found.tsx`, `app/tools/[slug]/page.tsx`, `lib/seo.ts`, `tests/http.test.ts`, and `tests/site.test.ts`. Every source and data file was checked with `git hash-object` against the PR head's tree and matches. The only files that differ are the local config files listed below and the 6 missing images. PR #4 is **not merged**. The preview shows what main would look like with it.
+
+## Preview-only noindex
+
+- `public/_headers` has `/*  X-Robots-Tag: noindex, nofollow`. This covers static files served directly from the assets.
+- `_headers` doesn't apply to responses the Worker produces, so `preview-worker.js` (the Worker entry, set in `wrangler.jsonc` as `main`) wraps `.open-next/worker.js` and sets `X-Robots-Tag: noindex, nofollow` on every Worker response. That includes pages, prerendered pages, `/api/health`, `/sitemap.xml`, redirects, and 404s.
+- Canonicals, sitemap, robots.txt, data, and copy are unchanged. Page `<meta name="robots">` still says `index, follow` on tool pages, as in the repo. The header is what keeps the workers.dev copy out of search engines.
+
+## Env vars / bindings
+
+- Runtime env vars: none. The app reads no `process.env` values and has no secrets.
+- Bindings: `ASSETS` (static files) and `WORKER_SELF_REFERENCE` (service binding to itself, as OpenNext requires). There's no R2/KV/D1. The site data is bundled at build time.
+- `.dev.vars` (`NEXTJS_ENV=development`) is only for local `wrangler dev`.
+
+## Local-only files added
+
+`wrangler.jsonc` (main = `preview-worker.js`), `preview-worker.js` (noindex wrapper), `open-next.config.ts` (static-assets incremental cache, see below), `public/_headers` (noindex plus an immutable cache for `/_next/static/*`), `.dev.vars`, and `PREVIEW.md`. Also changed: `package.json` (adds devDeps `@opennextjs/cloudflare` 1.20.18 and `wrangler` 4.166.0, plus `cf:build`/`cf:preview`/`cf:deploy` scripts), `package-lock.json`, and `.gitignore` (`.open-next`, `.wrangler`, `.dev.vars`). No app source, data, or copy was changed.
+
+## Results (Nov 23, 2026, ~10:05 AM MT, main + PR #4)
+
+- `npm test`: 12 of 12 pass (8 existing tests plus PR #4's new HTTP and 404 tests). `tests/http.test.ts` starts `next start` against `.next`, so run it after a build. Before the rebuild, it failed once against the stale main build.
+- `npm run lint`: no ESLint warnings or errors.
+- `opennextjs-cloudflare build`: success. Next.js 15.5.29, 77 static pages, 44 contracts written to `/county-prices.csv` (unchanged).
+- Local Workers runtime (`populateCache local` + `wrangler dev --local`):
+  - `/`, `/about/`, `/tools/`, `/tools/axon-justice/`, `/categories/legal-research/`, `/county-prices/`, `/admin/`, `/sitemap.xml`, `/robots.txt`, `/api/health`, `/county-prices.csv`, and `/favicon.svg` all return 200.
+  - `/about` returns a 301 to `/about/`.
+  - `/tools/does-not-exist/`, `/categories/nope/`, and `/nope/` return a real 404 with "Page not found | DefenseStack" and `noindex, follow`.
+  - All 70 sitemap URLs return 200.
+  - Every response checked carries `X-Robots-Tag: noindex, nofollow`.
+  - The tool page canonical is `https://defensestackhq.com/tools/axon-justice/`.
+  - The home page shows "Data as of Nov 16, 2026".
+  - The dev log had no errors.
+
+## Workers compatibility note (PR #4)
+
+PR #4 sets `export const dynamicParams = false` on `/tools/[slug]` and `/categories/[slug]`. With OpenNext's default config (no incremental cache), **every known tool and category page returned 404** in the Workers runtime (`Uncaught Error: Internal: NoFallbackError`). Under `next start`, those pages work. The smallest fix, kept local in `open-next.config.ts`, is OpenNext's read-only `staticAssetsIncrementalCache` with `enableCacheInterception: true`. Prerendered pages are then served from the Worker's own assets, and no Cloudflare resources are needed. Any future Cloudflare setup for this repo with PR #4 merged needs the same config.
+
+## Known issues
+
+1. **6 binary images are still missing**: `public/og.jpg`, `icon-180.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, and `apple-touch-icon.png`. `cursor-github` `get_file_contents` returns raw bytes as text, which corrupts binaries; 782 bytes of `icon-192.png` came back as U+FFFD. It has no blob or base64 endpoint. `user-GitHub-xai` is signed in as `kellyftatum-bot` but gets `404 Not Found` on this private repo, so it doesn't have access. On the preview, these images 404.
+2. `/admin/` is in the repo and is served (a client-only review UI with no secrets). robots.txt disallows it, and the noindex header now covers it too.
+3. This is a snapshot. Refreshing means re-fetching the files (the box has no GitHub git credentials).

@@ -1,0 +1,42 @@
+{
+ "built_at": "2026-12-08T12:48:41",
+ "source": "/workspace/onhand.xlsx",
+ "file": "before_tracker.xlsx",
+ "bytes": 800524,
+ "machines": {
+  "Sandy": {
+   "on_hand": 198,
+   "on_order": 123
+  },
+  "Springville": {
+   "on_hand": 100,
+   "on_order": 29
+  },
+  "St. George": {
+   "on_hand": 98,
+   "on_order": 86
+  }
+ },
+ "attachments": {
+  "Sandy": {
+   "on_hand": 661,
+   "on_order": 208
+  },
+  "Springville": {
+   "on_hand": 105,
+   "on_order": 27
+  },
+  "St. George": {
+   "on_hand": 201,
+   "on_order": 187
+  }
+ },
+ "rows": {
+  "equipment": 396,
+  "attachments": 1002,
+  "on_order": 1092,
+  "used": 18,
+  "sold_still_listed": 81,
+  "issues": 678
+ }
+}

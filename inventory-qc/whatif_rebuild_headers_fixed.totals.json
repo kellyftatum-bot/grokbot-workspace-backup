@@ -1,0 +1,42 @@
+{
+ "built_at": "2026-12-01T16:09:40",
+ "source": "/workspace/inventory-qc/whatif_live_headers_fixed.xlsx",
+ "file": "/workspace/inventory-qc/whatif_rebuild_headers_fixed.xlsx",
+ "bytes": 791104,
+ "machines": {
+  "Sandy": {
+   "on_hand": 196,
+   "on_order": 117
+  },
+  "Springville": {
+   "on_hand": 102,
+   "on_order": 38
+  },
+  "St. George": {
+   "on_hand": 98,
+   "on_order": 76
+  }
+ },
+ "attachments": {
+  "Sandy": {
+   "on_hand": 661,
+   "on_order": 146
+  },
+  "Springville": {
+   "on_hand": 105,
+   "on_order": 26
+  },
+  "St. George": {
+   "on_hand": 201,
+   "on_order": 152
+  }
+ },
+ "rows": {
+  "equipment": 396,
+  "attachments": 1000,
+  "on_order": 1142,
+  "used": 17,
+  "sold_still_listed": 82,
+  "issues": 707
+ }
+}

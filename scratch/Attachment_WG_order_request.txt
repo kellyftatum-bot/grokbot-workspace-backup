@@ -1,0 +1,2 @@
+1: A1='Timestamp' | B1='Email Address' | C1='What is the Whole good part number ' | D1='What is your Sales order number ' | E1='Customer Name ' | F1='Upload SO if available '
+2: A2=datetime.datetime(2026, 1, 6, 11, 32, 47, 522000) | B2='scottp@bec1.com' | C2='Ap-hd74LT' | D2='Test SO' | E2='Test customer '

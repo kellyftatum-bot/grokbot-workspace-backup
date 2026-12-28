@@ -1,0 +1,1638 @@
+{
+ "count_date": "2026-10-21",
+ "source": "Land Pride stock list (dealer 119236 Bonneville Sandy), physical count marked by hand; scanned PDF from Kelly Ferguson 10/21/2026 (ScanSnap 7:51 AM MT), attachment 01M5FC8BZ7KJ1FMQMTP0T7KMXM.pdf",
+ "rule": "Each listed serial was marked present. Override sets Qty Counted for the matching attachment row (same store + serial). Ignored for a tab once that tab has a complete inventory dated after count_date.",
+ "entries": [
+  {
+   "location": "Sandy",
+   "serial": "1221593K",
+   "part": "AP-AB84",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1170542K",
+   "part": "AP-BB3096",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1220968K",
+   "part": "AP-CPF1236",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1220969K",
+   "part": "AP-CPF1236",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1220970K",
+   "part": "AP-CPF1236",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1220971K",
+   "part": "AP-CPF1236",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1220972K",
+   "part": "AP-CPF1236",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1220973K",
+   "part": "AP-CPF1236",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1220851K",
+   "part": "AP-CPF1242",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1220852K",
+   "part": "AP-CPF1242",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1217078K",
+   "part": "AP-CTR1036",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1217081K",
+   "part": "AP-CTR1036",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1217086K",
+   "part": "AP-CTR1036",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "1204173K",
+   "part": "AP-EA35",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "2529957",
+   "part": "AP-HD68LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "2529958",
+   "part": "AP-HD68LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "2380382",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "2380393",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503156",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503157",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503158",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503159",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503166",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503167",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503171",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503174",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503175",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503178",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503185",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "Sandy",
+   "serial": "2503186",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "Sandy",
+   "serial": "2381049",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Sandy",
+   "serial": "2381591",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Sandy",
+   "serial": "2381592",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Sandy",
+   "serial": "2397979",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Sandy",
+   "serial": "2397980",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Sandy",
+   "serial": "2397981",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Sandy",
+   "serial": "2397982",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Sandy",
+   "serial": "2397985",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Sandy",
+   "serial": "2397986",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Sandy",
+   "serial": "1190622K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "1190623K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Sandy",
+   "serial": "1190624K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Sandy",
+   "serial": "1190625K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Sandy",
+   "serial": "1190626K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Sandy",
+   "serial": "1190627K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Sandy",
+   "serial": "1190653K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Sandy",
+   "serial": "1190662K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Sandy",
+   "serial": "1190663K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Sandy",
+   "serial": "1190664K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Sandy",
+   "serial": "1210525K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Sandy",
+   "serial": "1180082K",
+   "part": "AP-SBL2574",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "1180091K",
+   "part": "AP-SBL2574",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "1180093K",
+   "part": "AP-SBL2574",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "1171476K",
+   "part": "AP-SBL3074",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "1197594K",
+   "part": "AP-SBL3084",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "1197881K",
+   "part": "AP-SBL3584",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "1140543K",
+   "part": "AP-SRB1572",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "1140544K",
+   "part": "AP-SRB1572",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "1192656K",
+   "part": "AP-SSP1596",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "1192854K",
+   "part": "AP-SSP1596",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "2378411",
+   "part": "BB1248",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "2378412",
+   "part": "BB1248",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "2394522",
+   "part": "BB1260",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "2444006",
+   "part": "BB2584",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "2435086",
+   "part": "BS30",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Sandy",
+   "serial": "2446969",
+   "part": "FSP500",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2447022",
+   "part": "FSP500",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2447023",
+   "part": "FSP500",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2447024",
+   "part": "FSP500",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2067628",
+   "part": "FSP700",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2494325",
+   "part": "K7872A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2494326",
+   "part": "K7872A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2494327",
+   "part": "K7872A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2494328",
+   "part": "K7872A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2493578",
+   "part": "K7875A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2493579",
+   "part": "K7875A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2493618",
+   "part": "K7875A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2493619",
+   "part": "K7875A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Sandy",
+   "serial": "2252787",
+   "part": "PD10",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "Sandy",
+   "serial": "2252788",
+   "part": "PD10",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "Sandy",
+   "serial": "2012102",
+   "part": "PD15",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "Sandy",
+   "serial": "2514790",
+   "part": "PFL1242",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "Sandy",
+   "serial": "2514791",
+   "part": "PFL1242",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "Sandy",
+   "serial": "2451098",
+   "part": "PFL2042",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2451099",
+   "part": "PFL2042",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2095071",
+   "part": "PFL6448",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2186592",
+   "part": "PFL6448",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2363995",
+   "part": "QH05",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2363996",
+   "part": "QH05",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2363997",
+   "part": "QH05",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2363998",
+   "part": "QH05",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2363999",
+   "part": "QH05",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2364000",
+   "part": "QH05",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2475033",
+   "part": "RB0560",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2295553",
+   "part": "RB1660",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2489473",
+   "part": "RB1672",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2489474",
+   "part": "RB1672",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2514786",
+   "part": "RB1672",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2373880",
+   "part": "RCR1260",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "Sandy",
+   "serial": "2543681",
+   "part": "RTA1242",
+   "qty": 1,
+   "pdf_page": 11
+  },
+  {
+   "location": "Sandy",
+   "serial": "2543684",
+   "part": "RTA1242",
+   "qty": 1,
+   "pdf_page": 11
+  },
+  {
+   "location": "Sandy",
+   "serial": "2451794",
+   "part": "RTA1250",
+   "qty": 1,
+   "pdf_page": 11
+  },
+  {
+   "location": "Sandy",
+   "serial": "2451938",
+   "part": "RTA1250",
+   "qty": 1,
+   "pdf_page": 11
+  },
+  {
+   "location": "Sandy",
+   "serial": "2457042",
+   "part": "STB0554",
+   "qty": 1,
+   "pdf_page": 11
+  },
+  {
+   "location": "Sandy",
+   "serial": "2539709",
+   "part": "STB1596",
+   "qty": 1,
+   "pdf_page": 11
+  },
+  {
+   "location": "Sandy",
+   "serial": "2539894",
+   "part": "STB1596",
+   "qty": 1,
+   "pdf_page": 11
+  },
+  {
+   "location": "Sandy",
+   "serial": "2103666",
+   "part": "WB10",
+   "qty": 1,
+   "pdf_page": 11
+  },
+  {
+   "location": "Sandy",
+   "serial": "2103667",
+   "part": "WB10",
+   "qty": 1,
+   "pdf_page": 11
+  },
+  {
+   "location": "Springville",
+   "serial": "2529969",
+   "part": "AP-HD68LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Springville",
+   "serial": "2529970",
+   "part": "AP-HD68LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Springville",
+   "serial": "2396795",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Springville",
+   "serial": "2396796",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Springville",
+   "serial": "2441592",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "Springville",
+   "serial": "2495557",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "Springville",
+   "serial": "2404715",
+   "part": "AP-HD80HC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Springville",
+   "serial": "2381573",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Springville",
+   "serial": "2381574",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Springville",
+   "serial": "2381587",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Springville",
+   "serial": "2381588",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Springville",
+   "serial": "2382269",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Springville",
+   "serial": "2382270",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "Springville",
+   "serial": "2397934",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "Springville",
+   "serial": "1190635K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Springville",
+   "serial": "1190636K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Springville",
+   "serial": "1190637K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "Springville",
+   "serial": "1190659K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Springville",
+   "serial": "1190660K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Springville",
+   "serial": "1190665K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Springville",
+   "serial": "1190666K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Springville",
+   "serial": "1190667K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "Springville",
+   "serial": "2494799",
+   "part": "K7872A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "Springville",
+   "serial": "2494801",
+   "part": "K7872A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2460091",
+   "part": "AP-HD68LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "St. George",
+   "serial": "2460092",
+   "part": "AP-HD68LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "St. George",
+   "serial": "2529951",
+   "part": "AP-HD68LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "St. George",
+   "serial": "2529952",
+   "part": "AP-HD68LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "St. George",
+   "serial": "2396651",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "St. George",
+   "serial": "2396652",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "St. George",
+   "serial": "2396787",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "St. George",
+   "serial": "2396788",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "St. George",
+   "serial": "2396789",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "St. George",
+   "serial": "2396790",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "St. George",
+   "serial": "2398588",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "St. George",
+   "serial": "2398595",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "St. George",
+   "serial": "2441833",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 1
+  },
+  {
+   "location": "St. George",
+   "serial": "2441834",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "St. George",
+   "serial": "2495541",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "St. George",
+   "serial": "2495542",
+   "part": "AP-HD74LC",
+   "qty": 1,
+   "pdf_page": 2
+  },
+  {
+   "location": "St. George",
+   "serial": "2382271",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 4
+  },
+  {
+   "location": "St. George",
+   "serial": "2382272",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "St. George",
+   "serial": "2382273",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "St. George",
+   "serial": "2382274",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "St. George",
+   "serial": "2382275",
+   "part": "AP-HD80LC",
+   "qty": 1,
+   "pdf_page": 5
+  },
+  {
+   "location": "St. George",
+   "serial": "1190638K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1190639K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1190640K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1190656K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1190657K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1201577K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1201578K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "1201579K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1201688K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1201689K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1201690K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "1201697K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1201698K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "1201699K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1201700K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1201701K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1201702K",
+   "part": "AP-PFL4648",
+   "qty": 1,
+   "pdf_page": 6
+  },
+  {
+   "location": "St. George",
+   "serial": "1140541K",
+   "part": "AP-SRB1572",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "1140542K",
+   "part": "AP-SRB1572",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "2478347",
+   "part": "BB1248",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "2505378",
+   "part": "BB1254",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "2505379",
+   "part": "BB1254",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "2456062",
+   "part": "BB1260",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "2489261",
+   "part": "BB1266",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "2479384",
+   "part": "BS20",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "2435178",
+   "part": "BS30",
+   "qty": 1,
+   "pdf_page": 7
+  },
+  {
+   "location": "St. George",
+   "serial": "2487368",
+   "part": "BS30",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2531934",
+   "part": "GS0548",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2505177",
+   "part": "HD25",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2522261",
+   "part": "K7426A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2522262",
+   "part": "K7426A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2522371",
+   "part": "K7428A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2522422",
+   "part": "K7429A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2522431",
+   "part": "K7429A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2494073",
+   "part": "K7872A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2494075",
+   "part": "K7872A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2494281",
+   "part": "K7872A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2494282",
+   "part": "K7872A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2494283",
+   "part": "K7872A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2493604",
+   "part": "K7875A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2493605",
+   "part": "K7875A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2493690",
+   "part": "K7875A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2493691",
+   "part": "K7875A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2493753",
+   "part": "K7875A",
+   "qty": 1,
+   "pdf_page": 8
+  },
+  {
+   "location": "St. George",
+   "serial": "2522127",
+   "part": "K7917A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2522128",
+   "part": "K7917A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2522129",
+   "part": "K7917A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2522130",
+   "part": "K7917A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2522195",
+   "part": "K7919A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2522196",
+   "part": "K7919A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2520823",
+   "part": "K7920A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2520824",
+   "part": "K7920A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2522215",
+   "part": "K7921A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2522220",
+   "part": "K7921A",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2514327",
+   "part": "PD10",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2514328",
+   "part": "PD10",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2489899",
+   "part": "PD15",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2449972",
+   "part": "PFL1242",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2449973",
+   "part": "PFL1242",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2449974",
+   "part": "PFL1242",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2474616",
+   "part": "PFL1242",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2474617",
+   "part": "PFL1242",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2474618",
+   "part": "PFL1242",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2515433",
+   "part": "PFL1242",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2515434",
+   "part": "PFL1242",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2515435",
+   "part": "PFL1242",
+   "qty": 1,
+   "pdf_page": 9
+  },
+  {
+   "location": "St. George",
+   "serial": "2450076",
+   "part": "PFL3048",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "St. George",
+   "serial": "2450077",
+   "part": "PFL3048",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "St. George",
+   "serial": "2450045",
+   "part": "RB0560",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "St. George",
+   "serial": "2457324",
+   "part": "RB0560",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "St. George",
+   "serial": "2514491",
+   "part": "RB0560",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "St. George",
+   "serial": "2514492",
+   "part": "RB0560",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "St. George",
+   "serial": "2338112",
+   "part": "RB1672",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "St. George",
+   "serial": "2552463",
+   "part": "RB2684",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "St. George",
+   "serial": "2552464",
+   "part": "RB2684",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "St. George",
+   "serial": "2379186",
+   "part": "RCR1248",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "St. George",
+   "serial": "2224368",
+   "part": "RCR1272",
+   "qty": 1,
+   "pdf_page": 10
+  },
+  {
+   "location": "St. George",
+   "serial": "2461665",
+   "part": "RTA1258",
+   "qty": 1,
+   "pdf_page": 11
+  },
+  {
+   "location": "St. George",
+   "serial": "2438595",
+   "part": "SA10",
+   "qty": 1,
+   "pdf_page": 11
+  },
+  {
+   "location": "St. George",
+   "serial": "2497299",
+   "part": "SA10",
+   "qty": 1,
+   "pdf_page": 11
+  }
+ ]
+}

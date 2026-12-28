@@ -1,0 +1,9164 @@
+{
+"source": "RIMSS Wholegood Count 2026-10-20 (RIMSS_Wholegood_Count_2026-10-20.xlsx), v3 matching verified 10/21/2026",
+"rule": "one RIMSS record <-> one tracker row by serial/stock; part-number-only, sold-listed and many-to-one matches left blank",
+"entries": [
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"1MHD245292",
+"",
+""
+],
+"wgid": "24353",
+"v3_record": "AT-0630",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"Erskine",
+"8' Snowpush Utility SN:1175229",
+"owpush"
+],
+"wgid": "19712",
+"v3_record": "AT-0357",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"ERSKINE snow box",
+"SN# 1176016",
+"1176016"
+],
+"wgid": "19713",
+"v3_record": "AT-0764",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"76MHD185291",
+"",
+""
+],
+"wgid": "24352",
+"v3_record": "AT-0629",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"Erskine",
+"1185670",
+"1185670"
+],
+"wgid": "21717",
+"v3_record": "AT-0249",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"Erskine",
+"1185669",
+"1185669"
+],
+"wgid": "21718",
+"v3_record": "AT-0250",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"Erskine",
+"1187495",
+"1187495"
+],
+"wgid": "22161",
+"v3_record": "AT-0251",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"Erskine",
+"1187507",
+"1187507"
+],
+"wgid": "22162",
+"v3_record": "AT-0252",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"Erskine",
+"1187506",
+"1187506"
+],
+"wgid": "22163",
+"v3_record": "AT-0256",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"Erskine",
+"1187493",
+"1187493"
+],
+"wgid": "22164",
+"v3_record": "AT-0255",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"Erskine",
+"1187508",
+"1187508"
+],
+"wgid": "22165",
+"v3_record": "AT-0254",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"Erskine",
+"1187494",
+"1187494"
+],
+"wgid": "22166",
+"v3_record": "AT-0253",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-CPF1236",
+"1220970K",
+"1220970K"
+],
+"wgid": "24251",
+"v3_record": "AT-0240",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-CPF1236",
+"1220969K",
+"1220969K"
+],
+"wgid": "24252",
+"v3_record": "AT-0241",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-CPF1236",
+"1220968K",
+"1220968K"
+],
+"wgid": "24253",
+"v3_record": "AT-0242",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-CPF1236",
+"1220973K",
+"1220973K"
+],
+"wgid": "24254",
+"v3_record": "AT-0243",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-CPF1236",
+"1220972K",
+"1220972K"
+],
+"wgid": "24255",
+"v3_record": "AT-0244",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-CPF1236",
+"1220971K",
+"1220971K"
+],
+"wgid": "24256",
+"v3_record": "AT-0245",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-CPF1242",
+"1220851K",
+"1220851K"
+],
+"wgid": "24257",
+"v3_record": "AT-0246",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-CPF1242",
+"1220852K",
+"1220852K"
+],
+"wgid": "24258",
+"v3_record": "AT-0247",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-CTR1036",
+"1217078K",
+"1217078K"
+],
+"wgid": "23691",
+"v3_record": "AT-0356",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-CTR1036",
+"1217086K",
+"1217086K"
+],
+"wgid": "23701",
+"v3_record": "AT-0354",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-CTR1036",
+"1217081K",
+"1217081K"
+],
+"wgid": "23702",
+"v3_record": "AT-0355",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-EA35",
+"1204173K",
+"1204173K"
+],
+"wgid": "23687",
+"v3_record": "AT-0360",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD68LC",
+"2460092",
+"2460092"
+],
+"wgid": "22348",
+"v3_record": "AT-0939",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD68LC",
+"2460091",
+"2460091"
+],
+"wgid": "22352",
+"v3_record": "AT-0940",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-68LC",
+"2529951",
+"2529951"
+],
+"wgid": "24263",
+"v3_record": "AT-0936",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-68LC",
+"2529952",
+"2529952"
+],
+"wgid": "24264",
+"v3_record": "AT-0937",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD68LC",
+"2529958",
+"2529958"
+],
+"wgid": "24267",
+"v3_record": "AT-0326",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD68LC",
+"2529957",
+"2529957"
+],
+"wgid": "24268",
+"v3_record": "AT-0327",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD68LC",
+"2529969",
+"2529969"
+],
+"wgid": "24432",
+"v3_record": "AT-0750",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD68LC",
+"2529970",
+"2529970"
+],
+"wgid": "24433",
+"v3_record": "AT-0751",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2380393",
+"2380393"
+],
+"wgid": "21471",
+"v3_record": "AT-0322",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2441833",
+"2441833"
+],
+"wgid": "22381",
+"v3_record": "AT-0935",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2441834",
+"2441834"
+],
+"wgid": "22385",
+"v3_record": "AT-0934",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2398595",
+"2398595"
+],
+"wgid": "22396",
+"v3_record": "AT-0933",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2398588",
+"2398588"
+],
+"wgid": "22398",
+"v3_record": "AT-0932",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD74LC",
+"2495559",
+"2495559"
+],
+"wgid": "23262",
+"v3_record": "AT-0736",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD74LC",
+"2495557",
+"2495557"
+],
+"wgid": "23263",
+"v3_record": "AT-0738",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2380382",
+"2380382"
+],
+"wgid": "23431",
+"v3_record": "AT-0323",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503175",
+"2503175"
+],
+"wgid": "23798",
+"v3_record": "AT-0310",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503171",
+"2503171"
+],
+"wgid": "23799",
+"v3_record": "AT-0311",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503186",
+"2503186"
+],
+"wgid": "23800",
+"v3_record": "AT-0312",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503185",
+"2503185"
+],
+"wgid": "23801",
+"v3_record": "AT-0313",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503157",
+"2503157"
+],
+"wgid": "23802",
+"v3_record": "AT-0314",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503156",
+"2503156"
+],
+"wgid": "23803",
+"v3_record": "AT-0315",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503166",
+"2503166"
+],
+"wgid": "23804",
+"v3_record": "AT-0316",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503167",
+"2503167"
+],
+"wgid": "23805",
+"v3_record": "AT-0317",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503174",
+"2503174"
+],
+"wgid": "23808",
+"v3_record": "AT-0318",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503178",
+"2503178"
+],
+"wgid": "23809",
+"v3_record": "AT-0319",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503158",
+"2503158"
+],
+"wgid": "23812",
+"v3_record": "AT-0320",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD74LC",
+"2503159",
+"2503159"
+],
+"wgid": "23813",
+"v3_record": "AT-0321",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD74LC",
+"2396796",
+"2396796"
+],
+"wgid": "23838",
+"v3_record": "AT-0735",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD74LC",
+"2441592",
+"2441592"
+],
+"wgid": "23847",
+"v3_record": "AT-0734",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD74LC",
+"2396795",
+"2396795"
+],
+"wgid": "23858",
+"v3_record": "AT-0737",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2396788",
+"2396788"
+],
+"wgid": "23871",
+"v3_record": "AT-0922",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2396790",
+"2396790"
+],
+"wgid": "23872",
+"v3_record": "AT-0923",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2396651",
+"2396651"
+],
+"wgid": "23873",
+"v3_record": "AT-0924",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2495541",
+"2495541"
+],
+"wgid": "23874",
+"v3_record": "AT-0925",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2396787",
+"2396787"
+],
+"wgid": "23875",
+"v3_record": "AT-0926",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2396789",
+"2396789"
+],
+"wgid": "23876",
+"v3_record": "AT-0927",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2396652",
+"2396652"
+],
+"wgid": "23877",
+"v3_record": "AT-0928",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD74LC",
+"2495542",
+"2495542"
+],
+"wgid": "23878",
+"v3_record": "AT-0929",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD80LC",
+"80\"  Bucket sn 2166288",
+"2166288"
+],
+"wgid": "20040",
+"v3_record": "AT-0917",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD80LC",
+"2381049",
+"2381049"
+],
+"wgid": "21371",
+"v3_record": "AT-0309",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD80LC",
+"2397934",
+"2397934"
+],
+"wgid": "22337",
+"v3_record": "AT-0741",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD80LC",
+"2397982",
+"2397982"
+],
+"wgid": "23790",
+"v3_record": "AT-0307",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD80LC",
+"2397980",
+"2397980"
+],
+"wgid": "23791",
+"v3_record": "AT-0308",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD80LC",
+"2381592",
+"2381592"
+],
+"wgid": "23816",
+"v3_record": "AT-0301",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD80LC",
+"2381591",
+"2381591"
+],
+"wgid": "23819",
+"v3_record": "AT-0302",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD80LC",
+"2397985",
+"2397985"
+],
+"wgid": "23820",
+"v3_record": "AT-0303",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD80LC",
+"2397981",
+"2397981"
+],
+"wgid": "23821",
+"v3_record": "AT-0304",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD80LC",
+"2397979",
+"2397979"
+],
+"wgid": "23822",
+"v3_record": "AT-0305",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-HD80LC",
+"2397986",
+"2397986"
+],
+"wgid": "23823",
+"v3_record": "AT-0306",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD80LC",
+"2382270",
+"2382270"
+],
+"wgid": "23852",
+"v3_record": "AT-0745",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD80LC",
+"2381574",
+"2381574"
+],
+"wgid": "23853",
+"v3_record": "AT-0744",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD80LC",
+"2381587",
+"2381587"
+],
+"wgid": "23854",
+"v3_record": "AT-0746",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD80LC",
+"2382269",
+"2382269"
+],
+"wgid": "23855",
+"v3_record": "AT-0743",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD80LC",
+"2381573",
+"2381573"
+],
+"wgid": "23856",
+"v3_record": "AT-0742",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-HD80LC",
+"2381588",
+"2381588"
+],
+"wgid": "23857",
+"v3_record": "AT-0747",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD80LC",
+"2382273",
+"2382273"
+],
+"wgid": "23882",
+"v3_record": "AT-0912",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD80LC",
+"2382271",
+"2382271"
+],
+"wgid": "23883",
+"v3_record": "AT-0913",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD80LC",
+"2382275",
+"2382275"
+],
+"wgid": "23884",
+"v3_record": "AT-0914",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD80LC",
+"2382274",
+"2382274"
+],
+"wgid": "23885",
+"v3_record": "AT-0915",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-HD80LC",
+"2382272",
+"2382272"
+],
+"wgid": "23886",
+"v3_record": "AT-0916",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-PFL4648",
+"1190662K",
+"1190662K"
+],
+"wgid": "22316",
+"v3_record": "AT-0331",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-PFL4648 48\"",
+"1194159K",
+"1194159K"
+],
+"wgid": "21338",
+"v3_record": "AT-0758",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-PFL4648 48\"",
+"1194160K",
+"1194160K"
+],
+"wgid": "21339",
+"v3_record": "AT-0759",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-PFL4648 48\"",
+"1194161K",
+"1194161K"
+],
+"wgid": "21340",
+"v3_record": "AT-0760",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1189546K",
+"1189546K"
+],
+"wgid": "21359",
+"v3_record": "AT-0961",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1190656K",
+"1190656K"
+],
+"wgid": "22286",
+"v3_record": "AT-0957",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1190657K",
+"1190657K"
+],
+"wgid": "22287",
+"v3_record": "AT-0958",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-PFL4648",
+"1190625K",
+"1190625K"
+],
+"wgid": "22292",
+"v3_record": "AT-0337",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-PFL4648",
+"1190626K",
+"1190626K"
+],
+"wgid": "22293",
+"v3_record": "AT-0336",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-PFL4648",
+"1190627K",
+"1190627K"
+],
+"wgid": "22294",
+"v3_record": "AT-0335",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-PFL4648",
+"1190624K",
+"1190624K"
+],
+"wgid": "22295",
+"v3_record": "AT-0334",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-PFL4648",
+"1190623K",
+"1190623K"
+],
+"wgid": "22296",
+"v3_record": "AT-0333",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-PFL4648",
+"1190622K",
+"1190622K"
+],
+"wgid": "22297",
+"v3_record": "AT-0332",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-PFL4648 48\"",
+"1190667K",
+"1190667K"
+],
+"wgid": "22304",
+"v3_record": "AT-0753",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-PFL4648 48\"",
+"1190666K",
+"1190666K"
+],
+"wgid": "22305",
+"v3_record": "AT-0754",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-PFL4648 48\"",
+"1190665K",
+"1190665K"
+],
+"wgid": "22306",
+"v3_record": "AT-0752",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-PFL4648 48\"",
+"1190637K",
+"1190637K"
+],
+"wgid": "22307",
+"v3_record": "AT-0757",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-PFL4648 48\"",
+"1190636K",
+"1190636K"
+],
+"wgid": "22308",
+"v3_record": "AT-0756",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-PFL4648 48\"",
+"1190635K",
+"1190635K"
+],
+"wgid": "22309",
+"v3_record": "AT-0755",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-PFL4648 48\"",
+"1190659K",
+"1190659K"
+],
+"wgid": "22313",
+"v3_record": "AT-0762",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"AP-PFL4648 48\"",
+"1190660K",
+"1190660K"
+],
+"wgid": "22314",
+"v3_record": "AT-0763",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-PFL4648",
+"1190663K",
+"1190663K"
+],
+"wgid": "22317",
+"v3_record": "AT-0330",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-PFL4648",
+"1190664K",
+"1190664K"
+],
+"wgid": "22318",
+"v3_record": "AT-0329",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-PFL4648",
+"1190653K",
+"1190653K"
+],
+"wgid": "22319",
+"v3_record": "AT-0328",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1190640K",
+"1190640K"
+],
+"wgid": "22322",
+"v3_record": "AT-0956",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1190639K",
+"1190639K"
+],
+"wgid": "22323",
+"v3_record": "AT-0960",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1190638K",
+"1190638K"
+],
+"wgid": "22324",
+"v3_record": "AT-0955",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201700K",
+"1201700K"
+],
+"wgid": "22685",
+"v3_record": "AT-0962",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201701K",
+"1201701K"
+],
+"wgid": "22686",
+"v3_record": "AT-0963",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201702K",
+"1201702K"
+],
+"wgid": "22687",
+"v3_record": "AT-0964",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201697K",
+"1201697K"
+],
+"wgid": "22688",
+"v3_record": "AT-0965",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201698K",
+"1201698K"
+],
+"wgid": "22689",
+"v3_record": "AT-0966",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201699K",
+"1201699K"
+],
+"wgid": "22690",
+"v3_record": "AT-0967",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201688K",
+"1201688K"
+],
+"wgid": "22691",
+"v3_record": "AT-0968",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201689K",
+"1201689K"
+],
+"wgid": "22692",
+"v3_record": "AT-0969",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201690K",
+"1201690K"
+],
+"wgid": "22693",
+"v3_record": "AT-0970",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201577K",
+"1201577K"
+],
+"wgid": "22694",
+"v3_record": "AT-0971",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201578K",
+"1201578K"
+],
+"wgid": "22695",
+"v3_record": "AT-0972",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-PFL4648",
+"1201579K",
+"1201579K"
+],
+"wgid": "22696",
+"v3_record": "AT-0973",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-PFL4648",
+"1210525K",
+"1210525K"
+],
+"wgid": "23901",
+"v3_record": "AT-0338",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-SBL2574",
+"1180093K",
+"1180093K"
+],
+"wgid": "24429",
+"v3_record": "AT-0343",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-SBL2574",
+"1180091K",
+"1180091K"
+],
+"wgid": "24430",
+"v3_record": "AT-0344",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-SBL2574",
+"1180082K",
+"1180082K"
+],
+"wgid": "24431",
+"v3_record": "AT-0345",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-SBL3074",
+"1171476K",
+"1171476K"
+],
+"wgid": "24488",
+"v3_record": "AT-0346",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-SBL3084",
+"1197594K",
+"1197594K"
+],
+"wgid": "24489",
+"v3_record": "AT-0348",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-SBL3584",
+"1197881K",
+"1197881K"
+],
+"wgid": "24490",
+"v3_record": "AT-0349",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-SRB1572",
+"1140541K",
+"1140541K"
+],
+"wgid": "24261",
+"v3_record": "AT-0976",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"AP-SRB1572",
+"1140542K",
+"1140542K"
+],
+"wgid": "24262",
+"v3_record": "AT-0977",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-SRB1572",
+"1140544K",
+"1140544K"
+],
+"wgid": "24265",
+"v3_record": "AT-0351",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-SRB1572",
+"1140543K",
+"1140543K"
+],
+"wgid": "24266",
+"v3_record": "AT-0350",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-SSP1596",
+"1192656K",
+"1192656K"
+],
+"wgid": "21735",
+"v3_record": "AT-0352",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-SSP1596",
+"1192854K",
+"1192854K"
+],
+"wgid": "21736",
+"v3_record": "AT-0353",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"B2301HSD-1",
+"KBUB6AHRPT1A68643"
+],
+"wgid": "23761",
+"v3_record": "EQ-0327",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"BB1248",
+"2378411",
+"2378411"
+],
+"wgid": "21452",
+"v3_record": "AT-0384",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"BB1248",
+"2378412",
+"2378412"
+],
+"wgid": "21453",
+"v3_record": "AT-0385",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"AP-BB3096",
+"1170542K",
+"1170542K"
+],
+"wgid": "21732",
+"v3_record": "AT-0606",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"BB1254",
+"2505378",
+"2505378"
+],
+"wgid": "23363",
+"v3_record": "AT-0877",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"BB1254",
+"2505379",
+"2505379"
+],
+"wgid": "23364",
+"v3_record": "AT-0878",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"BB2584",
+"2444006",
+"2444006"
+],
+"wgid": "21890",
+"v3_record": "AT-0388",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"BH77",
+"G0473",
+"G0473"
+],
+"wgid": "22625",
+"v3_record": "AT-0908",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"BH77",
+"G0447",
+"G0447"
+],
+"wgid": "24026",
+"v3_record": "AT-0910",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"BH92",
+"C6240",
+"C6240"
+],
+"wgid": "24455",
+"v3_record": "AT-0390",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"BH92",
+"C6231",
+"C6231"
+],
+"wgid": "24456",
+"v3_record": "AT-0389",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"BS20",
+"2479384",
+"2479384"
+],
+"wgid": "22684",
+"v3_record": "AT-0868",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"BS30",
+"2435178",
+"2435178"
+],
+"wgid": "21728",
+"v3_record": "AT-0870",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"BS30",
+"2435086",
+"2435086"
+],
+"wgid": "21730",
+"v3_record": "AT-0261",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"BS30",
+"2487368",
+"2487368"
+],
+"wgid": "23117",
+"v3_record": "AT-0869",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"BT1952",
+"16\" Backhoe Bucket sn: 1001",
+"1001"
+],
+"wgid": "24434",
+"v3_record": "AT-0779",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"BX2380RV-1",
+"KBUC1BHRPTGD78572"
+],
+"wgid": "23270",
+"v3_record": "EQ-0142",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"BX23s",
+"c3606"
+],
+"wgid": "22278",
+"v3_record": "EQ-0314",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"BX23SLSB-R-1",
+"KBUC1DHRHTGFD1260"
+],
+"wgid": "23668",
+"v3_record": "EQ-0312",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"BX23SLSB-R-1",
+"KBUC1DHRKTGFD0925"
+],
+"wgid": "23669",
+"v3_record": "EQ-0311",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"BX23SLSB-R-1",
+"KBUC1DHRPTGHD2176"
+],
+"wgid": "24457",
+"v3_record": "EQ-0144",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"BX23SLSB-R-1",
+"KBUC1DHRCTGHD2215"
+],
+"wgid": "24458",
+"v3_record": "EQ-0145",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"BX23SLSB-R-1",
+"KBUC1DHRLTGHD2770"
+],
+"wgid": "24481",
+"v3_record": "EQ-0146",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"BX2680V-1",
+"KBUC1CHRJT6CJ1658"
+],
+"wgid": "24000",
+"v3_record": "EQ-0143",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"BX2680V-1",
+"KBUC1CHRCS6CJ0003"
+],
+"wgid": "24295",
+"v3_record": "EQ-0313",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"F2510",
+"KBGKDCF0JT6B10260"
+],
+"wgid": "23176",
+"v3_record": "EQ-0173",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"F2510",
+"KBGKDCF0CT6B10261"
+],
+"wgid": "23177",
+"v3_record": "EQ-0174",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"F2535D",
+"blower: 22102737",
+"22102737"
+],
+"wgid": "22474",
+"v3_record": "AT-0435",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"F3710",
+"KBGKDCD0PS6K20088"
+],
+"wgid": "23732",
+"v3_record": "EQ-0175",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"FSP500",
+"2446969",
+"2446969"
+],
+"wgid": "22276",
+"v3_record": "AT-0287",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"FSP500",
+"2447022",
+"2447022"
+],
+"wgid": "22476",
+"v3_record": "AT-0288",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"FSP500",
+"2447023",
+"2447023"
+],
+"wgid": "22477",
+"v3_record": "AT-0289",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"FSP500",
+"2447024",
+"2447024"
+],
+"wgid": "22478",
+"v3_record": "AT-0290",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"FSP700",
+"2067628",
+"2067628"
+],
+"wgid": "16641",
+"v3_record": "AT-0286",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"GS0548",
+"2531934",
+"2531934"
+],
+"wgid": "23699",
+"v3_record": "AT-0889",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"HD25",
+"2505177",
+"2505177"
+],
+"wgid": "23362",
+"v3_record": "AT-0907",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"HK01-3",
+"HK01-3-32077",
+"HK01-3-32077"
+],
+"wgid": "22961",
+"v3_record": "AT-0781",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"HK01-3",
+"HK01-3-32079",
+"HK01-3-32079"
+],
+"wgid": "22963",
+"v3_record": "AT-0780",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"BX1880V-1",
+"KBUC1AHRLS6CH5946"
+],
+"wgid": "20801",
+"v3_record": "EQ-0147",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-3000",
+"K7130-3000"
+],
+"wgid": "24410",
+"v3_record": "AT-0057",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-3001",
+"K7130-3001"
+],
+"wgid": "24411",
+"v3_record": "AT-0058",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-3002",
+"K7130-3002"
+],
+"wgid": "24412",
+"v3_record": "AT-0059",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-3003",
+"K7130-3003"
+],
+"wgid": "24413",
+"v3_record": "AT-0060",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-3004",
+"K7130-3004"
+],
+"wgid": "24414",
+"v3_record": "AT-0061",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-3005",
+"K7130-3005"
+],
+"wgid": "24415",
+"v3_record": "AT-0062",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-3006",
+"K7130-3006"
+],
+"wgid": "24416",
+"v3_record": "AT-0063",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-3007",
+"K7130-3007"
+],
+"wgid": "24417",
+"v3_record": "AT-0064",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-3008",
+"K7130-3008"
+],
+"wgid": "24418",
+"v3_record": "AT-0065",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-2000",
+"K7130-2000"
+],
+"wgid": "24435",
+"v3_record": "AT-0049",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-2001",
+"K7130-2001"
+],
+"wgid": "24436",
+"v3_record": "AT-0050",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-2002",
+"K7130-2002"
+],
+"wgid": "24437",
+"v3_record": "AT-0051",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-2003",
+"K7130-2003"
+],
+"wgid": "24438",
+"v3_record": "AT-0052",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-2004",
+"K7130-2004"
+],
+"wgid": "24442",
+"v3_record": "AT-0053",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-2005",
+"K7130-2005"
+],
+"wgid": "24443",
+"v3_record": "AT-0054",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-2006",
+"K7130-2006"
+],
+"wgid": "24444",
+"v3_record": "AT-0055",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7130",
+"K7130-2007",
+"K7130-2007"
+],
+"wgid": "24445",
+"v3_record": "AT-0056",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-2001",
+"K7131-2001"
+],
+"wgid": "24155",
+"v3_record": "AT-0029",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-2002",
+"K7131-2002"
+],
+"wgid": "24156",
+"v3_record": "AT-0030",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-2003",
+"K7131-2003"
+],
+"wgid": "24157",
+"v3_record": "AT-0031",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-2004",
+"K7131-2004"
+],
+"wgid": "24158",
+"v3_record": "AT-0032",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-3000",
+"K7131-3000"
+],
+"wgid": "24279",
+"v3_record": "AT-0033",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-3001",
+"K7131-3001"
+],
+"wgid": "24280",
+"v3_record": "AT-0034",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-3002",
+"K7131-3002"
+],
+"wgid": "24281",
+"v3_record": "AT-0035",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-3003",
+"K7131-3003"
+],
+"wgid": "24282",
+"v3_record": "AT-0036",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-4000",
+"K7131-4000"
+],
+"wgid": "24313",
+"v3_record": "AT-0037",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-4001",
+"K7131-4001"
+],
+"wgid": "24314",
+"v3_record": "AT-0038",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-4002",
+"K7131-4002"
+],
+"wgid": "24315",
+"v3_record": "AT-0039",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7131",
+"K7131-4003",
+"K7131-4003"
+],
+"wgid": "24316",
+"v3_record": "AT-0040",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7252",
+"K7252-103",
+"K7252-103"
+],
+"wgid": "19932",
+"v3_record": "AT-0165",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7252",
+"K7252-105",
+"K7252-105"
+],
+"wgid": "19934",
+"v3_record": "AT-0166",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7252",
+"K7252-106",
+"K7252-106"
+],
+"wgid": "19935",
+"v3_record": "AT-0167",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7252",
+"K7252-107",
+"K7252-107"
+],
+"wgid": "19936",
+"v3_record": "AT-0168",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7254",
+"K7254-104",
+"K7254-104"
+],
+"wgid": "19816",
+"v3_record": "AT-0175",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7402",
+"K7402-4006",
+"K7402-4006"
+],
+"wgid": "22740",
+"v3_record": "AT-0211",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7402",
+"K7402-4004",
+"K7402-4004"
+],
+"wgid": "22742",
+"v3_record": "AT-0210",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7402",
+"K7402-4003",
+"K7402-4003"
+],
+"wgid": "22743",
+"v3_record": "AT-0209",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7402",
+"K7402-1000STG",
+"K7402-1000STG"
+],
+"wgid": "23233",
+"v3_record": "AT-0845",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7402",
+"K7402-1001STG",
+"K7402-1001STG"
+],
+"wgid": "23234",
+"v3_record": "AT-0846",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7405",
+"K7405-4003",
+"K7405-4003"
+],
+"wgid": "22736",
+"v3_record": "AT-0204",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7405",
+"K7405-4002",
+"K7405-4002"
+],
+"wgid": "22737",
+"v3_record": "AT-0203",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7405B",
+"K7405-1000STG",
+"K7405-1000STG"
+],
+"wgid": "23235",
+"v3_record": "AT-0843",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7405B",
+"K7405-1001STG",
+"K7405-1001STG"
+],
+"wgid": "23236",
+"v3_record": "AT-0844",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7405",
+"K7405-5002",
+"K7405-5002"
+],
+"wgid": "23554",
+"v3_record": "AT-0206",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7405",
+"K7405-5000",
+"K7405-5000"
+],
+"wgid": "23557",
+"v3_record": "AT-0205",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7426",
+"K7426-4000",
+"K7426-4000"
+],
+"wgid": "23045",
+"v3_record": "AT-0213",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7426",
+"K7426-4001",
+"K7426-4001"
+],
+"wgid": "23046",
+"v3_record": "AT-0214",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7426",
+"K7426-4003",
+"K7426-4003"
+],
+"wgid": "23048",
+"v3_record": "AT-0215",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7426",
+"K7426-5001",
+"K7426-5001"
+],
+"wgid": "23558",
+"v3_record": "AT-0216",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7426",
+"K7426-5002",
+"K7426-5002"
+],
+"wgid": "23559",
+"v3_record": "AT-0217",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7426",
+"K7426-5003",
+"K7426-5003"
+],
+"wgid": "23560",
+"v3_record": "AT-0218",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7429",
+"K7429-4000",
+"K7429-4000"
+],
+"wgid": "23049",
+"v3_record": "AT-0224",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7429",
+"K7429-4001",
+"K7429-4001"
+],
+"wgid": "23050",
+"v3_record": "AT-0225",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7429",
+"K7429-4003",
+"K7429-4003"
+],
+"wgid": "23052",
+"v3_record": "AT-0227",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7429",
+"K7429-4004",
+"K7429-4004"
+],
+"wgid": "23053",
+"v3_record": "AT-0228",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7429",
+"K7429-5000",
+"K7429-5000"
+],
+"wgid": "23550",
+"v3_record": "AT-0229",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7429",
+"K7429-5001",
+"K7429-5001"
+],
+"wgid": "23551",
+"v3_record": "AT-0230",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7429",
+"K7429-5002",
+"K7429-5002"
+],
+"wgid": "23552",
+"v3_record": "AT-0231",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7429",
+"K7429-5003",
+"K7429-5003"
+],
+"wgid": "23553",
+"v3_record": "AT-0232",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7429",
+"K74293A-2522431",
+"K74293A-2522431"
+],
+"wgid": "23973",
+"v3_record": "AT-0850",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7429",
+"K7429A-2522422",
+"K7429A-2522422"
+],
+"wgid": "23974",
+"v3_record": "AT-0851",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7768",
+"k7768-2000",
+"k7768-2000"
+],
+"wgid": "24138",
+"v3_record": "AT-0005",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7768",
+"K7768-2001",
+"K7768-2001"
+],
+"wgid": "24139",
+"v3_record": "AT-0006",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7768",
+"k7768-2002",
+"k7768-2002"
+],
+"wgid": "24140",
+"v3_record": "AT-0007",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7768",
+"K7768-2003",
+"K7768-2003"
+],
+"wgid": "24141",
+"v3_record": "AT-0008",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7870",
+"2000STG",
+"2000STG"
+],
+"wgid": "23223",
+"v3_record": "AT-0797",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7870",
+"2001STG",
+"2001STG"
+],
+"wgid": "23224",
+"v3_record": "AT-0798",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7870",
+"2002STG",
+"2002STG"
+],
+"wgid": "23225",
+"v3_record": "AT-0799",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7870",
+"2003STG",
+"2003STG"
+],
+"wgid": "23226",
+"v3_record": "AT-0800",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6001",
+"K7870-6001"
+],
+"wgid": "24337",
+"v3_record": "AT-0105",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6002",
+"K7870-6002"
+],
+"wgid": "24338",
+"v3_record": "AT-0106",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6003",
+"K7870-6003"
+],
+"wgid": "24339",
+"v3_record": "AT-0107",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6004",
+"K7870-6004"
+],
+"wgid": "24340",
+"v3_record": "AT-0108",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6005",
+"K7870-6005"
+],
+"wgid": "24341",
+"v3_record": "AT-0109",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6006",
+"K7870-6006"
+],
+"wgid": "24342",
+"v3_record": "AT-0110",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6007",
+"K7870-6007"
+],
+"wgid": "24343",
+"v3_record": "AT-0111",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7870",
+"K7870-6008",
+"K7870-6008"
+],
+"wgid": "24344",
+"v3_record": "AT-0672",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6010",
+"K7870-6010"
+],
+"wgid": "24346",
+"v3_record": "AT-0112",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6011",
+"K7870-6011"
+],
+"wgid": "24347",
+"v3_record": "AT-0113",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6012",
+"K7870-6012"
+],
+"wgid": "24348",
+"v3_record": "AT-0114",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6013",
+"K7870-6013"
+],
+"wgid": "24349",
+"v3_record": "AT-0115",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6014",
+"K7870-6014"
+],
+"wgid": "24350",
+"v3_record": "AT-0116",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-6015",
+"K7870-6015"
+],
+"wgid": "24351",
+"v3_record": "AT-0117",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7870",
+"K7870-7000",
+"K7870-7000"
+],
+"wgid": "24356",
+"v3_record": "AT-0673",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-7001",
+"K7870-7001"
+],
+"wgid": "24357",
+"v3_record": "AT-0118",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7870",
+"K7870-7002",
+"K7870-7002"
+],
+"wgid": "24358",
+"v3_record": "AT-0674",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-7003",
+"K7870-7003"
+],
+"wgid": "24359",
+"v3_record": "AT-0119",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-7004",
+"K7870-7004"
+],
+"wgid": "24360",
+"v3_record": "AT-0120",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7870",
+"K7870-7005",
+"K7870-7005"
+],
+"wgid": "24361",
+"v3_record": "AT-0675",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7870",
+"K7870-7006",
+"K7870-7006"
+],
+"wgid": "24362",
+"v3_record": "AT-0676",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-7007",
+"K7870-7007"
+],
+"wgid": "24363",
+"v3_record": "AT-0121",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7870",
+"K7870-7008",
+"K7870-7008"
+],
+"wgid": "24364",
+"v3_record": "AT-0122",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-5003",
+"K7872-5003"
+],
+"wgid": "23531",
+"v3_record": "AT-0123",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-5004",
+"K7872-5004"
+],
+"wgid": "23532",
+"v3_record": "AT-0124",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-5005",
+"K7872-5005"
+],
+"wgid": "23533",
+"v3_record": "AT-0125",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-5006",
+"K7872-5006"
+],
+"wgid": "23534",
+"v3_record": "AT-0126",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-5008",
+"K7872-5008"
+],
+"wgid": "23536",
+"v3_record": "AT-0127",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-5009",
+"K7872-5009"
+],
+"wgid": "23537",
+"v3_record": "AT-0128",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-5010",
+"K7872-5010"
+],
+"wgid": "23538",
+"v3_record": "AT-0129",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-5011",
+"K7872-5011"
+],
+"wgid": "23539",
+"v3_record": "AT-0130",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-5012",
+"K7872-5012"
+],
+"wgid": "23540",
+"v3_record": "AT-0131",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-5014",
+"K7872-5014"
+],
+"wgid": "23542",
+"v3_record": "AT-0132",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-5015",
+"K7872-5015"
+],
+"wgid": "23543",
+"v3_record": "AT-0133",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7872A",
+"K7872A-2494073",
+"K7872A-2494073"
+],
+"wgid": "23104",
+"v3_record": "AT-0806",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7872",
+"K7872A-2494799",
+"K7872A-2494799"
+],
+"wgid": "23860",
+"v3_record": "AT-0678",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7872",
+"K7872A-2494801",
+"K7872A-2494801"
+],
+"wgid": "23861",
+"v3_record": "AT-0679",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7872A",
+"2494282",
+"2494282"
+],
+"wgid": "23887",
+"v3_record": "AT-0802",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-2494284",
+"K7872-2494284"
+],
+"wgid": "23888",
+"v3_record": "AT-0134",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7872A",
+"2494283",
+"2494283"
+],
+"wgid": "23889",
+"v3_record": "AT-0804",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7872A",
+"2494281",
+"2494281"
+],
+"wgid": "23890",
+"v3_record": "AT-0801",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7874",
+"K7874-4000",
+"K7874-4000"
+],
+"wgid": "24246",
+"v3_record": "AT-0140",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7874",
+"K7874-4001",
+"K7874-4001"
+],
+"wgid": "24247",
+"v3_record": "AT-0141",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7874",
+"K7874-4002",
+"K7874-4002"
+],
+"wgid": "24248",
+"v3_record": "AT-0142",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7874",
+"K7874-4003",
+"K7874-4003"
+],
+"wgid": "24278",
+"v3_record": "AT-0143",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-5009",
+"K7875-5009"
+],
+"wgid": "23065",
+"v3_record": "AT-0147",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7875-5009 - RENTAL)"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-5012",
+"K7875-5012"
+],
+"wgid": "23068",
+"v3_record": "AT-0150",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-5013",
+"K7875-5013"
+],
+"wgid": "23069",
+"v3_record": "AT-0151",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-5014",
+"K7875-5014"
+],
+"wgid": "23070",
+"v3_record": "AT-0152",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-5015",
+"K7875-5015"
+],
+"wgid": "23071",
+"v3_record": "AT-0153",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-5016",
+"K7875-5016"
+],
+"wgid": "23072",
+"v3_record": "AT-0154",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-5019",
+"K7875-5019"
+],
+"wgid": "23075",
+"v3_record": "AT-0155",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-5020",
+"K7875-5020"
+],
+"wgid": "23076",
+"v3_record": "AT-0156",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-5021",
+"K7875-5021"
+],
+"wgid": "23077",
+"v3_record": "AT-0157",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-5026",
+"K7875-5026"
+],
+"wgid": "23155",
+"v3_record": "AT-0158",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7875A-5026)"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7875",
+"K7875-6000",
+"K7875-6000"
+],
+"wgid": "24117",
+"v3_record": "AT-0681",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-6002",
+"K7875-6002"
+],
+"wgid": "24119",
+"v3_record": "AT-0159",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7875",
+"K7875-6003",
+"K7875-6003"
+],
+"wgid": "24120",
+"v3_record": "AT-0683",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7875",
+"K7875-6004",
+"K7875-6004"
+],
+"wgid": "24121",
+"v3_record": "AT-0682",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7875",
+"K7875-6005",
+"K7875-6005"
+],
+"wgid": "24122",
+"v3_record": "AT-0684",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7875",
+"K7875-6006",
+"K7875-6006"
+],
+"wgid": "24123",
+"v3_record": "AT-0685",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7875A",
+"K7875A-2493753",
+"K7875A-2493753"
+],
+"wgid": "23108",
+"v3_record": "AT-0814",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-2493619",
+"K7875-2493619"
+],
+"wgid": "23833",
+"v3_record": "AT-0160",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-2493618",
+"K7875-2493618"
+],
+"wgid": "23834",
+"v3_record": "AT-0161",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-2493578",
+"K7875-2493578"
+],
+"wgid": "23835",
+"v3_record": "AT-0162",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7875",
+"K7875-2493579",
+"K7875-2493579"
+],
+"wgid": "23836",
+"v3_record": "AT-0163",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7875A",
+"K7875A-2493691",
+"K7875A-2493691"
+],
+"wgid": "23892",
+"v3_record": "AT-0811",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7875A",
+"K7855A-2493605",
+"K7855A-2493605"
+],
+"wgid": "23893",
+"v3_record": "AT-0812",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7875A",
+"K7875A-2493604",
+"K7875A-2493604"
+],
+"wgid": "23894",
+"v3_record": "AT-0813",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7876",
+"K7876-1002",
+"K7876-1002"
+],
+"wgid": "22631",
+"v3_record": "AT-0816",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7877",
+"K7877-1004STG",
+"K7877-1004STG"
+],
+"wgid": "21446",
+"v3_record": "AT-0818",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7910",
+"1000stg",
+"1000stg"
+],
+"wgid": "21433",
+"v3_record": "AT-0792",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7910B-1000STG)"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-7017",
+"K7910-7017"
+],
+"wgid": "22778",
+"v3_record": "AT-0092",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-7016",
+"K7910-7016"
+],
+"wgid": "22779",
+"v3_record": "AT-0091",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7910",
+"1002",
+"1002"
+],
+"wgid": "23454",
+"v3_record": "AT-0796",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7910B-1002SP)"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-8000",
+"K7910-8000"
+],
+"wgid": "24105",
+"v3_record": "AT-0093",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-8001",
+"K7910-8001"
+],
+"wgid": "24106",
+"v3_record": "AT-0094",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-8002",
+"K7910-8002"
+],
+"wgid": "24107",
+"v3_record": "AT-0095",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-8003",
+"K7910-8003"
+],
+"wgid": "24108",
+"v3_record": "AT-0096",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-8004",
+"K7910-8004"
+],
+"wgid": "24109",
+"v3_record": "AT-0097",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-8009",
+"K7910-8009"
+],
+"wgid": "24110",
+"v3_record": "AT-0102",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-8008",
+"K7910-8008"
+],
+"wgid": "24111",
+"v3_record": "AT-0101",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-8007",
+"K7910-8007"
+],
+"wgid": "24112",
+"v3_record": "AT-0100",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-8006",
+"K7910-8006"
+],
+"wgid": "24113",
+"v3_record": "AT-0099",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-8005",
+"K7910-8005"
+],
+"wgid": "24114",
+"v3_record": "AT-0098",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7910",
+"K7910-9000",
+"K7910-9000"
+],
+"wgid": "24419",
+"v3_record": "AT-0664",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7910B-9000)"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7910",
+"K7910-9001",
+"K7910-9001"
+],
+"wgid": "24420",
+"v3_record": "AT-0665",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7910B-9001)"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7910",
+"K7910-9002",
+"K7910-9002"
+],
+"wgid": "24421",
+"v3_record": "AT-0663",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7910B-9002)"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7910",
+"K7910-9003",
+"K7910-9003"
+],
+"wgid": "24422",
+"v3_record": "AT-0666",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7910B-9003)"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7910",
+"K7910-9004",
+"K7910-9004"
+],
+"wgid": "24423",
+"v3_record": "AT-0667",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7910B-9004)"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-9005",
+"K7910-9005"
+],
+"wgid": "24424",
+"v3_record": "AT-0103",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7910B-9005)"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7910",
+"K7910-9008",
+"K7910-9008"
+],
+"wgid": "24427",
+"v3_record": "AT-0104",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7910B-9008)"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7915",
+"K7915-2003",
+"K7915-2003"
+],
+"wgid": "21808",
+"v3_record": "AT-0821",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7915",
+"K7915-2004",
+"K7915-2004"
+],
+"wgid": "21809",
+"v3_record": "AT-0822",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7915",
+"K7915-3007",
+"K7915-3007"
+],
+"wgid": "22728",
+"v3_record": "AT-0179",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7915",
+"K7915-3006",
+"K7915-3006"
+],
+"wgid": "22729",
+"v3_record": "AT-0178",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7915",
+"K7915-1000STG",
+"K7915-1000STG"
+],
+"wgid": "23230",
+"v3_record": "AT-0823",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7915",
+"K7915-1001STG",
+"K7915-1001STG"
+],
+"wgid": "23231",
+"v3_record": "AT-0824",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7915",
+"K7915-1002STG",
+"K7915-1002STG"
+],
+"wgid": "23232",
+"v3_record": "AT-0825",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7917A",
+"2522127",
+"2522127"
+],
+"wgid": "23703",
+"v3_record": "AT-0829",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7917A",
+"2522128",
+"2522128"
+],
+"wgid": "23704",
+"v3_record": "AT-0830",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7917A",
+"2522130",
+"2522130"
+],
+"wgid": "23705",
+"v3_record": "AT-0831",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7917A",
+"2522129",
+"2522129"
+],
+"wgid": "23706",
+"v3_record": "AT-0832",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7918",
+"K7918-2001",
+"K7918-2001"
+],
+"wgid": "24243",
+"v3_record": "AT-0180",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7918",
+"K7918-2002",
+"K7918-2002"
+],
+"wgid": "24244",
+"v3_record": "AT-0181",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7918",
+"K7918-2003",
+"K7918-2003"
+],
+"wgid": "24245",
+"v3_record": "AT-0182",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7919",
+"K7919-5001",
+"K7919-5001"
+],
+"wgid": "22869",
+"v3_record": "AT-0183",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7919",
+"K7919-5002",
+"K7919-5002"
+],
+"wgid": "22870",
+"v3_record": "AT-0184",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7919",
+"K7919-5003",
+"K7919-5003"
+],
+"wgid": "22871",
+"v3_record": "AT-0185",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7919",
+"K7919-5004",
+"K7919-5004"
+],
+"wgid": "22872",
+"v3_record": "AT-0186",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7919",
+"K7919-5005",
+"K7919-5005"
+],
+"wgid": "22873",
+"v3_record": "AT-0187",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7919",
+"K7919-5006",
+"K7919-5006"
+],
+"wgid": "22874",
+"v3_record": "AT-0188",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7919",
+"K7919-5007",
+"K7919-5007"
+],
+"wgid": "22875",
+"v3_record": "AT-0189",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7919",
+"K7919-5008",
+"K7919-5008"
+],
+"wgid": "22876",
+"v3_record": "AT-0190",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7919",
+"K7919-5009",
+"K7919-5009"
+],
+"wgid": "22877",
+"v3_record": "AT-0191",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7919",
+"K7919-6000",
+"K7919-6000"
+],
+"wgid": "24135",
+"v3_record": "AT-0192",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7919",
+"K7919-6002",
+"K7919-6002"
+],
+"wgid": "24137",
+"v3_record": "AT-0193",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7919A",
+"2522195",
+"2522195"
+],
+"wgid": "23707",
+"v3_record": "AT-0833",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7919A",
+"2522196",
+"2522196"
+],
+"wgid": "23708",
+"v3_record": "AT-0834",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7920A",
+"2520824",
+"2520824"
+],
+"wgid": "23709",
+"v3_record": "AT-0835",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7920A",
+"2520823",
+"2520823"
+],
+"wgid": "23710",
+"v3_record": "AT-0836",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7921A",
+"2522215",
+"2522215"
+],
+"wgid": "23711",
+"v3_record": "AT-0838",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7921A",
+"2522220",
+"2522220"
+],
+"wgid": "23712",
+"v3_record": "AT-0839",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7924",
+"K7924-1000",
+"K7924-1000"
+],
+"wgid": "22593",
+"v3_record": "AT-0194",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7924",
+"K7924-1001",
+"K7924-1001"
+],
+"wgid": "22594",
+"v3_record": "AT-0195",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7937",
+"K7937-4006",
+"K7937-4006"
+],
+"wgid": "22836",
+"v3_record": "AT-0200",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7937",
+"K7937-4007",
+"K7937-4007"
+],
+"wgid": "22837",
+"v3_record": "AT-0201",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7937B",
+"K7937-1001STG",
+"K7937-1001STG"
+],
+"wgid": "23228",
+"v3_record": "AT-0841",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7937B-1001STG)"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7937B",
+"K7937-1002STG",
+"K7937-1002STG"
+],
+"wgid": "23229",
+"v3_record": "AT-0842",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7937B-1002STG)"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7966",
+"K7966-1001STG",
+"K7966-1001STG"
+],
+"wgid": "23221",
+"v3_record": "AT-0783",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7966",
+"K7966-1002STG",
+"K7966-1002STG"
+],
+"wgid": "23222",
+"v3_record": "AT-0784",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7966",
+"K7966-1000STG",
+"K7966-1000STG"
+],
+"wgid": "23441",
+"v3_record": "AT-0782",
+"how": "serial after dropping RIMSS store/rental tag or variant letter (K7966-1000SP)"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7970",
+"K7970-2005",
+"K7970-2005"
+],
+"wgid": "21039",
+"v3_record": "AT-0786",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7970",
+"K7970-2006",
+"K7970-2006"
+],
+"wgid": "21040",
+"v3_record": "AT-0787",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"K7970",
+"K7970-2007",
+"K7970-2007"
+],
+"wgid": "21041",
+"v3_record": "AT-0788",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Springville",
+"K7970",
+"K7970-3000",
+"K7970-3000"
+],
+"wgid": "22860",
+"v3_record": "AT-0654",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-2494325",
+"K7872-2494325"
+],
+"wgid": "23828",
+"v3_record": "AT-0135",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-2494327",
+"K7872-2494327"
+],
+"wgid": "23830",
+"v3_record": "AT-0136",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-2494328",
+"K7872-2494328"
+],
+"wgid": "23831",
+"v3_record": "AT-0137",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7872",
+"K7872-2494326",
+"K7872-2494326"
+],
+"wgid": "23832",
+"v3_record": "AT-0138",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7975",
+"K7975-1000",
+"K7975-1000"
+],
+"wgid": "24319",
+"v3_record": "AT-0066",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7975",
+"K7975-1001",
+"K7975-1001"
+],
+"wgid": "24320",
+"v3_record": "AT-0067",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7975",
+"K7975-1002",
+"K7975-1002"
+],
+"wgid": "24321",
+"v3_record": "AT-0068",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7976",
+"K7976-2002",
+"K7976-2002"
+],
+"wgid": "24324",
+"v3_record": "AT-0069",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7976",
+"K7976-2003",
+"K7976-2003"
+],
+"wgid": "24325",
+"v3_record": "AT-0070",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7977",
+"K7977-1000",
+"K7977-1000"
+],
+"wgid": "24326",
+"v3_record": "AT-0071",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7977",
+"K7977-1001",
+"K7977-1001"
+],
+"wgid": "24327",
+"v3_record": "AT-0072",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7977",
+"K7977-1002",
+"K7977-1002"
+],
+"wgid": "24328",
+"v3_record": "AT-0073",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7977",
+"K7977-1003",
+"K7977-1003"
+],
+"wgid": "24329",
+"v3_record": "AT-0074",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7977",
+"K7977-1004",
+"K7977-1004"
+],
+"wgid": "24330",
+"v3_record": "AT-0075",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7977",
+"K7977-1005",
+"K7977-1005"
+],
+"wgid": "24331",
+"v3_record": "AT-0076",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7978",
+"K7978-1001",
+"K7978-1001"
+],
+"wgid": "22882",
+"v3_record": "AT-0077",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7978",
+"K7978-2000",
+"K7978-2000"
+],
+"wgid": "24101",
+"v3_record": "AT-0079",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7978",
+"K7978-2001",
+"K7978-2001"
+],
+"wgid": "24102",
+"v3_record": "AT-0078",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7978",
+"K7978-2003",
+"K7978-2003"
+],
+"wgid": "24103",
+"v3_record": "AT-0081",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7978",
+"K7978-3000",
+"K7978-3000"
+],
+"wgid": "24332",
+"v3_record": "AT-0082",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7978",
+"K7978-3001",
+"K7978-3001"
+],
+"wgid": "24333",
+"v3_record": "AT-0083",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7978",
+"K7978-3002",
+"K7978-3002"
+],
+"wgid": "24334",
+"v3_record": "AT-0084",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7978",
+"K7978-3003",
+"K7978-3003"
+],
+"wgid": "24335",
+"v3_record": "AT-0085",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7978",
+"K7978-3004",
+"K7978-3004"
+],
+"wgid": "24366",
+"v3_record": "AT-0086",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7978",
+"K7978-3005",
+"K7978-3005"
+],
+"wgid": "24367",
+"v3_record": "AT-0087",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7979",
+"K7979-2000",
+"K7979-2000"
+],
+"wgid": "24238",
+"v3_record": "AT-0088",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7979",
+"K7979-2001",
+"K7979-2001"
+],
+"wgid": "24239",
+"v3_record": "AT-0089",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"K7979",
+"K7979-2002",
+"K7979-2002"
+],
+"wgid": "24240",
+"v3_record": "AT-0090",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX018-4R1",
+"KBCGF15CVTZD48869"
+],
+"wgid": "23746",
+"v3_record": "EQ-0198",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX018-4R1",
+"KBCGF15CJTZD48870"
+],
+"wgid": "23747",
+"v3_record": "EQ-0197",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX018-4R1",
+"KBCGF15CATZE48892"
+],
+"wgid": "24116",
+"v3_record": "EQ-0027",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX018-4R1",
+"KBCGF15CATZD48873"
+],
+"wgid": "24174",
+"v3_record": "EQ-0215",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX018-4R1",
+"KBCGF15CCTZG48919"
+],
+"wgid": "24305",
+"v3_record": "EQ-0032",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX030-4R1",
+"KBCGN12CKTZB42051"
+],
+"wgid": "23165",
+"v3_record": "EQ-0004",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX030-4R2",
+"KBCGN12CTTZF42155"
+],
+"wgid": "24210",
+"v3_record": "EQ-0204",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX033-4R3A",
+"KBCCZ48CET3G24575"
+],
+"wgid": "24476",
+"v3_record": "EQ-0214",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R1A",
+"KBCDZ18CKT3B16695"
+],
+"wgid": "24311",
+"v3_record": "EQ-0034",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R1A",
+"KBCDZ18CKT3G18834"
+],
+"wgid": "24369",
+"v3_record": "EQ-0212",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R1A",
+"KBCDZ18CAT3B16704"
+],
+"wgid": "24370",
+"v3_record": "EQ-0210",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R1A",
+"KBCDZ18CHT3F18502"
+],
+"wgid": "24373",
+"v3_record": "EQ-0035",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R1A",
+"KBCDZ18CVT3D17355"
+],
+"wgid": "24383",
+"v3_record": "EQ-0036",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3A",
+"KBCDZ18CCT3A15935"
+],
+"wgid": "22839",
+"v3_record": "EQ-0181",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R3A",
+"KBCDZ18CTT3A16206"
+],
+"wgid": "23244",
+"v3_record": "EQ-0007",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R3A",
+"KBCDZ18CPT3A16238"
+],
+"wgid": "23245",
+"v3_record": "EQ-0005",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R3A",
+"KBCDZ18CCT3B16277"
+],
+"wgid": "23247",
+"v3_record": "EQ-0006",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R3A",
+"KBCDZ18CTT3B16404"
+],
+"wgid": "23286",
+"v3_record": "EQ-0009",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R3A",
+"KBCDZ18CLT3B16445"
+],
+"wgid": "23287",
+"v3_record": "EQ-0008",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3A",
+"KBCDZ18CTT3C16891"
+],
+"wgid": "23513",
+"v3_record": "EQ-0187",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3A",
+"KBCDZ18CET3B16528"
+],
+"wgid": "23520",
+"v3_record": "EQ-0189",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3A",
+"KBCDZ18CCT3B16577"
+],
+"wgid": "23521",
+"v3_record": "EQ-0190",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3A",
+"KBCDZ18CLT3B16607"
+],
+"wgid": "23522",
+"v3_record": "EQ-0188",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R3A",
+"KBCDZ18CCT3B16439"
+],
+"wgid": "23526",
+"v3_record": "EQ-0020",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R3A",
+"KBCDZ18CKT3C16845"
+],
+"wgid": "23581",
+"v3_record": "EQ-0021",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3A",
+"KBCDZ18CTT3B16712"
+],
+"wgid": "23583",
+"v3_record": "EQ-0191",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"KX040-5R3A",
+"KBCDZ18CCT3C16761"
+],
+"wgid": "23586",
+"v3_record": "EQ-0271",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"KX040-5R3A",
+"KBCDZ18CPT3C16763"
+],
+"wgid": "23587",
+"v3_record": "EQ-0274",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"KX040-5R3A",
+"KBCDZ18CPT3C16844"
+],
+"wgid": "23588",
+"v3_record": "EQ-0273",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3A",
+"KBCDZ18CTT3B16628"
+],
+"wgid": "23612",
+"v3_record": "EQ-0192",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3A",
+"KBCDZ18CKT3B16681"
+],
+"wgid": "23613",
+"v3_record": "EQ-0193",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3A",
+"KBCDZ18CCT3B16661"
+],
+"wgid": "23627",
+"v3_record": "EQ-0194",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3A",
+"KBCDZ18CTT3C17099"
+],
+"wgid": "23716",
+"v3_record": "EQ-0195",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3A",
+"KBCDZ18CET3D17300"
+],
+"wgid": "23748",
+"v3_record": "EQ-0199",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R1A",
+"KBCDZ18CVT3D17467"
+],
+"wgid": "24376",
+"v3_record": "EQ-0037",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R1A",
+"KBCDZ18CLT3D17469"
+],
+"wgid": "24408",
+"v3_record": "EQ-0038",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R1A",
+"KBCDZ18CKT3D17500"
+],
+"wgid": "24409",
+"v3_record": "EQ-0039",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"KX040-5R3A",
+"KBCDZ18CCT3C16968"
+],
+"wgid": "24504",
+"v3_record": "EQ-0272",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R3T",
+"KBCDZ18CHT3A16007"
+],
+"wgid": "23406",
+"v3_record": "EQ-0012",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R3T",
+"KBCDZ18CES3L15414"
+],
+"wgid": "23407",
+"v3_record": "EQ-0011",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX040-5R3T",
+"KBCDZ18CPS3M15758"
+],
+"wgid": "23412",
+"v3_record": "EQ-0186",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"KX040-5R3T",
+"16233"
+],
+"wgid": "23428",
+"v3_record": "EQ-0268",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"KX040-5R3T",
+"16111"
+],
+"wgid": "23429",
+"v3_record": "EQ-0269",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX040-5R3T",
+"KBCDZ18CTT3A15895"
+],
+"wgid": "23473",
+"v3_record": "EQ-0013",
+"how": "serial/stock exact"
+},
+{
+"tab": "Used",
+"key": [
+"KUBOTA",
+"KX057-5R3A",
+"12758"
+],
+"wgid": "23207",
+"v3_record": "US-005",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX057-5R3A",
+"KBCDZ37CKT3C25283"
+],
+"wgid": "23486",
+"v3_record": "EQ-0017",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX057-5R3A",
+"KBCDZ37CPT3C25489"
+],
+"wgid": "23489",
+"v3_record": "EQ-0019",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX057-5R3A",
+"KBCDZ37CKT3C25400"
+],
+"wgid": "23490",
+"v3_record": "EQ-0018",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX057-5R3A",
+"KBCDZ37CPT3F25906"
+],
+"wgid": "24008",
+"v3_record": "EQ-0201",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"KX057-5R3A",
+"KBCDZ37CET3F25982"
+],
+"wgid": "24148",
+"v3_record": "EQ-0278",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"KX057-5R3A",
+"KBCDZ37CJT3F25942"
+],
+"wgid": "24149",
+"v3_record": "EQ-0277",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX057-5R3A",
+"KBCDZ37CET3F25948"
+],
+"wgid": "24172",
+"v3_record": "EQ-0202",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX057-5R3A",
+"KBCDZ37CCT3F26056"
+],
+"wgid": "24173",
+"v3_record": "EQ-0203",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"KX057-5R3AP",
+"KBCDZ37CHT3F25981"
+],
+"wgid": "24197",
+"v3_record": "EQ-0279",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX080-5",
+"KBCDZ85CET3B13741"
+],
+"wgid": "23347",
+"v3_record": "EQ-0010",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX080-5R3A",
+"KBCDZ85CKT3C13957"
+],
+"wgid": "23348",
+"v3_record": "EQ-0183",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX080-5",
+"KBCDZ85CCT3B13756"
+],
+"wgid": "23354",
+"v3_record": "EQ-0014",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX080-5",
+"KBCDZ85CLT3C13917"
+],
+"wgid": "23355",
+"v3_record": "EQ-0015",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"KX080-5R3A",
+"KBCDZ85CCT3B13764"
+],
+"wgid": "23356",
+"v3_record": "EQ-0184",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX080-5",
+"KBCDZ85CTT3B13757"
+],
+"wgid": "23357",
+"v3_record": "EQ-0042",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"KX080-5R3A",
+"13834"
+],
+"wgid": "23415",
+"v3_record": "EQ-0270",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"KX080-5R3A",
+"KBCDZ85CCT3B13828"
+],
+"wgid": "23685",
+"v3_record": "EQ-0275",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX080-5R3A",
+"KBCDZ85CKT3C13862"
+],
+"wgid": "23695",
+"v3_record": "EQ-0023",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX080-5R3A",
+"KBCDZ85CPT3C13861"
+],
+"wgid": "23696",
+"v3_record": "EQ-0022",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX080-5R3A",
+"KBCDZ85CTT3B13807"
+],
+"wgid": "23726",
+"v3_record": "EQ-0024",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"KX080-5R3A",
+"KBCDZ85CCT3B13806"
+],
+"wgid": "23727",
+"v3_record": "EQ-0025",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"L2502HST",
+"KBULMDHRLSGJ28997"
+],
+"wgid": "21752",
+"v3_record": "EQ-0149",
+"how": "serial/stock exact"
+},
+{
+"tab": "Used",
+"key": [
+"KUBOTA",
+"L3302HST",
+"C7810"
+],
+"wgid": "23693",
+"v3_record": "US-004",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"L3770DLXT",
+"KBULSFHCAT8C10786"
+],
+"wgid": "23417",
+"v3_record": "EQ-0325",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"L3770DLXT",
+"KBULSFHCHT8B10397"
+],
+"wgid": "23592",
+"v3_record": "EQ-0342",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"L3902HST",
+"KBULMBHRTTGD29328"
+],
+"wgid": "23410",
+"v3_record": "EQ-0154",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"L4470PRMC",
+"KBULSBHCVT8D10426"
+],
+"wgid": "24303",
+"v3_record": "EQ-0337",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"L4802HST",
+"KBULMCHRTTGB16224"
+],
+"wgid": "22891",
+"v3_record": "EQ-0324",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"L6060HSTC",
+"KBUL5FHCJR8B55669"
+],
+"wgid": "21831",
+"v3_record": "EQ-0323",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"L6070PRMCWP",
+"KBULSDHCJT8A10331"
+],
+"wgid": "23427",
+"v3_record": "EQ-0326",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"L6070PRMC-CWP",
+"KBULSDHCPT8D10769"
+],
+"wgid": "23469",
+"v3_record": "EQ-0155",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"L6070PRMC-CWP",
+"KBULSDHCPT8D10755"
+],
+"wgid": "23470",
+"v3_record": "EQ-0156",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"L6070PRMC-CWP",
+"KBULSDHCTT8D10771"
+],
+"wgid": "23481",
+"v3_record": "EQ-0158",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"L6070PRMC-CWP",
+"KBULSDHCPS8M10186"
+],
+"wgid": "23483",
+"v3_record": "EQ-0157",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"L6070PRMC-CWP",
+"KBULSDHCVT8D10745"
+],
+"wgid": "23496",
+"v3_record": "EQ-0343",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"L7060PRMC",
+"KBULSDHCTT8B10604"
+],
+"wgid": "24298",
+"v3_record": "EQ-0335",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA1056",
+"A0131",
+"A0131"
+],
+"wgid": "23482",
+"v3_record": "AT-0522",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA1056",
+"A0079",
+"A0079"
+],
+"wgid": "23485",
+"v3_record": "AT-0521",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"LA1065A",
+"E6549",
+"E6549"
+],
+"wgid": "21526",
+"v3_record": "AT-0865",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA1065",
+"G3656",
+"G3656"
+],
+"wgid": "23167",
+"v3_record": "AT-0523",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA1065",
+"G1530",
+"G1530"
+],
+"wgid": "23173",
+"v3_record": "AT-0524",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA1065",
+"G4958",
+"G4958"
+],
+"wgid": "23672",
+"v3_record": "AT-0527",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA1065",
+"G4858",
+"G4858"
+],
+"wgid": "23674",
+"v3_record": "AT-0526",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA1065",
+"G4957",
+"G4957"
+],
+"wgid": "23676",
+"v3_record": "AT-0525",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA1065",
+"G5392",
+"G5392"
+],
+"wgid": "23788",
+"v3_record": "AT-0528",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA344",
+"J4598",
+"J4598"
+],
+"wgid": "23999",
+"v3_record": "AT-0510",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA435",
+"F3454",
+"F3454"
+],
+"wgid": "24309",
+"v3_record": "AT-0511",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA535",
+"F2638",
+"F2638"
+],
+"wgid": "23293",
+"v3_record": "AT-0515",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA535",
+"F2692",
+"F2692"
+],
+"wgid": "23323",
+"v3_record": "AT-0513",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA535",
+"F2976",
+"F2976"
+],
+"wgid": "23617",
+"v3_record": "AT-0514",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA535",
+"F3378",
+"F3378"
+],
+"wgid": "23942",
+"v3_record": "AT-0517",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA535",
+"F3373",
+"F3373"
+],
+"wgid": "23946",
+"v3_record": "AT-0516",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA545",
+"B1561",
+"B1561"
+],
+"wgid": "23730",
+"v3_record": "AT-0519",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"LA545",
+"B1526",
+"B1526"
+],
+"wgid": "23786",
+"v3_record": "AT-0518",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"LX2620HSD",
+"KBUBFAHRCT1H21878"
+],
+"wgid": "24301",
+"v3_record": "EQ-0336",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"LX2620HSDC",
+"KBUBFAHCET1B19663"
+],
+"wgid": "23324",
+"v3_record": "EQ-0153",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"LX2620HSDC",
+"KBUBFAHCVT1C20034"
+],
+"wgid": "23497",
+"v3_record": "EQ-0340",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"LX2620HSDC",
+"KBUBFAHCHT1D20493"
+],
+"wgid": "23619",
+"v3_record": "EQ-0162",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"LX2620HSDC",
+"KBUBFAHCCT1B19597"
+],
+"wgid": "23933",
+"v3_record": "EQ-0329",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"LX2620HSDC",
+"KBUBFAHCJT1D20423"
+],
+"wgid": "23945",
+"v3_record": "EQ-0166",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"LX3520HSDC",
+"KBUBDAHCLT1B13140"
+],
+"wgid": "23148",
+"v3_record": "EQ-0151",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"LX3520HSDC",
+"KBUBDAHCLT1B13137"
+],
+"wgid": "23149",
+"v3_record": "EQ-0150",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"LX3520HSD",
+"KBUBDAHRCT1C13277"
+],
+"wgid": "24082",
+"v3_record": "EQ-0330",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"LX3520HSDC",
+"KBUBDAHCCT1C13203"
+],
+"wgid": "24084",
+"v3_record": "EQ-0332",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"LX3520HSDC",
+"KBUBDAHCTT1B13158"
+],
+"wgid": "24086",
+"v3_record": "EQ-0331",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"LX4020HSDC",
+"KBUBDBHCTS1K12211"
+],
+"wgid": "23787",
+"v3_record": "EQ-0163",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"LX4020HSDC",
+"KBUBDBHCTT1A12403"
+],
+"wgid": "23935",
+"v3_record": "EQ-0341",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"M4",
+"KBUM3CDCCS8G18537"
+],
+"wgid": "23981",
+"v3_record": "EQ-0167",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"M7060HDC12",
+"KBUMFCDCJT8DA7345"
+],
+"wgid": "24025",
+"v3_record": "EQ-0171",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"M7040HSD12",
+"KBUMFCDCJT8BA6920"
+],
+"wgid": "24389",
+"v3_record": "EQ-0338",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"MX5400HSTC",
+"KBUL3BHCTT8C39850"
+],
+"wgid": "23172",
+"v3_record": "EQ-0152",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"MX5400HSTC",
+"KBUL3BHCPT8D40307"
+],
+"wgid": "23675",
+"v3_record": "EQ-0160",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"MX5400HSTC",
+"KBUL3BHCAT8C39985"
+],
+"wgid": "23677",
+"v3_record": "EQ-0159",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"MX6000HSTC",
+"KBUL3CHCKS8B29193"
+],
+"wgid": "20691",
+"v3_record": "EQ-0148",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"MX6000HSTC",
+"KBUL3CHCJS8K30992"
+],
+"wgid": "23673",
+"v3_record": "EQ-0161",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"MX6000HST",
+"KBUL3CHRHT8E32411"
+],
+"wgid": "23789",
+"v3_record": "EQ-0164",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"MX6000HSTC",
+"KBUL3CHCTT8C32144"
+],
+"wgid": "24126",
+"v3_record": "EQ-0169",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"MX6000HSTC",
+"KBUL3CHCPS8E29802"
+],
+"wgid": "24179",
+"v3_record": "EQ-0334",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"PD10",
+"2252787",
+"2252787"
+],
+"wgid": "18859",
+"v3_record": "AT-0282",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"PD10",
+"2252788",
+"2252788"
+],
+"wgid": "18860",
+"v3_record": "AT-0281",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PD10-09",
+"2514327",
+"2514327"
+],
+"wgid": "23360",
+"v3_record": "AT-0902",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PD10-09",
+"2514328",
+"2514328"
+],
+"wgid": "23361",
+"v3_record": "AT-0903",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PD15",
+"2011747",
+"2011747"
+],
+"wgid": "16473",
+"v3_record": "AT-0906",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"PD15",
+"2012102",
+"2012102"
+],
+"wgid": "16476",
+"v3_record": "AT-0284",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PD15",
+"2489899",
+"2489899"
+],
+"wgid": "23115",
+"v3_record": "AT-0905",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PFL1242",
+"2449972",
+"2449972"
+],
+"wgid": "22110",
+"v3_record": "AT-0947",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PFL1242",
+"2449973",
+"2449973"
+],
+"wgid": "22111",
+"v3_record": "AT-0950",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PFL1242",
+"2449974",
+"2449974"
+],
+"wgid": "22112",
+"v3_record": "AT-0951",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PFL1242",
+"2474616",
+"2474616"
+],
+"wgid": "22677",
+"v3_record": "AT-0946",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PFL1242",
+"2474617",
+"2474617"
+],
+"wgid": "22678",
+"v3_record": "AT-0948",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PFL1242",
+"2474618",
+"2474618"
+],
+"wgid": "22679",
+"v3_record": "AT-0949",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PFL1242",
+"2515433",
+"2515433"
+],
+"wgid": "23868",
+"v3_record": "AT-0944",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PFL1242",
+"2515434",
+"2515434"
+],
+"wgid": "23869",
+"v3_record": "AT-0943",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PFL1242",
+"2515435",
+"2515435"
+],
+"wgid": "23870",
+"v3_record": "AT-0945",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"PFL1242",
+"2514790",
+"2514790"
+],
+"wgid": "23897",
+"v3_record": "AT-0259",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"PFL1242",
+"2514791",
+"2514791"
+],
+"wgid": "23898",
+"v3_record": "AT-0260",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"PFL2042",
+"2451099",
+"2451099"
+],
+"wgid": "22117",
+"v3_record": "AT-0341",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PFL3048",
+"2450076",
+"2450076"
+],
+"wgid": "22680",
+"v3_record": "AT-0953",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"PFL3048",
+"2450077",
+"2450077"
+],
+"wgid": "22681",
+"v3_record": "AT-0954",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"PFL6448",
+"2095071",
+"2095071"
+],
+"wgid": "17016",
+"v3_record": "AT-0339",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"PFL6448",
+"2186592",
+"2186592"
+],
+"wgid": "17442",
+"v3_record": "AT-0340",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"QH05",
+"2363992",
+"2363992"
+],
+"wgid": "20497",
+"v3_record": "AT-0872",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"QH05",
+"2363991",
+"2363991"
+],
+"wgid": "20500",
+"v3_record": "AT-0871",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"QH05",
+"2363995",
+"2363995"
+],
+"wgid": "20502",
+"v3_record": "AT-0271",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"QH05",
+"2363999",
+"2363999"
+],
+"wgid": "20503",
+"v3_record": "AT-0275",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"QH05",
+"2363997",
+"2363997"
+],
+"wgid": "20504",
+"v3_record": "AT-0273",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"QH05",
+"2363998",
+"2363998"
+],
+"wgid": "20505",
+"v3_record": "AT-0274",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"QH05",
+"2364000",
+"2364000"
+],
+"wgid": "20506",
+"v3_record": "AT-0276",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"QH05",
+"2363996",
+"2363996"
+],
+"wgid": "20507",
+"v3_record": "AT-0272",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"QH05",
+"2363989",
+"2363989"
+],
+"wgid": "21024",
+"v3_record": "AT-0873",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"QH16",
+"2019143",
+"2019143"
+],
+"wgid": "16456",
+"v3_record": "AT-0874",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"QH16",
+"2019142",
+"2019142"
+],
+"wgid": "16457",
+"v3_record": "AT-0278",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"QH16",
+"2019141",
+"2019141"
+],
+"wgid": "16458",
+"v3_record": "AT-0279",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"QH16",
+"2019140",
+"2019140"
+],
+"wgid": "16459",
+"v3_record": "AT-0280",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"QH20",
+"2430054 Cat II QA",
+"2430054"
+],
+"wgid": "21305",
+"v3_record": "AT-0875",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"R640R43",
+"KBC5Z63CATZC13049"
+],
+"wgid": "23997",
+"v3_record": "EQ-0043",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"R640R43",
+"KBC5Z63CVTZC13048"
+],
+"wgid": "24007",
+"v3_record": "EQ-0216",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"R640R43",
+"KBC5Z63CCTZD13092"
+],
+"wgid": "24009",
+"v3_record": "EQ-0217",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"R640R43",
+"KBC5Z63CVTZC13017"
+],
+"wgid": "24029",
+"v3_record": "EQ-0288",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"R640R43",
+"KBC5Z63CPTZE13115"
+],
+"wgid": "24030",
+"v3_record": "EQ-0287",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"RB0560",
+"2450045",
+"2450045"
+],
+"wgid": "21892",
+"v3_record": "AT-0884",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"RB0560",
+"2457324",
+"2457324"
+],
+"wgid": "22203",
+"v3_record": "AT-0887",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"RB0560",
+"2514491",
+"2514491"
+],
+"wgid": "23358",
+"v3_record": "AT-0885",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"RB0560",
+"2514492",
+"2514492"
+],
+"wgid": "23359",
+"v3_record": "AT-0886",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"RB1660",
+"2295553",
+"2295553"
+],
+"wgid": "19378",
+"v3_record": "AT-0295",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"RB1672",
+"2338112",
+"2338112"
+],
+"wgid": "20456",
+"v3_record": "AT-0897",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"RB0560",
+"2475033",
+"2475033"
+],
+"wgid": "22483",
+"v3_record": "AT-0300",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"RB1672",
+"2489474",
+"2489474"
+],
+"wgid": "22971",
+"v3_record": "AT-0296",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"RB1672",
+"2489473",
+"2489473"
+],
+"wgid": "22972",
+"v3_record": "AT-0297",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"RB2684",
+"2552464",
+"2552464"
+],
+"wgid": "24406",
+"v3_record": "AT-0898",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"RB2684",
+"2552463",
+"2552463"
+],
+"wgid": "24407",
+"v3_record": "AT-0899",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"RCR1248",
+"2379186",
+"2379186"
+],
+"wgid": "20951",
+"v3_record": "AT-0893",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"RCR1260",
+"2373880",
+"2373880"
+],
+"wgid": "20957",
+"v3_record": "AT-0269",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"RCR1272",
+"2224368",
+"2224368"
+],
+"wgid": "18077",
+"v3_record": "AT-0895",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"RTA1242",
+"2543684",
+"2543684"
+],
+"wgid": "24128",
+"v3_record": "AT-0265",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"RTA1242",
+"2543681",
+"2543681"
+],
+"wgid": "24129",
+"v3_record": "AT-0266",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"RTA1250",
+"2451938",
+"2451938"
+],
+"wgid": "22100",
+"v3_record": "AT-0263",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"RTA1250",
+"2451794",
+"2451794"
+],
+"wgid": "22102",
+"v3_record": "AT-0264",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"RTA1258",
+"2461665",
+"2461665"
+],
+"wgid": "22104",
+"v3_record": "AT-0896",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"RTVX2C-PDLHS-1",
+"A5KC2HDBTTG025065"
+],
+"wgid": "24296",
+"v3_record": "EQ-0309",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"RTVX2C-PDLHS-1",
+"A5KC2HDBETG025080"
+],
+"wgid": "24387",
+"v3_record": "EQ-0310",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-PKLH-1",
+"A5KC2HDBETG020915"
+],
+"wgid": "23214",
+"v3_record": "EQ-0094",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-PKLH-1",
+"A5KC2HDBETG021224"
+],
+"wgid": "23215",
+"v3_record": "EQ-0093",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBVTG022528"
+],
+"wgid": "23391",
+"v3_record": "EQ-0095",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBETG022731"
+],
+"wgid": "23492",
+"v3_record": "EQ-0096",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBVTG022917"
+],
+"wgid": "23575",
+"v3_record": "EQ-0100",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG022916"
+],
+"wgid": "23576",
+"v3_record": "EQ-0101",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG022844"
+],
+"wgid": "23577",
+"v3_record": "EQ-0099",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG022889"
+],
+"wgid": "23578",
+"v3_record": "EQ-0102",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG022866"
+],
+"wgid": "23579",
+"v3_record": "EQ-0098",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBLTG021978"
+],
+"wgid": "23594",
+"v3_record": "EQ-0105",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBLTG021639"
+],
+"wgid": "23595",
+"v3_record": "EQ-0104",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG021290"
+],
+"wgid": "23596",
+"v3_record": "EQ-0106",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBVTG021900"
+],
+"wgid": "23597",
+"v3_record": "EQ-0107",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBPTG021292"
+],
+"wgid": "23598",
+"v3_record": "EQ-0103",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBVTG023338"
+],
+"wgid": "23666",
+"v3_record": "EQ-0109",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBHTG023120"
+],
+"wgid": "23667",
+"v3_record": "EQ-0108",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG024004"
+],
+"wgid": "23937",
+"v3_record": "EQ-0113",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBJTG024003"
+],
+"wgid": "23938",
+"v3_record": "EQ-0111",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBATG023955"
+],
+"wgid": "23939",
+"v3_record": "EQ-0110",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBVTG024053"
+],
+"wgid": "23940",
+"v3_record": "EQ-0114",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBVTG024005"
+],
+"wgid": "23941",
+"v3_record": "EQ-0112",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBPTG023849"
+],
+"wgid": "23950",
+"v3_record": "EQ-0133",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG024027"
+],
+"wgid": "23951",
+"v3_record": "EQ-0131",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG024049"
+],
+"wgid": "23952",
+"v3_record": "EQ-0130",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG023847"
+],
+"wgid": "23953",
+"v3_record": "EQ-0132",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG023900"
+],
+"wgid": "23958",
+"v3_record": "EQ-0126",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBLTG023861"
+],
+"wgid": "23959",
+"v3_record": "EQ-0125",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBATG023812"
+],
+"wgid": "23960",
+"v3_record": "EQ-0127",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG024021"
+],
+"wgid": "23961",
+"v3_record": "EQ-0119",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG023864"
+],
+"wgid": "23962",
+"v3_record": "EQ-0124",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG023850"
+],
+"wgid": "23963",
+"v3_record": "EQ-0134",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBETG024009"
+],
+"wgid": "23964",
+"v3_record": "EQ-0115",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBVTG023856"
+],
+"wgid": "23965",
+"v3_record": "EQ-0117",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG023833"
+],
+"wgid": "23966",
+"v3_record": "EQ-0123",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG023855"
+],
+"wgid": "23967",
+"v3_record": "EQ-0121",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBJTG024020"
+],
+"wgid": "23968",
+"v3_record": "EQ-0122",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBJTG023840"
+],
+"wgid": "23970",
+"v3_record": "EQ-0120",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBPTG023995"
+],
+"wgid": "23971",
+"v3_record": "EQ-0116",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBLTG023956"
+],
+"wgid": "23972",
+"v3_record": "EQ-0118",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBHTG024283"
+],
+"wgid": "24001",
+"v3_record": "EQ-0135",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KC2HDBCTG024276"
+],
+"wgid": "24002",
+"v3_record": "EQ-0136",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2L-SKLH-1",
+"A5KN2GDBCTG011417"
+],
+"wgid": "24023",
+"v3_record": "EQ-0137",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KP1HDBJTG026189"
+],
+"wgid": "24202",
+"v3_record": "EQ-0139",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KP1HDBKTG026174"
+],
+"wgid": "24203",
+"v3_record": "EQ-0138",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KP1HDBLTG026182"
+],
+"wgid": "24204",
+"v3_record": "EQ-0140",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX2C-SKLH-1",
+"A5KP1HDBHTG025812"
+],
+"wgid": "24205",
+"v3_record": "EQ-0141",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX4-SKLH-1",
+"A5KD2HDBJSG014364"
+],
+"wgid": "22133",
+"v3_record": "EQ-0091",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTVX4C-SKLH-1",
+"A5KD2HDBVTG019231"
+],
+"wgid": "22917",
+"v3_record": "EQ-0092",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"RTV-XG850-SLAS23",
+"A5KH1RGNCPG050735"
+],
+"wgid": "17374",
+"v3_record": "EQ-0090",
+"how": "serial/stock exact"
+},
+{
+"tab": "Used",
+"key": [
+"BOBCAT",
+"S770",
+"12751"
+],
+"wgid": "23201",
+"v3_record": "US-002",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"SA10",
+"2438595",
+"2438595"
+],
+"wgid": "23385",
+"v3_record": "AT-0892",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"sA10",
+"2497299",
+"2497299"
+],
+"wgid": "24269",
+"v3_record": "AT-0891",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SCL1000",
+"21757"
+],
+"wgid": "23777",
+"v3_record": "EQ-0291",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SCL1000",
+"21985"
+],
+"wgid": "23779",
+"v3_record": "EQ-0290",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UJSLJ21973"
+],
+"wgid": "23781",
+"v3_record": "EQ-0044",
+"how": "serial/stock exact"
+},
+{
+"tab": "Used",
+"key": [
+"KUBOTA",
+"SCL1000",
+"11685"
+],
+"wgid": "24318",
+"v3_record": "US-006",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UKTLJ24341"
+],
+"wgid": "24377",
+"v3_record": "EQ-0049",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UCTLJ24343"
+],
+"wgid": "24378",
+"v3_record": "EQ-0050",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UTTLJ24336"
+],
+"wgid": "24379",
+"v3_record": "EQ-0047",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UATLJ24328"
+],
+"wgid": "24380",
+"v3_record": "EQ-0048",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UATLJ24345"
+],
+"wgid": "24381",
+"v3_record": "EQ-0046",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UKTLJ24338"
+],
+"wgid": "24382",
+"v3_record": "EQ-0045",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UPTLJ24368"
+],
+"wgid": "24393",
+"v3_record": "EQ-0060",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UCTLH24251"
+],
+"wgid": "24394",
+"v3_record": "EQ-0055",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UCTLH24248"
+],
+"wgid": "24395",
+"v3_record": "EQ-0053",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UCTLJ24285"
+],
+"wgid": "24396",
+"v3_record": "EQ-0054",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UJTLH24233"
+],
+"wgid": "24397",
+"v3_record": "EQ-0059",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UTTLJ24367"
+],
+"wgid": "24398",
+"v3_record": "EQ-0052",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UCTLH24122"
+],
+"wgid": "24399",
+"v3_record": "EQ-0058",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UTTLG24063"
+],
+"wgid": "24400",
+"v3_record": "EQ-0051",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UCTLH24260"
+],
+"wgid": "24401",
+"v3_record": "EQ-0057",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SCL1000",
+"KBXLCA1UKTLH24232"
+],
+"wgid": "24402",
+"v3_record": "EQ-0056",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SCL1000",
+"KBXLCA1UCTLH24095"
+],
+"wgid": "24403",
+"v3_record": "EQ-0220",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SCL1000",
+"KBXLCA1UATLH24091"
+],
+"wgid": "24404",
+"v3_record": "EQ-0218",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SCL1000",
+"KBXLCA1UATLJ24376"
+],
+"wgid": "24405",
+"v3_record": "EQ-0219",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV65",
+"KBCZ131CPTGB28758"
+],
+"wgid": "24175",
+"v3_record": "EQ-0235",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV65P",
+"KBCZ131CCTGF29126"
+],
+"wgid": "24053",
+"v3_record": "EQ-0234",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SSV65PHFRC",
+"KBCZ131CVTGA28620"
+],
+"wgid": "23273",
+"v3_record": "EQ-0297",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SSV65PHRC",
+"KBCZ131CJTGB28777"
+],
+"wgid": "23913",
+"v3_record": "EQ-0298",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SSV65PHRC",
+"KBCZ131CTTGB28807"
+],
+"wgid": "24031",
+"v3_record": "EQ-0299",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SSV65P",
+"KBCZ131CETGG29208"
+],
+"wgid": "24374",
+"v3_record": "EQ-0300",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SSV75P",
+"KBCZ141CHRGJ42164"
+],
+"wgid": "19481",
+"v3_record": "EQ-0061",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SSV75P",
+"KBCZ141CCSGF43877"
+],
+"wgid": "21790",
+"v3_record": "EQ-0302",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SSV75P",
+"KBCZ141CHSGJ44406"
+],
+"wgid": "21846",
+"v3_record": "EQ-0062",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SSV75P",
+"KBCZ141CJSGK44725"
+],
+"wgid": "22233",
+"v3_record": "EQ-0063",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV75P",
+"KBCZ141CJTGC45507"
+],
+"wgid": "23216",
+"v3_record": "EQ-0233",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SSV75PHRC",
+"KBCZ141CCSGF43894"
+],
+"wgid": "21652",
+"v3_record": "EQ-0292",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SSV75PHRC",
+"KBCZ141CCSGF43807"
+],
+"wgid": "21685",
+"v3_record": "EQ-0293",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV75PHRC",
+"KBCZ141CCSGH44235"
+],
+"wgid": "21743",
+"v3_record": "EQ-0223",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV75PHRC",
+"KBCZ141CHSGH44247"
+],
+"wgid": "21766",
+"v3_record": "EQ-0226",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV75PHRC",
+"KBCZ141CTSGH44253"
+],
+"wgid": "21767",
+"v3_record": "EQ-0227",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV75PHRC",
+"KBCZ141CCSGJ44375"
+],
+"wgid": "21830",
+"v3_record": "EQ-0225",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV75PHRC",
+"KBCZ141CATGA45134"
+],
+"wgid": "22941",
+"v3_record": "EQ-0230",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV75PHRC",
+"KBCZ141CLTGB45316"
+],
+"wgid": "22942",
+"v3_record": "EQ-0229",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV75PHRC",
+"KBCZ141CETGA45137"
+],
+"wgid": "22943",
+"v3_record": "EQ-0228",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV75PHRC",
+"KBCZ141CTTGB45435"
+],
+"wgid": "22956",
+"v3_record": "EQ-0232",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SSV75PHRC",
+"KBCZ141CCTGB45367"
+],
+"wgid": "22957",
+"v3_record": "EQ-0231",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SSV75PHRC",
+"45383"
+],
+"wgid": "22991",
+"v3_record": "EQ-0294",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SSV75PHRC",
+"45396"
+],
+"wgid": "22992",
+"v3_record": "EQ-0295",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SSV75PHRC",
+"45451"
+],
+"wgid": "22993",
+"v3_record": "EQ-0296",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"ST01-2",
+"31570",
+"31570"
+],
+"wgid": "20495",
+"v3_record": "AT-0004",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"ST01-2",
+"31777",
+"31777"
+],
+"wgid": "21601",
+"v3_record": "AT-0001",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"ST01-2",
+"31778",
+"31778"
+],
+"wgid": "21602",
+"v3_record": "AT-0002",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"St. George",
+"ST01-2",
+"ST01-2-31900",
+"ST01-2-31900"
+],
+"wgid": "22137",
+"v3_record": "AT-0778",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"ST01-2",
+"31901",
+"31901"
+],
+"wgid": "22142",
+"v3_record": "AT-0003",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"STB0554",
+"2457042",
+"2457042"
+],
+"wgid": "19706",
+"v3_record": "AT-0608",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"STB1596",
+"2516676",
+"2516676"
+],
+"wgid": "24131",
+"v3_record": "AT-0611",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"STB1596",
+"2539894",
+"2539894"
+],
+"wgid": "24132",
+"v3_record": "AT-0609",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"STB1596",
+"2539709",
+"2539709"
+],
+"wgid": "24133",
+"v3_record": "AT-0610",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL110-3HFCC",
+"KBCZ071CCT1E10609"
+],
+"wgid": "23686",
+"v3_record": "EQ-0089",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SVL110-3HFCC",
+"KBCZ071CAT1F10860"
+],
+"wgid": "24061",
+"v3_record": "EQ-0305",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL65-2S",
+"KBCZ022CHTLC51389"
+],
+"wgid": "23121",
+"v3_record": "EQ-0239",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL65-2s",
+"KBCZ022CTSLK50422"
+],
+"wgid": "23919",
+"v3_record": "EQ-0084",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SVL65-2SHCC",
+"KBCZ022CCTLA50952"
+],
+"wgid": "22556",
+"v3_record": "EQ-0306",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SVL65-2SHCC",
+"KBCZ022CLSLM50727"
+],
+"wgid": "22557",
+"v3_record": "EQ-0307",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL65-2SHCC",
+"KBCZ022CCTLE51711"
+],
+"wgid": "23516",
+"v3_record": "EQ-0250",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL65-2SHCC",
+"KBCZ022CPTLC51429"
+],
+"wgid": "23517",
+"v3_record": "EQ-0251",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL65-2sHCC",
+"KBCZ022CATLA50895"
+],
+"wgid": "23571",
+"v3_record": "EQ-0070",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL65-2sHCC",
+"KBCZ022CCTLC51287"
+],
+"wgid": "23572",
+"v3_record": "EQ-0072",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL65-2sHCC",
+"KBCZ022CCTLD51530"
+],
+"wgid": "23573",
+"v3_record": "EQ-0071",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL65-2sHCC",
+"KBCZ022CCTLC51301"
+],
+"wgid": "23574",
+"v3_record": "EQ-0073",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL65-2sHCC",
+"KBCZ022CVTLC51274"
+],
+"wgid": "23580",
+"v3_record": "EQ-0074",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL65-2SHFCC",
+"KBCZ022CPTLC51334"
+],
+"wgid": "23495",
+"v3_record": "EQ-0248",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL65-2SHWCC",
+"KBCZ022CCTLD51566"
+],
+"wgid": "23493",
+"v3_record": "EQ-0247",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL65-2SHWCC",
+"KBCZ022CCTLC51399"
+],
+"wgid": "23494",
+"v3_record": "EQ-0249",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL75-3",
+"KBCZ053CKS1D40803"
+],
+"wgid": "23408",
+"v3_record": "EQ-0069",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL75-3HCC",
+"KBCZ053CVS1M50915"
+],
+"wgid": "23396",
+"v3_record": "EQ-0066",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL75-3HCC",
+"KBCZ053CLS1M50111"
+],
+"wgid": "23397",
+"v3_record": "EQ-0088",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL75-3HCC",
+"KBCZ053CAT1A51718"
+],
+"wgid": "23398",
+"v3_record": "EQ-0068",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL75-3HCC",
+"KBCZ053CAT1A51685"
+],
+"wgid": "23399",
+"v3_record": "EQ-0067",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL75-3HCC",
+"KBCZ053CPS1M50231"
+],
+"wgid": "23403",
+"v3_record": "EQ-0065",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HCC",
+"KBCZ053CVS1M50297"
+],
+"wgid": "23609",
+"v3_record": "EQ-0256",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HCC",
+"KBCZ053CCT1D54665"
+],
+"wgid": "23610",
+"v3_record": "EQ-0257",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL75-3HCC",
+"KBCZ053CPT1D54734"
+],
+"wgid": "23616",
+"v3_record": "EQ-0079",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HFCC",
+"KBCZ053CVS1L48918"
+],
+"wgid": "23369",
+"v3_record": "EQ-0240",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HFCC",
+"KBCZ053CHS1L48955"
+],
+"wgid": "23381",
+"v3_record": "EQ-0252",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HFCC",
+"KBCZ053CVS1K47605"
+],
+"wgid": "23387",
+"v3_record": "EQ-0242",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HFCC",
+"KBCZ053CKS1L48798"
+],
+"wgid": "23388",
+"v3_record": "EQ-0243",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HFCC",
+"KBCZ053CTS1K47810"
+],
+"wgid": "23389",
+"v3_record": "EQ-0244",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HFCC",
+"KBCZ053CLS1M50920"
+],
+"wgid": "23390",
+"v3_record": "EQ-0245",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HFCC",
+"KBCZ053CLS1K48580"
+],
+"wgid": "23414",
+"v3_record": "EQ-0246",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HFCC",
+"KBCZ053CTT1B52460"
+],
+"wgid": "23514",
+"v3_record": "EQ-0253",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HFCC",
+"KBCZ053CET1B52178"
+],
+"wgid": "23515",
+"v3_record": "EQ-0254",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL75-3HWCC",
+"KBCZ053CLS1G43944"
+],
+"wgid": "22077",
+"v3_record": "EQ-0238",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL97-3HCC",
+"KBCZ065CCT1D22608"
+],
+"wgid": "23680",
+"v3_record": "EQ-0081",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL97-3HCC",
+"KBCZ065CPT1C21801"
+],
+"wgid": "23728",
+"v3_record": "EQ-0083",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL97-3HCC",
+"KBCZ065CKT1D22970"
+],
+"wgid": "23729",
+"v3_record": "EQ-0082",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL97-3HCC",
+"KBCZ065CPT1G24919"
+],
+"wgid": "24168",
+"v3_record": "EQ-0085",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL97-3HCC",
+"KBCZ065CHT1C21808"
+],
+"wgid": "24206",
+"v3_record": "EQ-0087",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL97-3HCC",
+"KBCZ065CPT1G24810"
+],
+"wgid": "24207",
+"v3_record": "EQ-0086",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL97-3HCC",
+"KBCZ065CKT1E23653"
+],
+"wgid": "24209",
+"v3_record": "EQ-0260",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL97-3HCC",
+"KBCZ065CHT1H25145"
+],
+"wgid": "24495",
+"v3_record": "EQ-0262",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL97-3HCC",
+"KBCZ065CCT1H25365"
+],
+"wgid": "24496",
+"v3_record": "EQ-0263",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL97-3HFCC",
+"KBCZ065CCS1L18397"
+],
+"wgid": "23654",
+"v3_record": "EQ-0076",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL97-3HFCC",
+"KBCZ065CTT1C21179"
+],
+"wgid": "23655",
+"v3_record": "EQ-0077",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL97-3HFCC",
+"KBCZ065CPT1C21524"
+],
+"wgid": "23657",
+"v3_record": "EQ-0078",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL97-3HFCC",
+"KBCZ065CES1M19012"
+],
+"wgid": "23678",
+"v3_record": "EQ-0259",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"SVL97-3HFCC",
+"KBCZ065CLT1D22586"
+],
+"wgid": "23681",
+"v3_record": "EQ-0080",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL97-3HFTCC",
+"KBCZ065CKT1C21590"
+],
+"wgid": "23614",
+"v3_record": "EQ-0258",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"SVL97-3HFTCC",
+"KBCZ065CJT1B20843"
+],
+"wgid": "23626",
+"v3_record": "EQ-0308",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"SVL97-3HTCC",
+"KBCZ065CLT1F23842"
+],
+"wgid": "24449",
+"v3_record": "EQ-0261",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"U10-5",
+"KBCAZ16CCP3J11193"
+],
+"wgid": "18119",
+"v3_record": "EQ-0001",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"U10-5",
+"KBCAZ16CCP3J11257"
+],
+"wgid": "18170",
+"v3_record": "EQ-0002",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"U17-5",
+"KBCAZ26CKT3F12217"
+],
+"wgid": "23929",
+"v3_record": "EQ-0040",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"U17-5",
+"KBCAZ26CPT3F12233"
+],
+"wgid": "23930",
+"v3_record": "EQ-0283",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"U17-5",
+"KBCAZ26CAT3F12224"
+],
+"wgid": "23931",
+"v3_record": "EQ-0284",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"U17-5",
+"KBCAZ26CCT3G12636"
+],
+"wgid": "24272",
+"v3_record": "EQ-0206",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"U17-5",
+"KBCAZ26CPT3G12624"
+],
+"wgid": "24273",
+"v3_record": "EQ-0207",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"U27-4R2",
+"KBCGH12CAPZG45047"
+],
+"wgid": "23721",
+"v3_record": "EQ-0196",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"U27-4R2",
+"KBCGH12CJTZE48014"
+],
+"wgid": "24027",
+"v3_record": "EQ-0276",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"U35-4R3A",
+"KBCCZ78CHT3F29577"
+],
+"wgid": "24450",
+"v3_record": "EQ-0213",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"U48-5R3A",
+"KBCDZ47CHT3A12719"
+],
+"wgid": "23161",
+"v3_record": "EQ-0003",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"U48-5R3A",
+"KBCDZ47CLT3A12704"
+],
+"wgid": "23487",
+"v3_record": "EQ-0016",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"U48-5R3A",
+"KBCDZ47CHS3M12663"
+],
+"wgid": "23989",
+"v3_record": "EQ-0200",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"U55-5",
+"KBCDZ57CCT3C16095"
+],
+"wgid": "24115",
+"v3_record": "EQ-0028",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"U55-5",
+"KBCDZ57CCT3D16125"
+],
+"wgid": "24169",
+"v3_record": "EQ-0030",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"U55-5",
+"KBCDZ57CKT3D16131"
+],
+"wgid": "24170",
+"v3_record": "EQ-0029",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"U55-5R3A",
+"KBCDZ57CPT3D16144"
+],
+"wgid": "24274",
+"v3_record": "EQ-0208",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Springville",
+"U55-5R3A",
+"KBCDZ57CCT3D16147"
+],
+"wgid": "24275",
+"v3_record": "EQ-0209",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"U55-5R3A",
+"KBCDZ57CPT3F16232"
+],
+"wgid": "24304",
+"v3_record": "EQ-0280",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"V4308B",
+"22605718",
+"22605718"
+],
+"wgid": "24385",
+"v3_record": "AT-0572",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"V5008",
+"246488",
+"246488"
+],
+"wgid": "22455",
+"v3_record": "AT-0582",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"V5008",
+"246487",
+"246487"
+],
+"wgid": "22457",
+"v3_record": "AT-0583",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"V5291",
+"22210704",
+"22210704"
+],
+"wgid": "23094",
+"v3_record": "AT-0594",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"V5291",
+"22210710",
+"22210710"
+],
+"wgid": "23097",
+"v3_record": "AT-0595",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"V5291",
+"22603916",
+"22603916"
+],
+"wgid": "23635",
+"v3_record": "AT-0596",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"WB10",
+"2103667",
+"2103667"
+],
+"wgid": "19289",
+"v3_record": "AT-0603",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"WB10",
+"2103666",
+"2103666"
+],
+"wgid": "19290",
+"v3_record": "AT-0604",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"WBR05862315292AN",
+"",
+""
+],
+"wgid": "24464",
+"v3_record": "AT-0631",
+"how": "serial/stock exact"
+},
+{
+"tab": "Attachments",
+"key": [
+"Sandy",
+"WBR05862315306AN",
+"",
+""
+],
+"wgid": "24465",
+"v3_record": "AT-0632",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"St. George",
+"Z452KWTI-60",
+"10958"
+],
+"wgid": "20600",
+"v3_record": "EQ-0344",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"Z781KWTI-60",
+"KBGHGDC0ETGE27535"
+],
+"wgid": "23565",
+"v3_record": "EQ-0176",
+"how": "serial/stock exact"
+},
+{
+"tab": "Equipment",
+"key": [
+"Sandy",
+"ZD1211-3-60",
+"KBGGDCA0LRGL69401"
+],
+"wgid": "23745",
+"v3_record": "EQ-0177",
+"how": "serial/stock exact"
+}
+]
+}

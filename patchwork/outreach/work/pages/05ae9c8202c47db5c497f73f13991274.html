@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en-US">
+<head itemscope itemtype="http://schema.org/WebSite">
+	<meta charset="UTF-8">
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+<script id="dmm-cg-boot">window.DMMCG={"mode":"disclaimer","cats":["functional","analytics","marketing"],"allow":[],"lib":["code.jquery.com","cdnjs.cloudflare.com","unpkg.com","jsdelivr.net","bootstrapcdn.com","ajax.aspnetcdn.com","use.fontawesome.com","kit.fontawesome.com"],"map":{"google-analytics.com":"analytics","analytics.google.com":"analytics","googletagmanager.com":"analytics","segment.com":"analytics","segment.io":"analytics","withcherry.com":"marketing","recaptcha.net":"functional","gstatic.com":"functional","doubleclick.net":"marketing","googleadservices.com":"marketing","googlesyndication.com":"marketing","facebook.com":"marketing","facebook.net":"marketing","connect.facebook.net":"marketing","tiktok.com":"marketing","bing.com":"marketing","clarity.ms":"analytics","hotjar.com":"analytics","hotjar.io":"analytics","linkedin.com":"marketing","licdn.com":"marketing","hubspot.com":"marketing","hs-scripts.com":"marketing","hs-analytics.net":"analytics","youtube.com":"functional","youtube-nocookie.com":"functional","ytimg.com":"functional","vimeo.com":"functional","fonts.googleapis.com":"functional","fonts.gstatic.com":"functional","translate.google.com":"functional","translate.googleapis.com":"functional","gravatar.com":"functional","w.org":"functional","wp.com":"analytics","cloudflareinsights.com":"analytics","intercom.io":"marketing","tawk.to":"functional","podium.com":"marketing","birdeye.com":"marketing","callrail.com":"marketing","twilio.com":"functional","stripe.com":"functional","paypal.com":"functional"},"ep":"https://highlandparkpethospital.com/wp-json/dmm/v1/","tok":"2502165e617bff60c0274ff6148961c6","pv":1,"audit":1,"banner":1,"recaptcha":1,"embeds":"placeholder","site":"highlandparkpethospital.com","rc":0};</script>
+<script id="dmm-cg-guard">(function (w, d) {
+	'use strict';
+
+	var C = w.DMMCG;
+	if (!C || !C.ep || w.__dmmCgLoaded) { return; }
+	w.__dmmCgLoaded = true;
+
+	var oFetch  = w.fetch;
+	var oBeacon = w.navigator && w.navigator.sendBeacon ? w.navigator.sendBeacon.bind(w.navigator) : null;
+	var oOpen   = w.XMLHttpRequest ? w.XMLHttpRequest.prototype.open : null;
+	var oSend   = w.XMLHttpRequest ? w.XMLHttpRequest.prototype.send : null;
+	var oSetAttr = Element.prototype.setAttribute;
+	var oWrite  = d.write;
+	var oWriteLn = d.writeln;
+
+	var ENFORCE = C.mode === 'enforce';
+	var SELF    = (C.site || w.location.hostname).toLowerCase();
+	var COOKIE  = 'dmm_cg_consent';
+	var GPC     = !!(w.navigator && w.navigator.globalPrivacyControl);
+
+	var consent = null;
+	var once    = {};
+	var seen    = {};
+	var buf     = [];
+	var timer   = null;
+
+	/* <?php url helpers ?> */
+	function absUrl(u) {
+		if (u == null) { return ''; }
+		u = String(u);
+		if (!u || /^(data|blob|javascript|about|mailto|tel|#):/i.test(u)) { return ''; }
+		try { return new URL(u, w.location.href).href; } catch (e) { return ''; }
+	}
+
+	function hostOf(u) {
+		var a = absUrl(u);
+		if (!a) { return ''; }
+		try { return new URL(a).hostname.toLowerCase(); } catch (e) { return ''; }
+	}
+
+	function pathOf(u) {
+		var a = absUrl(u);
+		if (!a) { return ''; }
+		try { return new URL(a).pathname.slice(0, 190); } catch (e) { return ''; }
+	}
+
+	function suffixed(host, pattern) {
+		if (!pattern) { return false; }
+		pattern = String(pattern).toLowerCase().replace(/^\./, '');
+		return host === pattern || host.slice(-(pattern.length + 1)) === '.' + pattern;
+	}
+
+	function isSelf(host) {
+		if (!host) { return true; }
+		var a = host.replace(/^www\./, '');
+		var b = SELF.replace(/^www\./, '');
+		return a === b || a.slice(-(b.length + 1)) === '.' + b;
+	}
+
+	function isAllowed(host) {
+		for (var i = 0; i < (C.allow || []).length; i++) {
+			if (suffixed(host, C.allow[i])) { return true; }
+		}
+		return false;
+	}
+
+	function isLibrary(host, url) {
+		if (host === 'ajax.googleapis.com') { return /\/ajax\/libs\//i.test(url || ''); }
+		for (var i = 0; i < (C.lib || []).length; i++) {
+			if (suffixed(host, C.lib[i])) { return true; }
+		}
+		return false;
+	}
+
+	function catOf(host, url) {
+		if (host === 'www.google.com' || host === 'google.com') {
+			if (/\/recaptcha\//.test(url || '')) { return 'functional'; }
+			if (/\/(pagead|ads|ccm|maps)\//.test(url || '')) { return 'marketing'; }
+		}
+		var map = C.map || {};
+		for (var k in map) {
+			if (Object.prototype.hasOwnProperty.call(map, k) && suffixed(host, k)) { return map[k]; }
+		}
+		return 'unknown';
+	}
+
+	/* <?php consent state ?> */
+	function readCookie() {
+		var m = d.cookie.match(/(?:^|;\s*)dmm_cg_consent=([^;]*)/);
+		if (!m) { return null; }
+		try {
+			var o = JSON.parse(decodeURIComponent(m[1]));
+			if (!o || typeof o !== 'object' || o.v !== C.pv || !(o.c instanceof Array)) { return null; }
+			return o;
+		} catch (e) { return null; }
+	}
+
+	function writeCookie(o) {
+		var v = encodeURIComponent(JSON.stringify(o));
+		d.cookie = COOKIE + '=' + v + ';path=/;max-age=31536000;samesite=Lax' +
+			(w.location.protocol === 'https:' ? ';secure' : '');
+	}
+
+	function granted(cat) {
+		// Disclaimer holds nothing back, so every category is live whatever the cookie says. Answering
+		// false here would make any site code that gates itself on dmmConsent.has() block itself.
+		if (cat === 'necessary' || !ENFORCE) { return true; }
+		if (!consent) { return false; }
+		return consent.c.indexOf(cat) > -1;
+	}
+
+	consent = readCookie();
+
+	/* <?php decision + audit buffer ?> */
+	function record(host, url, kind, cat, blocked) {
+		if (!C.audit) { return; }
+		var phase = consent ? 'post' : 'pre';
+		var key = host + '|' + kind + '|' + phase;
+		if (seen[key]) { return; }
+		seen[key] = 1;
+		buf.push({ h: host, p: pathOf(url), k: kind, c: cat, ph: phase, b: blocked ? 1 : 0 });
+		if (!timer) { timer = w.setTimeout(flush, 1500); }
+	}
+
+	function flush() {
+		timer = null;
+		if (!buf.length) { return; }
+		var body = JSON.stringify({ t: C.tok, pg: w.location.pathname.slice(0, 190), items: buf.splice(0, 50) });
+		post('audit', body);
+	}
+
+	function post(route, body) {
+		var url = C.ep + route;
+		try {
+			if (oBeacon && oBeacon(url, new Blob([body], { type: 'text/plain;charset=UTF-8' }))) { return; }
+		} catch (e) { /* fall through */ }
+		try {
+			if (oFetch) {
+				oFetch.call(w, url, { method: 'POST', body: body, keepalive: true, credentials: 'omit', headers: { 'Content-Type': 'text/plain' } });
+			}
+		} catch (e2) { /* give up */ }
+	}
+
+	function decide(rawUrl, kind) {
+		var url = absUrl(rawUrl);
+		if (!url) { return true; }
+
+		var host = hostOf(url);
+		if (!host || isSelf(host) || isAllowed(host)) { return true; }
+		if (once[url]) { return true; }
+
+		if (isLibrary(host, url)) {
+			record(host, url, 'library', catOf(host, url), false);
+			return true;
+		}
+
+		var cat = catOf(host, url);
+		var ok  = granted(cat);
+		var blocked = !ok && ENFORCE;
+
+		record(host, url, kind, cat, blocked);
+
+		return !blocked;
+	}
+
+	/* <?php passive audit, disclaimer only ?> */
+	// Resource timing reports a request after the browser has already made it and has no way to
+	// stop one, which is exactly why disclaimer uses it: the discovered list still fills, from a
+	// vantage point that cannot block anything. It also sees what the patches never could — fonts
+	// and images pulled in by CSS.
+	function observeResources() {
+		if (!C.audit || typeof w.PerformanceObserver !== 'function') { return; }
+		try {
+			new w.PerformanceObserver(function (list) {
+				var entries = list.getEntries();
+				for (var i = 0; i < entries.length; i++) {
+					var t = entries[i].initiatorType;
+					decide(entries[i].name, t === 'xmlhttprequest' ? 'xhr' : (t || 'other'));
+				}
+			}).observe({ type: 'resource', buffered: true });
+		} catch (e) { /* no resource timing: the server-side pass still records the markup */ }
+	}
+
+	/* <?php element src interception ?> */
+	function park(el, url, kind) {
+		try {
+			var host = hostOf(url);
+			oSetAttr.call(el, 'data-dmm-src', String(url));
+			oSetAttr.call(el, 'data-dmm-cat', catOf(host, absUrl(url)));
+			if (kind === 'script') { oSetAttr.call(el, 'type', 'text/plain'); }
+		} catch (e) { /* noop */ }
+	}
+
+	function guardSrc(proto, prop, kind) {
+		if (!proto) { return; }
+		var desc = Object.getOwnPropertyDescriptor(proto, prop);
+		if (!desc || !desc.set) { return; }
+
+		Object.defineProperty(proto, prop, {
+			configurable: true,
+			enumerable: desc.enumerable,
+			get: function () { return desc.get.call(this); },
+			set: function (value) {
+				if (decide(value, kind)) {
+					if (kind === 'script') { rcDrop(value); }
+					desc.set.call(this, value);
+				}
+				else { park(this, value, kind); }
+			}
+		});
+	}
+
+	function scrub(markup) {
+		return String(markup).replace(
+			/<script\b([^>]*?)\ssrc\s*=\s*(["'])(.*?)\2([^>]*)>/gi,
+			function (all, pre, q, url, post2) {
+				if (decide(url, 'docwrite')) { return all; }
+				return '<script' + pre + ' type="text/plain" data-dmm-cat="' + catOf(hostOf(url), absUrl(url)) +
+					'" data-dmm-src=' + q + url + q + post2 + '>';
+			}
+		);
+	}
+
+	/* <?php grecaptcha stand-in while reCAPTCHA is parked ?> */
+	// Integrations read window.grecaptcha once, when their own script runs, and keep that object:
+	// Gravity Forms passes window.grecaptcha||{} into its closure. With api.js parked that is an
+	// empty object, so ready() throws on page load and execute() throws on every submit — consent
+	// or not, because a parked script is only released after DOMContentLoaded, well after the defer
+	// script that captured the global. The stand-in is what they capture instead: it queues until
+	// the real client exists, then forwards to it.
+	//
+	// It has to leave the global before api.js runs. The loader adopts whatever grecaptcha it finds
+	// and keeps an existing ready(), which would leave the stand-in waiting on itself.
+	var RC_LOADER  = /\/recaptcha\/(?:api|enterprise)\.js/i;
+	var rcStub     = null;
+	var rcQueue    = [];
+	var rcTimer    = null;
+	var rcReleased = false;
+
+	function rcTarget(ent) {
+		var g = w.grecaptcha;
+		if (!g || g === rcStub) { return null; }
+		var t = ent ? g.enterprise : g;
+		return t && typeof t.ready === 'function' ? t : null;
+	}
+
+	// Only api.js having run is waited on here. The real ready() already holds a callback until
+	// recaptcha__en.js has loaded and execute/render exist.
+	function rcWhen(ent, fn) {
+		rcQueue.push([ent, fn]);
+		if (rcTimer) { return; }
+
+		var tick = function () {
+			var waiting = rcQueue;
+			rcQueue = [];
+			for (var i = 0; i < waiting.length; i++) {
+				var t = rcTarget(waiting[i][0]);
+				if (!t) { rcQueue.push(waiting[i]); continue; }
+				t.ready((function (job, target) { return function () { job(target); }; }(waiting[i][1], t)));
+			}
+			if (!rcQueue.length) { w.clearInterval(rcTimer); rcTimer = null; }
+		};
+
+		rcTimer = w.setInterval(tick, 100);
+		tick();
+	}
+
+	function rcDrop(url) {
+		if (!rcStub || w.grecaptcha !== rcStub || !RC_LOADER.test(String(url || ''))) { return; }
+		try { delete w.grecaptcha; } catch (e) { /* non-configurable */ }
+		if (w.grecaptcha === rcStub) { w.grecaptcha = undefined; }
+	}
+
+	function releaseRecaptcha() {
+		if (rcReleased) { return; }
+		rcReleased = true;
+		C.allow = (C.allow || []).concat(['google.com', 'gstatic.com', 'recaptcha.net']);
+		reactivate(d);
+		d.dispatchEvent(new CustomEvent('dmm:recaptcha'));
+	}
+
+	// A token is only ever asked for on submit, which is the strongest form interaction there is,
+	// so it releases reCAPTCHA the same way touching a field does. Where it can never load, the
+	// submit gets an empty token and the form's own server-side check answers, rather than a
+	// promise that never settles and a spinner that never stops.
+	function rcCanLoad() {
+		if (C.recaptcha) { releaseRecaptcha(); return true; }
+		return granted(catOf('www.google.com', 'https://www.google.com/recaptcha/api.js'));
+	}
+
+	function rcFacade(ent) {
+		return {
+			ready: function (cb) {
+				if (typeof cb === 'function') { rcWhen(ent, function () { cb(); }); }
+			},
+			execute: function () {
+				var args = arguments;
+				var t = rcTarget(ent);
+				if (t && typeof t.execute === 'function') { return t.execute.apply(t, args); }
+				if (!rcCanLoad()) { return Promise.resolve(''); }
+				return new Promise(function (resolve, reject) {
+					rcWhen(ent, function (target) {
+						try { resolve(target.execute.apply(target, args)); } catch (e) { reject(e); }
+					});
+				});
+			},
+			render: function (container) {
+				var args = arguments;
+				var t = rcTarget(ent);
+				if (t && typeof t.render === 'function') { return t.render.apply(t, args); }
+				// No widget id to hand back yet, so callers treat this as not rendered and retry —
+				// Gravity Forms does from api.js's onload callback. Whichever render lands second
+				// finds an iframe already there and stands down.
+				rcWhen(ent, function (target) {
+					var el = typeof container === 'string' ? d.getElementById(container) : container;
+					if (el && el.querySelector && el.querySelector('iframe')) { return; }
+					try { target.render.apply(target, args); } catch (e) { /* already rendered */ }
+				});
+				return undefined;
+			},
+			reset: function () {
+				var t = rcTarget(ent);
+				return t && typeof t.reset === 'function' ? t.reset.apply(t, arguments) : undefined;
+			},
+			getResponse: function () {
+				var t = rcTarget(ent);
+				return t && typeof t.getResponse === 'function' ? t.getResponse.apply(t, arguments) : '';
+			}
+		};
+	}
+
+	/* <?php interception, enforce only ?> */
+	// Everything in this block stands between the page and the network, so every line of it is
+	// something that can stop a request. Disclaimer blocks nothing, so it installs none of it:
+	// fetch, XHR, sendBeacon, the src setters, setAttribute and document.write all stay native, no
+	// observer runs, and no vendor global is predefined. A stub is not neutral either — Meta's base
+	// code opens with if(f.fbq)return, so a predefined fbq stops the real pixel from ever loading.
+	if (ENFORCE) {
+		/* <?php network patches ?> */
+		if (oFetch) {
+			w.fetch = function (input, init) {
+				var u = (input && typeof input === 'object' && input.url) ? input.url : input;
+				if (!decide(u, 'fetch')) {
+					if (typeof Response === 'function') {
+						return Promise.resolve(new Response(null, { status: 204, statusText: 'dmm-blocked' }));
+					}
+					return Promise.reject(new Error('dmm-blocked'));
+				}
+				return oFetch.apply(w, arguments);
+			};
+		}
+
+		if (oOpen && oSend) {
+			w.XMLHttpRequest.prototype.open = function (method, url) {
+				this.__dmmBlocked = !decide(url, 'xhr');
+				return oOpen.apply(this, arguments);
+			};
+			w.XMLHttpRequest.prototype.send = function () {
+				if (this.__dmmBlocked) {
+					var xhr = this;
+					w.setTimeout(function () {
+						try { xhr.dispatchEvent(new Event('error')); } catch (e) { /* noop */ }
+					}, 0);
+					return;
+				}
+				return oSend.apply(this, arguments);
+			};
+		}
+
+		if (oBeacon) {
+			w.navigator.sendBeacon = function (url, data) {
+				if (!decide(url, 'beacon')) { return true; }
+				return oBeacon(url, data);
+			};
+		}
+
+		/* <?php element src interception ?> */
+		guardSrc(w.HTMLScriptElement && w.HTMLScriptElement.prototype, 'src', 'script');
+		guardSrc(w.HTMLIFrameElement && w.HTMLIFrameElement.prototype, 'src', 'iframe');
+		guardSrc(w.HTMLImageElement && w.HTMLImageElement.prototype, 'src', 'img');
+
+		Element.prototype.setAttribute = function (name, value) {
+			var n = String(name || '').toLowerCase();
+			var tag = (this.tagName || '').toLowerCase();
+
+			if (n === 'src' && (tag === 'script' || tag === 'iframe' || tag === 'img')) {
+				this.src = value;
+				return;
+			}
+
+			if (n === 'href' && tag === 'link') {
+				var rel = String(this.rel || this.getAttribute('rel') || '').toLowerCase();
+				if (/(preconnect|dns-prefetch|prefetch|preload|prerender)/.test(rel) && !decide(value, 'link')) {
+					return oSetAttr.call(this, 'data-dmm-src', String(value));
+				}
+			}
+
+			return oSetAttr.apply(this, arguments);
+		};
+
+		d.write = function () { return oWrite.call(d, scrub([].join.call(arguments, ''))); };
+		d.writeln = function () { return oWriteLn.call(d, scrub([].join.call(arguments, ''))); };
+
+		if (w.MutationObserver) {
+			new w.MutationObserver(function (records) {
+				for (var i = 0; i < records.length; i++) {
+					var added = records[i].addedNodes;
+					for (var j = 0; j < added.length; j++) {
+						var el = added[j];
+						if (!el || !el.tagName) { continue; }
+						var tag = el.tagName.toLowerCase();
+						if (tag !== 'script' && tag !== 'iframe' && tag !== 'img' && tag !== 'link') { continue; }
+						if (el.getAttribute('data-dmm-src') || el.type === 'text/plain') { continue; }
+						var u = el.getAttribute('src') || el.getAttribute('href');
+						if (u) { decide(u, tag); }
+					}
+				}
+			}).observe(d.documentElement, { childList: true, subtree: true });
+		}
+
+		/* <?php vendor queue stubs ?> */
+		w.dataLayer = w.dataLayer || [];
+		if (typeof w.gtag !== 'function') {
+			w.gtag = function () { w.dataLayer.push(arguments); };
+		}
+		if (!w.fbq) {
+			var fbq = function () { fbq.queue.push(arguments); };
+			fbq.queue = []; fbq.loaded = true; fbq.version = '2.0';
+			w.fbq = w._fbq = fbq;
+		}
+		if (!w.analytics) {
+			var seg = w.analytics = [];
+			seg.methods = ['track', 'page', 'identify', 'group', 'alias', 'ready', 'on', 'once', 'off', 'trackLink', 'trackForm', 'reset', 'addSourceMiddleware', 'setAnonymousId'];
+			seg.factory = function (m) {
+				return function () {
+					var a = Array.prototype.slice.call(arguments);
+					a.unshift(m); seg.push(a); return seg;
+				};
+			};
+			for (var si = 0; si < seg.methods.length; si++) { seg[seg.methods[si]] = seg.factory(seg.methods[si]); }
+			seg.load = function (key, opts) { seg._writeKey = key; seg._loadOptions = opts; };
+			seg.SNIPPET_VERSION = 'dmm-cg';
+		}
+		// Only when the server parked a reCAPTCHA loader on this page. A grecaptcha global on a
+		// page with no reCAPTCHA would mislead any script that tests for one.
+		if (C.rc && !w.grecaptcha) {
+			rcStub = rcFacade(false);
+			rcStub.enterprise = rcFacade(true);
+			w.grecaptcha = rcStub;
+		}
+	} else {
+		observeResources();
+	}
+
+	/* <?php reactivate parked nodes ?> */
+	function reactivate(scope) {
+		var nodes = (scope || d).querySelectorAll('[data-dmm-cat]');
+
+		for (var i = 0; i < nodes.length; i++) {
+			var el = nodes[i];
+			var url = el.getAttribute('data-dmm-src');
+			var cat = el.getAttribute('data-dmm-cat');
+			var inline = el.getAttribute('data-dmm-inline') === '1';
+			var host = url ? hostOf(url) : '';
+
+			// Allowlist has to count here too, not just in decide(): lazy reCAPTCHA releases a
+			// host mid-session, and the node it needs to release was parked server-side.
+			if (!granted(cat) && !(url && once[absUrl(url)]) && !(host && isAllowed(host))) { continue; }
+
+			var tag = el.tagName.toLowerCase();
+
+			if (tag === 'script' && el.parentNode) {
+				var s = d.createElement('script');
+				for (var a = 0; a < el.attributes.length; a++) {
+					var at = el.attributes[a];
+					if (at.name === 'type' || at.name.indexOf('data-dmm-') === 0) { continue; }
+					oSetAttr.call(s, at.name, at.value);
+				}
+				var origType = el.getAttribute('data-dmm-type');
+				if (origType) { oSetAttr.call(s, 'type', origType); }
+				if (inline) { s.text = el.textContent; }
+				else if (url) { rcDrop(url); s.src = url; }
+				el.parentNode.replaceChild(s, el);
+			} else {
+				var attrName = el.getAttribute('data-dmm-attr') || 'src';
+				el.removeAttribute('data-dmm-cat');
+				el.removeAttribute('data-dmm-src');
+				el.removeAttribute('data-dmm-attr');
+				// Patched setAttribute routes src on script/iframe/img back through the guarded
+				// setter, and passes poster/data/srcset straight through.
+				if (url) { el.setAttribute(attrName, url); }
+			}
+		}
+
+		var boxes = (scope || d).querySelectorAll('.dmm-cg-embed');
+		for (var b = 0; b < boxes.length; b++) {
+			if (!boxes[b].querySelector('[data-dmm-src]')) { releaseBox(boxes[b]); }
+		}
+	}
+
+	/* <?php put the embed back where it was, taking the button and note with it ?> */
+	function releaseBox(box) {
+		var frame = box.querySelector('iframe');
+
+		if (frame && box.parentNode) {
+			box.parentNode.insertBefore(frame, box);
+			box.parentNode.removeChild(box);
+			return;
+		}
+
+		box.removeAttribute('data-dmm-placeholder');
+	}
+
+	/* <?php click-to-load embeds ?> */
+	function placeholders() {
+		if (C.embeds !== 'placeholder') { return; }
+
+		var frames = d.querySelectorAll('iframe[data-dmm-src]:not([data-dmm-ph])');
+
+		for (var i = 0; i < frames.length; i++) {
+			(function (frame) {
+				// Already consented: reactivate() is about to load it, so building a
+				// placeholder here would only flash one up and tear it down again.
+				if (granted(frame.getAttribute('data-dmm-cat'))) { return; }
+
+				oSetAttr.call(frame, 'data-dmm-ph', '1');
+
+				var label = frame.getAttribute('data-dmm-label') || hostOf(frame.getAttribute('data-dmm-src'));
+				var box = d.createElement('div');
+				box.className = 'dmm-cg-embed';
+				box.setAttribute('data-dmm-placeholder', '1');
+
+				// Hold the embed's own footprint so releasing it does not shift the layout.
+				var h = parseInt(frame.getAttribute('height'), 10);
+				if (h > 0) { box.style.setProperty('--dmm-embed-h', h + 'px'); }
+
+				var btn = d.createElement('button');
+				btn.type = 'button';
+				btn.className = 'dmm-cg-embed__btn';
+				btn.textContent = 'Load ' + label;
+
+				var note = d.createElement('span');
+				note.className = 'dmm-cg-embed__note';
+				note.textContent = label + ' will receive your IP address.';
+
+				btn.addEventListener('click', function () {
+					var url = absUrl(frame.getAttribute('data-dmm-src'));
+					once[url] = 1;
+					frame.removeAttribute('data-dmm-cat');
+					frame.src = frame.getAttribute('data-dmm-src');
+					frame.removeAttribute('data-dmm-src');
+					releaseBox(box);
+				});
+
+				frame.parentNode.insertBefore(box, frame);
+				box.appendChild(btn);
+				box.appendChild(note);
+				box.appendChild(frame);
+			}(frames[i]));
+		}
+	}
+
+	/* <?php recaptcha loads on first form interaction ?> */
+	function lazyRecaptcha() {
+		if (!C.recaptcha) { return; }
+
+		var fire = function (ev) {
+			if (rcReleased) { return; }
+			var t = ev.target;
+			if (!t || !t.tagName) { return; }
+			var tag = t.tagName.toLowerCase();
+			var inForm = typeof t.closest === 'function' && t.closest('form');
+			if (tag !== 'input' && tag !== 'textarea' && tag !== 'select' && !inForm) { return; }
+
+			releaseRecaptcha();
+		};
+
+		d.addEventListener('focusin', fire, true);
+		d.addEventListener('pointerdown', fire, true);
+	}
+
+	/* <?php cookies a vendor drops once it has run, keyed by the category that let it run ?> */
+	var VENDOR_COOKIES = {
+		analytics: ['_ga', '_gid', '_gat', '__utm', 'ajs_', '_hj', '_clck', '_clsk', '_gcl_au'],
+		marketing: ['_fbp', '_fbc', '_gcl_', 'IDE', 'test_cookie', 'li_sugr', 'li_fat_id', '_uet', 'ttclid', '_ttp', 'MUID'],
+		functional: []
+	};
+
+	function dropCookie(name) {
+		var parts = w.location.hostname.split('.');
+		var scopes = ['', w.location.hostname];
+
+		for (var i = 0; i < parts.length - 1; i++) { scopes.push('.' + parts.slice(i).join('.')); }
+
+		for (var s = 0; s < scopes.length; s++) {
+			d.cookie = name + '=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/' +
+				(scopes[s] ? ';domain=' + scopes[s] : '');
+		}
+	}
+
+	function clearVendorCookies(cats) {
+		var present = d.cookie.split(';');
+
+		for (var i = 0; i < present.length; i++) {
+			var name = present[i].split('=')[0].trim();
+			if (!name || name === COOKIE) { continue; }
+
+			for (var c = 0; c < cats.length; c++) {
+				var prefixes = VENDOR_COOKIES[cats[c]] || [];
+				for (var p = 0; p < prefixes.length; p++) {
+					if (name.indexOf(prefixes[p]) === 0) { dropCookie(name); break; }
+				}
+			}
+		}
+	}
+
+	/* <?php public api ?> */
+	function apply(cats, method) {
+		var previous = consent ? consent.c.slice() : [];
+		var valid = [];
+		var i;
+
+		for (i = 0; i < cats.length; i++) {
+			if ((C.cats || []).indexOf(cats[i]) > -1 && valid.indexOf(cats[i]) < 0) { valid.push(cats[i]); }
+		}
+
+		var revoked = [];
+		for (i = 0; i < previous.length; i++) {
+			if (valid.indexOf(previous[i]) < 0) { revoked.push(previous[i]); }
+		}
+
+		var stored = { v: C.pv, t: Math.floor(Date.now() / 1000), c: valid };
+		writeCookie(stored);
+		consent = stored;
+		seen = {};
+
+		post('consent', JSON.stringify({
+			t: C.tok, c: valid, m: method || 'save',
+			v: C.pv, pg: w.location.pathname.slice(0, 190), gpc: GPC ? 1 : 0
+		}));
+
+		d.dispatchEvent(new CustomEvent('dmm:consent', { detail: stored }));
+
+		// Parking a node cannot unload a library that already ran. Withdrawing a category the
+		// visitor had previously granted means tearing the page down and rebuilding it clean.
+		// Enforce only: disclaimer never held anything back, so there is nothing to rebuild, and
+		// wiping _ga or _fbp would only break the site's own measurement.
+		if (revoked.length && ENFORCE) {
+			clearVendorCookies(revoked);
+			w.location.reload();
+			return;
+		}
+
+		reactivate(d);
+	}
+
+	w.dmmConsent = {
+		version: C.pv,
+		mode: C.mode,
+		gpc: GPC,
+		categories: C.cats || [],
+		get: function () { return consent ? consent.c.slice() : null; },
+		has: function (cat) { return granted(cat); },
+		acceptAll: function () { apply((C.cats || []).slice(), 'accept_all'); },
+		// Disclaimer mode. Records every category as active because in this mode every category
+		// already was — logging anything narrower would misstate what happened.
+		acknowledge: function () { apply((C.cats || []).slice(), 'acknowledge'); },
+		rejectAll: function () { apply([], 'reject_all'); },
+		save: function (cats) { apply(cats || [], 'save'); },
+		withdraw: function () { apply([], 'withdraw'); },
+		open: function () { d.dispatchEvent(new CustomEvent('dmm:open')); },
+		debug: function () { return { config: C, consent: consent, pending: buf.slice(), seen: Object.keys(seen) }; }
+	};
+
+	function ready() {
+		// Disclaimer releases anything it finds parked instead of waiting on a choice. It never
+		// parks, but a fragment or object cache filled while the site was enforcing can still
+		// hand it markup that was.
+		if (!ENFORCE) { reactivate(d); return; }
+
+		placeholders();
+		lazyRecaptcha();
+		if (consent) { reactivate(d); }
+	}
+
+	if (d.readyState === 'loading') { d.addEventListener('DOMContentLoaded', ready); }
+	else { ready(); }
+
+	w.addEventListener('pagehide', flush);
+	d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'hidden') { flush(); } });
+}(window, document));
+</script>
+
+	<!-- Always force latest IE rendering engine (even in intranet) & Chrome Frame -->
+	<!--[if IE ]>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<![endif]-->
+	<link rel="profile" href="http://gmpg.org/xfn/11" />
+	                                    <link rel="icon" href="https://highlandparkpethospital.com/wp-content/themes/mts_schema/images/favicon.png" type="image/x-icon" />
+                    
+
+
+                         
+                <meta name="msapplication-TileColor" content="#FFFFFF">
+                <meta name="msapplication-TileImage" content="https://highlandparkpethospital.com/wp-content/themes/mts_schema/images/apple-touch-icon-144-precomposed.png">
+                        
+        
+            
+                 
+                <link rel="apple-touch-icon-precomposed" href="https://highlandparkpethospital.com/wp-content/themes/mts_schema/images/apple-touch-icon-144-precomposed.png" />
+                    
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+        
+        <meta itemprop="name" content="Highland Park Pet Hospital" />
+        <meta itemprop="url" content="https://highlandparkpethospital.com" />
+
+                                        	<link rel="pingback" href="https://highlandparkpethospital.com/xmlrpc.php" />
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<script type="text/javascript">document.documentElement.className = document.documentElement.className.replace( /\bno-js\b/,'js' );</script>
+	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Veterinarian in Salt Lake City, UT | Highland Park Pet Hospital</title>
+<link data-rocket-prefetch href="https://www.gstatic.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://fonts.googleapis.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://www.googletagmanager.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://googleads.g.doubleclick.net" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://www.google.com" rel="dns-prefetch">
+<link data-rocket-preload as="style" href="https://fonts.googleapis.com/css?family=Montserrat%3Anormal%7CMontserrat%3A500%7CMontserrat%3A700%7CMontserrat%3A600&#038;subset=latin&#038;display=swap" rel="preload">
+<link href="https://fonts.googleapis.com/css?family=Montserrat%3Anormal%7CMontserrat%3A500%7CMontserrat%3A700%7CMontserrat%3A600&#038;subset=latin&#038;display=swap" media="print" onload="this.media=&#039;all&#039;" rel="stylesheet">
+<noscript data-wpr-hosted-gf-parameters=""><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat%3Anormal%7CMontserrat%3A500%7CMontserrat%3A700%7CMontserrat%3A600&#038;subset=latin&#038;display=swap"></noscript><link rel="preload" data-rocket-preload as="image" href="https://highlandparkpethospital.com/wp-content/uploads/2022/06/Highland-Park-Pet-Hospital-logo-1-e1655726397199.png" fetchpriority="high">
+	<meta name="description" content="Highland Park Pet Hospital is a skilled Veterinarian in Salt Lake City, UT. Accepting new appointments. Call today or request an appointment on our website." />
+	<link rel="canonical" href="https://highlandparkpethospital.com/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Veterinarian in Salt Lake City, UT | Highland Park Pet Hospital" />
+	<meta property="og:description" content="Highland Park Pet Hospital is a skilled Veterinarian in Salt Lake City, UT. Accepting new appointments. Call today or request an appointment on our website." />
+	<meta property="og:url" content="https://highlandparkpethospital.com/" />
+	<meta property="og:site_name" content="Highland Park Pet Hospital" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/highlandparkpethospital.com\/","url":"https:\/\/highlandparkpethospital.com\/","name":"Veterinarian in Salt Lake City, UT | Highland Park Pet Hospital","isPartOf":{"@id":"https:\/\/highlandparkpethospital.com\/#website"},"datePublished":"2022-06-06T18:54:30+00:00","description":"Highland Park Pet Hospital is a skilled Veterinarian in Salt Lake City, UT. Accepting new appointments. Call today or request an appointment on our website.","breadcrumb":{"@id":"https:\/\/highlandparkpethospital.com\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/highlandparkpethospital.com\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/highlandparkpethospital.com\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https:\/\/highlandparkpethospital.com\/#website","url":"https:\/\/highlandparkpethospital.com\/","name":"Highland Park Pet Hospital","description":"Veterinarian in Salt Lake City, UT","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/highlandparkpethospital.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//ajax.googleapis.com' />
+<link rel='dns-prefetch' href='//www.google.com' />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Highland Park Pet Hospital &raquo; Feed" href="https://highlandparkpethospital.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Highland Park Pet Hospital &raquo; Comments Feed" href="https://highlandparkpethospital.com/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://highlandparkpethospital.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fhighlandparkpethospital.com%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://highlandparkpethospital.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fhighlandparkpethospital.com%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link data-minify="1" rel='stylesheet' id='ada-style-css' href='https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/plugins/dmm-ada/assets/css/ada.css?ver=1794939237' media='all' />
+<style id="ada-style-inline-css">
+
+            html {
+                --pColor: #a8a8a8;
+                --sColor: #000080;
+                --aColor: #82ce4d;
+            }
+        
+/*# sourceURL=ada-style-inline-css */
+</style>
+<link data-minify="1" rel='stylesheet' id='tss-css' href='https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/plugins/testimonial-slider-and-showcase/assets/css/wptestimonial.css?ver=1794939237' media='all' />
+<link data-minify="1" rel='stylesheet' id='dmm-cg-banner-css' href='https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/plugins/dmm-consent-guard/assets/css/banner.css?ver=1794939237' media='all' />
+<link data-minify="1" rel='stylesheet' id='schema-stylesheet-css' href='https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/themes/harbor-child/style.css?ver=1794939237' media='all' />
+<style id="schema-stylesheet-inline-css">
+
+        body {background-color:#fff;background-image:url(https://highlandparkpethospital.com/wp-content/themes/mts_schema/images/nobg.png);}
+         
+        #secondary-navigation > nav > ul > li:hover > a,
+        #secondary-navigation > nav > ul > li.current-menu-item > a,
+        #secondary-navigation > nav > ul > li.current-menu-parent > a,
+        #secondary-navigation > nav ul.sub-menu > li.current_page_item > a,
+        #secondary-navigation > nav > ul > li.current-menu-item > a { color: #fff !important; }
+
+        #secondary-navigation > nav > ul > li:hover,
+        #secondary-navigation > nav > ul > li.current-menu-item,
+        #secondary-navigation > nav > ul li.current-menu-item ,
+        #secondary-navigation > nav > ul > li.current-menu-parent  { background-color: #82ce4d !important; }
+
+        staff-grid p + span,
+        .dflex p + span,
+        .staff-block,
+        a.btn,
+        a.niceButi { background-color: #82ce4d !important }
+
+        .side-social-icons a, 
+        .page-header,
+        section.page-header,section#wda_testi:after,html button.aicon_link, div.header-social-icons a { background-color: #a8a8a8 !important; }
+        .dm-service-section:nth-child(even) img { outline: 2px solid #000080; }
+        .mobileBtn a, .hours { background-color: #a8a8a8; } }
+        html ul ul.wda-long-menu { background-color: #a8a8a8; } }
+
+
+        .pace .pace-progress, #mobile-menu-wrapper ul li a:hover, .page-numbers.current, .pagination a:hover, .single .pagination a:hover .current { background: #a8a8a8; }
+        .postauthor h5, .single_post a, .textwidget a, .pnavigation2 a, .sidebar.c-4-12 a:hover, footer .widget li a:hover, .sidebar.c-4-12 a:hover, .reply a, .title a:hover, .post-info a:hover, .widget .thecomment, #tabber .inside li a:hover, .readMore a:hover, .fn a, a, a:hover, #secondary-navigation .navigation ul li a:hover, .readMore a, #primary-navigation a:hover, #secondary-navigation .navigation ul .current-menu-item a, .widget .wp_review_tab_widget_content a, .sidebar .wpt_widget_content a { color:#a8a8a8; }
+         a#pull, #commentform input#submit, #mtscontact_submit, .mts-subscribe input[type='submit'], .widget_product_search input[type='submit'], #move-to-top:hover, .currenttext, .pagination a:hover, .pagination .nav-previous a:hover, .pagination .nav-next a:hover, #load-posts a:hover, .single .pagination a:hover .currenttext, .single .pagination > .current .currenttext, #tabber ul.tabs li a.selected, .tagcloud a, .navigation ul .sfHover a, .woocommerce a.button, .woocommerce-page a.button, .woocommerce button.button, .woocommerce-page button.button, .woocommerce input.button, .woocommerce-page input.button, .woocommerce #respond input#submit, .woocommerce-page #respond input#submit, .woocommerce #content input.button, .woocommerce-page #content input.button, .woocommerce .bypostauthor:after, #searchsubmit, .woocommerce nav.woocommerce-pagination ul li span.current, .woocommerce-page nav.woocommerce-pagination ul li span.current, .woocommerce #content nav.woocommerce-pagination ul li span.current, .woocommerce-page #content nav.woocommerce-pagination ul li span.current, .woocommerce nav.woocommerce-pagination ul li a:hover, .woocommerce-page nav.woocommerce-pagination ul li a:hover, .woocommerce #content nav.woocommerce-pagination ul li a:hover, .woocommerce-page #content nav.woocommerce-pagination ul li a:hover, .woocommerce nav.woocommerce-pagination ul li a:focus, .woocommerce-page nav.woocommerce-pagination ul li a:focus, .woocommerce #content nav.woocommerce-pagination ul li a:focus, .woocommerce-page #content nav.woocommerce-pagination ul li a:focus, .woocommerce a.button, .woocommerce-page a.button, .woocommerce button.button, .woocommerce-page button.button, .woocommerce input.button, .woocommerce-page input.button, .woocommerce #respond input#submit, .woocommerce-page #respond input#submit, .woocommerce #content input.button, .woocommerce-page #content input.button, .latestPost-review-wrapper, .latestPost .review-type-circle.latestPost-review-wrapper, #wpmm-megamenu .review-total-only, .sbutton, #searchsubmit, .widget .wpt_widget_content #tags-tab-content ul li a, .widget .review-total-only.large-thumb { background-color:#a8a8a8; color: #fff!important; }
+        .related-posts .title a:hover, .latestPost .title a { color: #a8a8a8; }
+        .navigation #wpmm-megamenu .wpmm-pagination a { background-color: #a8a8a8!important; }
+        footer {background-color:#000080; }
+        footer {background-image: url(  );}
+        .copyrights,.move_down{ background-color: ; }
+        .copyrights:before {  border-color: transparent transparent  transparent; }
+        .flex-control-thumbs .flex-active{ border-top:3px solid #a8a8a8;}
+        .wpmm-megamenu-showing.wpmm-light-scheme { background-color:#a8a8a8!important; }
+        
+        
+        
+        
+        
+            
+/*# sourceURL=schema-stylesheet-inline-css */
+</style>
+<link data-minify="1" rel='stylesheet' id='owl-carousel-css' href='https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/themes/mts_schema/css/owl.carousel.css?ver=1794939237' media='all' />
+<link rel='stylesheet' id='animatecss-css' href='https://highlandparkpethospital.com/wp-content/themes/mts_schema/css/animate.min.css?ver=7.1.5' media='all' />
+<link data-minify="1" rel='stylesheet' id='fontawesome-css' href='https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/themes/mts_schema/fonts/all.min.css?ver=1794939237' media='all' />
+<link data-minify="1" rel='stylesheet' id='responsive-css' href='https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/themes/mts_schema/css/responsive.css?ver=1794939237' media='all' />
+<link data-minify="1" rel='stylesheet' id='slickcss-css' href='https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/themes/harbor-child/assets/slick.css?ver=1794939237' media='all' />
+<style id="slickcss-inline-css">
+
+    	:root {
+		    --pColor: #a8a8a8;
+		    --sColor: #000080;
+		    --aColor: #82ce4d;
+		}
+    
+/*# sourceURL=slickcss-inline-css */
+</style>
+<link rel='stylesheet' id='animate-css' href='https://highlandparkpethospital.com/wp-content/themes/harbor-child/assets/animate.min.css?ver=7.1.5' media='all' />
+<link data-minify="1" rel='stylesheet' id='wda_staff_dup-css' href='https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/themes/mts_schema/theme-specific/doctors/doctor-dup.css?ver=1794939237' media='all' />
+<link data-minify="1" rel='stylesheet' id='wprevpro_w3-css' href='https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/plugins/wp-review-slider-pro-premium/public/css/wprevpro_w3_min.css?ver=1794939237' media='all' />
+<style id="wprevpro_w3-inline-css">
+#wprev-slider-1 .wprevpro_star_imgs_T5{display:none;}#wprev-slider-1 .wprevpro_star_imgs{color:#FDD314;}#wprev-slider-1 .wprsp-star{color:#FDD314;}#wprev-slider-1 .wprevpro_star_imgs span.svgicons{background:#FDD314;}#wprev-slider-1 .wprev_preview_bradius_T5{border-radius:0px;}#wprev-slider-1 .wprev_preview_bg1_T5{background:rgba( 0, 0, 0, 0 );}#wprev-slider-1 .wprev_preview_bg2_T5{background:rgba( 0, 0, 0, 0 );}#wprev-slider-1 .wprev_preview_tcolor1_T5{color:rgb(255,255,255);}#wprev-slider-1 .wprev_preview_tcolor2_T5{color:rgb(255,255,255);}#wprev-slider-1 .wprev_preview_bg1_T5{border-bottom:3px solid rgba( 0, 0, 0, 0 )}#wprev-slider-1 .wprs_rd_more, #wprev-slider-1 .wprs_rd_less, #wprev-slider-1 .wprevpro_btn_show_rdpop{color:#0000ee;}#wprev-slider-1 .wprevpro_star_imgs span.svgicons{width:18px;height:18px;}#wprev-slider-1 .wprevsiteicon{height:32px;}#wprev-slider-1_widget .wprevpro_star_imgs_T5_widget{display:none;}#wprev-slider-1_widget .wprevpro_star_imgs{color:#FDD314;}#wprev-slider-1_widget .wprsp-star{color:#FDD314;}#wprev-slider-1_widget .wprevpro_star_imgs span.svgicons{background:#FDD314;}#wprev-slider-1_widget .wprev_preview_bradius_T5_widget{border-radius:0px;}#wprev-slider-1_widget .wprev_preview_bg1_T5_widget{background:rgba( 0, 0, 0, 0 );}#wprev-slider-1_widget .wprev_preview_bg2_T5_widget{background:rgba( 0, 0, 0, 0 );}#wprev-slider-1_widget .wprev_preview_tcolor1_T5_widget{color:rgb(255,255,255);}#wprev-slider-1_widget .wprev_preview_tcolor2_T5_widget{color:rgb(255,255,255);}#wprev-slider-1_widget .wprev_preview_bg1_T5_widget{border-bottom:3px solid rgba( 0, 0, 0, 0 )}#wprev-slider-1_widget .wprs_rd_more, #wprev-slider-1_widget .wprs_rd_less, #wprev-slider-1_widget .wprevpro_btn_show_rdpop{color:#0000ee;}#wprev-slider-1_widget .wprevpro_star_imgs span.svgicons{width:18px;height:18px;}#wprev-slider-1_widget .wprevsiteicon{height:32px;}
+/*# sourceURL=wprevpro_w3-inline-css */
+</style>
+<style id="rocket-lazyload-inline-css">
+.rll-youtube-player{position:relative;padding-bottom:56.23%;height:0;overflow:hidden;max-width:100%;}.rll-youtube-player:focus-within{outline: 2px solid currentColor;outline-offset: 5px;}.rll-youtube-player iframe{position:absolute;top:0;left:0;width:100%;height:100%;z-index:100;background:0 0}.rll-youtube-player img{bottom:0;display:block;left:0;margin:auto;max-width:100%;width:100%;position:absolute;right:0;top:0;border:none;height:auto;-webkit-transition:.4s all;-moz-transition:.4s all;transition:.4s all}.rll-youtube-player img:hover{-webkit-filter:brightness(75%)}.rll-youtube-player .play{height:100%;width:100%;left:0;top:0;position:absolute;background:url(https://highlandparkpethospital.com/wp-content/plugins/wp-rocket/assets/img/youtube.png) no-repeat center;background-color: transparent !important;cursor:pointer;border:none;}
+/*# sourceURL=rocket-lazyload-inline-css */
+</style>
+<script data-minify="1" id="jquery-js" src="https://highlandparkpethospital.com/wp-content/cache/min/1/ajax/libs/jquery/1.12.4/jquery.min.js?ver=1794939237"></script>
+<script id="customscript-js-extra">
+var mts_customscript = {"responsive":"1","nav_menu":"both"};
+//# sourceURL=customscript-js-extra
+</script>
+<script data-minify="1" id="customscript-js" src="https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/themes/mts_schema/js/customscript.js?ver=1794939237"></script>
+<script data-minify="1" id="wow-js" src="https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/themes/harbor-child/assets/wow.js?ver=1794939237"></script>
+<script id="slick-js" src="https://highlandparkpethospital.com/wp-content/themes/harbor-child/assets/slick.min.js?ver=7.1.5"></script>
+<script id="parallax-js" src="https://highlandparkpethospital.com/wp-content/themes/harbor-child/assets/parallax.min.js?ver=7.1.5"></script>
+<script id="wp-review-slider-pro_slick-min-js" src="https://highlandparkpethospital.com/wp-content/plugins/wp-review-slider-pro-premium/public/js/wprs-slick.min.js?ver=12.7.12_1"></script>
+<script id="wp-review-slider-pro_plublic-min-js-extra">
+var wprevpublicjs_script_vars = {"wpfb_nonce":"0ed2c28e85","wpfb_ajaxurl":"https://highlandparkpethospital.com/wp-admin/admin-ajax.php","wprevpluginsurl":"https://highlandparkpethospital.com/wp-content/plugins/wp-review-slider-pro-premium","page_id":"42"};
+//# sourceURL=wp-review-slider-pro_plublic-min-js-extra
+</script>
+<script id="wp-review-slider-pro_plublic-min-js" src="https://highlandparkpethospital.com/wp-content/plugins/wp-review-slider-pro-premium/public/js/wprev-public.min.js?ver=12.7.12_1"></script>
+<link rel="https://api.w.org/" href="https://highlandparkpethospital.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://highlandparkpethospital.com/wp-json/wp/v2/pages/42" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://highlandparkpethospital.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel='shortlink' href='https://highlandparkpethospital.com/' />
+<!-- Stream WordPress user activity plugin v4.5.1 -->
+
+<style type="text/css">
+#logo a { font-family: 'Montserrat'; font-weight: normal; font-size: 32px; color: #222;text-transform: uppercase; }
+#secondary-navigation a { font-family: 'Montserrat'; font-weight: 500; font-size: 17px; color: #fff;text-transform: uppercase; }
+body { font-family: 'Montserrat'; font-weight: normal; font-size: 18px; color: #000; }
+h1 { font-family: 'Montserrat'; font-weight: 700; font-size: 36px; color: #000; }
+h2 { font-family: 'Montserrat'; font-weight: 600; font-size: 32px; color: #000; }
+h3 { font-family: 'Montserrat'; font-weight: 600; font-size: 26px; color: #000; }
+h4 { font-family: 'Montserrat'; font-weight: normal; font-size: 20px; color: #000; }
+h5 { font-family: 'Montserrat'; font-weight: normal; font-size: 18px; color: #000; }
+h6 { font-family: 'Montserrat'; font-weight: normal; font-size: 16px; color: #000; }
+</style>
+<script type="application/ld+json" class="dm-schema">
+    	{
+		    "@context": "http://schema.org",
+		    "@type": "Veterinarian",
+		    "name": "Highland Park Pet Hospital",
+		    "url": "https://highlandparkpethospital.com",
+		    "image": "/wp-content/uploads/2022/06/Highland-Park-Pet-Hospital-logo-1-e1655726397199.png",
+		    "address": {
+		        "addressLocality": "Salt",
+		        "addressRegion": "City",
+		        "postalCode": "UT",
+		        "streetAddress": "2148 South 900 East "
+		    },
+		    "openingHours": "<p>Monday - Thursday: 8am - 6pm* <br>,Friday: 9am - 5pm* <br>,Weekends: CLOSED</p>,<p>*closed daily from 1-2pm for lunch*</p>",
+		    "priceRange": "$$",
+		    "telephone" : "+1-385-243-CARE",
+		    "description": "Convenient and affordable Veterinarian in Salt Lake City, UT."
+    	}
+     </script>
+            <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z907EPZGCM"></script>
+            <script>
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+
+              gtag('config', 'G-Z907EPZGCM');
+            </script>
+
+        <style id="wp-custom-css">
+.page-id-483 .sub-footer {
+    display: none !important;
+}
+/* div#post-74 .dm-half:nth-child(11) {
+    display: none;
+}
+div#post-74 .dm-half:nth-child(12) {
+    display: none;
+} */
+</style>
+<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript>	<!-- Google tag (gtag.js) -->
+<!--     <script async src="https://www.googletagmanager.com/gtag/js?id=G-07Y5PXQLW7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-07Y5PXQLW7');
+    </script> -->
+	<!-- Google tag (gtag.js) --> 
+	<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11071920298"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'AW-11071920298');
+	</script>
+
+	
+<link rel='stylesheet' id='gforms_reset_css-css' href='https://highlandparkpethospital.com/wp-content/plugins/gravityforms/legacy/css/formreset.min.css?ver=3.2.3.1' media='all' />
+<link rel='stylesheet' id='gforms_formsmain_css-css' href='https://highlandparkpethospital.com/wp-content/plugins/gravityforms/legacy/css/formsmain.min.css?ver=3.2.3.1' media='all' />
+<link rel='stylesheet' id='gforms_ready_class_css-css' href='https://highlandparkpethospital.com/wp-content/plugins/gravityforms/legacy/css/readyclass.min.css?ver=3.2.3.1' media='all' />
+<link rel='stylesheet' id='gforms_browsers_css-css' href='https://highlandparkpethospital.com/wp-content/plugins/gravityforms/legacy/css/browsers.min.css?ver=3.2.3.1' media='all' />
+<link data-minify="1" rel='stylesheet' id='slick-main-css-css' href='https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/themes/mts_schema/css/slick.css?ver=1794939237' media='all' />
+
+<style id="rocket-lazyrender-inline-css">[data-wpr-lazyrender] {content-visibility: auto;}</style><meta name="generator" content="WP Rocket 3.24.2" data-wpr-features="wpr_minify_js wpr_lazyload_images wpr_lazyload_iframes wpr_preconnect_external_domains wpr_automatic_lazy_rendering wpr_oci wpr_image_dimensions wpr_minify_css wpr_cdn wpr_preload_links wpr_mobile wpr_insights" /></head>
+<body id="blog" class="home wp-singular page-template-default page page-id-42 wp-theme-mts_schema wp-child-theme-harbor-child main" itemscope itemtype="http://schema.org/WebPage">       
+	<div  class="main-container">
+		<header  id="site-header" class="main-header regular_header " role="banner" itemscope itemtype="http://schema.org/WPHeader">
+			<div  id="header">
+			    <div  class="container">
+					<div class="logo-wrap">
+																													<h1 id="logo" class="image-logo" itemprop="headline">
+										<a href="https://highlandparkpethospital.com"><img fetchpriority="high" width="800" height="778" src="/wp-content/uploads/2022/06/Highland-Park-Pet-Hospital-logo-1-e1655726397199.png" alt="Highland Park Pet Hospital" /></a>
+									</h1><!-- END #logo -->
+																		</div>
+					<div class="rightside">
+						<div class="address  inline_part ">
+							<div  class="dm-rate-us"> <div class="social-icon-container"> <span class="review-link">Rate Us:</span> <div class="rtg"> <a href="http://search.google.com/local/writereview?placeid=ChIJYx3SW_OLUocRnKEoa_E5dj4" target="_blank" class="fa fa-star-o"></a><a href="http://search.google.com/local/writereview?placeid=ChIJYx3SW_OLUocRnKEoa_E5dj4" target="_blank" class="fa fa-star-o"></a> <a href="/what-can-we-improve/" class="fa fa-star-o"></a> <a href="/what-can-we-improve/" class="fa fa-star-o"></a> <a href="/what-can-we-improve/" class="fa fa-star-o"></a> </div></div></div>															<p>
+									<i class="fa fa-map-marker-alt"></i><a href="https://goo.gl/maps/c8h4jSFjdZ7Fb1FV8" target="_blank"> 2148 South 900 East, Salt Lake City, UT 84106 </a> 								</p>
+														 
+								<p> 
+								 	<span> / </span> <i class="fa fa-phone-alt"></i> <a href="tel:(385) 243-2273">385-243-CARE</a>
+								</p> 														<a href="#" id="pull" class="toggle-mobile-menu hide-d"></a>
+						</div>
+													<div id="secondary-navigation">
+								
+									<nav class="navigation clearfix mobile-menu-wrapper">
+																					<ul id="menu-main-menu" class="menu clearfix"><li id="menu-item-43" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-42 current_page_item menu-item-43"><a href="https://highlandparkpethospital.com/">Home</a></li>
+<li id="menu-item-36" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-36"><a href="https://highlandparkpethospital.com/about/">About</a>
+<ul class="sub-menu">
+	<li id="menu-item-274" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-274"><a href="https://highlandparkpethospital.com/why-we-are-unique/">Why We Are Unique</a></li>
+	<li id="menu-item-76" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-76"><a href="https://highlandparkpethospital.com/meet-the-team/">Meet The Team</a></li>
+	<li id="menu-item-64" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-64"><a href="https://highlandparkpethospital.com/testimonials/">Testimonials</a></li>
+	<li id="menu-item-219" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-219"><a href="https://highlandparkpethospital.com/construction-progress/">Building Our Hospital</a></li>
+	<li id="menu-item-420" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-420"><a href="https://highlandparkpethospital.com/proud-to-be-proclaw/">Proud to Be ProClaw</a></li>
+	<li id="menu-item-421" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-421"><a href="https://highlandparkpethospital.com/client-education-and-resources/">Client Education and Resources</a></li>
+	<li id="menu-item-91" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-91"><a href="https://highlandparkpethospital.com/payment-options/">Payment Options</a></li>
+</ul>
+</li>
+<li id="menu-item-32" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32"><a href="https://highlandparkpethospital.com/appointments/">Appointments</a></li>
+<li id="menu-item-34" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34"><a href="https://highlandparkpethospital.com/services/">Services</a></li>
+<li id="menu-item-268" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-268"><a target="_blank" href="https://highlandparkpethospital.vetsfirstchoice.com/"><i class="fa fa-shopping-cart"></i> Online Pharmacy</a></li>
+<li id="menu-item-33" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-33"><a href="https://highlandparkpethospital.com/contact/">Contact</a>
+<ul class="sub-menu">
+	<li id="menu-item-514" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-514"><a href="https://highlandparkpethospital.com/contact/">Contact Us</a></li>
+	<li id="menu-item-256" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-256"><a href="https://highlandparkpethospital.com/emergency-referrals/">Referals to Emergency Care</a></li>
+	<li id="menu-item-658" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-658"><a href="https://highlandparkpethospital.com/prescription-refill-request-form/">Prescription Refill Request Form</a></li>
+</ul>
+</li>
+</ul>																			</nav>
+															</div>
+											</div>
+											</div> 
+				</div><!--.container-->
+			</div>
+						<div  class="social-from-side">
+						<div  class="social-icons">
+	        	            	               		            		<a href="https://goo.gl/maps/c8h4jSFjdZ7Fb1FV8" class="header-google" target="_blank">
+		                	<span class="fa fa-google"></span>
+		                </a>
+	            		            	        	            	               		            		<a href="https://www.facebook.com/Highlandparkpethospital" class="header-facebook" target="_blank">
+		                	<span class="fa fa-facebook"></span>
+		                </a>
+	            		            	        	            	               		            		<a href="https://www.instagram.com/highlandparkpethospital" class="header-instagram" target="_blank">
+		                	<span class="fa fa-instagram"></span>
+		                </a>
+	            		            	        	            	               			                <a href="https://nextdoor.com/business-profile/preview/?init_source=profile_switcher&active_page_id=61168158&profile_id=79276125" class="header-google" target="_blank">
+		                	<span class="social-icons-image" style="background-image: url(/wp-content/uploads/2023/02/Nextdoor.png);"></span>
+		                </a>
+	            		            	        	    </div>
+			</div>
+		</header>
+		<div  id="page" class="homepage">	
+	<div  class="hide-xs">
+					<div  class="video_holder">
+				<video autoplay="" loop="" preload="auto" muted="">
+					<source src="/wp-content/uploads/2022/06/woman-running-with-beagle-in-grass.mp4" type="video/mp4">
+					<source src="" type="video/webm">
+				</video>
+				<!--<div class="rll-youtube-player" data-src="https://www.youtube.com/embed/YVRZQqRnRfU" data-id="YVRZQqRnRfU" data-query="" data-alt="YouTube video player"></div><noscript><iframe width="100%" src="https://www.youtube.com/embed/YVRZQqRnRfU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></noscript>-->
+				<div class="carousel-caption">
+					<h2 class="wow fadeInUp">We Welcome New Clients  </h2>
+					<a href="/appointments/#form" class="fadeInUp wow abtn"> Request An Appointment Today! </a>
+				</div>
+			</div>
+			</div>
+	
+	<div  class="mobile_cta_buttons hide-d ">
+									<p class="mobileBtn phoneBtn"><a href="tel:(385) 243-2273" onClick="gtag('event', 'Call Us', { event_category: 'Mobile', value: 25});">Call Us: 385-243-CARE</a></p>
+			
+							<p class="mobileBtn"><a href="https://goo.gl/maps/U8VLZAgtF9qxbDRs6" target="_blank" onClick="gtag('event', 'Get Directions', { event_category: 'Mobile', value: 50});">Get Directions</a></p>
+						
+							<p class="mobileBtn"><a href="/appointments/#form" onClick="gtag('event', 'Request Appointment', { event_category: 'Mobile', value: 100});">Request an Appointment</a></p>			
+							<div class="dm-rate-us"> <div class="social-icon-container"> <span class="review-link">Rate Us:</span> <div class="rtg"> <a href="http://search.google.com/local/writereview?placeid=ChIJYx3SW_OLUocRnKEoa_E5dj4" target="_blank" class="fa fa-star-o"></a><a href="http://search.google.com/local/writereview?placeid=ChIJYx3SW_OLUocRnKEoa_E5dj4" target="_blank" class="fa fa-star-o"></a> <a href="/what-can-we-improve/" class="fa fa-star-o"></a> <a href="/what-can-we-improve/" class="fa fa-star-o"></a> <a href="/what-can-we-improve/" class="fa fa-star-o"></a> </div></div></div>							<div  class="header-social-icons">
+		        		            		               			            		<a href="https://goo.gl/maps/c8h4jSFjdZ7Fb1FV8" class="header-google" target="_blank">
+			                	<span class="fa fa-google"></span>
+			                </a>
+		            			            		        		            		               			            		<a href="https://www.facebook.com/Highlandparkpethospital" class="header-facebook" target="_blank">
+			                	<span class="fa fa-facebook"></span>
+			                </a>
+		            			            		        		            		               			            		<a href="https://www.instagram.com/highlandparkpethospital" class="header-instagram" target="_blank">
+			                	<span class="fa fa-instagram"></span>
+			                </a>
+		            			            		        		            		               				                <a href="https://nextdoor.com/business-profile/preview/?init_source=profile_switcher&active_page_id=61168158&profile_id=79276125" class="header-google" target="_blank">
+			                	<span class="social-icons-image" style="background-image: url(/wp-content/uploads/2023/02/Nextdoor.png);"></span>
+			                </a>
+		            			            		        		    </div>
+			</div>
+
+	<section  class="welcome">
+		<div  class="container">
+			<div class="row">
+                <div class="rightwow fadeInUp wow">
+               		<h2>Welcome To Highland Park Pet Hospital</h2>
+<p>Highland Park Pet Hospital is a new, locally-owned integrative general practice that prides itself on fostering a relationship-based approach with our clients, emphasizing client education, compassionate care, and open communication. We value open communication so that pet owners, as stewards of their pet’s health, fully understand the issues when making medical decisions. We are honored to be a part of your pet’s lifelong healthcare team.</p>
+<p><strong>Our Mission</strong></p>
+<p>Elevate the health of our patients, our team members and our community through celebrating the human-animal bond, nurturing lifelong learning and delivering exemplary medicine using an integrative approach.</p>
+<p><a href="https://highlandparkpethospital.vetsfirstchoice.com/" target="_blank" rel="noopener"><img decoding="async" class="aligncenter size-full wp-image-266" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20250%20143'%3E%3C/svg%3E" alt="" width="250" height="143" data-lazy-src="/wp-content/uploads/2023/01/Shop_Now_Button_3.png" /><noscript><img decoding="async" class="aligncenter size-full wp-image-266" src="/wp-content/uploads/2023/01/Shop_Now_Button_3.png" alt="" width="250" height="143" /></noscript></a></p>
+ 
+				</div>
+            </div>
+        </div>
+	</section>
+	<div  class="new-services">
+		<div  class="container">
+							<div data-bg="/wp-content/uploads/2022/06/acupuncture-2.jpg" class="serv-item wow fadeIn rocket-lazyload" style="">
+					<div class="over-img fadeInUp wow">
+						<span> Acupuncture </span>
+						<div class="hide-ud">
+														<a href="/services/"> Read More </a>
+						</div>
+					</div>
+				</div>
+							<div data-bg="/wp-content/uploads/2022/06/smallanimaladvanceddigitalxrays_img.jpg" class="serv-item wow fadeIn rocket-lazyload" style="">
+					<div class="over-img fadeInUp wow">
+						<span> Advanced Digital X-rays </span>
+						<div class="hide-ud">
+														<a href="/services/"> Read More </a>
+						</div>
+					</div>
+				</div>
+							<div data-bg="/wp-content/uploads/2022/06/smallanimalgeriatriccare_img.jpg" class="serv-item wow fadeIn rocket-lazyload" style="">
+					<div class="over-img fadeInUp wow">
+						<span> Geriatric Care </span>
+						<div class="hide-ud">
+														<a href="/services/"> Read More </a>
+						</div>
+					</div>
+				</div>
+							<div data-bg="/wp-content/uploads/2022/06/smallanimalmicrochipping_img.jpg" class="serv-item wow fadeIn rocket-lazyload" style="">
+					<div class="over-img fadeInUp wow">
+						<span> Microchipping </span>
+						<div class="hide-ud">
+														<a href="/services/"> Read More </a>
+						</div>
+					</div>
+				</div>
+					</div>
+	</div>
+	<div  class="meet-doc">
+			<h2> MEET OUR DOCTORS </h2>
+
+		<div  class="container-wide">
+			<div class="doctor-slider">
+							</div>
+		</div>
+	</div>
+		<section data-wpr-lazyrender="1" id="reviews" class="center no-margin">
+		<div  class="dm-flex">
+			<div class="dm-half asas">
+				<style>
+					.asas:before {
+						background: url(/wp-content/uploads/2022/06/gplay.png);
+					}
+				</style>
+				<div>
+					<h2><b>New Clients</b></h2>
+<p><span style="font-weight: 400;">At Highland Park Pet Hospital, you can expect state of the art medical care for your pet. We believe in nurturing the human-pet bond and creating a harmonious relationship between people and pets. You can expect to be greeted by a courteous receptionist, clean exam rooms, friendly doctors, and caring technicians. We appreciate the role we get to play in your pets’ health care.</span></p>
+<p><span style="font-weight: 400;">If you have any questions or comments about how we can care for your pet, please contact us today.</span></p>
+				</div>
+			</div>
+			<div data-bg="/wp-content/uploads/2022/06/young-woman-with-dog-chamomile-field.jpg" class="dm-half rocket-lazyload" style=""></div>
+		</div>
+    </section>
+	<div  class="top-angle">
+		<div data-bg="/wp-content/uploads/2022/06/girl-with-dog.jpg"  class="zoomSection zoomSection1 samba rocket-lazyload" style="">
+			<div class="container wow fadeInUp">
+				<div>
+					<h2> Testimonials </h2>
+			        <div class="carousel slide" data-ride="carousel" data-wrap="true">
+			            <div class="slickcarousel center">
+				             				                <div class="item">
+			                        <p>"We have seen Dr. Brandi Bayliff since 2015 at Montrose Pet Hospital in California. It was unfortunate to hear that she had decided to move back home to Utah as my wife, and I had grown very fond of her. She is one of the most compassionate and caring veterinarians we've ever had the pleasure of working with.
+
+Our four-legged daughter Lola has many health issues varying from Cushing's and Osteoarthritis to Heart Disease. Dr. Bayliff always took her time to examine our little pooch thoroughly and more importantly, took all the time necessary to explain the health issues and the treatment plans. She is extremely knowledgeable, very gentle, and playful with her patients. She has a way of making any pet owner feel comfortable and assured that their pet is receiving the best care possible.
+
+If you are looking for a veterinarian to look after your beloved pet, then you owe it to yourself to put Dr. Brandi Bayliff at the top of that list. They say it takes a village to raise a baby, It also takes an outstanding veterinarian to ensure a healthy and long life for your four-legged children, and Dr. Bayliff fits that bill.      "</p>
+			                        <h4>Zaid Al-Ahmar, Montrose, CA </h4>
+				                </div>
+				            				                <div class="item">
+			                        <p>"My wife and I live just outside of Los Angeles.  We have been dog owners for many years and fortunately had an amazing caring veterinarian, Brandi Bayliff.  We had two Maltese and our Mikey was diagnosed with thyroid cancer which was spreading through his body.  Brandi treated Mikey with love, compassion and outstanding care and kept him active and happy for three plus years after his diagnosis.  Her acupuncture therapy worked wonders for Mikey.  Eventually Mikey passed and Brandi arranged for him to pass painlessly and with his whole family around him. We will forever be thankful for Brandi Bayliff for all she did.  She was the most amazing caring and competent veterinarian we have ever had.  She also took care of our other dog, Lulu who is doing great.  The pet owners in Salt Lake City are truly fortunate to have the best veterinarian we have ever known.   
+"</p>
+			                        <h4>John Vach</h4>
+				                </div>
+				            				                <div class="item">
+			                        <p>"Dr. Bayliff since meeting during one of our three dogs wellness exams or animal emergencies, you have always treated our animals with a compassionate gentleness and such professionalism as you spoke to them like they were your own. You shared rave reviews with such enthusiasm during annual exams and sometimes not such great news about our senior dogs.  Always understanding our love and concern as we teared up with emotion in the exam room.
+
+I am so grateful that our black Standard Poodle Coco who almost made it to her 16th birthday benefited from your knowledge and caring hands during your time at Montrose Pet Hospital.
+
+You are smart, kind and understanding and the Sun Family will miss you so much…and that includes Benson (12 year old Bichon) and Fanny (12 year old white Standard Poodle) who, as you understand are our beloved fur-children.
+
+Your new Utah veterinary family will be so lucky and blessed to have you in the very near future.
+"</p>
+			                        <h4>Maria Sun</h4>
+				                </div>
+				            				                <div class="item">
+			                        <p>"To those in Utah who will soon have their pets under the medical supervision of Dr. Bayliff, I want to tell you how fortunate you are to be getting such a competent and compassionate doctor.  For several years, Dr. Bayliff has provided excellent medical care for our 4 dogs and we are very sad to see her leave Montrose Pet Hospital.  
+ 
+You can be assured that your pet will receive the best possible medical attention.  I wish Dr. Bayliff all the best!
+"</p>
+			                        <h4>Al Sun</h4>
+				                </div>
+				            				                <div class="item">
+			                        <p>"Dear Dr Bayliff
+I want to thank you for your great veterinarian services over the past few years. You have always been very professional and knowledgeable, and I fully trusted you to take good care of Niko. You always took the time to explain everything in detail, no matter how many questions I asked you, and I greatly appreciate that. I never felt rushed during our visits. Above all, I thank you for your patience and kindness towards Niko who you called "a sensitive man." You are our favorite veterinarian, and we were so happy to have found you. Therefore, I am truly sad that you are leaving our community. But of course, I understand your reasons. I wish you all the best for the future. Your clients, patients and colleagues in Utah are lucky to get you."</p>
+			                        <h4>Andrea & Niko Gronwald</h4>
+				                </div>
+				               
+			            </div>
+			        </div>
+			    </div>
+			</div>
+		</div>
+	</div>	
+	<div data-wpr-lazyrender="1" class="paws">
+		<div  class="container">
+							<div class="col6">
+					<a href="/about/" class="wow fadeIn">
+						<img width="128" height="128" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20128%20128'%3E%3C/svg%3E" alt="Veterinarian in Salt Lake City, UT" data-lazy-src="/wp-content/uploads/2022/06/office-building-2.png" /><noscript><img width="128" height="128" src="/wp-content/uploads/2022/06/office-building-2.png" alt="Veterinarian in Salt Lake City, UT" /></noscript>
+						<span>
+							Meet Our <span>Team</span>						</span>
+					</a>
+				</div>
+							<div class="col6">
+					<a href="/contact/" class="wow fadeIn">
+						<img width="128" height="128" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20128%20128'%3E%3C/svg%3E" alt="Veterinarian in Salt Lake City, UT" data-lazy-src="/wp-content/uploads/2022/06/pet-hotel-sign-with-a-dog-and-a-cat-under-a-roof-line.png" /><noscript><img width="128" height="128" src="/wp-content/uploads/2022/06/pet-hotel-sign-with-a-dog-and-a-cat-under-a-roof-line.png" alt="Veterinarian in Salt Lake City, UT" /></noscript>
+						<span>
+							New <span>Clients</span>						</span>
+					</a>
+				</div>
+							<div class="col6">
+					<a href="/services/" class="wow fadeIn">
+						<img width="128" height="128" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20128%20128'%3E%3C/svg%3E" alt="Veterinarian in Salt Lake City, UT" data-lazy-src="/wp-content/uploads/2022/06/dog-17.png" /><noscript><img width="128" height="128" src="/wp-content/uploads/2022/06/dog-17.png" alt="Veterinarian in Salt Lake City, UT" /></noscript>
+						<span>
+							Our <span>Services</span>						</span>
+					</a>
+				</div>
+							<div class="col6">
+					<a href="/contact/" class="wow fadeIn">
+						<img width="256" height="256" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20256%20256'%3E%3C/svg%3E" alt="Veterinarian in Salt Lake City, UT" data-lazy-src="/wp-content/uploads/2022/06/mail-1.png" /><noscript><img width="256" height="256" src="/wp-content/uploads/2022/06/mail-1.png" alt="Veterinarian in Salt Lake City, UT" /></noscript>
+						<span>
+							Get In <span>Touch</span>						</span>
+					</a>
+				</div>
+					</div>
+	</div>
+	
+	
+	</div><!--#page-->
+		<div data-wpr-lazyrender="1" class="sub-footer">
+		<div  class="container">
+							<div  class="dm-full">
+					<h3>Questions? Send Us A Message and We Will Get Back to You</h3>
+					
+                <div class='gf_browser_safari gf_browser_iphone gform_wrapper gform_legacy_markup_wrapper gform-theme--no-framework' data-form-theme='legacy' data-form-index='0' id='gform_wrapper_2' ><form method='post' enctype='multipart/form-data'  id='gform_2'  action='/?utm_source=chatgpt.com' data-formid='2' novalidate><div class='gf_invisible ginput_recaptchav3' data-sitekey='6LcDVAMjAAAAABSVOXeDcjW2gxE2n4h7TF4wQ0tU' data-tabindex='0'><input id="input_ed8cfd4860ec2c76ca0d56d1cb73b849" class="gfield_recaptcha_response" type="hidden" name="input_ed8cfd4860ec2c76ca0d56d1cb73b849" value=""/></div>
+                        <div class='gform-body gform_body'><ul id='gform_fields_2' class='gform_fields top_label form_sublabel_below description_below validation_below' data-column-layout='fill'><li id="field_2_5" class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible"><label id='gfield_label_2_5' class='gfield_label gform-field-label' for='input_2_5'><span class='gform-field-label__text'>Facebook</span></label><div class='ginput_container'><input name='input_5' id='input_2_5' type='text' value='' autocomplete='new-password'/></div><div class='gfield_description' id='gfield_description_2_5'>This field is for validation purposes and should be left unchanged.</div></li><li id="field_2_1" class="gfield gfield--type-text gf_left_half gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="e2ec0e61" data-field-span="12"><label id='gfield_label_2_1' class='gfield_label gform-field-label' for='input_2_1'><span class='gform-field-label__text'>Name</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_1' id='input_2_1' type='text' value='' class='medium'     aria-required="true" aria-invalid="false"   /></div></li><li id="field_2_2" class="gfield gfield--type-phone gfield--phone-format-standard gf_right_half gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="4a4b437f" data-field-span="12"><label id='gfield_label_2_2' class='gfield_label gform-field-label' for='input_2_2'><span class='gform-field-label__text'>Phone</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_phone'><input name='input_2' id='input_2_2' type='tel' value='' class='medium'  placeholder='(999) 999-9999' aria-required="true" aria-invalid="false"   data-mask="(999) 999-9999" /></div></li><li id="field_2_3" class="gfield gfield--type-email gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="7c4e0603" data-field-span="12"><label id='gfield_label_2_3' class='gfield_label gform-field-label' for='input_2_3'><span class='gform-field-label__text'>Email</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'>
+                            <input name='input_3' id='input_2_3' type='email' value='' class='large'    aria-required="true" aria-invalid="false"  />
+                        </div></li><li id="field_2_4" class="gfield gfield--type-textarea gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="89de5345" data-field-span="12"><label id='gfield_label_2_4' class='gfield_label gform-field-label' for='input_2_4'><span class='gform-field-label__text'>Message</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_textarea'><textarea name='input_4' id='input_2_4' class='textarea small'     aria-required="true" aria-invalid="false"   rows='10' cols='50'></textarea></div></li></ul></div><div class='gform-footer gform_footer top_label'> <button type='submit' id='gform_submit_button_2' class='gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' >Submit</button> 
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_2' value='postback' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_2' id='gform_theme_2' value='legacy' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_2' id='gform_style_settings_2' value='[]' />
+            <input type='hidden' class='gform_hidden' name='is_submit_2' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='2' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='USD' value='5ckRD1t24owUWaE+Qe3kKwDpEez5CD6qgyT7dqXHyDPpmyt5kP8IH0OoLMKWFEh2Myc4maxcUaUkdQKt1AJ+AtCiDewIBtU5RmyDqAqDjJ5DBiI=' />
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_2' value='WyJ7XCJnZm9ybV9zdWJtaXNzaW9uX21ldGhvZFwiOltcImY2YjEyZDI0ZThhOTk3MWQ5MTBlOGVjY2FlMzE5Y2E5NDE4ZjNlNzFiYWViMGIyNWMwNGNlZDRmOTc0NzA0ZDdcIixcIjU0MDI0M2EzOWMzZjYwYzcyMjU2NjhkZDUzYTFkNWZlMmYzNzgwMDZiY2EyNThjMjM0ZjcwNGFmYTRjYmNjODdcIl0sXCJnZm9ybV90aGVtZVwiOlwiNWMyYjdkODEyOTgzMjlhN2E2YzI4MTdlMDA4NWRmM2ZiZmQwZWI3ZDliMzQwMzg3ODY4ZTcxNGM3MGM0NTgwYVwiLFwiZ2Zvcm1fc3R5bGVfc2V0dGluZ3NcIjpcImZlOGFkMmZlMDM4MThlNDg0NTE0YzVhY2RlN2RkYWFjY2RlYTI5Njk0YTAyMTdkMTQzZWNmZjIyYWY5Njg2ODFcIixcImZvcm1faWRcIjpcIjUxZWI1M2RhNDU3ZjhjNGQyNzI2MGNhMmQyM2FmMGVkZDZkNzNjOGEyMjdmNzdkMDhhNTU4ZTY0MTZjM2U0ZmVcIixcInVybFwiOltcIjJjMTNmMDcxY2ZlN2NhMWU4ZDVkZDFkYmNkMTE0YjI1ZTkwMWQzZTk1NjAxZTM5ODJkYmIyYjU2YWU3ZjFhNzNcIixcIjNhMTIzMDEyYjA5ZjJkYTc2ZjBmMDBmNmU4NmViYjJhYjkyOWVjMzI4ZmQ1ZTMxMWNhMzdlMDA4ZWEzZGQxMDRcIl0sXCJzdGF0ZV90aW1lc3RhbXBcIjpcIjAxZTQ0NjRiZGJmMTdkMTc2MGJiYWFlMGEyM2FmOGZlMWQ3N2NlZGIwZjE0YjRiNzFmODViMDExNWYxMjNlMjdcIn0iLCJiZDc2ZWY2NTVlNTc3OTgxMGExNGQ5MDM1OTA0OTJkNmMyMzk4ZTVjZDNjOTM3Mzk1OWVmMzc5ZjMxZWUwMDBkIiwxNzk2MDUwNjQ3XQ==' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_2' id='gform_target_page_number_2' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_2' id='gform_source_page_number_2' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        </form>
+                        </div>					<script type="text/javascript">
+						jQuery(window).load(function() {		
+							jQuery('.sub-footer label').each(function() {
+								var label = jQuery(this).text();
+								jQuery(this).next().children().attr('placeholder', label);
+								jQuery(this).detach();
+							});
+						});
+					</script>
+				</div>
+					</div>
+	</div>
+	<footer data-wpr-lazyrender="1" id="site-footer" role="contentinfo" itemscope itemtype="http://schema.org/WPFooter">
+		<div  class="container">
+							<div  class="dm-third">
+					<h3 class="widget-title"> Office Hours </h3><p>Monday &#8211; Thursday: 8am &#8211; 6pm* <br />
+Friday: 9am &#8211; 5pm* <br />
+Weekends: CLOSED</p>
+<p>*closed daily from 1-2pm for lunch*</p>
+					<a href="https://highlandparkpethospital.vetsfirstchoice.com/" rel="noopener" target="_blank"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20250%20143'%3E%3C/svg%3E" alt="" width="250" height="143" class="aligncenter" data-lazy-src="/wp-content/uploads/2023/01/Shop_Now_Button_4.png" /><noscript><img src="/wp-content/uploads/2023/01/Shop_Now_Button_4.png" alt="" width="250" height="143" class="aligncenter" /></noscript></a>
+				</div>
+				<div  class="dm-third">
+					<h3 class="widget-title"> Appointments </h3> <p>We will do our best to accommodate your busy schedule. Request an appointment today!</p><div align="center"><p><a href="/appointments/#form" class="btn">Request Appointment</a></p></div>				</div>
+				<div  class="dm-third">
+					<h3 class="widget-title"> Get In Touch </h3>
+					<div class="fd6-ct">
+													<p> <i class="fa fa-phone"></i><a href="tel:(385) 243-2273"> 385-243-CARE </a></p>
+												<p>
+							<i class="fa fa-map-marker"></i> <a href="https://goo.gl/maps/c8h4jSFjdZ7Fb1FV8"> 2148 South 900 East <br> Salt Lake City, UT 84106 </a>
+						</p>
+					</div>			
+				</div>
+					</div>
+        <div  class="copyrights">
+			<div class="container">
+								<div class="dm-half">
+					<p> <strong>Highland Park Pet Hospital</strong>
+					</p>
+				</div>
+				<div class="dm-half">
+					 <a href="/sitemap/">Sitemap</a> | <a href="/accessibility/">Accessibility</a> | <a href="https://doctormultimedia.com/" target="_blank">Website by DOCTOR Multimedia</a>				</div>
+		    </div>
+		</div>
+	</footer><!--#site-footer-->
+</div><!--.main-container-->
+
+
+		<div  id="dmm-cg" class="dmm-cg dmm-cg--notice" hidden role="region" aria-labelledby="dmm-cg-title">
+			<div  class="dmm-cg__panel">
+				<div  class="dmm-cg__notice">
+					<div class="dmm-cg__notice-copy">
+						<h2 id="dmm-cg-title" class="dmm-cg__title">This site uses tracking technologies</h2>
+						<p class="dmm-cg__body">
+							We and the services embedded in this site — analytics, advertising, booking, maps and translation — collect information about your visit, including your IP address, your browser and the pages you view. Some of that information is shared with those companies. This happens as you browse.															<a class="dmm-cg__inline-link" href="https://highlandparkpethospital.com/cookie-policy/#cookies">Read our Cookie Policy</a>.
+													</p>
+					</div>
+					<div class="dmm-cg__actions dmm-cg__actions--single">
+						<button type="button" class="dmm-cg__btn dmm-cg__btn--primary" data-dmm-action="acknowledge">I understand</button>
+					</div>
+				</div>
+			</div>
+		</div>
+					<div data-wpr-lazyrender="1" class="dmm-cg-footer">
+				<button type="button" class="dmm-cg-open dmm-cg-open--inline">Cookie settings</button>
+			</div>
+			<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/harbor-child/*","/wp-content/themes/mts_schema/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+    <div class=wda-access-toolbar><div class=wda-toolbar-toggle-link><svg viewBox="0 0 100 100"xmlns=http://www.w3.org/2000/svg width=1em fill=currentColor><title>Accessibility Tools</title><path d="M50 8.1c23.2 0 41.9 18.8 41.9 41.9 0 23.2-18.8 41.9-41.9 41.9C26.8 91.9 8.1 73.2 8.1 50S26.8 8.1 50 8.1M50 0C22.4 0 0 22.4 0 50s22.4 50 50 50 50-22.4 50-50S77.6 0 50 0zm0 11.3c-21.4 0-38.7 17.3-38.7 38.7S28.6 88.7 50 88.7 88.7 71.4 88.7 50 71.4 11.3 50 11.3zm0 8.9c4 0 7.3 3.2 7.3 7.3S54 34.7 50 34.7s-7.3-3.2-7.3-7.3 3.3-7.2 7.3-7.2zm23.7 19.7c-5.8 1.4-11.2 2.6-16.6 3.2.2 20.4 2.5 24.8 5 31.4.7 1.9-.2 4-2.1 4.7-1.9.7-4-.2-4.7-2.1-1.8-4.5-3.4-8.2-4.5-15.8h-2c-1 7.6-2.7 11.3-4.5 15.8-.7 1.9-2.8 2.8-4.7 2.1-1.9-.7-2.8-2.8-2.1-4.7 2.6-6.6 4.9-11 5-31.4-5.4-.6-10.8-1.8-16.6-3.2-1.7-.4-2.8-2.1-2.4-3.9.4-1.7 2.1-2.8 3.9-2.4 19.5 4.6 25.1 4.6 44.5 0 1.7-.4 3.5.7 3.9 2.4.7 1.8-.3 3.5-2.1 3.9z"></path></svg></div><div id=wda-toolbar><h4>Accessibility Tools</h4><div  class="wda-btn wda-btn-resize-plus"><svg viewBox="0 0 448 448"xmlns=http://www.w3.org/2000/svg version=1.1 width=1em><title>Increase Text</title><path d="M256 200v16c0 4.25-3.75 8-8 8h-56v56c0 4.25-3.75 8-8 8h-16c-4.25 0-8-3.75-8-8v-56h-56c-4.25 0-8-3.75-8-8v-16c0-4.25 3.75-8 8-8h56v-56c0-4.25 3.75-8 8-8h16c4.25 0 8 3.75 8 8v56h56c4.25 0 8 3.75 8 8zM288 208c0-61.75-50.25-112-112-112s-112 50.25-112 112 50.25 112 112 112 112-50.25 112-112zM416 416c0 17.75-14.25 32-32 32-8.5 0-16.75-3.5-22.5-9.5l-85.75-85.5c-29.25 20.25-64.25 31-99.75 31-97.25 0-176-78.75-176-176s78.75-176 176-176 176 78.75 176 176c0 35.5-10.75 70.5-31 99.75l85.75 85.75c5.75 5.75 9.25 14 9.25 22.5z"fill=currentColor></path></svg>Increase Text</div><div  class="wda-btn wda-btn-resize-minus"><svg viewBox="0 0 448 448"xmlns=http://www.w3.org/2000/svg version=1.1 width=1em><title>Decrease Text</title><path d="M256 200v16c0 4.25-3.75 8-8 8h-144c-4.25 0-8-3.75-8-8v-16c0-4.25 3.75-8 8-8h144c4.25 0 8 3.75 8 8zM288 208c0-61.75-50.25-112-112-112s-112 50.25-112 112 50.25 112 112 112 112-50.25 112-112zM416 416c0 17.75-14.25 32-32 32-8.5 0-16.75-3.5-22.5-9.5l-85.75-85.5c-29.25 20.25-64.25 31-99.75 31-97.25 0-176-78.75-176-176s78.75-176 176-176 176 78.75 176 176c0 35.5-10.75 70.5-31 99.75l85.75 85.75c5.75 5.75 9.25 14 9.25 22.5z"fill=currentColor></path></svg>Decrease Text</div><div  class="wda-btn wda-btn-grayscale"><svg viewBox="0 0 448 448"xmlns=http://www.w3.org/2000/svg version=1.1 width=1em><title>Grayscale</title><path d="M15.75 384h-15.75v-352h15.75v352zM31.5 383.75h-8v-351.75h8v351.75zM55 383.75h-7.75v-351.75h7.75v351.75zM94.25 383.75h-7.75v-351.75h7.75v351.75zM133.5 383.75h-15.5v-351.75h15.5v351.75zM165 383.75h-7.75v-351.75h7.75v351.75zM180.75 383.75h-7.75v-351.75h7.75v351.75zM196.5 383.75h-7.75v-351.75h7.75v351.75zM235.75 383.75h-15.75v-351.75h15.75v351.75zM275 383.75h-15.75v-351.75h15.75v351.75zM306.5 383.75h-15.75v-351.75h15.75v351.75zM338 383.75h-15.75v-351.75h15.75v351.75zM361.5 383.75h-15.75v-351.75h15.75v351.75zM408.75 383.75h-23.5v-351.75h23.5v351.75zM424.5 383.75h-8v-351.75h8v351.75zM448 384h-15.75v-352h15.75v352z"fill=currentColor></path></svg>Grayscale</div><div  class="wda-btn wda-btn-invert"><svg viewBox="0 0 32 32"xmlns=http://www.w3.org/2000/svg><g id=transaction><path d=M25,13H9l1.8-2.4A1,1,0,1,0,9.2,9.4l-3,4A1,1,0,0,0,7,15H25a1,1,0,0,0,0-2Z /><path d=M21.4,22.8a1,1,0,0,0,.6.2,1,1,0,0,0,.8-.4l3-4A1,1,0,0,0,25,17H7a1,1,0,0,0,0,2H23l-1.8,2.4A1,1,0,0,0,21.4,22.8Z /><path d=M26.19,3H24a1,1,0,0,0,0,2h2.19A1.81,1.81,0,0,1,28,6.81V25.19A1.81,1.81,0,0,1,26.19,27H5.81A1.81,1.81,0,0,1,4,25.19V6.81A1.81,1.81,0,0,1,5.81,5H20a1,1,0,0,0,0-2H5.81A3.82,3.82,0,0,0,2,6.81V25.19A3.82,3.82,0,0,0,5.81,29H26.19A3.82,3.82,0,0,0,30,25.19V6.81A3.82,3.82,0,0,0,26.19,3Z /></g></svg> Invert Colors</div><div  class="wda-btn wda-btn-links-underline"><svg viewBox="0 0 448 448"xmlns=http://www.w3.org/2000/svg version=1.1 width=1em><title>Links Underline</title><path d="M364 304c0-6.5-2.5-12.5-7-17l-52-52c-4.5-4.5-10.75-7-17-7-7.25 0-13 2.75-18 8 8.25 8.25 18 15.25 18 28 0 13.25-10.75 24-24 24-12.75 0-19.75-9.75-28-18-5.25 5-8.25 10.75-8.25 18.25 0 6.25 2.5 12.5 7 17l51.5 51.75c4.5 4.5 10.75 6.75 17 6.75s12.5-2.25 17-6.5l36.75-36.5c4.5-4.5 7-10.5 7-16.75zM188.25 127.75c0-6.25-2.5-12.5-7-17l-51.5-51.75c-4.5-4.5-10.75-7-17-7s-12.5 2.5-17 6.75l-36.75 36.5c-4.5 4.5-7 10.5-7 16.75 0 6.5 2.5 12.5 7 17l52 52c4.5 4.5 10.75 6.75 17 6.75 7.25 0 13-2.5 18-7.75-8.25-8.25-18-15.25-18-28 0-13.25 10.75-24 24-24 12.75 0 19.75 9.75 28 18 5.25-5 8.25-10.75 8.25-18.25zM412 304c0 19-7.75 37.5-21.25 50.75l-36.75 36.5c-13.5 13.5-31.75 20.75-50.75 20.75-19.25 0-37.5-7.5-51-21.25l-51.5-51.75c-13.5-13.5-20.75-31.75-20.75-50.75 0-19.75 8-38.5 22-52.25l-22-22c-13.75 14-32.25 22-52 22-19 0-37.5-7.5-51-21l-52-52c-13.75-13.75-21-31.75-21-51 0-19 7.75-37.5 21.25-50.75l36.75-36.5c13.5-13.5 31.75-20.75 50.75-20.75 19.25 0 37.5 7.5 51 21.25l51.5 51.75c13.5 13.5 20.75 31.75 20.75 50.75 0 19.75-8 38.5-22 52.25l22 22c13.75-14 32.25-22 52-22 19 0 37.5 7.5 51 21l52 52c13.75 13.75 21 31.75 21 51z"fill=currentColor></path></svg>Underline Links</div><div  class="wda-btn wda-btn-links-highlight"><svg viewBox="0 0 512 512"xmlns=http://www.w3.org/2000/svg version=1.1 id=Capa_1 xml:space=preserve style="enable-background:new 0 0 512 512"x=0px xmlns:xlink=http://www.w3.org/1999/xlink y=0px><g><g><g><path d="M53.572,269.851C57.344,273.779,62.554,276,68,276s10.656-2.221,14.428-6.149l48-50C134.003,216.126,136,211.163,136,206
+                V20c0-11.046-8.954-20-20-20H20C8.954,0,0,8.954,0,20v186c0,5.163,1.997,10.126,5.572,13.851L53.572,269.851z M40,40h56v157.954
+                l-28,29.167l-28-29.167V40z"/><path d=M205.999,40H492c11.046,0,20-8.954,20-20s-8.954-20-20-20H205.999c-11.046,0-20,8.954-20,20S194.953,40,205.999,40z /><path d="M492,472H20c-11.046,0-20,8.954-20,20c0,11.046,8.954,20,20,20h472c11.046,0,20-8.954,20-20
+                C512,480.954,503.046,472,492,472z"/><path d="M492,354H20c-11.046,0-20,8.954-20,20c0,11.046,8.954,20,20,20h472c11.046,0,20-8.954,20-20
+                C512,362.954,503.046,354,492,354z"/><path d=M492,118H205.999c-11.046,0-20,8.954-20,20c0,11.046,8.954,20,20,20H492c11.046,0,20-8.954,20-20S503.046,118,492,118z /><path d="M492,236H205.999c-11.046,0-20,8.954-20,20s8.954,20,20,20H492c11.046,0,20-8.954,20-20C512,244.954,503.046,236,492,236
+                z"/></g></g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g></svg>Highlight Links</div><div  class="wda-btn wda-btn-readable-font"><svg viewBox="0 0 448 448"xmlns=http://www.w3.org/2000/svg version=1.1 width=1em><title>Readable Font</title><path d="M181.25 139.75l-42.5 112.5c24.75 0.25 49.5 1 74.25 1 4.75 0 9.5-0.25 14.25-0.5-13-38-28.25-76.75-46-113zM0 416l0.5-19.75c23.5-7.25 49-2.25 59.5-29.25l59.25-154 70-181h32c1 1.75 2 3.5 2.75 5.25l51.25 120c18.75 44.25 36 89 55 133 11.25 26 20 52.75 32.5 78.25 1.75 4 5.25 11.5 8.75 14.25 8.25 6.5 31.25 8 43 12.5 0.75 4.75 1.5 9.5 1.5 14.25 0 2.25-0.25 4.25-0.25 6.5-31.75 0-63.5-4-95.25-4-32.75 0-65.5 2.75-98.25 3.75 0-6.5 0.25-13 1-19.5l32.75-7c6.75-1.5 20-3.25 20-12.5 0-9-32.25-83.25-36.25-93.5l-112.5-0.5c-6.5 14.5-31.75 80-31.75 89.5 0 19.25 36.75 20 51 22 0.25 4.75 0.25 9.5 0.25 14.5 0 2.25-0.25 4.5-0.5 6.75-29 0-58.25-5-87.25-5-3.5 0-8.5 1.5-12 2-15.75 2.75-31.25 3.5-47 3.5z"fill=currentColor></path></svg>Readable Font</div><div  class="wda-btn wda-btn-reset-font"><svg viewBox="0 0 682.66669 682.66669"xmlns=http://www.w3.org/2000/svg version=1.1 width=682.66669 height=682.66669 id=svg4641 xml:space=preserve xmlns:svg=http://www.w3.org/2000/svg><defs id=defs4645><clipPath clipPathUnits=userSpaceOnUse id=clipPath4663><path d="M 0,512 H 512 V 0 H 0 Z"id=path4661 /></clipPath></defs><g id=g4647 transform=matrix(1.3333333,0,0,-1.3333333,0,682.66667)><g id=g4649 transform=translate(119.1121,241.7875)><path d="M 0,0 27.157,-30.856"id=path4651 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4653 transform=translate(111.3159,241.9036)><path d="M 0,0 V -30.972"id=path4655 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4657><g id=g4659 clip-path=url(#clipPath4663)><g id=g4665 transform=translate(146.2695,258.7797)><path d="m 0,0 c 0,-9.279 -8.137,-16.802 -17.753,-16.802 -4.769,0 -17.201,-0.074 -17.201,-0.074 l 0.021,33.678 h 17.18 C -8.137,16.802 0,9.279 0,0 Z"id=path4667 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4669 transform=translate(204.0717,275.5816)><path d="M 0,0 H -27.241 V -64.65 H 0"id=path4671 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4673 transform=translate(202.0631,243.2564)><path d="M 0,0 H -25.232"id=path4675 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4677 transform=translate(334.4634,275.5816)><path d="M 0,0 H -27.241 V -64.65 H 0"id=path4679 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4681 transform=translate(332.4549,243.2564)><path d="M 0,0 H -25.232"id=path4683 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4685 transform=translate(274.781,268.9355)><path d="m 0,0 c 0,0 -11.601,9.751 -25.281,5.63 -12.561,-3.783 -14.758,-19.004 -5.23,-24.192 4.456,-2.427 8.917,-3.978 18.808,-7.627 23.808,-8.782 13.552,-31.815 -5.614,-31.815 -9.598,0 -17.654,4.203 -22.529,9.583"id=path4687 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4689 transform=translate(400.6841,275.5816)><path d="M 0,0 H -35.704"id=path4691 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4693 transform=translate(382.9044,273.5172)><path d="M 0,0 V -62.586"id=path4695 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4697 transform=translate(166.92,424.3)><path d="m 0,0 c -66.73,-32.9 -112.62,-101.61 -112.62,-181.04 0,-111.77 90.01,-201.78 201.77,-201.78 108.85,0 197.57,86.2 201.63,194.06 0.16,4.32 3.75,7.72 8.07,7.72 h 17.83 c 4.59,0 8.24,-3.82 8.08,-8.41 -2.29,-65.15 -31.01,-123.58 -75.77,-164.89"id=path4699 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4701 transform=translate(44.14,140.1)><path d="m 0,0 c 38.37,-78.41 119.01,-132.6 211.93,-132.6 49.1,0 94.69,15.01 132.44,40.7"id=path4703 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g><g id=g4705 transform=translate(31.17,172.55)><path d="m 0,0 c -7.06,22.34 -10.86,46.09 -10.86,70.71 0.01,130.2 105.56,235.75 235.76,235.75 v 18 c 0,6.14 6.99,9.66 11.92,6.01 l 47.24,-34.99 c 4.04,-2.99 4.04,-9.03 0,-12.01 l -47.24,-35 c -4.93,-3.65 -11.92,-0.13 -11.92,6.01 v 18 c -19.64,0 -38.63,-2.81 -56.58,-8.05"id=path4707 style=fill:none;stroke:#000;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1 /></g></g></g></g></svg> Reset</div></div></div>
+    <div  class="cta_fixed_button"><a class="sticks" href="tel:385-243-CARE" onclick="ga('send', 'event', { eventCategory: 'Mobile', eventAction: 'Call Us', eventValue: 25});"> <i class="fa fa-phone"></i> Call Us </a></div><div data-wpr-lazyrender="1" class="move_down"></div><script data-minify="1" id="ada-script-js" src="https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/plugins/dmm-ada/assets/js/ada.js?ver=1794939237"></script>
+<script id="rocket-browser-checker-js-after">
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+//# sourceURL=rocket-browser-checker-js-after
+</script>
+<script id="rocket-preload-links-js-extra">
+var RocketPreloadLinksConfig = {"excludeUris":"/(?:.+/)?feed(?:/(?:.+/?)?)?$|/(?:.+/)?embed/|/(index.php/)?(.*)wp-json(/.*|$)|/refer/|/go/|/recommend/|/recommends/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php|html|htm","siteUrl":"https://highlandparkpethospital.com","onHoverDelay":"100","rateThrottle":"3"};
+//# sourceURL=rocket-preload-links-js-extra
+</script>
+<script id="rocket-preload-links-js-after">
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+
+//# sourceURL=rocket-preload-links-js-after
+</script>
+<script id="owl-carousel-js-extra">
+var slideropts = {"rtl_support":null};
+//# sourceURL=owl-carousel-js-extra
+</script>
+<script id="owl-carousel-js" src="https://highlandparkpethospital.com/wp-content/themes/mts_schema/js/owl.carousel.min.js"></script>
+<script id="gforms_recaptcha_recaptcha-js-extra">
+var gforms_recaptcha_recaptcha_strings = {"nonce":"ab8e67c10e","disconnect":"Disconnecting","change_connection_type":"Resetting","spinner":"https://highlandparkpethospital.com/wp-content/plugins/gravityforms/images/spinner.svg","connection_type":"classic","disable_badge":"","change_connection_type_title":"Change Connection Type","change_connection_type_message":"Changing the connection type will delete your current settings.  Do you want to proceed?","disconnect_title":"Disconnect","disconnect_message":"Disconnecting from reCAPTCHA will delete your current settings.  Do you want to proceed?","site_key":"6LcDVAMjAAAAABSVOXeDcjW2gxE2n4h7TF4wQ0tU"};
+//# sourceURL=gforms_recaptcha_recaptcha-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="gforms_recaptcha_recaptcha-js" src="https://www.google.com/recaptcha/api.js?render=6LcDVAMjAAAAABSVOXeDcjW2gxE2n4h7TF4wQ0tU&#038;ver=2.2.3"></script>
+<script data-wp-strategy="defer" defer id="gforms_recaptcha_frontend-js" src="https://highlandparkpethospital.com/wp-content/plugins/gravityformsrecaptcha/js/frontend.min.js?ver=2.2.3"></script>
+<script data-minify="1" id="dmm-cg-banner-js" src="https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/plugins/dmm-consent-guard/assets/js/banner.js?ver=1794939237"></script>
+<script id="wp-dom-ready-js" src="https://highlandparkpethospital.com/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23"></script>
+<script id="wp-hooks-js" src="https://highlandparkpethospital.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://highlandparkpethospital.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-a11y-js" src="https://highlandparkpethospital.com/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d"></script>
+<script id="gform_json-js" defer='defer' src="https://highlandparkpethospital.com/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms-js-extra">
+var gform_i18n = {"datepicker":{"wdOffset":1,"helpTextShort":"Press F1 for help","helpText":"Press the arrow keys to navigate by day, PageUp and PageDown to navigate by month, Alt+PageUp and Alt+PageDown to navigate by year, or Escape to cancel.","openOnFocusHelpText":"Press Down arrow to browse the calendar, or Escape to close.","tooltipTxt":"Press Escape to cancel","disabledTxt":"Disabled","markedTxt":"Selected","prevTxt":"Previous","nextTxt":"Next","monthTxt":"Month","yearTxt":"Year","months":["January","February","March","April","May","June","July","August","September","October","November","December"],"days":[{"s":"S","l":"Sunday"},{"s":"M","l":"Monday"},{"s":"T","l":"Tuesday"},{"s":"W","l":"Wednesday"},{"s":"T","l":"Thursday"},{"s":"F","l":"Friday"},{"s":"S","l":"Saturday"}]}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","file_uploaded":"File uploaded","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled","error":"Error","message":"Message"},"vars":{"images_url":"https://highlandparkpethospital.com/wp-content/plugins/gravityforms/images"}};
+var gf_global = {"gf_currency_config":{"name":"U.S. Dollar","symbol_left":"$","symbol_right":"","symbol_padding":"","thousand_separator":",","decimal_separator":".","decimals":2,"code":"USD"},"base_url":"https://highlandparkpethospital.com/wp-content/plugins/gravityforms","number_formats":[],"version_hash":"4e817f9a5deefd1520f7ce3b63ab75b1","countries":{"AF":"Afghanistan","AX":"\u00c5land Islands","AL":"Albania","DZ":"Algeria","AS":"American Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Antarctica","AG":"Antigua and Barbuda","AR":"Argentina","AM":"Armenia","AW":"Aruba","AU":"Australia","AT":"Austria","AZ":"Azerbaijan","BS":"Bahamas","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Belarus","BE":"Belgium","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivia","BQ":"Bonaire, Sint Eustatius and Saba","BA":"Bosnia and Herzegovina","BW":"Botswana","BV":"Bouvet Island","BR":"Brazil","IO":"British Indian Ocean Territory","BN":"Brunei Darussalam","BG":"Bulgaria","BF":"Burkina Faso","BI":"Burundi","CV":"Cabo Verde","KH":"Cambodia","CM":"Cameroon","CA":"Canada","KY":"Cayman Islands","CF":"Central African Republic","TD":"Chad","CL":"Chile","CN":"China","CX":"Christmas Island","CC":"Cocos Islands","CO":"Colombia","KM":"Comoros","CD":"Congo, Democratic Republic of the","CG":"Congo","CK":"Cook Islands","CR":"Costa Rica","CI":"C\u00f4te d'Ivoire","HR":"Croatia","CU":"Cuba","CW":"Cura\u00e7ao","CY":"Cyprus","CZ":"Czechia","DK":"Denmark","DJ":"Djibouti","DM":"Dominica","DO":"Dominican Republic","EC":"Ecuador","EG":"Egypt","SV":"El Salvador","GQ":"Equatorial Guinea","ER":"Eritrea","EE":"Estonia","SZ":"Eswatini","ET":"Ethiopia","FK":"Falkland Islands","FO":"Faroe Islands","FJ":"Fiji","FI":"Finland","FR":"France","GF":"French Guiana","PF":"French Polynesia","TF":"French Southern Territories","GA":"Gabon","GM":"Gambia","GE":"Georgia","DE":"Germany","GH":"Ghana","GI":"Gibraltar","GR":"Greece","GL":"Greenland","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard Island and McDonald Islands","VA":"Holy See","HN":"Honduras","HK":"Hong Kong","HU":"Hungary","IS":"Iceland","IN":"India","ID":"Indonesia","IR":"Iran","IQ":"Iraq","IE":"Ireland","IM":"Isle of Man","IL":"Israel","IT":"Italy","JM":"Jamaica","JP":"Japan","JE":"Jersey","JO":"Jordan","KZ":"Kazakhstan","KE":"Kenya","KI":"Kiribati","KP":"Korea, Democratic People's Republic of","KR":"Korea, Republic of","KW":"Kuwait","KG":"Kyrgyzstan","LA":"Lao People's Democratic Republic","LV":"Latvia","LB":"Lebanon","LS":"Lesotho","LR":"Liberia","LY":"Libya","LI":"Liechtenstein","LT":"Lithuania","LU":"Luxembourg","MO":"Macao","MG":"Madagascar","MW":"Malawi","MY":"Malaysia","MV":"Maldives","ML":"Mali","MT":"Malta","MH":"Marshall Islands","MQ":"Martinique","MR":"Mauritania","MU":"Mauritius","YT":"Mayotte","MX":"Mexico","FM":"Micronesia","MD":"Moldova","MC":"Monaco","MN":"Mongolia","ME":"Montenegro","MS":"Montserrat","MA":"Morocco","MZ":"Mozambique","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Netherlands","NC":"New Caledonia","NZ":"New Zealand","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolk Island","MK":"North Macedonia","MP":"Northern Mariana Islands","NO":"Norway","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Palestine, State of","PA":"Panama","PG":"Papua New Guinea","PY":"Paraguay","PE":"Peru","PH":"Philippines","PN":"Pitcairn","PL":"Poland","PT":"Portugal","PR":"Puerto Rico","QA":"Qatar","RE":"R\u00e9union","RO":"Romania","RU":"Russian Federation","RW":"Rwanda","BL":"Saint Barth\u00e9lemy","SH":"Saint Helena, Ascension and Tristan da Cunha","KN":"Saint Kitts and Nevis","LC":"Saint Lucia","MF":"Saint Martin","PM":"Saint Pierre and Miquelon","VC":"Saint Vincent and the Grenadines","WS":"Samoa","SM":"San Marino","ST":"Sao Tome and Principe","SA":"Saudi Arabia","SN":"Senegal","RS":"Serbia","SC":"Seychelles","SL":"Sierra Leone","SG":"Singapore","SX":"Sint Maarten","SK":"Slovakia","SI":"Slovenia","SB":"Solomon Islands","SO":"Somalia","ZA":"South Africa","GS":"South Georgia and the South Sandwich Islands","SS":"South Sudan","ES":"Spain","LK":"Sri Lanka","SD":"Sudan","SR":"Suriname","SJ":"Svalbard and Jan Mayen","SE":"Sweden","CH":"Switzerland","SY":"Syria Arab Republic","TW":"Taiwan","TJ":"Tajikistan","TZ":"Tanzania, the United Republic of","TH":"Thailand","TL":"Timor-Leste","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad and Tobago","TN":"Tunisia","TR":"T\u00fcrkiye","TM":"Turkmenistan","TC":"Turks and Caicos Islands","TV":"Tuvalu","UG":"Uganda","UA":"Ukraine","AE":"United Arab Emirates","GB":"United Kingdom","US":"United States","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Uzbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Viet Nam","VG":"Virgin Islands, British","VI":"Virgin Islands, U.S.","WF":"Wallis and Futuna","EH":"Western Sahara","YE":"Yemen","ZM":"Zambia","ZW":"Zimbabwe"},"strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+//# sourceURL=gform_gravityforms-js-extra
+</script>
+<script id="gform_gravityforms-js" defer='defer' src="https://highlandparkpethospital.com/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms_utils-js" defer='defer' src="https://highlandparkpethospital.com/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=d7e103405223e60d2719f4c330fd11cf"></script>
+<script id="gform_gravityforms_theme_vendors-js" defer='defer' src="https://highlandparkpethospital.com/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=ddae8d403393f0e5eaeedeb511ce46e0"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"4e817f9a5deefd1520f7ce3b63ab75b1"},"ajax":{"ajaxurl":"https://highlandparkpethospital.com/wp-admin/admin-ajax.php","ajax_submission_nonce":"aae5094daf","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again.","error_403":"The request was blocked (403 error) for unknown security reasons. Remove any code-like text (scripts or DB queries) and try again."}}}},"fields":{"repeater":{"strings":{"item_added":"added.","item_removed":"removed.","renumbered":"and above renumbered.","max_items":"You have reached the maximum number of repeated items.","confirm_delete":"Are you sure you want to remove {label} {number}?"}}},"hmr_dev":"","public_path":"https://highlandparkpethospital.com/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"91615b6fff"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+</script>
+<script id="gform_gravityforms_theme-js" defer='defer' src="https://highlandparkpethospital.com/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=a8d4a7930ad691a22b10c3831d089a1e"></script>
+<script data-minify="1" id="slick-main-js" src="https://highlandparkpethospital.com/wp-content/cache/min/1/wp-content/themes/mts_schema/js/slick.js?ver=1794939237"></script>
+<script>
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 2) {} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+</script>
+<script>
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "2", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_2" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_2";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_2" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 2, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+</script>
+<script>window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://highlandparkpethospital.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script><script>function lazyLoadImg(id,l){var s='https://i.ytimg.com/vi_webp/ID/hqdefault.webp'.replace("ID",id),img=document.createElement("img");if(true&&!l&&false){img.setAttribute("loading","lazy");img.setAttribute("src",s);}else if(true&&!l&&!false){img.setAttribute("data-lazy-src",s);}else{img.setAttribute("src",s);}img.setAttribute("width","480");img.setAttribute("height","360");return img;}function lazyLoadThumb(id,alt,l){if(!/^[A-Za-z0-9_-]{11}$/.test(id)){return null;}var frag=document.createDocumentFragment(),img=lazyLoadImg(id,l);img.setAttribute("alt",alt);frag.appendChild(img);var btn=document.createElement("button");btn.setAttribute("class","play");btn.setAttribute("aria-label","Play YouTube video");frag.appendChild(btn);return frag;}function lazyLoadYoutubeIframe(){var src=this.parentNode.dataset.src,url;try{url=new URL(src,"https://www.youtube.com");}catch(err){return;}if("https:"!==url.protocol&&"http:"!==url.protocol){return;}if(["youtube.com","www.youtube.com","youtube-nocookie.com","www.youtube-nocookie.com"].indexOf(url.hostname)===-1){return;}if(url.username||url.password||url.port){return;}if(!/^\/embed\/[A-Za-z0-9_-]{11}\/?$/.test(url.pathname)){return;}url=new URL("https://"+url.hostname+url.pathname.replace(/\/$/,""));var query=this.parentNode.dataset.query||"";new URLSearchParams(query).forEach(function(v,k){url.searchParams.set(k,v);});url.searchParams.set("autoplay","1");var e=document.createElement("iframe");e.setAttribute("src",url.href);e.setAttribute("frameborder","0");e.setAttribute("allowfullscreen","1");e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture");this.parentNode.parentNode.replaceChild(e,this.parentNode);}document.addEventListener("DOMContentLoaded",function(){var exclusions=[];var e,t,frag,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++){u='https://i.ytimg.com/vi_webp/ID/hqdefault.webp'.replace("ID",a[t].dataset.id);l=exclusions.some(function(exclusion){return u.indexOf(exclusion)!==-1;});e=document.createElement("div");e.setAttribute("data-id",a[t].dataset.id);e.setAttribute("data-query",a[t].dataset.query);e.setAttribute("data-src",a[t].dataset.src);frag=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l);if(!frag){continue;}e.appendChild(frag);a[t].appendChild(e);e.querySelector(".play").onclick=lazyLoadYoutubeIframe;}});</script>
+
+<script>
+$(".dm-readmore-wrapper.register + a").text('Register Now');
+
+$(".dm-readmore-wrapper.mileage + a").text('Submit Mileage');
+</script>	
+</body>
+</html>
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1796050647 -->

@@ -1,0 +1,28 @@
+﻿{
+    "RunAt":  "2026-11-16T11:35:02",
+    "RunDate":  "2026-11-16",
+    "Mode":  "Daily",
+    "Result":  "Failed",
+    "Message":  "0 of 1 invoice day(s) done; 4 PDF(s) exported this run. Still pending for the next run: 2026-11-13.",
+    "DailyInvoiceDate":  "2026-11-13",
+    "Days":  [
+                 {
+                     "Date":  "2026-11-13",
+                     "Kind":  "Daily",
+                     "ExitCode":  0,
+                     "Result":  "Partial",
+                     "Exported":  4,
+                     "Skipped":  0,
+                     "Errors":  0,
+                     "Candidates":  4,
+                     "Message":  "4 invoice(s) exported, 0 skipped, 0 error(s) for Fri 11/13. ROW LIST INCOMPLETE: the grid is full (27 rows on screen) but could not be scrolled, so rows below \u00271050838\u0027 were not read. Invoices further down the report may be missing - Kelly should check the report or rerun.",
+                     "StatusFile":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\2026-11-13\\_run_status.json",
+                     "Manifest":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\2026-11-13\\manifest.csv"
+                 }
+             ],
+    "CatchUpRemaining":  [
+                             "2026-11-13"
+                         ],
+    "CatchUpFile":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\_automation\\catchup_pending.json",
+    "StatusFile":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\_automation\\status\\daily_2026-11-16.json"
+}

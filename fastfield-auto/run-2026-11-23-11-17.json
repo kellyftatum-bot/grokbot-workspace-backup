@@ -1,0 +1,31 @@
+{
+  "run": "2026-11-23T11:17-07:00",
+  "account": "kelly@bec1.com",
+  "query": "from:noreply@fastfieldforms.com in:inbox has:attachment",
+  "result": "filed",
+  "inbox_found": 1,
+  "filed": [
+    {
+      "messageId": "1a2099eafefdc782",
+      "subject": "Machine Movement",
+      "date": "2026-11-23T18:15:23Z",
+      "filename": "Sandy,Bx23s ,77976,.pdf",
+      "uploaded_as": "Sandy,Bx23s ,77976,.pdf",
+      "size": 593218,
+      "driveId": "1XRa8hSAkxuPSLJ-J8w5s1KiXTaBgHFBt",
+      "driveLink": "https://drive.google.com/file/d/1XRa8hSAkxuPSLJ-J8w5s1KiXTaBgHFBt/view?usp=drivesdk",
+      "reason": "new"
+    }
+  ],
+  "archived": [
+    "1a2099eafefdc782"
+  ],
+  "labelsAfter": {
+    "1a2099eafefdc782": [
+      "CATEGORY_PERSONAL",
+      "Label_1566026761478409666"
+    ]
+  },
+  "remaining_inbox": 0,
+  "notify_user": false
+}

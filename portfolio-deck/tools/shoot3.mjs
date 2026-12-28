@@ -1,0 +1,14 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({executablePath:'/usr/bin/google-chrome', args:['--no-sandbox']});
+const p = await b.newPage({viewport:{width:1280,height:800}});
+await p.goto('https://defensestackhq.com/calculator',{waitUntil:'load'}); await p.waitForTimeout(2000);
+const opts = await p.$$eval('select', ss=>ss.map(s=>[...s.options].map(o=>o.value+'|'+o.text)));
+console.log(JSON.stringify(opts[0]));
+await p.selectOption('select >> nth=0', {label: opts[0].map(x=>x.split('|')[1]).find(t=>/Case management/i.test(t))});
+await p.fill('input[type=number], input:not([type=checkbox])', '25').catch(e=>console.log('fill',e.message));
+await p.waitForTimeout(1500);
+await p.evaluate(()=>window.scrollTo(0, 440));
+await p.waitForTimeout(800);
+await p.screenshot({path:'../assets/live-ds-calc-results.png'});
+console.log((await p.evaluate(()=>document.body.innerText)).slice(1200,3500).replace(/\n+/g,' | '));
+await b.close();

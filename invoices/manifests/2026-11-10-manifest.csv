@@ -1,0 +1,3 @@
+"InvoiceDate","InvoiceNumber","DocNumber","Customer","CustomerCode","CustomerType","Email","EmailSource","PdfPath","Skipped","AmountAccount","Verified","Notes","EmailSent","SentAt","SentMessageId"
+"2026-11-10","1050762","322835","SKYWEST AIRLINES","AIRL01","Retail","invoices@skywest.com","known AP list (config KnownApEmails: SKYWEST)","C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-10\SKYWEST AIRLINES SLC-1050762.pdf","N","$86.76","Y","","Y","2026-11-13T08:41:46","1a1d592703506551"
+"2026-11-10","1050777","","SALT LAKE CITY PARKS","","STATE CONTRACT","","","","Y - government customer (STATE CONTRACT)","$237.64","","","","",""

@@ -1,0 +1,322 @@
+{
+ "entries": [
+  {
+   "id": "https://x.ai/changelog/bot#v0.75.5",
+   "link": "https://x.ai/changelog/bot#v0.75.5",
+   "title": "Vault, email forwarding, and fewer approval cards (0.75.5)",
+   "date": "Fri, 23 Oct 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.75.2",
+   "link": "https://x.ai/changelog/bot#v0.75.2",
+   "title": "Pages, new chat cards, and video creation (0.75.2)",
+   "date": "Thu, 22 Oct 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.71.2",
+   "link": "https://x.ai/changelog/bot#v0.71.2",
+   "title": "Smarter notifications and larger file attachments (0.71.2)",
+   "date": "Wed, 14 Oct 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.70.2",
+   "link": "https://x.ai/changelog/bot#v0.70.2",
+   "title": "Bot email addresses, X search, and in-chat apps (0.70.2)",
+   "date": "Sun, 11 Oct 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.68.1",
+   "link": "https://x.ai/changelog/bot#v0.68.1",
+   "title": "Slide decks and Bot-colored chats (0.68.1)",
+   "date": "Wed, 07 Oct 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.68.0",
+   "link": "https://x.ai/changelog/bot#v0.68.0",
+   "title": "New languages and computer removal (0.68.0)",
+   "date": "Mon, 05 Oct 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.67.0",
+   "link": "https://x.ai/changelog/bot#v0.67.0",
+   "title": "Connect Apps and new working status (0.67.0)",
+   "date": "Fri, 02 Oct 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.66.0",
+   "link": "https://x.ai/changelog/bot#v0.66.0",
+   "title": "Proactivity, primary Bot and more reliable updates (0.66.0)",
+   "date": "Fri, 02 Oct 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.65.0",
+   "link": "https://x.ai/changelog/bot#v0.65.0",
+   "title": "Team Bot voice chat and automatic updates (0.65.0)",
+   "date": "Wed, 30 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.64.0",
+   "link": "https://x.ai/changelog/bot#v0.64.0",
+   "title": "Team Bot managers and refreshed avatars (0.64.0)",
+   "date": "Wed, 30 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.63.0",
+   "link": "https://x.ai/changelog/bot#v0.63.0",
+   "title": "Slack approvals and faster browsing (0.63.0)",
+   "date": "Tue, 29 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.62.0",
+   "link": "https://x.ai/changelog/bot#v0.62.0",
+   "title": "Quotes, lists, and spell check (0.62.0)",
+   "date": "Mon, 28 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.61.0",
+   "link": "https://x.ai/changelog/bot#v0.61.0",
+   "title": "Team Bots (0.61.0)",
+   "date": "Sat, 26 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.60.0",
+   "link": "https://x.ai/changelog/bot#v0.60.0",
+   "title": "Outlook drafts and more reliable replies (0.60.0)",
+   "date": "Sat, 26 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.59.0",
+   "link": "https://x.ai/changelog/bot#v0.59.0",
+   "title": "Team Secrets and a centered layout (0.59.0)",
+   "date": "Fri, 25 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.58.0",
+   "link": "https://x.ai/changelog/bot#v0.58.0",
+   "title": "New languages, sidebar, and accessibility (0.58.0)",
+   "date": "Tue, 22 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.57.0",
+   "link": "https://x.ai/changelog/bot#v0.57.0",
+   "title": "Projects and richer link previews (0.57.0)",
+   "date": "Fri, 18 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.56.0",
+   "link": "https://x.ai/changelog/bot#v0.56.0",
+   "title": "GitHub, spreadsheets, and clearer approvals (0.56.0)",
+   "date": "Thu, 17 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.55.0",
+   "link": "https://x.ai/changelog/bot#v0.55.0",
+   "title": "Setup Checklist and form filling (0.55.0)",
+   "date": "Wed, 16 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.54.0",
+   "link": "https://x.ai/changelog/bot#v0.54.0",
+   "title": "Search, HEIC photos, and 1Password (0.54.0)",
+   "date": "Wed, 16 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.53.0",
+   "link": "https://x.ai/changelog/bot#v0.53.0",
+   "title": "1Password, file uploads, and time zones (0.53.0)",
+   "date": "Tue, 15 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.52.0",
+   "link": "https://x.ai/changelog/bot#v0.52.0",
+   "title": "GitHub connection and routine pausing (0.52.0)",
+   "date": "Tue, 15 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.51.0",
+   "link": "https://x.ai/changelog/bot#v0.51.0",
+   "title": "First Bot setup, routines, and scrolling (0.51.0)",
+   "date": "Mon, 14 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.50.0",
+   "link": "https://x.ai/changelog/bot#v0.50.0",
+   "title": "Route web traffic through your computer (0.50.0)",
+   "date": "Fri, 11 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.49.0",
+   "link": "https://x.ai/changelog/bot#v0.49.0",
+   "title": "Repository access, search, and file links (0.49.0)",
+   "date": "Fri, 11 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.48.0",
+   "link": "https://x.ai/changelog/bot#v0.48.0",
+   "title": "Multiple accounts and a new Marketplace (0.48.0)",
+   "date": "Wed, 09 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.46.0",
+   "link": "https://x.ai/changelog/bot#v0.46.0",
+   "title": "Usage & Billing and chat renaming (0.46.0)",
+   "date": "Wed, 09 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.45.0",
+   "link": "https://x.ai/changelog/bot#v0.45.0",
+   "title": "Email and Slack drafts, and admin Auto-review (0.45.0)",
+   "date": "Tue, 08 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.44.0",
+   "link": "https://x.ai/changelog/bot#v0.44.0",
+   "title": "Chat forms, timestamps, and AutoFill (0.44.0)",
+   "date": "Sun, 06 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.41.0",
+   "link": "https://x.ai/changelog/bot#v0.41.0",
+   "title": "Bots in the Marketplace and plugin setup (0.41.0)",
+   "date": "Fri, 04 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.40.0",
+   "link": "https://x.ai/changelog/bot#v0.40.0",
+   "title": "Enterprise access, languages, and Support menu (0.40.0)",
+   "date": "Thu, 03 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.39.0",
+   "link": "https://x.ai/changelog/bot#v0.39.0",
+   "title": "Vietnamese, Indonesian, and greetings (0.39.0)",
+   "date": "Thu, 03 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.38.0",
+   "link": "https://x.ai/changelog/bot#v0.38.0",
+   "title": "Group Access and sidebar names (0.38.0)",
+   "date": "Thu, 03 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.37.0",
+   "link": "https://x.ai/changelog/bot#v0.37.0",
+   "title": "Setup choices, sharing menu, and follow-ups (0.37.0)",
+   "date": "Thu, 03 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.36.0",
+   "link": "https://x.ai/changelog/bot#v0.36.0",
+   "title": "Copy links, routine chats, and Always allow (0.36.0)",
+   "date": "Wed, 02 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.35.0",
+   "link": "https://x.ai/changelog/bot#v0.35.0",
+   "title": "Longer tasks, purchases, and shared Bots (0.35.0)",
+   "date": "Wed, 02 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.34.0",
+   "link": "https://x.ai/changelog/bot#v0.34.0",
+   "title": "Pull request previews and Bots in sections (0.34.0)",
+   "date": "Tue, 01 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.33.0",
+   "link": "https://x.ai/changelog/bot#v0.33.0",
+   "title": "Group Access, team trials, and Link cards (0.33.0)",
+   "date": "Tue, 01 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.32.0",
+   "link": "https://x.ai/changelog/bot#v0.32.0",
+   "title": "International typing and team setup (0.32.0)",
+   "date": "Tue, 01 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.31.0",
+   "link": "https://x.ai/changelog/bot#v0.31.0",
+   "title": "Onboarding, team invites, and HTML previews (0.31.0)",
+   "date": "Tue, 01 Sep 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.30.0",
+   "link": "https://x.ai/changelog/bot#v0.30.0",
+   "title": "Template sharing, Link purchases, and languages (0.30.0)",
+   "date": "Fri, 28 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.29.0",
+   "link": "https://x.ai/changelog/bot#v0.29.0",
+   "title": "Computers in Settings and phone replies (0.29.0)",
+   "date": "Thu, 27 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.28.0",
+   "link": "https://x.ai/changelog/bot#v0.28.0",
+   "title": "Russian, Turkish, Italian, and Swedish (0.28.0)",
+   "date": "Wed, 26 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.27.0",
+   "link": "https://x.ai/changelog/bot#v0.27.0",
+   "title": "Pro and SuperGrok access, and webhook data (0.27.0)",
+   "date": "Tue, 25 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.26.0",
+   "link": "https://x.ai/changelog/bot#v0.26.0",
+   "title": "App menu, right-to-left typing, and updates (0.26.0)",
+   "date": "Tue, 25 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.25.0",
+   "link": "https://x.ai/changelog/bot#v0.25.0",
+   "title": "Multi-select questions and on-demand limits (0.25.0)",
+   "date": "Tue, 25 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.24.0",
+   "link": "https://x.ai/changelog/bot#v0.24.0",
+   "title": "Setting links, team sign-in, and voice input (0.24.0)",
+   "date": "Fri, 21 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.22.0",
+   "link": "https://x.ai/changelog/bot#v0.22.0",
+   "title": "Team setup and translation fixes (0.22.0)",
+   "date": "Thu, 20 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.21.0",
+   "link": "https://x.ai/changelog/bot#v0.21.0",
+   "title": "App languages, emoji, and webhook routines (0.21.0)",
+   "date": "Wed, 19 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.20.0",
+   "link": "https://x.ai/changelog/bot#v0.20.0",
+   "title": "Dictation, formatting, and clearer errors (0.20.0)",
+   "date": "Fri, 14 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.19.0",
+   "link": "https://x.ai/changelog/bot#v0.19.0",
+   "title": "Manage Plan, scrolling, and Bot naming (0.19.0)",
+   "date": "Fri, 14 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.18.0",
+   "link": "https://x.ai/changelog/bot#v0.18.0",
+   "title": "Cancel Trial in Usage & Billing (0.18.0)",
+   "date": "Wed, 12 Aug 2026 00:00:00 GMT"
+  },
+  {
+   "id": "https://x.ai/changelog/bot#v0.17.0",
+   "link": "https://x.ai/changelog/bot#v0.17.0",
+   "title": "More routine triggers and pull request links (0.17.0)",
+   "date": "Wed, 12 Aug 2026 00:00:00 GMT"
+  }
+ ]
+}

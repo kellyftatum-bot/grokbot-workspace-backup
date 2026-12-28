@@ -1,0 +1,816 @@
+1: B1='Inventoried 9/16' | C1='Inventoried 9/23' | D1='Inventoried 9/30' | E1='Attachments' | F1='Description' | G1='QOO' | H1='QTY' | I1='Salesman' | J1='Customer and Sale Order Number' | K1='Sale Status ' | L1='Notes'
+2: A2='K008 / U10'
+3: E3='ST01-2' | F3='Amulet Thumb Kit '
+4: B4=True | C4=True | D4=True | F4=31777.0 | H4=1.0
+5: B5=True | C5=True | D5=True | F5=31778.0 | H5=1.0
+6: B6=True | C6=True | D6=True | F6=31901.0 | H6=1.0
+7: B7=True | C7=True | D7=True | F7=31570.0 | H7=1.0
+8: E8='K7759' | F8="8'' Pin on Bucket "
+9: B9=False | C9=False | D9=False | H9=0.0
+10: E10='K7760' | F10="10'' Pin on Bucket"
+11: B11=False | C11=False | D11=False | H11=0.0
+12: E12='K7768' | F12="12'' Pin on Bucket " | L12='SN START 2000'
+13: B13=True | C13=True | D13=False | F13='k7768-2000' | H13=1.0
+14: B14=True | C14=True | D14=False | F14='K7768-2001' | H14=1.0
+15: B15=True | C15=True | D15=False | F15='k7768-2002' | H15=1.0
+16: B16=True | C16=False | D16=False | F16='K7768-2003' | H16=1.0
+17: E17='K9776' | F17='14" Pin on Bucket'
+18: B18=False | C18=False | D18=False | H18=0.0
+19: E19='K7769' | F19="16'' Pin on Bucket" | L19='WHOLEGOOD SN - K7769-1000'
+20: B20=True | C20=True | D20=False | F20='K7769-1000'
+21: E21='BT1950A' | F21='10" Backhoe Bucket'
+22: B22=True | C22=True | D22=False
+23: E23='BT1951' | F23='12" Backhoe Bucket'
+24: E24='BT1952' | F24='16" Backhoe Bucket '
+25: B25=False | C25=False | D25=False | H25=0.0 | L25='missing 8/12'
+26: E26='BT2931' | F26='12" BackHoe Bucket '
+27: B27=True | C27=True | D27=False | F27='N0659' | H27=1.0
+28: B28=False | C28=False | D28=False | E28='BT2937' | H28=0.0
+29: B29=False | C29=False | D29=False
+30: E30='BT4554' | F30='18" Backhoe bucket'
+31: B31=True | C31=True | D31=False | F31='B0472' | H31=1.0
+32: E32='BT4555' | F32='24" QUICK ATTACH BUCKET'
+33: A33='KX018 / U17'
+34: E34='K7911' | F34='Hyd. Thumb Kit' | L34='WG SYSID 24095-24100'
+35: B35=True | C35=True | D35=False | F35='K7911-24097' | H35=1.0
+36: B36=True | C36=True | D36=False | F36='K7911-24098' | H36=1.0
+37: B37=True | C37=True | D37=False | F37='K7911-24099' | H37=1.0
+38: B38=True | C38=True | D38=False | F38='K7911-24100' | H38=1.0
+39: B39=True | C39=True | D39=False | F39=24101.0
+40: B40=True | C40=True | D40=False | F40=24102.0
+41: B41=True | C41=True | D41=False | F41='K7911-184785-10000-1' | H41=1.0
+42: E42='HK01-3' | F42='Amulet Thumb Kit '
+43: B43=True | C43=False | D43=False | F43=32076.0 | H43=1.0 | J43='RELETLESS ' | K43='SOLD ' | L43='missing'
+44: E44='K7966' | F44='KX41, KX18, U17 Quick Attach Coupler' | L44='WG SN K7966 - 3000 & K7966 - 3001'
+45: B45=True | C45=True | D45=False | F45='k7966-3000' | H45=1.0
+46: B46=True | C46=False | D46=False | F46='K7966-3001' | H46=1.0
+47: E47='K7967' | F47="9'' Trenching Bucket"
+48: B48=True | C48=True | D48=False | F48='K7967-2026107' | H48=1.0
+49: E49='K7968' | F49="12'' Trenching  Bucket"
+50: B50=True | C50=False | D50=False | F50=19764.0
+51: E51='K7969' | F51='16" Trenching Bucket'
+52: B52=True | C52=True | D52=False | F52='K7969-2000' | H52=1.0
+53: E53='K7970' | F53="18'' Trenching Bucket"
+54: B54=False | C54=False | D54=False
+55: E55='K7779' | F55='9" Pin on Bucket'
+56: B56=False | C56=False | D56=False
+57: E57='K7780' | F57='12" Pin on Bucket'
+58: B58=True | C58=False | D58=False | F58='K7780-2000' | H58=1.0
+59: E59='K7785' | F59='18" Pin on Bucket'
+60: B60=False | C60=False | D60=False | H60=0.0
+61: A61='U27'
+62: E62='K7131' | F62='Thumb Kit U25' | L62='ORDER 172446 12-29-25'
+63: B63=True | C63=True | D63=False | F63='K7131-2000' | H63=1.0
+64: B64=True | C64=True | D64=False | F64='K7131-2001' | H64=1.0
+65: B65=True | C65=True | D65=False | F65='K7131-2002' | H65=1.0
+66: B66=True | C66=True | D66=False | F66='K7131-2003' | H66=1.0
+67: B67=True | C67=True | D67=False | F67='K7131-2004' | H67=1.0
+68: B68=True | C68=True | D68=False | F68='K7131-3000' | H68=1.0
+69: B69=True | C69=True | D69=False | F69='K7131-3001' | H69=1.0
+70: B70=True | C70=True | D70=False | F70='K7131-3002' | H70=1.0
+71: B71=True | C71=True | D71=False | F71='K7131-3003' | H71=1.0
+72: B72=True | C72=True | D72=False | F72='K7131-4000' | H72=1.0
+73: B73=True | C73=True | D73=False | F73='K7131-4001' | H73=1.0
+74: B74=True | C74=True | D74=False | F74='K7131-4002' | H74=1.0
+75: B75=True | C75=True | D75=False | F75='K7131-4003' | H75=1.0
+76: B76=True | C76=True | D76=False | F76='K7131-4004' | H76=1.0
+77: B77=True | C77=True | D77=False | F77='K7131-4005' | H77=1.0
+78: B78=True | C78=True | D78=False | F78='K7131-4006' | H78=1.0
+79: B79=True | C79=True | D79=False | F79='K7131-4007' | H79=1.0
+80: B80=True | C80=True | D80=False | F80='K7131-4008' | H80=1.0
+81: B81=True | C81=True | D81=False | F81='K7131-4009' | H81=1.0
+82: B82=True | C82=True | D82=False | F82='K7131-4010' | H82=1.0
+83: B83=True | C83=True | D83=False | F83='K7131-4011' | H83=1.0
+84: E84='K7130' | F84='U27 Coupler'
+85: B85=True | C85=True | D85=False | F85='K7130-1001' | H85=1.0
+86: B86=True | C86=True | D86=False | F86='K7130-2000' | H86=1.0
+87: B87=True | C87=True | D87=False | F87='K7130-2001' | H87=1.0
+88: B88=True | C88=True | D88=False | F88='K7130-2002' | H88=1.0
+89: B89=True | C89=True | D89=False | F89='K7130-2003' | H89=1.0
+90: B90=True | C90=True | D90=False | F90='K7130-2004' | H90=1.0
+91: B91=True | C91=True | D91=False | F91='K7130-2005' | H91=1.0
+92: B92=True | C92=True | D92=False | F92='K7130-2006' | H92=1.0
+93: B93=True | C93=True | D93=False | F93='K7130-2007' | H93=1.0
+94: B94=False | C94=False | D94=False | F94='K7130-????' | H94=1.0
+95: B95=False | C95=False | D95=False | F95='K7130-????' | H95=1.0
+96: B96=False | C96=False | D96=False | F96='K7130-????' | H96=1.0
+97: B97=False | C97=False | D97=False | F97='K7130-????' | H97=1.0
+98: B98=False | C98=False | D98=False | F98='K7130-????' | H98=1.0
+99: B99=False | C99=False | D99=False | F99='K7130-????' | H99=1.0
+100: B100=False | C100=False | D100=False | F100='K7130-????' | H100=1.0
+101: B101=False | C101=False | D101=False | F101='K7130-????' | H101=1.0
+102: B102=False | C102=False | D102=False | F102='K7130-????' | H102=1.0
+103: E103='K7975' | F103="9''"
+104: B104=False | C104=True | D104=False | F104='K7975-1000' | H104=1.0
+105: B105=False | C105=True | D105=False | F105='K7975-1001' | H105=1.0
+106: B106=False | C106=True | D106=False | F106='K7975-1002' | H106=1.0
+107: E107='K7976' | F107='12"' | L107='ORDER 172446 12-29-25'
+108: B108=True | C108=True | D108=False | F108=2520937.0 | H108=1.0
+109: B109=False | C109=True | D109=False | F109='K7976-2000' | H109=1.0
+110: B110=False | C110=True | D110=False | F110='K7976-2001' | H110=1.0
+111: B111=False | C111=True | D111=False | F111='K7976-2002' | H111=1.0
+112: B112=False | C112=True | D112=False | F112='K7976-2003' | H112=1.0
+113: E113='K7977' | F113='K7977'
+114: B114=False | C114=True | D114=False | F114='K7977-1000' | H114=1.0
+115: B115=False | C115=True | D115=False | F115='K7977-1001' | H115=1.0
+116: B116=False | C116=True | D116=False | F116='K7977-1002' | H116=1.0
+117: B117=False | C117=True | D117=False | F117='K7977-1003' | H117=1.0
+118: B118=False | C118=True | D118=False | F118='K7977-1004' | H118=1.0
+119: B119=False | C119=True | D119=False | F119='K7977-1005' | H119=1.0
+120: E120='K7978' | F120="18'' Trenching U27" | L120='ORDER 172446 12-29-25'
+121: B121=True | C121=True | D121=False | F121='K7978-1001' | H121=1.0 | L121='SN STARTING AT 2000 (4)'
+122: B122=True | C122=True | D122=False | F122='K7978-2001' | H122=1.0
+123: B123=True | C123=True | D123=False | F123='K7978-2000' | H123=1.0
+124: B124=True | C124=True | D124=False | F124='K7978-2002' | H124=1.0
+125: B125=True | C125=True | D125=False | F125='K7978-2003' | H125=1.0
+126: B126=True | C126=True | D126=False | F126='K7978-3000' | H126=1.0
+127: B127=True | C127=True | D127=False | F127='K7978-3001' | H127=1.0
+128: B128=False | C128=True | D128=False | F128='K7978-3002' | H128=1.0
+129: B129=False | C129=True | D129=False | F129='K7978-3003' | H129=1.0
+130: B130=False | C130=True | D130=False | F130='K7978-3004' | H130=1.0
+131: B131=False | C131=True | D131=False | F131='K7978-3005' | H131=1.0
+132: B132=False | C132=False | D132=False
+133: E133='K7979' | F133='24" Bucket'
+134: B134=True | C134=True | D134=False | F134='K7979-2000' | H134=1.0
+135: B135=True | C135=True | D135=False | F135='K7979-2001' | H135=1.0
+136: B136=True | C136=True | D136=False | F136='K7979-2002' | H136=1.0
+137: A137='KX030 / KX033 / U35 / KX040'
+138: E138='K7910' | F138='Thumb Kit' | L138='SN STARTING AT 8000'
+139: B139=True | C139=True | D139=False | F139='K7910-7016' | H139=1.0
+140: B140=True | C140=True | D140=False | F140='K7910-7017' | H140=1.0
+141: B141=True | C141=True | D141=False | F141='K7910-8000' | H141=1.0
+142: B142=True | C142=True | D142=False | F142='K7910-8001' | H142=1.0
+143: B143=True | C143=True | D143=False | F143='K7910-8002' | H143=1.0
+144: B144=True | C144=True | D144=False | F144='K7910-8003' | H144=1.0
+145: B145=True | C145=True | D145=False | F145='K7910-8004' | H145=1.0
+146: B146=True | C146=True | D146=False | F146='K7910-8005' | H146=1.0
+147: B147=True | C147=True | D147=False | F147='K7910-8006' | H147=1.0
+148: B148=True | C148=True | D148=False | F148='K7910-8007' | H148=1.0
+149: B149=True | C149=True | D149=False | F149='K7910-8008' | H149=1.0
+150: B150=True | C150=True | D150=False | F150='K7910-8009' | H150=1.0
+151: B151=False | C151=False | D151=False | F151='K7910-????' | H151=1.0
+152: B152=False | C152=False | D152=False | F152='K7910-????' | H152=1.0
+153: B153=False | C153=False | D153=False | F153='K7910-????' | H153=1.0
+154: B154=False | C154=False | D154=False | F154='K7910-????' | H154=1.0
+155: B155=False | C155=False | D155=False | F155='K7910-????' | H155=1.0
+156: B156=False | C156=False | D156=False | F156='K7910-????' | H156=1.0
+157: B157=False | C157=False | D157=False | F157='K7910-????' | H157=1.0
+158: B158=False | C158=False | D158=False | F158='K7910-????' | H158=1.0
+159: B159=False | C159=False | D159=False | F159='K7910-????' | H159=1.0
+160: B160=False | C160=False | D160=False | F160='K7910-????' | H160=1.0
+161: E161='K7870' | F161='Quick Attach Coupler'
+162: B162=False | C162=True | D162=False | F162='K7870-6000' | H162=1.0
+163: B163=False | C163=True | D163=False | F163='K7870-6001' | H163=1.0
+164: B164=False | C164=True | D164=False | F164='K7870-6002' | H164=1.0
+165: B165=False | C165=True | D165=False | F165='K7870-6003' | H165=1.0
+166: B166=False | C166=True | D166=False | F166='K7870-6004' | H166=1.0
+167: B167=False | C167=True | D167=False | F167='K7870-6005' | H167=1.0
+168: B168=False | C168=True | D168=False | F168='K7870-6006' | H168=1.0
+169: B169=False | C169=True | D169=False | F169='K7870-6007' | H169=1.0
+170: B170=False | C170=True | D170=False | F170='K7870-6008' | H170=1.0
+171: B171=False | C171=True | D171=False | F171='K7870-6009' | H171=1.0
+172: B172=False | C172=True | D172=False | F172='K7870-6010' | H172=1.0
+173: B173=False | C173=True | D173=False | F173='K7870-6011' | H173=1.0
+174: B174=False | C174=True | D174=False | F174='K7870-6012' | H174=1.0
+175: B175=False | C175=True | D175=False | F175='K7870-6013' | H175=1.0
+176: B176=False | C176=True | D176=False | F176='K7870-6014' | H176=1.0
+177: B177=False | C177=True | D177=False | F177='K7870-6015' | H177=1.0
+178: B178=True | C178=True | D178=False | F178='K7870-7000' | H178=1.0
+179: B179=True | C179=True | D179=False | F179='K7870-7001' | H179=1.0
+180: B180=True | C180=True | D180=False | F180='K7870-7002' | H180=1.0
+181: B181=True | C181=True | D181=False | F181='K7870-7003' | H181=1.0
+182: B182=True | C182=True | D182=False | F182='K7870-7004' | H182=1.0
+183: B183=True | C183=True | D183=False | F183='K7870-7005' | H183=1.0
+184: B184=True | C184=True | D184=False | F184='K7870-7006' | H184=1.0
+185: B185=True | C185=True | D185=False | F185='K7870-7007' | H185=1.0
+186: B186=True | C186=True | D186=False | F186='K7870-7008' | H186=1.0
+187: B187=True | C187=True | D187=False | F187='K7870-7009' | H187=1.0
+188: E188='K7872' | F188='12" Trenching Bucket'
+189: B189=True | C189=True | D189=False | F189='K7872-5001' | H189=1.0
+190: B190=True | C190=True | D190=False | F190='K7872-5003' | H190=1.0
+191: B191=True | C191=True | D191=False | F191='K7872-5004' | H191=1.0
+192: B192=True | C192=True | D192=False | F192='K7872-5005' | H192=1.0
+193: B193=True | C193=True | D193=False | F193='K7872-5006' | H193=1.0
+194: B194=True | C194=True | D194=False | F194='K7872-5007' | H194=0.0 | J194='pulled for Dave u35- 27791'
+195: B195=True | C195=True | D195=False | F195='K7872-5008' | H195=1.0
+196: B196=True | C196=True | D196=False | F196='K7872-5009' | H196=1.0
+197: B197=True | C197=True | D197=False | F197='K7872-5010' | H197=1.0
+198: B198=True | C198=True | D198=False | F198='K7872-5011' | H198=1.0
+199: B199=True | C199=True | D199=False | F199='K7872-5012' | H199=1.0
+200: B200=False | C200=False | D200=False | F200='K7872-5014' | H200=1.0
+201: B201=False | C201=False | D201=False | F201='K7872-5015' | H201=1.0
+202: B202=True | C202=True | D202=False | F202='K7872-2494325' | H202=1.0
+203: B203=True | C203=True | D203=False | F203='K7872-2494327' | H203=1.0
+204: B204=True | C204=True | D204=False | F204='K7872-2494328' | H204=1.0
+205: B205=True | C205=True | D205=False | F205='K7872-2494326' | H205=1.0
+206: E206='K7873' | F206="16'' Trenching Bucket"
+207: B207=True | C207=True | D207=False | F207='K7873-2000' | H207=1.0
+208: B208=True | C208=True | D208=False | F208='K7873-2001' | H208=1.0
+209: E209='K7874' | F209="18'' Trenching Bucket" | L209='ORDER 172446 12-29-25'
+210: B210=True | C210=True | D210=False | F210='K7874-4000' | H210=1.0
+211: B211=True | C211=True | D211=False | F211='K7874-4001' | H211=1.0
+212: B212=True | C212=True | D212=False | F212='K7874-4002' | H212=1.0
+213: B213=True | C213=True | D213=False | F213='K7874-4003' | H213=1.0
+214: E214='K7875' | F214='24" Trenching Bucket '
+215: B215=True | C215=True | D215=False | F215='K7875-5007' | H215=1.0
+216: B216=True | C216=True | D216=False | F216='K7875-5008' | H216=1.0
+217: B217=True | C217=True | D217=False | F217='K7875-5009' | H217=1.0
+218: B218=True | C218=True | D218=False | F218='K7875-5010' | H218=1.0
+219: B219=True | C219=True | D219=False | F219='K7875-5011' | H219=1.0
+220: B220=True | C220=True | D220=False | F220='K7875-5012' | H220=1.0
+221: B221=True | C221=True | D221=False | F221='K7875-5013' | H221=1.0
+222: B222=True | C222=True | D222=False | F222='K7875-5014' | H222=1.0
+223: B223=True | C223=True | D223=False | F223='K7875-5015' | H223=1.0
+224: B224=True | C224=True | D224=False | F224='K7875-5016' | H224=1.0
+225: B225=True | C225=True | D225=False | F225='K7875-5019' | H225=1.0
+226: B226=True | C226=True | D226=False | F226='K7875-5020' | H226=1.0
+227: B227=True | C227=True | D227=False | F227='K7875-5021' | H227=1.0
+228: B228=True | C228=True | D228=False | F228='K7875-5026' | H228=1.0
+229: B229=True | C229=True | D229=False | F229='K7875-6002' | H229=1.0
+230: B230=True | C230=True | D230=False | F230='K7875-2493619' | H230=1.0
+231: B231=True | C231=True | D231=False | F231='K7875-2493618' | H231=1.0
+232: B232=True | C232=True | D232=False | F232='K7875-2493578' | H232=1.0
+233: B233=True | C233=True | D233=False | F233='K7875-2493579' | H233=1.0
+234: E234='K7876' | F234="30'' Trenching Bucket"
+235: B235=False | C235=False | D235=False
+236: E236='K7877' | F236='36" Grading Bucket' | L236='START NEXT ORDER AT 6000'
+237: B237=False | C237=False | D237=False
+238: E238='K7473' | F238="36'' Bucket "
+239: B239=False | C239=False | D239=False | H239=0.0
+240: A240='U48 '
+241: F241='Thumb Kit U48'
+242: B242=False | C242=False | D242=False
+243: E243='K7915' | F243='Quick Attach Coupler' | L243='See 57 inventory'
+244: F244='see KX057 for inventory'
+246: E246='K7252' | F246="12'' Trenching Bucket" | L246='Start next batch at K7252-2000'
+247: B247=True | C247=True | D247=False | F247='K7252-102' | H247=1.0
+248: B248=True | C248=True | D248=False | F248='K7252-103' | H248=1.0
+249: B249=True | C249=True | D249=False | F249='K7252-105' | H249=1.0
+250: B250=True | C250=True | D250=False | F250='K7252-106' | H250=1.0
+251: B251=True | C251=True | D251=False | F251='K7252-107' | H251=1.0
+252: B252=True | C252=True | D252=False | F252='K7252-101' | H252=1.0
+253: E253='K7253' | F253="18'' Trenching Bucket "
+254: B254=False | C254=False | D254=False | H254=0.0
+255: E255='K7254' | F255="24'' Trenching Bucket"
+256: B256=True | C256=True | D256=False | F256='K7254-100' | H256=1.0
+257: B257=True | C257=True | D257=False | F257='K7254-101' | H257=1.0
+258: B258=True | C258=True | D258=False | F258='K7254-102' | H258=1.0
+259: B259=True | C259=True | D259=False | F259='K7254-103' | H259=1.0
+260: B260=True | C260=True | D260=False | F260='K7254-104' | H260=1.0
+261: B261=True | C261=True | D261=False | F261='K7254-1000' | H261=1.0
+262: E262='K7255' | F262="30'' Bucket U48"
+263: B263=True | C263=True | D263=False | F263='K7255-100' | H263=1.0
+264: E264='K7256' | F264="36'' Bucket U48"
+265: B265=False | C265=False | D265=False | H265=0.0
+266: A266='KX057 / U55'
+267: E267='K7915' | F267='Quick Attach Coupler U48, U55, KX057'
+268: B268=True | C268=True | D268=False | F268='K7915-1017' | H268=1.0
+269: B269=True | C269=True | D269=False | F269='K7915-3002' | H269=1.0
+270: B270=True | C270=True | D270=False | F270='K7915-3003' | H270=1.0
+271: B271=True | C271=True | D271=False | F271='K7915-3006' | H271=1.0
+272: B272=True | C272=True | D272=False | F272='K7915-3007' | H272=1.0
+273: E273='K6124' | F273='Hydraulic Thumb Pin Grabber '
+274: B274=False | C274=False | D274=False | H274=0.0
+275: E275='K6131' | F275='Pin Grabber Coupler'
+276: B276=False | C276=False | D276=False | H276=0.0
+277: E277='K7917' | F277="12'' KX057, U55"
+278: B278=False | C278=False | D278=False | H278=0.0
+279: E279='K7918' | F279='18" Trenching Bucket U55, KX057'
+280: B280=True | C280=True | D280=False | F280='K7918-2000' | H280=1.0
+281: B281=True | C281=True | D281=False | F281='K7918-2001' | H281=1.0
+282: B282=True | C282=True | D282=False | F282='K7918-2002' | H282=1.0
+283: B283=True | C283=True | D283=False | F283='K7918-2003' | H283=1.0
+284: E284='K7919' | F284="24'' KX057, U55" | L284='ORDER 172446 12-29-25'
+285: B285=True | C285=True | D285=False | F285='K7919-5001' | H285=1.0 | L285='Order start 6000'
+286: B286=True | C286=True | D286=False | F286='K7919-5002' | H286=1.0
+287: B287=True | C287=True | D287=False | F287='K7919-5003' | H287=1.0
+288: B288=True | C288=True | D288=False | F288='K7919-5004' | H288=1.0
+289: B289=True | C289=True | D289=False | F289='K7919-5005' | H289=1.0
+290: B290=True | C290=True | D290=False | F290='K7919-5006' | H290=1.0
+291: B291=True | C291=True | D291=False | F291='K7919-5007' | H291=1.0
+292: B292=True | C292=True | D292=False | F292='K7919-5008' | H292=1.0
+293: B293=True | C293=True | D293=False | F293='K7919-5009' | H293=1.0
+294: B294=False | C294=False | D294=False | F294='K7919-6000' | H294=0.0
+295: B295=True | C295=True | D295=False | F295='K7919-6002' | H295=1.0 | L295='trade with -5002'
+296: B296=False | C296=False | D296=False | F296='K7919-????' | H296=0.0
+297: E297='K7920' | F297="30'' Bucket" | L297='start next batch at k7920-2002'
+298: B298=False | C298=False | D298=False
+299: E299='K7921' | F299="36'' KX057, U55 "
+300: E300='K7922' | F300="36'' GRADING BUCKET " | L300='QTY 3 ORDER 172446 12-29-25'
+301: B301=False | C301=False | D301=False
+302: E302='K6134' | F302='36" Pin On Grading Bucket'
+303: B303=False | C303=False | D303=False
+304: E304='K7924' | F304="48'' grading Bucket w K7878 cutting " | L304='WB order 172605 po# winter order 2026#3'
+305: B305=True | C305=True | D305=False | F305='K7924-1000' | H305=1.0
+306: B306=True | C306=True | D306=False | F306='K7924-1001' | H306=1.0
+307: E307='K7937' | F307='Curved Thumb Kit U55, KX057, KX161' | L307='ORDER 172446 12-29-25'
+308: B308=True | C308=False | D308=False | F308='K7937-1009' | H308=1.0
+309: B309=True | C309=False | D309=False | F309='K7937-1010' | H309=1.0
+310: B310=True | C310=False | D310=False | F310='K7937-4003' | H310=1.0
+311: B311=True | C311=False | D311=False | F311='K7937-4004' | H311=1.0
+312: B312=True | C312=False | D312=False | F312='K7937-4005' | H312=1.0
+313: B313=True | C313=False | D313=False | F313='K7937-4006' | H313=1.0
+314: B314=True | C314=False | D314=False | F314='K7937-4007' | H314=1.0
+315: A315='KX080'
+316: E316='K7405' | F316='Hydraulic Thumb'
+317: B317=True | C317=True | D317=False | F317='K7405-3001' | H317=1.0
+318: B318=True | C318=True | D318=False | F318='K7405-4002' | H318=1.0
+319: B319=True | C319=True | D319=False | F319='K7405-4003' | H319=1.0
+320: B320=True | C320=True | D320=False | F320='K7405-5000' | H320=1.0
+321: B321=True | C321=True | D321=False | F321=' K7405-5002' | H321=1.0
+322: E322='K7402 ' | F322='Quick Attach Coupler KX080'
+323: B323=True | C323=True | D323=False | F323='K7402-3004' | H323=1.0
+324: B324=True | C324=True | D324=False | F324='K7402-4000' | H324=1.0
+325: B325=True | C325=True | D325=False | F325='K7402-4003' | H325=1.0
+326: B326=True | C326=True | D326=False | F326='K7402-4004' | H326=1.0
+327: B327=True | C327=True | D327=False | F327='K7402-4006' | H327=1.0
+328: B328=False | C328=False | D328=False | F328='K7402-5002' | H328=0.0 | L328='cobra and seth installed'
+329: E329='K7426' | F329="18''" | L329='START NEXT ORDER AT 5000'
+330: B330=True | C330=True | D330=False | F330='K7426-4000' | H330=1.0
+331: B331=True | C331=True | D331=False | F331='K7426-4001' | H331=1.0
+332: B332=True | C332=True | D332=False | F332='K7426-4003' | H332=1.0
+333: B333=True | C333=True | D333=False | F333='K7426-5001' | H333=1.0
+334: B334=True | C334=True | D334=False | F334='K7426-5002' | H334=1.0
+335: B335=True | C335=True | D335=False | F335='K7426-5003' | H335=1.0
+336: E336='K7427' | F336='24" Trenching Bucket KX080' | J336='Start next at 4000. one sitting in buckets' | L336='ORDER 172446 12-29-25'
+337: E337='K7248' | F337='30" Trenching Bucket'
+338: B338=True | C338=True | D338=False | F338='K7248-2001' | H338=1.0
+339: E339='K7429' | F339="36'' trenching Bucket KX080" | J339='Start next at 4000' | L339='QTY 7 ORDER 172446 12-29-25'
+340: B340=True | C340=True | D340=False | F340='K7429-3000' | H340=1.0 | L340='Start next batch at K7429-6000'
+341: B341=True | C341=True | D341=False | F341='K7429-3001' | H341=1.0
+342: B342=True | C342=True | D342=False | F342='K7429-4000' | H342=1.0
+343: B343=True | C343=True | D343=False | F343='K7429-4001' | H343=1.0
+344: B344=True | C344=True | D344=False | F344='K7429-4002' | H344=1.0
+345: B345=True | C345=True | D345=False | F345='K7429-4003' | H345=1.0
+346: B346=True | C346=True | D346=False | F346='K7429-4004' | H346=1.0
+347: B347=True | C347=True | D347=False | F347='K7429-5000' | H347=1.0
+348: B348=True | C348=True | D348=False | F348='K7429-5001' | H348=1.0
+349: B349=True | C349=True | D349=False | F349='K7429-5002' | H349=1.0
+350: B350=True | C350=True | D350=False | F350='K7429-5003' | H350=1.0
+351: E351='K7441' | F351="48'' Grading Bucket KX080" | L351='ORDER 172446 12-29-25'
+352: B352=False | C352=False | D352=False
+353: E353='K7422'
+354: B354=False | C354=False | D354=False | H354=0.0
+355: E355='K7466' | F355='kx80 24" Q.A. FROST RIPPER'
+356: A356='R640'
+357: B357=False | C357=True | D357=False | E357='K7164' | F357='Hydraulic Coupler' | H357=1.0
+358: B358=False | C358=True | D358=False | E358='K7175' | F358='74" Light Meterial Bucket R640' | H358=1.0
+359: B359=False | C359=True | D359=True | E359='K7176' | F359='BOCE FOR 74" BUCKET' | H359=0.0
+360: A360='SCL1000'
+361: B361=True | C361=True | D361=True | E361='AP-CL142LC' | F361='42" SCL-Series Blade Bucket' | H361=0.0
+362: B362=True | C362=True | D362=False | E362='AP-CL136LC' | F362='36" SCL-Series Blade Bucket' | H362=6.0
+363: B363=True | C363=True | D363=True | E363='AP-CL236LC' | H363=1.0 | L363='Corey Took one 9/17'
+364: E364='AP-CL148HC' | F364='48" High Capacity SCL Bucket'
+365: B365=False | C365=False | D365=False
+366: E366='AP-CPF1236' | F366='SCL-PALLET FORKS'
+367: B367=False | C367=True | D367=False | F367='1220970K' | H367=1.0
+368: B368=False | C368=True | D368=False | F368='1220969K' | H368=1.0
+369: B369=False | C369=True | D369=False | F369='1220968K' | H369=1.0
+370: B370=False | C370=True | D370=False | F370='1220973K' | H370=1.0
+371: B371=False | C371=True | D371=False | F371='1220972K' | H371=1.0
+372: B372=False | C372=True | D372=False | F372='1220971K' | H372=1.0
+373: A373='Dock' | E373='AP-CPF1242'
+374: B374=False | C374=True | D374=False | F374='1220851K' | H374=1.0
+375: B375=False | C375=True | D375=False | F375='1220852K' | H375=1.0
+376: B376=False | C376=True | D376=False | F376='1220853K' | H376=1.0
+377: A377='Dock' | B377=True | C377=True | D377=True | E377='C6720' | F377='SCL-Series Coupling Plate' | H377=3.0 | L377='Corey Took one 9/17'
+378: E378='Erskine' | F378='4ft scl plow blade '
+379: B379=True | C379=True | D379=True | F379=1185670.0 | H379=1.0 | J379=' transfer to SPR for show                                                                                                                                                                           '
+380: B380=True | C380=True | D380=True | F380=1185669.0 | H380=1.0
+381: B381=True | C381=True | D381=True | F381=1187495.0 | H381=1.0
+382: B382=True | C382=True | D382=True | F382=1187507.0 | H382=1.0
+383: B383=True | C383=True | D383=True | F383=1187494.0 | H383=1.0
+384: B384=True | C384=True | D384=True | F384=1187508.0 | H384=1.0
+385: B385=True | C385=True | D385=True | F385=1187493.0 | H385=1.0
+386: B386=True | C386=True | D386=True | F386=1187506.0 | H386=1.0
+387: A387='RTV'
+388: A388='SC' | B388=False | C388=False | D388=False | E388='9PM5' | F388='Side View Mirror Set w/ Bracket' | H388=0.0
+391: A391='Tractor B, BX, L, LX Series '
+392: E392='PFL1242'
+393: B393=False | C393=False | D393=False | F393=2514789.0 | H393=0.0 | L393='missing 9/9'
+394: B394=True | C394=True | D394=False | F394=2514790.0 | H394=1.0
+395: B395=True | C395=True | D395=False | F395=2514791.0 | H395=1.0
+396: E396='GS0560' | F396='Grading Scraper '
+398: E398='BS30' | F398='36" Bale Spears'
+399: B399=True | C399=True | D399=False | F399=2435086.0 | H399=1.0
+400: B400=True | C400=True | D400=False | E400='RTA1250' | F400=2089730.0 | H400=1.0 | L400='missing 5/6'
+401: B401=True | C401=True | D401=False | F401=2451938.0 | H401=1.0
+402: B402=True | C402=True | D402=False | F402=2451794.0 | H402=1.0
+403: B403=True | C403=True | D403=False | E403='RTA1258' | F403=2461657.0 | H403=0.0 | L403='missing 8/12'
+404: B404=True | C404=True | D404=False | E404='RTA1242' | F404=2543684.0 | H404=1.0
+405: B405=True | C405=True | D405=False | F405=2543681.0 | H405=1.0
+406: B406=True | C406=True | D406=False | E406='RTA1266' | H406=0.0
+407: B407=True | C407=True | D407=False | E407='RGA1250' | H407=0.0
+408: B408=True | C408=True | D408=False | E408='RCR1248' | H408=0.0
+409: B409=True | C409=True | D409=False | E409='RCR1260' | F409=2373876.0 | H409=1.0 | I409='VICTOR' | J409='FRED SHEPHERD - 17879' | K409='DEP/SOLD'
+410: B410=True | C410=True | D410=False | F410=2373880.0 | H410=1.0
+411: E411='RCR1272' | F411='72" Rotary Cutter'
+412: B412=True | C412=True | D412=False | F412=2244327.0 | H412=1.0 | I412='SKIP' | J412='LOMPOC COUNTY' | K412='PO'
+413: E413='QH05' | F413='Quick Hitch'
+414: B414=True | C414=True | D414=False | F414=2363994.0 | H414=1.0
+415: B415=True | C415=True | D415=False | F415=2363995.0 | H415=1.0
+416: B416=True | C416=True | D416=False | F416=2363996.0 | H416=1.0
+417: B417=True | C417=True | D417=False | F417=2363997.0 | H417=1.0
+418: B418=True | C418=True | D418=False | F418=2363998.0 | H418=1.0
+419: B419=True | C419=True | D419=False | F419=2363999.0 | H419=1.0
+420: B420=True | C420=True | D420=False | F420=2364000.0 | H420=1.0
+421: B421=True | C421=True | D421=False | E421='QH10' | H421=0.0
+422: B422=True | C422=True | D422=False | E422='QH16' | F422=2019142.0 | H422=1.0
+423: B423=True | C423=True | D423=False | F423=2019141.0 | H423=1.0
+424: B424=True | C424=True | D424=False | F424=2019140.0 | H424=1.0
+425: B425=True | C425=True | D425=False | E425='PD10' | F425=2252788.0 | H425=1.0
+426: B426=True | C426=True | D426=False | F426=2252787.0 | H426=1.0
+427: B427=True | C427=True | D427=False | E427='PD25' | H427=0.0
+428: B428=True | C428=True | D428=False | E428='PD15' | F428=2012102.0 | H428=1.0
+429: B429=True | C429=True | D429=False | F429=2012101.0 | H429=1.0
+430: A430='dock' | B430=True | C430=True | D430=False | E430='FSP1000' | F430='Missing Parts - 1155519' | H430=1.0
+431: A431='dock' | B431=True | C431=True | D431=False | E431='FSP700' | F431=2067628.0 | H431=1.0
+432: B432=True | C432=True | D432=False | E432='FSP500' | F432=2446969.0 | H432=1.0
+433: B433=True | C433=True | D433=False | F433=2447022.0 | H433=1.0
+434: B434=True | C434=True | D434=False | F434=2447023.0 | H434=1.0
+435: B435=True | C435=True | D435=False | F435=2447024.0 | H435=1.0
+436: A436='SC15' | B436=True | C436=True | D436=False | E436='MX2131' | H436=2.0
+437: A437='i8' | B437=True | C437=True | D437=False | E437='MX2132' | F437='LOADER VALVE FOR CAB MODELS' | H437=4.0
+438: A438='Vidmar/Parts' | B438=True | C438=True | D438=False | E438='MX6801' | F438='Side Mirror' | H438=1.0
+439: A439='SC21' | B439=True | C439=True | D439=False | E439='MX8068' | H439=1.0
+440: B440=True | C440=True | D440=False | E440='RB1660' | F440=2295553.0 | H440=1.0
+441: E441='RB1672'
+442: B442=True | C442=True | D442=False | F442=2489474.0 | H442=1.0 | L442='LP ORDER 021001 6-27-25 '
+443: B443=True | C443=True | D443=False | F443=2489473.0 | H443=1.0
+444: B444=True | C444=True | D444=False | F444=2514786.0 | H444=1.0
+445: E445='RB0560'
+446: B446=False | C446=False | D446=False | F446=2475034.0 | H446=1.0 | L446='LP ORDER 021001 6-27-26'
+447: B447=True | C447=True | D447=False | F447=2475033.0 | H447=1.0
+448: A448='SSV65 / SSV75 / SVL65 / SVL75 / SVL97'
+449: E449='AP-HD80LC' | F449='80" Heavy Duty LOW PROFILE Bucket'
+450: B450=True | C450=True | D450=False | F450=2381592.0 | H450=1.0
+451: B451=True | C451=True | D451=False | F451=2381591.0 | H451=1.0
+452: B452=True | C452=True | D452=False | F452=2397985.0 | H452=1.0
+453: B453=True | C453=True | D453=False | F453=2397981.0 | H453=1.0
+454: B454=True | C454=True | D454=False | F454=2397979.0 | H454=1.0
+455: B455=True | C455=True | D455=False | F455=2397986.0 | H455=1.0
+456: B456=True | C456=True | D456=False | F456=2397982.0 | H456=1.0
+457: B457=True | C457=True | D457=False | F457=2397980.0 | H457=1.0
+458: E458='AP-HD80HC' | F458='80" High Capacity Bucket'
+459: B459=False | C459=False | D459=False
+460: E460='AP-HD84LC' | F460='84" Heavy Duty Bucket'
+461: B461=True | C461=False | D461=False | F461='1140457K' | H461=1.0 | J461='sold'
+462: B462=True | C462=False | D462=False | F462='1140456K' | H462=1.0 | J462='sold'
+463: E463='AP-HD74LC' | F463='74" Heavy Duty LOW PROFILE Bucket'
+464: B464=True | C464=True | D464=False | F464=2503175.0 | H464=1.0
+465: B465=True | C465=True | D465=False | F465=2503171.0 | H465=1.0
+466: B466=True | C466=True | D466=False | F466=2503186.0 | H466=1.0
+467: B467=True | C467=True | D467=False | F467=2503185.0 | H467=1.0
+468: B468=True | C468=True | D468=False | F468=2503157.0 | H468=1.0
+469: B469=True | C469=True | D469=False | F469=2503156.0 | H469=1.0
+470: B470=True | C470=True | D470=False | F470=2503166.0 | H470=1.0
+471: B471=True | C471=True | D471=False | F471=2503167.0 | H471=1.0
+472: B472=True | C472=True | D472=False | F472=2503174.0 | H472=1.0
+473: B473=True | C473=True | D473=False | F473=2503178.0 | H473=1.0
+474: B474=True | C474=True | D474=False | F474=2503158.0 | H474=1.0
+475: B475=True | C475=True | D475=False | F475=2503159.0 | H475=1.0
+476: E476='AP-HD74LT ' | F476='74" Heavy Duty Toothed Bucket'
+477: B477=True | C477=True | D477=False | F477=44127.0 | H477=1.0
+478: B478=True | C478=True | D478=False | F478=2450564.0
+479: E479='AP-HD74LLC' | F479='74" Heavy Duty LONG FLOOR Bucket '
+480: E480='AP-HD68LC' | F480='68" Heavy Duty LOW PROFILE Bucket '
+481: B481=False | C481=True | D481=False | F481=2529958.0 | H481=1.0
+482: B482=False | C482=True | D482=False | F482=2529957.0 | H482=1.0
+483: E483='AP-HD68LT' | F483='68" Heavy Duty Bucket W/Teeth'
+484: E484='AP-PFL4648' | F484='48" Pallet Forks' | L484='ACK # 3213372 12-29-25'
+485: B485=True | C485=True | D485=False | F485='1190655K' | H485=1.0
+486: B486=True | C486=True | D486=False | F486='1190654K' | H486=1.0
+487: B487=True | C487=True | D487=False | F487='1190653K' | H487=1.0
+488: B488=True | C488=True | D488=False | F488='1190664K' | H488=1.0
+489: B489=True | C489=True | D489=False | F489='1190663K' | H489=1.0
+490: B490=True | C490=True | D490=False | F490='1190662K' | H490=1.0
+491: B491=True | C491=True | D491=False | F491='1190622K' | H491=1.0
+492: B492=True | C492=True | D492=False | F492='1190623K' | H492=1.0
+493: B493=True | C493=True | D493=False | F493='1190624K' | H493=1.0
+494: B494=True | C494=True | D494=False | F494='1190627K' | H494=1.0
+495: B495=True | C495=True | D495=False | F495='1190626K' | H495=1.0
+496: B496=True | C496=True | D496=False | F496='1190625K' | H496=1.0
+497: B497=True | C497=True | D497=False | F497='1210526K' | H497=1.0
+498: B498=True | C498=True | D498=False | F498='1210525K' | H498=1.0
+499: B499=True | C499=True | D499=False | E499='PFL6448' | F499=2095071.0 | H499=1.0
+500: B500=True | C500=True | D500=False | F500=2095072.0 | H500=1.0
+501: B501=True | C501=True | D501=False | F501=2186592.0 | H501=1.0
+502: E502='PFL2042 ' | L502='Fit is B, L, LX'
+503: B503=True | C503=True | D503=False | F503=2451100.0 | H503=1.0
+504: B504=True | C504=True | D504=False | F504=2451099.0 | H504=1.0
+505: B505=True | C505=True | D505=False | F505=2451098.0 | H505=1.0
+506: E506='AP-SBL3084' | F506='Snow Blower'
+507: B507=True | C507=True | D507=False | F507='1197596K' | H507=1.0
+508: E508='AP-SRB1572' | F508='Rock Bucket'
+509: B509=False | C509=True | D509=False | F509='1140543K' | H509=1.0
+510: B510=False | C510=True | D510=False | F510='1140544K' | H510=1.0
+511: E511='AP-SSP1596' | F511='Snow Pusher' | L511='SVL SSV'
+512: B512=True | C512=True | D512=False | F512='1192656K' | H512=1.0
+513: B513=True | C513=True | D513=False | F513='1192854K' | H513=1.0
+514: B514=True | C514=True | D514=False | E514='AP-CTR1036' | F514='1217086K' | H514=1.0
+515: B515=True | C515=True | D515=False | F515='1217081K' | H515=1.0
+516: B516=True | C516=True | D516=False | F516='1217078K' | H516=1.0
+517: B517=True | C517=True | D517=False | E517='Erskine' | F517="8' Snowpush Utility SN:1175229" | H517=1.0
+519: B519=True | C519=True | D519=False | E519='AP-AB84' | F519='1221593K' | H519=1.0
+520: B520=True | C520=True | D520=False | E520='AP-CSA10' | F520='1216671K' | H520=1.0
+521: E521='AP-EA20'
+522: B522=True | C522=True | D522=False | F522='1217461K' | H522=1.0 | I522='KENNY' | J522='Dan Farmer'
+523: B523=True | C523=True | D523=False | F523='1217456K' | H523=1.0
+524: E524='AP-EA35'
+525: B525=True | C525=True | D525=False | F525='1204173K' | H525=1.0
+526: E526='B2371' | F526='Tractor Buckets'
+527: B527=True | C527=True | D527=False | F527='E9509' | H527=1.0
+528: B528=True | C528=True | D528=False | F528='E9508' | H528=1.0
+529: B529=True | C529=False | D529=False | F529='E9444' | H529=1.0 | L529='on 91313'
+530: B530=False | C530=True | D530=False | F530='F0696' | H530=1.0
+531: E531='B2372' | F531='Tractor Buckets'
+532: B532=True | C532=True | D532=False | F532='E6376' | H532=1.0
+533: B533=True | C533=True | D533=False | F533='E6373' | H533=1.0
+534: B534=True | C534=True | D534=False | F534='E8445' | H534=1.0
+535: B535=True | C535=True | D535=False | F535='E9302' | H535=1.0
+536: B536=True | C536=True | D536=False | F536='E7875' | H536=1.0
+537: B537=True | C537=False | D537=False | F537='E7892' | H537=1.0 | L537='on lx3520-13137'
+538: B538=True | C538=True | D538=False | F538='F0242' | H538=1.0
+539: B539=False | C539=False | D539=False | F539='F0767'
+540: B540=False | C540=False | D540=False | E540='B2328' | F540='BRUSH GUARD KIT' | H540=1.0
+541: B541=True | C541=True | D541=False | E541='B2373' | F541='BOLT ON CUTTING EDGE' | H541=1.0
+542: A542='Canopy' | B542=True | C542=False | D542=False | E542='B2378' | F542='3 pc self leveling kit for LA545' | H542=1.0
+543: A543='Vidmar/Parts' | B543=True | C543=True | D543=False | E543='B2516' | F543='Elec Chute Defl kit' | H543=1.0
+544: A544='i8' | B544=True | C544=True | D544=False | E544='B2726' | F544='Trans. reinforcement kit' | H544=1.0
+545: B545=True | C545=True | D545=False | E545='B2766' | F545='RUBBER CUTTING EDGE' | H545=0.0
+546: B546=False | C546=False | D546=False | E546='B3401' | F546='4-PT FRONT HITCH' | H546=1.0
+547: B547=True | C547=True | D547=False | E547='B3410' | F547='B01 subframe' | H547=1.0
+548: B548=True | C548=True | D548=False | E548='B3411' | F548='K-CONNECT FOR PTO' | H548=1.0
+549: A549='vidmar/parts ' | B549=True | C549=True | D549=False | E549='B4573' | F549='STEERING STOP KIT FOR B50' | H549=0.0
+550: A550='SC19' | B550=True | C550=True | D550=False | E550='B7337' | F550='rear worklight' | H550=1.0
+551: A551='Vidmar/Parts' | B551=True | C551=True | D551=False | E551='B7345' | F551='LED Work Light' | H551=1.0
+552: E552='BB1248' | F552='48" Box Scraper'
+553: B553=True | C553=True | D553=False | F553=2378411.0 | H553=1.0
+554: B554=True | C554=True | D554=False | F554=2378412.0 | H554=1.0
+555: B555=True | C555=False | D555=False | E555='BB1260' | F555=2394522.0 | H555=1.0
+556: B556=True | C556=False | D556=False | F556=2394523.0 | H556=1.0
+557: B557=True | C557=True | D557=False | E557='BB1272' | H557=0.0
+558: E558='BB2584' | F558='BAR BOX SCRAPER'
+559: B559=True | C559=True | D559=False | F559=2444006.0 | H559=1.0
+560: B560=True | C560=True | D560=False | E560='BH1627' | F560='backhoe mounting kit' | H560=0.0
+561: A561='Vidmar/Parts' | B561=True | C561=True | D561=False | E561='BH1976' | H561=0.0
+562: B562=True | C562=True | D562=False | E562='BH4946' | F562='L4600 backhoe subframe' | H562=0.0
+563: A563='I9' | B563=True | C563=True | D563=False | E563='BH4948' | H563=0.0
+564: B564=True | C564=True | D564=False | E564='BH4980' | F564='SUBFRAME KIT FO LX20 CAB' | H564=0.0
+565: B565=True | C565=False | D565=False | E565='BH4985' | F565='backhoe subframe' | H565=1.0
+566: B566=True | C566=True | D566=False | E566='BH4988' | F566='BACKHOE MOUNT KIT (bh77 on L--02)' | H566=0.0
+567: B567=True | C567=True | D567=False | E567='BH70' | H567=0.0
+568: B568=True | C568=True | D568=False | E568='BH77' | F568='Backhoe' | H568=1.0
+569: B569=True | C569=True | D569=False | E569='BL2666' | F569='hyd chute deflector kit' | H569=0.0
+570: A570='H6' | B570=True | C570=True | D570=False | E570='BL7522' | H570=0.0
+571: A571='SC2' | B571=True | C571=True | D571=False | E571='BL8013' | F571='BOLT KIT FOR BL8069' | H571=1.0
+572: A572='SC4' | B572=True | C572=True | D572=False | E572='BL8014' | H572=6.0
+573: A573='Vidmar/parts' | B573=True | C573=True | D573=False | E573='BL8049' | F573='BOLT KIT FOR BL8069' | H573=0.0
+574: B574=True | C574=True | D574=False | E574='BL8069' | F574='FRONT SUITCASE WEIGHTS' | H574=0.0
+575: A575='i8' | B575=True | C575=True | D575=False | E575='BT4550' | F575='BH92 Coupler' | H575=0.0
+576: A576='outside shelf' | B576=True | C576=True | D576=False | E576='BT4552' | H576=0.0
+577: A577='outside shelf' | B577=True | C577=True | D577=False | E577='BT4554' | H577=0.0
+578: A578='outside shelf' | B578=True | C578=True | D578=False | E578='BT4598' | H578=0.0
+579: A579='I5' | B579=True | C579=True | D579=False | E579='BX2412' | H579=1.0
+580: A580='Blades' | B580=True | C580=True | D580=False | E580='BX2414' | F580='BOLT ON CUTTING EDGE' | H580=0.0
+581: A581='H6' | B581=True | C581=True | D581=False | E581='BX2420' | F581='DECK RAMP KIT FOR BX23S' | H581=1.0
+582: B582=True | C582=True | D582=False | E582='BX2448' | F582='48" TWO LEVER BUCKET' | H582=1.0
+583: A583='SC22' | B583=True | C583=True | D583=False | E583='BX2506' | F583='3 POINT HITCH KIT' | H583=2.0 | J583='1 of these is "sold not delivered"' | L583='1X WAS TRANSFERRED TO ST G '
+584: A584='SC20' | B584=True | C584=True | D584=False | E584='BX2761' | H584=1.0
+585: A585='SC20' | B585=True | C585=True | D585=False | E585='BX2762 ' | H585=1.0
+586: A586='canopy' | B586=True | C586=True | D586=False | E586='BX2810' | F586='4-POINT HITCH' | H586=0.0
+587: A587='canopy' | B587=True | C587=True | D587=False | E587='BX2811' | F587='K-CONNECT PTO FOR BX2810' | H587=0.0
+588: E588='BX2822A' | F588='55" FRONT SNOW BLOWER'
+589: B589=True | C589=True | D589=False | F589=22218074.0 | H589=1.0
+590: B590=True | C590=False | D590=False | F590=22605269.0 | H590=1.0 | L590='Kai assembled'
+591: A591='SC6' | B591=True | C591=True | D591=True | E591='BX2825' | H591=0.0
+592: A592='SC20' | B592=True | C592=True | D592=False | E592='BX4073' | F592='BX-80-Series Cab Rear Wiper' | H592=1.0
+593: A593='SC20' | B593=True | C593=True | D593=False | E593='BX4075' | F593='BX-80-Series Rear LED Lights' | H593=1.0
+594: A594='SC19' | B594=True | C594=True | D594=False | E594='BX5442' | F594='Electric Rotation KUB' | H594=1.0
+595: A595='SC21' | B595=True | C595=True | D595=False | E595='BX6316' | F595='BX Mechanical Thumb for Backhoe' | H595=1.0
+596: A596='PR1' | B596=True | C596=True | D596=True | E596='BX6714' | F596='BX Telematics Wire Harness' | H596=0.0
+597: A597='SC20' | B597=True | C597=True | D597=False | E597='BX7330' | H597=1.0
+598: A598='SC20' | B598=True | C598=True | D598=False | E598='BX7356A' | H598=1.0
+599: A599='Vidmar/Parts' | B599=True | C599=True | D599=True | E599='BX8064A' | F599='Weight Bracket' | H599=0.0
+600: A600='H6' | B600=True | C600=True | D600=True | E600='BX8113' | F600='50 lbs Wheel Weight' | H600=0.0
+601: A601='SC16' | B601=True | C601=True | D601=True | E601='BX9468' | F601='backhoe skid shoe' | H601=0.0
+602: A602='Canopy' | B602=True | C602=True | D602=False | E602='E1133' | H602=3.0
+603: A603='Vidmar/Parts' | B603=True | C603=True | D603=False | E603='E1138' | F603='Universal Canopy Work Light' | H603=1.0
+604: A604='Vidmar/Parts' | B604=True | C604=True | D604=False | E604='E1176' | F604='Light Kit' | H604=1.0
+605: A605='SC20' | B605=True | C605=True | D605=False | E605='F2523B' | H605=1.0
+606: A606='SC20' | B606=True | C606=True | D606=False | E606='F2524' | F606='half drive line' | H606=3.0 | I606='SKIP ' | J606='UINTAH COUNTY'
+607: B607=True | C607=True | D607=False | E607='F2535D' | F607='blower: 22102737' | H607=1.0
+608: B608=True | C608=True | D608=True | E608='F5206' | F608='F series cab' | H608=0.0 | I608='SKIP ' | J608='QTY 1 LDS LAYTON TEMPLE '
+609: A609='Vidmar/Parts' | B609=True | C609=True | D609=False | E609='F5209' | F609='Completion Kit' | H609=2.0
+610: B610=True | C610=True | D610=True | E610='F5212A' | F610='MALE QUICK HITCH' | H610=0.0 | I610='SKIP ' | J610='QTY 1 LDS TEMPLE '
+611: A611='SC17' | B611=True | C611=True | D611=False | E611='F5216' | F611='Hose Kit' | H611=3.0 | I611='SKIP' | J611='UINTAH COUNTY'
+612: B612=True | C612=True | D612=True | E612='F5220B' | F612='51" kubota snowblower ' | H612=0.0
+613: A613='H5' | B613=True | C613=True | D613=True | E613='F5237' | F613='Cold Weather Kit' | H613=0.0
+614: A614='SC23' | B614=True | C614=True | D614=False | E614='F5254' | F614='F series sealing kit' | H614=2.0 | I614='SKIP' | J614='UINTAH COUNTY'
+615: A615='canopy' | B615=True | C615=True | D615=True | E615='F5311' | F615='Heater' | H615=0.0 | I615='SKIP' | J615='LDS LAYTON TEMPLE'
+616: B616=True | C616=True | D616=True | E616='F5314' | F616='REARVIEW MIRROR' | H616=0.0
+617: B617=True | C617=True | D617=True | E617='F5313' | F617='ROOF MOUNTED LED STROBE LIGHT' | H617=0.0
+618: B618=True | C618=True | D618=True | E618='F6610' | H618=0.0
+619: A619='Canopy' | B619=True | C619=True | D619=False | E619='F8280' | F619='SUSPENSION SEAT' | H619=3.0 | I619='SKIP ' | J619='LDS LAYTON TEMPLE'
+620: A620='Vidmar/Parts' | B620=True | C620=True | D620=False | E620='F8283' | F620='1st aux Hydr valve' | H620=1.0 | I620='SKIP' | J620='UINTAH COUNTY'
+621: B621=True | C621=True | D621=True | E621='F8284' | F621='HYD. VALVE KIT' | H621=0.0 | I621='SKIP' | J621='LDS CHURCH'
+622: B622=True | C622=True | D622=True | E622='FH2510' | F622='4 POINT HITCH KIT' | H622=0.0
+623: A623='PR1' | B623=True | C623=True | D623=True | E623='K6407' | F623='TELEMATICS HARNESS' | H623=0.0
+624: A624='PR1' | B624=True | C624=True | D624=False | E624='K6706' | F624='U17, KX080, R430 - Telematics Harness' | H624=2.0
+625: A625='PR1' | B625=True | C625=True | D625=True | E625='K6707' | F625='K008-5/U10-5 Telematics' | H625=0.0
+626: A626='Vidmar/Parts' | B626=True | C626=True | D626=False | E626='K6745' | F626='KX40 buzzer kit' | H626=1.0
+627: A627='Vidmar/Parts' | B627=True | C627=True | D627=False | E627='K6748' | F627='KX40 Camera Kit' | H627=4.0
+628: A628='SC3' | B628=True | C628=True | D628=False | E628='K7113' | F628='Aux hyd conv Kit K008' | H628=1.0
+629: A629='SC15' | B629=True | C629=True | D629=False | E629='K7226' | H629=1.0
+630: A630='PR1' | B630=True | C630=True | D630=False | E630='K7284' | F630='Rearview Camera Kit' | H630=3.0
+631: A631='SC25' | B631=True | C631=True | D631=False | E631='K7479' | F631='MIRROR KIT' | H631=1.0
+632: A632='I5' | B632=True | C632=True | D632=False | E632='K7545' | F632='thumb kit' | H632=1.0
+633: A633='Vidmar/Parts' | B633=True | C633=True | D633=True | E633='K7799' | F633='U17 Canopy worklight ' | H633=0.0
+634: A634='Vidmar/Parts' | B634=True | C634=True | D634=False | E634='K7801' | F634='u17 travel alarm' | H634=1.0
+635: A635='H6' | B635=True | C635=True | D635=False | E635='K7813' | F635='K7849 hose completion kit' | H635=2.0
+636: B636=True | C636=True | D636=True | E636='K7878A' | F636='48" BOLT ON CUTTING EDGE' | H636=0.0
+637: B637=True | C637=True | D637=True | E637='K7916' | F637='BUCKET HANGERS U55/KX057-4' | H637=0.0
+638: A638='SC20' | B638=True | C638=True | D638=False | E638='K7940' | F638='KX057 Canopy Light ' | H638=1.0
+639: A639='SC3' | B639=True | C639=True | D639=False | E639='K8264' | F639='4 Cab Mirror Kit' | H639=2.0
+640: A640='Bucket Area' | B640=True | C640=True | D640=False | E640='K9163A' | F640='62" R420 bucket' | H640=2.0
+641: A641='PR1' | B641=True | C641=True | D641=False | E641='K9926' | F641='KX041 3" Seatbelt ' | H641=2.0
+642: A642='PR1' | B642=True | C642=True | D642=False | E642='K9943' | H642=1.0
+643: E643='L2163' | F643='KUBOTA BROOM'
+644: B644=True | C644=True | D644=False | E644='L2236' | F644='H4236' | H644=1.0
+645: B645=True | C645=True | D645=False | F645='H1214' | H645=1.0
+646: B646=True | C646=True | D646=False | F646='H1241' | H646=1.0
+647: B647=True | C647=True | D647=False | F647='H4237' | H647=1.0
+648: B648=True | C648=True | D648=False | F648='H4763' | H648=1.0
+649: B649=True | C649=True | D649=False | E649='L2248' | F649='G6015' | H649=1.0
+650: B650=True | C650=True | D650=False | F650='F3330' | H650=1.0
+651: A651='SC' | B651=True | C651=True | D651=False | E651='L2271' | F651='B0017' | H651=1.0
+652: B652=True | C652=True | D652=False | E652='L2290' | F652='A1585' | H652=1.0
+653: B653=True | C653=True | D653=False | F653='A1584' | H653=1.0
+654: B654=True | C654=True | D654=False | E654='L2291' | F654='A4775' | H654=1.0
+655: B655=True | C655=True | D655=False | F655='A4776' | H655=1.0
+656: B656=True | C656=True | D656=False | F656='A4453' | H656=1.0
+657: B657=True | C657=True | D657=False | F657='A4454' | H657=1.0
+658: B658=True | C658=True | D658=False | F658='A4455' | H658=1.0
+659: B659=True | C659=True | D659=False | F659='A4456' | H659=1.0
+660: B660=True | C660=True | D660=False | F660='A4946' | H660=1.0
+661: A661='tractor bucket ' | B661=True | C661=True | D661=False | E661='L2296' | F661='F9384' | H661=1.0
+662: A662='Blades' | B662=True | C662=True | D662=False | E662='L2471' | F662='Tivar Cutting Edge' | H662=1.0
+663: A663='SC24' | B663=True | C663=True | D663=False | E663='L3951' | F663='3-Point Hitch Link' | H663=1.0
+664: B664=True | C664=True | D664=True | E664='L3961' | F664='3P Link Kit' | H664=0.0
+665: A665='F2' | B665=True | C665=True | D665=True | E665='L4433' | F665=' snowblower completion kit' | H665=0.0
+666: B666=True | C666=True | D666=True | E666='L4476' | F666='72" Front Blade' | H666=0.0
+667: B667=True | C667=True | D667=True | E667='L4455A' | F667='4 POINT HITCH' | H667=0.0
+668: B668=True | C668=True | D668=True | E668='L4477' | F668='72" Rotary Broom' | H668=0.0
+669: A669='D1' | B669=True | C669=True | D669=True | E669='L4484' | F669='4 cyl. driveline kit' | H669=0.0
+670: A670='canopy' | B670=True | C670=True | D670=False | E670='L4608' | F670='MID PTO KIT' | H670=3.0
+671: A671='SC20' | B671=True | C671=True | D671=False | E671='L5534' | F671='alternator kit' | H671=1.0
+672: A672='canopy' | B672=True | C672=True | D672=False | E672='L6035' | F672='CLOTH BASE SEAT' | H672=3.0
+673: A673='Vidmar/Parts' | B673=True | C673=True | D673=False | E673='L6832' | F673='Heater Kit' | H673=4.0
+674: A674='H6' | B674=True | C674=True | D674=True | E674='L7233A' | F674='SELF CANCELLING DETENT VALVE' | H674=0.0
+675: B675=True | C675=True | D675=True | E675='L7291' | F675='1ST POS LEVER & BASE KIT' | H675=0.0
+676: A676='SC2' | B676=True | C676=True | D676=False | E676='L8067A' | F676='wheel weight bolt kit' | H676=1.0
+677: A677='Vidmar/Parts' | B677=True | C677=True | D677=True | E677='L8308' | F677='DBL ACT VLV' | H677=0.0
+678: A678='Vidmar/Parts' | B678=True | C678=True | D678=True | E678='L8325' | F678='Swing Drawbar' | H678=0.0
+679: A679='SC24' | B679=True | C679=True | D679=False | E679='L8315' | H679=1.0
+680: A680='I4' | B680=True | C680=True | D680=False | E680='L8330' | F680='Rear Defogger ' | H680=1.0
+681: A681='I4' | B681=True | C681=True | D681=False | E681='L8334' | F681='Rear Wiper ' | H681=1.0
+682: A682='G1' | B682=True | C682=True | D682=False | E682='L8340' | H682=2.0
+683: A683='Vidmar/Parts' | B683=True | C683=True | D683=True | E683='L8393' | F683='2nd VLV lever' | H683=0.0
+684: A684='Vidmar/Parts' | B684=True | C684=True | D684=True | E684='L8396' | F684='VLV Base Assy ' | H684=0.0
+685: A685='Vidmar/Parts' | B685=True | C685=True | D685=True | E685='L9467' | F685='rubber stabilizer flip pads' | H685=0.0
+686: A686='SC20' | B686=True | C686=True | D686=False | E686='L9475' | F686='Drawbar Hitch' | H686=1.0
+687: B687=True | C687=True | D687=False | E687='LA344' | F687='J4598' | H687=1.0
+688: B688=False | C688=False | D688=False | E688='LA435' | F688='F3393' | H688=1.0 | L688='missing 9/25'
+689: B689=True | C689=False | D689=False | F689='F3321' | H689=1.0 | L689='missing 9/25'
+690: B690=True | C690=True | D690=False | F690='F3454' | H690=1.0
+691: B691=True | C691=True | D691=False | E691='LA526' | H691=0.0
+692: B692=True | C692=True | D692=False | E692='LA535' | F692='F2692' | H692=1.0
+693: B693=True | C693=True | D693=False | F693='F2976' | H693=1.0
+694: B694=True | C694=True | D694=False | F694='F2638' | H694=1.0
+695: B695=True | C695=True | D695=False | F695='F3373' | H695=1.0
+696: B696=True | C696=True | D696=False | F696='F3378' | H696=1.0
+697: B697=False | C697=False | D697=False | E697='LA545' | F697='B0817' | H697=0.0
+698: B698=True | C698=True | D698=False | F698='B1001' | H698=1.0
+699: B699=True | C699=True | D699=False | F699='B1561' | H699=1.0
+700: B700=True | C700=True | D700=False | F700='B1526' | H700=1.0
+701: B701=True | C701=True | D701=False | E701='LA806' | F701='A2186' | H701=1.0
+702: E702='LA1056'
+703: B703=True | C703=True | D703=False | F703='A0079' | H703=1.0
+704: B704=True | C704=True | D704=False | F704='A0131' | H704=1.0
+705: E705='LA1065'
+706: B706=True | C706=True | D706=False | F706='G3656' | H706=1.0
+707: B707=True | C707=True | D707=False | F707='G1530' | H707=1.0
+708: B708=True | C708=True | D708=False | F708='G4957' | H708=1.0
+709: B709=True | C709=True | D709=False | F709='G4858' | H709=1.0
+710: B710=True | C710=True | D710=False | F710='G4958' | H710=1.0
+711: B711=True | C711=True | D711=False | F711='G5392' | H711=1.0
+712: B712=True | C712=True | D712=True | E712='LA1854' | H712=0.0
+713: B713=True | C713=True | D713=True | E713='LA8066A' | F713='REAR WHEEL WEIGHTS' | H713=0.0
+714: B714=True | C714=True | D714=False | E714='LR1672' | F714=2455307.0 | H714=1.0
+715: A715='F1' | B715=True | C715=True | D715=True | E715='LX2945' | F715='SKID SHOES & CUTTING EDGE' | H715=0.0
+716: A716='PR1' | B716=True | C716=True | D716=False | E716='LX2953' | F716='Hose support kit' | H716=1.0
+717: A717='SC2' | B717=True | C717=True | D717=False | E717='LX2954' | F717='T-FITTING KIT' | H717=3.0
+718: B718=True | C718=True | D718=True | E718='LX2980' | F718='64" snowblower' | H718=0.0
+719: B719=True | C719=True | D719=True | E719='LX6971' | F719='4-POINT HITCH & SUBFRAME' | H719=0.0
+720: A720='canopy stack' | B720=True | C720=True | D720=True | E720='LX6972' | F720='MID PTO DRIVELINE KIT' | H720=0.0
+721: B721=True | C721=True | D721=True | E721='M4029' | F721='m5 backhoe mounting kit' | H721=0.0
+722: A722='SC20' | B722=True | C722=True | D722=False | E722='M7377' | F722='LED Work Light' | H722=1.0
+723: A723='Vidmar/Parts' | B723=True | C723=True | D723=True | E723='M7649' | F723='Rear Wiper Kit' | H723=0.0
+724: A724='SC20' | B724=True | C724=True | D724=False | E724='M7964' | F724='Front Work Light' | H724=1.0
+725: A725='SC20' | B725=True | C725=True | D725=False | E725='M7965' | H725=1.0
+726: A726='SC' | B726=True | C726=True | D726=False | E726='M7992' | H726=1.0
+727: A727='canopy' | B727=True | C727=False | D727=False | E727='M7993' | F727='KSR ACCUMULATOR' | H727=1.0
+728: A728='Canopy' | B728=True | C728=True | D728=True | E728='M6902' | F728='VALVE KIT' | H728=0.0
+729: A729='dock' | B729=True | C729=True | D729=False | E729='M6909' | F729='GRILLE GUARD' | H729=2.0
+730: A730='H6' | B730=True | C730=True | D730=False | E730='M9119' | F730='rear defogger' | H730=1.0
+731: A731='SC3' | B731=True | C731=True | D731=False | E731='M9129' | F731='Instructor Seat' | H731=1.0
+732: A732='PR1' | B732=True | C732=True | D732=False | E732='M9205' | F732='air ride seat wiring harness ' | H732=1.0
+733: A733='Vidmar/Parts' | B733=True | C733=True | D733=True | E733='M9270' | F733='Suspension Set' | H733=0.0
+734: A734='buckets' | B734=True | C734=True | D734=False | E734='B1673' | F734='QUICK COUPLER' | H734=1.0
+735: B735=True | C735=True | D735=True | E735='S6619C' | F735='forestry radiator guard' | H735=0.0
+736: A736='I6' | B736=True | C736=True | D736=False | E736='S6624' | F736='Hydraulic Quick Hitch' | H736=2.0
+737: A737='PR1' | B737=True | C737=True | D737=False | E737='S6676' | H737=1.0
+738: A738='PR1' | B738=True | C738=True | D738=False | E738='S6708' | F738='SVL75-3 Telematics Kit' | H738=2.0
+739: A739='SC3' | B739=True | C739=True | D739=False | E739='S6763' | F739='SVL/SSV hose guide bracket ' | H739=3.0
+740: A740='Vidmar/Parts' | B740=True | C740=True | D740=False | E740='S6764' | F740='LED Lamp Kit' | H740=1.0
+741: A741='Vidmar/Parts' | B741=True | C741=True | D741=False | E741='S6855' | F741='Grip Kit' | H741=2.0
+742: A742='SC7' | B742=True | C742=True | D742=False | E742='S6966' | H742=2.0
+743: A743='SC7' | B743=True | C743=True | D743=False | E743='S6967' | H743=2.0
+744: A744='PR' | B744=True | C744=True | D744=False | E744='S6973' | H744=1.0
+745: A745='H6' | B745=True | C745=True | D745=False | E745='S6976' | H745=1.0
+746: A746='canopy' | B746=True | C746=True | D746=True | E746='SD-600-1' | F746='DROP SPREADER' | H746=1.0
+747: A747='I5' | B747=True | C747=True | D747=True | E747='TL1810' | H747=1.0
+748: A748='Canopy' | B748=False | C748=False | D748=True | E748='TL1811' | F748='3RD FUNCTION VALVE (bucket)' | H748=1.0
+749: A749='Blades' | B749=True | C749=True | D749=True | E749='TL1748' | F749='Bolt On Cutting Edge ' | H749=8.0
+750: A750='Blades' | B750=True | C750=True | D750=True | E750='TL1756' | F750='Bolt On Cutting Edge ' | H750=0.0
+751: A751='Canopy' | B751=True | C751=True | D751=True | E751='TPR-020-1' | F751='3-PT RECEIVER HITCH' | H751=1.0
+752: A752='SC19' | B752=True | C752=True | D752=False | E752='V4236' | H752=1.0
+753: A753='SC19' | B753=True | C753=True | D753=False | E753='V4286' | H753=2.0
+754: E754='V4308B' | F754='60" FRONT STRAIGHT BLADE'
+755: B755=False | C755=True | D755=False | F755=22605718.0 | H755=1.0
+756: B756=False | C756=True | D756=False | F756=22605720.0 | H756=1.0
+757: A757='SC20' | B757=True | C757=True | D757=False | E757='V4322A' | H757=1.0
+758: A758='SC2' | B758=True | C758=True | D758=False | E758='V4407' | F758='Material Flow Control Kit' | H758=1.0
+759: A759='Canopy' | B759=True | C759=True | D759=False | E759='V5002' | F759='3 cu ft spreader ' | H759=1.0
+760: B760=True | C760=True | D760=True | E760='V5003-1' | H760=0.0 | L760='missing 2/4 - INSTALLED ON RTV FOR SKIP'
+761: A761='White Crates' | B761=True | C761=True | D761=True | E761='V5004' | F761='Drop Spreader ' | H761=0.0
+762: A762='Dock' | E762='V5005' | F762='Spreader' | H762=0.0 | L762='1 INSTALLED ON INTERMOUNTAIN HEALTHCARE'
+763: A763='SC17' | B763=True | C763=True | D763=False | E763='V5007' | F763='Blade-Hyd. Angulation Kit' | H763=4.0
+764: A764='canopy' | B764=True | C764=True | D764=False | E764='V5008' | F764=246488.0 | H764=1.0
+765: B765=True | C765=True | D765=False | F765=246487.0 | H765=1.0
+766: B766=True | C766=True | D766=False | F766=246552.0 | H766=1.0
+767: B767=True | C767=True | D767=True | E767='V5060' | H767=0.0
+768: A768='SC12/13' | B768=True | C768=True | D768=False | E768='V5232' | F768='2nd Function hyd. valve kit' | H768=4.0 | L768='one missing 8/5'
+769: A769='SC8' | B769=True | C769=True | D769=False | E769='V5233' | F769='hydraulic control conversion kit' | H769=7.0
+770: B770=True | C770=True | D770=True | E770='V5250' | F770='Broom & Blade edge poles' | H770=0.0
+771: B771=True | C771=True | D771=True | E771='V5266' | F771='66" Broom (PTO)' | H771=0.0
+772: A772='canopy ' | B772=True | C772=True | D772=False | E772='V5269' | F772='BRUSH KIT' | H772=1.0
+773: A773='SC16/17' | B773=True | C773=True | D773=False | E773='V5272' | F773='Auxiliary Hydraulic Pump D1105' | H773=8.0
+774: A774='SC18/14' | B774=True | C774=True | D774=False | E774='V5273' | H774=4.0
+775: A775='SC' | B775=True | C775=True | D775=False | E775='V5289' | F775='Front Quick Hitch ' | H775=2.0
+776: E776='V5290' | F776='72" COMMERCIAL BLADE'
+777: B777=True | C777=True | D777=True | H777=0.0
+778: E778='V5291' | F778='72" V Blade'
+779: B779=True | C779=True | D779=False | F779=22210704.0 | H779=1.0
+780: B780=True | C780=True | D780=False | F780=22210710.0 | H780=1.0
+781: B781=True | C781=True | D781=False | F781=22603916.0 | H781=1.0
+782: B782=True | C782=True | D782=True | E782='V5292A' | H782=0.0
+783: E783='V5295A' | F783='72" v blade'
+784: B784=True | C784=True | D784=False | F784=22602882.0 | H784=1.0
+785: A785='CANOPY' | E785='V5293B' | F785='4 PT HITCH & POWER UNIT' | H785=0.0
+786: E786=0.0 | F786='RTV V-blade'
+787: B787=False | C787=False | D787=False | E787='V5296' | F787='66" SNOW BLOWER' | H787=1.0
+788: E788='V5299B' | F788='PTO DRIVE & K-CONNECT' | H788=0.0
+789: A789='PR1' | B789=True | C789=True | D789=False | E789='V6721' | F789='telematics harness rtv900/1100/1120/1140' | H789=3.0
+790: E790='WB10' | F790='Weight Bucket'
+791: B791=True | C791=True | D791=True | F791=2103667.0 | H791=1.0
+792: B792=True | C792=True | D792=True | F792=2103666.0 | H792=1.0
+793: E793='WC1503' | F793='Wood Chipper'
+794: B794=True | C794=True | D794=True | H794=0.0
+795: B795=True | C795=True | D795=False | E795='AP-BB3096' | F795='1170542K' | H795=1.0
+796: A796='Canopy ' | E796='AP-BR510' | F796='Hydraulic Breaker'
+797: A797='Canopy ' | B797=True | C797=True | D797=False | E797='R07P Breaker' | H797=1.0
+798: B798=True | C798=True | D798=False | E798='STB0554' | F798=2457042.0 | H798=1.0
+799: B799=True | C799=True | D799=False | E799='STB1596' | F799=2539894.0 | H799=1.0
+800: B800=True | C800=True | D800=False | F800=2539709.0 | H800=1.0
+801: B801=True | C801=True | D801=False | E801=32200.0 | F801='Spreader 250709301472' | H801=1.0
+802: A802='canopy' | B802=True | C802=True | D802=False | E802='35133-1' | F802='RTV MOUNT' | H802=1.0
+803: A803='I8' | B803=True | C803=True | D803=False | E803=35162.0 | H803=1.0
+804: B804=True | C804=True | D804=True | E804=77760.0 | F804="STRAIGHT BLADE 6'" | H804=0.0
+805: B805=True | C805=True | D805=False | E805=77765.0 | F805='BLADE ASSEMBLY' | H805=1.0
+806: A806='canopy' | B806=True | C806=True | D806=True | E806=77860.0 | F806='UTV STRAIGHT BIG BOX' | H806=0.0
+807: B807=True | C807=True | D807=True | E807=77865.0 | F807='RTV V- PLOW' | H807=0.0
+808: A808='canopy' | B808=True | C808=True | D808=True | E808='SP-225' | F808='ACCUSPREAD' | H808=0.0 | I808='skip'
+809: A809='Vidmar/parts' | B809=True | C809=True | D809=True | E809=84988.0 | F809='Shoe Assembly Kit' | H809=0.0
+810: A810='canopy ' | B810=True | C810=True | D810=False | E810=85219.0 | F810="POLY CUTTING EDGE 6'" | H810=1.0
+811: A811='Vidmar/parts' | B811=True | C811=True | D811=True | E811=85800.0 | F811='POWER GRIP CONTROL' | H811=0.0
+812: E812=103600.0 | F812='BRUSH CUTTER'
+813: E813='800045-KIT' | F813='BRUSH CUTTER COUPLER'
+814: B814=True | C814=True | D814=False | E814='WB306AN' | F814='Kx57 24" Frost Ripper' | H814=1.0 | L814='Serial: 175046-40120-1'
+815: B815=True | C815=True | D815=False | E815='317-095A' | F815='9X2 AUGER BIT' | H815=3.0
+816: B816=True | C816=True | D816=True | E816='317-098A' | F816='12X2 AUGER BIT' | H816=0.0
+817: B817=True | C817=True | D817=True | E817='317-266A' | F817='18x2 Hex Hub Rock Auger' | H817=0.0
+818: B818=False | C818=True | D818=False | E818='317-264A' | F818='12X2 ROCK AUGER ASSY' | H818=1.0
+819: B819=True | C819=True | D819=True | E819='M4029' | F819='BACKHOE MOUNTING KIT - M5' | H819=0.0
+820: B820=False | C820=True | D820=True | E820='76MHD185291' | F820='18" HD BUCKET' | H820=1.0 | L820='SN: 186652-80340-1'
+821: B821=False | C821=True | D821=True | E821='1MHD245292' | F821='24" HD BUCKET' | H821=1.0 | L821='SN: 186652-100380-1'

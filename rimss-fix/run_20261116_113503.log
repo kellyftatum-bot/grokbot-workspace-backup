@@ -1,0 +1,190 @@
+﻿2026-11-16 11:35:03.960 [INFO] ==== Odin RIMSS invoices start  DryRun=False MaxInvoices=0 RowSource=Ocr Scheduled=False Force=False PreflightOnly=False
+2026-11-16 11:35:04.012 [INFO] Invoice date overridden: 2026-11-13
+2026-11-16 11:35:04.023 [INFO] Target invoice date: Friday 2026-11-13 (typed into RIMSS as 11/13/2026). Output folder: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13
+2026-11-16 11:35:04.909 [INFO] RIMSS pid 18816: 'RIMSS.WinNetStar v8.0.0.1819     Enterprise:The Enterprise  Company:Sandy K LLC (2)  Location:Sandy (3)'
+2026-11-16 11:35:05.048 [INFO] Open RIMSS tabs: Customer Sales Report | RIMSS WinNetStar | Telephony
+2026-11-16 11:35:05.077 [INFO] Primary screen 1920x1080 (calibrated for 1920x1080 at 100% scaling). Idle for 304 s.
+2026-11-16 11:35:05.092 [INFO] RIMSS window: rect=(-8,-8)-(1928,1040) monitor=\\.\DISPLAY1 primary=True maximized=True minimized=False
+2026-11-16 11:35:35.440 [INFO] RIMSS window before run: rect=(-8,-8)-(1928,1040) monitor=\\.\DISPLAY1 primary=True maximized=True minimized=False
+2026-11-16 11:35:36.312 [INFO] Customer Sales Report is active (hwnd 3474078).
+2026-11-16 11:35:37.506 [INFO] Grid already shows all needed columns (layout 'Odin' or equivalent is active) - skipping the Layouts menu.
+2026-11-16 11:35:37.767 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261116_113537_527_report_before.png
+2026-11-16 11:35:37.804 [INFO] Period is already Custom.
+2026-11-16 11:35:37.823 [INFO] Click at 202,198 From date box
+2026-11-16 11:35:38.103 [INFO] Keys: ^a select From date
+2026-11-16 11:35:38.274 [INFO] Keys: 11/13/2026 From date
+2026-11-16 11:35:38.639 [INFO] Keys: {TAB} leave date box
+2026-11-16 11:35:39.247 [INFO] From date = 11/13/2026 (verified from the control)
+2026-11-16 11:35:39.253 [INFO] Click at 327,198 To date box
+2026-11-16 11:35:39.538 [INFO] Keys: ^a select To date
+2026-11-16 11:35:39.664 [INFO] Keys: 11/13/2026 To date
+2026-11-16 11:35:40.036 [INFO] Keys: {TAB} leave date box
+2026-11-16 11:35:40.636 [INFO] To date = 11/13/2026 (verified from the control)
+2026-11-16 11:35:40.646 [INFO] Click at 431,199 Fetch
+2026-11-16 11:35:44.247 [INFO] Fetch complete.
+2026-11-16 11:35:46.416 [INFO] All needed grid columns are visible (layout 'Odin' selected).
+2026-11-16 11:35:46.468 [INFO] Click at 46,317 Location auto-filter cell
+2026-11-16 11:35:46.809 [INFO] Keys: ^a select filter text
+2026-11-16 11:35:46.994 [INFO] Keys: Sandy store filter
+2026-11-16 11:35:47.306 [INFO] Keys: {ENTER} apply filter
+2026-11-16 11:35:49.942 [INFO] Click at 1560,317 Amount Account auto-filter cell
+2026-11-16 11:35:50.211 [INFO] Keys: ^a select filter text
+2026-11-16 11:35:50.337 [INFO] Keys: >=0.01 amount filter
+2026-11-16 11:35:50.616 [INFO] Keys: {ENTER} apply filter
+2026-11-16 11:35:53.422 [INFO] Filter panel: 'Invoice # Edt Filter' (amount filter recognised = False; visible rows 0, below $0.01: 0)
+2026-11-16 11:35:53.426 [INFO] Click at 1560,317 Amount Account auto-filter cell
+2026-11-16 11:35:53.670 [INFO] Keys: ^a select
+2026-11-16 11:35:53.794 [INFO] Keys: {DEL}{ENTER} clear typed text
+2026-11-16 11:35:54.934 [INFO] Click at 1198,317 Amount Account filter condition button
+2026-11-16 11:36:06.121 [INFO] Keys: {ESC} close condition menu
+2026-11-16 11:36:06.402 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261116_113606_213_amount_filter_not_verified.png
+2026-11-16 11:36:06.407 [INFO] Click at 1560,317 Amount Account auto-filter cell (clear)
+2026-11-16 11:36:06.673 [INFO] Keys: ^a select
+2026-11-16 11:36:06.796 [INFO] Keys: {DEL}{ENTER} clear amount filter
+2026-11-16 11:36:08.683 [INFO] Amount Account grid filter not confirmed - removed it; reading the full list and applying the Amount Account >= $0.01 rule in code (normal, nothing for Kelly to do).
+2026-11-16 11:36:09.629 [INFO] OCR page 0 : 27 rows, 27 new (total 27)
+2026-11-16 11:36:11.927 [INFO] Click at 269,901 focus grid on the last visible row (single click)
+2026-11-16 11:36:12.509 [INFO] Keys: {PGDN} next grid page
+2026-11-16 11:36:17.131 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261116_113616_921_grid_scroll_failed.png
+2026-11-16 11:36:17.168 [ERROR] ROW LIST MAY BE INCOMPLETE: the grid is full (27 rows on screen) but could not be scrolled, so rows below '1050838' were not read
+2026-11-16 11:36:17.199 [INFO] Rows read: 27 (saved to C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\work\rows_2026-11-13.csv; copy C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\rows_2026-11-13.csv)
+2026-11-16 11:36:18.046 [INFO] Cross-check OK (27 visible invoice numbers all in the list).
+2026-11-16 11:36:18.068 [INFO] 4 Sandy on-account rows for 11/13/2026 (23 other rows ignored: other stores, paid at the counter, zero/negative).
+2026-11-16 11:36:18.146 [INFO] Invoices to process now: 4
+2026-11-16 11:36:18.152 [INFO] ---- Invoice 1050839 (SKfWEST AIRLINES)
+2026-11-16 11:36:18.869 [INFO] Customer Sales Report is active (hwnd 3474078).
+2026-11-16 11:36:19.636 [INFO] Click at 269,331 Invoice # auto-filter cell
+2026-11-16 11:36:19.874 [INFO] Keys: ^a select filter text
+2026-11-16 11:36:20.001 [INFO] Keys: 1050839 invoice number filter
+2026-11-16 11:36:20.285 [INFO] Keys: {ENTER} apply filter
+2026-11-16 11:36:21.717 [INFO] Click (double) at 362,355 open invoice 1050839
+2026-11-16 11:36:23.813 [INFO] Opened 'POS Document - 323389'
+2026-11-16 11:36:25.096 [INFO] Invoice # verified (ocr): 1050839
+2026-11-16 11:36:25.235 [INFO] Click at 830,108 'Customer Master' sub-tab
+2026-11-16 11:36:35.348 [INFO] Customer Master: code='AIRL01' email='invoices@skywest.com' source='known AP list (config KnownApEmails: SKYWEST)' name='SKYWEST AIRLINES'
+2026-11-16 11:36:39.587 [INFO] Click at 50,109 'General' sub-tab
+2026-11-16 11:36:41.107 [INFO] Invoice toolbar Print at 288,83
+2026-11-16 11:36:41.111 [INFO] Click at 288,83 invoice Print menu
+2026-11-16 11:36:46.865 [INFO] Print menu item chosen: 'Document'
+2026-11-16 11:36:46.869 [INFO] Click at 326,108 Print > Document
+2026-11-16 11:36:49.592 [INFO] Window appeared: 'Print Now' [WindowsForms10.Window.208.app.0.3b93019_r7_ad1] 511x149 at 704,441
+2026-11-16 11:36:50.894 [INFO] Print Now: buttons=&Yes/&No text=Print Now Select 'Yes' to print &ecdy to your default printer or 'No' to view frie Print Preview.
+2026-11-16 11:36:50.912 [INFO] Click at 1000,564 'No' button in 'Print Now'
+2026-11-16 11:36:51.575 [INFO] Window appeared: 'Invoice' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 1936x1048 at -8,-8
+2026-11-16 11:36:53.557 [INFO] Preview shows the invoice number: True
+2026-11-16 11:36:53.796 [INFO] Click at 1242,97 Export To
+2026-11-16 11:37:04.511 [INFO] PDF File located relative to HTML File at 1290,134
+2026-11-16 11:37:04.515 [INFO] Click at 1290,134 PDF File
+2026-11-16 11:37:05.196 [INFO] Window appeared: 'PDF Export Options' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 345x567 at 787,232
+2026-11-16 11:37:05.212 [INFO] Click at 990,776 'OK' button in 'PDF Export Options'
+2026-11-16 11:37:06.288 [INFO] Window appeared: 'Save As' [#32770] 960x540 at 0,21
+2026-11-16 11:37:09.559 [INFO] Keys: ^a select file name
+2026-11-16 11:37:09.683 [INFO] Keys: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\SKYWEST AIRLINES SLC-1050839.pdf file name
+2026-11-16 11:37:13.620 [INFO] Save As file name set (Win32) to: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\SKYWEST AIRLINES SLC-1050839.pdf
+2026-11-16 11:37:14.190 [INFO] Window appeared: 'Export' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 255x149 at 832,441
+2026-11-16 11:37:14.195 [INFO] Click at 1000,564 'No' button in 'Export'
+2026-11-16 11:37:14.989 [INFO] Exported PDF -> C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\SKYWEST AIRLINES SLC-1050839.pdf (146496 bytes)
+2026-11-16 11:37:16.632 [INFO] ---- Invoice 1050835 (HADCO CONSTRUCTION INC)
+2026-11-16 11:37:17.577 [INFO] Customer Sales Report is active (hwnd 3474078).
+2026-11-16 11:37:17.959 [INFO] Click at 269,331 Invoice # auto-filter cell
+2026-11-16 11:37:18.217 [INFO] Keys: ^a select filter text
+2026-11-16 11:37:18.341 [INFO] Keys: 1050835 invoice number filter
+2026-11-16 11:37:18.618 [INFO] Keys: {ENTER} apply filter
+2026-11-16 11:37:19.971 [INFO] Click (double) at 362,355 open invoice 1050835
+2026-11-16 11:37:22.041 [INFO] Opened 'POS Document - 323352'
+2026-11-16 11:37:25.047 [INFO] Invoice # verified (ocr-line): Invoice e: 1050835
+2026-11-16 11:37:25.108 [INFO] Click at 830,108 'Customer Master' sub-tab
+2026-11-16 11:37:35.080 [INFO] Customer Master: code='HADC01' email='ap@hadcoconstruction.com' source='known AP list (config KnownApEmails: HADCO)' name='HADCO CONSTRUCTION INC'
+2026-11-16 11:37:39.277 [INFO] Click at 50,109 'General' sub-tab
+2026-11-16 11:37:40.790 [INFO] Invoice toolbar Print at 288,83
+2026-11-16 11:37:40.795 [INFO] Click at 288,83 invoice Print menu
+2026-11-16 11:37:46.513 [INFO] Print menu item chosen: 'Document'
+2026-11-16 11:37:46.519 [INFO] Click at 326,108 Print > Document
+2026-11-16 11:37:48.835 [INFO] Window appeared: 'Print Now' [WindowsForms10.Window.208.app.0.3b93019_r7_ad1] 511x149 at 704,441
+2026-11-16 11:37:50.076 [INFO] Print Now: buttons=&Yes/&No text=Print Now Select 'Yes' to print &ecdy to your default printer or 'No' to view frie Print Preview.
+2026-11-16 11:37:50.082 [INFO] Click at 1000,564 'No' button in 'Print Now'
+2026-11-16 11:37:50.727 [INFO] Window appeared: 'Invoice' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 1936x1048 at -8,-8
+2026-11-16 11:37:52.786 [INFO] Preview shows the invoice number: False
+2026-11-16 11:37:52.996 [INFO] Click at 1242,97 Export To
+2026-11-16 11:38:03.719 [INFO] PDF File located relative to HTML File at 1290,134
+2026-11-16 11:38:03.723 [INFO] Click at 1290,134 PDF File
+2026-11-16 11:38:04.392 [INFO] Window appeared: 'PDF Export Options' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 345x567 at 787,232
+2026-11-16 11:38:04.405 [INFO] Click at 990,776 'OK' button in 'PDF Export Options'
+2026-11-16 11:38:05.058 [INFO] Window appeared: 'Save As' [#32770] 960x540 at 0,21
+2026-11-16 11:38:08.727 [INFO] Keys: ^a select file name
+2026-11-16 11:38:08.866 [INFO] Keys: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\HADCO CONSTRUCTION INC SLC-1050835.pdf file name
+2026-11-16 11:38:13.178 [INFO] Save As file name set (Win32) to: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\HADCO CONSTRUCTION INC SLC-1050835.pdf
+2026-11-16 11:38:13.767 [INFO] Window appeared: 'Export' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 255x149 at 832,441
+2026-11-16 11:38:13.772 [INFO] Click at 1000,564 'No' button in 'Export'
+2026-11-16 11:38:14.542 [INFO] Exported PDF -> C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\HADCO CONSTRUCTION INC SLC-1050835.pdf (147879 bytes)
+2026-11-16 11:38:15.959 [INFO] ---- Invoice 1050836 (BOERBOOM CONSTRUCTION)
+2026-11-16 11:38:17.152 [INFO] Customer Sales Report is active (hwnd 3474078).
+2026-11-16 11:38:17.570 [INFO] Click at 269,331 Invoice # auto-filter cell
+2026-11-16 11:38:17.818 [INFO] Keys: ^a select filter text
+2026-11-16 11:38:17.943 [INFO] Keys: 1050836 invoice number filter
+2026-11-16 11:38:18.220 [INFO] Keys: {ENTER} apply filter
+2026-11-16 11:38:19.678 [INFO] Click (double) at 362,355 open invoice 1050836
+2026-11-16 11:38:21.391 [INFO] Opened 'POS Document - 323357'
+2026-11-16 11:38:24.199 [INFO] Invoice # verified (ocr-line): Invoice e: 1050836
+2026-11-16 11:38:24.248 [INFO] Click at 830,108 'Customer Master' sub-tab
+2026-11-16 11:38:34.053 [INFO] Customer Master: code='BOER00' email='office@boerboomconstruction.com' source='Customer Master (Business Email)' name='BOERBOOM CONSTRUCTION'
+2026-11-16 11:38:38.270 [INFO] Click at 50,109 'General' sub-tab
+2026-11-16 11:38:39.777 [INFO] Invoice toolbar Print at 288,83
+2026-11-16 11:38:39.781 [INFO] Click at 288,83 invoice Print menu
+2026-11-16 11:38:45.517 [INFO] Print menu item chosen: 'Document'
+2026-11-16 11:38:45.522 [INFO] Click at 326,108 Print > Document
+2026-11-16 11:38:47.843 [INFO] Window appeared: 'Print Now' [WindowsForms10.Window.208.app.0.3b93019_r7_ad1] 511x149 at 704,441
+2026-11-16 11:38:49.173 [INFO] Print Now: buttons=&Yes/&No text=Print Now Select 'Yes' to print &ecdy to your default printer or 'No' to view frie Print Preview.
+2026-11-16 11:38:49.180 [INFO] Click at 1000,564 'No' button in 'Print Now'
+2026-11-16 11:38:49.843 [INFO] Window appeared: 'Invoice' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 1936x1048 at -8,-8
+2026-11-16 11:38:52.186 [INFO] Preview shows the invoice number: True
+2026-11-16 11:38:52.410 [INFO] Click at 1242,97 Export To
+2026-11-16 11:39:03.238 [INFO] PDF File located relative to HTML File at 1290,134
+2026-11-16 11:39:03.242 [INFO] Click at 1290,134 PDF File
+2026-11-16 11:39:03.900 [INFO] Window appeared: 'PDF Export Options' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 345x567 at 787,232
+2026-11-16 11:39:03.915 [INFO] Click at 990,776 'OK' button in 'PDF Export Options'
+2026-11-16 11:39:04.566 [INFO] Window appeared: 'Save As' [#32770] 960x540 at 0,21
+2026-11-16 11:39:08.274 [INFO] Keys: ^a select file name
+2026-11-16 11:39:08.396 [INFO] Keys: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\BOERBOOM CONSTRUCTION SLC-1050836.pdf file name
+2026-11-16 11:39:12.709 [INFO] Save As file name set (Win32) to: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\BOERBOOM CONSTRUCTION SLC-1050836.pdf
+2026-11-16 11:39:13.229 [INFO] Window appeared: 'Export' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 255x149 at 832,441
+2026-11-16 11:39:13.233 [INFO] Click at 1000,564 'No' button in 'Export'
+2026-11-16 11:39:13.996 [INFO] Exported PDF -> C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\BOERBOOM CONSTRUCTION SLC-1050836.pdf (153501 bytes)
+2026-11-16 11:39:15.335 [INFO] ---- Invoice 1050838 (SKfWEST AIRLINES)
+2026-11-16 11:39:16.171 [INFO] Customer Sales Report is active (hwnd 3474078).
+2026-11-16 11:39:16.547 [INFO] Click at 269,331 Invoice # auto-filter cell
+2026-11-16 11:39:16.819 [INFO] Keys: ^a select filter text
+2026-11-16 11:39:16.944 [INFO] Keys: 1050838 invoice number filter
+2026-11-16 11:39:17.226 [INFO] Keys: {ENTER} apply filter
+2026-11-16 11:39:18.624 [INFO] Click (double) at 362,355 open invoice 1050838
+2026-11-16 11:39:20.842 [INFO] Opened 'POS Document - 323388'
+2026-11-16 11:39:23.868 [INFO] Invoice # verified (ocr-line): Invoice e: 1050838
+2026-11-16 11:39:23.925 [INFO] Click at 830,108 'Customer Master' sub-tab
+2026-11-16 11:39:33.791 [INFO] Customer Master: code='AIRL01' email='invoices@skywest.com' source='known AP list (config KnownApEmails: SKYWEST)' name='SKYWEST AIRLINES'
+2026-11-16 11:39:38.018 [INFO] Click at 50,109 'General' sub-tab
+2026-11-16 11:39:39.532 [INFO] Invoice toolbar Print at 288,83
+2026-11-16 11:39:39.542 [INFO] Click at 288,83 invoice Print menu
+2026-11-16 11:39:45.227 [INFO] Print menu item chosen: 'Document'
+2026-11-16 11:39:45.234 [INFO] Click at 326,108 Print > Document
+2026-11-16 11:39:47.544 [INFO] Window appeared: 'Print Now' [WindowsForms10.Window.208.app.0.3b93019_r7_ad1] 511x149 at 704,441
+2026-11-16 11:39:48.841 [INFO] Print Now: buttons=&Yes/&No text=Print Now Select 'Yes' to print &ecdy to your default printer or 'No' to view frie Print Preview.
+2026-11-16 11:39:48.847 [INFO] Click at 1000,564 'No' button in 'Print Now'
+2026-11-16 11:39:49.514 [INFO] Window appeared: 'Invoice' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 1936x1048 at -8,-8
+2026-11-16 11:39:51.551 [INFO] Preview shows the invoice number: True
+2026-11-16 11:39:51.785 [INFO] Click at 1242,97 Export To
+2026-11-16 11:40:03.133 [INFO] PDF File located relative to HTML File at 1290,134
+2026-11-16 11:40:03.138 [INFO] Click at 1290,134 PDF File
+2026-11-16 11:40:03.794 [INFO] Window appeared: 'PDF Export Options' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 345x567 at 787,232
+2026-11-16 11:40:03.813 [INFO] Click at 990,776 'OK' button in 'PDF Export Options'
+2026-11-16 11:40:04.875 [INFO] Window appeared: 'Save As' [#32770] 960x540 at 0,21
+2026-11-16 11:40:08.030 [INFO] Keys: ^a select file name
+2026-11-16 11:40:08.157 [INFO] Keys: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\SKYWEST AIRLINES SLC-1050838.pdf file name
+2026-11-16 11:40:12.115 [INFO] Save As file name set (Win32) to: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\SKYWEST AIRLINES SLC-1050838.pdf
+2026-11-16 11:40:12.662 [INFO] Window appeared: 'Export' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 255x149 at 832,441
+2026-11-16 11:40:12.668 [INFO] Click at 1000,564 'No' button in 'Export'
+2026-11-16 11:40:13.438 [INFO] Exported PDF -> C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\SKYWEST AIRLINES SLC-1050838.pdf (148128 bytes)
+2026-11-16 11:40:15.659 [INFO] Customer Sales Report is active (hwnd 3474078).
+2026-11-16 11:40:16.036 [INFO] Click at 269,331 Invoice # auto-filter cell (clear)
+2026-11-16 11:40:16.298 [INFO] Keys: ^a select filter text
+2026-11-16 11:40:16.430 [INFO] Keys: {DEL}{ENTER} clear invoice filter
+2026-11-16 11:40:16.579 [INFO] ==== DONE (Partial): 4 invoice(s) exported, 0 skipped, 0 error(s) for Fri 11/13. ROW LIST INCOMPLETE: the grid is full (27 rows on screen) but could not be scrolled, so rows below '1050838' were not read. Invoices further down the report may be missing - Kelly should check the report or rerun.

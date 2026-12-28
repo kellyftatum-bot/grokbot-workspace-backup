@@ -1,0 +1,84 @@
+import csv
+X="https://exa.ai/library/places?q="
+L=[
+("Zion Furniture & Upholstery","760 S 300 W, Salt Lake City, UT 84101","http://www.zionsfurniture.com/","801-328-0201","Outdated, non-mobile site","No viewport meta tag; footer reads 'Copyright © 2016 Zions Furniture'; WebStarts generator tag dated Jan 2018; 4 HTML tables in layout",X+"a911da7111cb5d97",
+ "Your site isn't built for phones","I looked at zionsfurniture.com and noticed it has no mobile viewport setting, so it shows as a shrunk desktop page on phones. The footer also still says © 2016. I build simple, phone-friendly sites for local shops and could refresh it while keeping your content. Open to a quick call?"),
+("Retro Realm Hair Studio","9066 Eli Mitchell Wy Suite 4, West Jordan, UT 84088","https://www.retrorealmhairstudio.com/ (listing booking link: saltvalleybarber.com)","951-961-0789","Broken booking link on listing","The booking/website link saltvalleybarber.com on the business listing now redirects to https://alhambrarestaurante.es/, an unrelated Spanish restaurant site",X+"5867c94b0a7a9578",
+ "Your booking link goes to a restaurant in Spain","Your listing's booking link, saltvalleybarber.com, now redirects to an unrelated Spanish restaurant site (alhambrarestaurante.es), so clients tapping \"Book\" land in the wrong place. I help local shops fix links like this and set up a clean booking page. Happy to point you to exactly what needs changing."),
+("Liberty Wells Barber Co.","1827 S 300 W, Salt Lake City, UT 84115","https://libertywellsbarberco.com/","801-649-9322","Broken SSL (security warning)","HTTPS certificate is issued for *.secureserversites.net, not libertywellsbarberco.com; curl fails with SSL error 60, so browsers show a 'not secure' warning","https://localitybiz.com/utah/barber-shop-in-salt-lake-city",
+ "Security warning on libertywellsbarberco.com","When I open libertywellsbarberco.com over https, the security certificate belongs to a different domain (secureserversites.net), so browsers warn visitors the site isn't secure. That can scare off new clients. It's usually a quick fix, and I'd be glad to sort it out or rebuild the site if you'd like."),
+("The Repair Pros","60 E 3750 S, South Salt Lake, UT 84115","https://therepairpros.com/","801-268-6868","Expired / mismatched SSL","HTTPS certificate is for *.hostingplatform.com (not therepairpros.com) and expired Jul 3, 2026; curl fails certificate verification","https://www.mapquest.com/us/utah/repair-pros-351702916",
+ "therepairpros.com shows a security error","I checked therepairpros.com and its security certificate is for a different domain and expired on July 3, 2026, so browsers warn people away before they see your services. I'm a local web builder and can get the certificate fixed or set up a fresh, mobile-friendly site. Want details?"),
+("Master AutoTech","1595 W 7800 S, West Jordan, UT 84088","https://westjordan.mastermuffler.net/","801-938-8034","Expired / mismatched SSL","Listed site westjordan.mastermuffler.net serves a certificate for *.hostingplatform.com that expired Sep 12, 2022; curl SSL error 60",X+"883d0a1a66cf1a77",
+ "Security error on your listed website","The website on your Google listing, westjordan.mastermuffler.net, uses a security certificate for another domain that expired in September 2022, so browsers flag it as unsafe. With your reviews, that's a lot of lost clicks. I can fix the certificate or build a simple site for the shop. Interested?"),
+("Service Auto Experts","1345 W 7800 S, West Jordan, UT 84088","http://www.serviceautoexperts.com/ (dead)","801-548-0606","Dead domain","serviceautoexperts.com and www.serviceautoexperts.com return NXDOMAIN (no DNS record) via Google DNS; site cannot load",X+"883d0a1a66cf1a77",
+ "serviceautoexperts.com isn't loading","The website on your listing, serviceautoexperts.com, doesn't load at all; the domain currently has no DNS record. Customers who click it from Google hit an error. I build simple, mobile-friendly sites for local shops and can help get a site back up quickly. Would that be useful?"),
+("Liberty Appliance","7787 S Allen St, Midvale, UT 84047","https://libertyapplianceservice.net/","801-888-3841","Site down (server error)","Homepage and /murray/ return HTTP 500 with a 'WordPress › Error' page stating Composer dependencies require PHP >= 8.3.0","https://libertyapplianceservice.net/murray/",
+ "Your website is showing an error page","Right now libertyapplianceservice.net returns a server error (HTTP 500) with a WordPress message about the PHP version, so visitors see an error instead of your services. This is usually a hosting or plugin mismatch. I can get it running again or rebuild it. Want me to take a look?"),
+("Steve's Broken Toys","6908 S Navigator Dr Suite 206, West Jordan, UT 84084","https://smallenginerepairwestjordan.com/","385-253-0707","Domain parked","Homepage redirects to /lander, a GoDaddy domain-parking page (wsimg parking-lander script); no business content","https://smallenginerepairwestjordan.com/",
+ "Your website is showing a parking page","smallenginerepairwestjordan.com currently redirects to a GoDaddy parking page instead of your shop info, so people searching for small engine repair don't see your services or hours. I build simple sites for local repair shops and can get a real page up. Would you like a quote?"),
+("Angelitos Mexican Restaurant","1625 W 700 N, Salt Lake City, UT 84116","http://angelitomexicanfood.wix.com/angelitos","801-410-8140","Broken website link","Listed URL returns HTTP 404 with page title 'ConnectYourDomain Error | Wix.com'",X+"c610ac55d0d72236",
+ "Your website link shows a Wix error","The website on your Google listing, angelitomexicanfood.wix.com/angelitos, returns a Wix \"ConnectYourDomain Error\" page, so people looking for your menu hit a dead end. I build simple, phone-friendly restaurant sites with menu and hours. Happy to help get one live."),
+("Studio Salons","8846 S Redwood Rd Fl 2, West Jordan, UT 84088","https://www.studionpsalon.com","801-558-5225","Expired website","Site returns HTTP 404 with page title 'Squarespace - Website Expired'",X+"5867c94b0a7a9578",
+ "studionpsalon.com has expired","The website on your listing, studionpsalon.com, shows a \"Squarespace - Website Expired\" page. Clients looking for stylists or booking info land on that instead. I build simple salon sites and can help restore it or set up something new. Want to talk it over?"),
+("Salt Lake Auto Collision","5142 W 700 S Unit 9, Salt Lake City, UT","https://saltlakeautocollision.com/ (dead)","801-882-5568","Dead domain","saltlakeautocollision.com returns NXDOMAIN (no DNS record) via Google DNS","https://exa.ai/library/places?q=87869594669fb288",
+ "saltlakeautocollision.com isn't loading","I tried saltlakeautocollision.com and the domain doesn't resolve, so anyone clicking through from a search gets an error. For a body shop, that's a missed estimate request. I build simple, mobile-friendly sites for local shops and can help get yours back online. Interested?"),
+("Llaneros Restaurant","8979 W Magna Main St, Magna, UT","https://www.llanerosrestaurantut.com/","385-384-4952","No working HTTPS","https:// connection fails (TLS 'wrong version number': port 443 serves plain HTTP), so the https link shown in search results errors out","https://www.llanerosrestaurantut.com/",
+ "Your website's secure link fails","The https address for llanerosrestaurantut.com fails to load because the site has no working security certificate, and modern browsers often try https first. Visitors may see an error instead of your menu. I can add a certificate or build a fresh site. Want details?"),
+("Gines Auto Service","4261 W 5415 S, Kearns, UT 84118","https://www.ginesautoservice.com/","801-966-6021","No mobile viewport","Homepage HTML contains no viewport meta tag, so phones render it at desktop width","https://www.ginesautoservice.com/",
+ "ginesautoservice.com on phones","I looked at ginesautoservice.com and the homepage has no mobile viewport setting, so on phones it renders like a shrunken desktop page. Most people searching for a mechanic are on their phone. I can make the site phone-friendly without changing your content. Open to a quick look?"),
+("Ladylash","9066 S 1510 W, West Jordan, UT 84088","none","801-514-6678","No website","Business listing shows phone and hours but no website URL",X+"5867c94b0a7a9578",
+ "A website for Ladylash","I noticed Ladylash's listing has your phone and hours but no website, so people who find you can't see services, prices, or booking. I build simple one-page sites for local salons with booking links. Would you be open to a quick chat about it?"),
+("Salon Mousse","7229 S 1300 W, West Jordan, UT 84084","none (Schedulicity booking page only)","801-255-6922","No website","Listing's only URL is a Schedulicity scheduling page (schedulicity.com/scheduling/SMX8SD); no business website",X+"5867c94b0a7a9578",
+ "A website for Salon Mousse","Your listing links only to a Schedulicity booking page, so there's no place to show your stylists, services, or photos. I build simple salon sites that keep Schedulicity booking built in. If that sounds useful, I'm happy to send a few ideas."),
+("Salon Edge","8846 S Redwood Rd Ste C206, West Jordan, UT 84088","none (Vagaro page only)","801-440-9308","No website","Listing's only URL is a Vagaro booking page (vagaro.com/salonedgeinc); no business website",X+"5867c94b0a7a9578",
+ "A website for Salon Edge","Salon Edge's listing points only to a Vagaro booking page, so there's no site of your own showing services and photos. I build simple salon websites that keep Vagaro booking connected. Would you like to see what that could look like?"),
+("Los Tapatios Taco Grill","120 N 900 W, Salt Lake City, UT 84116","none (Linktree only)","801-364-1794","No website","Listing's website is a Linktree page (linktr.ee/lostapatiostacogrill); no restaurant website",X+"c610ac55d0d72236",
+ "A website for Los Tapatios","Your listing points to a Linktree instead of a website, so there's no single page with your menu, hours, and location. I build simple, phone-friendly restaurant sites and can keep your current links. Would you be open to a quick chat?"),
+("El Tonga Taco","23 N 900 W, Salt Lake City, UT 84116","none (ola.click ordering page only)","385-580-6936","No website","Listing's only URL is an ola.click ordering page (el-tonga-tacos.ola.click); no restaurant website",X+"c610ac55d0d72236",
+ "A website for El Tonga Taco","Your listing links only to an ola.click ordering page, so there's no site showing your catering, menu, and story. I build simple restaurant sites that keep online ordering connected. Happy to share some ideas if that's useful."),
+("Jordan Cleaners","2787 W 7800 S, West Jordan, UT 84088","none","801-566-9410","No website","Business listing shows phone, hours and 184 reviews but no website","https://exa.ai/library/place/6d1j8z1q4dd",
+ "A website for Jordan Cleaners","I noticed Jordan Cleaners has strong reviews but no website on your listing, so people can't check services like alterations or pricing online. I build simple one-page sites for local shops. Would you be open to a quick conversation about it?"),
+("Premier Cleaners","7690 S Redwood Rd, West Jordan, UT 84084","https://premiercleanersutah.com/","801-255-7372","Site down","Returns HTTP 521 from Cloudflare (origin web server down), empty page; re-checked twice","https://exa.ai/library/place/t6fcyyx5zqy",
+ "premiercleanersutah.com is down","When I visit premiercleanersutah.com I get a Cloudflare 521 error, meaning the server behind it isn't responding, so customers see a blank error page. I'm a local web builder and can help get it back up or move it to reliable hosting. Want me to take a look?"),
+("Midvale Lock n Key","Midvale, UT 84047 (no street address listed)","https://midvale-locksmith.com/","801-285-9233","Outdated, non-mobile site","No viewport meta tag; layout built from 7 HTML tables including a fixed width=\"900\" table; footer 'Copyright ©2023'","https://midvale-locksmith.com/",
+ "midvale-locksmith.com on phones","I looked at midvale-locksmith.com and it's built on a fixed 900-pixel table layout with no mobile viewport, so on phones it's tiny and hard to tap. For a 24-hour locksmith, most calls come from phones. I can rebuild it to work cleanly on mobile. Interested?"),
+("Utah Handyman Pro LLC","not listed","https://utahhandymanpro.com/","801-656-8727","Site locked behind password","Homepage redirects to ?password-protected=login; visitors only see a password login screen",
+ "https://utahhandymanpro.com/",
+ "utahhandymanpro.com is password-locked","When I visit utahhandymanpro.com it redirects to a password login screen, so potential customers can't see your services. It looks like a password-protection plugin is still on. I can help turn it off safely or finish the site. Want a hand?"),
+]
+sig="\n\nKelly Ferguson\nFounder\nPatchWork"
+with open("leads-2026-10-12.csv","w",newline="") as f:
+    w=csv.writer(f); w.writerow(["name","address","site_url","contact","problem","evidence","source"])
+    for r in L: w.writerow(r[:7])
+md=["# Scout outreach drafts — 2026-10-12\n\nNOT SENT. For Kelly's review only.\n"]
+for i,r in enumerate(L,1):
+    body=f"Hi {r[0]} team,\n\n{r[8]}"+sig
+    wc=len(body.split()); assert wc<80,(r[0],wc)
+    md.append(f"## {i}. {r[0]}\n\n- **To:** {r[3]} (phone; no public email found)\n- **Subject:** {r[7]}\n- **Words:** {wc}\n\n```\n{body}\n```\n")
+open("drafts-2026-10-12.md","w").write("\n".join(md))
+S=[
+("Immaculate Auto Repair & Service","immaculateautomotive.com","Listed domain is parked (HTTP 445), but business has a working site at service.immaculateusedcars.com — site looks fine"),
+("Don Daniel's Mexican Grill & Cantina","tacosdanielutah.com","Listed domain is dead, but working Wix site at dondanielsmexicangrillutah.com — site looks fine"),
+("El Jaripeo Taco Truck (Rose Park)","eljaripeotacotruckrosepark.com","Secondary domain dead, primary rosepark.eljaripeo.com works — site looks fine"),
+("Guitar Czar","guitarczar.com","Copyright 2007-2022 and old index_htm.html URL, but has viewport; not clearly broken — looks fine"),
+("The Art Floral","theartfloral.com","HTTP 403 (bot block) — could not verify a problem"),
+("Jordan Landing Pediatric Dentistry","jlpediatricdentistry.com","HTTP 403 (bot block) — could not verify"),
+("Santo Taco","santotacos.com","HTTP 403 (bot block) — could not verify"),
+("Taylorsville Carpet Cleaning Experts","taylorsvillecarpetcleaningexperts.com","SiteGround captcha page — could not verify"),
+("TrueShield Pest Control","trueshieldpestcontrol.com","SiteGround captcha page — could not verify"),
+("Maya Signs","mayasigns.com","Could not parse response — could not verify"),
+("Poppies Bakery","none","No phone/email/address listed (Facebook only) — no contact info"),
+("Sweet Chimneys","none","No address listed — incomplete info"),
+]
+fine="m1autorepair.com ironhandgarage.com jpautomotiverepairs.com votiveupholstery.com jedsbarbershop.com slcbarbershop.com onthebladebarberco.com keepitproper.co bricksbarbershopslc.com ambrosiosbarbershop.com wardellupholstery.com sakanasushibar.com ocrabcajun.com enricosdeli.com carbmaster.com aceautoutah.com keemerplumbing.com integrityplumbingutah.com saltcityseamers.com sewandvac.com citywidevacuum.com saltlakecentralvac.com ironmountainengine.com copperhillspower.com saltlakejewelryrepair.com csswatches.com bennionjewelers.com primemachine.com highmarkmachining.com hsmachineinc.com mtjwelding.com trmachineslc.com doylesapplianceutah.com henries.com redhanger.com twigsflowerco.com bobslockshop.com glenskey.com jordanriverroofing.com prestoprint.com littlecritterslc.com barruspianos.com saltlakepianotekandtune.com tetonmusic.com dondanielsmexicangrillutah.com rosepark.eljaripeo.com elcabritoslc.com antojitosdonajulia.com kellieandcompany.com nailsloversalon.com designernailsutah.com tropicalnailsalon.com jjnailsnspa.com tireworldutah.com phenixsalonsutah.com marcelasuarezmakeup.com retrorealmhairstudio.com mrdrycleaners.com yandystudio.com mrlocksmithutah.com murrayglass.com robbinsupholstery.com millcreekplumbinginc.com".split()
+with open("skipped-2026-10-12.csv","w",newline="") as f:
+    w=csv.writer(f); w.writerow(["name_or_site","site_url","reason"])
+    for s in S: w.writerow(s)
+    for d in fine: w.writerow([d,"https://"+d,"Site loads over HTTPS with mobile viewport, no outdated markers found — looks fine"])
+with open("seen-businesses.csv","w",newline="") as f:
+    w=csv.writer(f); w.writerow(["name","site_or_address","first_seen","status"])
+    for r in L: w.writerow([r[0],r[2] if r[2]!="none" and not r[2].startswith("none") else r[1],"2026-10-12","qualified"])
+    for s in S: w.writerow([s[0],s[1],"2026-10-12","skipped"])
+    for d in fine: w.writerow([d,d,"2026-10-12","skipped"])
+print(len(L),len(S)+len(fine))

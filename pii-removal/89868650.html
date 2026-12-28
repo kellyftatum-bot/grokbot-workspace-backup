@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta name="robots" content="nofollow">
+   <title>Checking your browser</title>
+   <link rel="stylesheet" href="/sentinel/s.css"><meta name="sentinel-challenge" content="b2561612-5eaf-44b7-a19f-54109bc3d3b1.1793140707077.4.06d73e19ea19bcd95c724581876f1b2dba3c9affcbeb613ef1409ad43c0065ff"><script>window.onTurnstileReady=function(){window.dispatchEvent(new Event('sentinel:turnstile-ready'));};</script><script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileReady" async defer></script><script src="/sentinel/s.js" data-request-id="e770a68b0a4d4783ad49c091502ff704" data-session-id="b2561612-5eaf-44b7-a19f-54109bc3d3b1" data-mode="challenge:human" data-turnstile-site-key="0x4AAAAAACiKzu913X3aFRkP" data-turnstile-verify="/s/37d2885d202d70eb/t"></script><script src="/s/37d2885d202d70eb/b.js?v=56455ba56d26" data-ticket="b2561612-5eaf-44b7-a19f-54109bc3d3b1..17f00db2ecb84316b27a861952281aaa.1793142207077.eb10c5f37aca0664a9b6a574573fa1e1d061ef4d28d3f9ce3eb92df0ca583e72"></script>
+   <noscript><style>[class~="sentinel:content"] { display: none; }</style></noscript>
+</head>
+<body>
+   <main>
+      <noscript>
+         <div class="sentinel:accent"></div>
+
+         <h1>JavaScript Required</h1>
+         <p>Please enable JavaScript to continue.</p>
+      </noscript>
+
+      <div class="sentinel:content">
+         <div id="sentinel:accent"></div>
+
+         <h1 id="sentinel:title">Checking your browser</h1>
+         <p id="sentinel:message">This is an automated security check. Please wait while we verify your request.</p>
+
+         <div class="sentinel:challenge" aria-busy="true" hidden>
+            <output id="sentinel:announcement" aria-live="polite" aria-atomic="true"></output>
+
+            <div data-state="pending" class="sentinel:is-active" aria-hidden="false">
+               <div class="sentinel:spinner" aria-hidden="true"></div>
+               <p id="sentinel:step"></p>
+            </div>
+
+            <div data-state="captcha" aria-hidden="true">
+               <div id="sentinel:captcha" aria-label="Human verification"></div>
+            </div>
+
+            <div data-state="success" aria-hidden="true">
+               <div class="sentinel:badge" aria-hidden="true">
+                  <svg class="sentinel:verified-check" viewBox="0 0 24 24" fill="none" stroke="var(--sentinel-color-white)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                     <path d="M5 13l4 4L19 7"/>
+                  </svg>
+               </div>
+               <p>Redirecting…</p>
+            </div>
+
+            <div data-state="error" aria-hidden="true">
+               <div class="sentinel:badge" aria-hidden="true">
+                  <svg class="sentinel:failed-x" viewBox="0 0 24 24" fill="none" stroke="var(--sentinel-color-white)" stroke-width="3" stroke-linecap="round">
+                     <path d="M7 7l10 10"/>
+                     <path d="M17 7 7 17"/>
+                  </svg>
+               </div>
+
+               <p id="sentinel:reason"></p>
+
+               <button type="button" id="sentinel:retry">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                     <path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/>
+                  </svg>
+                  <span>Try again</span>
+               </button>
+            </div>
+         </div>
+      </div>
+   </main>
+
+   <footer>
+      <p>Request: <span>e770a68b0a4d4783ad49c091502ff704</span></p>
+      <p>Session: <span>b2561612-5eaf-44b7-a19f-54109bc3d3b1</span></p>
+   </footer>
+
+   <script>
+      sentinel.on ("notice", ({ display }) => sentinel.show ("notice", { display }));
+
+      sentinel.on ("verifying", ({ step, display }) => {
+         sentinel.show ("pending", { step, display });
+      });
+
+      sentinel.on ("captcha", ({ display, mount }) => {
+         sentinel.show ("captcha", { display });
+
+         const target = document.getElementById ("sentinel:captcha");
+
+         if (target) {
+            mount (target);
+         }
+      });
+
+      sentinel.on ("success", ({ display, next }) => {
+         sentinel.show ("success", { display });
+         window.setTimeout (next, 1000);
+      });
+
+      sentinel.on ("error", ({ reason, display }) => {
+         sentinel.show ("error", { reason, display });
+      });
+   </script>
+</body>
+</html>

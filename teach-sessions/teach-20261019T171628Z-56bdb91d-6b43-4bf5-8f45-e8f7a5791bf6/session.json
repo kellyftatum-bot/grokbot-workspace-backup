@@ -1,0 +1,9 @@
+{
+  "startedAt": "2026-10-19T17:16:28.129Z",
+  "display": ":33",
+  "maxDurationMs": 600000,
+  "videoPath": "/workspace/teach-sessions/teach-20261019T171628Z-56bdb91d-6b43-4bf5-8f45-e8f7a5791bf6/demo.mp4",
+  "ffmpegPid": 140351,
+  "endedAt": "2026-10-19T17:19:10.465Z",
+  "endReason": "stopped"
+}

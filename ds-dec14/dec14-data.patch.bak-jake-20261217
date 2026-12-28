@@ -1,0 +1,1069 @@
+diff --git a/app/county-prices/page.tsx b/app/county-prices/page.tsx
+index 7971b2b..f996124 100644
+--- a/app/county-prices/page.tsx
++++ b/app/county-prices/page.tsx
+@@ -20,7 +20,7 @@ export default function CountyPricesPage() {
+       </p>
+       <CountyPriceBrowser rows={data.contracts} />
+       <p className="muted">
+-        Newest rows checked Dec 7, 2026. Know of a public contract? <a href={`mailto:${CONTACT_EMAIL}`}>Send it to us</a> with a
++        Newest rows checked Dec 14, 2026. Know of a public contract? <a href={`mailto:${CONTACT_EMAIL}`}>Send it to us</a> with a
+         link to the record. The full file is also at <Link href="/county-prices.csv">/county-prices.csv</Link>.
+       </p>
+       <p className="muted">
+diff --git a/data/site.json b/data/site.json
+index 75976d6..0cb77fd 100644
+--- a/data/site.json
++++ b/data/site.json
+@@ -783,6 +783,70 @@
+       "cat": "AI transcription / digital evidence",
+       "date": "Feb 26, 2026",
+       "seatsText": "8 users"
++    },
++    {
++      "county": "Allegany County, NY",
++      "tool": "LexisNexis Prot\u00e9g\u00e9",
++      "amount": "Max $14,832 per year ($1,236/month)",
++      "term": "From execution through Jun 30, 2027 (2-year access)",
++      "src": "Resolution No. 306-25, adopted by roll call 14 ayes, 0 noes, 1 absent at the Jul 17, 2025 Board of Legislators regular session (2025 Legislative Board Minutes, PDF pp. 278-279); price and seats also in the Jul 17, 2025 board packet and the Jul 2, 2025 Public Safety memo",
++      "url": "https://www.alleganyco.gov/wp-content/uploads/2025-Legislative-Board-Minutes.pdf ; https://www.alleganyco.gov/wp-content/uploads/July-17-2025-Board-Packet-1.pdf",
++      "ver": true,
++      "annual": 14832,
++      "seats": 10,
++      "note": "Conflict Defender contract. Adoption confirmed Dec 14, 2026 in the official 2025 Legislative Board Minutes. The minutes set a maximum of $14,832 per year, from execution through June 30, 2027. Seats (5 attorney + 5 support) are from the board packet and committee memo. Funded by the DCJS Aid to Defense Discovery Grant.",
++      "caveat": "",
++      "cat": "Legal research",
++      "date": "Jul 17, 2025",
++      "seatsText": "5 attorney + 5 support licenses"
++    },
++    {
++      "county": "Bay County, MI",
++      "tool": "JusticeText",
++      "amount": "$7,600 per year (attorneys and support staff in both offices)",
++      "term": "Agreement approved Oct 20, 2026; Chairman may execute renewals for up to 5 years if funded in each year's budget",
++      "src": "Resolution No. 2026-196, Oct 20, 2026 Board of Commissioners agenda packet (agenda p. 28); adopted 7-0 by voice vote per the Oct 20, 2026 minutes (in the Nov 17, 2026 board packet, minutes p. 100)",
++      "url": "https://www.baycountymi.gov/Documents/BOC/Agendas/10-20-26%20Board%20Agenda.pdf ; https://www.baycountymi.gov/11-17-26%20Board%20Agenda.pdf",
++      "ver": true,
++      "annual": 7600,
++      "seats": null,
++      "note": "Department of Criminal Defense and Public Defender's Office. Paid from the Michigan Indigent Defense Commission (MIDC) renewal grant; no General Fund money. Both PDFs are scanned images.",
++      "caveat": "",
++      "cat": "AI transcription / digital evidence",
++      "date": "Oct 20, 2026",
++      "seatsText": "Not stated (attorneys and support staff in both offices)"
++    },
++    {
++      "county": "City of Jacksonville / Duval County, FL",
++      "tool": "JusticeText",
++      "amount": "$60,000 (annual site-license renewal)",
++      "term": "Annual renewal (PO dated Nov 16, 2026); prior identical $60,000 renewals Nov 6, 2025 and Sep 10, 2024",
++      "src": "City of Jacksonville single-source purchase order list: PO 717640-27 \"Renewal of Site License to JusticeText\" $60,000.00 (also PO 700882-26 and 681999-24 at $60,000)",
++      "url": "https://jaxprocure.coj.net/",
++      "ver": true,
++      "annual": 60000,
++      "seats": null,
++      "note": "Price and date are from the city's own procurement record. The PO does not name the agency. Only the vendor says it is the 4th Judicial Circuit Public Defender (80 attorneys, per vendor): https://justicetext.substack.com/p/justicetext-update-112124-a-massive",
++      "caveat": "Price and date are from the city's own procurement record. The PO does not name the agency. Only the vendor says it is the 4th Judicial Circuit Public Defender (80 attorneys, per vendor): https://justicetext.substack.com/p/justicetext-update-112124-a-massive",
++      "cat": "AI transcription / digital evidence",
++      "date": "Nov 16, 2026",
++      "seatsText": "Not stated in PO (vendor reported 80 attorneys at kickoff)"
++    },
++    {
++      "county": "Schoharie County, NY",
++      "tool": "JusticeText",
++      "amount": "Price not stated; minutes say \"No County cost\"",
++      "term": "Renewal; term not stated",
++      "src": "Board of Supervisors 11th Regular Meeting minutes, Nov 20, 2026, Motion #305 (Leavitt/Youmans), voice vote carried (approval only; no price)",
++      "url": "https://schohariecounty-ny.gov/11202026%20%2011th%20Regular%20Board%20Meeting.pdf",
++      "ver": false,
++      "annual": null,
++      "seats": null,
++      "note": "Approval only. The minutes record the approval but state no price and name no agency. Left out of the yearly comparison and the verified-price count.",
++      "caveat": "",
++      "cat": "AI transcription / digital evidence",
++      "date": "Nov 20, 2026",
++      "seatsText": "Not stated"
+     }
+   ],
+   "tools": [
+@@ -795,9 +859,9 @@
+       "publicPricing": "Defender $65/attorney/mo (20 GB video, 3 GB audio, 10 GB docs per month); Litigator $200/attorney/mo; Lead Counsel $800/attorney/mo; overage video/audio $5/GB, documents $10/GB; annual billing = two months free; 7-day free trial (card required)",
+       "cjisNote": "Privacy policy (Sep 24, 2026) says customer content is never used to train AI models and subprocessors are contractually barred; states Advocate does not currently hold SOC 2, ISO 27001 or similar certification. CJIS addressed only in its Terms (sec. 19.7), not stated as compliant",
+       "pricingSource": "https://theadvocate.ai/pricing ; https://theadvocate.ai/privacy",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -810,9 +874,9 @@
+       "publicPricing": "Not published; demo required",
+       "cjisNote": "Reviews phone extractions, call detail records, body cam/CCTV, jail calls and emails into a cited chronology and contradiction report; founders are former Cellebrite leaders. Cloud or fully on-premises deployment; case-isolated; encrypted in transit and at rest; data not used to train shared models. CJIS/SOC 2 not stated",
+       "pricingSource": "https://alarion.ai/ ; https://alarion.ai/security.html",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -825,9 +889,9 @@
+       "publicPricing": "Quote / check site (see county contracts). Brief One for Justice (AI summaries and key moments) is offered to public defenders; price not published",
+       "cjisNote": "States Axon maintains CJIS and FedRAMP certifications",
+       "pricingSource": "https://www.axon.com/products/justice ; https://www.axon.com/newsroom/announcements/axon-brief-one-justice",
+-      "urlStatus": "403 to bots 2026-12-07 (site up in browser)",
++      "urlStatus": "403 to bots (loads in browser) 2026-12-14",
+       "cjisStated": true,
+-      "lastChecked": "2026-11-30",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -840,9 +904,9 @@
+       "publicPricing": "Quote / check site",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "UC Berkeley library (secondary)",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -855,9 +919,9 @@
+       "publicPricing": "First 3 videos free (no card); Basic $45/attorney/mo (20 hrs / 30 videos); Advanced $85/attorney/mo (40 hrs / 60 videos); billed monthly; bundle pricing for firms and PD offices of 5+ attorneys",
+       "cjisNote": "States encrypted vault (in transit and at rest), signed links expiring within 1 hour, SHA-256 chain-of-custody log, footage never used to train models (Anthropic + Deepgram with training opt-out), hosted on SOC 2 Type II audited providers (Brady itself not stated as certified). CJIS not stated",
+       "pricingSource": "https://bradyai.app/ ; https://bradyai.app/security",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -870,9 +934,9 @@
+       "publicPricing": "$150/mo per attorney billed annually ($1,800/yr); Enterprise (implementation, firm instances) by quote",
+       "cjisNote": "States SOC 2 Type II and HIPAA-compliant. CJIS not stated",
+       "pricingSource": "https://briefpoint.ai/pricing",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -885,9 +949,9 @@
+       "publicPricing": "Solo $49/mo ($490/yr), Pro $99/mo ($990/yr); Vendor founding offer: first 500 Pro seats $69/mo locked; 30-day trial, no card",
+       "cjisNote": "Local-first (SQLCipher, no vendor copy unless sync is on). CJIS not stated",
+       "pricingSource": "https://casedesk.law/pricing",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -900,9 +964,9 @@
+       "publicPricing": "Solo $49.99/mo; Practice $199.99/mo (up to 5 attorneys); Firm $599.99/mo (up to 25); Enterprise custom; plus $10/GB processed (each plan includes $100 of processing); first case up to 2.5 GB free",
+       "cjisNote": "States per-tenant AWS KMS encryption, US-only data (us-east-1), immutable audit log, BAA on request, and declines prosecuting-agency accounts. Says it holds no certifications yet. CJIS not stated",
+       "pricingSource": "https://www.caseflow.me/pricing ; https://www.caseflow.me/security",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -915,9 +979,9 @@
+       "publicPricing": "Pay as you go, no subscription or seat fee: legal summaries $25; medical summaries $25 + $0.01/page (cap $100); transcript outputs $5 each. Source plans from $500/mo. Para plans from $20/mo; the Para pricing page also lists Standard $20/seat/mo and Pro $100/seat/mo",
+       "cjisNote": "SOC 2 Type II; HIPAA; AES-256; states data never used for training. CJIS not stated",
+       "pricingSource": "https://casemark.com/pricing ; https://casemark.com/pricing?product=para ; https://casemark.com/security",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -930,9 +994,9 @@
+       "publicPricing": "Solo $24/mo, Firm $54/mo, Practice $124/mo, Enterprise $249/mo billed yearly; $49/$109/$249/$498 billed monthly",
+       "cjisNote": "States queries are not used to train a product for others. CJIS not stated",
+       "pricingSource": "https://casesearch.ai/pricing",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -945,9 +1009,9 @@
+       "publicPricing": "Solo $44/mo ($42/mo annual), 1 user, 20 AI credits; Firm $199/mo ($183 annual), up to 5 users, 50 credits; Practice $629/mo ($583 annual), up to 20 users, 200 credits; Enterprise custom; free trial, no card. (Pricing-page FAQ uses older plan names and credit counts; confirm with vendor)",
+       "cjisNote": "Case management with CaseCam body-cam Q&A (answers cite timestamps) and deposition summarizer; says footage stored in US regions only and never used to train or fine-tune models. CJIS not stated",
+       "pricingSource": "https://casesuite.ai/pricing ; https://casesuite.ai/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -960,9 +1024,9 @@
+       "publicPricing": "From $49/user/mo (Starter); Core, Signature and Elite plans via sales quote",
+       "cjisNote": "States SOC 2 Type II certified, encryption in transit and at rest, and that firm data is never used for AI training. CJIS not stated",
+       "pricingSource": "https://www.clio.com/pricing/ ; https://www.clio.com/blog/cliocon-2026-highlights/",
+-      "urlStatus": "403 to bots 2026-12-07 (site up in browser)",
++      "urlStatus": "403 to bots (loads in browser) 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -975,9 +1039,9 @@
+       "publicPricing": "Quote / check site",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -990,9 +1054,9 @@
+       "publicPricing": "Not published (single matter, monthly Firm, Custom for public defender offices)",
+       "cjisNote": "Defense-only. States case data is stored in Texas on Azure, that its AI runs on models it hosts in that environment, and that offices can import from TechShare. SOC 2 in progress. CJIS not stated",
+       "pricingSource": "https://coherence.legal/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1005,9 +1069,24 @@
+       "publicPricing": "$29.99/device/mo after 7-day free trial; Teams/Enterprise pricing on request",
+       "cjisNote": "Desktop app (Windows/macOS); states all detection, redaction and anonymization run on-device and documents are never transmitted. CJIS not stated",
+       "pricingSource": "https://conseal.ai/pricing ; https://conseal.ai/privacy",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
++      "cjisStated": false,
++      "lastChecked": "2026-12-14",
++      "hasPublicPrice": true,
++      "featured": false
++    },
++    {
++      "slug": "crimson-blaze-texas-trial-strategist",
++      "name": "Crimson Blaze Texas Trial Strategist",
++      "url": "https://crimsonblazelegaltech.com/",
++      "category": "ai-drafting",
++      "rawCategory": "Judge analytics + motion/brief/writ drafting (Texas)",
++      "publicPricing": "Trial tier (case analysis where available, Motion Library, statute/case-law search, AI Secretary): $399/mo in Potter/Randall counties, $249/mo elsewhere; Appellate tier (Rule 38.1 Brief Builder, Art. 11.07 Writ Builder, research, AI Secretary): $449/mo any county; Bundle: $549/mo Potter/Randall, $499/mo elsewhere; annual prepay saves 15%. Founding/Charter Bundle for first 25 Texas attorneys: $299/mo (first 10), $349/mo (next 15), admin-granted",
++      "cjisNote": "Defense only: registrations manually verified, prosecutors and law enforcement barred. Case portal described as an encrypted, attorney-specific repository. Judge Intelligence covers Potter and Randall counties only so far; drafting/research statewide. SOC 2 and CJIS not stated. Launched statewide Nov 2026",
++      "pricingSource": "https://crimsonblazelegaltech.com/ (Pricing section)",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1020,9 +1099,9 @@
+       "publicPricing": "Quote / check site (tiered by active caseload; public defender offices on Enterprise plan)",
+       "cjisNote": "States SOC 2 Type 2 is in progress. CJIS not stated",
+       "pricingSource": "https://crosslogicintel.com/pricing/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1032,13 +1111,13 @@
+       "url": "https://www.deliberately.ai/practice-areas/criminal-law",
+       "category": "ai-legal-assistants",
+       "rawCategory": "Criminal defense research assistant",
+-      "publicPricing": "Not published; free trial, no card",
++      "publicPricing": "Usage-based, billed per active matter: from $45/mo per active matter, capped at $135/mo per matter; quiet matters (no AI activity that month) $5/mo; first matter free for its first month; unlimited users; month to month, no minimum",
+       "cjisNote": "Has a Vanta trust center; no SOC 2 claim on its security page. CJIS not stated",
+-      "pricingSource": "https://www.deliberately.ai/practice-areas/criminal-law",
+-      "urlStatus": "200 OK 2026-12-07",
++      "pricingSource": "https://www.deliberately.ai/pricing ; https://www.deliberately.ai/practice-areas/criminal-law",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
+-      "hasPublicPrice": false,
++      "lastChecked": "2026-12-14",
++      "hasPublicPrice": true,
+       "featured": false
+     },
+     {
+@@ -1050,9 +1129,9 @@
+       "publicPricing": "Free $0; Hobbyist $16, Creator $24, Business $50 per person/mo billed annually ($24, $35, $65 billed monthly)",
+       "cjisNote": "States SOC 2 Type II; training opt-out on enterprise. CJIS not stated",
+       "pricingSource": "https://www.descript.com/pricing",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1065,9 +1144,9 @@
+       "publicPricing": "Quote",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1077,12 +1156,12 @@
+       "url": "https://discorev.com/",
+       "category": "ediscovery",
+       "rawCategory": "Criminal eDiscovery",
+-      "publicPricing": "Credit-based monthly plans: Solo $100/mo (2,000 credits), Practice $250 (6,000), Firm $500 (14,000), Firm Plus $1,000 (33,000); credit packs 1,000 for $50; new firms get 2,000 join credits (worth $100) and half price for the first 3 paid months. Closed beta for Florida criminal-defense firms (invite required)",
++      "publicPricing": "Credit-based monthly plans: Solo $100/mo (2,000 credits), Practice $250 (6,000), Firm $500 (14,000), Firm Plus $1,000 (33,000); credit packs 1,000 for $50, 2,500 for $125, 5,000 for $250 (pack credits expire after 12 months); new firms get 2,000 join credits (worth $100) and half price for the first 3 paid months. Closed beta for Florida criminal-defense firms (invite required)",
+       "cjisNote": "Reads discovery from a connected Box folder (originals untouched; stores cloud copies and results); firm workspace with per-case access; says evidence/results not used to train AI models. Reads Cellebrite extractions, body cam, jail calls. No SOC 2 or CJIS claim. Joule Studios LLC (Fort Lauderdale). Not affiliated with DISCO",
+       "pricingSource": "https://app.discorev.com/billing-policy ; https://discorev.com/security/ ; https://discorev.com/about/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1095,9 +1174,9 @@
+       "publicPricing": "Quote",
+       "cjisNote": "States encryption in transit and at rest, MFA, SSO. CJIS not stated",
+       "pricingSource": "https://www.everlaw.com/security/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1110,12 +1189,27 @@
+       "publicPricing": "Solo $39/user/mo (15 media hrs); Firm $99/user/mo, 2-seat min (60 hrs); PD Office $750/attorney/yr (100 hrs); overage $4/$3/$2.50 per hr; 7-day free trial",
+       "cjisNote": "States originals are immutable, full audit trail, signed expiring media links, and that case data is never used to train models. CJIS not stated",
+       "pricingSource": "https://evidencecopilot.com/pricing ; https://evidencecopilot.com/security",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
++    {
++      "slug": "exculpata",
++      "name": "Exculpata",
++      "url": "https://github.com/Exculpata/exculpata",
++      "category": "ediscovery",
++      "rawCategory": "AI discovery review (open source, self-hosted)",
++      "publicPricing": "Free and open source (Apache-2.0); self-hosted; no paid tier listed",
++      "cjisNote": "Local-first: runs offline on a laptop or as a self-hosted multi-user Docker stack; an outside model API (e.g., OpenAI) is used only if the operator connects one, with a per-matter grant required before matter text is sent. Community beta (v0.1.0-beta.1): the project says to evaluate with synthetic material only and that it is not production-certified for confidential casework. Includes Brady/Giglio disclosure review and offline courtroom binder export. CJIS/SOC 2 not applicable/not stated",
++      "pricingSource": "https://github.com/Exculpata/exculpata (README, license)",
++      "urlStatus": "200 OK 2026-12-14",
++      "cjisStated": false,
++      "lastChecked": "2026-12-14",
++      "hasPublicPrice": false,
++      "featured": false
++    },
+     {
+       "slug": "fastcase-vlex",
+       "name": "Fastcase (vLex)",
+@@ -1125,9 +1219,9 @@
+       "publicPricing": "Free with many state bar memberships",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "owlesq.com (secondary)",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1140,9 +1234,9 @@
+       "publicPricing": "Quote",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1155,9 +1249,9 @@
+       "publicPricing": "Public Defender pilot: 6 months free, then $49/seat/mo or $41/mo billed annually ($490/yr); Solo $149/mo or $124/mo billed annually ($1,490/yr); Firm (up to 10 users) $399/mo or $333/mo billed annually ($3,990/yr); all plans include a 30-day free trial",
+       "cjisNote": "States 100% on-device processing, zero cloud API calls, air-gapped mode. CJIS not stated",
+       "pricingSource": "https://framecounsel.com/pricing ; https://framecounsel.com/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1170,9 +1264,9 @@
+       "publicPricing": "Enterprise quote",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1185,9 +1279,9 @@
+       "publicPricing": "Quote / check site (see county contracts)",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1200,9 +1294,9 @@
+       "publicPricing": "Quote",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1215,9 +1309,9 @@
+       "publicPricing": "No public price; see county contracts",
+       "cjisNote": "Not stated on public homepage (security page 404)",
+       "pricingSource": "https://www.justicetext.com/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1230,9 +1324,9 @@
+       "publicPricing": "Quote",
+       "cjisNote": "States SOC 2 Type II, CJIS, NIST compliance; AWS GovCloud option",
+       "pricingSource": "https://www.legalserver.org/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": true,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1245,9 +1339,9 @@
+       "publicPricing": "$200/attorney/mo, paralegal included, unlimited cases; AI processing about $5 per 1,000 pages; storage $0.024/GB/mo; recordings, phone extractions, and AI search billed per use (rates not listed); month to month. Started in construction and commercial litigation",
+       "cjisNote": "States it never trains AI models on customer documents, and that its AI-provider agreements bar training on that data. CJIS not stated",
+       "pricingSource": "https://www.legatiai.com/criminal-defense ; https://legatiai.com/pricing ; https://www.legatiai.com/security",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1260,9 +1354,9 @@
+       "publicPricing": "Lexis+ Essential from $114/mo (3-yr), $152 on 1-yr",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "casesearch.ai (secondary)",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1275,9 +1369,9 @@
+       "publicPricing": "Quote / check site",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1290,9 +1384,9 @@
+       "publicPricing": "Not published. Vendor offers a $50,000 Public Defense Grant covering one year of the platform for eligible public defender offices",
+       "cjisNote": "States case files are stored on AWS infrastructure that meets the FBI CJIS 6.0.0 Security Policy; FIPS 140-3 encryption at rest and in transit; SOC 2 Type II report on request",
+       "pricingSource": "https://www.longeye.com/public-defense-grant",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": true,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1305,9 +1399,9 @@
+       "publicPricing": "Quote / check site",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "UC Berkeley library (secondary)",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1320,9 +1414,9 @@
+       "publicPricing": "Basic $60, Pro $120, Advanced $150 /user/mo billed monthly ($50/$100/$130 billed annually)",
+       "cjisNote": "States 256-bit AES at rest, SSL in transit. CJIS not stated",
+       "pricingSource": "https://www.mycase.com/pricing/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1335,9 +1429,9 @@
+       "publicPricing": "Free Basic; Pro $16.99/user/mo monthly or $8.33 billed annually; Business $30/user/mo monthly or $19.99 billed annually (first-time promos also shown)",
+       "cjisNote": "AES-256, TLS; HIPAA add-on on Enterprise. CJIS not stated",
+       "pricingSource": "https://otter.ai/pricing",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1348,11 +1442,11 @@
+       "category": "crimmigration",
+       "rawCategory": "Crimmigration / immigration-consequences research",
+       "publicPricing": "$29/seat/mo or $299/seat/yr; 14-day free trial (card required); firms pay the same per person; users who joined before Nov 1, 2026 keep $25/mo",
+-      "cjisNote": "Immigration law library and citator used inside Claude/ChatGPT via MCP; includes 48 state criminal codes and 489,000+ state criminal-statute opinions for Padilla/plea-consequence analysis. States query text not stored, no training on customer data; SOC 2 Type I readiness in progress, not certified. CJIS not stated. Formerly BIA Edge",
+-      "pricingSource": "https://passimai.com/pricing.html ; https://passimai.com/about.html",
+-      "urlStatus": "200 OK 2026-12-07",
++      "cjisNote": "Immigration law library and citator used inside Claude/ChatGPT via MCP; includes full criminal code text for 46 states (Arkansas, Georgia, Mississippi and Tennessee are directory entries only) and 494,000+ state criminal-statute opinions for Padilla/plea-consequence analysis. States query text not stored, no training on customer data; SOC 2 Type I readiness in progress, not certified. CJIS not stated. Formerly BIA Edge",
++      "pricingSource": "https://passimai.com/pricing.html ; https://passimai.com/about.html ; https://passimai.com/library.html",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1365,9 +1459,9 @@
+       "publicPricing": "$499/user/mo or $2,999/user/yr",
+       "cjisNote": "States SOC 2, ISO 27001, HIPAA. CJIS not stated",
+       "pricingSource": "https://www.paxton.ai/pricing",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1380,9 +1474,9 @@
+       "publicPricing": "Solo $59, Essential $79, Business $99, Business Pro $124 /user/mo monthly ($49/$69/$89/$114 annual)",
+       "cjisNote": "States 256-bit encryption. CJIS not stated",
+       "pricingSource": "https://www.practicepanther.com/pricing/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1395,9 +1489,9 @@
+       "publicPricing": "Free (official site: no fees, contracts or setup). California prison-sentence database for resentencing and Racial Justice Act review",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "https://getredo.io/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1410,9 +1504,9 @@
+       "publicPricing": "Personal $12/editor/mo and Professional $40/editor/mo (annual billing saves 20%); Enterprise seat-based plans from $75/editor/mo, plus project- and utilization-based pricing",
+       "cjisNote": "SOC 2 Type II certified; HIPAA-compliant transcription available. CJIS not stated",
+       "pricingSource": "https://reduct.video/pricing ; https://reduct.video/security",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1425,9 +1519,9 @@
+       "publicPricing": "Solo $129/mo (100 AI credits); Solo Pro $299/mo (350 AI credits); Firm $699/mo (1,000 AI credits); Large Firm $1,499/mo (3,000 AI credits). Digital Evidence on every plan at $0.25 per minute of footage, billed by use. 7-day free trial, card on file",
+       "cjisNote": "States SOC 2 compliant. CJIS not stated",
+       "pricingSource": "https://www.regulalegal.com/pricing ; https://www.regulalegal.com/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1440,9 +1534,9 @@
+       "publicPricing": "Quote",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1455,9 +1549,9 @@
+       "publicPricing": "Essentials $29.99/seat/mo ($25.49 annual); Pro $59.99 ($47.99 annual); human $1.99/min; legal transcripts from $2.25/page",
+       "cjisNote": "Security page states CJIS, HIPAA, SOC 2 Type II compliance; CJIS listed on the custom \"Unlimited\" plan",
+       "pricingSource": "https://www.rev.com/pricing ; https://www.rev.com/security",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": true,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1470,9 +1564,9 @@
+       "publicPricing": "Essentials $59, Pro $95, Premier $115, Elite $145 /user/mo (annual). Note: same page FAQ says plans start at $49/user/mo billed annually; confirm with vendor",
+       "cjisNote": "Not stated on pricing page",
+       "pricingSource": "https://www.rocketmatter.com/pricing/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1485,9 +1579,9 @@
+       "publicPricing": "U.S.: Student $29.90/mo, Standard $39.90, Ultra $69.90 (6-mo $149.50/$199.50/$349.50; annual $239.20/$319.20/$559.20) + tax; 7-day trial",
+       "cjisNote": "States it does not train on firm data. CJIS not stated",
+       "pricingSource": "https://rulex.org/united-states ; https://rulex.org/united-states/guides/criminal-defense-lawyers-legal-ai",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1500,9 +1594,9 @@
+       "publicPricing": "Federal sentencing analytics. Sentence Intelligence Report from $399 ($299 for CJA counsel and Federal Defenders); subscription $399/mo for up to 3 reports. Products page lists some reports at $899, so confirm with vendor",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "https://www.sentencingstats.com/ ; https://www.sentencingstats.com/products/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1515,9 +1609,9 @@
+       "publicPricing": "Per-firm quote",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "owlesq.com (secondary)",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1530,9 +1624,9 @@
+       "publicPricing": "Pay as you go $10/hr; Core $25/mo ($275/yr); Advanced $50/mo ($550/yr); Pro $80/mo ($880/yr); extra seats +$25/mo",
+       "cjisNote": "States SOC 2 Type 2, HIPAA, encrypted storage. CJIS not stated",
+       "pricingSource": "https://sonix.ai/pricing",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false,
+       "affiliateUrl": "https://sonix.ai/invite/bndbyvv"
+@@ -1546,9 +1640,9 @@
+       "publicPricing": "Custom pricing per team member (not published; book a demo); 7-day free trial",
+       "cjisNote": "States SOC 2 Type II, GDPR, CCPA and Zero Data Retention agreements preventing training use. CJIS not stated",
+       "pricingSource": "https://spellbook.com/pricing",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1561,9 +1655,9 @@
+       "publicPricing": "Custom pricing (not published; demo required)",
+       "cjisNote": "CJIS not stated",
+       "pricingSource": "https://www.trialkit.ai/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     },
+@@ -1576,9 +1670,9 @@
+       "publicPricing": "From ~$65/mo",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "owlesq.com (secondary)",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1591,9 +1685,9 @@
+       "publicPricing": "From $107.25/mo one state (3-yr term), $132 on 1-yr",
+       "cjisNote": "Not stated in source",
+       "pricingSource": "casesearch.ai (secondary)",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-11-09",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": true,
+       "featured": false
+     },
+@@ -1606,9 +1700,9 @@
+       "publicPricing": "No vendor list price published (see county contracts for a per-user rate)",
+       "cjisNote": "Describes \"Secure GenAI\" integration. CJIS not stated",
+       "pricingSource": "https://zls.app/",
+-      "urlStatus": "200 OK 2026-12-07",
++      "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+-      "lastChecked": "2026-12-07",
++      "lastChecked": "2026-12-14",
+       "hasPublicPrice": false,
+       "featured": false
+     }
+diff --git a/lib/data.ts b/lib/data.ts
+index d3b5055..960f5e5 100644
+--- a/lib/data.ts
++++ b/lib/data.ts
+@@ -3,8 +3,8 @@ import { SITE_URL } from "./site-url";
+ import type { Category, Contract, SiteData, Tool } from "./types";
+ 
+ export { SITE_URL };
+-export const DATA_AS_OF = "Dec 7, 2026";
+-export const DATA_AS_OF_ISO = "2026-12-07";
++export const DATA_AS_OF = "Dec 14, 2026";
++export const DATA_AS_OF_ISO = "2026-12-14";
+ export const CONTACT_EMAIL = "defensestack@agentmail.to";
+ export const PUBLIC_RECORD_NOTE = "Public-record data, not legal advice.";
+ 
+diff --git a/public/county-prices.csv b/public/county-prices.csv
+index 52e660c..44e8610 100644
+--- a/public/county-prices.csv
++++ b/public/county-prices.csv
+@@ -49,3 +49,7 @@ county,tool,category,amount,term,seats,date,source,source_url,verification_statu
+ North Carolina IDS (statewide),Axon Justice,AI transcription / digital evidence,"About $70/person/month, up from $15/person/month in 2022","Rate reported in commission minutes, not a contract","500-user request unfunded; 1,100 prosecutors licensed","Nov 21, 2025","IDS Commission meeting minutes, Nov 21, 2025; FY25 annual report",https://www.ncids.org/wp-content/uploads/2026/03/05_2025-11-21_Commission_Meeting_Minutes.pdf ; https://www.ncids.org/wp-content/uploads/2026/03/IDS_Annual_Report_FY25_2026_03_15.pdf,Verified (primary record),,"Not an executed statewide contract. The Nov 21, 2025 minutes say IDS negotiated Axon licenses to about $70 per person per month, from $15 in 2022, at parity with the prosecutor rate. Full licensing for all public defender offices would be about $600,000 per year, so licenses are distributed selectively. The FY25 report requests $530,000 recurring for 500 users. It says there was no FY2025-27 biennial budget, that this request will be resubmitted, and that public defenders lack equivalent access due to funding constraints. It also says all 1,100 North Carolina prosecutors have Axon Justice licenses. Per-person rate and unfunded request, so left out of the yearly comparison.","Rate reported in commission minutes, not a contract.","Not legal advice. Prices change. Confirm with the vendor and the source record before relying on them. Nothing in this file is a recommendation. Public-record data, not legal advice."
+ "Napa County, CA",Axon Justice Premier Plus,AI transcription / digital evidence,"$548,460 over 10 years; $161.00 per user per month net (list $178.89) × 28 users (year 1 $52,557.06 including $7,500 deployment, rising to $64,130.26 in year 10)",Aug 2026 to Jul 2036,28 users,"Jul 28, 2026","Board of Supervisors consent item 5X, File 26-1479, Agreement A-270108B, passed 4-0 on Jul 28, 2026",https://napa.legistar.com/View.ashx?M=M&ID=1366516&GUID=EB447727-C0EA-4B5C-A97A-00958345355C ; https://napa.legistar.com/View.ashx?M=F&ID=15710437&GUID=F7EB9E16-4739-47FB-A3C9-0690236FE3E1,Verified (primary record),,"Public Defender contract. Highest per-user Axon price in this directory (Shasta Premier Plus is $148.25). Year 1 is $52,557.06 including $7,500 deployment, rising to $64,130.26 in year 10. The bundle lists Axon Brief One for Justice (AI summaries), auto-transcribe, redaction assistant and the discovery module. Agreement A-270108B, File 26-1479. The 10-year total and the per-user rate are both stated; year 1 includes deployment and later years rise, so this row is left out of the yearly comparison.",,"Not legal advice. Prices change. Confirm with the vendor and the source record before relying on them. Nothing in this file is a recommendation. Public-record data, not legal advice."
+ "Cortland County, NY",Axon Justice Premier Plus,AI transcription / digital evidence,"$72,229.60 for 5 years, prepaid in one Jan 2026 invoice; $145.27 per user per month net (list $161.41; unbundled $264.74) × 8 users = $69,729.60, plus a $2,500 Fast Pass (list $5,000)",Jan 2026 to Dec 2030 (60 months),8 users,"Feb 26, 2026","Legislature Resolution No. 41-26, adopted 16-0 on Feb 26, 2026 (session minutes); Axon quote Q-764579-45974MK (issued Nov 13, 2025) in the Feb 12, 2026 Judiciary & Public Safety Committee agenda packet","https://cortlandcony.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4378,plainText=false) ; https://cortlandcony.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=240,plainText=false)",Verified (primary record),,"Public Defender contract. The bundle lists Axon Brief One for Justice (AI summaries), auto-transcribe, the redaction assistant, the discovery module and Investigate Pro. Paid in a single Jan 2026 invoice; funded by the state DCJS State's Aid to Defense for Discovery Reform grant. The 5-year total is prepaid and covers the bundle plus the Fast Pass, so this row is left out of the yearly comparison.",,"Not legal advice. Prices change. Confirm with the vendor and the source record before relying on them. Nothing in this file is a recommendation. Public-record data, not legal advice."
++"Allegany County, NY",LexisNexis Protégé,Legal research,"Max $14,832 per year ($1,236/month)","From execution through Jun 30, 2027 (2-year access)",5 attorney + 5 support licenses,"Jul 17, 2025","Resolution No. 306-25, adopted by roll call 14 ayes, 0 noes, 1 absent at the Jul 17, 2025 Board of Legislators regular session (2025 Legislative Board Minutes, PDF pp. 278-279); price and seats also in the Jul 17, 2025 board packet and the Jul 2, 2025 Public Safety memo",https://www.alleganyco.gov/wp-content/uploads/2025-Legislative-Board-Minutes.pdf ; https://www.alleganyco.gov/wp-content/uploads/July-17-2025-Board-Packet-1.pdf,Verified (primary record),14832,"Conflict Defender contract. Adoption confirmed Dec 14, 2026 in the official 2025 Legislative Board Minutes. The minutes set a maximum of $14,832 per year, from execution through June 30, 2027. Seats (5 attorney + 5 support) are from the board packet and committee memo. Funded by the DCJS Aid to Defense Discovery Grant.",,"Not legal advice. Prices change. Confirm with the vendor and the source record before relying on them. Nothing in this file is a recommendation. Public-record data, not legal advice."
++"Bay County, MI",JusticeText,AI transcription / digital evidence,"$7,600 per year (attorneys and support staff in both offices)","Agreement approved Oct 20, 2026; Chairman may execute renewals for up to 5 years if funded in each year's budget",Not stated (attorneys and support staff in both offices),"Oct 20, 2026","Resolution No. 2026-196, Oct 20, 2026 Board of Commissioners agenda packet (agenda p. 28); adopted 7-0 by voice vote per the Oct 20, 2026 minutes (in the Nov 17, 2026 board packet, minutes p. 100)",https://www.baycountymi.gov/Documents/BOC/Agendas/10-20-26%20Board%20Agenda.pdf ; https://www.baycountymi.gov/11-17-26%20Board%20Agenda.pdf,Verified (primary record),7600,Department of Criminal Defense and Public Defender's Office. Paid from the Michigan Indigent Defense Commission (MIDC) renewal grant; no General Fund money. Both PDFs are scanned images.,,"Not legal advice. Prices change. Confirm with the vendor and the source record before relying on them. Nothing in this file is a recommendation. Public-record data, not legal advice."
++"City of Jacksonville / Duval County, FL",JusticeText,AI transcription / digital evidence,"$60,000 (annual site-license renewal)","Annual renewal (PO dated Nov 16, 2026); prior identical $60,000 renewals Nov 6, 2025 and Sep 10, 2024",Not stated in PO (vendor reported 80 attorneys at kickoff),"Nov 16, 2026","City of Jacksonville single-source purchase order list: PO 717640-27 ""Renewal of Site License to JusticeText"" $60,000.00 (also PO 700882-26 and 681999-24 at $60,000)",https://jaxprocure.coj.net/,Verified (primary record),60000,"Price and date are from the city's own procurement record. The PO does not name the agency. Only the vendor says it is the 4th Judicial Circuit Public Defender (80 attorneys, per vendor): https://justicetext.substack.com/p/justicetext-update-112124-a-massive","Price and date are from the city's own procurement record. The PO does not name the agency. Only the vendor says it is the 4th Judicial Circuit Public Defender (80 attorneys, per vendor): https://justicetext.substack.com/p/justicetext-update-112124-a-massive","Not legal advice. Prices change. Confirm with the vendor and the source record before relying on them. Nothing in this file is a recommendation. Public-record data, not legal advice."
++"Schoharie County, NY",JusticeText,AI transcription / digital evidence,"Price not stated; minutes say ""No County cost""",Renewal; term not stated,Not stated,"Nov 20, 2026","Board of Supervisors 11th Regular Meeting minutes, Nov 20, 2026, Motion #305 (Leavitt/Youmans), voice vote carried (approval only; no price)",https://schohariecounty-ny.gov/11202026%20%2011th%20Regular%20Board%20Meeting.pdf,Not primary-verified,,Approval only. The minutes record the approval but state no price and name no agency. Left out of the yearly comparison and the verified-price count.,,"Not legal advice. Prices change. Confirm with the vendor and the source record before relying on them. Nothing in this file is a recommendation. Public-record data, not legal advice."
+diff --git a/tests/site.test.ts b/tests/site.test.ts
+index dddafdf..04401cb 100644
+--- a/tests/site.test.ts
++++ b/tests/site.test.ts
+@@ -61,8 +61,8 @@ test("calculator matches published contract math", () => {
+   });
+   assert.equal(justiceText.empty, false);
+   if (justiceText.empty) return;
+-  assert.equal(justiceText.comparableCount, 8);
+-  assert.equal(justiceText.min, 13500);
++  assert.equal(justiceText.comparableCount, 10);
++  assert.equal(justiceText.min, 7600);
+   assert.equal(justiceText.max, 175000);
+   assert.equal(justiceText.median, 50000);
+   assert.equal(justiceText.perSeat.length, 2);
+@@ -83,7 +83,7 @@ test("calculator matches published contract math", () => {
+   assert.equal(unverified.empty, false);
+   if (!unverified.empty) {
+     assert.ok(unverified.rows.some((row) => row.ver === false));
+-    assert.equal(unverified.rows.filter((row) => !row.ver).length, 4);
++    assert.equal(unverified.rows.filter((row) => !row.ver).length, 5);
+     assert.equal(unverified.rows.filter((row) => row.annual !== null).length, unverified.comparableCount);
+   }
+ });
+@@ -121,23 +121,24 @@ test("indexable descriptions are unique and self-canonical paths are apex-relati
+ });
+ 
+ test("Nov 9 contract file is merged without dropping older primary rows", () => {
+-  assert.equal(DATA_AS_OF, "Dec 7, 2026");
+-  assert.equal(data.tools.length, 55);
+-  assert.equal(data.contracts.length, 49);
+-  assert.equal(data.contracts.filter((row) => row.ver).length, 45);
++  assert.equal(DATA_AS_OF, "Dec 14, 2026");
++  assert.equal(data.tools.length, 57);
++  assert.equal(data.contracts.length, 53);
++  assert.equal(data.contracts.filter((row) => row.ver).length, 48);
+   const unverified = data.contracts.filter((row) => !row.ver).map((row) => row.county);
+   assert.deepEqual(unverified, [
+     "Cumberland County, PA",
+     "Cumberland County, PA",
+     "McLean County, IL",
+     "Blair County, PA",
++    "Schoharie County, NY",
+   ]);
+   const legati = data.tools.find((tool) => tool.slug === "legati-ai");
+   assert.ok(legati);
+   assert.equal(legati.featured, false);
+   assert.equal(legati.spotlight, undefined);
+   assert.equal(legati.cjisStated, false);
+-  assert.equal(legati.lastChecked, "2026-12-07");
++  assert.equal(legati.lastChecked, "2026-12-14");
+   assert.match(legati.publicPricing, /\$200\/attorney\/mo/);
+   assert.match(legati.publicPricing, /unlimited cases/);
+   assert.match(legati.publicPricing, /month to month/);
+@@ -155,7 +156,7 @@ test("Nov 9 contract file is merged without dropping older primary rows", () =>
+   assert.ok(frame);
+   assert.match(frame.publicPricing, /\$399\/mo/);
+   assert.match(frame.publicPricing, /\$333\/mo billed annually \(\$3,990\/yr\)/);
+-  assert.equal(frame.lastChecked, "2026-12-07");
++  assert.equal(frame.lastChecked, "2026-12-14");
+   assert.match(frame.publicPricing, /\$41\/mo billed annually \(\$490\/yr\)/);
+   assert.match(frame.publicPricing, /\$124\/mo billed annually \(\$1,490\/yr\)/);
+   const casemark = data.tools.find((tool) => tool.slug === "casemark");
+@@ -164,7 +165,7 @@ test("Nov 9 contract file is merged without dropping older primary rows", () =>
+   assert.match(casemark.publicPricing, /no subscription or seat fee/);
+   assert.match(casemark.publicPricing, /transcript outputs \$5 each/);
+   assert.doesNotMatch(casemark.publicPricing, /\$5\/hr/);
+-  assert.equal(casemark.lastChecked, "2026-12-07");
++  assert.equal(casemark.lastChecked, "2026-12-14");
+   assert.equal(casemark.featured, false);
+   const regula = data.tools.find((tool) => tool.slug === "regula");
+   assert.ok(regula);
+@@ -179,7 +180,7 @@ test("Nov 9 contract file is merged without dropping older primary rows", () =>
+   assert.doesNotMatch(regula.publicPricing, /CamBrief/);
+   assert.doesNotMatch(regula.publicPricing, /no card/);
+   assert.doesNotMatch(regula.publicPricing, /20 new cases/);
+-  assert.equal(regula.lastChecked, "2026-12-07");
++  assert.equal(regula.lastChecked, "2026-12-14");
+   assert.match(regula.pricingSource, /regulalegal\.com\/pricing/);
+   assert.match(regula.cjisNote, /SOC 2 compliant/);
+   assert.equal(regula.cjisStated, false);
+@@ -215,7 +216,7 @@ test("Nov 9 contract file is merged without dropping older primary rows", () =>
+   assert.match(northCarolina.amount, /\$70\/person\/month/);
+   assert.equal(
+     data.contracts.some((row) => /allegany/i.test(row.county)),
+-    false,
++    true,
+   );
+   assert.equal(
+     data.contracts.some((row) => /st\.\s*clair/i.test(row.county)),
+@@ -247,8 +248,9 @@ test("Nov 9 contract file is merged without dropping older primary rows", () =>
+   assert.ok(deliberately);
+   assert.equal(deliberately.featured, false);
+   assert.equal(deliberately.spotlight, undefined);
+-  assert.equal(deliberately.hasPublicPrice, false);
+-  assert.match(deliberately.publicPricing, /Not published/);
++  assert.equal(deliberately.hasPublicPrice, true);
++  assert.match(deliberately.publicPricing, /\$45\/mo per active matter/);
++  assert.match(deliberately.publicPricing, /capped at \$135\/mo per matter/);
+   assert.match(deliberately.pricingSource, /deliberately\.ai\/practice-areas\/criminal-law/);
+   const napa = data.contracts.find((row) => row.county === "Napa County, CA");
+   assert.ok(napa);
+@@ -430,10 +432,10 @@ test("site copy avoids the banned descriptor", () => {
+ 
+ 
+ test("Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Briefpoint notes, list-vs-net, lastmod", () => {
+-  assert.equal(DATA_AS_OF, "Dec 7, 2026");
+-  assert.equal(data.tools.length, 55);
+-  assert.equal(data.contracts.length, 49);
+-  assert.equal(data.contracts.filter((row) => row.ver).length, 45);
++  assert.equal(DATA_AS_OF, "Dec 14, 2026");
++  assert.equal(data.tools.length, 57);
++  assert.equal(data.contracts.length, 53);
++  assert.equal(data.contracts.filter((row) => row.ver).length, 48);
+ 
+   for (const [slug, name] of [
+     ["discorev", "DiscoRev"],
+@@ -446,7 +448,7 @@ test("Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Bri
+     assert.equal(tool.featured, false);
+     assert.equal(tool.spotlight, undefined);
+     assert.equal(tool.cjisStated, false);
+-    assert.equal(tool.lastChecked, "2026-12-07");
++    assert.equal(tool.lastChecked, "2026-12-14");
+     assert.match(tool.url, /^https:\/\//);
+     assert.match(tool.pricingSource, /^https:\/\//);
+   }
+@@ -497,12 +499,117 @@ test("Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Bri
+   for (const slug of ["discorev", "casesuite-ai-casecam", "alarion"]) {
+     const entry = byUrl.get(`https://defensestackhq.com/tools/${slug}/`);
+     assert.ok(entry, slug);
+-    assert.equal(entry.lastModified, "2026-12-07");
++    assert.equal(entry.lastModified, "2026-12-14");
+   }
+-  assert.equal(byUrl.get("https://defensestackhq.com/county-prices/")?.lastModified, "2026-12-07");
++  assert.equal(byUrl.get("https://defensestackhq.com/county-prices/")?.lastModified, "2026-12-14");
+   assert.equal(byUrl.get("https://defensestackhq.com/privacy/")?.lastModified, undefined);
+ 
+   const page = readFileSync("app/county-prices/page.tsx", "utf8");
+   assert.match(page, /Cortland County \$145\.27 Premier Plus/);
+   assert.match(page, /net is 10% below list/);
+ });
++
++test("Dec 14 weekly data: two new tools, Bay County, Jacksonville, Allegany and Schoharie contracts, Deliberately.ai price, Passim AI correction, lastmod", () => {
++  assert.equal(DATA_AS_OF, "Dec 14, 2026");
++  assert.equal(data.tools.length, 57);
++  assert.equal(data.contracts.length, 53);
++  assert.equal(data.contracts.filter((row) => row.ver).length, 48);
++
++  for (const [slug, name] of [
++    ["crimson-blaze-texas-trial-strategist", "Crimson Blaze Texas Trial Strategist"],
++    ["exculpata", "Exculpata"],
++  ]) {
++    const tool = data.tools.find((item) => item.slug === slug);
++    assert.ok(tool, slug);
++    assert.equal(tool.name, name);
++    assert.equal(tool.featured, false);
++    assert.equal(tool.spotlight, undefined);
++    assert.equal(tool.cjisStated, false);
++    assert.equal(tool.lastChecked, "2026-12-14");
++    assert.match(tool.url, /^https:\/\//);
++    assert.match(tool.pricingSource, /^https:\/\//);
++  }
++  const crimson = data.tools.find((tool) => tool.slug === "crimson-blaze-texas-trial-strategist")!;
++  assert.equal(crimson.hasPublicPrice, true);
++  assert.match(crimson.publicPricing, /\$399\/mo in Potter\/Randall/);
++  assert.match(crimson.publicPricing, /\$249\/mo elsewhere/);
++  assert.match(crimson.publicPricing, /Appellate tier .*\$449\/mo/);
++  assert.match(crimson.pricingSource, /crimsonblazelegaltech\.com/);
++  const exculpata = data.tools.find((tool) => tool.slug === "exculpata")!;
++  assert.match(exculpata.publicPricing, /Free and open source/);
++  assert.match(exculpata.cjisNote, /Community beta/);
++  assert.match(exculpata.cjisNote, /synthetic material only/);
++  assert.match(exculpata.cjisNote, /not production-certified for confidential casework/);
++
++  const deliberately = data.tools.find((tool) => tool.slug === "deliberately-ai")!;
++  assert.equal(deliberately.hasPublicPrice, true);
++  assert.match(deliberately.publicPricing, /\$45\/mo per active matter/);
++  assert.match(deliberately.publicPricing, /capped at \$135\/mo per matter/);
++  assert.doesNotMatch(deliberately.publicPricing, /Not published/);
++  assert.match(deliberately.pricingSource, /deliberately\.ai\/pricing/);
++
++  const discorev = data.tools.find((tool) => tool.slug === "discorev")!;
++  assert.match(discorev.publicPricing, /2,500 for \$125, 5,000 for \$250/);
++
++  const passim = data.tools.find((tool) => tool.slug === "passim-ai")!;
++  assert.match(
++    passim.cjisNote,
++    /full criminal code text for 46 states \(Arkansas, Georgia, Mississippi and Tennessee are directory entries only\)/,
++  );
++  assert.match(passim.cjisNote, /494,000\+ state criminal-statute opinions/);
++  assert.doesNotMatch(passim.cjisNote, /48 state criminal codes|489,000/);
++  assert.match(passim.pricingSource, /passimai\.com\/library\.html/);
++  assert.doesNotMatch(JSON.stringify(data), /48 state criminal codes|489,000\+/);
++
++  const bay = data.contracts.find((row) => row.county === "Bay County, MI");
++  assert.ok(bay);
++  assert.equal(bay.tool, "JusticeText");
++  assert.equal(bay.ver, true);
++  assert.equal(bay.annual, 7600);
++  assert.match(bay.amount, /\$7,600 per year/);
++  assert.match(bay.src, /2026-196/);
++  assert.match(bay.url, /10-20-26%20Board%20Agenda\.pdf/);
++
++  const jacksonville = data.contracts.find((row) => /Jacksonville/.test(row.county));
++  assert.ok(jacksonville);
++  assert.equal(jacksonville.tool, "JusticeText");
++  assert.equal(jacksonville.ver, true);
++  assert.equal(jacksonville.annual, 60000);
++  assert.match(jacksonville.amount, /\$60,000/);
++  assert.match(jacksonville.src, /PO 717640-27/);
++  assert.match(jacksonville.note, /PO does not name the agency/);
++  assert.match(jacksonville.note, /Only the vendor says it is the 4th Judicial Circuit Public Defender/);
++  assert.equal(jacksonville.caveat, jacksonville.note);
++
++  const allegany = data.contracts.find((row) => row.county === "Allegany County, NY");
++  assert.ok(allegany);
++  assert.equal(allegany.ver, true);
++  assert.equal(allegany.annual, 14832);
++  assert.match(allegany.src, /306-25/);
++  assert.match(allegany.amount, /\$14,832 per year/);
++
++  const schoharie = data.contracts.find((row) => row.county === "Schoharie County, NY");
++  assert.ok(schoharie);
++  assert.equal(schoharie.ver, false);
++  assert.equal(schoharie.annual, null);
++  assert.match(schoharie.note, /Approval only/);
++  assert.match(schoharie.src, /Motion #305/);
++  assert.match(schoharie.src, /approval only/);
++
++  assert.equal(data.contracts.some((row) => /st\.\s*clair/i.test(row.county)), false);
++  assert.equal(data.contracts.some((row) => /jefferson county, ny/i.test(row.county)), false);
++
++  const entries = sitemap();
++  const byUrl = new Map(entries.map((entry) => [entry.url, entry]));
++  for (const slug of ["crimson-blaze-texas-trial-strategist", "exculpata", "passim-ai", "deliberately-ai"]) {
++    const entry = byUrl.get(`https://defensestackhq.com/tools/${slug}/`);
++    assert.ok(entry, slug);
++    assert.equal(entry.lastModified, "2026-12-14");
++  }
++  assert.equal(byUrl.get("https://defensestackhq.com/county-prices/")?.lastModified, "2026-12-14");
++  assert.equal(byUrl.get("https://defensestackhq.com/")?.lastModified, "2026-12-14");
++  assert.equal(byUrl.get("https://defensestackhq.com/privacy/")?.lastModified, undefined);
++
++  const page = readFileSync("app/county-prices/page.tsx", "utf8");
++  assert.match(page, /Newest rows checked Dec 14, 2026/);
++});

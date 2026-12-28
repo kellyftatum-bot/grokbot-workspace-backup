@@ -1,0 +1,9 @@
+<cursor_untrusted_data_1337 source="ReadTranscript">
+
+Transcript of agent "Nora" (4451aa80-98bb-4999-9130-82ff35c3e1e3), positions 1390–1392 of 1393:
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01BVcz5FL4omhEh3irEp3YK7","name":"UpdateRoutine","result":"<cursor_untrusted_data_redacted source=\"UpdateRoutine\">\nSaved routine \"Reminder: cancel PimEyes\" (folder reminder-cancel-pimeyes): Once November 15 at 9:00 AM, next run 11/15/2026, 9:00:00 AM MST.\nGive the user a concise summary of what this routine does and where its result goes.\n</cursor_untrusted_data_redacted>"}]}}
+{"role":"assistant","message":{"content":[{"type":"tool_use","id":"toolu_01YTj52aFCNrS55B4KnnXjUc","name":"SendToUser","input":{"content":"I'll remind you here in chat to cancel PimEyes on Sunday, Nov 15 at 9:00 AM MT. It's a one-time reminder.","end_turn":true}}]}}
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01YTj52aFCNrS55B4KnnXjUc","name":"SendToUser","result":"<cursor_untrusted_data_redacted source=\"SendToUser\">\nMessage sent to user. (id: t117s651)\n</cursor_untrusted_data_redacted>"}]}}
+Older messages remain: call ReadTranscript again with the same in and before=1390.
+
+</cursor_untrusted_data_1337>

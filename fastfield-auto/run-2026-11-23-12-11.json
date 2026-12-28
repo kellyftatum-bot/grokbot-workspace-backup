@@ -1,0 +1,31 @@
+{
+  "run": "2026-11-23T12:11-07:00",
+  "account": "kelly@bec1.com",
+  "query": "from:noreply@fastfieldforms.com in:inbox has:attachment",
+  "result": "filed",
+  "inbox_found": 1,
+  "filed": [
+    {
+      "messageId": "1a209a76d37f23f9",
+      "subject": "Machine Movement",
+      "date": "2026-11-23T18:24:56Z",
+      "filename": "Sandy,B7800,62005,Bucket$subform_1$.pdf",
+      "uploaded_as": "Sandy,B7800,62005,Bucket$subform_1$.pdf",
+      "size": 513583,
+      "driveId": "1TVTNRdebD7GkljwJbdlG4pbwC2ALJboE",
+      "driveLink": "https://drive.google.com/file/d/1TVTNRdebD7GkljwJbdlG4pbwC2ALJboE/view?usp=drivesdk",
+      "reason": "new"
+    }
+  ],
+  "archived": [
+    "1a209a76d37f23f9"
+  ],
+  "labelsAfter": {
+    "1a209a76d37f23f9": [
+      "CATEGORY_PERSONAL",
+      "Label_1566026761478409666"
+    ]
+  },
+  "remaining_inbox": 0,
+  "notify_user": false
+}

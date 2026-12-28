@@ -1,0 +1,92 @@
+﻿2026-11-17 11:35:02.074 [INFO] ==== Odin RIMSS invoices start  DryRun=False MaxInvoices=0 RowSource=Ocr Scheduled=False Force=False PreflightOnly=False
+2026-11-17 11:35:02.086 [INFO] Invoice date overridden: 2026-11-13
+2026-11-17 11:35:02.097 [INFO] Target invoice date: Friday 2026-11-13 (typed into RIMSS as 11/13/2026). Output folder: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13
+2026-11-17 11:35:02.347 [INFO] Loaded existing manifest with 4 rows (resume mode).
+2026-11-17 11:35:02.410 [INFO] RIMSS pid 18816: 'RIMSS.WinNetStar v8.0.0.1819     Enterprise:The Enterprise  Company:Sandy K LLC (2)  Location:Sandy (3)'
+2026-11-17 11:35:02.483 [INFO] Open RIMSS tabs: Customer Sales Report | RIMSS WinNetStar | Telephony
+2026-11-17 11:35:02.506 [INFO] Primary screen 1920x1080 (calibrated for 1920x1080 at 100% scaling). Idle for 217 s.
+2026-11-17 11:35:02.511 [INFO] RIMSS window: rect=(-8,-8)-(1928,1040) monitor=\\.\DISPLAY1 primary=True maximized=True minimized=False
+2026-11-17 11:35:32.633 [INFO] RIMSS window before run: rect=(-8,-8)-(1928,1040) monitor=\\.\DISPLAY1 primary=True maximized=True minimized=False
+2026-11-17 11:35:33.801 [INFO] Customer Sales Report is active (hwnd 460956).
+2026-11-17 11:35:34.867 [INFO] Grid already shows all needed columns (layout 'Odin' or equivalent is active) - skipping the Layouts menu.
+2026-11-17 11:35:35.085 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261117_113534_886_report_before.png
+2026-11-17 11:35:35.117 [INFO] Period is already Custom.
+2026-11-17 11:35:35.135 [INFO] Click at 202,198 From date box
+2026-11-17 11:35:35.370 [INFO] Keys: ^a select From date
+2026-11-17 11:35:35.497 [INFO] Keys: 11/13/2026 From date
+2026-11-17 11:35:35.861 [INFO] Keys: {TAB} leave date box
+2026-11-17 11:35:36.460 [INFO] From date = 11/13/2026 (verified from the control)
+2026-11-17 11:35:36.463 [INFO] Click at 327,198 To date box
+2026-11-17 11:35:36.711 [INFO] Keys: ^a select To date
+2026-11-17 11:35:36.836 [INFO] Keys: 11/13/2026 To date
+2026-11-17 11:35:37.212 [INFO] Keys: {TAB} leave date box
+2026-11-17 11:35:37.818 [INFO] To date = 11/13/2026 (verified from the control)
+2026-11-17 11:35:37.818 [INFO] Click at 431,199 Fetch
+2026-11-17 11:35:43.526 [INFO] Fetch complete.
+2026-11-17 11:35:45.181 [INFO] All needed grid columns are visible (layout 'Odin' selected).
+2026-11-17 11:35:45.181 [INFO] Click at 46,317 Location auto-filter cell
+2026-11-17 11:35:45.448 [INFO] Keys: ^a select filter text
+2026-11-17 11:35:45.573 [INFO] Keys: Sandy store filter
+2026-11-17 11:35:45.816 [INFO] Keys: {ENTER} apply filter
+2026-11-17 11:35:48.333 [INFO] Click at 1560,317 Amount Account auto-filter cell
+2026-11-17 11:35:48.583 [INFO] Keys: ^a select filter text
+2026-11-17 11:35:48.701 [INFO] Keys: >=0.01 amount filter
+2026-11-17 11:35:48.951 [INFO] Keys: {ENTER} apply filter
+2026-11-17 11:35:51.773 [INFO] Filter panel: 'Invoice # Edt Filter' (amount filter recognised = False; visible rows 0, below $0.01: 0)
+2026-11-17 11:35:51.776 [INFO] Click at 1560,317 Amount Account auto-filter cell
+2026-11-17 11:35:52.027 [INFO] Keys: ^a select
+2026-11-17 11:35:52.153 [INFO] Keys: {DEL}{ENTER} clear typed text
+2026-11-17 11:35:53.295 [INFO] Click at 1198,317 Amount Account filter condition button
+2026-11-17 11:36:04.365 [INFO] Keys: {ESC} close condition menu
+2026-11-17 11:36:04.651 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261117_113604_466_amount_filter_not_verified.png
+2026-11-17 11:36:04.652 [INFO] Click at 1560,317 Amount Account auto-filter cell (clear)
+2026-11-17 11:36:04.917 [INFO] Keys: ^a select
+2026-11-17 11:36:05.035 [INFO] Keys: {DEL}{ENTER} clear amount filter
+2026-11-17 11:36:06.923 [INFO] Amount Account grid filter not confirmed - removed it; reading the full list and applying the Amount Account >= $0.01 rule in code (normal, nothing for Kelly to do).
+2026-11-17 11:36:07.833 [INFO] OCR page 0 : 27 rows, 27 new (total 27)
+2026-11-17 11:36:07.940 [INFO] Grid scroll 'uiascroll' had no scrollable UIA pattern.
+2026-11-17 11:36:09.761 [INFO] Grid scroll 'vscrollmsg' did not change the visible rows.
+2026-11-17 11:36:12.083 [INFO] Grid scroll 'wheelmsg' did not change the visible rows.
+2026-11-17 11:36:12.160 [INFO] Click at 269,881 focus a grid data cell
+2026-11-17 11:36:12.651 [INFO] Click at 269,901 focus grid on the last visible row (single click)
+2026-11-17 11:36:13.215 [INFO] Keys: {PGDN} next grid page
+2026-11-17 11:36:15.072 [INFO] Grid scroll 'clickpgdn' did not change the visible rows.
+2026-11-17 11:36:15.133 [INFO] Click at 269,881 focus a grid data cell
+2026-11-17 11:36:15.634 [INFO] Click at 269,901 focus grid on the last visible row for Down-arrow
+2026-11-17 11:36:16.161 [INFO] Keys: {DOWN 14} next grid rows
+2026-11-17 11:36:18.499 [INFO] Grid scroll 'clickdown' did not change the visible rows.
+2026-11-17 11:36:18.520 [INFO] Grid scroll 'scrollbar' - no vertical scrollbar control found.
+2026-11-17 11:36:21.000 [INFO] Grid scroll 'realwheel' did not change the visible rows.
+2026-11-17 11:36:21.000 [WARN] Grid did not move on scroll attempt 1 of 2.
+2026-11-17 11:36:21.631 [INFO] OCR page 0 : 27 rows, 0 new (total 27)
+2026-11-17 11:36:21.631 [INFO] Grid scroll 'uiascroll' had no scrollable UIA pattern.
+2026-11-17 11:36:23.510 [INFO] Grid scroll 'vscrollmsg' did not change the visible rows.
+2026-11-17 11:36:25.801 [INFO] Grid scroll 'wheelmsg' did not change the visible rows.
+2026-11-17 11:36:25.866 [INFO] Click at 269,881 focus a grid data cell
+2026-11-17 11:36:26.368 [INFO] Click at 269,901 focus grid on the last visible row (single click)
+2026-11-17 11:36:26.945 [INFO] Keys: {PGDN} next grid page
+2026-11-17 11:36:28.836 [INFO] Grid scroll 'clickpgdn' did not change the visible rows.
+2026-11-17 11:36:28.910 [INFO] Click at 269,881 focus a grid data cell
+2026-11-17 11:36:29.421 [INFO] Click at 269,901 focus grid on the last visible row for Down-arrow
+2026-11-17 11:36:29.908 [INFO] Keys: {DOWN 14} next grid rows
+2026-11-17 11:36:32.123 [INFO] Grid scroll 'clickdown' did not change the visible rows.
+2026-11-17 11:36:32.123 [INFO] Grid scroll 'scrollbar' - no vertical scrollbar control found.
+2026-11-17 11:36:34.667 [INFO] Grid scroll 'realwheel' did not change the visible rows.
+2026-11-17 11:36:34.681 [WARN] Grid did not move on scroll attempt 2 of 2.
+2026-11-17 11:36:34.850 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261117_113634_684_grid_scroll_failed.png
+2026-11-17 11:36:34.882 [WARN] Dropping OCR row '10508' - it is a cut-off copy of a longer invoice number.
+2026-11-17 11:36:34.882 [ERROR] ROW LIST MAY BE INCOMPLETE: the grid is full (27 rows on screen) but could not be scrolled, so rows below '1050838' were not read
+2026-11-17 11:36:34.916 [INFO] Rows read: 26 (saved to C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\work\rows_2026-11-13.csv; copy C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-13\rows_2026-11-13.csv)
+2026-11-17 11:36:35.907 [WARN] Cross-check: adding row 10508 (Sandy, Invoice, 'STERGY INVESTMENT GROUP') that the page reads missed.
+2026-11-17 11:36:35.918 [INFO] Cross-check OK (27 visible invoice numbers all in the list).
+2026-11-17 11:36:35.949 [INFO] 4 Sandy on-account rows for 11/13/2026 (23 other rows ignored: other stores, paid at the counter, zero/negative).
+2026-11-17 11:36:35.967 [INFO] Invoice 1050839 already emailed (2026-11-16 12:38 MT) per the manifest - leaving it alone.
+2026-11-17 11:36:35.985 [INFO] Invoice 1050835 already emailed (2026-11-16 12:38 MT) per the manifest - leaving it alone.
+2026-11-17 11:36:35.985 [INFO] Invoice 1050836 already emailed (2026-11-16 12:38 MT) per the manifest - leaving it alone.
+2026-11-17 11:36:36.000 [INFO] Invoice 1050838 already emailed (2026-11-16 12:38 MT) per the manifest - leaving it alone.
+2026-11-17 11:36:36.000 [INFO] Invoices to process now: 0
+2026-11-17 11:36:36.674 [INFO] Customer Sales Report is active (hwnd 460956).
+2026-11-17 11:36:37.532 [INFO] Click at 269,331 Invoice # auto-filter cell (clear)
+2026-11-17 11:36:37.767 [INFO] Keys: ^a select filter text
+2026-11-17 11:36:37.892 [INFO] Keys: {DEL}{ENTER} clear invoice filter
+2026-11-17 11:36:38.018 [INFO] ==== DONE (Partial): 0 invoice(s) exported, 4 skipped, 0 error(s) for Fri 11/13. ROW LIST INCOMPLETE: the grid is full (27 rows on screen) but could not be scrolled, so rows below '1050838' were not read. Invoices further down the report may be missing - Kelly should check the report or rerun.

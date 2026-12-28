@@ -1,0 +1,28 @@
+--- a/data/site.json
++++ b/data/site.json
+@@ -1112,8 +1112,8 @@
+       "category": "ai-legal-assistants",
+       "rawCategory": "Criminal defense research assistant",
+       "publicPricing": "Usage-based, billed per active matter: from $45/mo per active matter, capped at $135/mo per matter; quiet matters (no AI activity that month) $5/mo; first matter free for its first month; unlimited users; month to month, no minimum",
+-      "cjisNote": "Has a Vanta trust center; no SOC 2 claim on its security page. CJIS not stated",
+-      "pricingSource": "https://www.deliberately.ai/pricing ; https://www.deliberately.ai/practice-areas/criminal-law",
++      "cjisNote": "Pricing page lists SOC 2. Security page links a Vanta trust center. CJIS not stated",
++      "pricingSource": "https://www.deliberately.ai/pricing ; https://www.deliberately.ai/practice-areas/criminal-law ; https://www.deliberately.ai/main/security",
+       "urlStatus": "200 OK 2026-12-14",
+       "cjisStated": false,
+       "lastChecked": "2026-12-14",
+--- a/tests/site.test.ts
++++ b/tests/site.test.ts
+@@ -547,6 +547,12 @@
+   assert.match(deliberately.publicPricing, /capped at \$135\/mo per matter/);
+   assert.doesNotMatch(deliberately.publicPricing, /Not published/);
+   assert.match(deliberately.pricingSource, /deliberately\.ai\/pricing/);
++  assert.equal(
++    deliberately.cjisNote,
++    "Pricing page lists SOC 2. Security page links a Vanta trust center. CJIS not stated",
++  );
++  assert.doesNotMatch(JSON.stringify(data), /no SOC 2 claim/);
++  assert.match(deliberately.pricingSource, /deliberately\.ai\/main\/security/);
+ 
+   const discorev = data.tools.find((tool) => tool.slug === "discorev")!;
+   assert.match(discorev.publicPricing, /2,500 for \$125, 5,000 for \$250/);

@@ -1,0 +1,9 @@
+<cursor_untrusted_data_1337 source="ReadTranscript">
+
+Transcript of agent "Patricia" (7c3b06c0-886e-4ec9-9f62-52187671ec2f), positions 220–222 of 223:
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01SMywr7WnT4x5ZWz6i2iqx2","name":"UpdateRoutine","result":"<cursor_untrusted_data_redacted source=\"UpdateRoutine\">\nSaved routine \"Divorce prep reminder\" (folder divorce-prep-reminder): Once December 1 at 9:17 AM, next run 12/1/2026, 9:17:00 AM MST.\nGive the user a concise summary of what this routine does and where its result goes.\n</cursor_untrusted_data_redacted>"}]}}
+{"role":"assistant","message":{"content":[{"type":"tool_use","id":"toolu_01YLmTPB7u5GBVGorcSkW1tq","name":"SendToUser","input":{"content":"I'll remind you here on Dec 1 at 9:17 AM MT to make the parenting-time decisions and start gathering your documents. That leaves almost four months before the late-March target.","end_turn":true}}]}}
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01YLmTPB7u5GBVGorcSkW1tq","name":"SendToUser","result":"<cursor_untrusted_data_redacted source=\"SendToUser\">\nMessage sent to user. (id: t30s0)\n</cursor_untrusted_data_redacted>"}]}}
+Older messages remain: call ReadTranscript again with the same in and before=220.
+
+</cursor_untrusted_data_1337>

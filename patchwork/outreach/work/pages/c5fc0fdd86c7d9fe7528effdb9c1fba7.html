@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>One moment...</title></head>
+<body style="font-family:system-ui,-apple-system,sans-serif;color:#17181a;padding:clamp(2rem,8vw,6rem)">
+<div id="ui" style="visibility:hidden">
+<h1 style="font-size:1.3rem;font-weight:600;margin:0 0 .6rem">Checking your browser...</h1>
+<p style="color:#5f6570;max-width:34rem">The site is handling unusually heavy traffic. You will be on your way in a second.</p>
+<pre id="dbg" style="color:#8a6d3b;white-space:pre-wrap;font-size:.8rem;margin-top:1.2rem"></pre>
+</div>
+<script>
+(function(){
+  var d=document.getElementById("dbg");
+  var n="45ca5a4a528b03be90e00dfe2c61bc369865a28786b5f06ab8b89acf543d0ba9";
+  var t="(null)";
+  // Seamless by default: the page stays BLANK while the puzzle solves. Typical
+  // solve is well under the reveal delay, so a visitor sees a plain white flash
+  // like any page load and never reads text they had no time to read. The
+  // explanation appears only if the solve is genuinely slow, or on failure.
+  function show(){ var u=document.getElementById("ui"); if(u){ u.style.visibility="visible"; } }
+  var reveal=setTimeout(show, 800);
+  if(t==="1"){ clearTimeout(reveal); show(); }
+  function say(m){ if(d && t==="1"){ d.textContent=m; } }
+  function bail(m){
+    // Already carrying the fail-open cookie and STILL challenged? Then reloading
+    // would loop forever - stop and explain instead. Otherwise fail open silently:
+    // set the cookie and reload without ever flashing scary text at a customer.
+    var looped = document.cookie.indexOf("PKD_JSFAIL=1") !== -1;
+    try { document.cookie="PKD_JSFAIL=1; path=/; max-age=3600; secure; samesite=lax"; } catch(e){}
+    if(t!=="1" && !looped){ clearTimeout(reveal); location.reload(); return; }
+    clearTimeout(reveal); show();
+    say("FAILED: "+m);
+    var h=document.querySelector("h1"), p=document.querySelector("p");
+    if(!looped){ return; }
+    if(h){ h.textContent="We could not verify your browser"; }
+    if(p){ p.textContent="Please reload the page, or contact the shop directly if this continues."; }
+  }
+  if(!n){ bail("empty nonce"); return; }
+  if(!window.crypto || !crypto.subtle || !window.TextEncoder){ bail("no WebCrypto"); return; }
+  say("nonce len="+n.length+" - solving...");
+  (async function(){
+    try {
+      var e=new TextEncoder(), i=0, b, a;
+      for(;;){
+        b=await crypto.subtle.digest("SHA-256", e.encode(n+i));
+        a=new Uint8Array(b);
+        if(a[0]===0 && (a[1]&240)===0) break;
+        i++;
+        if(i>2000000){ bail("no solution found"); return; }
+      }
+      say("solved i="+i+" - reloading");
+      document.cookie="PKD_JSOK="+i+"; path=/; max-age=86400; secure; samesite=lax";
+      location.reload();
+    } catch(err) {
+      bail((err && err.name ? err.name : "Error")+": "+(err && err.message ? err.message : err));
+    }
+  })();
+})();
+</script>
+<noscript><p style="color:#5f6570">JavaScript is required to continue. Please enable it and reload.</p></noscript>
+</body></html>

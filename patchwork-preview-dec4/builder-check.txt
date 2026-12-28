@@ -1,0 +1,245 @@
+BUILDER REPLY (Build chat, Dec 4 2026; text as shown, copied from page text)
+
+Thought for 22s
+
+scripts/ga4-first.mjs is unchanged.
+
+1:188:scripts/ga4-first.mjs
+// @ts-nocheck
+/**
+ * Move the GA4 loader + inline config to immediately after <head>.
+ * React hoists charset, viewport, and stylesheets ahead of <script>, and the
+ * platform head injector stamps share tags at the same spot. This runs after
+ * both so the measurement snippet is the first head content, then this app's
+ * own og:/twitter: tags replace the injector's.
+ */
+
+const LOADER_RE =
+  /<script\b[^>]*\bsrc\s*=\s*["']https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=G-4GRJ9JPRH0["'][^>]*>\s*<\/script>/i;
+const INLINE_RE =
+  /<script\b[^>]*>\s*window\.dataLayer\s*=\s*window\.dataLayer\s*\|\|\s*\[\];[\s\S]*?<\/script>/i;
+
+const SHARE_IMAGE = "https://patchworkhelp.com/og-1200x630.png";
+
+function escapeAttr(value) {
+  return String(value)
+    .replaceAll("&", "&" + "amp;")
+    .replaceAll("<", "&" + "lt;")
+    .replaceAll(">", "&" + "gt;")
+    .replaceAll('"', "&" + "quot;")
+    .replaceAll("'", "&" + "#39;");
+}
+
+function decodeTitle(value) {
+  return String(value)
+    .replaceAll("&" + "#x27;", "'")
+    .replaceAll("&" + "#39;", "'")
+    .replaceAll("&" + "quot;", '"')
+    .replaceAll("&" + "lt;", "<")
+    .replaceAll("&" + "gt;", ">")
+    .replaceAll("&" + "amp;", "&");
+}
+
+function stripMeta(html, attr, key) {
+  const re = new RegExp("<meta\\b[^>]*\\b" + attr + "=[\"']" + key + "[\"'][^>]*>\\s*", "gi");
+  return html.replace(re, "");
+}
+
+/**
+ * After the platform injector replaces share tags, write this app's own
+ * og:/twitter: tags from the page title, description, and canonical.
+ * Leaves og:image:alt alone.
+ */
+function syncShareTags(html) {
+  const canonTag = html.match(/<link\b[^>]*\brel=["']canonical["'][^>]*>/i);
+  const href = canonTag && canonTag[0].match(/\bhref=["']([^"']+)["']/i);
+  const titleMatch = html.match(/<title\b[^>]*>([^<]*)<\/title>/i);
+  const descTag = html.match(/<meta\b[^>]*\bname=["']description["'][^>]*>/i);
+  const desc = descTag && descTag[0].match(/\bcontent=["']([^"']*)["']/i);
+  if (!href || !titleMatch || !desc) return html;
+  if (!href[1].startsWith("https://patchworkhelp.com")) return html;
+
+  const title = escapeAttr(decodeTitle(titleMatch[1]));
+  const description = escapeAttr(decodeTitle(desc[1]));
+  const url = escapeAttr(decodeTitle(href[1]));
+  let next = html;
+  for (const key of [
+    "og:type",
+    "og:site_name",
+    "og:url",
+    "og:title",
+    "og:description",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+  ]) {
+    next = stripMeta(next, "property", key);
+  }
+  for (const key of [
+    "twitter:card",
+    "twitter:site",
+    "twitter:title",
+    "twitter:description",
+    "twitter:image",
+  ]) {
+    next = stripMeta(next, "name", key);
+    next = stripMeta(next, "property", key);
+  }
+  const tags = [
+    '<meta property="og:type" content="website"/>',
+    '<meta property="og:site_name" content="PatchWork"/>',
+    '<meta property="og:url" content="' + url + '"/>',
+    '<meta property="og:title" content="' + title + '"/>',
+    '<meta property="og:description" content="' + description + '"/>',
+    '<meta property="og:image" content="' + SHARE_IMAGE + '"/>',
+    '<meta property="og:image:width" content="1200"/>',
+    '<meta property="og:image:height" content="630"/>',
+    '<meta name="twitter:card" content="summary_large_image"/>',
+    '<meta name="twitter:site" content="@KitKat111086"/>',
+    '<meta name="twitter:title" content="' + title + '"/>',
+    '<meta name="twitter:description" content="' + description + '"/>',
+    '<meta name="twitter:image" content="' + SHARE_IMAGE + '"/>',
+  ].join("");
+  if (!/<\/head>/i.test(next)) return html;
+  return next.replace(/<\/head>/i, tags + "</head>");
+}
+
+/**
+ * @param {string} html
+ * @returns {string}
+ */
+export function moveGa4First(html) {
+  if (typeof html !== "string") return html;
+  if (!html.includes("G-4GRJ9JPRH0")) return syncShareTags(html);
+  const loader = html.match(LOADER_RE);
+  const inline = html.match(INLINE_RE);
+  if (!loader && !inline) return syncShareTags(html);
+  let next = html;
+  if (inline) next = next.replace(inline[0], "");
+  if (loader) next = next.replace(loader[0], "");
+  const block = (loader ? loader[0] : "") + (inline ? inline[0] : "");
+  if (!/<head\b[^>]*>/i.test(next)) return syncShareTags(html);
+  return syncShareTags(next.replace(/<head\b[^>]*>/i, (open) => open + block));
+}
+
+/**
+ * @param {Uint8Array} a
+ * @param {Uint8Array} b
+ * @returns {Uint8Array}
+ */
+function concatBytes(a, b) {
+  const out = new Uint8Array(a.length + b.length);
+  out.set(a, 0);
+  out.set(b, a.length);
+  return out;
+}
+
+/**
+ * @param {Uint8Array | Buffer | string} chunk
+ * @returns {Uint8Array}
+ */
+function toBytes(chunk) {
+  if (chunk instanceof Uint8Array) return chunk;
+  return new TextEncoder().encode(String(chunk));
+}
+
+/** Buffer until </head>, then rewrite. Later bytes pass through. */
+export function createGa4FirstStream() {
+  const encoder = new TextEncoder();
+  const decoder = new TextDecoder();
+  let pending = new Uint8Array(0);
+  let done = false;
+  return {
+    /** @param {Uint8Array | Buffer | string} chunk */
+    push(chunk) {
+      const bytes = toBytes(chunk);
+      if (done) return [bytes];
+      pending = concatBytes(pending, bytes);
+      const latin = Buffer.from(pending).toString("latin1");
+      const at = latin.search(/<\/head>/i);
+      if (at < 0) {
+        if (pending.length > 250000) {
+          done = true;
+          const rest = pending;
+          pending = new Uint8Array(0);
+          return [rest];
+        }
+        return [];
+      }
+      const closeMatch = latin.slice(at).match(/^<\/head>/i);
+      if (!closeMatch) {
+        done = true;
+        const rest = pending;
+        pending = new Uint8Array(0);
+        return [rest];
+      }
+      const closeLen = closeMatch[0].length;
+      const head = moveGa4First(decoder.decode(pending.subarray(0, at + closeLen)));
+      const rest = pending.subarray(at + closeLen);
+      pending = new Uint8Array(0);
+      done = true;
+      return [encoder.encode(head), rest];
+    },
+    flush() {
+      if (done || pending.length === 0) {
+        done = true;
+        pending = new Uint8Array(0);
+        return [];
+      }
+      const out = encoder.encode(moveGa4First(decoder.decode(pending)));
+      pending = new Uint8Array(0);
+      done = true;
+      return [out];
+    },
+  };
+}
+
+The redirect is redirectGrokHost in src/start.ts. It uses headerHostname to read the headers.
+
+5:22:src/start.ts
+function headerHostname(value: string | null): string {
+  return (value ?? "").split(",")[0].trim().split(":")[0].toLowerCase();
+}
+
+const redirectGrokHost = createMiddleware().server(async ({ request, next }) => {
+  const url = new URL(request.url);
+  const forwarded = headerHostname(request.headers.get("x-forwarded-host"));
+  const hostHeader = headerHostname(request.headers.get("host"));
+  const hostname =
+    url.hostname === GROK_HOST ? url.hostname : forwarded === GROK_HOST ? forwarded : hostHeader;
+  if (hostname === GROK_HOST) {
+    return new Response(null, {
+      status: 301,
+      headers: { Location: "https://patchworkhelp.com" + url.pathname + url.search },
+    });
+  }
+  return next();
+});
+
+GROK_HOST is the string patchwork.grok.me. It checks three values, in this order, and redirects only if one of them is exactly that string:
+
+1. The request URL hostname (new URL(request.url).hostname)
+2. The first x-forwarded-host value
+3. The Host header
+
+A request to patchworkhelp.com cannot match. patchworkhelp.com is not equal to patchwork.grok.me, so if the URL hostname and those two headers all say patchworkhelp.com, none of the three checks pass and the request is not redirected.
+
+(Note: the page-text copy flattened code-block formatting only for the list numbering; code text above is verbatim from the rendered reply.)
+
+
+==================== PREVIEW GTAG ====================
+Inline gtag scripts found in the builder preview home page HTML (rendered DOM, after load):
+
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-4GRJ9JPRH0"></script>
+
+<script>window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-4GRJ9JPRH0');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  var h = a.getAttribute('href') || '';
+  if (h.indexOf('mailto:') === 0) gtag('event', 'click_email', { link_url: h, link_text: (a.textContent||'').trim().slice(0,80) });
+  if (h.indexOf('tel:') === 0 || h.indexOf('sms:') === 0) gtag('event', 'click_call', { link_url: h, link_text: (a.textContent||'').trim().slice(0,80) });
+}, true);</script>

@@ -1,0 +1,1631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kelly’s 12-Week Beauty Routine</title>
+<style>
+  :root {
+    --ink: #2A211C;
+    --muted: #6A5A52;
+    --rose: #8B3E3A;
+    --rose-deep: #6E2E2C;
+    --blush: #F4E4DC;
+    --blush-2: #EED5CB;
+    --paper: #FBF7F3;
+    --card: #FFFFFF;
+    --line: #E5D4C9;
+    --sage: #3E5A4C;
+    --sage-soft: #E7EEE8;
+    --terracotta: #C2684A;
+    --warn: #7A4A1A;
+    --warn-bg: #F6EBD9;
+    --alert: #6E2E2C;
+    --alert-bg: #F6E4E0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: white;
+    color: var(--ink);
+    font-family: "Instrument Sans", "Inter", sans-serif;
+    font-size: 9.4pt;
+    line-height: 1.38;
+    -webkit-font-smoothing: antialiased;
+  }
+  @page {
+    size: letter;
+    margin: 0.52in 0.58in 0.62in 0.58in;
+    @bottom-left {
+      content: "Glow  ·  Budget beauty";
+      font-family: "Instrument Sans", sans-serif;
+      font-size: 7.5pt;
+      color: #8A7A72;
+      letter-spacing: 0.04em;
+    }
+    @bottom-right {
+      content: "Kelly’s 12-week routine   " counter(page);
+      font-family: "Instrument Sans", sans-serif;
+      font-size: 7.5pt;
+      color: #8A7A72;
+    }
+  }
+  @page:first {
+    margin: 0;
+    @bottom-left { content: none; }
+    @bottom-right { content: none; }
+  }
+
+  h1, h2, .display {
+    font-family: "Fraunces", "Playfair Display", serif;
+    font-weight: 500;
+    font-variation-settings: "SOFT" 40, "WONK" 0.5, "opsz" 72;
+  }
+
+  .page {
+    page-break-after: always;
+    break-after: page;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+
+  /* ——— Cover ——— */
+  .cover {
+    height: 11in;
+    width: 8.5in;
+    background: var(--paper);
+    padding: 0.85in 0.75in 0.7in;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: "";
+    position: absolute;
+    top: -1.2in;
+    right: -1.1in;
+    width: 4.2in;
+    height: 4.2in;
+    border-radius: 50%;
+    background: #F0D8CF;
+    opacity: 0.7;
+  }
+  .cover::after {
+    content: "";
+    position: absolute;
+    bottom: -1.4in;
+    left: -1.2in;
+    width: 5in;
+    height: 5in;
+    border-radius: 50%;
+    background: #E7EEE8;
+    opacity: 0.8;
+  }
+  .cover-inner { position: relative; z-index: 1; height: 100%; display: flex; flex-direction: column; }
+  .wordmark {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 9.5pt;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--rose);
+    font-weight: 600;
+  }
+  .cover h1 {
+    font-size: 42pt;
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+    color: var(--rose-deep);
+    margin: 0.28in 0 0.12in;
+    max-width: 6.2in;
+  }
+  .cover-sub {
+    font-size: 12.5pt;
+    color: var(--muted);
+    max-width: 5.6in;
+    margin-bottom: 0.32in;
+    line-height: 1.4;
+  }
+  .pills { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 0.35in; }
+  .pill {
+    border: 1px solid var(--line);
+    background: white;
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 8pt;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+  .caution {
+    border-radius: 10px;
+    padding: 11px 14px 11px 14px;
+    margin-bottom: 9px;
+  }
+  .caution strong {
+    display: block;
+    font-size: 8pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+  .caution.preg { background: var(--alert-bg); color: var(--alert); }
+  .caution.doc { background: var(--warn-bg); color: var(--warn); }
+  .caution p { font-size: 9pt; line-height: 1.4; color: var(--ink); }
+  .how {
+    margin-top: 0.22in;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px 16px 12px;
+  }
+  .how h2 { font-size: 15pt; color: var(--rose-deep); margin-bottom: 6px; }
+  .how ol { padding-left: 1.1em; }
+  .how li { margin: 3px 0; color: var(--ink); }
+  .roadmap {
+    margin-top: auto;
+    padding-top: 0.22in;
+  }
+  .roadmap h3 {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 7.5pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .steps {
+    display: flex;
+    gap: 6px;
+  }
+  .step {
+    flex: 1;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 8px 8px 9px;
+  }
+  .step b {
+    display: block;
+    font-family: "Fraunces", serif;
+    font-size: 10pt;
+    color: var(--rose-deep);
+    font-weight: 500;
+  }
+  .step span { font-size: 7.6pt; color: var(--muted); line-height: 1.3; display: block; margin-top: 2px; }
+  .cover-foot {
+    margin-top: 0.18in;
+    font-size: 7.6pt;
+    color: var(--muted);
+  }
+
+  /* ——— Inner pages ——— */
+  .kicker {
+    font-size: 7.6pt;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--rose);
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+  .page-title {
+    font-size: 22pt;
+    color: var(--rose-deep);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+  .lede { color: var(--muted); margin: 4px 0 11px; font-size: 9.2pt; }
+  .date-line {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin: 6px 0 12px;
+    font-size: 9pt;
+    color: var(--muted);
+  }
+  .blank {
+    flex: 1;
+    border-bottom: 1px solid var(--line);
+    height: 1em;
+  }
+
+  table.shop {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8pt;
+    line-height: 1.3;
+  }
+  table.shop th {
+    text-align: left;
+    font-weight: 600;
+    font-size: 7pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1.5px solid var(--ink);
+    padding: 0 5px 5px 0;
+  }
+  table.shop td {
+    border-bottom: 1px solid var(--line);
+    padding: 6px 6px 6px 0;
+    vertical-align: top;
+  }
+  table.shop td:nth-child(3),
+  table.shop td:nth-child(4),
+  table.shop td:nth-child(6),
+  table.shop tbody td:last-child {
+    font-family: "Inter", "IBM Plex Sans", sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1, "kern" 0, "liga" 0;
+    letter-spacing: 0.04em;
+  }
+  /* monthly table: price / lasts / per month are cols 2-4 */
+  table.shop.monthly td:nth-child(2),
+  table.shop.monthly td:nth-child(4),
+  table.shop.monthly td:last-child {
+    font-family: "Inter", "IBM Plex Sans", sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1, "kern" 0, "liga" 0;
+    letter-spacing: 0.05em;
+  }
+  .total-card .amt {
+    font-family: "Inter", "Fraunces", sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1, "kern" 0, "liga" 0;
+    letter-spacing: 0.02em;
+  }
+  table.shop .item { font-weight: 600; color: var(--ink); }
+  table.shop .url {
+    font-size: 6.6pt;
+    color: #7A4A46;
+    word-break: break-all;
+    display: block;
+    margin-top: 1px;
+  }
+  table.shop a { color: #7A4A46; text-decoration: none; }
+  .chk {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border: 1.15px solid var(--ink);
+    border-radius: 2px;
+    vertical-align: -1px;
+    margin-right: 5px;
+    background: white;
+  }
+  .totals {
+    display: flex;
+    gap: 8px;
+    margin-top: 11px;
+  }
+  .total-card {
+    flex: 1;
+    border-radius: 10px;
+    padding: 10px 12px;
+    background: var(--blush);
+  }
+  .total-card.opt { background: var(--sage-soft); }
+  .total-card.mo { background: var(--ink); color: white; }
+  .total-card .label {
+    font-size: 7pt;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0.75;
+    font-weight: 600;
+  }
+  .total-card .amt {
+    font-family: "Fraunces", serif;
+    font-size: 18pt;
+    line-height: 1.1;
+    margin-top: 2px;
+  }
+  .total-card .note { font-size: 7.4pt; margin-top: 2px; opacity: 0.85; }
+  .sec-label {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 8pt;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--rose);
+    font-weight: 650;
+    margin: 13px 0 6px;
+    padding-bottom: 3px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  /* Week layout */
+  .week-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 2px solid var(--rose-deep);
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+  }
+  .week-num {
+    font-family: "Fraunces", serif;
+    font-size: 28pt;
+    line-height: 0.9;
+    color: var(--rose-deep);
+    letter-spacing: -0.03em;
+  }
+  .week-num small {
+    display: block;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 7.5pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .week-theme {
+    text-align: right;
+    max-width: 4.2in;
+  }
+  .week-theme h2 {
+    font-size: 16pt;
+    color: var(--rose-deep);
+    font-weight: 500;
+    line-height: 1.15;
+  }
+  .week-theme p { font-size: 8.4pt; color: var(--muted); margin-top: 2px; }
+
+  .block {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 9px 11px 8px;
+    margin-bottom: 8px;
+    background: white;
+  }
+  .block.hair { background: #F6FAF7; border-color: #D5E3D8; }
+  .block.watch { background: var(--warn-bg); border-color: #E6D3B4; }
+  .block.checkin { background: var(--blush); border-color: var(--blush-2); }
+  .block-h {
+    font-size: 7.5pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--rose);
+    margin-bottom: 5px;
+  }
+  .block.hair .block-h { color: var(--sage); }
+  .block.watch .block-h { color: var(--warn); }
+  .item-row {
+    margin: 2.5px 0;
+  }
+  .hint { color: var(--muted); font-size: 8.2pt; }
+  .nights {
+    background: #FAF3EE;
+    border-radius: 7px;
+    padding: 6px 8px;
+    margin: 5px 0 4px;
+    font-size: 8.3pt;
+  }
+  .nights b { color: var(--rose-deep); }
+
+  .grid7 {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 5px;
+    font-size: 7.6pt;
+    text-align: center;
+  }
+  .grid7 th {
+    font-weight: 600;
+    color: var(--muted);
+    font-size: 7pt;
+    letter-spacing: 0.06em;
+    padding: 0 0 3px;
+  }
+  .grid7 td {
+    padding: 3px 0;
+    border-top: 1px solid var(--line);
+  }
+  .grid7 td:first-child, .grid7 th:first-child {
+    text-align: left;
+    font-weight: 600;
+    width: 1.7in;
+  }
+  .box {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    border: 1.15px solid var(--ink);
+    border-radius: 2px;
+    background: white;
+  }
+  .sug {
+    font-size: 7.3pt;
+    color: var(--terracotta);
+    font-weight: 600;
+  }
+
+  .two-col { display: flex; gap: 8px; }
+  .two-col > div { flex: 1; }
+
+  .q { margin: 3px 0; }
+  .q .opts { color: var(--muted); font-size: 8pt; margin-left: 16px; }
+
+  table.shop td, table.shop th, .amt, .total-card .amt, .total-card .note {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1, "kern" 0, "liga" 0, "calt" 0;
+  }
+  /* Keep decimal points visible between 1s (e.g. $41.19) */
+  .money {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1, "kern" 0, "liga" 0;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+    font-family: "Inter", "IBM Plex Sans", "Instrument Sans", sans-serif;
+  }
+  .week12 .block { padding: 7px 10px 6px; margin-bottom: 6px; }
+  .week12 .item-row { margin: 1.5px 0; }
+  .week12 .grid7 td { padding: 2px 0; }
+  .week12 .week-num { font-size: 24pt; }
+  .week12 .week-theme h2 { font-size: 15pt; }
+  .week12 .date-line { margin: 4px 0 8px; }
+  .week12 .q { margin: 1.5px 0; }
+  .week12 .checkin-grid { display: flex; gap: 10px; }
+  .week12 .checkin-grid > div { flex: 1; }
+  .week12 .block.checkin { padding: 6px 10px 6px; }
+  .week12 .block.devices .item-row { font-size: 7.7pt; }
+  .week12 .hint { font-size: 7.6pt; }
+  .week12 .block.hair .item-row { font-size: 8pt; }
+
+  .block.devices { background: #F4F1F8; border-color: #D9D3E4; }
+  .block.devices .block-h { color: #4A3F6B; }
+  .block.devices .item-row { font-size: 8.15pt; }
+  .block.after12 { background: var(--sage-soft); border-color: #C9D8CC; }
+  .block.after12 .block-h { color: var(--sage); }
+  .dev-h {
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 8.3pt;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #4A3F6B;
+    margin: 8px 0 3px;
+  }
+  .dev-h:first-child { margin-top: 0; }
+  .rule-list { padding-left: 1.15em; margin: 0 0 2px; }
+  .rule-list li { margin: 2px 0; font-size: 8.5pt; line-height: 1.35; }
+  .time-note {
+    background: white;
+    border: 1px dashed var(--line);
+    border-radius: 8px;
+    padding: 8px 10px;
+    margin: 8px 0 0;
+    font-size: 8.3pt;
+    color: var(--ink);
+  }
+
+  /* Slightly tighter week pages so the devices block fits */
+  .week-head { padding-bottom: 6px; margin-bottom: 8px; }
+  .week-num { font-size: 26pt; }
+  .block { padding: 7px 10px 6px; margin-bottom: 6px; }
+  .date-line { margin: 4px 0 8px; }
+
+  .shop-tight table.shop td { padding: 5px 6px 5px 0; }
+  .block.devices { padding: 6px 10px 5px; }
+  .block.devices .grid7 { margin-top: 3px; }
+  .block.devices .grid7 td { padding: 2px 0; }
+  .nights { padding: 5px 8px; margin: 3px 0 3px; }
+  .week12 .block.devices .item-row { font-size: 7.6pt; }
+  .week12 .block.watch p { font-size: 8pt; }
+  .week12 .q { font-size: 8pt; }
+
+  .weekly-line {
+    font-size: 8.2pt;
+    color: var(--ink);
+    margin: 0 0 5px;
+    padding: 0;
+  }
+  .weekly-line b {
+    font-size: 7.3pt;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-right: 6px;
+  }
+  .week12 .split { display: flex; gap: 6px; align-items: stretch; }
+  .week12 .split > .block { flex: 1; min-width: 0; }
+  .week12 .split .grid7 { font-size: 6.8pt; }
+  .week12 .split .grid7 td:first-child, .week12 .split .grid7 th:first-child { width: 1.05in; }
+  .week12 .q { margin: 1px 0; font-size: 7.7pt; line-height: 1.25; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="cover page">
+  <div class="cover-inner">
+    <div class="wordmark">Glow</div>
+    <h1>Kelly’s<br>12-week routine</h1>
+    <p class="cover-sub">A simple, evidence-based plan for combination skin and thinning hair. Product steps stay about 10 minutes a day; your LED mask adds about 10 sit-still minutes on 3–5 evenings.</p>
+    <div class="pills">
+      <span class="pill">Combination skin</span>
+      <span class="pill">Breakouts · fine lines · dryness · pores</span>
+      <span class="pill">Straight hair, thinning</span>
+      <span class="pill">America/Denver</span>
+      <span class="pill">LED · HF wand · microneedling after week 12</span>
+    </div>
+
+    <div class="caution preg">
+      <strong>Pregnancy and breastfeeding</strong>
+      <p>Do not use adapalene, minoxidil, or the high-frequency wand if you are pregnant, trying to conceive, or breastfeeding. If that applies, skip those and talk with your clinician before starting them.</p>
+    </div>
+    <div class="caution doc">
+      <strong>New or sudden shedding</strong>
+      <p>If hair shedding is new or sudden — especially in handfuls, or with fatigue, heavy periods, or other symptoms — see a doctor. Ask about iron and ferritin, thyroid, and hormones. Other kinds of shedding can look like ordinary thinning, and minoxidil is not the right first step for every cause.</p>
+    </div>
+
+    <div class="how">
+      <h2>How to use this booklet</h2>
+      <ol>
+        <li>Buy the Week 1 list first. Add later items in the week they’re due so you’re not stacking new actives too soon.</li>
+        <li>Tick the boxes as you go. One page per week, plus a shopping list up front.</li>
+        <li>Start slow. New actives arrive on a schedule so you can tell what your skin likes.</li>
+        <li>Never use adapalene and salicylic acid on the same night. Wear SPF every morning, especially once the retinoid starts.</li>
+        <li>LED goes on clean, dry skin, 3–5 evenings a week, before moisturizer or actives. Park the microneedling pen until after week 12.</li>
+      </ol>
+    </div>
+
+    <div class="roadmap">
+      <h3>The 12-week arc</h3>
+      <div class="steps">
+        <div class="step"><b>Weeks 1–2</b><span>Cleanser, moisturizer, SPF. Start minoxidil and LED.</span></div>
+        <div class="step"><b>Week 3</b><span>Add niacinamide, every other morning.</span></div>
+        <div class="step"><b>Weeks 4–5</b><span>Adapalene 2–3 nights. LED before moisturizer.</span></div>
+        <div class="step"><b>Weeks 6–11</b><span>Mostly adapalene; BHA on off nights.</span></div>
+        <div class="step"><b>Week 12</b><span>Check-in. Judge acne. Plan microneedling after.</span></div>
+      </div>
+    </div>
+    <p class="cover-foot">Prices checked December 1, 2026 (America/Denver). Walmart+ and Prime assumed for free delivery. This booklet is a plan, not a purchase. Nothing has been bought for you.</p>
+  </div>
+</section>
+
+<!-- SHOPPING 1 -->
+<section class="page">
+  <div class="kicker">Shopping list</div>
+  <h1 class="page-title">What to buy, and when</h1>
+  <p class="lede">Check items off as you add them to your cart. Core prices were verified live on December 1, 2026. Several CeraVe products and Neutrogena SPF were on markdown at Walmart that day. The conditioner was rechecked at $8.97.</p>
+
+  <div class="sec-label">Buy now — Week 1</div>
+  <table class="shop">
+    <thead>
+      <tr>
+        <th style="width:18px"></th>
+        <th>Item</th>
+        <th style="width:72px">Price</th>
+        <th style="width:70px">Store</th>
+        <th style="width:92px">Lasts</th>
+        <th style="width:108px">Refill</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">CeraVe Hydrating Facial Cleanser, 8 fl oz</div>
+          <a class="url" href="https://www.walmart.com/ip/264449278">https://www.walmart.com/ip/264449278</a>
+        </td>
+        <td>$9.09<br><span class="hint">was $13.99</span></td>
+        <td>Walmart</td>
+        <td>~3 months</td>
+        <td>After week 12</td>
+      </tr>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">CeraVe AM Facial Moisturizing Lotion SPF 30, 3 fl oz</div>
+          <a class="url" href="https://www.walmart.com/ip/633435460">https://www.walmart.com/ip/633435460</a>
+        </td>
+        <td>$9.33<br><span class="hint">was $15.87</span></td>
+        <td>Walmart</td>
+        <td>~2 months</td>
+        <td>Around week 8–9</td>
+      </tr>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">CeraVe PM Facial Moisturizing Lotion, 3 fl oz</div>
+          <a class="url" href="https://www.walmart.com/ip/184657985">https://www.walmart.com/ip/184657985</a>
+        </td>
+        <td>$10.48<br><span class="hint">was $14.97</span></td>
+        <td>Walmart</td>
+        <td>~2.5 months</td>
+        <td>Around week 10–11</td>
+      </tr>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">Equate Women’s Minoxidil 5% Foam, 2-month supply</div>
+          <a class="url" href="https://www.walmart.com/ip/239551500">https://www.walmart.com/ip/239551500</a>
+        </td>
+        <td>$21.94</td>
+        <td>Walmart</td>
+        <td>2 months</td>
+        <td>Week 9</td>
+      </tr>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">CeraVe Gentle Hydrating Shampoo, 12 fl oz</div>
+          <a class="url" href="https://www.walmart.com/ip/10523618201">https://www.walmart.com/ip/10523618201</a>
+        </td>
+        <td>$8.97</td>
+        <td>Walmart</td>
+        <td>~2.5 months</td>
+        <td>Around week 10–11</td>
+      </tr>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">CeraVe Gentle Hydrating Conditioner, 9 fl oz</div>
+          <span class="hint">Use on lengths and ends only.</span>
+          <a class="url" href="https://www.walmart.com/ip/Gentle-Hydrating-Conditioner/10533055051">https://www.walmart.com/ip/Gentle-Hydrating-Conditioner/10533055051</a>
+        </td>
+        <td>$8.97</td>
+        <td>Walmart</td>
+        <td>~2.5 months</td>
+        <td>Around week 10–11</td>
+      </tr>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">Nizoral A-D Anti-Dandruff Shampoo, 1% ketoconazole, 7 fl oz</div>
+          <a class="url" href="https://www.walmart.com/ip/131537114">https://www.walmart.com/ip/131537114</a>
+        </td>
+        <td>$11.82</td>
+        <td>Walmart</td>
+        <td>~4.5 months</td>
+        <td>After this plan</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="totals" style="margin-top:10px">
+    <div class="total-card" style="flex:1.2">
+      <div class="label">Buy now subtotal</div>
+      <div class="amt">$80.60</div>
+      <div class="note">Seven Week 1 items. Mid-range for a first-month stock-up.</div>
+    </div>
+  </div>
+
+  <div class="sec-label">Buy later — have these on hand before you start them</div>
+  <table class="shop">
+    <thead>
+      <tr>
+        <th style="width:18px"></th>
+        <th>Item</th>
+        <th style="width:72px">Price</th>
+        <th style="width:70px">Store</th>
+        <th style="width:92px">Lasts</th>
+        <th style="width:108px">Buy by</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">The Ordinary Niacinamide 10% + Zinc 1%, 30 ml</div>
+          <a class="url" href="https://www.amazon.com/dp/B01MDTVZTZ">https://www.amazon.com/dp/B01MDTVZTZ</a>
+        </td>
+        <td>$6.00</td>
+        <td>Amazon</td>
+        <td>~3 months</td>
+        <td>Week 3</td>
+      </tr>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">Equate Adapalene Gel USP 0.1%, 0.5 oz</div>
+          <span class="hint">Same active as Differin, for less.</span>
+          <a class="url" href="https://www.walmart.com/ip/16565159326">https://www.walmart.com/ip/16565159326</a>
+        </td>
+        <td>$9.86</td>
+        <td>Walmart</td>
+        <td>~2 months of use</td>
+        <td>Week 4 · refill week 8–9</td>
+      </tr>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">The Ordinary Salicylic Acid 2% Solution, 1 oz</div>
+          <a class="url" href="https://www.ulta.com/p/salicylic-acid-2-solution-exfoliating-serum-acne-pimprod2034186?sku=2600087">https://www.ulta.com/p/salicylic-acid-2-solution-exfoliating-serum-acne-pimprod2034186?sku=2600087</a>
+        </td>
+        <td>$6.36<br><span class="hint">was $6.70</span></td>
+        <td>Ulta</td>
+        <td>~4 months</td>
+        <td>Week 6</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="hint" style="margin-top:7px">Later items total <strong>$22.22</strong>. If you want one Walmart/Amazon trip this week, you can buy niacinamide and adapalene now and leave them sealed until the week they start. That brings a “core + soon” cart to <strong>$96.46</strong>, still inside a $50–$100 month if you skip optionals. Add salicylic acid later, in week 6 ($6.36). Ulta shipping is free over $35, so you may want to pick the acid up in store or with another order.</p>
+</section>
+
+<!-- SHOPPING 2 -->
+<section class="page shop-tight">
+  <div class="kicker">Shopping list, continued</div>
+  <h1 class="page-title">Optionals, monthly cost, and refills</h1>
+  <p class="lede">Add these only after the core routine is covered. The Biodance mask waits until after two weeks of adapalene (week 6 at the earliest).</p>
+
+  <div class="sec-label">Optional</div>
+  <table class="shop">
+    <thead>
+      <tr>
+        <th style="width:18px"></th>
+        <th>Item</th>
+        <th style="width:72px">Price</th>
+        <th style="width:90px">Store</th>
+        <th>When / why</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">BIODANCE Bio-Collagen Real Deep Mask, 4-pack</div>
+          <a class="url" href="https://biodance.com/products/biodance-bio-collagen-real-deep-mask">https://biodance.com/products/biodance-bio-collagen-real-deep-mask</a>
+        </td>
+        <td>$19.00</td>
+        <td>biodance.com</td>
+        <td>Week 6+ if skin is calm. Use 1–2 times a month, not weekly.</td>
+      </tr>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">Neutrogena Ultra Sheer Dry-Touch SPF 55, 3 fl oz</div>
+          <a class="url" href="https://www.walmart.com/ip/10309483">https://www.walmart.com/ip/10309483</a>
+        </td>
+        <td>$7.27<br><span class="hint">was $13.00</span></td>
+        <td>Walmart</td>
+        <td>If CeraVe AM feels too dewy on a shiny T-zone. Use a thin layer of CeraVe PM underneath on dry days.</td>
+      </tr>
+      <tr>
+        <td><span class="chk"></span></td>
+        <td>
+          <div class="item">CeraVe Moisturizing Cream, 16 oz</div>
+          <a class="url" href="https://www.walmart.com/ip/681955595">https://www.walmart.com/ip/681955595</a>
+        </td>
+        <td>$15.97<br><span class="hint">was $17.97</span></td>
+        <td>Walmart</td>
+        <td>For dry Utah winter body skin. Lasts about 2–3 months.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="totals">
+    <div class="total-card">
+      <div class="label">Buy now subtotal</div>
+      <div class="amt">$80.60</div>
+      <div class="note">Week 1 core, including conditioner</div>
+    </div>
+    <div class="total-card opt">
+      <div class="label">Optional-items subtotal</div>
+      <div class="amt">$42.24</div>
+      <div class="note">Mask + matte SPF + body cream</div>
+    </div>
+    <div class="total-card mo">
+      <div class="label">Ongoing monthly</div>
+      <div class="amt">About $41</div>
+      <div class="note">$41.19 once bottles are amortized</div>
+    </div>
+  </div>
+
+  <div class="sec-label">How the $41 monthly total is figured</div>
+  <table class="shop monthly">
+    <thead>
+      <tr>
+        <th>Product</th>
+        <th style="width:80px">Price</th>
+        <th style="width:110px">Lasts</th>
+        <th style="width:90px">Per month</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>CeraVe Hydrating Cleanser, 8 oz</td><td>$9.09</td><td>~3 months</td><td>$3.03</td></tr>
+      <tr><td>The Ordinary Niacinamide, 30 ml</td><td>$6.00</td><td>~3 months</td><td>$2.00</td></tr>
+      <tr><td>CeraVe AM SPF 30, 3 oz</td><td>$9.33</td><td>~2 months</td><td>$4.67</td></tr>
+      <tr><td>CeraVe PM, 3 oz</td><td>$10.48</td><td>~2.5 months</td><td>$4.19</td></tr>
+      <tr><td>Equate Adapalene 0.1%, 0.5 oz</td><td>$9.86</td><td>~2 months</td><td>$4.93</td></tr>
+      <tr><td>The Ordinary Salicylic Acid 2%</td><td>$6.36</td><td>~4 months</td><td>$1.59</td></tr>
+      <tr><td>Equate Minoxidil 5% foam, 2-month</td><td>$21.94</td><td>2 months</td><td>$10.97</td></tr>
+      <tr><td>CeraVe Gentle Shampoo, 12 oz</td><td>$8.97</td><td>~2.5 months</td><td>$3.59</td></tr>
+      <tr><td>CeraVe Gentle Conditioner, 9 oz</td><td>$8.97</td><td>~2.5 months</td><td>$3.59</td></tr>
+      <tr><td>Nizoral 1% ketoconazole, 7 oz</td><td>$11.82</td><td>~4.5 months</td><td>$2.63</td></tr>
+      <tr>
+        <td colspan="3" style="font-weight:700; border-bottom:none; padding-top:8px">Ongoing monthly total</td>
+        <td style="font-weight:700; border-bottom:none; padding-top:8px">$41.19</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="sec-label">Refill calendar during these 12 weeks</div>
+  <p class="item-row"><span class="chk"></span> <strong>Week 6</strong> — Buy salicylic acid if you don’t have it yet. Optional Biodance mask if skin is calm.</p>
+  <p class="item-row"><span class="chk"></span> <strong>Weeks 8–9</strong> — Refill Equate adapalene. CeraVe AM SPF may be running low (~2 months).</p>
+  <p class="item-row"><span class="chk"></span> <strong>Week 9</strong> — Refill Equate minoxidil 5% foam (the 2-month can you started in week 1).</p>
+  <p class="item-row"><span class="chk"></span> <strong>Weeks 10–11</strong> — CeraVe PM, shampoo, and conditioner may be due.</p>
+
+  <div class="sec-label">Devices you already own</div>
+  <p class="item-row"><span class="chk"></span> LED mask, high-frequency wand, and microneedling pen — already yours, <span class="money">$0</span>. How to use them is on the next page.</p>
+  <p class="item-row"><span class="chk"></span> <strong>Optional, after week 12 only:</strong> new sterile cartridges made for your exact pen. Confirm fit; never reuse. Price varies by model, so no single product is listed.</p>
+
+  <p class="hint" style="margin-top:6px">Pregnancy, pacemaker, and other device cautions are on the next page, and on the cover. Park the microneedling pen until after week 12.</p>
+</section>
+
+
+<!-- DEVICES + AFTER WEEK 12 -->
+<section class="page">
+  <div class="kicker">Devices you already own</div>
+  <h1 class="page-title">How they fit this plan</h1>
+  <p class="lede">Your LED mask, high-frequency wand, and microneedling pen add $0 to the shopping list. Evidence for at-home devices is modest at best, so they sit alongside the products — they do not replace cleanser, moisturizer, daily SPF, or adapalene. Follow your device’s own instructions first.</p>
+
+  <div class="caution preg">
+    <strong>Device safety</strong>
+    <p>Protect your eyes with whatever your LED device instructs — if it says goggles, use those; ordinary sunglasses are not a substitute. Skip LED if your skin is irritated or peeling, you have a light-sensitive condition such as lupus, or you are on a photosensitizing medication (some antibiotics and other drugs). If you have a deeper skin tone, talk with a dermatologist first; visible light can worsen dark marks. Never use the high-frequency wand if you are pregnant, trying to conceive, or have a pacemaker or metal implants, and never with alcohol-based products just applied (spark and fire risk). Do not use the microneedling pen at all during these 12 weeks.</p>
+  </div>
+
+  <div class="dev-h">LED light-therapy mask — from week 1</div>
+  <ul class="rule-list">
+    <li>Use 3–5 evenings a week, about 10 minutes, or as your device directs. Morning stays short; keep the mask out of the AM routine.</li>
+    <li>Clean, dry skin only, right after cleansing and before serums or moisturizer. Never use it right after applying actives.</li>
+    <li>Red light may modestly help fine lines. Blue light, if your mask has it, can help inflammatory pimples — not blackheads, whiteheads, cysts, or nodules.</li>
+    <li>Fine to use in the same week as adapalene, as long as LED happens first, on bare skin. If you are peeling, skip the mask that night.</li>
+    <li>On LED evenings the sequence is: cleanse → 10-minute mask → CeraVe PM → then, on adapalene nights, wait 20–30 minutes and apply the retinoid (or sandwich). The mask adds about 10 sit-still minutes; the wait after moisturizer is already built in.</li>
+  </ul>
+
+  <div class="dev-h">High-frequency wand — optional, weeks 1–12</div>
+  <ul class="rule-list">
+    <li>Evidence is weak. Use it only as a brief spot treatment on an individual pimple, about 1 minute, on clean skin.</li>
+    <li>Never on irritated, peeling, or broken skin. Never with alcohol-based products freshly applied. Remove jewelry from the area.</li>
+    <li>Skip it on nights your skin is reactive from adapalene. This is optional — you do not need to tick it every day.</li>
+  </ul>
+
+  <div class="dev-h">Microneedling pen — not during weeks 1–12</div>
+  <ul class="rule-list">
+    <li>Hold the pen the entire 12 weeks while you start adapalene and while breakouts are still active. Needling over painful, pus-filled, or deep pimples can spread infection and worsen scars.</li>
+    <li>At-home pens are meant to stay shallow. Infection, scarring, and pigment change are real risks if the tool is overused or used on broken-out skin.</li>
+  </ul>
+
+  <div class="block after12" style="margin-top:10px">
+    <div class="block-h">After week 12 — at-home microneedling, if you still want it</div>
+    <ul class="rule-list">
+      <li>At most once a month. Depth 0.5 mm or less at home. A new sterile cartridge every session, made for your exact pen — never reuse.</li>
+      <li>Clean skin only. Avoid active pimples.</li>
+      <li>Stop adapalene and salicylic acid 3–5 days before and 3–5 days after. If you are prone to irritation or dark marks, a longer pause (up to 1–2 weeks) is the more conservative dermatology advice.</li>
+      <li>For the first 24 hours, use only a gentle moisturizer (CeraVe PM is fine). No actives, oils, or vitamin C on freshly needled skin. Strict SPF every morning after.</li>
+      <li>Deeper or repeated work for scarring belongs with a board-certified dermatologist, not the at-home pen.</li>
+    </ul>
+  </div>
+
+  <p class="time-note"><strong>Daily time:</strong> Product steps stay about 10 minutes a day (mornings closer to 4 once the habit is in). LED adds about 10 sit-still minutes on 3–5 evenings. The optional wand adds about 1 minute on a single pimple. Microneedling is not part of these 12 weeks.</p>
+</section>
+
+<!-- WEEK PAGES will be inserted below -->
+
+<section class="page">
+  <div class="week-head">
+    <div class="week-num"><small>Week 1 of 12</small>01</div>
+    <div class="week-theme">
+      <h2>Start simple</h2>
+      <p>Cleanser, moisturizer, and SPF only. Begin minoxidil and evening LED today.</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM Facial Moisturizing Lotion SPF 30 — last step every morning, even indoors.</div>
+    <p class="hint">No niacinamide, adapalene, or acid yet.</p>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Morning done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    
+    <div class="nights"><b>Every night this week:</b> cleanser, then CeraVe PM. That’s the whole face routine.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> CeraVe PM Facial Moisturizing Lotion — oil-free and non-comedogenic.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Night done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <p class="weekly-line"><b>Weekly</b> No face mask this week. Give your skin a quiet start.</p>
+  
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> <strong>LED mask</strong> — 3–5 evenings, ~10 min (or as your device directs) on clean, dry skin after cleansing, before moisturizer or actives. Eyes protected. Skip if irritated.</div>
+    <div class="item-row"><span class="chk"></span> <strong>HF wand</strong> (optional) — ~1 min on one calm pimple, clean skin only. Never with alcohol just applied. Microneedling pen: not this week.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam — once daily, half a capful on a dry scalp. Wash hands; keep off your face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Gentle Hydrating Shampoo, then conditioner on lengths and ends only</div>
+    <div class="item-row"><span class="chk"></span> Nizoral 1–2 times this week. Leave on 3–5 minutes, then rinse. Use CeraVe shampoo on the other days.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <p class="hint" style="margin:-2px 0 8px">If shedding is new or sudden, see a doctor before relying on minoxidil alone (iron/ferritin, thyroid, hormones).</p>
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    
+    <p>You’re only building the habit. Mild tightness in dry Utah air is a reason to use PM generously, not to add new actives.</p>
+    <p style="margin-top:4px">Do not use minoxidil (or, later, adapalene) if you are pregnant, trying to conceive, or breastfeeding.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="page">
+  <div class="week-head">
+    <div class="week-num"><small>Week 2 of 12</small>02</div>
+    <div class="week-theme">
+      <h2>Stay the course</h2>
+      <p>Same face routine, plus LED 3–5 evenings. Minoxidil shedding can begin this week.</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM SPF 30</div>
+    <p class="hint">Still no new face products.</p>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Morning done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    
+    <div class="nights"><b>Every night this week:</b> cleanser, then CeraVe PM.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> CeraVe PM</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Night done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <p class="weekly-line"><b>Weekly</b> Still no Biodance mask. Wait until after two weeks of adapalene (week 6 at the earliest).</p>
+  
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> <strong>LED mask</strong> — 3–5 evenings, ~10 min (or as your device directs) on clean, dry skin after cleansing, before moisturizer or actives. Eyes protected. Skip if irritated.</div>
+    <div class="item-row"><span class="chk"></span> <strong>HF wand</strong> (optional) — ~1 min on one calm pimple, clean skin only. Never with alcohol just applied. Microneedling pen: not this week.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam — once daily, half a capful on a dry scalp. Wash hands; keep off your face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Gentle Hydrating Shampoo, then conditioner on lengths and ends only</div>
+    <div class="item-row"><span class="chk"></span> Nizoral 1–2 times this week. Leave on 3–5 minutes, then rinse. Use CeraVe shampoo on the other days.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    
+    <p><strong>Minoxidil:</strong> extra shedding can start now and last through week 8. This can be a normal part of the process. Don’t stop unless your scalp is very irritated (itchy, red, or scaly). See a doctor if shedding is sudden, in handfuls, or came with fatigue or other symptoms.</p>
+    <p style="margin-top:4px">Keep using moisturizer. Dry, flaky skin that is under-moisturized can look shinier and break out more.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="page">
+  <div class="week-head">
+    <div class="week-num"><small>Week 3 of 12</small>03</div>
+    <div class="week-theme">
+      <h2>Add niacinamide</h2>
+      <p>Every other morning first. Buy this week if needed ($6.00 at Amazon).</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    
+    <div class="nights"><b>This week’s mornings:</b> niacinamide every other day (for example Mon, Wed, Fri, Sun). Other mornings: cleanser and SPF only.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> The Ordinary Niacinamide 10% + Zinc 1% — a few drops, then wait a minute</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM SPF 30</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + SPF</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Niacinamide today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    
+    <div class="nights"><b>Every night this week:</b> cleanser, then CeraVe PM. No retinoid yet.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> CeraVe PM</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Night done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <p class="weekly-line"><b>Weekly</b> No mask and no acid yet. One new thing at a time.</p>
+  
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> <strong>LED mask</strong> — 3–5 evenings, ~10 min (or as your device directs) on clean, dry skin after cleansing, before moisturizer or actives. Eyes protected. Skip if irritated.</div>
+    <div class="item-row"><span class="chk"></span> <strong>HF wand</strong> (optional) — ~1 min on one calm pimple, clean skin only. Never with alcohol just applied. Microneedling pen: not this week.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam — once daily, half a capful on a dry scalp. Wash hands; keep off your face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Gentle Hydrating Shampoo, then conditioner on lengths and ends only</div>
+    <div class="item-row"><span class="chk"></span> Nizoral 1–2 times this week. Leave on 3–5 minutes, then rinse. Use CeraVe shampoo on the other days.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    
+    <p>If niacinamide stings, flushes, or itches, stay every other morning or skip a day. Don’t add adapalene until next week, and only if this feels comfortable.</p>
+    <p style="margin-top:4px">Minoxidil shedding can still be going on. That can be normal through week 8.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="page">
+  <div class="week-head">
+    <div class="week-num"><small>Week 4 of 12</small>04</div>
+    <div class="week-theme">
+      <h2>Start adapalene, slowly</h2>
+      <p>2–3 nights only. LED after cleansing, then moisturizer first, or sandwich. Buy Equate adapalene 0.1% if needed ($9.86, Walmart).</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    
+    <div class="nights"><b>Mornings:</b> if niacinamide felt fine, you may use it daily now. If not, keep every other morning.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> The Ordinary Niacinamide — daily or every other day</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM SPF 30 — non-negotiable once the retinoid starts</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + SPF</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Niacinamide today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    
+    <div class="nights"><b>Suggested adapalene nights:</b> Monday, Wednesday, Friday. Other nights: cleanser + CeraVe PM only. Never more than a pea-size for the whole face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> On adapalene nights: apply CeraVe PM first, wait 20–30 minutes, then adapalene. Or sandwich: PM, adapalene, then a little more PM.</div>
+    <div class="item-row"><span class="chk"></span> On the other nights: CeraVe PM only</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + PM</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Adapalene tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <p class="weekly-line"><b>Weekly</b> No Biodance yet. This is only week 1 of adapalene. Wait until after week 5.</p>
+  
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> <strong>LED mask</strong> — 3–5 evenings, ~10 min (or as your device directs) on clean, dry skin after cleansing, before moisturizer or actives. Eyes protected. Skip if irritated.</div>
+    <div class="item-row"><span class="chk"></span> <strong>HF wand</strong> (optional) — ~1 min on one calm pimple, clean skin only. Never with alcohol just applied. Microneedling pen: not this week.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam — once daily, half a capful on a dry scalp. Wash hands; keep off your face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Gentle Hydrating Shampoo, then conditioner on lengths and ends only</div>
+    <div class="item-row"><span class="chk"></span> Nizoral 1–2 times this week. Leave on 3–5 minutes, then rinse. Use CeraVe shampoo on the other days.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    
+    <p>Mild dryness or a short purge can happen; that is not an emergency. <strong>Scale back</strong> to 1–2 nights, or rest, if you get painful irritation, cracking, or a rash. See a clinician if a rash is severe. Do not use adapalene if you are pregnant, trying to conceive, or breastfeeding.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="page">
+  <div class="week-head">
+    <div class="week-num"><small>Week 5 of 12</small>05</div>
+    <div class="week-theme">
+      <h2>Second week of adapalene</h2>
+      <p>Stay at 2–3 nights. Don’t add a mask or acid yet.</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> The Ordinary Niacinamide — daily if comfortable</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM SPF 30</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + SPF</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Niacinamide today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    
+    <div class="nights"><b>Suggested adapalene nights:</b> Monday, Wednesday, Friday — still 2–3 nights only. Moisturizer first, or sandwich.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> CeraVe PM every night</div>
+    <div class="item-row"><span class="chk"></span> Equate adapalene 0.1%, pea-size, 2–3 nights</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + PM</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Adapalene tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <p class="weekly-line"><b>Weekly</b> Still no Biodance and no salicylic acid. Finish this second week of adapalene first.</p>
+  
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> <strong>LED mask</strong> — 3–5 evenings, ~10 min (or as your device directs) on clean, dry skin after cleansing, before moisturizer or actives. Eyes protected. Skip if irritated.</div>
+    <div class="item-row"><span class="chk"></span> <strong>HF wand</strong> (optional) — ~1 min on one calm pimple, clean skin only. Never with alcohol just applied. Microneedling pen: not this week.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam — once daily, half a capful on a dry scalp. Wash hands; keep off your face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Gentle Hydrating Shampoo, then conditioner on lengths and ends only</div>
+    <div class="item-row"><span class="chk"></span> Nizoral 1–2 times this week. Leave on 3–5 minutes, then rinse. Use CeraVe shampoo on the other days.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    
+    <p>Stay the course. If skin is very dry, sandwich the adapalene or take an extra rest night. Don’t “catch up” by using it every night yet.</p>
+    <p style="margin-top:4px">Minoxidil shedding may still be present. Keep daily use unless the scalp is very irritated. See a doctor for sudden, heavy shedding.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="page">
+  <div class="week-head">
+    <div class="week-num"><small>Week 6 of 12</small>06</div>
+    <div class="week-theme">
+      <h2>Add salicylic acid on off nights</h2>
+      <p>If skin is calm, use adapalene most nights and SA 2% on 2–3 nights you skip it. Buy SA this week ($6.36, Ulta).</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> The Ordinary Niacinamide</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM SPF 30</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + SPF</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Niacinamide today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    
+    <div class="nights"><b>If skin is calm, try:</b> adapalene Sun / Mon / Wed / Fri. Salicylic acid Tue / Thu / Sat. <b>Never both on the same night.</b> If you’re still irritated, stay at 2–3 adapalene nights and hold the acid.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> Adapalene nights: CeraVe PM first (or sandwich), then pea-size adapalene</div>
+    <div class="item-row"><span class="chk"></span> SA nights: The Ordinary Salicylic Acid 2%, then CeraVe PM</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + PM</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Adapalene tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>SA 2% tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Weekly</div>
+    
+    <p>Biodance mask is now allowed, <strong>once or twice a month</strong>, and only if your barrier feels settled (no raw or peeling skin). Skip it if you’re irritated. Don’t wear it on a night your skin is already stinging from adapalene.</p>
+    <div class="item-row"><span class="chk"></span> Optional: BIODANCE Bio-Collagen Real Deep Mask, 1 time this week if calm</div>
+    
+  </div>
+  
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> <strong>LED mask</strong> — 3–5 evenings, ~10 min (or as your device directs) on clean, dry skin after cleansing, before moisturizer or actives. Eyes protected. Skip if irritated.</div>
+    <div class="item-row"><span class="chk"></span> <strong>HF wand</strong> (optional) — ~1 min on one calm pimple, clean skin only. Never with alcohol just applied. Microneedling pen: not this week.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam — once daily, half a capful on a dry scalp. Wash hands; keep off your face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Gentle Hydrating Shampoo, then conditioner on lengths and ends only</div>
+    <div class="item-row"><span class="chk"></span> Nizoral 1–2 times this week. Leave on 3–5 minutes, then rinse. Use CeraVe shampoo on the other days.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    
+    <p>Don’t stack adapalene and BHA on the same night. If irritation jumps, drop the acid and go back to 2–3 adapalene nights only. Daily SPF stays mandatory. Minoxidil shedding can still last through week 8; that can be normal.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="page">
+  <div class="week-head">
+    <div class="week-num"><small>Week 7 of 12</small>07</div>
+    <div class="week-theme">
+      <h2>Keep the new rhythm</h2>
+      <p>Same pattern as week 6. Consistency beats adding anything else.</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> The Ordinary Niacinamide</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM SPF 30</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + SPF</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Niacinamide today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    
+    <div class="nights"><b>Suggested:</b> adapalene most nights (for example Sun, Mon, Wed, Fri). Salicylic acid 2% on 2–3 off nights (for example Tue, Thu, Sat). Never the same night.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> CeraVe PM every night</div>
+    <div class="item-row"><span class="chk"></span> Equate adapalene or The Ordinary SA 2% — not both</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + PM</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Adapalene tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>SA 2% tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Weekly</div>
+    
+    <p>If you already used a Biodance mask last week, you can skip this week (1–2 times a month is enough). If you didn’t, you may use one if skin is calm.</p>
+    <div class="item-row"><span class="chk"></span> Optional Biodance mask, only if you haven’t used one this month and skin is calm</div>
+    
+  </div>
+  
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> <strong>LED mask</strong> — 3–5 evenings, ~10 min (or as your device directs) on clean, dry skin after cleansing, before moisturizer or actives. Eyes protected. Skip if irritated.</div>
+    <div class="item-row"><span class="chk"></span> <strong>HF wand</strong> (optional) — ~1 min on one calm pimple, clean skin only. Never with alcohol just applied. Microneedling pen: not this week.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam — once daily, half a capful on a dry scalp. Wash hands; keep off your face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Gentle Hydrating Shampoo, then conditioner on lengths and ends only</div>
+    <div class="item-row"><span class="chk"></span> Nizoral 1–2 times this week. Leave on 3–5 minutes, then rinse. Use CeraVe shampoo on the other days.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    
+    <p>Dryness or tightness? Sandwich the adapalene, or skip one active night and use PM only. Don’t add a new exfoliant or a stronger retinoid to “speed things up.”</p>
+    <p style="margin-top:4px">It’s still too early to judge acne (wait until weeks 8–12) or hair (6–12 months of minoxidil).</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="page">
+  <div class="week-head">
+    <div class="week-num"><small>Week 8 of 12</small>08</div>
+    <div class="week-theme">
+      <h2>Full routine, first look at acne</h2>
+      <p>If calm, this is your regular week. You may start judging breakouts now. Refill adapalene and maybe AM SPF.</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> The Ordinary Niacinamide</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM SPF 30</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + SPF</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Niacinamide today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    
+    <div class="nights"><b>If skin is calm:</b> adapalene most nights, salicylic acid on 2–3 off nights. If not, stay at the lower frequency that your skin tolerates.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> CeraVe PM every night</div>
+    <div class="item-row"><span class="chk"></span> Adapalene or SA 2% — never the same night</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + PM</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Adapalene tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>SA 2% tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Weekly</div>
+    
+    <p>Optional Biodance only if you are still under 1–2 uses this month and skin is calm.</p>
+    <div class="item-row"><span class="chk"></span> Optional Biodance mask</div>
+    <div class="item-row"><span class="chk"></span> Shopping: refill Equate adapalene around this week or next ($9.86, Walmart). CeraVe AM may also be low.</div>
+    
+  </div>
+  
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> <strong>LED mask</strong> — 3–5 evenings, ~10 min (or as your device directs) on clean, dry skin after cleansing, before moisturizer or actives. Eyes protected. Skip if irritated.</div>
+    <div class="item-row"><span class="chk"></span> <strong>HF wand</strong> (optional) — ~1 min on one calm pimple, clean skin only. Never with alcohol just applied. Microneedling pen: not this week.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam — once daily, half a capful on a dry scalp. Wash hands; keep off your face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Gentle Hydrating Shampoo, then conditioner on lengths and ends only</div>
+    <div class="item-row"><span class="chk"></span> Nizoral 1–2 times this week. Leave on 3–5 minutes, then rinse. Use CeraVe shampoo on the other days.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    
+    <p><strong>Acne:</strong> you can start judging progress now through week 12. A little leftover clearing is normal. Don’t quit if it’s improving, and don’t pile on new actives if it isn’t — give it the full 8–12 weeks, then consider a dermatologist.</p>
+    <p style="margin-top:4px"><strong>Hair:</strong> minoxidil shedding may be wrapping up. It’s still too soon to judge growth (6–12 months). Keep going daily.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="page">
+  <div class="week-head">
+    <div class="week-num"><small>Week 9 of 12</small>09</div>
+    <div class="week-theme">
+      <h2>Refill week for minoxidil</h2>
+      <p>Same full routine. Reorder Equate 5% foam this week so you don’t run out.</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> The Ordinary Niacinamide</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM SPF 30</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + SPF</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Niacinamide today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    
+    <div class="nights"><b>Keep last week’s pattern:</b> adapalene most nights, SA 2% on 2–3 off nights, never together.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> CeraVe PM every night</div>
+    <div class="item-row"><span class="chk"></span> Adapalene or SA 2%</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + PM</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Adapalene tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>SA 2% tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Weekly</div>
+    
+    <p>Mask only if you haven’t already used one or two this month.</p>
+    <div class="item-row"><span class="chk"></span> Refill Equate Women’s Minoxidil 5% Foam, 2-month supply ($21.94, Walmart). If you stop, the benefit fades.</div>
+    <div class="item-row"><span class="chk"></span> Confirm you refilled adapalene if the first tube is low.</div>
+    
+  </div>
+  
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> <strong>LED mask</strong> — 3–5 evenings, ~10 min (or as your device directs) on clean, dry skin after cleansing, before moisturizer or actives. Eyes protected. Skip if irritated.</div>
+    <div class="item-row"><span class="chk"></span> <strong>HF wand</strong> (optional) — ~1 min on one calm pimple, clean skin only. Never with alcohol just applied. Microneedling pen: not this week.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam — once daily, half a capful on a dry scalp. Wash hands; keep off your face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Gentle Hydrating Shampoo, then conditioner on lengths and ends only</div>
+    <div class="item-row"><span class="chk"></span> Nizoral 1–2 times this week. Leave on 3–5 minutes, then rinse. Use CeraVe shampoo on the other days.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    
+    <p>Stay consistent. The face routine should feel familiar now. If irritation creeps back, drop a night of acid or retinoid rather than stopping everything.</p>
+    <p style="margin-top:4px">Hair results are still months away. Daily minoxidil matters more than adding a new hair product.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="page">
+  <div class="week-head">
+    <div class="week-num"><small>Week 10 of 12</small>10</div>
+    <div class="week-theme">
+      <h2>Maintenance</h2>
+      <p>Same everyday routine. PM, shampoo, or conditioner may be getting low.</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> The Ordinary Niacinamide</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM SPF 30</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + SPF</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Niacinamide today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    
+    <div class="nights"><b>Everyday pattern:</b> adapalene most nights, SA 2% on 2–3 off nights. Moisturizer every night.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> CeraVe PM</div>
+    <div class="item-row"><span class="chk"></span> Adapalene or SA 2% — not both</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + PM</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Adapalene tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>SA 2% tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Weekly</div>
+    
+    <p>Optional Biodance, 1–2 times a month max, only if calm.</p>
+    <div class="item-row"><span class="chk"></span> Check levels: CeraVe PM (~2.5 months), shampoo, and conditioner may be due around weeks 10–11.</div>
+    
+  </div>
+  
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> <strong>LED mask</strong> — 3–5 evenings, ~10 min (or as your device directs) on clean, dry skin after cleansing, before moisturizer or actives. Eyes protected. Skip if irritated.</div>
+    <div class="item-row"><span class="chk"></span> <strong>HF wand</strong> (optional) — ~1 min on one calm pimple, clean skin only. Never with alcohol just applied. Microneedling pen: not this week.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam — once daily, half a capful on a dry scalp. Wash hands; keep off your face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Gentle Hydrating Shampoo, then conditioner on lengths and ends only</div>
+    <div class="item-row"><span class="chk"></span> Nizoral 1–2 times this week. Leave on 3–5 minutes, then rinse. Use CeraVe shampoo on the other days.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    
+    <p>Texture and pores often improve slowly with a retinoid. Keep going. Don’t start a new exfoliant this close to your week-12 check-in.</p>
+    <p style="margin-top:4px">If dryness is worse in Utah winter air, sandwich adapalene and use PM more generously. That’s better than quitting the retinoid.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="page">
+  <div class="week-head">
+    <div class="week-num"><small>Week 11 of 12</small>11</div>
+    <div class="week-theme">
+      <h2>One more week to check-in</h2>
+      <p>Hold the routine steady so week 12 is a fair look at your skin.</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> The Ordinary Niacinamide</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM SPF 30</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + SPF</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Niacinamide today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    
+    <div class="nights"><b>Same pattern:</b> adapalene most nights, SA 2% on 2–3 off nights, never together.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> CeraVe PM</div>
+    <div class="item-row"><span class="chk"></span> Adapalene or SA 2%</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + PM</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Adapalene tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>SA 2% tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+    
+  </div>
+  <div class="block">
+    <div class="block-h">Weekly</div>
+    
+    <p>Skip a mask this week if you want a clear read on your skin at check-in. Otherwise, 1–2 a month is still the cap.</p>
+    <div class="item-row"><span class="chk"></span> Optional Biodance, only if needed and calm</div>
+    
+  </div>
+  
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> <strong>LED mask</strong> — 3–5 evenings, ~10 min (or as your device directs) on clean, dry skin after cleansing, before moisturizer or actives. Eyes protected. Skip if irritated.</div>
+    <div class="item-row"><span class="chk"></span> <strong>HF wand</strong> (optional) — ~1 min on one calm pimple, clean skin only. Never with alcohol just applied. Microneedling pen: not this week.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam — once daily, half a capful on a dry scalp. Wash hands; keep off your face.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Gentle Hydrating Shampoo, then conditioner on lengths and ends only</div>
+    <div class="item-row"><span class="chk"></span> Nizoral 1–2 times this week. Leave on 3–5 minutes, then rinse. Use CeraVe shampoo on the other days.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    
+    <p>Resist the urge to change a bunch of products now. Next week you’ll look at breakouts, dryness, pores, and shine with a full 8–12 weeks of actives behind you.</p>
+    <p style="margin-top:4px">Hair: keep daily minoxidil. It’s still too early for a final verdict.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="page week12">
+  <div class="week-head">
+    <div class="week-num"><small>Week 12 of 12</small>12</div>
+    <div class="week-theme">
+      <h2>Check-in</h2>
+      <p>Keep the full routine, including LED. Plan microneedling only after this week.</p>
+    </div>
+  </div>
+  <div class="date-line">Week of <span class="blank"></span> </div>
+  <div class="block">
+    <div class="block-h">Morning</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser</div>
+    <div class="item-row"><span class="chk"></span> The Ordinary Niacinamide</div>
+    <div class="item-row"><span class="chk"></span> CeraVe AM SPF 30</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + SPF</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Niacinamide today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+  <div class="block">
+    <div class="block-h">Night</div>
+    <div class="nights"><b>Your everyday night:</b> adapalene most nights, SA 2% on 2–3 off nights, CeraVe PM every night. Never stack the two actives. LED after cleansing, before PM.</div>
+    <div class="item-row"><span class="chk"></span> CeraVe Hydrating Cleanser, then CeraVe PM, then adapalene or SA 2% (not both)</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Cleanser + PM</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Adapalene tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>SA 2% tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>LED tonight</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+  <p class="weekly-line"><b>Weekly</b> Keep Biodance to 1–2 times a month if you like it and your skin stays calm.</p>
+
+  <div class="block devices">
+    <div class="block-h">Devices</div>
+    <div class="item-row"><span class="chk"></span> LED 3–5 evenings, ~10 min on clean dry skin before moisturizer. Optional HF wand ~1 min on one calm pimple (never with alcohol just applied). Microneedling pen: not this week — follow the After week 12 plan if skin is calm.</div>
+  </div>
+
+  <div class="block hair">
+    <div class="block-h">Hair</div>
+    <div class="item-row"><span class="chk"></span> Equate minoxidil 5% foam once daily. CeraVe shampoo, conditioner on ends. Nizoral 1–2 times this week, 3–5 minutes.</div>
+    <table class="grid7"><thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Minoxidil done</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr><tr><td>Nizoral today</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr></tbody></table>
+  </div>
+
+  <div class="block watch">
+    <div class="block-h">What to watch for</div>
+    <p><strong>Acne:</strong> this is the 8–12 week mark. If breakouts are better, keep going. If they’re the same or worse after consistent use, see a dermatologist rather than adding more actives. <strong>Hair:</strong> keep daily minoxidil; full results take 6–12 months. If shedding is still sudden or heavy, get iron/ferritin, thyroid, and hormones checked.</p>
+  </div>
+
+  <div class="block checkin">
+    <div class="block-h">Week 12 check-in — tick what is true</div>
+    <div class="checkin-grid">
+      <div>
+        <div class="q"><span class="chk"></span> Breakouts are better than week 1</div>
+        <div class="q"><span class="chk"></span> Breakouts are about the same</div>
+        <div class="q"><span class="chk"></span> Breakouts are worse (if used consistently, consider a dermatologist)</div>
+        <div class="q"><span class="chk"></span> Dryness or flaking is under control with PM</div>
+        <div class="q"><span class="chk"></span> Pores or shine look a bit better, or not worse</div>
+      </div>
+      <div>
+        <div class="q"><span class="chk"></span> I wore SPF most mornings</div>
+        <div class="q"><span class="chk"></span> Scalp is comfortable on minoxidil</div>
+        <div class="q"><span class="chk"></span> Shedding has settled vs weeks 2–8 (or a doctor visit is planned)</div>
+        <div class="q"><span class="chk"></span> I’ll keep daily minoxidil and reassess hair at 6–12 months</div>
+      </div>
+      <div>
+        <div class="q"><span class="chk"></span> I did not use the microneedling pen during these 12 weeks</div>
+        <div class="q"><span class="chk"></span> If skin is calm, I may start at-home microneedling after this week (once a month, 0.5 mm or less)</div>
+        <div class="q"><span class="chk"></span> I’ll pause adapalene and SA 3–5 days before and after, use a new sterile cartridge, and keep SPF strict</div>
+        <div class="q"><span class="chk"></span> Deeper scar work I’ll leave to a dermatologist</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+</body>
+</html>

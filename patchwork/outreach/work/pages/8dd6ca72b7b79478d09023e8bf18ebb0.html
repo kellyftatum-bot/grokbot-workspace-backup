@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bruges Belgian Bistro — Salt Lake City, UT</title>
+<meta name="description" content="Bruges Belgian Bistro began in March 2004 when Pierre Vandamme brought his family's Liège waffle recipe from Brugge, Belgium to Salt Lake City. Hand-pressed waffles, Belgian-style frites, and fresh dipping sauces — Downtown and Sugar House.">
+<link rel="icon" href="https://static.spotapps.co/website_images/ab_websites/107103_website_v1/favicons/favicon-96x96.png">
+<meta name="theme-color" content="#3A1E12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Restaurant",
+      "name": "Bruges Belgian Bistro - Downtown",
+      "image": "https://static.spotapps.co/spots/e8/e269ad3239448394c435ded6e5e358/full",
+      "url": "https://brugeswaffles.com",
+      "telephone": "+18013634444",
+      "servesCuisine": "Belgian",
+      "priceRange": "$$",
+      "menu": "https://brugeswaffles.com/salt-lake-city-bruges-belgian-bistro-food-menu",
+      "address": {"@type": "PostalAddress","streetAddress": "336 W 300 S","addressLocality": "Salt Lake City","addressRegion": "UT","postalCode": "84101","addressCountry": "US"},
+      "openingHoursSpecification": [
+        {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "09:00", "closes": "20:00"},
+        {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "09:00", "closes": "21:00"},
+        {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "14:00"}
+      ],
+      "sameAs": ["https://www.instagram.com/bruges.belgian.bistro/","https://www.facebook.com/BrugesWaffles/"]
+    },
+    {
+      "@type": "Restaurant",
+      "name": "Bruges Belgian Bistro - Sugar House",
+      "image": "https://static.spotapps.co/spots/78/9d696c59724d9596eb822527dea922/full",
+      "url": "https://brugeswaffles.com",
+      "telephone": "+18014869999",
+      "servesCuisine": "Belgian",
+      "priceRange": "$$",
+      "menu": "https://brugeswaffles.com/salt-lake-city-bruges-belgian-bistro-food-menu",
+      "address": {"@type": "PostalAddress","streetAddress": "2314 S Highland Dr","addressLocality": "Salt Lake City","addressRegion": "UT","postalCode": "84106","addressCountry": "US"},
+      "openingHoursSpecification": [
+        {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "09:00", "closes": "20:00"},
+        {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "09:00", "closes": "21:00"},
+        {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "14:00"}
+      ],
+      "sameAs": ["https://www.instagram.com/bruges.belgian.bistro/","https://www.facebook.com/BrugesWaffles/"]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --maroon:#3A1E12;
+    --maroon-dark:#1E1410;
+    --orange:#D4A04F;
+    --red:#B23A2E;
+    --cream:#FFF8EA;
+    --alt:#EFE4D4;
+    --ink:#2A241F;
+    --paper:#FFF8EA;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Montserrat',sans-serif;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:700;line-height:1.1;}
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+  .eyebrow{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--red);margin-bottom:12px;display:inline-block;}
+
+  .btn-pill{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:4px;background:var(--maroon);color:#fff;font-weight:700;font-size:14px;letter-spacing:.02em;text-transform:uppercase;transition:opacity .2s ease;border:none;cursor:pointer;}
+  .btn-pill:hover{opacity:.88;}
+  .btn-pill.alt{background:var(--orange);}
+  .btn-outline{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:4px;border:2px solid #fff;color:#fff;font-weight:700;font-size:14px;letter-spacing:.02em;text-transform:uppercase;}
+  .btn-outline.dark{border-color:var(--maroon);color:var(--maroon);}
+  .btn-outline:hover{background:#fff;color:var(--maroon);}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(255,248,234,.96);border-bottom:1px solid #e8dcc6;}
+  .nav{display:flex;align-items:center;padding:18px clamp(24px,4vw,56px);width:100%;gap:48px;}
+  .logo{display:flex;align-items:center;gap:12px;font-family:'Playfair Display',serif;font-weight:800;font-size:21px;color:var(--maroon);flex:0 0 auto;}
+  .logo img{height:44px;width:auto;display:block;}
+  .logo small{display:block;font-family:'Montserrat',sans-serif;font-weight:600;font-size:9.5px;letter-spacing:.14em;color:var(--red);text-transform:uppercase;}
+  nav.links{display:flex;gap:32px;align-items:center;flex:1;}
+  nav.links a{font-size:13px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--ink);white-space:nowrap;}
+  nav.links a:hover{color:var(--red);}
+  .nav-cta{display:flex;align-items:center;gap:24px;flex:0 0 auto;margin-left:auto;}
+  .nav-phone{font-size:13px;font-weight:700;color:var(--maroon);white-space:nowrap;}
+  .burger{display:none;background:none;border:none;font-size:22px;color:var(--maroon);cursor:pointer;flex:0 0 auto;margin-left:auto;padding:6px 4px;line-height:1;}
+  .mobile-menu{
+    display:none;flex-direction:column;background:var(--cream);border-top:1px solid #e8dcc6;
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .mobile-menu.open{max-height:600px;}
+  .mobile-menu a{padding:15px 24px;font-size:14.5px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;color:var(--ink);border-bottom:1px solid #f2f2f2;}
+  .mobile-menu a:active{background:var(--alt);}
+  .mobile-menu .mm-order{margin:14px 24px 18px;text-align:center;border-bottom:none;}
+
+  /* Hero slideshow */
+  .hero{position:relative;height:78vh;min-height:520px;max-height:720px;overflow:hidden;}
+  .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease;}
+  .slide.active{opacity:1;}
+  .slide img{width:100%;height:100%;object-fit:cover;object-position:center 35%;}
+  .slide::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.15) 55%,rgba(0,0,0,0) 80%);}
+  .hero-caption{position:absolute;left:0;right:0;bottom:0;padding:0 0 56px;color:#fff;z-index:2;}
+  .hero-caption .panel{display:inline-block;padding:34px 42px 34px 0;max-width:640px;}
+  .hero-caption h1{font-size:48px;margin-bottom:10px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.55);}
+  .hero-caption p{font-size:17px;margin-bottom:24px;max-width:520px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.55);}
+  .hero-dots{position:absolute;bottom:20px;right:28px;display:flex;gap:8px;z-index:5;}
+  .hero-dots span{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.45);cursor:pointer;}
+  .hero-dots span.active{background:var(--orange);}
+
+  .ticker-wrap{background:var(--maroon);padding:13px 0;overflow:hidden;}
+  .ticker{overflow:hidden;white-space:nowrap;}
+  .ticker-track{display:inline-flex;animation:scroll 32s linear infinite;}
+  .ticker-track span{color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:0 24px;display:inline-flex;align-items:center;}
+  .ticker-track span::after{content:"•";margin-left:24px;color:var(--orange);}
+  @keyframes scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  section{padding:80px 0;}
+  section.alt{background:var(--alt);}
+  .section-head{max-width:640px;margin-bottom:44px;}
+  .section-head h2{font-size:34px;color:var(--maroon);}
+  .section-head p{color:#555;font-size:15.5px;margin-top:12px;line-height:1.6;}
+  .center{text-align:center;margin-left:auto;margin-right:auto;}
+
+  /* Menu carousel */
+  .menu-scroll{display:flex;gap:20px;overflow-x:auto;padding-bottom:18px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;}
+  .menu-scroll::-webkit-scrollbar{height:8px;}
+  .menu-scroll::-webkit-scrollbar-thumb{background:var(--maroon);border-radius:8px;}
+  .menu-card{flex:0 0 210px;scroll-snap-align:start;background:#fff;border:1px solid #eee;border-radius:6px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.06);}
+  .menu-card img{width:100%;height:150px;object-fit:cover;}
+  .menu-card .body{padding:14px 16px 16px;}
+  .menu-card .name{font-weight:700;font-size:14.5px;margin-bottom:4px;}
+  .menu-card .price{color:var(--red);font-weight:800;font-size:14px;}
+  .menu-cta{text-align:center;margin-top:38px;}
+
+  /* Order Online */
+  .order-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .order-card{background:#fff;border:1px solid #eee;border-radius:6px;padding:26px;box-shadow:0 6px 18px rgba(0,0,0,.05);display:flex;flex-direction:column;gap:14px;}
+  .order-card .plat{display:flex;align-items:center;gap:12px;}
+  .order-card .plat-icon{width:40px;height:40px;border-radius:8px;background:var(--maroon);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;}
+  .order-card h4{font-size:17px;color:var(--ink);}
+  .order-card p{font-size:13px;color:#777;flex:1;}
+  .order-card a.btn-pill{align-self:flex-start;padding:11px 20px;font-size:12.5px;}
+
+  /* Social videos */
+  .social-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;padding:4px 4px 16px;-webkit-overflow-scrolling:touch;}
+  .video-card{position:relative;flex:0 0 220px;width:220px;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#111;box-shadow:0 10px 26px rgba(0,0,0,.18);scroll-snap-align:start;}
+  .video-card video{width:100%;height:100%;object-fit:cover;display:block;background:#000;}
+  .video-card .play{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;background:transparent;border:0;padding:0;cursor:pointer;}
+  .video-card .play::after{content:"▶";font-size:42px;color:var(--maroon);text-shadow:0 2px 10px rgba(0,0,0,.3);}
+  .video-card .play.hidden{display:none;}
+  .video-card .handle{position:absolute;left:10px;bottom:10px;z-index:3;background:rgba(30,20,16,.65);color:var(--cream);font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;text-decoration:none;letter-spacing:.01em;}
+  .video-card .handle:hover{background:rgba(30,20,16,.85);}
+  .social-cta{text-align:center;margin-top:36px;}
+  .social-note{background:var(--alt);border:1px dashed #ccc;border-radius:6px;padding:14px 18px;font-size:13px;color:#777;margin-bottom:30px;}
+
+  /* Catering */
+  .catering-row{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+  .catering-img img{border-radius:6px;box-shadow:0 20px 46px rgba(0,0,0,.14);}
+  .catering-tags{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 26px;}
+  .catering-tags span{background:var(--alt);border:1px solid #eee;color:var(--maroon);font-size:12.5px;font-weight:700;padding:8px 16px;border-radius:999px;text-transform:uppercase;letter-spacing:.02em;}
+  .catering-actions{display:flex;gap:14px;flex-wrap:wrap;}
+
+  /* Story */
+  .feature-row{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+  .feature-img img{border-radius:6px;box-shadow:0 20px 46px rgba(0,0,0,.14);width:76.5%;margin:0 auto;display:block;}
+  .feature-text h3{font-size:34px;color:var(--maroon);margin-bottom:16px;}
+  .feature-text p{font-size:15.5px;line-height:1.75;color:#4a4a4a;margin-bottom:14px;}
+  .feature-text a.readmore{color:var(--red);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.03em;}
+
+  /* Reviews */
+  .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .review-card{background:#fff;border:1px solid #eee;border-radius:6px;padding:26px;box-shadow:0 6px 18px rgba(0,0,0,.05);}
+  .stars{color:var(--orange);font-size:14px;letter-spacing:2px;margin-bottom:12px;}
+  .review-card p{font-size:14.5px;line-height:1.6;color:#444;margin-bottom:16px;}
+  .review-card .who{font-weight:700;font-size:13px;}
+  .review-card .src{font-size:11px;color:#999;text-transform:uppercase;letter-spacing:.06em;}
+
+  /* Jobs banner */
+  .jobs-band{background:var(--maroon);color:#fff;}
+  .jobs-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px;}
+  .jobs-inner h2{color:#fff;font-size:30px;}
+  .jobs-inner p{color:#f0d9c9;margin-top:6px;font-size:14.5px;}
+
+  /* Locations */
+  .loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+  .loc-card{background:#fff;border-radius:6px;border:1px solid #eee;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.05);}
+  .loc-card .map{width:100%;height:210px;border:0;display:block;}
+  .loc-card .info{padding:24px 26px;}
+  .loc-card h3{font-size:21px;color:var(--maroon);margin-bottom:12px;}
+  .loc-row{display:flex;gap:10px;margin-bottom:8px;font-size:14px;color:#444;}
+  .loc-row .k{font-weight:700;color:var(--ink);min-width:56px;}
+
+  /* Hours */
+  .hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+  .hours-card h4{font-size:18px;color:var(--maroon);margin-bottom:14px;}
+  .hours-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dotted #ddd;font-size:14px;}
+  .hours-row .day{font-weight:600;}
+  .holiday-link{display:inline-block;margin-top:18px;font-size:13px;color:var(--red);font-weight:700;text-transform:uppercase;letter-spacing:.03em;}
+
+  /* Contact form */
+  .contact-wrap{max-width:640px;}
+  .form-row{margin-bottom:16px;}
+  .form-row label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;color:var(--ink);}
+  .form-row input, .form-row textarea{width:100%;padding:12px 14px;border:1px solid #ddd;border-radius:4px;font-family:'Montserrat',sans-serif;font-size:14px;background:#fff;}
+  .form-row textarea{min-height:110px;resize:vertical;}
+  .form-note{font-size:12.5px;color:#888;margin-top:10px;}
+  .form-success{display:none;background:var(--alt);border:1px solid #ddd;border-radius:6px;padding:18px 20px;font-size:14.5px;color:var(--maroon);font-weight:600;}
+
+  footer{background:#1E1410;color:#cfc0ab;padding:60px 0 26px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px;}
+  .foot-logo{display:flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;font-weight:800;font-size:19px;color:#fff;margin-bottom:12px;}
+  .foot-logo .mark{background:#fff;border-radius:6px;padding:5px 8px;display:flex;align-items:center;}
+  .foot-logo .mark img{height:26px;width:auto;display:block;}
+  footer p{font-size:13px;line-height:1.65;color:#a99f99;max-width:280px;}
+  footer h5{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);margin-bottom:16px;}
+  footer ul{list-style:none;}
+  footer li{margin-bottom:10px;font-size:13.5px;}
+  footer a:hover{color:var(--orange);}
+  .social-row{display:flex;gap:10px;margin-top:16px;}
+  .social-row a{width:34px;height:34px;border-radius:50%;border:1px solid #444;display:flex;align-items:center;justify-content:center;color:#cfc7c2;}
+  .social-row a:hover{background:var(--orange);color:#1E1410;border-color:var(--orange);}
+  .social-row svg{width:15px;height:15px;fill:currentColor;}
+  .foot-bottom{border-top:1px solid #333;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12px;color:#888;}
+
+  .mobile-order-bar{display:none;}
+  @media (max-width:920px){
+    nav.links{display:none;}
+    .burger{display:block;}
+    .mobile-menu{display:flex;}
+    .nav{padding:14px 20px;gap:16px;}
+    .logo img{height:36px;}
+    .nav-phone{display:none;}
+
+    section{padding:52px 0;}
+    .section-head{margin-bottom:32px;}
+    .section-head h2{font-size:27px;}
+    .section-head p{font-size:14.5px;}
+
+    .hero{height:auto;min-height:0;max-height:none;aspect-ratio:3/4;}
+    .hero-caption h1{font-size:26px;}
+    .hero-caption p{font-size:14.5px;margin-bottom:18px;}
+    .hero-caption .panel{padding:20px 22px;max-width:90%;}
+    .hero-stats{gap:22px;}
+    .hero-stats div{font-size:21px;}
+    .ticker-track span{font-size:11.5px;padding:0 18px;}
+
+    .feature-row{grid-template-columns:1fr;gap:32px;}
+    .feature-text h3{font-size:27px;}
+    .loc-grid,.review-grid,.hours-grid{grid-template-columns:1fr;}
+    .order-grid{grid-template-columns:1fr 1fr;gap:14px;}
+    .order-card{padding:18px;}
+    .video-card{flex:0 0 170px;width:170px;}
+    .catering-row{grid-template-columns:1fr;gap:30px;}
+    .catering-tags{gap:8px;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:28px;}
+    .jobs-inner{flex-direction:column;align-items:flex-start;}
+    .jobs-inner h2{font-size:25px;}
+
+    .menu-block-head{flex-wrap:wrap;gap:6px;}
+    .menu-card{flex:0 0 168px;}
+    .menu-card img{height:120px;}
+
+    .mobile-order-bar{display:none;}
+    .mobile-order-bar a{flex:1;text-align:center;padding:13px 10px;border-radius:4px;font-weight:700;font-size:13px;text-transform:uppercase;}
+    .mobile-order-bar .mob-order{background:var(--orange);color:#fff;}
+    .mobile-order-bar .mob-call{background:transparent;border:2px solid #fff;color:#fff;flex:0 0 auto;padding:13px 18px;}
+      }
+
+  @media (max-width:480px){
+    .wrap{padding:0 20px;}
+    .hero{aspect-ratio:3/4;}
+    .hero-caption h1{font-size:22px;}
+    .hero-caption .panel{padding:16px 18px;}
+    .hero-stats{gap:16px;}
+    .hero-stats div{font-size:18px;}
+    .hero-stats span{font-size:9.5px;}
+    .section-head h2{font-size:23px;}
+    .feature-text h3{font-size:23px;}
+    .btn-pill,.btn-outline{padding:12px 20px;font-size:12.5px;}
+    .order-grid{grid-template-columns:1fr;}
+    .menu-card{flex:0 0 148px;}
+    .menu-card img{height:105px;}
+    .foot-grid{grid-template-columns:1fr;gap:26px;}
+    .catering-tags span{font-size:11px;padding:6px 12px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#top">
+      <img src="https://static.spotapps.co/website_images/ab_websites/107103_website_v1/logo.png" alt="Bruges Belgian Bistro logo">
+    </a>
+    <nav class="links">
+      <a href='/about'>About</a>
+      <a href='/menu'>Menu</a>
+      <a href='/order'>Order Online</a>
+      <a href='/catering'>Catering</a>
+      <a href='/locations'>Locations</a>
+      <a href='/food-trucks'>Food Trucks</a>
+      <a href="https://brugesshop.com" target="_blank" rel="noopener">Shop</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn-pill" href="https://brugesbistro.square.site/" target="_blank" rel="noopener">Order Online</a>
+    </div>
+    <button class="burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href='/about'>About</a>
+    <a href='/menu'>Menu</a>
+    <a href='/order'>Order Online</a>
+    <a href='/catering'>Catering</a>
+    <a href='/locations'>Locations</a>
+    <a href='/food-trucks'>Food Trucks</a>
+    <a href="https://brugesshop.com" target="_blank" rel="noopener">Shop</a>
+    <a href="tel:+18013634444">(801) 363-4444</a>
+    <a class="btn-pill mm-order" href="https://brugesbistro.square.site/" target="_blank" rel="noopener">Order Online</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="slide active">
+    <img src="https://cdn.spotapps.co/spothopper/image/fetch/f_auto,q_auto:best,c_fit,h_1200/http://static.spotapps.co/spots/e8/e269ad3239448394c435ded6e5e358/:original" alt="Bruges Belgian Bistro storefront">
+    <div class="hero-caption"><div class="wrap"><div class="panel">
+      <h1>Experience the Taste of Belgium</h1>
+      <p>An old family recipe from Brugge, Belgium — hand-made in Salt Lake City since 2004.</p>
+      <a class='btn-pill alt' href='/about'>About Us</a>
+    </div></div></div>
+  </div>
+  <div class="slide">
+    <img src="hero-berry-waffle.jpg" alt="Liège waffle topped with raspberries and chocolate drizzle at Bruges Belgian Bistro">
+    <div class="hero-caption"><div class="wrap"><div class="panel">
+      <h1>Our Rhapsody Waffle</h1>
+      <p>Homemade crème fraîche, raspberries, Belgian chocolate sauce.</p>
+      <a class='btn-pill alt' href='/menu'>Our Menu</a>
+    </div></div></div>
+  </div>
+  <div class="slide">
+    <img src="hero-bacon-burger.jpg" alt="Bacon cheeseburger with lettuce and tomato served with fries at Bruges Belgian Bistro">
+    <div class="hero-caption"><div class="wrap"><div class="panel">
+      <h1>Crafted with Care</h1>
+      <p>Savor every bite.</p>
+      <a class="btn-pill alt" href="https://brugesbistro.square.site/" target="_blank" rel="noopener">Order</a>
+    </div></div></div>
+  </div>
+  <div class="hero-dots">
+    <span class="active" data-i="0"></span><span data-i="1"></span><span data-i="2"></span>
+  </div>
+</section>
+
+<div class="ticker-wrap">
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>Est. 2004 in Salt Lake City</span>
+      <span>A Recipe from Brugge, Belgium</span>
+      <span>Hand-Pressed Liège Waffles</span>
+      <span>Two Storefronts + Two Food Trucks</span>
+      <span>Belgian-Style Frites, Made Fresh Daily</span>
+      <span>Est. 2004 in Salt Lake City</span>
+      <span>A Recipe from Brugge, Belgium</span>
+      <span>Hand-Pressed Liège Waffles</span>
+      <span>Two Storefronts + Two Food Trucks</span>
+      <span>Belgian-Style Frites, Made Fresh Daily</span>
+    </div>
+  </div>
+</div>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Our Menu</span>
+      <h2>Authentic flavors, just a click away</h2>
+      <p>Browse a sample of our menu below.</p>
+    </div>
+    <div class="menu-scroll">
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/bb/be48dc4315490b85cc74a0c4aad6e9/full" alt="Torpedo Waffle"><div class="body"><div class="name">Torpedo Waffle™</div><div class="price">$9.00</div></div></div>
+      <div class="menu-card"><img src="hero-bacon-burger.jpg" alt="Ricky Burger & Frites"><div class="body"><div class="name">Ricky Burger & Frites</div><div class="price">$15.95</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/eb/d488856fe646bc9573e9dbcc60c174/full" alt="TBA Waffini"><div class="body"><div class="name">TBA Waffini™</div><div class="price">$9.95</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/84/1e4bcad22843daa7b85226d6bd0952/full" alt="Favorite"><div class="body"><div class="name">Favorite</div><div class="price">$9.00</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/49/10287f3d7045cc92b90a80cd81dabc/full" alt="Chicken & Waffle"><div class="body"><div class="name">Chicken & Waffle</div><div class="price">$12.00</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/15/fef63288b24e72af5b178e1837d7e0/full" alt="S'more"><div class="body"><div class="name">S'more</div><div class="price">$10.00</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/ef/b62936034845f993140881b354a034/full" alt="Frikandel Special"><div class="body"><div class="name">Frikandel Special</div><div class="price">$13.95</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/ce/119d6f4b124e3e83e888061b88383d/full" alt="Rhapsody"><div class="body"><div class="name">Rhapsody</div><div class="price">$11.00</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/fb/bf5919e4364d16bf1ef7bc7f4b1b30/full" alt="Machine Gun Sandwich & Frites"><div class="body"><div class="name">Machine Gun Sandwich™ & Frites</div><div class="price">$15.95</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/d3/a38ef6c4c442ca963b35f8db04c1ff/full" alt="Waffle Monster"><div class="body"><div class="name">Waffle Monster™</div><div class="price">$10.00</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/ac/0ab49e2d2f4d008b6a9bbd47592173/full" alt="Pig on a Cloud"><div class="body"><div class="name">Pig on a Cloud</div><div class="price">$9.00</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/fb/ebcef90903478c97e6b8611f9ac90a/full" alt="Croque Monsieur & Frites"><div class="body"><div class="name">Croque Monsieur & Frites</div><div class="price">$12.95</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/65/4d389a8427483c8514e6e4e333f9c8/full" alt="Belgian Boulette"><div class="body"><div class="name">Belgian Boulette</div><div class="price">$11.99</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/bb/f6a08cd15a460fa2210e71d83dee14/full" alt="Flemish Stew & Frites"><div class="body"><div class="name">Flemish Stew & Frites</div><div class="price">$15.95</div></div></div>
+      <div class="menu-card"><img src="https://static.spotapps.co/spots/43/b1c4adcb844419a16a90bf83e8443e/full" alt="Cheesy Frites"><div class="body"><div class="name">Cheesy Frites</div><div class="price">Order</div></div></div>
+    </div>
+    <div class="menu-cta">
+      <a class='btn-pill' href='/menu'>See Full Menu</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="order">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Online Orders</span>
+      <h2>Order online for pickup or delivery</h2>
+      <p>Pick whichever works best for you.</p>
+    </div>
+    <div class="order-grid">
+      <div class="order-card">
+        <div class="plat"><span class="plat-icon">SQ</span><h4>Square — Both Locations</h4></div>
+        <p>Order directly from Bruges for pickup at Downtown or Sugar House.</p>
+        <a class="btn-pill" href="https://brugesbistro.square.site/" target="_blank" rel="noopener">Order Now</a>
+      </div>
+      <div class="order-card">
+        <div class="plat"><span class="plat-icon">GH</span><h4>Grubhub — Downtown</h4></div>
+        <p>336 W 300 S, Salt Lake City.</p>
+        <a class="btn-pill" href="https://www.grubhub.com/restaurant/bruges-belgian-bistro-336-w-broadway-salt-lake-city/10461168" target="_blank" rel="noopener">Order Now</a>
+      </div>
+      <div class="order-card">
+        <div class="plat"><span class="plat-icon">GH</span><h4>Grubhub — Sugar House</h4></div>
+        <p>2314 S Highland Dr, Salt Lake City.</p>
+        <a class="btn-pill" href="https://www.grubhub.com/restaurant/bruges-belgian-bistro-2314-highland-dr-salt-lake-city/10449392" target="_blank" rel="noopener">Order Now</a>
+      </div>
+      <div class="order-card">
+        <div class="plat"><span class="plat-icon">DD</span><h4>DoorDash — Downtown</h4></div>
+        <p>336 W 300 S, Salt Lake City.</p>
+        <a class="btn-pill" href="https://www.doordash.com/store/bruges-waffles-&-frites-salt-lake-city-129928/" target="_blank" rel="noopener">Order Now</a>
+      </div>
+      <div class="order-card">
+        <div class="plat"><span class="plat-icon">DD</span><h4>DoorDash — Sugar House</h4></div>
+        <p>2314 S Highland Dr, Salt Lake City.</p>
+        <a class="btn-pill" href="https://www.doordash.com/store/bruges-waffles-&-frites-salt-lake-city-129938/" target="_blank" rel="noopener">Order Now</a>
+      </div>
+      <div class="order-card">
+        <div class="plat"><span class="plat-icon">GC</span><h4>Gift Cards</h4></div>
+        <p>Send a little bit of Belgium to someone else.</p>
+        <a class="btn-pill" href="https://squareup.com/gift/2XRG23EMR46ZS/order" target="_blank" rel="noopener">Buy a Gift Card</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="social">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">From Our Feed</span>
+      <h2>Watch Our Latest Videos</h2>
+      <p>A few of our favorite moments from @bruges.belgian.bistro on Instagram.</p>
+    </div>
+    <div class="social-grid">
+      <div class="video-card">
+        <video controls preload="none" poster="social-video-3.jpg" playsinline aria-label="Bruges Belgian Bistro storefront — Instagram video">
+          <source src="social-video-3.mp4" type="video/mp4">
+        </video>
+        <button class="play" type="button" aria-label="Play video"></button>
+        <a class="handle" href="https://www.instagram.com/p/DXxxTSYMm5X/" target="_blank" rel="noopener">@bruges.belgian.bistro</a>
+      </div>
+      <div class="video-card">
+        <video controls preload="none" poster="social-video-1.jpg" playsinline aria-label="Pierre Vandamme, founder of Bruges Belgian Bistro — Instagram video">
+          <source src="social-video-1.mp4" type="video/mp4">
+        </video>
+        <button class="play" type="button" aria-label="Play video"></button>
+        <a class="handle" href="https://www.instagram.com/p/DMa1wJYgYEm/" target="_blank" rel="noopener">@bruges.belgian.bistro</a>
+      </div>
+      <div class="video-card">
+        <video controls preload="none" poster="social-video-2.jpg" playsinline aria-label="Favorite waffle and frites at Bruges Belgian Bistro — Instagram video">
+          <source src="social-video-2.mp4" type="video/mp4">
+        </video>
+        <button class="play" type="button" aria-label="Play video"></button>
+        <a class="handle" href="https://www.instagram.com/p/DcFmzGuAlZy/" target="_blank" rel="noopener">@bruges.belgian.bistro</a>
+      </div>
+      <div class="video-card">
+        <video controls preload="none" poster="social-video-4.jpg" playsinline aria-label="Authentic Belgian food at Bruges Belgian Bistro — Instagram video">
+          <source src="social-video-4.mp4" type="video/mp4">
+        </video>
+        <button class="play" type="button" aria-label="Play video"></button>
+        <a class="handle" href="https://www.instagram.com/reel/DYoALzdsiGX/" target="_blank" rel="noopener">@bruges.belgian.bistro</a>
+      </div>
+      <div class="video-card">
+        <video controls preload="none" poster="social-video-5.jpg" playsinline aria-label="What to order on your first visit to Bruges Belgian Bistro — Instagram video">
+          <source src="social-video-5.mp4" type="video/mp4">
+        </video>
+        <button class="play" type="button" aria-label="Play video"></button>
+        <a class="handle" href="https://www.instagram.com/reel/DMyIa5bywjv/" target="_blank" rel="noopener">@bruges.belgian.bistro</a>
+      </div>
+    </div>
+    <div class="social-cta">
+      <a class="btn-pill" href="https://www.instagram.com/bruges.belgian.bistro/" target="_blank" rel="noopener">Follow @bruges.belgian.bistro</a>
+    </div>
+  </div>
+</section>
+
+<section id="catering">
+  <div class="wrap">
+    <div class="catering-row">
+      <div class="catering-img">
+        <img src="catering-waffle-station.jpg" alt="Bruges Belgian Bistro catering a wedding reception waffle station">
+      </div>
+      <div>
+        <span class="eyebrow">Catering</span>
+        <h2 style="font-size:34px;color:var(--maroon);margin-bottom:14px;">Bring Bruges to your next event</h2>
+        <p style="font-size:15.5px;line-height:1.7;color:#4a4a4a;">Our food trucks cater weddings, school carnivals, corporate lunches and more — a genuine taste of Belgium, wherever you're celebrating. Guests can choose an entrée, a dessert, or both.</p>
+        <div class="catering-tags">
+          <span>Weddings</span><span>School Carnivals</span><span>Corporate Events</span>
+        </div>
+        <div class="catering-actions">
+          <a class='btn-pill' href='/catering'>View Catering</a>
+          <a class='btn-outline dark' href='/catering'>Request a Quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <div class="feature-row">
+      <div class="feature-img">
+        <img src="pierre-in-kitchen.jpg" alt="Pierre Vandamme hand-rolling Liège waffle dough at Bruges Belgian Bistro">
+      </div>
+      <div class="feature-text">
+        <span class="eyebrow">About Us</span>
+        <h3>Experience the Taste of Belgium</h3>
+        <p>Bruges Belgian Bistro began in March 2004 when Pierre Vandamme, originally from Brugge, Belgium, brought an old family recipe to Salt Lake City, Utah. Starting as a humble waffle cart on Main Street, Pierre quickly won over locals with his Liège waffles, rich with the aroma of melting butter and caramelized sugar. As our menu grew to include Belgian-style fries and fresh dipping sauces, we established our charming restaurant near the Downtown Farmers Market.</p>
+        <p>Today, Bruges Belgian Bistro proudly operates two stores and two food trucks in Utah, delivering a genuine taste of Belgium's cherished cuisine. Each meal is freshly prepared using only premium ingredients, free from artificial additives.</p>
+        <a class='readmore' href='/about'>Read more about us →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="reviews">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Reviews</span>
+      <h2>What people are saying</h2>
+    </div>
+    <div class="review-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Quaint little building that makes some good food. Haven't had the Machine Gun yet but will next time. Comfortable outside seating under the trees and across from the park."</p>
+        <div class="who">Jordan B.</div>
+        <div class="src">Google Review</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"We loved the waffles! The staff was so friendly and accommodating. Would love to come back! I got the s'mores without biscoff."</p>
+        <div class="who">Brae L.</div>
+        <div class="src">Google Review</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Their waffles and frites are both so delicious. I love their choice of fry sauces."</p>
+        <div class="who">Kim W.</div>
+        <div class="src">Google Review</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="jobs-band">
+  <div class="wrap jobs-inner">
+    <div>
+      <h2>Join our dedicated team</h2>
+      <p>Passion for food and exceptional service — we're always looking for good people.</p>
+    </div>
+    <a class="btn-pill alt" href="mailto:info@brugeswaffles.com?subject=Job%20Opening%20Inquiry">See Openings</a>
+  </div>
+</section>
+
+<section id="locations">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Locations</span>
+      <h2>Find us in Salt Lake City</h2>
+    </div>
+    <div class="loc-grid">
+      <div class="loc-card">
+        <iframe class="map" loading="lazy" src="https://www.google.com/maps?q=336+W+300+S,+Salt+Lake+City,+UT+84101&output=embed"></iframe>
+        <div class="info">
+          <h3>Downtown</h3>
+          <div class="loc-row"><span class="k">Address</span><span>336 W 300 S, Salt Lake City, UT 84101</span></div>
+          <div class="loc-row"><span class="k">Phone</span><span><a href="tel:+18013634444">(801) 363-4444</a></span></div>
+        </div>
+      </div>
+      <div class="loc-card">
+        <iframe class="map" loading="lazy" src="https://www.google.com/maps?q=2314+S+Highland+Dr,+Salt+Lake+City,+UT+84106&output=embed"></iframe>
+        <div class="info">
+          <h3>Sugar House</h3>
+          <div class="loc-row"><span class="k">Address</span><span>2314 S Highland Dr, Salt Lake City, UT 84106</span></div>
+          <div class="loc-row"><span class="k">Phone</span><span><a href="tel:+18014869999">(801) 486-9999</a></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="hours">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Hours</span>
+      <h2>Store Hours</h2>
+    </div>
+    <div class="hours-grid">
+      <div class="hours-card">
+        <h4>Downtown Location Hours</h4>
+        <!-- HOURS:DOWNTOWN:START -->
+        <div class="hours-row"><span class="day">Monday – Thursday</span><span>9 AM – 8 PM</span></div>
+        <div class="hours-row"><span class="day">Friday – Saturday</span><span>9 AM – 9 PM</span></div>
+        <div class="hours-row"><span class="day">Sunday</span><span>9 AM – 2 PM</span></div>
+        <!-- HOURS:DOWNTOWN:END -->
+      </div>
+      <div class="hours-card">
+        <h4>Sugar House Location Hours</h4>
+        <!-- HOURS:SUGARHOUSE:START -->
+        <div class="hours-row"><span class="day">Monday – Thursday</span><span>9 AM – 8 PM</span></div>
+        <div class="hours-row"><span class="day">Friday – Saturday</span><span>9 AM – 9 PM</span></div>
+        <div class="hours-row"><span class="day">Sunday</span><span>9 AM – 2 PM</span></div>
+        <!-- HOURS:SUGARHOUSE:END -->
+      </div>
+    </div>
+    <a class='holiday-link' href='/holiday-hours'>Holiday Hours →</a>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Contact Us</span>
+      <h2>Get in touch</h2>
+      <p>Please fill out the form below and we'll do our best to contact you.</p>
+    </div>
+    <div class="contact-wrap">
+      <form data-netlify-recaptcha='true' id='contactForm' method='POST' name='contact' onsubmit='return handleContactSubmit(event);'>
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hp-field" style="position:absolute;left:-9999px;"><label>Don't fill this out if you're human: <input name="bot-field"></label></p>
+        <div class="form-row"><label for="cf-name">Full Name (required)</label><input id="cf-name" name="fullName" type="text" required></div>
+        <div class="form-row"><label for="cf-email">Email (required)</label><input id="cf-email" name="email" type="email" required></div>
+        <div class="form-row"><label for="cf-phone">Phone Number (required)</label><input id="cf-phone" name="phone" type="tel" required></div>
+        <div class="form-row"><label for="cf-topic">Topic (required)</label><input id="cf-topic" name="topic" type="text" required></div>
+        <div class="form-row"><label for="cf-message">Message (required)</label><textarea id="cf-message" name="message" required></textarea></div>
+        <div class='form-row'><script src='https://www.google.com/recaptcha/api.js'></script>
+<div class='g-recaptcha' data-sitekey='6LdnkKEqAAAAAPvyqoRAmjXxvE6evlb5z-5Ol90Y'></div>
+<noscript>
+  <div>
+  <div style="width: 302px; height: 422px; position: relative;">
+  <div style="width: 302px; height: 422px; position: absolute;">
+  <iframe src="https://www.google.com/recaptcha/api/fallback?k=6LdnkKEqAAAAAPvyqoRAmjXxvE6evlb5z-5Ol90Y" frameborder="0" scrolling="no"
+    style="width: 302px; height:422px; border-style: none;">
+  </iframe>
+  </div>
+  </div>
+  <div style="width: 300px; height: 60px; border-style: none; bottom: 12px; left: 25px; margin: 0px; padding: 0px; right: 25px; background: #f9f9f9; border: 1px solid #c1c1c1; border-radius: 3px;">
+    <textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response"
+      style="width: 250px; height: 40px; border: 1px solid #c1c1c1; margin: 10px 25px; padding: 0px; resize: none;" >
+    </textarea>
+  </div>
+  </div>
+</noscript>
+</div>
+        <button class="btn-pill" type="submit">Submit</button>
+        <p class="form-note" id="formNote">Submissions are sent straight to our team.</p>
+      </form>
+      <div class="form-success" id="formSuccess">Thanks — we'll be in touch soon.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="foot-logo" href="#top"><span class="mark"><img src="https://static.spotapps.co/website_images/ab_websites/107103_website_v1/logo.png" alt="Bruges Belgian Bistro logo"></span></a>
+        <p>Authentic Belgian Liège waffles and frites, hand-made in Salt Lake City since 2004. A family recipe from Brugge, Belgium — still made the same way.</p>
+        <div class="social-row">
+          <a href="https://www.instagram.com/bruges.belgian.bistro/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3.06.01 4.12.06 1.06.05 1.79.22 2.43.47.66.26 1.22.6 1.77 1.15.55.55.9 1.11 1.15 1.77.25.64.42 1.37.47 2.43C21.99 8.94 22 9.3 22 12s-.01 3.06-.06 4.12c-.05 1.06-.22 1.79-.47 2.43a4.9 4.9 0 0 1-1.15 1.77 4.9 4.9 0 0 1-1.77 1.15c-.64.25-1.37.42-2.43.47-1.06.05-1.42.06-4.12.06s-3.06-.01-4.12-.06c-1.06-.05-1.79-.22-2.43-.47a4.9 4.9 0 0 1-1.77-1.15 4.9 4.9 0 0 1-1.15-1.77c-.25-.64-.42-1.37-.47-2.43C2.01 15.06 2 14.7 2 12s.01-3.06.06-4.12c.05-1.06.22-1.79.47-2.43.26-.66.6-1.22 1.15-1.77a4.9 4.9 0 0 1 1.77-1.15c.64-.25 1.37-.42 2.43-.47C8.94 2.01 9.3 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-8.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/BrugesWaffles/" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M13.5 21v-7.7h2.6l.4-3h-3v-1.9c0-.87.24-1.46 1.5-1.46h1.6V4.35C15.9 4.24 15 4.16 14 4.16c-2.1 0-3.5 1.28-3.5 3.63v2.02H8v3h2.5V21h3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h5>Visit</h5>
+        <ul>
+          <li><a href='/locations'>Downtown</a></li>
+          <li><a href='/locations'>Sugar House</a></li>
+          <li><a href="https://brugeswaffles.com/salt-lake-city-bruges-belgian-bistro-food-truck" target="_blank" rel="noopener">Food Truck</a></li>
+          <li><a href='/catering'>Catering</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Order</h5>
+        <ul>
+          <li><a href='/order'>Order Online</a></li>
+          <li><a href="https://www.grubhub.com/restaurant/bruges-belgian-bistro-336-w-broadway-salt-lake-city/10461168" target="_blank" rel="noopener">Grubhub</a></li>
+          <li><a href="https://www.doordash.com/store/bruges-waffles-&-frites-salt-lake-city-129928/" target="_blank" rel="noopener">DoorDash</a></li>
+          <li><a href="https://squareup.com/gift/2XRG23EMR46ZS/order" target="_blank" rel="noopener">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+18013634444">(801) 363-4444</a></li>
+          <li><a href="mailto:info@brugeswaffles.com">info@brugeswaffles.com</a></li>
+          <li>336 W 300 S, Salt Lake City, UT</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Bruges Belgian Bistro. All rights reserved.</span>
+      <span>Design mockup — not the live site.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-order-bar">
+  <a class="mob-order" href="https://brugesbistro.square.site/" target="_blank" rel="noopener">Order Online</a>
+  <a class="mob-call" href="tel:+18013634444">Call</a>
+</div>
+
+<script>
+  (function(){
+    var slides = document.querySelectorAll('.slide');
+    var dots = document.querySelectorAll('.hero-dots span');
+    var i = 0;
+    function show(n){
+      slides.forEach(function(s,idx){ s.classList.toggle('active', idx===n); });
+      dots.forEach(function(d,idx){ d.classList.toggle('active', idx===n); });
+      i = n;
+    }
+    dots.forEach(function(d){ d.addEventListener('click', function(){ show(parseInt(d.dataset.i,10)); }); });
+    setInterval(function(){ show((i+1) % slides.length); }, 5000);
+  })();
+
+  (function(){
+    document.querySelectorAll('.video-card .play').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var vid = btn.parentElement.querySelector('video');
+        if(!vid) return;
+        vid.play();
+        btn.classList.add('hidden');
+      });
+    });
+  })();
+
+  (function(){
+    var btn = document.getElementById('burgerBtn');
+    var menu = document.getElementById('mobileMenu');
+    if(!btn || !menu) return;
+    function closeMenu(){
+      menu.classList.remove('open');
+      btn.setAttribute('aria-expanded','false');
+      btn.textContent = '☰';
+    }
+    function toggleMenu(){
+      var open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '✕' : '☰';
+    }
+    btn.addEventListener('click', toggleMenu);
+    menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeMenu); });
+  })();
+
+  function handleContactSubmit(e){
+    e.preventDefault();
+    var form = document.getElementById('contactForm');
+    var note = document.getElementById('formNote');
+    var data = new FormData(form);
+    fetch('/', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+      body: new URLSearchParams(data).toString()
+    }).then(function(res){
+      if(res.ok){
+        form.style.display = 'none';
+        document.getElementById('formSuccess').style.display = 'block';
+      } else {
+        note.textContent = "Something went wrong sending that — please call us or try again.";
+      }
+    }).catch(function(){
+      note.textContent = "Something went wrong sending that — please call us or try again.";
+    });
+    return false;
+  }
+</script>
+
+</body>
+</html>

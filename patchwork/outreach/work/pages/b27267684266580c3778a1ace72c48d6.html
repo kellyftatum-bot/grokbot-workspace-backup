@@ -1,0 +1,25 @@
+<!doctype html><html lang="en" class="h-full"><head><meta charset="UTF-8"/><link rel="icon" type="image/x-icon" href="/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Make Salt Lake</title><script>// Define dataLayer and the gtag function.
+      window.dataLayer = window.dataLayer || []
+      function gtag() {
+        dataLayer.push(arguments)
+      }
+
+      // Set default consent to 'denied' if user has not accepted tracking.
+      if (window.localStorage.getItem('tracking-accepted') != 'true') {
+        console.log('Tracking not accepted. Setting default consent to denied.')
+        gtag('consent', 'default', {
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied',
+          analytics_storage: 'denied',
+        })
+        window.builderNoTrack = true
+      } else {
+        window.builderNoTrack = false
+      }</script><script async src="https://www.googletagmanager.com/gtag/js?id=TODO"></script><script>window.dataLayer = window.dataLayer || []
+      function gtag() {
+        dataLayer.push(arguments)
+      }
+      gtag('js', new Date())
+
+      gtag('config', 'TODO')</script><script type="module" crossorigin src="/assets/index-BmehuBkc.js"></script><link rel="stylesheet" crossorigin href="/assets/index-AUyHdDIL.css"></head><body class="h-full bg-background"><div id="app"></div></body></html>

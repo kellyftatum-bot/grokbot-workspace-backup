@@ -1,0 +1,42 @@
+";
+  const bin = Uint8Array.from(atob(B64), c => c.charCodeAt(0));
+  const ds = new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"));
+  const P = JSON.parse(await new Response(ds).text());
+  const NAME = "defensestackhq-preview";
+  if (NAME === "defensestackhq") throw new Error("refusing to touch production worker");
+  const base = `/accounts/${accountId}/workers/scripts/${NAME}`;
+  // 1. assets upload session
+  const sess = await cloudflare.request({ method: "POST", path: base + "/assets-upload-session", body: { manifest: P.manifest } });
+  let jwt = sess.result.jwt;
+  const buckets = sess.result.buckets || [];
+  let completion = buckets.length === 0 ? jwt : null;
+  for (const bucket of buckets) {
+    const fd = new FormData();
+    for (const h of bucket) {
+      const f = P.files[h];
+      fd.append(h, new Blob([f.b64], { type: f.type }), h);
+    }
+    const up = await cloudflare.request({ method: "POST", path: `/accounts/${accountId}/workers/assets/upload`, query: { base64: true }, headers: { Authorization: "Bearer " + jwt }, body: fd });
+    if (up.result && up.result.jwt) completion = up.result.jwt;
+  }
+  if (!completion) throw new Error("no completion jwt");
+  // 2. script upload (preview Worker only)
+  const metadata = {
+    main_module: "preview-worker.js",
+    compatibility_date: "2026-11-01",
+    compatibility_flags: ["nodejs_compat", "global_fetch_strictly_public"],
+    bindings: [
+      { type: "assets", name: "ASSETS" },
+      { type: "service", name: "WORKER_SELF_REFERENCE", service: NAME }
+    ],
+    assets: { jwt: completion, config: { _headers: P.headers } },
+    observability: { enabled: true }
+  };
+  const form = new FormData();
+  form.append("metadata", new Blob([JSON.stringify(metadata)], { type: "application/json" }));
+  form.append("preview-worker.js", new Blob([P.worker], { type: "application/javascript+module" }), "preview-worker.js");
+  const put = await cloudflare.request({ method: "PUT", path: base, body: form });
+  // 3. workers.dev subdomain for this script only, previews off
+  const sub = await cloudflare.request({ method: "POST", path: base + "/subdomain", body: { enabled: true, previews_enabled: false } });
+  return { buckets: buckets.map(b => b.length), put: { id: put.result && put.result.id, modified: put.result && put.result.modified_on, etag: put.result && put.result.etag }, sub: sub.result };
+}

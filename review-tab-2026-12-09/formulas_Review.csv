@@ -1,0 +1,16 @@
+#,Issue Type,Tab,Row,Branch,Model / Part,Serial / ID,Detail
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"=IFERROR(FILTER('Review log'!A2:C212,'Review log'!I2:I212=TRUE),"""")",,,"=ARRAYFORMULA(IFERROR(HYPERLINK(FILTER('Review log'!Q2:Q212,'Review log'!I2:I212=TRUE),FILTER('Review log'!K2:K212,'Review log'!I2:I212=TRUE)),""""))","=IFERROR(FILTER({'Review log'!R2:S212,'Review log'!G2:G212,'Review log'!P2:P212},'Review log'!I2:I212=TRUE),"""")"

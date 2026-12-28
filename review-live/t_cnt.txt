@@ -1,0 +1,1 @@
+=LET(i,J2,issue,B2,ser,TRIM(G2&""),det,H2&"",eqCnt,LAMBDA(s,IF(s="",0,SUMPRODUCT(--(UPPER(TRIM('Sandy Equipment'!$D$1:$D&""))=UPPER(s)))+SUMPRODUCT(--(UPPER(TRIM('Springville Equipment'!$D$1:$D&""))=UPPER(s)))+SUMPRODUCT(--(UPPER(TRIM('St. George Equipment'!$D$1:$D&""))=UPPER(s))))),"ok")

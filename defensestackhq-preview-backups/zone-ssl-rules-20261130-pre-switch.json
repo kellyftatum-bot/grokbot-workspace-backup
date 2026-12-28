@@ -1,0 +1,139 @@
+{
+  "settings": {
+    "ssl": {
+      "id": "ssl",
+      "value": "full",
+      "modified_on": null,
+      "certificate_status": "active",
+      "validation_errors": [],
+      "editable": true
+    },
+    "always_use_https": {
+      "id": "always_use_https",
+      "value": "off",
+      "editable": true
+    },
+    "automatic_https_rewrites": {
+      "id": "automatic_https_rewrites",
+      "value": "on",
+      "editable": true
+    },
+    "min_tls_version": {
+      "id": "min_tls_version",
+      "value": "1.0",
+      "modified_on": null,
+      "editable": true
+    },
+    "tls_1_3": {
+      "id": "tls_1_3",
+      "value": "on",
+      "modified_on": null,
+      "editable": true
+    },
+    "opportunistic_encryption": {
+      "id": "opportunistic_encryption",
+      "value": "on",
+      "modified_on": null,
+      "editable": true
+    },
+    "security_header": {
+      "id": "security_header",
+      "modified_on": null,
+      "value": {
+        "strict_transport_security": {
+          "enabled": false,
+          "max_age": 0,
+          "include_subdomains": false,
+          "preload": false,
+          "nosniff": false
+        }
+      },
+      "editable": true
+    },
+    "https_redirects": {
+      "error": "Error: Cloudflare API error: GET /zones/ac7a8e37e21314c5c44d89a994e2fde5/settings/https_redirects returned HTTP 400 (Ray ID a62b9f9bfabd2c1f-IAD).\n\n{\n  \"success\": false,\n  \"errors\": [\n    {\n      \"code\": 1003,\n      \"message\": \"Undefined zone setting: https_redirects\"\n    }\n  ],\n  \"messages\": [],\n  \"result\": null\n}"
+    },
+    "http2": {
+      "id": "http2",
+      "value": "on",
+      "modified_on": null,
+      "editable": false
+    },
+    "http3": {
+      "id": "http3",
+      "value": "on",
+      "modified_on": null,
+      "editable": true
+    },
+    "always_online": {
+      "id": "always_online",
+      "value": "off",
+      "modified_on": null,
+      "editable": true
+    },
+    "browser_check": {
+      "id": "browser_check",
+      "value": "on",
+      "modified_on": null,
+      "editable": true
+    },
+    "security_level": {
+      "id": "security_level",
+      "value": "medium",
+      "modified_on": null,
+      "editable": true
+    },
+    "ssl_recommender": {
+      "error": "Error: Cloudflare API error: GET /zones/ac7a8e37e21314c5c44d89a994e2fde5/settings/ssl_recommender returned HTTP 400 (Ray ID a62b9fb3ef612c1f-IAD).\n\n{\n  \"success\": false,\n  \"errors\": [\n    {\n      \"code\": 1003,\n      \"message\": \"Undefined zone setting: ssl_recommender\"\n    }\n  ],\n  \"messages\": [],\n  \"result\": null\n}"
+    }
+  },
+  "ruleset_index": [
+    {
+      "id": "70339d97bdb34195bbf054b1ebe81f76",
+      "name": "Cloudflare Normalization Ruleset",
+      "phase": "http_request_sanitize",
+      "kind": "managed",
+      "version": "6",
+      "last_updated": "2024-08-01T17:37:11.538019Z"
+    },
+    {
+      "id": "b42644f558d04e41ba6afa4c79b51009",
+      "name": "Cloudflare Managed Response Firewall Default",
+      "phase": "http_response_firewall_custom",
+      "kind": "managed",
+      "version": "2",
+      "last_updated": "2026-10-21T07:52:48.743926Z"
+    },
+    {
+      "id": "77454fe2d30c4220b5701f6fdfb893ba",
+      "name": "Cloudflare Managed Free Ruleset",
+      "phase": "http_request_firewall_managed",
+      "kind": "managed",
+      "version": "89",
+      "last_updated": "2026-11-24T17:23:17.943172Z"
+    },
+    {
+      "id": "4d21379b4f9f4bb088e0729962c8b3cf",
+      "name": "DDoS L7 ruleset",
+      "phase": "ddos_l7",
+      "kind": "managed",
+      "version": "3542",
+      "last_updated": "2026-11-27T10:47:20.248581Z"
+    }
+  ],
+  "custom_rulesets": [],
+  "entrypoints": {
+    "http_request_dynamic_redirect": {
+      "error": "Error: Cloudflare API error: GET /zones/ac7a8e37e21314c5c44d89a994e2fde5/rulesets/phases/http_request_dynamic_redirect/entrypoint returned HTTP 404 (Ray ID a62b9fb69d942c1f-IAD).\n\n{\n  \"result\": null,\n  \"success\": false,\n  \"errors\": [\n    {\n      \"code\": 10003,\n      \"message\": \"could not find entrypoint ruleset in the http_request_dynamic_redirect phase\"\n    }\n  ],\n  \"messages\": []\n}"
+    },
+    "http_request_redirect": {
+      "error": "Error: Cloudflare API error: GET /zones/ac7a8e37e21314c5c44d89a994e2fde5/rulesets/phases/http_request_redirect/entrypoint returned HTTP 400 (Ray ID a62b9fb8daba2c1f-IAD).\n\n{\n  \"result\": null,\n  \"success\": false,\n  \"errors\": [\n    {\n      \"message\": \"phase \\\"http_request_redirect\\\" not allowed at zone level\"\n    }\n  ],\n  \"messages\": []\n}"
+    },
+    "http_request_late_transform": {
+      "error": "Error: Cloudflare API error: GET /zones/ac7a8e37e21314c5c44d89a994e2fde5/rulesets/phases/http_request_late_transform/entrypoint returned HTTP 404 (Ray ID a62b9fbaef2a2c1f-IAD).\n\n{\n  \"result\": null,\n  \"success\": false,\n  \"errors\": [\n    {\n      \"code\": 10003,\n      \"message\": \"could not find entrypoint ruleset in the http_request_late_transform phase\"\n    }\n  ],\n  \"messages\": []\n}"
+    },
+    "http_request_origin": {
+      "error": "Error: Cloudflare API error: GET /zones/ac7a8e37e21314c5c44d89a994e2fde5/rulesets/phases/http_request_origin/entrypoint returned HTTP 404 (Ray ID a62b9fbf1fe42c1f-IAD).\n\n{\n  \"result\": null,\n  \"success\": false,\n  \"errors\": [\n    {\n      \"code\": 10003,\n      \"message\": \"could not find entrypoint ruleset in the http_request_origin phase\"\n    }\n  ],\n  \"messages\": []\n}"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+HTTP/2 301 
+server: AkamaiGHost
+content-length: 0
+location: https://www.att.com/acctmgmt/order/details?ordertoken=NHFfNFQiYmptK2BpRHNKVjk5QStdeVMiUyIkITZtTlxLfU0zMV48X19AVjdHVEhoKnEnWSUyaj9GeWsjNjVcPmp1UCIwWUBSfSs4bE8zPHtzdiUxaTIrWlc3RXBvYkV7byRoaEI3LTBFI1VWQkgwNkArTyg4MiptSkBGYEhzVCsreldmekhXJQ==
+date: Fri, 11 Dec 2026 02:32:41 GMT
+set-cookie: 12160=ad; expires=Fri, 18-Dec-2026 02:32:41 GMT; path=/; domain=.att.com; secure
+server-timing: cdn-cache; desc=HIT
+server-timing: edge; dur=1
+aka-global-request-id-uxtime: 0.20933617.1796956361.2f9ef11e
+strict-transport-security: max-age=15768000 ; preload
+cache-control: no-cache, no-store, must-revalidate, max-age=0
+set-cookie: _abck=ABC255B61723040A860C9EEB1391BF61~-1~YAAQIJM2F6ymykWiAQAAbRTyYhFFBY1m9XHLTbC133Yo1PW3pDlqt4BIzfXQvFDtt0BWEH0+uRi5oKYq55MzV5ulmSw2/5mv8Hgcb5R3Jude+KW0KXOfk7xopbN+kFWMqirPxf4a+/BE4zYZ1UAq/uHuTcwwNBoeCCy/0sxPkJ8RpvdJFj0iAKOj5rrHDl1/l3FI2P1UUpicx4zwGT2RrQSFYeMBXQN05/ohMgqy6ReeR5RDCeXdXwfOK1esuAIm4YHYpV9N855m52ECufeYs+NP8ArWzBtaU6Xx5Edk9jY8GZ+8BbRgvK+cAyusOQZBYguCiUsyDXueC+RDHfvaBOMPAPFDIQ45vZ+XrmeZINlxsyjzw8tJzYQqQxeUpYr2KWuIfXow0GkWlLzsc10E7Hh2go5NZxgC3cFcfrMxbPXaiib+b5jfcK94sDTotlTF6ivVyS3zDYgWOxSvAyA=~-1~-1~-1~-1~-1; Domain=.att.com; Path=/; Expires=Sat, 11 Dec 2027 02:32:41 GMT; Max-Age=31536000; SameSite=None; Secure
+set-cookie: bm_sz=1AA2B9F3EB0AF9EC9829563D03EC6544~YAAQIJM2F62mykWiAQAAbRTyYgLYU3lOsr8ovfuoxWdAP/UQe722NPwcwlqkF1cPUmutWS0tw5S5ilw9HGS1uP7S7wxlRQQOWp3o3vOtMB7G9krez8bPGQTXxQiKQW16yp8/K2X+0zm51wpQmDfL1OP+CsqUjU5v4OUaKXExhxufmSyEqmUY5Z0W4pdokQdN2lob9xcyBdVr9xRSqjJN6sh+5Si7ewL3zqv4SR+YdOtfFIjlXc89e87kCsp6TUu16P8sTSMYXkIdwR9h8VGxOG3suH20c3FDyLlQGtq+hS//pORgty/7dw5X9ldzhOLpByIuKonNn5uLrAX+HRyNln9gaC5AoP/guU1up37lVz9quqEtCNu5YifMDA==~4469814~4604215; Domain=.att.com; Path=/; Expires=Fri, 11 Dec 2026 06:32:41 GMT; Max-Age=14400; SameSite=None; Secure
+server-timing: ak_p; desc="1796956361635_389452576_798945566_17_18563_74_139_15";dur=1
+

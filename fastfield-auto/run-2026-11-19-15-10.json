@@ -1,0 +1,10 @@
+{
+  "run": "2026-11-19T15:10-0700",
+  "account": "kelly@bec1.com",
+  "query": "from:noreply@fastfieldforms.com in:inbox has:attachment",
+  "inbox_found": 0,
+  "filed": [],
+  "archived": [],
+  "notify_user": false,
+  "note": "No FastField inbox messages with attachments; nothing to file."
+}

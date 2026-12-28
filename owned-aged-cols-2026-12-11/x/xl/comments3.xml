@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><comments xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:xr="http://schemas.microsoft.com/office/spreadsheetml/2014/revision"><authors><author></author><author>tc={0068605c-2d7f-4433-88b3-6097ec8da7e3}</author><author>tc={00e23e9e-f7c2-4007-8879-b4db1ba9f38e}</author><author>tc={020df22b-c380-49d2-b1fc-9d25be2b5df6}</author><author>tc={0227a601-44aa-4c2a-b8ba-9c95ffb51dcb}</author><author>tc={0289176b-73be-4282-8aeb-d5e72341bfc9}</author><author>tc={033d8b40-9527-4bb8-8806-451dba01e525}</author><author>tc={03e1df7e-5c72-480c-90d9-86f15b56e812}</author><author>tc={0594fd42-5503-4551-9622-a9c49f5b02fe}</author><author>tc={087cc9dc-32bf-41dd-9128-be6bfba9e87d}</author><author>tc={088066fa-b093-4cbe-a610-51f8c2c5abcc}</author><author>tc={0a8ee781-880d-42e6-9ab9-de1371e7cfe9}</author><author>tc={0cad8c2d-70d0-4904-8435-bf085a313dff}</author><author>tc={0db7ceb7-8ec4-4f7f-8215-5d9300050844}</author><author>tc={0fae045c-42bc-4e43-b5ad-d4ab6db722a7}</author><author>tc={1176f9de-287f-4e63-8fb0-49eac812889c}</author><author>tc={12948a33-010e-4a6d-9836-26d46fda5feb}</author><author>tc={13b94eac-6202-4eeb-a4a5-656a5d71d3dd}</author><author>tc={13da364e-c317-45dd-9b7e-bb78410bb714}</author><author>tc={1547a43d-7dab-4ca7-bfc6-50eceafc3be8}</author><author>tc={185d349e-f58d-4607-9302-e7587714b2d0}</author><author>tc={19004535-9cef-4fe0-a1cf-7089a19cd945}</author><author>tc={1a4ed58b-37e7-4386-91a7-a99989a4e1ff}</author><author>tc={1a7e43fe-9199-4532-a20c-0b7bed2fad21}</author><author>tc={1b1ff926-cf79-4d97-88cf-3de0e922dd48}</author><author>tc={1b5e2f05-496e-4a99-9f89-9b6483583cb9}</author><author>tc={1f05be9b-12ea-4ebf-b1e0-be3cada04343}</author><author>tc={20c25289-2360-43e7-9e46-3285e0017deb}</author><author>tc={2218dff7-9254-4b13-b039-9efe128d50d6}</author><author>tc={2424641a-2892-468e-8ea3-cfff8e010619}</author><author>tc={2c09a242-6c6c-48c9-b481-50d672b5c3dd}</author><author>tc={2e623ad3-fbb7-4d98-8c39-c70f89bece67}</author><author>tc={33f622ca-efcc-40c1-9c6a-bf8ba7c364bb}</author><author>tc={34ac76f2-de35-4346-8474-397756749a6f}</author><author>tc={372b7402-0f43-4d8b-88fb-03d644bab0cd}</author><author>tc={3b93a2e7-8fff-4023-aee8-c53962196b8f}</author><author>tc={3c42ee4a-8631-4f4b-858c-087eefa867df}</author><author>tc={4394e116-3bac-4b63-8678-47fe4e37f9ea}</author><author>tc={444a639b-af18-4cb1-9ffd-1f2c8f10fe3a}</author><author>tc={478bd9b8-c849-42e7-be71-92612ba15da7}</author><author>tc={4905ff04-d64a-46a7-9852-3e5d8082b0f4}</author><author>tc={49916c5b-6fe4-4a02-85dc-5cfa631fc9d8}</author><author>tc={4a23f993-6fd9-484c-96db-57704254978d}</author><author>tc={4a6e6898-8325-431d-86a2-2332c15aeefa}</author><author>tc={4c83f87b-a021-4ecd-b370-9d212485da04}</author><author>tc={54597689-d0bb-46db-a2af-cfab88b6e52f}</author><author>tc={579172a6-5c63-464e-8a74-488263195da2}</author><author>tc={5878982a-57a6-4bdd-93b1-4d7572cea041}</author><author>tc={59e9645d-0b9f-4127-9ac1-23ec1241d4e3}</author><author>tc={5b74146d-d006-4b15-9b28-0dd5128b8a91}</author><author>tc={5ce3ba92-4608-4c7f-88dc-486642575a8b}</author><author>tc={5d55e6e5-c041-447c-b9a5-ce9648bc0de3}</author><author>tc={61fd5a57-27f3-4a8c-929e-7a4e916c4636}</author><author>tc={6290e89b-4c9f-4579-8ab8-f3a1e17fb5d3}</author><author>tc={636a5ebd-87ef-4449-b227-e7299418a85e}</author><author>tc={649b0fee-65bb-41f9-a83d-843403a1ca77}</author><author>tc={64e83aca-7b06-4b0f-8db6-5b29b546a8b8}</author><author>tc={65582cbb-bfa6-4f94-a2bf-5caf40ce352b}</author><author>tc={65676bff-4580-491e-8f86-ef93b44c594c}</author><author>tc={677fd699-086c-40ab-8728-8b6c6d02cea6}</author><author>tc={68656893-6df1-4c00-9e96-e3a02e49cd05}</author><author>tc={69cd6a75-07ba-42db-8a55-8b7a827cbf76}</author><author>tc={6f99970b-d501-4fbe-8a36-3a1e9a4f46eb}</author><author>tc={779d0c98-a104-460d-bc1a-6f810f3201bf}</author><author>tc={7b4aa6dd-b81a-4000-9689-6f2db771f9cb}</author><author>tc={7cd342eb-71ea-404f-87c7-5b6633243907}</author><author>tc={7d1dd8bc-17e1-46e1-bebd-96ac345a09e9}</author><author>tc={7d7aef71-c679-4d44-bc6a-80db49817790}</author><author>tc={7e1bb677-d00c-4907-aa7d-090011b6353e}</author><author>tc={80c1bee0-e062-4c27-a34d-54b72b5b2a4e}</author><author>tc={8172e855-5cfe-4664-82ce-db6d3f1c73df}</author><author>tc={841f3b8e-45f8-41ee-8cbe-e5b097809f85}</author><author>tc={84563bc6-2c30-4085-8b25-de2383ca9d40}</author><author>tc={8766bbd3-dbbd-4be5-924a-1aa75ddd0618}</author><author>tc={8ad44f08-16f1-4549-ab9b-3339f142873b}</author><author>tc={8c6105be-5f1a-4950-bd70-75115747ae75}</author><author>tc={8e0805af-9430-4f6f-a374-35c7a86e7299}</author><author>tc={8f0eaf76-86c7-4f6c-9ed5-d0e1e000c7f9}</author><author>tc={92c6f70e-fccb-4bfc-a4ba-cc00dd3f3d8f}</author><author>tc={94a9e6aa-a2d8-4d97-afe5-c493858ee075}</author><author>tc={952124a2-39a4-4848-90f8-acecf5f0d75a}</author><author>tc={95b8b996-0679-4ad9-b918-052814d439e6}</author><author>tc={96e4ce33-e5d7-458d-ad51-2d2285c2365f}</author><author>tc={98524161-c1d6-4983-9f8c-e1e4aa4e6fbb}</author><author>tc={9fa03edf-27ab-443f-8a66-9936c140610b}</author><author>tc={a79c6e7e-8404-4207-ad6a-0ec147ed13d2}</author><author>tc={a8c6b180-b71f-4d08-9674-33cf192a101f}</author><author>tc={aa2191a7-9cff-446f-b775-65f24b98d588}</author><author>tc={ac0cf84a-5948-4188-9473-fdea35eb2f00}</author><author>tc={aea10181-426b-4a33-b0a5-d3c5e9d73ac8}</author><author>tc={b15e81bb-044a-4ed3-9b26-221098001719}</author><author>tc={b2b4b8d6-fe56-4551-a783-21f53fa62e45}</author><author>tc={b496ba25-323c-447f-8f88-ad148d414ff6}</author><author>tc={b7f85fea-3f07-45e5-a493-b503de46ec86}</author><author>tc={b80f05df-2993-43a2-a2b6-2b5f453067c4}</author><author>tc={b8257618-4990-41ca-a9c8-0afcc34fbe0c}</author><author>tc={b9463382-bb46-4cb7-908a-c97a3ac041a3}</author><author>tc={ba436b14-1b53-4ff9-a95b-02159184872b}</author><author>tc={bae164e9-8376-41ff-b343-edca280132f9}</author><author>tc={bbbb56ef-c8b4-4607-a417-07a8fa7ea485}</author><author>tc={c6197425-6346-4779-8e67-cc77956e0a19}</author><author>tc={c64d80be-bfb3-4d34-ae7f-19cf580e9eba}</author><author>tc={c95ccd07-e702-44e7-9979-aed3ea55a753}</author><author>tc={cb88c8b4-fd95-409a-89b2-28caf0316a43}</author><author>tc={ccbf7675-19c7-4418-9f13-d4c03d0e901e}</author><author>tc={d4c00a45-3614-42c5-befa-6c7a3372d6ac}</author><author>tc={d5dd689d-d10e-4e95-972c-e69cded52001}</author><author>tc={d795755e-6744-410f-9236-d480c380401c}</author><author>tc={dd9e8ea7-29ba-44cb-a3a5-a183cf22f19d}</author><author>tc={ddd0d1f3-b3b0-4b24-ba06-bde7bc5f1757}</author><author>tc={de9b2b7c-04c0-4bde-af94-fa0ae182cd0a}</author><author>tc={e109a43b-3476-4700-844c-ac865853d288}</author><author>tc={e4e5d1b3-af28-44c6-ab0f-fe2ef3bb96d9}</author><author>tc={ed87a2f8-984b-4463-8747-003531d1870f}</author><author>tc={f14b0cf0-8341-4f11-b0bb-6f7d96050478}</author><author>tc={f7f86269-f612-4104-868e-c059593131ab}</author><author>tc={f9e199c5-cc7f-4ad8-a02b-b2436b1f6479}</author><author>tc={fccdca5a-50d7-4ec4-bd9d-ef8be682324d}</author><author>tc={fe0972c7-f13b-4eb1-b49b-970c9f471f1e}</author></authors><commentList><comment authorId="0" ref="F166"><text><t xml:space="preserve">RO-23612
+SVL75-3 SN: 31492</t></text></comment><comment authorId="0" ref="F162"><text><t xml:space="preserve">RO-23641</t></text></comment><comment authorId="0" ref="F191"><text><t xml:space="preserve">RO-23832</t></text></comment><comment authorId="0" ref="C699"><text><t xml:space="preserve">RO-23849</t></text></comment><comment authorId="0" ref="F187"><text><t xml:space="preserve">RO-23773</t></text></comment><comment authorId="0" ref="F154"><text><t xml:space="preserve">RO-23430</t></text></comment><comment authorId="0" ref="F183"><text><t xml:space="preserve">RO-23768</t></text></comment><comment authorId="0" ref="C691"><text><t xml:space="preserve">RO-23773</t></text></comment><comment authorId="0" ref="D724"><text><t xml:space="preserve">RO-23861</t></text></comment><comment authorId="0" ref="C625"><text><t xml:space="preserve">RO-23363</t></text></comment><comment authorId="0" ref="F175"><text><t xml:space="preserve">RO- 23633
+</t></text></comment><comment authorId="0" ref="C716"><text><t xml:space="preserve">RO-23842</t></text></comment><comment authorId="0" ref="C646"><text><t xml:space="preserve">RO-23641</t></text></comment><comment authorId="0" ref="F200"><text><t xml:space="preserve">RO-23889</t></text></comment><comment authorId="0" ref="F163"><text><t xml:space="preserve">RO-23640</t></text></comment><comment authorId="0" ref="F192"><text><t xml:space="preserve">RO-23844</t></text></comment><comment authorId="0" ref="I1666"><text><t xml:space="preserve">Repair cost total:  3391.75 with sales taxes. *(Labor - 640.74 parts 2515.84 taxes 235.17) </t></text></comment><comment authorId="0" ref="C634"><text><t xml:space="preserve">RO-23633</t></text></comment><comment authorId="0" ref="F155"><text><t xml:space="preserve">RO # 23596</t></text></comment><comment authorId="0" ref="C696"><text><t xml:space="preserve">RO-23832</t></text></comment><comment authorId="0" ref="C663"><text><t xml:space="preserve">RO-23739</t></text></comment><comment authorId="0" ref="D758"><text><t xml:space="preserve">RO-23885</t></text></comment><comment authorId="0" ref="F151"><text><t xml:space="preserve">RO-23602</t></text></comment><comment authorId="0" ref="C692"><text><t xml:space="preserve">RO-23773</t></text></comment><comment authorId="0" ref="D725"><text><t xml:space="preserve">RO-23861</t></text></comment><comment authorId="0" ref="C626"><text><t xml:space="preserve">RO # 23596
+</t></text></comment><comment authorId="0" ref="C717"><text><t xml:space="preserve">RO-23889</t></text></comment><comment authorId="0" ref="C713"><text><t xml:space="preserve">RO-23842</t></text></comment><comment authorId="0" ref="F201"><text><t xml:space="preserve">RO-23861</t></text></comment><comment authorId="0" ref="F197"><text><t xml:space="preserve">RO-23786</t></text></comment><comment authorId="0" ref="F164"><text><t xml:space="preserve">RO-23634</t></text></comment><comment authorId="0" ref="C635"><text><t xml:space="preserve">RO # 23596
+</t></text></comment><comment authorId="0" ref="F156"><text><t xml:space="preserve">RO-23630
+</t></text></comment><comment authorId="0" ref="C697"><text><t xml:space="preserve">RO-23832</t></text></comment><comment authorId="0" ref="C693"><text><t xml:space="preserve">RO-23773</t></text></comment><comment authorId="0" ref="D726"><text><t xml:space="preserve">RO-23861</t></text></comment><comment authorId="0" ref="H1626"><text><t xml:space="preserve">Repair cost to collect on Sales order $451.35 *(Parts 51.57, labor 368.49, taxes 31.29)</t></text></comment><comment authorId="0" ref="C627"><text><t xml:space="preserve">RO - 23633
+</t></text></comment><comment authorId="0" ref="F181"><text><t xml:space="preserve">PRO-RO-23298</t></text></comment><comment authorId="0" ref="D722"><text><t xml:space="preserve">RO-23861</t></text></comment><comment authorId="0" ref="C619"><text><t xml:space="preserve">RO-23363</t></text></comment><comment authorId="0" ref="C714"><text><t xml:space="preserve">RO-23842</t></text></comment><comment authorId="0" ref="F202"><text><t xml:space="preserve">RO-23690</t></text></comment><comment authorId="0" ref="C644"><text><t xml:space="preserve">RO-23659</t></text></comment><comment authorId="0" ref="F198"><text><t xml:space="preserve">RO-23842</t></text></comment><comment authorId="0" ref="F165"><text><t xml:space="preserve">RO-23613
+KX057 SN: 20173</t></text></comment><comment authorId="0" ref="C673"><text><t xml:space="preserve">RO-23363</t></text></comment><comment authorId="0" ref="C636"><text><t xml:space="preserve">RO-23664</t></text></comment><comment authorId="0" ref="F190"><text><t xml:space="preserve">RO-23834</t></text></comment><comment authorId="0" ref="C698"><text><t xml:space="preserve">RO-23832</t></text></comment><comment authorId="0" ref="F186"><text><t xml:space="preserve">RO-23826</t></text></comment><comment authorId="0" ref="F182"><text><t xml:space="preserve">RO-23767</t></text></comment><comment authorId="0" ref="D723"><text><t xml:space="preserve">RO-23861</t></text></comment><comment authorId="1" xr:uid="{0068605c-2d7f-4433-88b3-6097ec8da7e3}" ref="C552"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23236
+</t></text></comment><comment authorId="2" xr:uid="{00e23e9e-f7c2-4007-8879-b4db1ba9f38e}" ref="C522"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22930
+</t></text></comment><comment authorId="3" xr:uid="{020df22b-c380-49d2-b1fc-9d25be2b5df6}" ref="F120"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23359
+</t></text></comment><comment authorId="4" xr:uid="{0227a601-44aa-4c2a-b8ba-9c95ffb51dcb}" ref="C556"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23168
+</t></text></comment><comment authorId="5" xr:uid="{0289176b-73be-4282-8aeb-d5e72341bfc9}" ref="C544"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23170
+</t></text></comment><comment authorId="6" xr:uid="{033d8b40-9527-4bb8-8806-451dba01e525}" ref="C554"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23168
+</t></text></comment><comment authorId="7" xr:uid="{03e1df7e-5c72-480c-90d9-86f15b56e812}" ref="C618"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23537
+</t></text></comment><comment authorId="8" xr:uid="{0594fd42-5503-4551-9622-a9c49f5b02fe}" ref="C616"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23537
+</t></text></comment><comment authorId="9" xr:uid="{087cc9dc-32bf-41dd-9128-be6bfba9e87d}" ref="F48"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23122
+</t></text></comment><comment authorId="10" xr:uid="{088066fa-b093-4cbe-a610-51f8c2c5abcc}" ref="F26"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-17254
+</t></text></comment><comment authorId="11" xr:uid="{0a8ee781-880d-42e6-9ab9-de1371e7cfe9}" ref="C592"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23349
+</t></text></comment><comment authorId="12" xr:uid="{0cad8c2d-70d0-4904-8435-bf085a313dff}" ref="F137"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23318
+</t></text></comment><comment authorId="13" xr:uid="{0db7ceb7-8ec4-4f7f-8215-5d9300050844}" ref="F229"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23315
+</t></text></comment><comment authorId="14" xr:uid="{0fae045c-42bc-4e43-b5ad-d4ab6db722a7}" ref="C602"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23449
+</t></text></comment><comment authorId="15" xr:uid="{1176f9de-287f-4e63-8fb0-49eac812889c}" ref="C528"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22872
+</t></text></comment><comment authorId="16" xr:uid="{12948a33-010e-4a6d-9836-26d46fda5feb}" ref="F61"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22976
+</t></text></comment><comment authorId="17" xr:uid="{13b94eac-6202-4eeb-a4a5-656a5d71d3dd}" ref="F53"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23086
+</t></text></comment><comment authorId="18" xr:uid="{13da364e-c317-45dd-9b7e-bb78410bb714}" ref="C617"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23537
+</t></text></comment><comment authorId="19" xr:uid="{1547a43d-7dab-4ca7-bfc6-50eceafc3be8}" ref="C546"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23170
+</t></text></comment><comment authorId="20" xr:uid="{185d349e-f58d-4607-9302-e7587714b2d0}" ref="F71"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22837
+</t></text></comment><comment authorId="21" xr:uid="{19004535-9cef-4fe0-a1cf-7089a19cd945}" ref="C594"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23172
+</t></text></comment><comment authorId="22" xr:uid="{1a4ed58b-37e7-4386-91a7-a99989a4e1ff}" ref="F69"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22942
+</t></text></comment><comment authorId="23" xr:uid="{1a7e43fe-9199-4532-a20c-0b7bed2fad21}" ref="F145"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23483
+</t></text></comment><comment authorId="24" xr:uid="{1b1ff926-cf79-4d97-88cf-3de0e922dd48}" ref="F80"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23139
+</t></text></comment><comment authorId="25" xr:uid="{1b5e2f05-496e-4a99-9f89-9b6483583cb9}" ref="F91"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23267
+</t></text></comment><comment authorId="26" xr:uid="{1f05be9b-12ea-4ebf-b1e0-be3cada04343}" ref="C555"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23168
+</t></text></comment><comment authorId="27" xr:uid="{20c25289-2360-43e7-9e46-3285e0017deb}" ref="F86"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23233
+</t></text></comment><comment authorId="28" xr:uid="{2218dff7-9254-4b13-b039-9efe128d50d6}" ref="C559"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23288
+</t></text></comment><comment authorId="29" xr:uid="{2424641a-2892-468e-8ea3-cfff8e010619}" ref="F73"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22998
+</t></text></comment><comment authorId="30" xr:uid="{2c09a242-6c6c-48c9-b481-50d672b5c3dd}" ref="C533"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22973
+</t></text></comment><comment authorId="31" xr:uid="{2e623ad3-fbb7-4d98-8c39-c70f89bece67}" ref="C589"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23204
+</t></text></comment><comment authorId="32" xr:uid="{33f622ca-efcc-40c1-9c6a-bf8ba7c364bb}" ref="F75"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23138
+</t></text></comment><comment authorId="33" xr:uid="{34ac76f2-de35-4346-8474-397756749a6f}" ref="C547"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23170
+</t></text></comment><comment authorId="34" xr:uid="{372b7402-0f43-4d8b-88fb-03d644bab0cd}" ref="C557"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23168
+</t></text></comment><comment authorId="35" xr:uid="{3b93a2e7-8fff-4023-aee8-c53962196b8f}" ref="F111"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23324
+</t></text></comment><comment authorId="36" xr:uid="{3c42ee4a-8631-4f4b-858c-087eefa867df}" ref="F68"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23106
+</t></text></comment><comment authorId="37" xr:uid="{4394e116-3bac-4b63-8678-47fe4e37f9ea}" ref="F54"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22798
+</t></text></comment><comment authorId="38" xr:uid="{444a639b-af18-4cb1-9ffd-1f2c8f10fe3a}" ref="F127"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23360
+</t></text></comment><comment authorId="39" xr:uid="{478bd9b8-c849-42e7-be71-92612ba15da7}" ref="F107"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22973
+</t></text></comment><comment authorId="40" xr:uid="{4905ff04-d64a-46a7-9852-3e5d8082b0f4}" ref="C543"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23170
+</t></text></comment><comment authorId="41" xr:uid="{49916c5b-6fe4-4a02-85dc-5cfa631fc9d8}" ref="C520"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22965
+</t></text></comment><comment authorId="42" xr:uid="{4a23f993-6fd9-484c-96db-57704254978d}" ref="F33"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22991
+</t></text></comment><comment authorId="43" xr:uid="{4a6e6898-8325-431d-86a2-2332c15aeefa}" ref="F139"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23305
+</t></text></comment><comment authorId="44" xr:uid="{4c83f87b-a021-4ecd-b370-9d212485da04}" ref="F147"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23433
+</t></text></comment><comment authorId="45" xr:uid="{54597689-d0bb-46db-a2af-cfab88b6e52f}" ref="F34"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	PO-22920
+</t></text></comment><comment authorId="46" xr:uid="{579172a6-5c63-464e-8a74-488263195da2}" ref="F87"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23047
+</t></text></comment><comment authorId="47" xr:uid="{5878982a-57a6-4bdd-93b1-4d7572cea041}" ref="F138"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23394
+</t></text></comment><comment authorId="48" xr:uid="{59e9645d-0b9f-4127-9ac1-23ec1241d4e3}" ref="F59"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22930
+</t></text></comment><comment authorId="49" xr:uid="{5b74146d-d006-4b15-9b28-0dd5128b8a91}" ref="C545"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23170
+</t></text></comment><comment authorId="50" xr:uid="{5ce3ba92-4608-4c7f-88dc-486642575a8b}" ref="F101"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23300
+</t></text></comment><comment authorId="51" xr:uid="{5d55e6e5-c041-447c-b9a5-ce9648bc0de3}" ref="F30"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23046
+</t></text></comment><comment authorId="52" xr:uid="{61fd5a57-27f3-4a8c-929e-7a4e916c4636}" ref="C551"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23271
+</t></text></comment><comment authorId="53" xr:uid="{6290e89b-4c9f-4579-8ab8-f3a1e17fb5d3}" ref="C590"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23326
+</t></text></comment><comment authorId="54" xr:uid="{636a5ebd-87ef-4449-b227-e7299418a85e}" ref="F132"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23301
+</t></text></comment><comment authorId="55" xr:uid="{649b0fee-65bb-41f9-a83d-843403a1ca77}" ref="C532"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22973
+</t></text></comment><comment authorId="56" xr:uid="{64e83aca-7b06-4b0f-8db6-5b29b546a8b8}" ref="C531"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22973
+</t></text></comment><comment authorId="57" xr:uid="{65582cbb-bfa6-4f94-a2bf-5caf40ce352b}" ref="C608"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23363
+</t></text></comment><comment authorId="58" xr:uid="{65676bff-4580-491e-8f86-ef93b44c594c}" ref="F146"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23419
+</t></text></comment><comment authorId="59" xr:uid="{677fd699-086c-40ab-8728-8b6c6d02cea6}" ref="F52"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23276
+</t></text></comment><comment authorId="60" xr:uid="{68656893-6df1-4c00-9e96-e3a02e49cd05}" ref="F126"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23413
+</t></text></comment><comment authorId="61" xr:uid="{69cd6a75-07ba-42db-8a55-8b7a827cbf76}" ref="F104"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23204
+</t></text></comment><comment authorId="62" xr:uid="{6f99970b-d501-4fbe-8a36-3a1e9a4f46eb}" ref="F148"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23431
+</t></text></comment><comment authorId="63" xr:uid="{779d0c98-a104-460d-bc1a-6f810f3201bf}" ref="C542"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23170
+</t></text></comment><comment authorId="64" xr:uid="{7b4aa6dd-b81a-4000-9689-6f2db771f9cb}" ref="F140"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23380
+</t></text></comment><comment authorId="65" xr:uid="{7cd342eb-71ea-404f-87c7-5b6633243907}" ref="C524"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22930
+</t></text></comment><comment authorId="66" xr:uid="{7d1dd8bc-17e1-46e1-bebd-96ac345a09e9}" ref="C549"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23256
+</t></text></comment><comment authorId="67" xr:uid="{7d7aef71-c679-4d44-bc6a-80db49817790}" ref="C537"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23168
+</t></text></comment><comment authorId="68" xr:uid="{7e1bb677-d00c-4907-aa7d-090011b6353e}" ref="F98"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22988
+</t></text></comment><comment authorId="69" xr:uid="{80c1bee0-e062-4c27-a34d-54b72b5b2a4e}" ref="F72"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22911
+</t></text></comment><comment authorId="70" xr:uid="{8172e855-5cfe-4664-82ce-db6d3f1c73df}" ref="C523"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22930
+</t></text></comment><comment authorId="71" xr:uid="{841f3b8e-45f8-41ee-8cbe-e5b097809f85}" ref="F96"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23115
+</t></text></comment><comment authorId="72" xr:uid="{84563bc6-2c30-4085-8b25-de2383ca9d40}" ref="C527"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22991
+</t></text></comment><comment authorId="73" xr:uid="{8766bbd3-dbbd-4be5-924a-1aa75ddd0618}" ref="C560"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23256
+</t></text></comment><comment authorId="74" xr:uid="{8ad44f08-16f1-4549-ab9b-3339f142873b}" ref="F95"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23184
+</t></text></comment><comment authorId="75" xr:uid="{8c6105be-5f1a-4950-bd70-75115747ae75}" ref="C539"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23046
+</t></text></comment><comment authorId="76" xr:uid="{8e0805af-9430-4f6f-a374-35c7a86e7299}" ref="F110"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23370
+</t></text></comment><comment authorId="77" xr:uid="{8f0eaf76-86c7-4f6c-9ed5-d0e1e000c7f9}" ref="F44"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23172
+</t></text></comment><comment authorId="78" xr:uid="{92c6f70e-fccb-4bfc-a4ba-cc00dd3f3d8f}" ref="F133"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23363
+</t></text></comment><comment authorId="79" xr:uid="{94a9e6aa-a2d8-4d97-afe5-c493858ee075}" ref="F134"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23368
+</t></text></comment><comment authorId="80" xr:uid="{952124a2-39a4-4848-90f8-acecf5f0d75a}" ref="F93"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23285
+</t></text></comment><comment authorId="81" xr:uid="{95b8b996-0679-4ad9-b918-052814d439e6}" ref="C535"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22965
+</t></text></comment><comment authorId="82" xr:uid="{96e4ce33-e5d7-458d-ad51-2d2285c2365f}" ref="F124"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23399
+</t></text></comment><comment authorId="83" xr:uid="{98524161-c1d6-4983-9f8c-e1e4aa4e6fbb}" ref="F135"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	PRO-23300
+</t></text></comment><comment authorId="84" xr:uid="{9fa03edf-27ab-443f-8a66-9936c140610b}" ref="F76"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22971
+</t></text></comment><comment authorId="85" xr:uid="{a79c6e7e-8404-4207-ad6a-0ec147ed13d2}" ref="F109"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23349
+</t></text></comment><comment authorId="86" xr:uid="{a8c6b180-b71f-4d08-9674-33cf192a101f}" ref="F77"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23168
+</t></text></comment><comment authorId="87" xr:uid="{aa2191a7-9cff-446f-b775-65f24b98d588}" ref="C540"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23184
+</t></text></comment><comment authorId="88" xr:uid="{ac0cf84a-5948-4188-9473-fdea35eb2f00}" ref="C529"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22976
+</t></text></comment><comment authorId="89" xr:uid="{aea10181-426b-4a33-b0a5-d3c5e9d73ac8}" ref="F64"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22899
+</t></text></comment><comment authorId="90" xr:uid="{b15e81bb-044a-4ed3-9b26-221098001719}" ref="C553"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23171
+</t></text></comment><comment authorId="91" xr:uid="{b2b4b8d6-fe56-4551-a783-21f53fa62e45}" ref="F74"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22620
+</t></text></comment><comment authorId="92" xr:uid="{b496ba25-323c-447f-8f88-ad148d414ff6}" ref="C534"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23046
+</t></text></comment><comment authorId="93" xr:uid="{b7f85fea-3f07-45e5-a493-b503de46ec86}" ref="C588"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23204
+</t></text></comment><comment authorId="94" xr:uid="{b80f05df-2993-43a2-a2b6-2b5f453067c4}" ref="C613"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23483
+</t></text></comment><comment authorId="95" xr:uid="{b8257618-4990-41ca-a9c8-0afcc34fbe0c}" ref="F40"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23183
+</t></text></comment><comment authorId="96" xr:uid="{b9463382-bb46-4cb7-908a-c97a3ac041a3}" ref="F106"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23191
+</t></text></comment><comment authorId="97" xr:uid="{ba436b14-1b53-4ff9-a95b-02159184872b}" ref="F81"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22898
+</t></text></comment><comment authorId="98" xr:uid="{bae164e9-8376-41ff-b343-edca280132f9}" ref="F67"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22972
+</t></text></comment><comment authorId="99" xr:uid="{bbbb56ef-c8b4-4607-a417-07a8fa7ea485}" ref="F66"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23076
+</t></text></comment><comment authorId="100" xr:uid="{c6197425-6346-4779-8e67-cc77956e0a19}" ref="C611"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23501
+</t></text></comment><comment authorId="101" xr:uid="{c64d80be-bfb3-4d34-ae7f-19cf580e9eba}" ref="C593"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23172
+</t></text></comment><comment authorId="102" xr:uid="{c95ccd07-e702-44e7-9979-aed3ea55a753}" ref="F78"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23251
+</t></text></comment><comment authorId="103" xr:uid="{cb88c8b4-fd95-409a-89b2-28caf0316a43}" ref="F92"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22973
+</t></text></comment><comment authorId="104" xr:uid="{ccbf7675-19c7-4418-9f13-d4c03d0e901e}" ref="F85"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22995
+</t></text></comment><comment authorId="105" xr:uid="{d4c00a45-3614-42c5-befa-6c7a3372d6ac}" ref="F55"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23171
+</t></text></comment><comment authorId="106" xr:uid="{d5dd689d-d10e-4e95-972c-e69cded52001}" ref="C603"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23449
+</t></text></comment><comment authorId="107" xr:uid="{d795755e-6744-410f-9236-d480c380401c}" ref="C599"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23380
+</t></text></comment><comment authorId="108" xr:uid="{dd9e8ea7-29ba-44cb-a3a5-a183cf22f19d}" ref="C582"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO23300
+</t></text></comment><comment authorId="109" xr:uid="{ddd0d1f3-b3b0-4b24-ba06-bde7bc5f1757}" ref="F65"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22899
+</t></text></comment><comment authorId="110" xr:uid="{de9b2b7c-04c0-4bde-af94-fa0ae182cd0a}" ref="F153"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23429
+</t></text></comment><comment authorId="111" xr:uid="{e109a43b-3476-4700-844c-ac865853d288}" ref="C526"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22991
+</t></text></comment><comment authorId="112" xr:uid="{e4e5d1b3-af28-44c6-ab0f-fe2ef3bb96d9}" ref="F90"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23239
+</t></text></comment><comment authorId="113" xr:uid="{ed87a2f8-984b-4463-8747-003531d1870f}" ref="C606"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23363
+</t></text></comment><comment authorId="114" xr:uid="{f14b0cf0-8341-4f11-b0bb-6f7d96050478}" ref="F47"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22933
+Mike delivered to Cali. 10/28/24
+</t></text></comment><comment authorId="115" xr:uid="{f7f86269-f612-4104-868e-c059593131ab}" ref="C530"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-22976
+</t></text></comment><comment authorId="116" xr:uid="{f9e199c5-cc7f-4ad8-a02b-b2436b1f6479}" ref="F128"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23361
+</t></text></comment><comment authorId="117" xr:uid="{fccdca5a-50d7-4ec4-bd9d-ef8be682324d}" ref="C548"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23170
+</t></text></comment><comment authorId="118" xr:uid="{fe0972c7-f13b-4eb1-b49b-970c9f471f1e}" ref="F50"><text><t xml:space="preserve">[Threaded comment]
+ Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924
+Comment:
+	RO-23170
+</t></text></comment></commentList></comments>

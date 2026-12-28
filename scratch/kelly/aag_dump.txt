@@ -1,0 +1,196 @@
+[('A88', 'FFFFFF00'), ('A92', 'FFFFFF00'), ('A96', 'FFFFFF00'), ('A102', 'FFFFFF00')]
+Counter({('Carlito', 11.0, False, None): 1064, ('Calibri', 11.0, True, 'FFFFFFFF'): 8})
+Counter({('thin', 'thin', 'thin', 'thin', Values must be of type <class 'str'>): 956, ('thin', 'thin', None, None, Values must be of type <class 'str'>): 101, ('thin', 'thin', None, 'thin', Values must be of type <class 'str'>): 15})
+Counter({('A', None, None, None): 134, ('C', None, None, None): 134, ('D', None, None, None): 134, ('F', None, None, None): 134, ('G', None, None, None): 134, ('H', None, None, None): 134, ('B', None, None, None): 133, ('E', None, None, None): 119, ('E', 'center', 'center', None): 15, ('B', 'center', None, None): 1})
+ROW 2 E= 'K008, U10'
+  F: =SUM(
+IFERROR(_xlfn.XLOOKUP("K008-5",Table2[Model Number],Table2[Total]),""),
+IFERROR(_xlfn.XLOOKUP("U10-5",Table2[Model Number],Table2[Total]),"")
+)
+  G: =IF(
+SUM(
+SUMIF(Table1[Model Number],"K008*",Table1[Total]),
+SUMIF(Table1[Model Number],"U10*",Table1[Total])
+)=0,
+"",
+SUM(
+SUMIF(Table1[Model Number],"K008*",Table1[Total]),
+SUMIF(Table1[Model Number],"U10*",Table1[Total])
+)
+)
+ROW 6 E= 'U17, KX018'
+  F: =_xlfn.LET(
+_xlpm.k,IFERROR(_xlfn.XLOOKUP("U17*",Table2[Model Number],Table2[Total]),""),
+_xlpm.u,IFERROR(_xlfn.XLOOKUP("KX018*",Table2[Model Number],Table2[Total]),""),
+IF(AND(_xlpm.k="",_xlpm.u=""),"",SUM(_xlpm.k,_xlpm.u))
+)
+  G: =SUM(
+SUMIF(Table1[Model Number],"KX018*",Table1[Total]),
+SUMIF(Table1[Model Number],"U17*",Table1[Total])
+)
+ROW 14 E= 'U27'
+  F: =IF(
+SUMIF(Table2[Model Number],
+"U27*",Table2[Total])=0,
+"",
+SUMIF(Table2[Model Number],
+"U27*",Table2[Total])
+)
+  G: =SUMIF(Table1[Model Number],
+"U27*",Table1[Total])
+ROW 22 E= 'KX71, KX030, KX033, U35, KX040'
+  F: <openpyxl.worksheet.formula.ArrayFormula object at 0x7fb0ea9b0ad0>
+  G: =SUM(
+SUMIF(Table1[Model Number],"KX71*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX030*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX033*",Table1[Total]),
+SUMIF(Table1[Model Number],"U35*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX040*",Table1[Total])
+)
+ROW 23 E= None
+  F: <openpyxl.worksheet.formula.ArrayFormula object at 0x7fb0ea9afb10>
+  G: =SUM(
+SUMIF(Table1[Model Number],"KX71*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX030*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX033*",Table1[Total]),
+SUMIF(Table1[Model Number],"U35*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX040*",Table1[Total])
+)
+ROW 24 E= None
+  F: <openpyxl.worksheet.formula.ArrayFormula object at 0x7fb0ea9afc50>
+  G: =SUM(
+SUMIF(Table1[Model Number],"KX71*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX030*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX033*",Table1[Total]),
+SUMIF(Table1[Model Number],"U35*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX040*",Table1[Total])
+)
+ROW 25 E= None
+  F: <openpyxl.worksheet.formula.ArrayFormula object at 0x7fb0eb462780>
+  G: =SUM(
+SUMIF(Table1[Model Number],"KX71*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX030*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX033*",Table1[Total]),
+SUMIF(Table1[Model Number],"U35*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX040*",Table1[Total])
+)
+ROW 26 E= None
+  F: <openpyxl.worksheet.formula.ArrayFormula object at 0x7fb0eb462ea0>
+  G: =SUM(
+SUMIF(Table1[Model Number],"KX71*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX030*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX033*",Table1[Total]),
+SUMIF(Table1[Model Number],"U35*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX040*",Table1[Total])
+)
+ROW 27 E= None
+  F: <openpyxl.worksheet.formula.ArrayFormula object at 0x7fb0eb5029f0>
+  G: =SUM(
+SUMIF(Table1[Model Number],"KX71*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX030*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX033*",Table1[Total]),
+SUMIF(Table1[Model Number],"U35*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX040*",Table1[Total])
+)
+ROW 28 E= 'U48'
+  F: =SUMIF(Table2[Model Number],
+"U48*",Table2[Total])
+  G: =SUMIF(Table1[Model Number],
+"U48*",Table1[Total])
+ROW 40 E= 'U55, KX057'
+  F: =SUM(
+SUMIF(Table2[Model Number],"U55*",Table2[Total]),
+SUMIF(Table2[Model Number],"KX057*",Table2[Total])
+)
+  G: =SUM(
+SUMIF(Table1[Model Number],"U55*",Table1[Total]),
+SUMIF(Table1[Model Number],"KX057*",Table1[Total])
+)
+ROW 63 E= 'KX080'
+  F: =SUMIF(Table2[Model Number],
+"KX080*",Table2[Total])
+  G: =SUMIF(Table1[Model Number],
+"KX080*",Table1[Total])
+ROW 88 E= 'SSV65'
+  F: =SUMIF(Table2[Model Number],
+"SSV65*",Table2[Total])
+  G: =SUMIF(Table1[Model Number],
+"SSV65*",Table1[Total])
+ROW 92 E= 'SSV75, SVL65, SVL75'
+  F: =SUM(
+SUMIF('On Hand'!A:A,"SSV75*",'On Hand'!F:F),
+SUMIF('On Hand'!A:A,"SVL65*",'On Hand'!F:F),
+SUMIF('On Hand'!A:A,"SVL75*",'On Hand'!F:F)
+)
+  G: =SUM(
+SUMIF(Table1[Model Number],"SSV75*",Table1[Total]),
+SUMIF(Table1[Model Number],"SVL65*",Table1[Total]),
+SUMIF(Table1[Model Number],"SVL75*",Table1[Total])
+)
+ROW 96 E= 'SSV75, SVL65, SVL75, SVL97, SVL110'
+  F: =SUM(
+SUMIF(Table2[Model Number],"SSV75*",Table2[Total]),
+SUMIF(Table2[Model Number],"SVL65*",Table2[Total]),
+SUMIF(Table2[Model Number],"SVL75*",Table2[Total]),
+SUMIF(Table2[Model Number],"SVL97*",Table2[Total]),
+SUMIF(Table2[Model Number],"SVL110*",Table2[Total])
+)
+  G: =SUM(
+SUMIF(Table1[Model Number],"SSV75*",Table1[Total]),
+SUMIF(Table1[Model Number],"SVL65*",Table1[Total]),
+SUMIF(Table1[Model Number],"SVL75*",Table1[Total]),
+SUMIF(Table1[Model Number],"SVL97*",Table1[Total]),
+SUMIF(Table1[Model Number],"SVL110*",Table1[Total])
+)
+ROW 97 E= 'SVL75, SVL97, SVL110'
+  F: =SUM(
+SUMIF(Table2[Model Number],"SVL75*",Table2[Total]),
+SUMIF(Table2[Model Number],"SVL97*",Table2[Total]),
+SUMIF(Table2[Model Number],"SVL110*",Table2[Total])
+)
+  G: =SUM(
+SUMIF(Table1[Model Number],"SVL75*",Table1[Total]),
+SUMIF(Table1[Model Number],"SVL97*",Table1[Total]),
+SUMIF(Table1[Model Number],"SVL110*",Table1[Total])
+)
+ROW 98 E= 'SVL97, SVL110'
+  F: =SUM(
+SUMIF(Table2[Model Number],"SVL97*",Table2[Total]),
+SUMIF(Table2[Model Number],"SVL110*",Table2[Total])
+)
+  G: =SUM(
+SUMIF(Table1[Model Number],"SVL97*",Table1[Total]),
+SUMIF(Table1[Model Number],"SVL110*",Table1[Total])
+)
+ROW 102 E= 'SCL1000'
+  F: =SUMIF(Table2[Model Number],
+"SCL1000*",Table2[Total])
+  G: =SUMIF(Table1[Model Number],
+"SCL1000*",Table1[Total])
+ROW 111 E= 'PALLET\nFORKS'
+  F: None
+  G: None
+ROW 118 E= 'R430'
+  F: =SUMIF(Table2[Model Number],
+"R430*",Table2[Total])
+  G: =SUMIF(Table1[Model Number],
+"R430*",Table1[Total])
+ROW 127 E= 'R540'
+  F: =SUMIF(Table2[Model Number],
+"R540*",Table2[Total])
+  G: =SUMIF(Table1[Model Number],
+"R540*",Table1[Total])
+ROW 132 E= 'R640'
+  F: =SUMIF(Table2[Model Number],
+"R640*",Table2[Total])
+  G: =SUMIF(Table1[Model Number],
+"R640*",Table1[Total])
+[(2, 'K7759', '8" TB'), (3, 'K7760', '10" TB'), (4, 'K7768', '12" TB'), (5, 'K7769', '16" TB'), (6, 'K7780', '12" Pin on Bucket'), (7, 'K7785', '18" Pin on bucket'), (8, 'K7966', 'COUPLER'), (9, 'K7911', 'THUMB'), (10, 'K7967', '9" TB'), (11, 'K7968', '12" TB'), (12, 'K7969', '16" TB'), (13, 'K7970', '18" TB'), (14, 'K7130', 'COUPLER'), (15, 'K7131', 'THUMB'), (16, 'K7975', '9" TB'), (17, 'K7976', '12" TB'), (18, 'K7977', '16" TB'), (19, 'K7978', '18" TB'), (20, 'K7978AC', '18" GB'), (21, 'K7979', '24" TB'), (22, 'K7870', 'COUPLER'), (23, 'K7910', 'THUMB'), (24, 'K7872', '12" TB'), (25, 'K7873', '16" TB'), (26, 'K7874', '18" TB'), (27, 'K7875', '24" TB'), (28, 'K7876', '30" TB'), (29, 'K7877', '36" GB'), (30, 'K7262', 'THUMB'), (31, 'K7252', '12" TB'), (32, 'K7253', '18" TB'), (33, 'K7263', '18" GB'), (34, 'K7254', '24" TB'), (35, 'K7264', '24" GB'), (36, 'K7255', '30" TB'), (37, 'K7256', '36"  GB'), (38, 'K7474', '36" BOCE'), (39, 'K7926', '36" CEM B'), (40, 'K7915', 'COUPLER'), (41, 'K7937B', 'THUMB'), (42, 'K7917', '12" TB'), (43, 'K7918', '18" TB'), (44, 'K7918C', '18" GB'), (45, 'K7919', '24" TB'), (46, 'K7919C', '24" GB'), (47, 'K7920', '30" TB'), (48, 'K7921', '36" TB'), (49, 'K7922', '36" GB'), (50, 'K6131', 'COUPLER'), (51, 'K6126', 'THUMB'), (52, 'K6152', 'COMP KIT'), (53, 'K6163H', '12" TB'), (54, 'K6164', '18" TB'), (55, 'K6164C', '18" GB'), (56, 'K6165H', '24" TB'), (57, 'K6165C', '24" GB'), (58, 'K6166', '30" TB'), (59, 'K6167', '36" TB'), (60, 'K6134', '36" GB'), (61, 'K6136', '48" GB'), (62, 'K7878', '48" BOCE'), (63, 'K7402', 'COUPLER'), (64, 'K7405', 'THUMB'), (65, 'K7405B', 'THUMB'), (66, 'K7545', 'THUMB KIT TLB'), (67, 'K7426', '18" TB'), (68, 'K7427', '24" TB'), (69, 'K7428', '30" TB'), (70, 'K7429', '36" TB'), (71, 'K7441', '48" GB'), (72, 'K7442', '54" GB'), (73, 'K7443', '60" GB'), (74, 'K6141', 'COUPLER'), (75, 'K6125', 'THUMB'), (76, 'K7404', 'COMP KIT'), (77, 'K7416', '18" TB'), (78, 'K7417', '24" TB'), (79, 'K7418', '30" TB'), (80, 'K7419', '36" TB'), (81, 'K7436', '48" GB'), (82, 'K7451', '48" BOCE'), (83, 'K7437', '54" GB'), (84, 'K7452', '54" BOCE'), (85, 'K7438', '60" GB'), (86, 'K7453', '60" BOCE'), (87, 'WBR16Y322RC5294AN', '30" FROST RIPPER'), (88, 'AP-HD68LC', '68" C'), (89, 'AP-HD68LT', '68" T'), (90, 'AP-HD68LLC', '68" LLC'), (91, 'AP-HD68LLT', '68" LLT'), (92, 'AP-HD74LC', '74" BLADE BUCKET'), (93, 'AP-HD74LT', '74" TOOTH BUCKET'), (94, 'AP-HD74LLC', '74" LARGE CAPACITY BUCKET'), (95, 'AP-HD74LLT', '74" LLT'), (96, 'AP-HD80LC', '80" BLADE BUCKET'), (97, 'AP-HD80LT', '80" T'), (98, 'AP-HD80LLC', '80" LLC'), (99, 'AP-HD80LLT', '80" LLT'), (100, 'AP-HD80HC', '80" HC C'), (101, 'AP-HD80HT', '80" HC T'), (102, 'AP-CL136LC', '36" BLADE BUCKET'), (103, 'AP-CL136LT', '36" T'), (104, 'AP-CL142LC', '42" BLADE BUCKET'), (105, 'AP-CL142LT', '42" T'), (106, 'AP-CL148HC', '48" HIGH CAPACITY BUCKET'), (107, 'AP-CL148HT', '48" HT'), (108, 'AP-CL236LC', None), (109, 'AP-CPFL1242', '36" FORKS'), (110, 'AP-CPF1242', '42" FORKS'), (111, 'AP-PFL2042', None), (112, 'AP-PFL1242', None), (113, 'AP-PFL3048', None), (114, 'AP-PFL6448', None), (115, 'AP-PFL4648', '48" FORKS'), (116, 'AP-SC6072', None), (117, 'AP-SRB1574', None), (118, 'K9715', 'COUPLER'), (119, 'K9716', 'COUPLER'), (120, 'K9163A', '62" GP'), (121, 'K9723', '62" BOCE'), (122, 'K9164', '68" LM'), (123, 'K7710', '12" TB'), (124, 'K7711', '16" TB'), (125, 'K7861', '18" TB'), (126, 'K7713', '24" TB'), (127, 'K7163', 'COUPLER'), (128, 'K7174', '74" GP'), (129, 'K7172', '72" GP'), (130, 'K9724', '72" BOCE'), (131, 'K7173', '74" LM'), (132, 'K7164', 'COUPLER'), (133, 'K7175', '74" LM'), (134, 'K7176', '74" BOCE')]
+portrait None 14.25
+[(1, 15.0)]
+Counter({'=_xlfn.LET(\n_xlpm.x,SUMIF(Table2[Model Number],\nA#&"*",Table2[Total]),\nIF(_xlpm.x=0,"",_xlpm.x)\n)': 132, '=_xlfn.LET(\n_xlpm.x,SUMIF(Table#[Model Number],\nA#&"*",Table#[Total]),\nIF(_xlpm.x=0,"",_xlpm.x)\n)': 1})
+Counter({'=_xlfn.LET(\n_xlpm.x,SUMIF(Table1[Model Number],\nA#&"*",Table1[Total]),\nIF(_xlpm.x=0,"",_xlpm.x)\n)': 133})
+Counter({'=IF(SUM(C#:D#)-SUM(F#:G#)=0,"",SUM(C#:D#)-SUM(F#:G#))': 133})
+{}
+On Hand A1:F421 [('Table2', 'A1:F421')] ['Model Number', 'Type', 'Sandy', 'Springville', 'St. George', 'Total'] ['B2301HSD-1', 'Equipment', '=_xlfn.XLOOKUP(Table2[[#This Row],[Model Number]],\'Raw On Hand\'!A:A,\'Raw On Hand\'!B:B,"",0,1)', '=_xlfn.XLOOKUP(Table2[[#This Row],[Model Number]],\'Raw On Hand\'!A:A,\'Raw On Hand\'!C:C,"",0,1)', '=_xlfn.XLOOKUP(Table2[[#This Row],[Model Number]],\'Raw On Hand\'!A:A,\'Raw On Hand\'!D:D,"",0,1)', '=SUM(Table2[[#This Row],[Sandy]:[St. George]])']
+On Order A1:H314 [('Table1', 'A1:H314')] ['Vendor', 'Model Number', 'Description', 'Type', 'Sandy', 'Springville', 'St. George', 'Total'] ['Kubota', 'B2301HSD-1', '4WD TRA W/FOLDABLE ROPS', 'Equipment', '=_xlfn.XLOOKUP(Table1[[#This Row],[Model Number]],WholegoodsCleanedTable[Model Number],WholegoodsCleanedTable[Sandy],"",0,1)', '=_xlfn.XLOOKUP(Table1[[#This Row],[Model Number]],WholegoodsCleanedTable[Model Number],WholegoodsCleanedTable[Springville],"",0,1)', '=_xlfn.XLOOKUP(Table1[[#This Row],[Model Number]],WholegoodsCleanedTable[Model Number],WholegoodsCleanedTable[St. George],"",0,1)', '=SUM(E2:G2)']

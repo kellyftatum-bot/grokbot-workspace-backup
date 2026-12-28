@@ -1,0 +1,141 @@
+1: A1=datetime.datetime(2026, 9, 29, 0, 0) | B1=datetime.datetime(2026, 7, 15, 0, 0) | C1=datetime.datetime(2026, 8, 14, 0, 0) | D1='Model' | E1='Serial #' | F1='Location' | H1='Salesman' | I1='Customer and Sale Order Number' | J1='Sale Status ' | K1='Mounted Attachments' | L1='KEY' | M1='Notes ' | N1='Date-In' | O1='Date-Out' | P1="PDI'd"
+2: D2='K008' | K2='K7759'
+4: D4='U10 '
+6: D6='U17'
+7: B7=True | C7=True | D7='U17-5' | E7='KBCAZ26CPT3F12233' | F7='STG' | G7='Yard' | K7='Blank'
+8: B8=True | C8=True | D8='U17-5' | E8='KBCAZ26CAT3F12224' | F8='STG' | G8='Yard' | K8='Blank'
+9: D9='KX018' | K9='K7966, '
+11: D11='U27' | K11='K7976, K7977, K7978, K7979'
+12: C12=True | D12='U27-4R2' | E12='KBCGH12CJTZE48014' | F12='STG' | G12='Yard' | K12='Blank' | N12=datetime.datetime(2026, 8, 6, 0, 0)
+13: D13='KX030'
+15: D15='KX033' | K15='K7870, K7910, K7875'
+16: P16=False
+17: D17='KX040' | K17='K7870, K7910, K7875'
+18: A18=True | B18=True | C18=True | D18='KX040-5R3A' | E18='KBCDZ18CCT3C16761' | F18='St. George' | G18='Yard' | K18='Blank' | N18=datetime.datetime(2026, 6, 8, 0, 0) | P18=False
+19: A19=True | B19=True | C19=True | D19='KX040-5R3A' | E19='KBCDZ18CCT3C16968' | F19='St. George' | G19='Yard' | H19='CHRIS' | I19='JODY JONSSON' | K19='Blank' | N19=datetime.datetime(2026, 6, 8, 0, 0) | P19=False
+20: A20=True | B20=True | C20=True | D20='KX040-5R3A' | E20='KBCDZ18CPT3C16844' | F20='St. George' | G20='Yard' | K20='Blank' | N20=datetime.datetime(2026, 6, 8, 0, 0) | P20=False
+21: A21=True | B21=True | C21=True | D21='KX040-5R3A' | E21='KBCDZ18CPT3C16763' | F21='St. George' | G21='Yard' | K21='Blank' | N21=datetime.datetime(2026, 6, 8, 0, 0) | P21=False
+22: A22=True | B22=True | C22=True | D22='KX040-5R3T' | E22=16233.0 | F22='St. George' | G22='Yard' | K22='Blank, 6-Way Blade' | N22=datetime.datetime(2026, 5, 22, 0, 0) | P22=False
+23: A23=True | B23=True | C23=True | D23='KX040-5R3T' | E23=16111.0 | F23='St. George' | G23='Yard' | K23='Bland, 6-Way Blade' | N23=datetime.datetime(2026, 5, 22, 0, 0) | P23=False
+24: C24='x' | D24='KX040-53A' | E24=17915.0 | F24='STG' | G24='Yard' | K24='Blank, Camera, Mirrors' | N24=datetime.datetime(2026, 9, 28, 0, 0)
+25: C25='x' | D25='KX040-53A' | E25=17985.0 | F25='STG' | G25='Yard' | K25='Blank, Camera, Mirrors' | N25=datetime.datetime(2026, 9, 28, 0, 0)
+26: A26=True | B26=True | C26=True | D26='KX040-5R1A' | E26='KBCDZ18CAS3A11689' | F26='St. George' | G26='Yard' | K26='Blank' | N26=datetime.datetime(2025, 8, 12, 0, 0) | P26=True
+27: D27='KX040-4' | E27=54458.0 | F27='St. George' | G27='Yard' | K27='Thumb 1029, Bucket 1046, Coupler 1039' | M27='RENTAL UNIT'
+28: D28='KX040-4' | E28=54696.0 | F28='St. George' | G28='Yard' | K28='Thumb 1023, Bucket 1035, Coupler 1010' | M28='RENTAL UNIT'
+29: D29='U35'
+31: A31=True | B31=True | C31=True | D31='U35-4R3A' | E31=27791.0 | F31='St. George' | G31='Yard' | K31='K7870-2000, K7910A-1000, K7872-2494284     12" BU' | L31='RTG' | N31=datetime.datetime(2025, 9, 11, 0, 0)
+32: D32='U48' | K32='K7915, K7262, K7254'
+34: D34='U55' | K34='K7915, K7905 K7919'
+35: A35=False | B35=False | C35=False | D35='U55-5R3A' | E35='KBCDZ57CPT3F16232' | F35='STG' | G35='Yard' | K35='Blank' | N35=datetime.datetime(2026, 9, 23, 0, 0)
+36: A36=True | B36=True | C36=True | D36='U55-5R3A' | E36='KBCDZ57CAS3E1539' | F36='St. George' | G36='Yard' | H36='Kaden ' | I36='Concrete Creations ' | J36='Credit apps sent' | K36='Blank' | N36=datetime.datetime(2025, 8, 4, 0, 0)
+37: D37='KX057' | K37='K7915, K7937B, K7919'
+38: C38='X' | D38='KX057-5R3AP' | E38='KBCDZ37CHT3F25981' | F38='St. George' | G38='Yard' | K38='Blank' | N38=datetime.datetime(2026, 9, 2, 0, 0)
+39: C39=True | D39='KX057-5R3A' | E39='KBCDZ37CJT3F25942' | F39='St. George' | G39='Yard' | K39='Blank' | N39=datetime.datetime(2026, 8, 24, 0, 0)
+40: C40=True | D40='KX057-5R3A' | E40='KBCDZ37CET3F25982' | F40='St. George' | G40='Yard' | K40='Blank' | N40=datetime.datetime(2026, 8, 24, 0, 0)
+41: D41='KX080' | K41='K7402, K7405, K7429'
+42: A42='x' | B42=True | C42=True | D42='KX080-5R3A' | E42='KBCDZ85CCT3B13828' | F42='St. George' | G42='Yard' | K42='K7402-1000, K7405-1000,' | N42=datetime.datetime(2026, 6, 22, 0, 0)
+43: A43=True | B43=True | C43=True | D43='KX080-5R3A' | E43=13834.0 | F43='St. George' | G43='Yard' | K43='Blank' | N43=datetime.datetime(2026, 5, 22, 0, 0)
+44: D44='R630/R640' | E44='\\'
+45: B45='x' | C45=True | D45='R640R43' | E45='KBC5Z63CPTZE13115' | F45='St. George' | G45='Yard' | K45='K7164 Coupler, K7175 Bucket' | N45=datetime.datetime(2026, 8, 5, 0, 0)
+46: B46='x' | C46=True | D46='R640R43' | E46='KBC5Z63CVTZC13017' | F46='St. George' | G46='Yard' | K46='K7164 Coupler, K7175 Bucket' | N46=datetime.datetime(2026, 8, 5, 0, 0)
+47: D47='SCL1000' | K47='AP-CL136L, AP-CL142'
+48: A48=False | B48=True | C48=True | D48='SCL1000' | E48=21577.0 | F48='St. George' | G48='Yard' | K48='No Bucket- C6720 SS Coupler' | N48=datetime.datetime(2026, 7, 13, 0, 0) | P48=False
+49: A49=False | B49=False | C49=False | D49='SCL1000'
+50: A50=False | B50=True | C50=True | D50='SCL1000' | E50=21985.0 | F50='St. George' | G50='Yard' | K50='No Bucket- C6720 SS Coupler' | N50=datetime.datetime(2026, 7, 13, 0, 0) | P50=False
+51: A51=False | B51=True | C51=True | D51='SCL1000' | E51=21757.0 | F51='St. George' | G51='Yard' | K51='No Bucket- C6720 SS Coupler' | N51=datetime.datetime(2026, 7, 13, 0, 0) | P51=False
+52: A52=False | B52=True | C52=True | D52='SCL1000' | E52=21782.0 | F52='St. George' | G52='Yard' | H52='Kenny' | I52='SOLD' | K52='No Bucket- C6720 SS Coupler' | N52=datetime.datetime(2026, 7, 13, 0, 0) | P52=False
+53: D53='SSV65' | K53='AP-HD68LC'
+54: A54=False | C54=False | D54='SSV65P' | E54='KBCZ131CETGG29208' | F54='STG' | G54='Yard' | K54='AP-HD68LC-2529951' | N54=datetime.datetime(2026, 9, 28, 0, 0)
+55: A55=False | C55=True | D55='SSV65PHRC' | E55='KBCZ131CJTGB28777' | F55='STG' | G55='Yard' | K55='Blank' | N55=datetime.datetime(2026, 7, 15, 0, 0)
+56: A56=False | B56='x' | C56=True | D56='SSV65PHRC' | E56='KBCZ131CTTGB28807' | F56='St. George' | G56='Yard' | K56='Blank' | N56=datetime.datetime(2026, 8, 5, 0, 0)
+57: A57=True | B57=True | C57=True | D57='SSVPHRC' | E57='KBCZ131CVTGB28720' | F57='St. George' | G57='Yard' | K57='AP-HD68LC-2460091'
+58: A58=True | B58=True | C58=True | D58='SSV65PHFRC' | E58='\tKBCZ131CVTGA28620' | F58='St. George' | G58='Yard' | K58='S6970 Front Door Kit, PFL4648-1189546K' | M58='Display -SBR1572 sn 1139757K' | N58=datetime.datetime(2026, 4, 6, 0, 0)
+59: D59='SSV75' | K59='AP-HD74LC'
+60: A60=True | B60=True | C60=True | D60='SSV75PHRC' | E60=45383.0 | F60='St George' | G60='Yard' | K60='AP-HD80LC-216688' | N60=datetime.datetime(2026, 3, 31, 0, 0)
+61: B61=True | C61=True | D61='SSV75PHRC' | E61=45396.0 | F61='St George' | G61='Yard' | K61='AP-HD74LC-2398588' | N61=datetime.datetime(2026, 3, 31, 0, 0)
+62: B62=True | C62=True | D62='SSV75PHRC' | E62=45451.0 | F62='St George' | G62='Yard' | K62='AP-HD74TL-2398595' | N62=datetime.datetime(2026, 3, 31, 0, 0)
+63: B63=True | C63=True | D63='SSV75P' | E63='KBCZ141CCSGF43877' | F63='st. George' | G63='Yard' | K63='AP-HD80LC-2166294 Bucket has 13 hours on it' | M63='Oil Leak'
+64: B64=True | C64=True | D64='SSV75PHRC' | E64='KBCZ141CCSGF43894' | F64='St. George' | G64='Yard' | K64='AP-HD74LC-2398598' | N64=datetime.datetime(2025, 8, 25, 0, 0)
+65: B65=True | C65=True | D65='SSV75PHRC' | E65='KBCZ141CCSGF43807' | F65='St. George' | G65='Yard' | K65='AP-HD74LC-2398597' | N65=datetime.datetime(2025, 9, 29, 0, 0)
+66: D66='SVL65' | K66='AP-HD68LC'
+67: A67=True | B67=True | C67=True | D67='SVL65-2SHCC' | E67='KBCZ022CCTLA50952' | F67='St George' | G67='Yard' | K67='AP-HD68LC-2460092'
+68: A68=True | B68=True | C68=True | D68='SVL65-2SHCC' | E68='KBCZ022CLSLM50727' | F68='St George' | G68='Yard' | K68='USED: AP-HD74SL-2441899' | M68='PAINT BU'
+69: A69=True | B69=True | C69=True | D69='SVL65-2HC' | E69='KBCZ021CKSLJ39891' | F69='STG' | G69='Yard' | K69='AP-HD68LC-2440410' | M69='Display-PFL4648-1189547K' | N69=datetime.datetime(2025, 12, 22, 0, 0) | P69=False | Q69=False | R69=False | S69=False | T69=False | U69=False | V69=False | W69=False | X69=False | Y69=False | Z69=False | AA69=False | AB69=False | AC69=False | AD69=False | AE69=False | AF69=False
+70: D70='SVL75' | K70='AP-HD74LC'
+71: A71=False | B71='x' | C71=True | D71='SVL75-3HCC' | E71='KBCZ053CHT1D54663' | F71='St. George' | G71='Yard' | K71='Transf from Springville, AP-HD74LC-239633'
+72: A72=False | C72=True | D72='SVL75-3HCC' | E72='KBCZ053CES1H45246' | F72='Sandy ' | G72='Overflow' | I72='stg transfer' | K72='DCU6770-866226066480116' | N72=datetime.datetime(2026, 5, 20, 0, 0) | P72=False
+73: D73='SVL97' | K73='AP-HD80LC, DCU6700, S6780'
+74: A74='x' | B74=True | C74=True | D74='SVL97-3HFTCC' | E74='KBCZ065CJT1B20843' | F74='St. George' | G74='Yard' | K74='AP-HD80LC-2381051'
+75: D75='SVL110'
+76: C76=True | D76='SVL110-3HFCC' | E76='KBCZ071CAT1F10860' | F76='STG' | G76='Yard' | K76='BLK' | N76=datetime.datetime(2026, 8, 14, 0, 0)
+77: D77='RTV-520'
+79: D79='RTV-850'
+81: D81='RTV-X1100'
+82: K82='Xfer to SPV' | M82=datetime.datetime(2025, 7, 8, 0, 0) | O82=True
+83: D83='RTVX2'
+84: D84='RTVX2C-PDLHS-1' | E84='A5KC2HDBETG025080' | F84='STG' | G84='Yard' | K84='Cab, Prem, Sand,Pro K, Dump, Alloy'
+85: C85='x' | D85='RTVX2C-PDLHS-1' | E85='A5KC2HDBTTG025065' | F85='STG' | G85='Yard' | N85=datetime.datetime(2026, 9, 18, 0, 0)
+86: D86='RTV-X'
+88: D88='BX23S'
+89: A89=True | B89=True | C89=True | D89='BX23SLSB-R-1' | E89='KBUC1DHRKTGFD0925' | F89='STG' | G89='Yard' | K89='BX2414 BOCE, BT2931A 12" BU' | N89=datetime.datetime(2026, 6, 22, 0, 0)
+90: A90=True | B90=True | C90=True | D90='BX23SLSB-R-1' | E90='KBUC1DHRHTGFD1260' | F90='STG' | G90='Yard' | K90='BX2414 BOCE, BT2931A 12" BU' | N90=datetime.datetime(2026, 6, 22, 0, 0)
+91: A91=True | B91=True | C91=True | D91='BX23s' | E91='c3606' | F91='Yard' | L91='RTG'
+92: A92=True | B92=True | C92=True | D92='BX23S' | E92='C3671' | F92='Yard' | L92='RTG'
+93: A93=False | B93=False | C93=False | D93='BX2680V-1' | E93='KBUC1CHRVS6AH9563' | G93='Front Lot ' | K93='LA344-J2377'
+94: D94='BX1880'
+95: A95=True | B95=True | P95=False
+96: D96='BX2680'
+97: A97=False | B97=False | C97=False | D97='BX2680V-1' | E97='KBUC1CHRCS6CJ0003' | F97='STG' | G97='Yard' | K97='LA344S-J45576, BX2414 BOCE' | N97=datetime.datetime(2026, 9, 18, 0, 0)
+98: A98=False | B98=False | C98=False | D98='BX2680V-1' | E98='KBUC1CHRHT6CJ1649' | F98='STG' | G98='Yard' | K98='LA344S-J4726, BX2414 BOCE'
+99: D99='B2301'
+100: A100=False | B100=True | C100=True | D100='B2301HSD-1' | E100='KBUB6AHRPT1A68643' | F100='STG' | G100='Yard' | K100='R-4, LA435 Loader sn F3385, B2371 54" BU BOCE' | N100=datetime.datetime(2026, 7, 15, 0, 0)
+101: D101='B2601'
+103: A103=False | B103=True | C103=True | D103='B2601HSD-1' | E103='KBUB6BHRHT1D94037' | F103='STG' | G103='Yard' | K103='R-4, LA435 Loader sn F3391, B2372 60" BU' | L103='Crate' | N103=datetime.datetime(2026, 7, 15, 0, 0)
+106: D106='LX2620'
+107: A107=False | B107=False | C107='x' | D107='LX2620HSD' | E107='KBUBFAHRCT1H21878' | F107='STG' | G107='Yard-Crated' | K107='LA535-F4008 B2372BU' | N107=datetime.datetime(2026, 9, 23, 0, 0)
+108: A108=False | B108=False | C108=True | D108='LX2620HSDC' | E108='KBUBFAHCCT1B19597' | F108='STG' | G108='Yard-Crated' | K108='LA535 SN F3414' | N108=datetime.datetime(2026, 7, 21, 0, 0)
+109: A109=True | B109=True | C109=True | D109='LX2620HSDC' | E109='KBUBFAHCTT1B19679' | F109='STG' | G109='Yard-Crated' | K109='LA535-F2639 in Crate'
+110: A110=True | B110=True | C110=True | D110='LX2620HSDC' | E110='KBUBFAHCVT1C20034' | F110='STG' | G110='Yard-Crated' | K110='LA535-F3001 in Crate'
+111: A111=True | B111=True | C111=True | D111='LX2620HSDC' | E111='KBUBFAHCPS1H17366' | F111='St. George' | G111='Showroom' | K111='LA535 sn F0168' | N111=datetime.datetime(2025, 10, 27, 0, 0)
+112: D112='LX3520'
+113: C113=True | D113='LX3520HSD' | E113='KBUBDAHRCT1C13277' | F113='STG' | G113='Yard' | K113='LA545-B1605' | L113='Crate' | N113=datetime.datetime(2026, 8, 17, 0, 0)
+114: C114=True | D114='LX3520HSDC' | E114='KBUBDAHCTT1B13158' | F114='STG' | G114='Yard' | K114='LA545-B1608' | L114='Crate' | N114=datetime.datetime(2026, 8, 17, 0, 0)
+115: C115=True | D115='LX3520HSDC' | E115='KBUBDAHCCT1C13203' | F115='STG' | G115='Yard' | K115='LA545-B1609' | N115=datetime.datetime(2026, 8, 17, 0, 0)
+116: D116='LX4020'
+117: C117=True | D117='LX4020HSDC' | E117='KBUBDBHCTT1A12403' | F117='STG' | G117='Yard' | K117='In Crate, LA545 sn B1277' | L117='Crate'
+118: D118='L2502'
+119: D119='L3302'
+120: D120='L3302HST' | E120='KBULVAHRCTGGF0254' | F120='STG' | G120='Yard' | K120='LA526 sn H1224, L2248 Bu and BOCE' | L120='Crate' | N120=datetime.datetime(2026, 8, 28, 0, 0)
+121: D121='L3560'
+123: D123='L3902'
+124: A124=True | B124=True
+125: D125='L3770' | E125='FF'
+126: A126=False | B126=True | C126=True | D126='L3770DLXT' | E126='KBULSFHCHT8B10397' | F126='STG' | G126='Yard' | K126='LA806-A0314-Bucket on Seperate invoice'
+127: A127=True | B127=True | C127=True | D127='L3770DLXT' | E127='KBULSFHCAT8C10786' | F127='STG' | G127='Assembley' | K127='R4, LA806 LDR sn: A0962 -Bucket on Seperate invoice' | N127=datetime.datetime(2026, 5, 22, 0, 0)
+128: D128='L4060'
+129: A129=True | B129=True | C129=True | D129='L4060HSTC-LE' | E129='KBUL5BHCVR8L54651' | F129='St. George' | G129='Yard' | I129='Sale Pending' | K129='LOADER: LA805-D7186, BUCKET: L2236 SN: H1719' | L129='RTG' | N129=datetime.datetime(2025, 3, 6, 0, 0) | P129=True
+130: D130='L4802'
+131: A131=True | B131=True | C131=True | D131='L4802HST' | E131='KBULMCHRJTGD16475' | F131='STG' | G131='Yard' | K131='LA766-B0768' | L131='In Set up' | N131=datetime.datetime(2025, 7, 31, 0, 0)
+132: D132='L6060'
+133: A133=True | B133=True | C133=True | D133='L6060HSTC' | E133='KBUL5FHCJR8B55669' | F133='St George' | G133='Yard' | K133='LA1055 sn C4266' | L133='RTG' | M133='Cory PU in Sandy ' | N133=datetime.datetime(2025, 12, 19, 0, 0)
+134: D134='L4470'
+135: C135='x' | D135='L4470PRMC' | E135='KBULSBHCVT8D10426' | F135='STG' | G135='Yard-Crated' | K135='LA806-A2185 L2290 BU' | N135=datetime.datetime(2026, 9, 23, 0, 0)
+136: D136='L6070'
+137: A137=False | B137=False | C137=True | D137='L7060PRMC' | E137='KBULSDHCTT8B10604' | F137='STG' | G137='Yard-Crated' | K137='LA1065-A1159 Bucket L2290 BU' | N137=datetime.datetime(2026, 9, 18, 0, 0)
+138: A138=True | B138=True | C138=True | D138='L6070PRMC-CWP' | E138='KBULSDHCVT8D10745' | F138='STG' | G138='Yard-Crated' | K138='LA1065-A0748-Bucket on Seperate invoice'
+139: A139=True | B139=True | C139=True | D139='L6070PRMCWP' | E139='KBULSDHCJT8A10331' | F139='STG' | G139='Yard-Crated' | K139='R4 Tires, LA1056- A0128-Bucket on Seperate invoice' | N139=datetime.datetime(2026, 5, 22, 0, 0)
+140: D140='MX4900'
+142: D142='MX5400'
+143: A143=False | B143=False | C143=False | D143='MX6000HSTC' | E143='KBUL3CHCPS8E29802' | F143='STG' | G143='Yard' | K143='LA1065A sn: G6632 L2296 BU BOCE' | N143=datetime.datetime(2026, 8, 28, 0, 0) | P143=False
+144: A144=False | B144=False | C144=False | D144='MX5400HSTC' | E144='KBUL3BHCCT8C39930' | F144='STG' | G144='Yard' | K144='LA1065A sn G6633 L2296 Bu and BOCE' | N144=datetime.datetime(2026, 8, 28, 0, 0) | P144=False
+145: A145=True | B145=True | C145=True | D145='MX5400HSTC' | E145='KBUL3BHCES8B36780' | F145='St George' | G145='Show Room' | K145='LA1065A SN: E6099 L2336 SN: H2339 MX2132' | N145=datetime.datetime(2025, 4, 16, 0, 0) | P145=False
+146: D146='M-Series'
+147: C147='x' | D147='M7040HSD12' | E147='KBUMFCDCJT8BA6920' | F147='STG' | G147='Yard' | K147='LA1154A-F4722' | N147=datetime.datetime(2026, 9, 28, 0, 0)
+148: D148='F3710'
+150: D150='M62'
+152: D152='WHF14'
+155: D155='Zero Turn Mower' | P155=False
+156: A156=True | B156=True | C156=True | D156='Z452KWTI-60' | E156='10958' | F156='STG' | G156='Showroom' | K156='Tranfered to STG' | L156='RTG' | P156=False
+157: P157=False
+158: P158=False
+159: P159=False

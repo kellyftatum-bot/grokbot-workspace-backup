@@ -1,0 +1,1 @@
+This folder contains the built output assets for the worker "defensestackhq-preview" generated at 2026-12-07T18:12:12.900Z.

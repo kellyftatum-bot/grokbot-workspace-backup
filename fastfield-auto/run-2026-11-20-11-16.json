@@ -1,0 +1,28 @@
+{
+  "run": "2026-11-20T11:16-07:00",
+  "account": "kelly@bec1.com",
+  "query": "from:noreply@fastfieldforms.com in:inbox has:attachment",
+  "result": "filed",
+  "inbox_found": 1,
+  "filed": [
+    {
+      "messageId": "1a1fa27efb8fc265",
+      "subject": "Machine Movement",
+      "date": "2026-11-20T18:11:22Z",
+      "filename": "Sandy,SSV75PHRC,43803,100R69$subform_1$.pdf",
+      "uploaded_as": "Sandy,SSV75PHRC,43803,100R69$subform_1$.pdf",
+      "size": 3464671,
+      "driveId": "1UjzbMR_gHYdOc21SP-VgrSKiilpBbvVS",
+      "driveLink": "https://drive.google.com/file/d/1UjzbMR_gHYdOc21SP-VgrSKiilpBbvVS/view?usp=drivesdk",
+      "reason": "new"
+    }
+  ],
+  "archived": [
+    "1a1fa27efb8fc265"
+  ],
+  "labelsAfter": [
+    "CATEGORY_PERSONAL",
+    "Label_1566026761478409666"
+  ],
+  "notify_user": false
+}

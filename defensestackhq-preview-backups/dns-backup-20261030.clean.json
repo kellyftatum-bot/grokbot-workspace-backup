@@ -1,0 +1,85 @@
+{
+  "zone": {
+    "id": "ac7a8e37e21314c5c44d89a994e2fde5",
+    "name": "defensestackhq.com",
+    "status": "active"
+  },
+  "dns": [
+    {
+      "id": "0a58639ad9809bbb0beff6238a65b84e",
+      "name": "defensestackhq.com",
+      "type": "TXT",
+      "content": "\"google-site-verification=2rGgSHZ4IU5-0HHAPupKG3dU62dkO-vu3BIv4uT5dy4\"",
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {},
+      "meta": {},
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-10-26T19:07:28.220983Z",
+      "modified_on": "2026-10-26T19:07:28.220983Z"
+    },
+    {
+      "id": "95315da39fe9a0eb60e74307ac9b3148",
+      "name": "defensestackhq.com",
+      "type": "AAAA",
+      "content": "100::",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {},
+      "meta": {
+        "origin_worker_id": "3aa3d3dd8c50572e60de34c16c3066a7496280cd",
+        "read_only": true
+      },
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-10-16T00:23:53.57261Z",
+      "modified_on": "2026-10-16T00:23:53.57261Z"
+    },
+    {
+      "id": "378f427c8e6741a6362453f14325f0d4",
+      "name": "www.defensestackhq.com",
+      "type": "AAAA",
+      "content": "100::",
+      "proxiable": true,
+      "proxied": true,
+      "ttl": 1,
+      "settings": {},
+      "meta": {
+        "origin_worker_id": "b1684e5dfa6c04a3ee7729894c449540b10e9845",
+        "read_only": true
+      },
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-10-16T00:23:53.914257Z",
+      "modified_on": "2026-10-16T00:23:53.914257Z"
+    }
+  ],
+  "routes": [],
+  "domains": [
+    {
+      "id": "3aa3d3dd8c50572e60de34c16c3066a7496280cd",
+      "zone_id": "ac7a8e37e21314c5c44d89a994e2fde5",
+      "zone_name": "defensestackhq.com",
+      "hostname": "defensestackhq.com",
+      "service": "defensestack",
+      "environment": "production",
+      "cert_id": "4ce05bda-390d-4b79-bbdd-325ef48efb74",
+      "previews_enabled": false,
+      "enabled": true
+    },
+    {
+      "id": "b1684e5dfa6c04a3ee7729894c449540b10e9845",
+      "zone_id": "ac7a8e37e21314c5c44d89a994e2fde5",
+      "zone_name": "defensestackhq.com",
+      "hostname": "www.defensestackhq.com",
+      "service": "defensestack",
+      "environment": "production",
+      "cert_id": "608392eb-5125-41e4-9bfa-85b5aa0a8584",
+      "previews_enabled": false,
+      "enabled": true
+    }
+  ]
+}

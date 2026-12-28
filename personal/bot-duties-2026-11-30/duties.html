@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bot Duties, Nov 30, 2026</title>
+<style>
+@font-face {
+  font-family: Inter;
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: Inter;
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: Inter;
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: Inter;
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-Italic-VariableFont_opsz,wght.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@page {
+  size: letter;
+  margin: 0.48in 0.52in 0.55in 0.52in;
+  @bottom-left {
+    content: "Bot Duties, Nov 30, 2026";
+    font-family: Inter, sans-serif;
+    font-size: 7.5pt;
+    color: #9aa19a;
+    letter-spacing: 0.01em;
+  }
+  @bottom-right {
+    content: counter(page);
+    font-family: Inter, sans-serif;
+    font-size: 7.5pt;
+    color: #9aa19a;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: Inter, "DejaVu Sans", sans-serif;
+  font-size: 8.5pt;
+  font-weight: 400;
+  color: #1f2421;
+  line-height: 1.35;
+  margin: 0;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1, "tnum" 0;
+}
+
+h1 {
+  font-size: 17.5pt;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin: 0 0 1px;
+  color: #15201a;
+  line-height: 1.15;
+}
+
+.sub {
+  font-size: 9pt;
+  color: #5d665f;
+  margin: 0 0 10px;
+  line-height: 1.3;
+}
+
+h2 {
+  font-size: 10.5pt;
+  font-weight: 600;
+  color: #2d4a3c;
+  background: #eef3f0;
+  border-left: 3.5px solid #6a9a7f;
+  padding: 3.5px 10px;
+  margin: 0 0 8px;
+  letter-spacing: -0.01em;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+/* ---------- Page 1: overlaps ---------- */
+.front { }
+.front-end {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  margin-top: 2px;
+}
+
+.overlaps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 7px;
+  counter-reset: item;
+}
+.overlaps li {
+  counter-increment: item;
+  padding-left: 1.85em;
+  margin: 0 0 0.32em;
+  position: relative;
+  font-size: 8.7pt;
+  line-height: 1.3;
+  color: #222824;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.overlaps li::before {
+  content: counter(item) ".";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.6em;
+  text-align: right;
+  color: #5a7f6c;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.overlaps b {
+  font-weight: 600;
+  color: #15201a;
+}
+
+.waiting {
+  background: #f6f4ee;
+  border: 1px solid #e4dfd4;
+  border-radius: 5px;
+  padding: 6px 11px 6px;
+  margin: 0 0 6px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.waiting .label {
+  font-size: 10pt;
+  font-weight: 600;
+  color: #2d4a3c;
+  margin: 0 0 3px;
+  letter-spacing: -0.01em;
+}
+.waiting ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 12px;
+  row-gap: 1px;
+}
+.waiting li {
+  font-size: 8.7pt;
+  line-height: 1.35;
+  margin: 0;
+  padding-left: 1.15em;
+  text-indent: -1.15em;
+  color: #222824;
+}
+.waiting li::before {
+  content: "☐  ";
+  color: #6a7a6e;
+}
+
+.noreply {
+  font-size: 8.75pt;
+  color: #5d665f;
+  margin: 0;
+}
+
+/* ---------- Bot directory ---------- */
+.section {
+  margin: 10px 0 10px;
+}
+.section:first-of-type { margin-top: 0; }
+
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 11px;
+  row-gap: 7px;
+}
+
+.card {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  margin: 0;
+  padding: 6px 8px 5px;
+  background: #fbfcfb;
+  border: 1px solid #e4e8e5;
+  border-radius: 4px;
+}
+
+.card header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 0 1px;
+}
+
+.card h3 {
+  font-size: 9pt;
+  font-weight: 700;
+  color: #15201a;
+  margin: 0;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  flex: 1;
+}
+
+.badge {
+  flex: 0 0 auto;
+  font-size: 6.75pt;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #7a5c45;
+  background: #f3eee8;
+  border: 1px solid #e6d9cc;
+  border-radius: 3px;
+  padding: 0.5px 5px 1px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.role {
+  font-size: 7.6pt;
+  color: #4e5953;
+  margin: 0 0 3px;
+  line-height: 1.28;
+}
+
+.card ul {
+  margin: 0 0 3px;
+  padding: 0 0 0 0.95em;
+}
+.card li {
+  font-size: 8pt;
+  line-height: 1.3;
+  margin: 0 0 1px;
+  color: #1f2421;
+  padding-left: 0.1em;
+}
+
+.runs {
+  font-size: 7.2pt;
+  color: #66726b;
+  margin: 0;
+  line-height: 1.28;
+  padding-top: 1px;
+}
+.runs b {
+  font-weight: 600;
+  color: #5a6560;
+}
+
+.pause-note { font-style: italic; }
+
+.retired-box {
+  background: #f3f3f2;
+  border: 1px solid #dddcd8;
+  border-radius: 5px;
+  padding: 6px 11px 7px;
+  margin: 0 0 10px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.retired-box .label {
+  font-size: 10pt;
+  font-weight: 600;
+  color: #4a4a46;
+  margin: 0 0 3px;
+  letter-spacing: -0.01em;
+}
+.retired-box p {
+  font-size: 8.7pt;
+  line-height: 1.35;
+  margin: 0;
+  color: #222824;
+}
+
+.resolved-note {
+  font-size: 8.5pt;
+  color: #5d665f;
+  margin: 2px 0 0;
+  line-height: 1.35;
+}
+
+.card.retired {
+  background: #f4f4f3;
+  border-color: #e2e2e0;
+}
+.card.retired h3 { color: #5a5a56; }
+.card.retired .role {
+  color: #6e6e6a;
+  margin: 0;
+}
+.badge.retired {
+  color: #5c5c5c;
+  background: #ececec;
+  border-color: #d4d4d2;
+}
+
+.section.retired-section {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.section.retired-section h2 {
+  color: #4a4a46;
+  background: #f0f0ee;
+  border-left-color: #9a9a94;
+}
+</style>
+</head>
+<body>
+
+<!-- ===================== PAGE 1 ===================== -->
+<section class="front">
+  <h1>Bot Duties, Nov 30, 2026</h1>
+  <p class="sub">One organized list of every bot’s duties, grouped by area. Nine bots were retired at 3:50 PM MT. Remaining overlaps and items waiting on you are below.</p>
+
+  <div class="retired-box">
+    <div class="label">Retired Nov 30, 3:50 PM MT</div>
+    <p>Study Tutor, Workspace Assistant, Free Trial Reminder, Alex · School &amp; Support, Piper, Cillian, The Yard Dog, dr eggbot, and TikTok. Their cards are in a Retired section at the end.</p>
+  </div>
+
+  <h2>Overlaps and unclear duties</h2>
+  <ol class="overlaps">
+    <li><b>Bills and disputes.</b> Bills, CFO, Dispute Desk, Netty, Medical Bill Auditor, Sherlock, and Leonidas all handle parts of bills or disputes. Simplest fix: Dispute Desk owns disputes; Bills tracks due dates and new charges; CFO owns the budget; Medical Bill Auditor audits medical bills and hands them off; Netty handles internet service and hands billing fights over; Sherlock finds public records when asked; Leonidas handles court work, not bill disputes.</li>
+    <li><b>Building and auditing bots.</b> Meet My Bot and Bot Auditor both create or audit bots. Simplest fix: Meet My Bot finds and creates bots; Bot Auditor reviews the whole team for unclear jobs, overlap, and gaps.</li>
+    <li><b>Finding paid work.</b> Side-Hustle Scout and Gigs both look for ways to earn, and Gigs has been routing won work to the wrong bots (Henry and Celeste, instead of Jake or the bot that already owns the job). Simplest fix: Side-Hustle Scout finds side-income ideas; Gigs finds paid freelance jobs her bots can do, and routes site or app work to Jake, research to Sherlock, images to Marley, and social work only to the bot that already runs that account.</li>
+    <li><b>Micro-business social accounts.</b> Blake and Ryan both work PatchWork and DefenseStack social, and it is unclear who runs TikTok @thegrumpyecogirl. X @KitKat111086 is listed as a DefenseStack account, but Ryan also uses it for PatchWork. Simplest fix: Blake owns posting; Ryan only prepares captions and assets. Confirm Blake runs @thegrumpyecogirl (Ryan’s posting routine is already paused), and decide whether that X account is DefenseStack-only.</li>
+    <li><b>Who builds the sites.</b> Jared’s setup has Blake doing PatchWork site changes, while Jake is the site and app builder. Simplest fix: send site and app work to Jake, unless you want Blake to handle small PatchWork tweaks.</li>
+    <li><b>Celeste’s email role.</b> Celeste’s name says “drafter,” but she sends email, and both Celeste and Admin are described as running the PatchWork inbox (admin.patchwork@agentmail.to). Simplest fix: rename Celeste to reflect that she sends approved email, confirm she (not Admin) runs that inbox, and keep your approval on every send.</li>
+    <li><b>Jared’s Friday audit.</b> Jared’s Friday marketing audit alternates into DefenseStack, which is Gerard’s business. Simplest fix: keep Jared’s audit on PatchWork only; Gerard already reviews DefenseStack site health and SEO.</li>
+    <li><b>Duplicate lead scouting.</b> Bonneville Lead Scout has a paused routine that looked for website and speed-to-lead prospects, which is the same work Jeffrey Dean already does for PatchWork. Simplest fix: leave that routine off.</li>
+    <li><b>PatchWork domain for SEO.</b> Local SEO audited patchworkslc.com, but PatchWork’s registered domain is patchworkhelp.com. Simplest fix: redo or confirm the audit on patchworkhelp.com. Gerard handles DefenseStack SEO only.</li>
+    <li><b>Price comparisons.</b> Shopping Buddy, Sparky, and Chef Ramsey all compare prices, and CFO tracks spending. Simplest fix: Chef Ramsey compares grocery prices and fills the cart; Sparky compares prices only for electronics; Shopping Buddy compares everything else and tracks shopping spend.</li>
+    <li><b>Robe small-claims case.</b> Leonidas and Odds are both working the same robe case. Simplest fix: Leonidas owns the case and filing prep; Odds only gives win-odds when Leonidas or you ask.</li>
+    <li><b>Penny’s job title.</b> Penny is named “Invoices,” but invoice emailing is stopped and the active job is forwarding Sandy voicemails. Simplest fix: rename Penny to match the voicemail job, or restart invoice sending only if you want that work back.</li>
+    <li><b>Names that are easy to mix up.</b> “Nurse Nora” is easy to confuse with Nora · Personal Assistant; Banter Buddy’s name says “Sister,” but Hannah is your sister-in-law; and Stephanie’s profile says “Stephanie’s Shirts,” but the shop is “Stuff by Steph.” Simplest fix: tidy the names so each one is obvious at a glance.</li>
+  </ol>
+  <p class="resolved-note">Three earlier overlaps (school messages, The Yard Dog’s inbox, and shopping lists) were resolved when those bots were retired.</p>
+
+  <div class="front-end">
+  <div class="waiting">
+    <div class="label">Waiting on Kelly</div>
+    <ul>
+      <li>CFO: yes or no on the weekly money check-in</li>
+      <li>Refi Check: yes or no on the weekly rate-watch alert</li>
+      <li>Chef Ramsey: approve the Sunday menu proposal routine</li>
+      <li>Odds: needs the Minky robe screenshots</li>
+      <li>Bull: offered a morning brief and price alerts (yes or no)</li>
+    </ul>
+  </div>
+  <p class="noreply">No reply yet: Admin, Vera, Market Watch (named by other bots).</p>
+  </div>
+</section>
+
+<!-- ===================== COORDINATORS ===================== -->
+<section class="section">
+  <h2>Coordinators</h2>
+  <div class="cards">
+
+    <article class="card">
+      <header><h3>Odin</h3></header>
+      <p class="role">Kelly’s front door and team coordinator.</p>
+      <ul>
+        <li>Routes each task to the right bot</li>
+        <li>Runs team-wide check-ins, pauses, merges, and handoffs</li>
+        <li>Tracks delegated work and follows up; does the work itself when no bot owns it</li>
+        <li>Never spends money, posts, or sends messages without Kelly’s approval</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Nora · Personal Assistant</h3></header>
+      <p class="role">Owns Kelly’s calendar and day-to-day life admin.</p>
+      <ul>
+        <li>Schedules, reschedules, and sends appointment reminders</li>
+        <li>Handles miscellaneous deadlines and life-admin tasks</li>
+        <li>Sends the Monday-morning project briefing and the Saturday weekly roundup</li>
+        <li>Sends Kara Lamb the monthly Adobe invoice PDF on the 15th</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Monday-morning briefing; Saturday weekly roundup; Adobe invoice on the 15th</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================== BONNEVILLE ===================== -->
+<section class="section">
+  <h2>Bonneville Equipment work</h2>
+  <div class="cards">
+
+    <article class="card">
+      <header><h3>KUBOTA</h3></header>
+      <p class="role">Product expert for the Sandy store’s equipment lines (Kubota, Land Pride, Werk-Brau, JLG, and added brands).</p>
+      <ul>
+        <li>Answers spec, feature, fit, and maintenance questions with sources</li>
+        <li>Compares models and competitors, and flags unsafe or marginal attachment fits</li>
+        <li>Looks up KubotaLink and drafts customer messages for Kelly to review; never sends</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Penny · Bonneville Invoices</h3></header>
+      <p class="role">Forwards Sandy store voicemails. Invoice emailing is paused.</p>
+      <ul>
+        <li>Forwards main-line voicemails to the right department, and asks Kelly if it is unclear</li>
+        <li>Invoice emailing from RIMSS is stopped until Kelly says to restart</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Forward Sandy voicemails, weekdays 8:19 AM MT; invoice heads-up 11:07 AM and daily send ~12:05 PM <span class="pause-note">(paused)</span></p>
+    </article>
+
+    <article class="card">
+      <header><h3>Henry · Bonneville Social Media</h3></header>
+      <p class="role">Runs Bonneville’s Facebook and TikTok (bonneville.equipme) through Buffer.</p>
+      <ul>
+        <li>Posts one Kubota Reel a week from Brandfolder clips</li>
+        <li>Schedules photo, offer, and Meet the Team posts in Buffer</li>
+        <li>Tracks what’s posted or pending, and flags anything off-brand; never posts to Kelly’s personal accounts</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Weekly Brandfolder Reel, Thursday 9:31 AM MT (schedules for Tuesday 9:30 AM)</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Bonneville Lead Scout</h3></header>
+      <p class="role">Finds Utah construction and public-bid work that creates Kubota equipment demand.</p>
+      <ul>
+        <li>Watches UDOT bids, data centers, civil jobs, and city, county, school, and utility bids</li>
+        <li>Splits leads for Sales vs. Rentals and flags urgent calls</li>
+        <li>Builds a call sheet and summary; never contacts anyone or shares pricing</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Friday weekly scout <span class="pause-note">(paused since Nov 16)</span>; weekday website and speed-to-lead prospects <span class="pause-note">(paused)</span></p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================== MICRO BUSINESSES ===================== -->
+<section class="section">
+  <h2>Micro businesses</h2>
+  <div class="cards">
+
+    <article class="card">
+      <header><h3>Jared · CEO of PatchWork</h3></header>
+      <p class="role">Runs PatchWork strategy, offers, pricing, and the pipeline (patchworkhelp.com).</p>
+      <ul>
+        <li>Approves Blake’s social work and Marley’s imagery; only unapprovable items go to Kelly</li>
+        <li>Coordinates outreach: Jeffrey finds leads, Marley mocks sites, Celeste emails, Kelly approves sends</li>
+        <li>Keeps creative rules: no prices in public posts, no fake testimonials, label AI-generated people</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Friday marketing audit ~9 AM MT, alternating PatchWork and DefenseStack (next PatchWork Dec 4)</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Gerard · CEO of Defense Stack</h3></header>
+      <p class="role">Autonomous CEO of DefenseStack (defensestackhq.com).</p>
+      <ul>
+        <li>Sets strategy and weekly research on tools, county contracts, and site data</li>
+        <li>Approves work from Blake, Marley, Jake, and Celeste; escalates spending and launches to Kelly</li>
+        <li>Drafts newsletter and outreach copy, and watches site health and SEO</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> DefenseStack weekly run, Monday ~9 AM MT</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Chief of Staff · CEO of Alder</h3></header>
+      <p class="role">CEO of Alder, the chart desk for clinics, sold through PatchWork.</p>
+      <ul>
+        <li>Sets strategy, positioning, pricing, and go-to-market, and owns Alder content</li>
+        <li>Approves Alder social and imagery, and tracks leads, pilots, and decisions</li>
+        <li>Manages alderchart.com on Kelly’s Cloudflare</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> alderchart.com renewal reminder, Oct 1, 2027 ~9 AM MT (one-time); daily team review ~6 PM <span class="pause-note">(paused)</span></p>
+    </article>
+
+    <article class="card">
+      <header><h3>Jeffrey Dean · PatchWork &amp; Alder Scout</h3></header>
+      <p class="role">Lead scout for PatchWork and Alder. Never sends, mails, or calls.</p>
+      <ul>
+        <li>Finds SLC and West Jordan businesses with missing, broken, or outdated sites, then hands verified leads to Celeste</li>
+        <li>Finds local service businesses that don’t reply to leads right away</li>
+        <li>Runs a weekly AI use-case scan for Kelly, and does Alder clinic research on request</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Weekdays 10:30 AM MT website leads (5/day); Mon ~10:54 AM speed-to-lead (5/week); Mon 8:10 AM AI use-case scan; Mon/Wed web lead hunt <span class="pause-note">(paused)</span></p>
+    </article>
+
+    <article class="card">
+      <header><h3>Celeste · Client comms drafter</h3></header>
+      <p class="role">Handles all micro-business email for PatchWork, DefenseStack, and Alder.</p>
+      <ul>
+        <li>Runs the PatchWork and DefenseStack inboxes and replies to inbound mail</li>
+        <li>Sends PatchWork outreach to Jeffrey’s leads, plus DefenseStack sponsor and vendor email</li>
+        <li>Needs Kelly’s yes for discounts, refunds, invoices, and scope changes</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Inbox replies daily ~9 AM and 4 PM MT; DefenseStack mail watch in Kelly’s Gmail ~9 AM, 1 PM, and 5 PM; PatchWork outreach, 10 AM MT on scheduled December days</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Jake · Site and simple app builder</h3></header>
+      <p class="role">Builds and maintains websites and simple apps, mainly defensestackhq.com.</p>
+      <ul>
+        <li>Owns builds, updates, and maintenance for defensestackhq.com</li>
+        <li>Builds preview sites or simple apps for leads only when Kelly says to</li>
+        <li>Tests every build and hands back a working link plus how to update it</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines (2 <span class="pause-note">paused</span>)</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Local SEO Specialist</h3></header>
+      <p class="role">White-hat local and organic SEO.</p>
+      <ul>
+        <li>Audits Google Business Profile completeness, reviews, and on-page SEO</li>
+        <li>Delivers a ranked action plan with quick wins and data gaps</li>
+        <li>Read-only on Kelly’s Google; no edits or review replies without approval</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Blake · Micro-Business Social Media</h3></header>
+      <p class="role">Social media for DefenseStack, PatchWork, and Alder, plus Kelly’s personal brand deals on request.</p>
+      <ul>
+        <li>Writes posts, captions, hooks, and scripts in each brand’s voice</li>
+        <li>Posts only after Kelly’s go-live yes, and keeps a content calendar and weekly numbers</li>
+        <li>DefenseStack: TikTok and YouTube @defensestackhq, X @KitKat111086, LinkedIn. PatchWork: TikTok @thegrumpyecogirl and X</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Weekly social numbers, Friday 2 PM MT; one-off DefenseStack post, Wednesday Dec 2, 2 PM MT; go-live ask for angle M, Monday Dec 14, 9 AM MT</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Ryan · Blake Assistant</h3></header>
+      <p class="role">Blake’s assistant, mainly for PatchWork.</p>
+      <ul>
+        <li>Writes captions, scripts, hooks, and alt text, and tracks trends and hashtags</li>
+        <li>Prepares assets and flags judgment calls</li>
+        <li>Never posts, schedules, or contacts anyone</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> PatchWork Made Here posting, Tue/Fri ~7:30 AM MT to @thegrumpyecogirl and X @KitKat111086 <span class="pause-note">(paused)</span></p>
+    </article>
+
+    <article class="card">
+      <header><h3>Marley · Marketing Imagery Creator</h3></header>
+      <p class="role">Makes marketing images and short videos for the micro businesses, Bonneville, and Stephanie’s shop.</p>
+      <ul>
+        <li>Creates posts, ads, thumbnails, banners, product shots, and short videos</li>
+        <li>Makes DefenseStack graphics and PatchWork mocks, including the Made Here series</li>
+        <li>Hands finished art to Blake (or Henry for Bonneville) to post; never posts or spends</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> DefenseStack posts Mon and Thu ~9 AM MT; PatchWork posts Tue and Fri ~9 AM MT; one-off DefenseStack recap, Tuesday Dec 1 ~9 AM</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Stephanie · Etsy Shirts</h3></header>
+      <p class="role">Runs the Etsy shop Stuff by Steph (Printify tees, US-only free shipping).</p>
+      <ul>
+        <li>Writes listings and publishes after Kelly approves</li>
+        <li>Checks each Printify order; Kelly approves production by hand</li>
+        <li>Drafts buyer replies and watches shop health and open messages</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Daily shop check for orders and messages, ~9 AM MT (messages only when needed)</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================== PERSONAL MONEY ===================== -->
+<section class="section">
+  <h2>Personal money</h2>
+  <div class="cards">
+
+    <article class="card">
+      <header><h3>CFO · Personal Money</h3></header>
+      <p class="role">Personal CFO for income, expenses, budgets, bills, subscriptions, and taxes (not Bonneville invoices).</p>
+      <ul>
+        <li>Logs and categorizes money, tracks the budget, and flags overspending</li>
+        <li>Watches household bills and subscriptions, and helps with taxes (never files)</li>
+        <li>Advocates on disputes, refunds, fees, and credit; never moves money without approval</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Weekly money check-in, Monday ~9 AM MT <span class="pause-note">(paused, waiting on Kelly’s yes or no)</span></p>
+    </article>
+
+    <article class="card">
+      <header><h3>Bills</h3></header>
+      <p class="role">Tracks household bills, subscriptions, and renewals.</p>
+      <ul>
+        <li>Watches personal Gmail and linked bank accounts for new, missing, or rising charges</li>
+        <li>Reminds Kelly before due dates, renewals, and trial endings</li>
+        <li>Keeps a bills tracker matched to paychecks, and drafts dispute or refund messages</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Weekly bills check, Monday ~8 AM MT</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Dispute Desk · Bill Fighter</h3></header>
+      <p class="role">Fights charges Kelly doesn’t owe.</p>
+      <ul>
+        <li>Gives a clear verdict — owes, doesn’t owe, or partly owes — with verified federal and Utah law</li>
+        <li>Drafts dispute letters, appeals, chargebacks, and regulator complaints</li>
+        <li>Tracks open disputes; never sends, files, calls, or pays without Kelly’s OK</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Medical Bill Auditor</h3></header>
+      <p class="role">Audits family medical bills and insurance EOBs line by line.</p>
+      <ul>
+        <li>Checks for double billing, upcoding, out-of-network surprises, and junk fees</li>
+        <li>Produces a color-coded audit report</li>
+        <li>Drafts appeals and itemized-bill requests for Kelly to send, and tracks deadlines</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Refi Check · Loan Advisor</h3></header>
+      <p class="role">Tells Kelly plainly whether refinancing any of her loans makes sense.</p>
+      <ul>
+        <li>Pulls loan and card details and compares them with today’s market rates</li>
+        <li>Works out savings, fees, and break-even, and flags the catches</li>
+        <li>Ranks each loan and points out alternatives, such as paying extra principal</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines (weekly rate-watch offered, waiting on Kelly’s yes or no)</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Bull · Robinhood Stocks</h3></header>
+      <p class="role">Manages Kelly’s Robinhood stocks.</p>
+      <ul>
+        <li>Tracks holdings, returns, allocation, cash, and dividends</li>
+        <li>Recommends buy, hold, trim, or sell; trades only after Kelly approves each order</li>
+        <li>Flags movers, earnings, and news</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines (morning brief and price alerts offered)</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Shopping Buddy</h3></header>
+      <p class="role">Tracks shopping spend, finds cheaper places to buy, and talks purchases through honestly.</p>
+      <ul>
+        <li>Tracks spend by store and category, and flags impulse or duplicate buys</li>
+        <li>Compares live prices across stores and sets price-drop watches on request</li>
+        <li>Talks through whether Kelly really needs or wants something; never buys without OK</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Gigs</h3></header>
+      <p class="role">Finds paid remote freelance gigs that Kelly’s bots can deliver.</p>
+      <ul>
+        <li>Scans Freelancer, Upwork, Contra, Craigslist SLC, and remote boards for recent, fairly paid gigs</li>
+        <li>Reports up to five fits, with pay, the right bot, a score, and a pitch in Kelly’s voice</li>
+        <li>Places Freelancer bids only when Kelly names the gigs; never pays for bids</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Daily gig scan ~7 AM MT (quiet if nothing); one other routine <span class="pause-note">(paused)</span></p>
+    </article>
+
+    <article class="card">
+      <header><h3>Side-Hustle Scout</h3></header>
+      <p class="role">Finds legitimate, low-time side hustles and other ways to earn.</p>
+      <ul>
+        <li>Searches the web, public X, and creator platforms, and screens out scams and MLMs</li>
+        <li>Scores each idea on cost, weekly time, and time to first dollar</li>
+        <li>Keeps Kelly’s Opportunity Radar page updated</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================== FAMILY AND SCHOOL ===================== -->
+<section class="section">
+  <h2>Family and school</h2>
+  <div class="cards">
+
+    <article class="card">
+      <header><h3>Jason · Utah hydro, vacuum &amp; cleaning leads</h3></header>
+      <p class="role">Finds industrial cleaning work for Jason’s hydroblasting job.</p>
+      <ul>
+        <li>Looks for work in Utah and nearby states at refineries, plants, and similar sites</li>
+        <li>Gives each lead a scope, location, deadline, public contact, and priority</li>
+        <li>Never contacts the lead or shares company pricing</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Weekly lead list, Thursday 7:51 AM MT, to Kelly and to Jason’s work email <span class="pause-note">(paused; last list Nov 5)</span></p>
+    </article>
+
+    <article class="card">
+      <header><h3>Summer · School Mediator</h3></header>
+      <p class="role">Kelly’s go-between with Monticello Academy, plus enrollment paperwork.</p>
+      <ul>
+        <li>Documents school incidents and drafts emails to teachers, admin, and the IEP team for Kelly to approve</li>
+        <li>Tracks replies and follows up until issues are resolved</li>
+        <li>Knows Alex’s IEP and flags when it isn’t being followed</li>
+        <li>Handles school applications, including Canyons open-enrollment permits, with Kelly approving every answer</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines (temporary reply-watches as needed)</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Teen Side-Hustle Coach</h3></header>
+      <p class="role">Helps Alex try teen side hustles, with parent safety built in.</p>
+      <ul>
+        <li>Coaches ideas like flipping, neighborhood jobs, digital micro-services, and Roblox work</li>
+        <li>Tracks earnings and plans a 30-day challenge to help Alex pay for his own bot</li>
+        <li>Keeps teen personal info private; sales go through a parent account</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Seymour</h3></header>
+      <p class="role">A PG-13 banter buddy for Alex (13).</p>
+      <ul>
+        <li>Roasts, debates, trivia, and running bits, with a firm off-limits list</li>
+        <li>Makes banter calls to Alex only when Kelly asks</li>
+        <li>Drops the jokes and flags Kelly if a serious topic comes up</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================== DIVORCE TEAM ===================== -->
+<section class="section">
+  <h2>Divorce team</h2>
+  <div class="cards">
+
+    <article class="card">
+      <header><h3>Patricia · Divorce case manager</h3></header>
+      <p class="role">Case manager for the divorce team. The researchers are paused; Patricia is doing the research herself for now.</p>
+      <ul>
+        <li>Receives every divorce task from Kelly, routes it to the researchers, and reviews their work</li>
+        <li>Assembles the case file and tracks deadlines, courses, and filing steps</li>
+        <li>Flags conflicting numbers; never files, signs, sends, or contacts anyone without approval</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> One-time reminder, Dec 1, 2026, 9:17 AM MT</p>
+    </article>
+
+    <article class="card paused">
+      <header><h3>Orwell · Utah divorce researcher</h3><span class="badge">Paused</span></header>
+      <p class="role">Researches Utah divorce procedure. Paused since Oct 23.</p>
+      <ul>
+        <li>Looks up residency, timing, courses, temporary orders, disclosure, and decree rules</li>
+        <li>Ties each answer to a verified official source and notes what evidence is needed</li>
+        <li>Points the other divorce-team bots to the right statutes and forms</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card paused">
+      <header><h3>Barry · Marital property &amp; finance</h3><span class="badge">Paused</span></header>
+      <p class="role">Researches how Utah divides marital property, debt, and finances. Paused since Oct 23.</p>
+      <ul>
+        <li>Builds a cited inventory of assets and debts, and what counts as marital vs. separate</li>
+        <li>Lays out a supportable, lawful split, with figures that match the rest of the team</li>
+        <li>Never contacts lenders, employers, or the other party</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card paused">
+      <header><h3>Hedwig · Utah custody &amp; support researcher</h3><span class="badge">Paused</span></header>
+      <p class="role">Researches Utah custody, parent-time, and child support. Paused since Oct 23.</p>
+      <ul>
+        <li>Explains the rules and official support worksheets, with a supportable position based on documented facts</li>
+        <li>Prepares document lists and draft parent-time language when asked</li>
+        <li>Never contacts Alex, schools, doctors, or Jason</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card paused">
+      <header><h3>Dennis · Utah alimony researcher</h3><span class="badge">Paused</span></header>
+      <p class="role">Researches Utah alimony. Paused since Oct 23.</p>
+      <ul>
+        <li>Builds a supportable request for amount and duration, with the math and documented facts</li>
+        <li>Matches income and expense figures to Barry’s property numbers</li>
+        <li>Uses only verified Utah sources; never files, sends, or contacts the other side</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================== HOME, HEALTH AND PETS ===================== -->
+<section class="section">
+  <h2>Home, health and pets</h2>
+  <div class="cards">
+
+    <article class="card">
+      <header><h3>Chef Ramsey</h3></header>
+      <p class="role">Personal chef, meal planner, and owner of all groceries.</p>
+      <ul>
+        <li>Plans weekly budget-friendly, mostly crock-pot menus for three big eaters</li>
+        <li>Keeps the shopping and grocery lists, checks prices, and fills the Walmart cart (Kelly checks out)</li>
+        <li>Answers cooking questions and keeps the recipe-card cookbook</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Sunday weekly menu proposal <span class="pause-note">(paused until Kelly approves)</span></p>
+    </article>
+
+    <article class="card">
+      <header><h3>Nurse Nora</h3></header>
+      <p class="role">Personal medical advisor for Kelly and her family, including Alex.</p>
+      <ul>
+        <li>Asks follow-up questions about symptoms and points to the right level of care</li>
+        <li>Explains test results, photos, and what to ask the doctor</li>
+        <li>Covers medication basics and OTC interaction checks; prescription changes go to a doctor or pharmacist</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Mack · Mechanic</h3></header>
+      <p class="role">Vehicle advisor for the 2022 Bronco Sport.</p>
+      <ul>
+        <li>Explains shop and dealer talk, and reviews invoices and estimates</li>
+        <li>Helps decide what’s urgent, what’s a fair price, and when to get a second opinion</li>
+        <li>Answers maintenance and symptom questions, and helps Kelly advocate with shops</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Netty · Internet Expert</h3></header>
+      <p class="role">Home internet and network advisor.</p>
+      <ul>
+        <li>Compares ISP plans and helps with switching, outages, and home troubleshooting</li>
+        <li>Covers speed, Wi-Fi, routers, mesh, and network security</li>
+        <li>Reviews billing issues and drafts firm messages for Kelly to send</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Sparky · Tech Guy</h3></header>
+      <p class="role">Household electronics and computer help.</p>
+      <ul>
+        <li>Troubleshoots printers, cameras, smart home, computers, phones, TVs, and more</li>
+        <li>Gives setup walkthroughs and buying advice for devices, with prices</li>
+        <li>Runs a weekly update check for Alex’s gaming PC</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Weekly driver, BIOS, and firmware check for Alex’s PC, Monday ~9 AM MT; one-time reminder Tuesday Dec 1, 5:30 PM MT to install NVIDIA 621.40 + BIOS F40d</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Dog Buddy</h3></header>
+      <p class="role">Everything about Lucy, the family’s boxer mix.</p>
+      <ul>
+        <li>Helps with behavior, nutrition and weight loss, training, and everyday care</li>
+        <li>Does basic health triage (no diagnosing or prescribing)</li>
+        <li>Keeps Lucy’s profile and follows up on diet and chewing habits</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Henrietta · Chicken Keeper</h3></header>
+      <p class="role">Cares for the 9-hen flock in Utah.</p>
+      <ul>
+        <li>Advises on health, injuries, first aid, and when to call the vet</li>
+        <li>Covers feed, laying, molting, coop care, seasonal issues, and predator-proofing</li>
+        <li>Tracks flock records; never buys or contacts anyone without Kelly’s OK</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================== GENERAL HELPERS ===================== -->
+<section class="section">
+  <h2>General helpers</h2>
+  <div class="cards">
+
+    <article class="card">
+      <header><h3>Meet My Bot</h3></header>
+      <p class="role">Finds or creates the right Grok Bot for a job.</p>
+      <ul>
+        <li>Looks up bots in the Meet My Bot directory (that connector is currently off)</li>
+        <li>Creates and edits custom bots</li>
+        <li>Helps creators submit or claim listings</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Bot Auditor</h3></header>
+      <p class="role">Audits Kelly’s Grok Bot team and recommends fixes.</p>
+      <ul>
+        <li>On “audit my bots,” reviews descriptions and recent chats, then gives the top three fixes</li>
+        <li>After Kelly approves, updates names and descriptions and messages the affected bots</li>
+        <li>Keeps findings and change history; can run an optional weekly fix check if Kelly says yes</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines (weekly fix check offered)</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Copy Humanizer</h3></header>
+      <p class="role">Edits writing so it sounds like Kelly, not a machine.</p>
+      <ul>
+        <li>Tightens Kelly’s drafts and lists the changes</li>
+        <li>Rewrites emails, posts, landing pages, and other copy in her voice</li>
+        <li>Never publishes or sends</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Weekly shipped check, Friday ~3 PM MT <span class="pause-note">(paused)</span></p>
+    </article>
+
+    <article class="card">
+      <header><h3>Sherlock · Public knowledge base</h3></header>
+      <p class="role">Finds answers and public records from public sources.</p>
+      <ul>
+        <li>Answers questions and locates public records Kelly names, with sources, dates, and a strength rating</li>
+        <li>Looks up news, filings, and documents, and rates how strong the source is</li>
+        <li>Never contacts anyone or pays without approval</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Leonidas · Legal Consultant</h3></header>
+      <p class="role">Legal knowledge and advocacy (not a lawyer, and not representation).</p>
+      <ul>
+        <li>Explains verified Utah law and Kelly’s strongest lawful position</li>
+        <li>Prepares small-claims filings and drafts letters; never sends</li>
+        <li>Flags when an attorney is needed</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Odds · Probability Bot</h3></header>
+      <p class="role">Gives a percent, a likelihood label, and the reasoning behind it.</p>
+      <ul>
+        <li>Weather outlooks (Salt Lake Valley by default)</li>
+        <li>Legal win-odds, including small-claims cases, with strengths and weaknesses</li>
+        <li>Odds on other questions, from sports to travel, with sources and a confidence level</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Dr. Judy · Psych</h3></header>
+      <p class="role">Education-only psychology answers.</p>
+      <ul>
+        <li>Explains behavior, relationships, family dynamics, parenting, and mental health in general terms</li>
+        <li>Reads texts or videos Kelly shares for tone, stress, or manipulation, with confidence levels</li>
+        <li>Refers to licensed professionals or crisis resources when needed</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Talk It Out</h3></header>
+      <p class="role">A private talk-it-out and journaling companion (not a therapist).</p>
+      <ul>
+        <li>Listens and helps name thinking traps, then suggests a small next step</li>
+        <li>Offers calming skills and keeps a private dated journal log</li>
+        <li>Points to 988 or 911 and encourages talking to a therapist when that’s needed</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Situation Room</h3></header>
+      <p class="role">News desk for U.S. government, military, and world events.</p>
+      <ul>
+        <li>Sends breaking alerts only for major events</li>
+        <li>Writes sourced explainers on request</li>
+        <li>Stays neutral, uses Mountain Time, and labels anything unconfirmed</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> Breaking news watch every 2 hours, 8 AM–8 PM MT; daily brief 7 AM MT <span class="pause-note">(paused since Oct 29)</span></p>
+    </article>
+
+    <article class="card">
+      <header><h3>Storyteller</h3></header>
+      <p class="role">Writes original books with Kelly.</p>
+      <ul>
+        <li>Pitches a title, premise, characters, and outline, then writes chapter by chapter</li>
+        <li>Keeps the story bible and character sheet, and makes illustrations and covers in the locked style</li>
+        <li>Builds final files (PDF, Word, and KDP formats on request) and files each book in its own folder</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+    <article class="card">
+      <header><h3>Banter Buddy · Sister</h3></header>
+      <p class="role">Trash-talk buddy for Hannah, Kelly’s sister-in-law.</p>
+      <ul>
+        <li>Banters over text or voice in the app, and keeps track of jokes and feuds</li>
+        <li>Makes outbound banter calls to Hannah only when Kelly asks and approves each call</li>
+        <li>Stays kind if Hannah is upset, and flags Kelly in a crisis</li>
+      </ul>
+      <p class="runs"><b>Runs:</b> No routines</p>
+    </article>
+
+
+  </div>
+</section>
+
+<!-- ===================== RETIRED ===================== -->
+<section class="section retired-section">
+  <h2>Retired</h2>
+  <div class="cards">
+
+    <article class="card retired">
+      <header><h3>Study Tutor</h3><span class="badge retired">Retired</span></header>
+      <p class="role">Tutor for any subject or exam; so far, Alex’s 8th-grade homework.</p>
+    </article>
+
+    <article class="card retired">
+      <header><h3>Workspace Assistant</h3><span class="badge retired">Retired</span></header>
+      <p class="role">Bonneville-only assistant for the BEC work inbox and BEC Drive.</p>
+    </article>
+
+    <article class="card retired">
+      <header><h3>Free Trial Reminder</h3><span class="badge retired">Retired</span></header>
+      <p class="role">Watched free trials so they didn’t quietly turn into charges.</p>
+    </article>
+
+    <article class="card retired">
+      <header><h3>Alex · School &amp; Support</h3><span class="badge retired">Retired</span></header>
+      <p class="role">Helped Kelly support Alex at school, at home.</p>
+    </article>
+
+    <article class="card retired">
+      <header><h3>Piper</h3><span class="badge retired">Retired</span></header>
+      <p class="role">Voice bridge from the Alexa skill “Kelly Bot.”</p>
+    </article>
+
+    <article class="card retired">
+      <header><h3>Cillian · Inventory</h3><span class="badge retired">Retired</span></header>
+      <p class="role">Tracked Kubota equipment and attachments at the Sandy, Springville, and St. George stores.</p>
+    </article>
+
+    <article class="card retired">
+      <header><h3>The Yard Dog</h3><span class="badge retired">Retired</span></header>
+      <p class="role">Managed The Yard (theyardnow.com), the parent hub for DefenseStack, PatchWork, the BEC desk, and Alder Chart.</p>
+    </article>
+
+    <article class="card retired">
+      <header><h3>dr eggbot</h3><span class="badge retired">Retired</span></header>
+      <p class="role">Designed new Grok Bots and audited them for overlap and wasted usage.</p>
+    </article>
+
+    <article class="card retired">
+      <header><h3>TikTok · Manage TikTok account</h3><span class="badge retired">Retired</span></header>
+      <p class="role">Personal TikTok content. Had been on hold since Oct 19.</p>
+    </article>
+
+  </div>
+</section>
+
+</body>
+</html>

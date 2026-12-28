@@ -1,0 +1,523 @@
+22 mounted:K7968,K7966 | A=U17-5 | B=KBCAZ26CVS3B10779 | C=Springville | D=NORTH LOT | E=SLATE BUILDING | G=K7966, K7968-1005 | I=SOLD
+23 mounted:K7966 | A=U17-5 | B=KBCAZ26CAS3B10797 | C=Springville | D=HILL | E=SIGNATURE POOLS | G=K7966 | I=SOLD DAVE:SIGNATURE POOLS
+427 K7877 | A=K7877-2007 | B=1.0 | C=Sandy | F=SURU by Mike D
+473 mounted:K7441,K7402,K7405 | A=KX080 | B=KBCDZ85CKS3G12723 | C=Sandy | D=Front Lot  | E=Discount Rental | G=DCU6770-4677205986, K7402-2001 , K7405-2000, K7441-2001 | N=2025-10-16
+486 mounted:K7970,K7966 | A=KX018-4R1 | B=KBCGF15CPSZE48592 | C=Sandy  | D=Front Lot | E=WESTERN MEADOWS | F=Submitted to KTC | G=K7966-1014 , HK01-3-31976, K7970-2000 | K=2025-07-10 | M=True
+487 mounted:K7970,K7966 | A=KX018-4R1 | B=KBCGF15CVSZD48580 | C=Sandy  | D=Front Lot | E=WESTERN MEADOWS | F=Submitted to KTC | G=K7966-1013, HK01-3- 31974 , K7970-2002 | K=2025-07-10 | M=True
+488 mounted:K7910,K7870 | A=KX040-5R3T | B=KBCDZ18CHS3D13065 | C=Sandy | D=Front Lot | E=Wuenschel Concrete - 16585 | F=Sold Not delivered | G=K7870-3008 , K7910-2009 | I=K7870-3008, K7910-2009,  | K=2025-12-17 | M=False
+489 mounted:K7910,K7875,K7870 | A=KX040-5R3A | B=KBCDZ18CHS3B11911 | C=Sandy | D=Front Display | E=BIG TREE FARM (CASH - SOLD) | F=Sold Not delivered | G=K7870-3002, K7910-2006, K7875-3004 | K=2025-06-18 | M=True
+490 mounted:K7937,K7915 | A=KX057-5R3A | B=KBCDZ37CVS3C22483 | C=Sandy | D=Front Lot  | E=CR PETERSON | G=7/09/2025   K7915-2001 , K7937-2000 | K=2025-07-10 | M=True
+498 mounted:K7919 | A=KX057-5R3A | B=KBCDZ37CHS3D22717 | C=Sandy | D=Front Lot  | E=WESTERN IMPLEMENT | G=6/18/2025, K7919-101 | K=2025-06-23 | M=True
+501 mounted:K7937,K7915 | A=KX057-5R3A | B=KBCDZ37CJS3D22631 | C=Sandy | D=Front Lot | E=Dealer transfer to AG Equipment  | F=Waiting items to complete sale  | G=7/09/2025   K7915-2002 , K7937-3001 | K=2025-07-10 | M=False
+507 K7875 | A=K7875-3000 | B=1.0 | E=SilverHawk Enterprises 12/12 | G=K7919-101
+508 K7919 | A=K7919-3001 | B=0.0 | C=DIP POOLS 
+509 K7918 | A=K7918-2000 | B=1.0 | C=DIP POOLS
+510 K7874 | A=K7874-1002 | B=1.0 | C=Jess sold 8/13
+511 K7875 | A=K7875-1046 | B=0.0 | C=SOLD: AF LANDSCAPE 
+515 K7922 | A=K7922-104 | B=1.0 | C=SOLD: BOSS CON. BY: RUSS P. 
+517 K7970 | A=K7970 | B=K7970- 1002 | C=0.0 | D=SOLD: SALT LAKE EXCAVATING BY: MIKE J. 
+563 K7969 | A=K7969 | B=16" Trenching KX018 , U17  | C=On sold machine
+564 K7978 | A=K7978 | B=18'' Trenching U27 | C=On sold machine
+565 K7919 | A=K7919 | B=24'' KX057, U55 | C=Sold to Westside Equip - Randy
+566 K7426 | A=K7426 | B=18'' | C=On sold machine
+567 K7426 | A=K7426 | B=18'' | C=On sold machine
+579 K7426 | A=K7426 | B=18'' | C=On sold machine
+580 K7426 | A=K7426 | B=18'' | C=On sold machine
+581 K7967 | A=K7967 | B=9'' Trenching KX18, U27 | C=On sold machine
+582 K7872 | A=K7872 | B=12" Trenching Bucket KX033, KX040, U35 | C=Sold to Onsite - Randy
+583 K7872 | A=K7872 | B=12" Trenching Bucket KX033, KX040, U35 | C=On sold machine
+601 K7877 | A=K7877 | B=K7877-102 | C=Randy took 1/14    SO-14885
+623 K7872 | A=K7872 12" Trenching Bucket        | B=K7872-110 | C=Jess sold to Rycore
+636 K7915 | A=K7915 | B=K7915-103 | C=Sold to Falling Waters Landscaping - Kenny
+640 K7917 | A=K7917 | C=Sold to Westside Equipment - Randy
+647 K7966 | A=K7966 | B=K7966-101 | C=Sold to MP lawncare - Jess
+648 K7970 | A=K7970 | B=K7970-101 | C=MTN MOD SO#7751
+653 K7968 | A=K7968 | B=K7968-1001 | C=Committed in Inventory
+654 K7970 | A=K7970 | B=18'' Bucket	 | C=Committed in Inventory
+655 K7872 | A=K7872 | B=K7872-110 | C=Committed in Inventory
+658 K7877 | A=K7877 | B=K7877-107 | C=Sold to Treehouse investments 
+660 K7917 | A=K7917 | B="12'' KX057, U55 | C=Falling Waters landscaping - Kenny
+661 K7917 | A=K7917 | B="12'' KX057, U55 | C=Westside Equipment - Randy
+662 K7917 | A=K7917 | B="12'' KX057, U55 | C=Bone Trucking	- Russ
+664 K7918 | A=K7918 | B=18" Trenching Bucket U55, KX057	 | C=Westside Equipment - Randy
+665 K7918 | B=K7918-1000 | C=we owe/ delivered Bone trucking 
+666 K7918 | B=K7918-1001 | C=we owe/ delivered  Westside 
+667 K7917 | A=K7917 | B=K7917-1002 | C=Sold to Leading Tech - Randy
+668 K7917 | A=K7917 | B=K7917-1000 | C=Sold to Westside Equip - Randy
+669 K7917 | A=K7917 | B=K7917-1001 | C=Sold to Westside Equip - Randy
+672 K7917 | A=K7917 | B=K7917-1004 | C=Sold to Hope River Ranch - Randy
+675 K7875 | A=K7875 | B=K7875-1001 | C=Sold to Elite Landscape - Randy
+678 K7918 | A=K7918 | B=K7918-1002 | C=Sold to Westside Equipment - Randy
+679 K7872 | A=K7872-1004 | B=1.0 | C=dave took for Prime pools SO15122
+680 K7877 | A=K7877-105 | B=1.0 | C=Dave took 3/12 Prime pools SO-15122
+682 K7910 | A=K7910 | B=K7910-1008 | C=Installed on KX30 by Brendon
+683 K7870 | A=K7870 | B=K7870-1003 | C=Installed on KX30 by Brendon
+684 K7872 | A=K7872 | B=K7872-1002 | C=Jess sold
+685 K7872 | A=K7872 | B=K7872-1003 | C=Installed by AJ
+686 K7875 | A=K7875 | B=K7875-1009 | C=Sold by Kenny
+687 K7877 | A=K7877 | B=K7877-100 | C=Sold by Jess
+688 K7877 | A=K7877 | B=K7877-108 | C=Sold by Jess
+689 K7917 | A=K7917 | B=K7917-1003 | C=Dallon took 
+690 K7919 | A=K7919 | B=K7919-102 | C=Sold by Jess
+694 K7875 | A=K7875 | B=K7875-1023 | C=Installed on KX30 by Brendon
+695 K7872 | A=K7872 | B=K7872-1012 | C=Sold PR Fusion LLC - Kenny
+696 K7870 | A=K7870 | B=K7870-1004 | C=Sold to Patriot Rentals - Mike J
+697 K7910 | A=K7910 | B=K7910-100 | C=Sold to Patriot Rentals - Mike J
+698 K7875 | A=K7875 | B=K7875-1004 | C=Sold to Patriot Rentals - Mike J
+701 K7970 | A=K7970 | B=155161.0 | C=SOLD: DIAMOND PROPERTY BY: DAVE A **WE OWE**
+702 K7874 | A=K7874 | B=K7874-1000 | C=Sold to Dixie Power - Rus
+706 K7967 | A=K7967-1005 | B=1.0 | C=SOLD: TKL AG BY: RUS P. 
+707 K7917 | A=K7917-2006 | B=0.0 | C=Mike sold to big bear 6/27
+709 K7967 | A=K7967-3000 | B=1.0 | C=Jess sold 7/17 to sod ripper
+710 K7877 | A=K7877 | B=K7877-103 | C=1.0 | D=BEC RENTAL FLEET 4.15.25
+711 K7917 | A=K7917-1002 | B=1.0 | C=SOLD: DON VANDYKE BY: DAVE A.
+712 K7872 | A=K7872-1035 | B=1.0 | C=Sold to AF Landscape - Dave A
+714 K7967 | A=K7967-1001 | B=1.0 | C=Utah Lawn Care - Kenny
+716 K7968 | A=K7968-1002 | B=1.0 | C=Utah Lawn Care - Kenny
+717 K7968 | A=K7968-1003 | B=1.0 | C=Salt Lake Excavating - Mike J
+719 K7917 | A=K7917-2004 | B=1.0 | C=SOLD: REAPER EXCAVATION BY: KENNY
+731 K7970 | A=K7970-1003 | B=1003.0 | D=RUSS SOLD: WESTERN MEADOWS
+732 K7969 | A=K7969-1005 | B=1005.0 | D=RUSS SOLD: WESTERN MEADOWS
+733 K7872 | A=K7872-1038 | B=1.0 | C=Jess sold to rivers concrete 7/9
+735 K7919 | A=K7919-2003 | B=1.0 | C=Jess sold 7/16 | D=WESTSIDE MECHANICAL | K=False
+743 K7976 | A=K7976 | B=12'' | D=2025-03-10 | E=Rus | G=Lynn Bratt | I=Russ Delivered 3/31/25 
+744 K7426 | A=K7426 | B=18'' | D=2025-03-28 | E=Russ  | G=Holy Oak X LLC  | I=Russ Delivered 3/31/25
+745 K7872 | A=K7872-1011 | B=1.0 | C=converted to rental
+746 K7870 | A=sold- wasatch equipment  | B=K7870-1001 | C=1.0
+748 K7910 | A=K7910-1012 | B=0.0 | C=sold: wasatch Equipment
+750 K7768 | A=K7768 | B=12'' Pin on Bucket  | D=2025-03-26 | E=David A  | G=WASATCH HOME REAL ESTATE 
+751 K7874 | A=K7874 | B=18'' Trenching Bucket | D=2025-03-12 | E=Randy | G=Elite Landscape  | I=by the front fence
+752 K7877 | A=K7877 | B=30'' KX040 (TOOK BUCKET)  | D=2026-03-27 | E=David A  | G=Wasatch Equipment rental | I=RETURNED LOANER BUCKET 4/10/2025
+755 K7967 | A=K7967 | B=K7967-1003 | C=SPRINGVILLE  | D=SOLD TO CHERRY BROTHER BY DAVE ANDERSON
+756 K7970 | A=K7970 | B=18'' Bucket (BUCKET ARRIVED 4/11)  | D=2025-03-21 | E=Mike J  | G=Salt Lake Exc  | I=They have loaner 16'' bucket while we are waiting for theirs.  | K=delivered 4/16
+757 K7875 | A=K7875 | B=18'' Trenching Bucket | D=2025-01-27 | E=Rus | G=Dixie Power  | I=Delivered 4-15
+762 K7426 | A=K7426-1000 | B=0.0 | C=SOLD: DIRECT CURRENT SALESMAN MIKE D 
+763 K7919 | A=K7919-100 | B=0.0 | C=SOLD : WHOLESALE LANDSCAPE SALESMAN JESS
+764 K7877 | A=K7877-1003 | B=0.0 | C=SOLD: RIVERS CONCRETE SALESMAN JESS
+768 K7976 | A=K7976 | B=12" TB  | D=2025-05-21 | E=Randy A  | G=Pyramids Construction  | I=U27 45282 | K=Delvered 5-29-25 by Randy. No Fastfield
+771 K7874 | A=K7874A | B=18" TB Bucket  | D=2025-05-29 | E=Chris W | G=Western Autowash Systems  | I=KX040 47280 | K=Had and Chris W took with unit. 
+774 K7441 | A=K7441-100 | B=1.0 | C=sold to JL concrete by dave a.
+777 K7429 | A=K7429-1001 | B=1.0 | C=iRENT 6/12
+780 K7872 | A=K7872-1015 | B=1.0 | C=Mike d took 6/11 for SN: 14614
+784 K7872 | A=K7872 | B=12"  TB  | D=2025-06-09 | E=CHRIS W  | G=Tom Skinner | I=12'' TB Unit deliver with out TB- it was in Sandy unit in STG.  | K=Tranfered to STG 6-11-25 delivered?? 
+786 K7872 | A=K7872 | B=12'' TB  | D=2025-06-11 | E=Chris W  | G=Red Rock Rentals  | I=Need to take from Sandy to fulfil.  | K=Chris Delivered. 
+788 mounted:RIPPER | A=30: WB  | B=30" GRADING BUCKET | D=2025-04-29 | E=MIKE J. | G=SOD RIPPER | I=U17  30'' WB  grading build bucket | K=ARRIVED 6/12/25 - Delviered??  | L=Kenny Delivered 
+790 K7427 | A=K7427-2000 | B=0.0 | C=SOLD BY RUS
+794 K7872 | A=K7872 | B=EA35 | C=Post Hole augar  | E=GEO-30020 | F=CHRIS W  | H=Tom Skinner | L=Delivered 
+798 K7968 | A=k7968-1008 | B=1.0 | C=SOLD TO: BRICK HOUSE PRO.
+799 K7966 | A=K7966-1010 | B=1.0 | C=SOLD TO: BRICK HOUSE PRO.
+801 K7919 | A=K7919-2004 | B=0.0 | C=SOLD: VOLT LAWNS 
+802 K7919 | A=K7919-2001 | B=0.0 | C=CONVERTED TO RENTAL K7919-2001-R72
+807 K7919 | A=K7919-2002 | B=0.0 | C=SOLD: HANDYMAN BAM
+814 K7877 | A=K7877-2006 | B=0.0 | C=sold: redden studios 
+829 K7922 | A=K7922 | B=36" Bucket -  | D=2025-07-07 | E=Randy  | G=Volt  | I=36"  | K=5 on order waiting arrival  | L=Delivered 8/7/25 by Randy
+839 K7426 | A=K7426 | B=K7426-1003 | C=1.0
+861 K7919 | B=K7919 | C=24"" 57 GB Bucket  | D=2025-08-20 | E=Rus  | F=Kelly Wright  | G=KX057 | H=ordered 8-20-25 | I=Delivered week of 9/5
+864 K7877 | B=K7877-3001 | C=1.0 | D=sold to rugged oak landscaping 
+866 K7426 | B=K7426-1003 | C=1.0 | D=Katco Construction SO# 8307
+890 K7427 | A=K7427 | B=24'' TB | C=2025-09-30 | E=North Ogden City  | F=KX080 SN#10795 | H=Arrived 10/7
+990 mounted:K7969,K7966 | G=K7966, K7969 | I= 
+991 mounted:K7969,K7966 | A=KBCU0173KK3H31855 | B=Springville | C=SOLD | G=K7969, K7966 | H=Key in bag | I=David A sold Stratton Bratt 2/5/2020 | K=2019-11-15 | L=2020-02-05
+996 mounted:K7969,K7966 | A=KBCAZ24CLM3M54456 | B=Sandy | C=Sandy | G=K7969, K7966 | H=Key in bag | I=Nick took to Sandy for PDI | K=2022-05-26 | L=2022-05-27
+998 mounted:K7970,K7966 | A=KBCAZ24CHN3A54676 | B=Springville | C=SOLD | G= K7966, K7970 | H=Key in bag | I=David sold Karl Kuhni 21453 | K=2022-06-08 | L=2022-06-29
+1002 mounted:K7969,K7966 | A=KBCAZ24CJN3D55487 | B=Springville | C=Rental | G=K7969, K7966 | H=Key in bag | I=Moved to rental 11/2022 | K=2022-10-21 | L=2022-11-01
+1003 mounted:K7969,K7966 | A=KBCAZ24CKN3H56276 | B=Springville | C=SOLD | G=K7969, K7966 | H=Key in bag | I=(imei: 352834102742679) Natl Acct HD-92977 | K=2022-10-21 | L=2023-03-17
+1004 mounted:K7969,K7966 | A=KBCAZ24CAN3L57371 | B=Springville | C=HOLD | G=K7969, K7966, Telematics, Travel alarm | H=Key in bag | I=Natl Acct HD-98973 | K=2023-02-27 | L=2023-07-21
+1005 mounted:K7969,K7966 | A=KBCAZ24CVP3A57799 | B=Springville | C=transfer | G=K7969, K7966 | H=Key in bag | I=transfer Berks Tractor | K=2023-03-27 | L=2023-05-17
+1006 mounted:K7969,K7966 | A=KBCAZ24CPP3A57800 | B=Springville | C=SOLD | G=K7969, K7966 light kit thumb breaker | H=Key in bag | I=Rus sold Ride w/ Respect | K=2023-03-27 | L=2023-09-23
+1007 mounted:K7969,K7966 | A=KBCAZ24CJP3A57797 | B=Springville | C=HOLD | G=K7969, K7966 (Amulet) | H=Key in bag | I=Skip sold Utah County | K=2023-03-27 | L=2023-06-01
+1008 mounted:K7968,K7966 | A=KBCAZ24CCP3D58709 | B=Springville | C=HOLD | G=K7968, K7966 | H=Key in bag | I=Skip sold DNR | K=2023-04-21 | L=2023-08-18
+1009 mounted:K7968,K7966 | A=KBCAZ24CLP3D58883 | B=Springville | C=SOLD | G=K7968, K7966 | H=Key in bag | I=David sold Wasatch Equipment | K=2023-04-21 | L=2023-08-04
+1010 mounted:K7968,K7970,K7966 | A=KBCAZ24CTP3F59219 | B=Springville | C=SOLD | G=K7968, K7966 Amulet K7970 loose | H=Key in bag | I=David sold Wasatach Equip | K=2023-08-09 | L=2023-09-28
+1011 mounted:K7968,K7970,K7966 | A=KBCAZ24CCP3F59221 | B=Springville | C=SOLD | G=K7966, K7968, K7970 | H=Key in bag | I=Mike Canyon Const | K=2023-08-09 | L=2024-05-06
+1012 mounted:K7968,K7966 | A=KBCAZ24CTP3F59222 | B=Springville | C=SOLD | G=K7966, K7968 | H=Key in bag | I=Mike sold Patco | K=2023-08-09 | L=2024-05-06
+1014 mounted:K7969,K7966 | G=K7966, K7969
+1016 mounted:K7969 | A=44345.0 | B=Springville | C=SOLD | G=K7969 no coupler | H=Key in bag | I=Transferred to Rental fleet Mike took for customer 9/21/18
+1017 mounted:K7969 | A=44431.0 | B=Springville | C=SOLD | G=K7969 no coupler | H=Key in bag | I=Brian sold 9/21/18
+1018 mounted:K7969,K7966 | A=44374.0 | B=Springville | C=SOLD | G=K7969, K7966 | H=Key in bag | I=Rus sold 12-21-2018
+1019 mounted:K7966 | A=44376.0 | B=Springville | C=SOLD | G= K7966 | H=Key in bag | I=Adam Sold 1/2/2019
+1020 mounted:K7966 | A=44940.0 | B=Springville | C=SOLD | G=K7966 | H=Key in bag | I=Transferred to Sandy for Thumb install 5/20/19 Randy has sold
+1021 mounted:K7969,K7966 | A=44941.0 | B=Springville | C=SOLD | G=K7969, K7966 | H=Key in bag | I=Sold Dave S Connectionz Acquisition 6/20/19
+1022 mounted:K7969,K7966 | A=44945.0 | B=Springville | C=SOLD | G=K7969, K7966 | H=Key in bag | I=Rus sold Kyle Nebeker 9/20/19
+1023 mounted:K7969,K7966 | A=45080.0 | B=Springville | C=SOLD | G=K7969, K7966 | H=Key in bag | I=Dave S Sold McCrea Heating | K=2019-07-12 | L=2019-12-26
+1024 mounted:K7969,K7966 | A=45082.0 | B=Springville | C=Showroom | G=K7969, K7966 | H=Key in bag | K=2019-07-12
+1025 mounted:K7969,K7966 | A=45236.0 | B=Springville | C=Back lot | G=K7969, K7966 | H=Key in bag | I=Needs PDI | K=2019-09-07
+1026 mounted:K7969,K7966 | A=45240.0 | B=Springville | C=Back lot | G=K7969, K7966 | H=Key in bag | I=PDI in process 20570 | K=2019-09-07
+1027 mounted:K7969 | A=KBCK0184LKZE45264 | B=Springville | C=Back lot | G=K7969 | H=Key in bag | I=Needs PDI no bucket | K=2019-11-14
+1030 mounted:K7970,K7966 | A=KBCGF15CEMZJ46344 | B=Springville | C=SOLD | G=K7970, K7966 | H=Key in bag | I=Dave S sold Green Lawn Needs PDI  | K=2022-02-11 | L=2022-02-15
+1031 mounted:K7966 | A=KBCGF15CEMZK46430 | B=Springville | C=SOLD | G=K7966, K7907 | H=Key in bag | I=Dave sold Wasatch ER  | K=2022-02-15 | L=2022-02-18
+1032 mounted:K7966 | A=KBCGF15CJMZL46499 | B=Sandy | C=HOLD | G=K7966, K7907 | H=Key in bag | I=Rus sold Western Meadows sent to Sandy for Thumb | K=2022-04-05 | L=2022-04-07
+1033 mounted:K7966 | A=KBCGF15CCMZL46500 | B=Sandy | C=HOLD | G=K7966, K7907 | H=Key in bag | I=Dave S sold Sam Faber sent to Sandy for Thumb and PDI | K=2022-04-05 | L=2022-04-07
+1038 mounted:K7966 | A=KBCGF15CCPZA47314 | B=Springville | C=SOLD | G=K7966, K7907, Amulet | H=Key in bag | I=David sold Utah Lawn Care | K=2023-03-22 | L=2023-03-28
+1039 mounted:K7966 | A=KBCGF15CKPZA47312 | B=Springville | C=SOLD | G=K7966, K7907, Amulet | H=Key in bag | I=Rus sold Western Meadows | K=2023-03-24 | L=2023-03-29
+1040 mounted:K7968,K7966 | A=KBCGF15CAPZA47333 | B=Springville | C=HOLD | G=K7966, K7968 | H=Key in bag | I=Rus sold Alpha Hardscapes | K=2023-04-21 | L=2024-05-01
+1041 mounted:K7969,K7966 | A=KBCGF15CHPZA47335 | B=Springville | C=215.0 | G=K7969, K7966 | H=Key in bag | I=Comvert to rental transport to Sandy | K=2023-04-21 | L=2023-06-27
+1042 mounted:K7969,K7966 | A=KBCGF15CJNZM47253 | B=Springville | C=SOLD | G=K7969, K7966, Amulet | H=Key in bag | I=David sold Iron Hills Landscape | K=2023-04-27 | L=2023-04-28
+1043 mounted:K7966 | A=KBCGF15CKPZF47650 | B=Springville | C=SOLD | G=K7966, Amulet, DCU6700 | H=Key in bag | I=Kenny sold J&C PROPERTY | K=2023-08-30 | L=2023-12-13
+1044 mounted:K7968,K7966 | A=KBCGF15CCPZF47652 | B=Springville | C=SOLD | G=K7966, K7968, Amulet | H=Key in bag | I=David sold Garth Hebert | K=2023-08-30 | L=2024-04-09
+1045 mounted:K7968,K7966 | A=KBCGF15CPPZK47893 | B=Springville | C=SOLD | G=K7966, K7968, Amulet | H=Key in bag | I=Rus Western Meadows | K=2023-12-13 | L=2024-05-13
+1046 mounted:K7969,K7966 | A=KBCGF15CKPZJ47889 | B=Springville | C=SOLD | G=K7966, K7969, AMULET | H=Key in bag | I=Kenny Winsness | K=2023-12-13 | L=2024-06-26
+1053 mounted:K7910,K7875,K7870 | G=K7870, K7910, K7875
+1054 mounted:K7910,K7875,K7870 | A=12561.0 | B=Springville | C=Front lot | G=K7870, K7910, K7875 | H=Key in bag | K=2018-11-10
+1055 mounted:K7910,K7875,K7870 | A=10184.0 | B=Springville | C=front lot | G=K7870, K7875, K7910 | H=Key and bag missing | I=Adam sold Nate Walkingshaw 2/5/18 (try #3)
+1057 mounted:K7978,K7131 | G=K7130, K7131, K7978
+1058 mounted:K7978,K7976,K7131 | A=40318.0 | B=Springville | C=SOLD | G=K7130, K7131, K7978, K7976 | H=Key in bag | I=Back from Adam's demo unit is in Sandy as of 7/9/2018
+1060 mounted:K7976,K7131 | A=KBCGH12CCNZF43685 | B=Springville | C=SOLD | G=K7130, K7131, K7976 | H=Key in bag | I=Dave Sold ROC Homes | K=2022-10-21 | L=2022-10-27
+1061 mounted:K7978,K7976,K7131 | A=KBCGH12CTNZF43686 | B=Springville | C=SOLD | G=K7130, K7131, K7978, K7976 | H=Key in bag | I=Rus sold | K=2022-10-21 | L=2022-11-21
+1062 mounted:K7978,K7131 | A=KBCGH12CCNZK44069 | B=Springville | C=SOLD | G=K7130, K7131, K7978 | H=Key in bag | I=David sold Origional Creations | K=3/27/236 | L=2023-04-28
+1063 mounted:K7978,K7131 | A=KBCGH12CKNZK44070 | B=Springville | C=SOLD | G=K7130, K7131, K7978 | H=Key in bag | I=Skip sold Nebo School Dist | K=2023-03-27 | L=2023-05-19
+1064 mounted:K7131 | A=KBCGH12CVPZA44333 | B=Springville | C=Showroom | G=K7130, K7131 | H=Key in bag | I=Dealer transfer AVCO | K=2023-03-27 | L=2023-12-19
+1066 mounted:K7978,K7131 | A=KBCGH12CVPZC44662 | B=Springville | C=SOLD | G=K7130, K7131, K7978 | H=Key in bag | I=Rus sold rock canyon | K=2023-05-01 | L=2023-08-09
+1067 mounted:K7978,K7131 | A=KBCGH12CAPZF45028 | B=Springville | C=SOLD | G=K7130, K7131, K7978 | H=Key in bag | I=Rus sold Ely landscape | K=2023-08-30 | L=2024-02-01
+1068 mounted:K7978,K7131 | A=KBCGH12CLPZK45410 | B=Springville | C=SOLD | G=K7130, K7131, K7978 | H=Key in bag | I=David sold Cherry Brothers | K=2024-02-26 | L=2024-05-28
+1071 mounted:K7902,K7875,K7870 | G=K7870, K7902, K7875
+1072 mounted:K7910,K7875,K7870 | A=KBCCZ35CHL3M24712 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus sold Oscar Guerrero 4/9/21 | K=2021-04-16 | L=2021-04-12
+1073 mounted:K7910,K7875,K7870 | A=KBCCZ35CLM3B24784 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=National account Sunstate 3497526 | K=2021-05-06 | L=2021-05-19
+1074 mounted:K7910,K7875,K7870 | A=KBCCZ35CJM3A24744 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=National account Sunstate 3497527 | K=2021-05-06 | L=2021-05-19
+1075 mounted:K7902,K7875,K7872,K7870 | A=KBCCZ35CCN3M26093 | B=Springville | C=SOLD | G=K7870, K7902, K7875, K7872 | H=Key in bag | I=Rus sold Professional home solutions | K=2023-02-22 | L=2023-05-24
+1077 mounted:K7910,K7875,K7870 | G=K7870, K7910, K7875
+1078 mounted:K7910,K7875,K7870 | A=KBCGN12CCPZA40273 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Tony sold Suru rentals | K=2023-05-01 | L=2023-10-10
+1079 mounted:K7910,K7875,K7870 | A=KBCGN12CPPZC40422 | B=Springville | C=HOLD | G=K7870, K7910, K7875, DCU6700, K6704 | H=Key in bag | I=Eric Sold Patriot Rentals | K=2023-05-01 | L=2023-05-31
+1080 mounted:K7910,K7872,K7870 | A=KBCGN12CCPZA40282 | B=Sandy | C=Transfer | G=K7870, K7910, K7872 | H=Key in bag | I=Transfer to Sandy | K=2023-05-01 | L=2024-04-22
+1081 mounted:K7910,K7875,K7872,K7870 | A=KBCGN12CPPZA40284 | B=Springville | C=SOLD | G=K7870, K7910, 77700-13485 short K7875, K7872 | H=Key in bag | I=Mike sold H&H Concrete | K=2023-05-01 | L=2024-07-01
+1083 mounted:K7910,K7875,K7870 | A=29040.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Brian sold 5/25/18
+1084 mounted:K7910,K7875,K7870 | A=29041.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=needs PDI Vinnie took to Sandy YM070318-2
+1085 mounted:K7910,K7875,K7870 | A=29160.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Brian sold 7/12-18
+1086 mounted:K7910,K7875,K7870 | A=29174.0 | B=Springville | C=Rental | G=K7870, K7875, K7910 | H=Key in bag | I=moved to rental fleet
+1087 mounted:K7910,K7875,K7870 | A=29191.0 | B=Springville | C=Rental | G=K7870, K7875, K7910 | H=Key in bag | I=moved to rental fleet
+1088 mounted:K7910,K7875,K7870 | A=29199.0 | B=Springville | C=Rental | G=K7870, K7875, K7910 | H=Key in bag | I=moved to rental fleet
+1089 mounted:K7910,K7875,K7870 | A=29237.0 | B=Springville | C=Rental | G=K7870, K7875, K7910 | H=Key in bag | I=moved to rental fleet
+1090 mounted:K7910,K7875,K7870 | A=29258.0 | B=Springville | C=Rental | G=K7870, K7875, K7910 | H=Key in bag | I=moved to rental fleet
+1091 mounted:K7910,K7875,K7870 | A=29262.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Brian Sold to S&L 9/19/18
+1092 mounted:K7910,K7875,K7870 | A=29258.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Moved to Sandy inventory
+1093 mounted:K7910,K7875,K7870 | A=30024.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Adam Sold 5/21/2018
+1094 mounted:K7910,K7875,K7870 | A=30638.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Russ/Brian Sold to Steve Hanson 6/6/17
+1095 mounted:K7910,K7875,K7870 | A=30640.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Brian sold Waste and Water 6/5/19
+1096 mounted:K7910,K7875,K7870 | A=30805.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Sold to Razr Edge 06-21-18
+1097 mounted:K7910,K7875,K7870 | A=30828.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Rus sold 7/6/18 ABC
+1098 mounted:K7910,K7875,K7870 | A=30550.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Brian sold to WPI 
+1099 mounted:K7910,K7875,K7870 | A=29844.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Rus Sold Horseshoe Mt 10/8/18
+1100 mounted:K7910,K7870 | A=31961.0 | B=Springville | C=SOLD | G=K7870, K7910 | H=Key in bag | I=Sandy sold 11/28/18
+1101 mounted:K7910,K7875,K7870 | A=31978.0 | B=Springville | C=SOLD | G=K7870, K7875, K7910 | H=Key in bag | I=Randy sold Howe Rents 02/28/19
+1102 mounted:K7910,K7875,K7870 | A=32929.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=SOLD Randy 4/3/19 Ciderhouse Properties
+1103 mounted:K7910 | A=32938.0 | B=Springville | C=SOLD | G=K7910 | H=Key in bag | I=Dave A sold 5/10/2019 Curbside rentals
+1104 mounted:K7910,K7875,K7870 | A=32961.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=David A sold S&L Landscaping 5/21/19
+1105 mounted:K7910,K7870 | A=32963.0 | B=Springville | C=SOLD | G=K7870, K7910, K7876 | H=Key in bag | I=Brian sold Quality Sprinkler 5/14
+1106 mounted:K7910,K7875,K7870 | A=32967.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus Sold Tipton Landscape 6/19/19
+1108 mounted:K7910,K7875,K7870 | A=33297.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus Sold George (rick) Poulsen 6/20/19
+1109 mounted:K7910,K7875,K7870 | A=33300.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Sold Dave S Nite Scapes 6/21/19
+1110 mounted:K7910,K7875,K7870 | A=33025.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave Sold Patriot Rentals Park City 5/20/2019
+1111 mounted:K7910,K7875,K7870 | A=33044.0 | B=Springville | C=Rental | G=K7870, K7910, K7875 | H=Key in bag | I=Moved to Rental Fleet 6/6/19
+1112 mounted:K7910,K7875,K7870 | A=33045.0 | B=Springville | C=Rental | G=K7870, K7910, K7875 | H=Key in bag | I=Added to rental fleet 5/13/2019
+1113 mounted:K7910,K7875,K7870 | A=33048.0 | B=Springville | C=Rental | G=K7870, K7910, K7875 | H=Key in bag | I=Added to rental fleet 5/13/2019
+1114 mounted:K7910,K7870,K7874 | A=33249.0 | B=Springville | C=SOLD | G=K7870, K7910, K7874 | H=Key in bag | I=Brian Sold Pro Ex 5/14
+1115 mounted:K7910,K7875,K7870 | A=33239.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus Sold 4/15/19 K&P Concepts
+1116 mounted:K7910,K7875,K7870 | A=33242.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave S sold Wild Willie 5/23/19
+1117 mounted:K7910,K7875,K7870 | A=33250.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I= Dave S sold Wild Willie 5/31/19
+1118 mounted:K7910,K7875,K7870 | A=33273.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Sold Skip 06-07-19 Uinta WY
+1119 mounted:K7910,K7875,K7870 | A=33274.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=SOLD 6/7/19 Dave A Spencer Bratt / Wasatch Water features
+1120 mounted:K7910,K7875,K7870 | A=33279.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=PDI in process Dave S SOLD Kyle Schouten White Pine 6/5/19
+1121 mounted:K7910,K7875,K7870 | A=33405.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave S Sold KP Landscape install Radio 6/13/19
+1122 mounted:K7910,K7875,K7870 | A=33680.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Sold Dave S Phillips Development 6/18/19
+1123 mounted:K7910,K7875,K7870 | A=34022.0 | B=Sandy | C=RENTAL | G=K7870, K7910, K7875 | H=Key in bag | I=Transferred to rental fleet 9/24/18
+1124 mounted:K7910,K7875,K7870 | A=34328.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave S sold 8/15/19 Rollins Landscape
+1125 mounted:K7910,K7875,K7870 | A=34338.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus sold 8/13/19 Surge Electric
+1126 mounted:K7910,K7875,K7870 | A=34306.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Brian sold 7/12/19 Baldwin Sprinkler
+1127 mounted:K7910,K7875,K7870 | A=34312.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus Sold 7/16/2019 Cascade Concrete
+1128 mounted:K7910,K7875,K7870 | A=34564.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave S sold 10/3/2019 Aarons rentals
+1129 mounted:K7910,K7875,K7870 | A=34570.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus sold Horseshoe Mtn Hardware | K=2019-08-19 | L=2019-10-28
+1130 mounted:K7910,K7875,K7870 | A=KBCK0404CK3F34795 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Sold Dave A Frederico Landscaping w/ K7877 8/28/19
+1131 mounted:K7910,K7875,K7870 | A=KBCK0404PK3G34844 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus sold 12/04/2019 Horseshoe Mtn Hardware | K=2019-09-08 | L=2019-12-11
+1132 mounted:K7910,K7875,K7870 | A=KBCK0404PK3G34911 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Randy sold Tip's Leasing 12/19/19  | K=2019-09-03 | L=2019-12-20
+1133 mounted:K7910,K7875,K7870 | A=KBCK0404LK3H35133 | B=Springville | C=Front Lot | G=K7870, K7910, K7875 | H=Key in bag | K=2019-09-28
+1134 mounted:K7910,K7875,K7870 | A=KBCK0404LK3H35150 | B=Springville | C=Front Lot | G=K7870, K7910, K7875 | H=Key in bag | K=2019-09-28
+1135 mounted:K7910,K7875,K7870 | A=KBCK0404HK3K35134 | B=Springville | C=Back lot | G=K7870, K7910, K7875 | H=Key in bag | I=Needs PDI | K=2019-09-30
+1137 mounted:K7910,K7875,K7870 | A=KBCK0404AK3F34797 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave S Sold Craig Gunther 9/5/2019 Mike delivering 10/8/19 | L=2019-10-07
+1138 mounted:K7910,K7875,K7870 | A=KBCK0404AK3G34818 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave S Sold Mark Walker 9/16/2019
+1139 mounted:K7910,K7875,K7870 | A=KBCK0404HK3G34823 | B=Springville | C=RENTAL | G=K7870, K7910, K7875 | H=Key in bag | I=Transferred to rental fleet 9/24/18
+1140 mounted:K7910,K7875,K7870 | A=KBCK0404KK3G34831 | B=Springville | C=RENTAL | G=K7870, K7910, K7875 | H=Key in bag | I=Transferred to rental fleet 9/24/18
+1141 mounted:K7910,K7875,K7870 | A=KBCK0404HK3G34868 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Brian Sold 9/30/19 Roth Landscaping
+1148 mounted:K7910,K7875,K7870 | A=KBCDZ15CPL3M39337 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus Sold Mission Plumbing 4/1/21 | K=2021-02-18 | L=2021-04-05
+1149 mounted:K7910,K7875,K7870 | A=KBCK0404JK3G34880 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Titan Landscape | K=2021-03-10 | L=2021-03-23
+1150 mounted:K7910,K7875,K7870 | A=KBCDZ15CTM3A39524 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Affordable Lawn / Bancorp 3/29/21 | K=2021-03-29 | L=2021-03-30
+1151 mounted:K7910,K7875,K7870 | A=KBCK0404JK3G34880 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus sold Foothill Investments 3/1/21 | K=2021-02-05 | L=2021-04-06
+1152 mounted:K7910,K7875,K7870 | A=KBCK0404CK3G34881 | B=Springville | C=RENTAL | G=K7870, K7910, K7875 | H=Key in bag | I=Transferred to rental fleet 9/24/18 | L=2019-11-08
+1153 mounted:K7910,K7875,K7870 | A=KBCK0404HK3G34885 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave S sold Aaron Rents 10/3/2019  | L=2019-10-07
+1154 mounted:K7910,K7875,K7870 | A=KBCK0404LK3G34853 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I= Brian sold 10/8/19 Complete Restorations | K=2019-09-07 | L=2019-10-10
+1155 mounted:K7910,K7875,K7870 | A=KBCK0404HK3G34854 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus Sold 1/14/2020 | K=2019-09-03 | L=2020-01-14
+1156 mounted:K7910,K7875,K7870 | A=KBCK0404EK3G34855 | B=Springville | C=Front Lot | G=K7870, K7910, K7875 | H=Key in bag | K=2019-09-07
+1157 mounted:K7910,K7875,K7870 | A=KBCK0404VK3G34865 | B=Springville | C=Back lot | G=K7870, K7910, K7875 | H=Key in bag | I=PDI in process 20574 | K=2019-09-07
+1158 mounted:K7910,K7875,K7870 | A=KBCK0404HK3G34871 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Robert Bennett 12/31/19 Needs PDI 24" &30" | K=2019-09-07 | L=2020-01-07
+1159 mounted:K7910,K7875,K7870 | A=KBCK0404kK3H35142 | B=Springville | C=Back lot | G=K7870, K7910, K7875 | H=Key in bag | I=Needs PDI | K=2019-09-21
+1160 mounted:K7910,K7875,K7870 | A=KBCK0404CK3G35117 | B=Springville | C=Back lot | G=K7870, K7910, K7875 | H=Key in bag | I=Needs PDI | K=2019-09-28
+1178 mounted:K7910,K7875,K7870 | A=34324.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=David sold 8/12/19 Fine Design
+1179 mounted:K7910,K7875,K7870 | A=KBCDZ15CCM3A39702 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Transferred from Sandy David sold | K=2021-04-15 | L=2021-04-20
+1180 mounted:K7910,K7875,K7870 | A=KBCDZ15CPM3A39816 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Perez Landscape | K=2021-05-07 | L=2021-05-12
+1181 mounted:K7910,K7875,K7870 | A=KBCDZ15CHM3B40090 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Randy sold Valley Design | K=2021-05-07 | L=2021-05-12
+1182 mounted:K7910,K7875,K7870 | A=KBCDZ15CLM3B39911 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Randy Sold DCE Electric Keypad installed | K=2021-05-07 | L=2021-05-19
+1183 mounted:K7910,K7875,K7870 | A=KBCDZ15CCM3B39886 | B=Springville | C=215.0 | G=K7870, K7910, K7875 | H=Key in bag | I=Transferred from Sandy Rus sold Tipton Landscaping | K=2021-04-27 | L=2021-04-27
+1184 mounted:K7910,K7875,K7870 | A=KBCDZ15CPM3A39749 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold All Equip Needs PDI 21030 | K=2021-05-18 | L=2021-05-19
+1185 mounted:K7910,K7875,K7870 | A=KBCDZ15CTM3C40288 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold R&S Services install Keypad Needs PDI 21032 | K=2021-05-19 | L=2021-05-20
+1186 mounted:K7910,K7875,K7870 | A=KBCDZ15CPM3C40289 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=David sold Jose Rodriguez PDI 21033 | K=2021-05-19 | L=2021-05-21
+1187 mounted:K7910,K7875,K7870 | A=KBCDZ15CEM3C40241 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Pinnacle landscape Needs PDI & keypad 21035 | K=2021-05-20 | L=2021-05-24
+1188 mounted:K7910,K7875,K7870 | A=KBCDZ15CCM3C40264 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Legacy Pavers Needs PDI 21036 | K=2021-05-20 | L=2021-05-24
+1189 mounted:K7875,K7870 | A=KBCDZ15CHM3D40628 | B=Springville | C=SOLD | G=K7870, K7875 | H=Key in bag | I=Dave A sold Stratton Bratt  NO THUMB  | K=2021-07-08 | L=2021-07-16
+1190 mounted:K7910,K7875,K7870 | A=KBCDZ15CPM3D40845 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold WKB Landscape | K=2021-07-14 | L=2021-07-21
+1191 mounted:K7910,K7875,K7870 | A=KBCDZ15CVM3D40656 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Needs PDI Dave S sold Wyer Electric | K=2021-07-06 | L=2021-07-09
+1192 mounted:K7910,K7875,K7870 | A=KBCDZ15CLM3C40527 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I= Nick sold JD Horn Needs PDI 21090 | K=2021-07-06 | L=2021-07-08
+1193 mounted:K7910,K7870 | A=KBCDZ15CCM3C40306 | B=Springville | C=HOLD | G=K7870, K7910 | H=Key in bag | I=Dave Sanders sold Park City Designs no buckets on hand. | K=2021-07-08 | L=2021-07-23
+1194 mounted:K7910,K7870 | A=KBCDZ15CJM3D40637 | B=Springville | C=SOLD | G=K7870, K7910 | H=Key in bag | I=David A sold Converse Meadows | K=2021-07-08 | L=2021-07-14
+1195 mounted:K7910,K7875,K7870 | A=KBCDZ15CVM3F41313 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus Sold TJ Eq PDI | K=2021-09-28 | L=2021-09-30
+1196 mounted:K7910,K7875,K7870 | A=KBCDZ15CCM3G41676 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I= Nick sold Conelco | K=2021-10-15 | L=2021-10-22
+1197 mounted:K7910,K7875,K7870 | A=KBCDZ15CAM3G41705 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I= David A Sold UT Prof Lawn | K=2021-10-15 | L=2020-10-20
+1198 mounted:K7910,K7875,K7870 | A=KBCDZ15CLM3G41706 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave A Sold T Wilson | K=2021-10-15 | L=2021-10-21
+1199 mounted:K7910,K7875,K7870 | A=KBCDZ15CTM3G41890 | B=Springville | C=Sandy | G=K7870, K7910, K7875 | H=Key in bag | I=Transported to Sandy | K=2021-11-01 | L=2021-11-01
+1200 mounted:K7910,K7875,K7870 | A=KBCDZ15CKM3H42205 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Randy Sold Ace Hardware | K=2021-11-18 | L=2021-11-30
+1201 mounted:K7910,K7875,K7870 | A=KBCDZ15CJM3H42206 | B=Sandy | C=Sandy | G=K7870, K7910, K7875 | H=Key in bag | I=Taken to Sandy for PDI | K=2021-11-18
+1202 mounted:K7910,K7875,K7870 | A=KBCDZ15CTM3J42567 | B=Sandy | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Eric Magleby needs PDI no parts on hand | K=2021-11-29 | L=2021-12-02
+1203 mounted:K7910,K7875,K7870 | A=KBCDZ15CTM3K42748 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Waterwise Landscape | K=2022-02-28 | L=2022-03-02
+1204 mounted:K7910,K7875,K7870 | A=KBCDZ15CPM3K42729 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Upfront Services | K=2022-02-28 | L=2022-03-03
+1205 mounted:K7910,K7875,K7870 | A=KBCDZ15CPM3K42850 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave S Sold Case Baker | K=2022-03-24 | L=2022-03-29
+1206 mounted:K7910,K7875,K7870 | A=KBCDZ15CHM3K42857 | B=Sandy | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Collin Gibbs Taken to Sandy for PDI | K=2022-03-24 | L=2022-03-25
+1207 mounted:K7910,K7875,K7870 | A=KBCDZ15CEM3K43119 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave S sold Mark Campanga | K=2022-04-05 | L=2022-04-11
+1208 mounted:K7910,K7875,K7870 | A=KBCDZ15CCM3L43237 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Alpine Concrete 21382 | K=2022-04-18 | L=2022-04-20
+1209 mounted:K7910,K7875,K7870 | A=KBCDZ15CCM3L43240 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave Sanders sold Lanny Smith 21383 | K=2022-04-18 | L=2022-04-22
+1210 mounted:K7910,K7875,K7870 | A=KBCDZ15CVM3L43246 | B=Springville | C=SOLD | G=K7870, K7910, K7875, 77700-06377A  | H=Key in bag | I=Nick sold Alpine Concrete 21388 | K=2022-04-25 | L=2022-04-27
+1211 mounted:K7910,K7875,K7870 | A=KBCDZ15CPM3L43256 | B=Springville | C=SOLD | G=K7870, K7910, K7875, 77700-06377A | H=Key in bag | I=Rus sold Randall Cloward 21387 | K=2022-04-25 | L=2022-04-26
+1212 mounted:K7910,K7875,K7870 | A=KBCDZ15CAM3L43345 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Roth | K=2022-04-29 | L=2022-05-13
+1213 mounted:K7910,K7875,K7870 | A=KBCDZ15CVM3L43330 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Sold Cutting edge Dave S | K=2022-04-29 | L=2022-05-01
+1214 mounted:K7910,K7875,K7870 | A=KBCDZ15CKM3L43338 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Aspen Environmental | K=2022-04-29 | L=2022-05-02
+1215 mounted:K7910,K7875,K7870 | A=KBCDZ15CJM3L43339 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave S sold Truco | K=2022-04-29 | L=2022-05-01
+1216 mounted:K7910,K7875,K7870 | A=KBCDZ15CAM3M43784 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Roth | K=2022-04-29 | L=2022-05-16
+1217 mounted:K7910,K7875,K7870 | A=KBCDZ15CLN3A44086 | B=Springville | C=Showroom | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Strong Land | K=2022-05-26 | L=2022-06-01
+1218 mounted:K7910,K7875,K7870 | A=KBCDZ15CCM3M43958 | B=Springville | C=215.0 | G=K7870, K7910, K7875 | H=Key in bag | I=Nick took for Sandy sale | K=2022-05-26 | L=2022-06-01
+1219 mounted:K7910,K7875,K7870 | A=KBCDZ15CAN3B44719 | B=Sandy | C=LTL | G=K7870, K7910, K7875 | H=Key in bag | I=SENDING TO Sandy for PDI | K=2022-07-05 | L=2022-07-08
+1220 mounted:K7910,K7875,K7870 | A=KBCDZ15CEN3A44155 | B=Sandy | C=LTL | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Friends Landscape in transit 6/30/22 | K=2022-07-05 | L=2022-07-07
+1221 mounted:K7910,K7875,K7870 | A=KBCDZ15CPN3B44650 | B=Sandy | C=LTL | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold Glacier Landscape in transit 6/30/22 | K=2022-07-05 | L=2022-07-06
+1222 mounted:K7910,K7875,K7870 | A=KBCDZ15CPN3B44731 | B=Sandy | C=LTL | G=K7870, K7910, K7875 | H=Key in bag | I=Nick sold T3 Concrete in transit | K=2022-07-05 | L=2022-07-06
+1223 mounted:K7910,K7875,K7870 | A=KBCDZ15CJN3C45318 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=David sold Planted LLC  | K=2022-07-05 | L=2022-07-22
+1224 mounted:K7910,K7875,K7870 | A=KBCDZ15CEN3E45785 | B=Springville | C=215.0 | G=K7870, K7910, K7875 | H=Key in bag | K=2022-08-05 | L=2022-08-12
+1225 mounted:K7910,K7875,K7870 | A=KBCDZ15CPN3D45660 | B=Springville | C=215.0 | G=K7870, K7910, K7875 | H=Key in bag | I=Randy sold Stone Supply Taking to Sandy for PDI | K=2022-08-05 | L=2022-08-12
+1226 mounted:K7910,K7875,K7870 | A=KBCDZ15CEN3H46265 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Sold Dave S Greenside Landscape | K=2022-11-30 | L=2022-12-11
+1227 mounted:K7910,K7875,K7870 | A=KBCDZ15CHN3J46549 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Randy sold Leading Tech | K=2022-11-23 | L=2022-12-29
+1228 mounted:K7910,K7870 | A=KBCDZ15CHN3E45784 | B=Springville | C=SOLD | G=K7870, K7910 | H=Key in bag | I=Dave S. sold Greenway	 | K=2022-12-19 | L=2022-12-29
+1229 mounted:K7910,K7875,K7870 | A=KBCDZ15CCN3J46495 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Great Scapes 	Dave S.  | K=2022-12-29
+1230 mounted:K7910,K7875,K7870 | A=KBCDZ15CHN3J46678 | B=Springville | C=SOLD | G=K7870, K7910, K7875, dcu6700 | H=Key in bag | I=Wasatch Eq. 	David A.  | K=2022-12-29 | L=2023-01-04
+1231 mounted:K7910,K7875,K7870 | A=KBCDZ15CCN3J46506 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Horseshoe 	Rus | K=2022-12-29 | L=2023-01-09
+1232 mounted:K7910,K7875,K7870 | A=KBCDZ15CPN3J46573 | B=Springville | C=SOLD | G=K7870, K7910, K7875, 77700-10659 | H=Key in bag | I=Dave S  Brad Reynolds Construction | K=2022-12-29 | L=2023-01-09
+1233 mounted:K7910,K7875,K7870 | A=KBCDZ15CPN3K47015 | B=Springville | C=Sold | G=K7870, K7910, K7875 | H=Key in bag | I=David sold Rugged Oaks | K=2023-01-19 | L=2023-02-17
+1234 mounted:K7910,K7875,K7870 | A=KBCDZ15CHN3J46373 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=David A Hymas Landscape | K=2023-01-19 | L=2023-01-30
+1235 mounted:K7910,K7875,K7870 | A=KBCDZ15CEN3L47323 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=David sold EM Specialties | K=2023-01-23 | L=2023-05-05
+1236 mounted:K7910,K7875,K7870 | A=KBCDZ15CHN3L47271 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=David sold GNR body | K=2023-01-23 | L=2023-05-03
+1237 mounted:K7910,K7875,K7870 | A=KBCDZ15CTN3L47274 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave sold BCB Concrete | K=2023-01-23 | L=2023-03-31
+1238 mounted:K7910,K7872,K7870 | A=KBCDZ15CVN3L47279 | B=Springville | C=215.0 | G=K7870, K7910, K7872 | H=Key in bag | I=Tony taking to Sandy | K=2023-01-24 | L=2023-01-26
+1239 mounted:K7910,K7872,K7870 | A=KBCDZ15CLN3M47756 | B=Sandy | C=215.0 | G=K7870, K7910, K7872 | H=Key in bag | I=reinstall thumb coupler and bucket. | K=2023-02-08 | L=2023-06-06
+1240 mounted:K7910,K7875,K7870 | A=KBCDZ15CJN3L47280 | B=Rental | C=215.0 | G=K7870, K7910, K7875 | H=Key in bag | I=Transfered to Rental fleet 5/11/2023 | K=2023-02-10 | L=2023-05-11
+1241 mounted:K7910,K7875,K7870 | A=46471.0 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus sold C2D2 | K=2023-02-15
+1242 mounted:K7910,K7875,K7870 | A=KBCDZ15CLN3M47725 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Tony sold Naturescapes | K=2023-03-01 | L=2023-03-08
+1243 mounted:K7910,K7875,K7870 | A=KBCDZ15CTN3M47715 | B=Springville | C=SOLD | G=K7870, K7910, K7875, DCU6700 | H=Key in bag | I=Tony sold Star Landscape | K=2023-03-01 | L=2023-04-20
+1244 mounted:K7910,K7875,K7872,K7870 | A=KBCDZ15CCN3M47722 | B=Springville | C=215.0 | G=K7870, K7910, K7875, K7872 | H=Key in bag | I=Transfer to Rusler Brett 719-948-3338 | K=2023-03-06 | L=2023-05-31
+1245 mounted:K7910,K7875,K7870 | A=KBCDZ15CJN3M47721 | B=Springville | C=SOLD | G=K7870, K7910, K7875 DCU6700, Radio | H=Key in bag | I=Randy sold Hoskins | K=2023-03-06 | L=2023-05-09
+1246 mounted:K7910,K7875,K7872,K7870 | A=KBCDZ15CJN3M47699 | B=Springville | C=215.0 | G=K7870, K7910, K7875, K7872 | H=Key in bag | I=Scott transfer to Rusler implement for SVL65-2HC | K=2023-03-06 | L=2023-05-22
+1247 mounted:K7910,K7875,K7870 | A=KBCDZ15CCN3M47700 | B=Springville | C=Rental | G=K7870, K7910, K7875 | H=Key in bag | I=Moved to Rental fleet 6/12/23 | K=2023-03-06 | L=2023-06-12
+1248 mounted:K7910,K7870,K7877 | A=KBCDZ15CTN3M47777 | B=Springville | C=HOLD | G=K7870, K7910, K7877B, K7876 | H=Key in bag | I=Randy sold Asphault Masters | K=2023-03-08 | L=2023-03-10
+1249 mounted:K7910,K7875,K7870 | A=KBCDZ15CLP3A47914 | B=Springville | C=HOLD | G=K7870, K7910, K7875, DCU6700, K6704a | H=Key in bag | I=Eric Sold Patriot Rentals | K=2023-03-09 | L=2023-05-31
+1250 mounted:K7910,K7875,K7872,K7870 | A=KBCDZ15CPP3A47841 | B=Springville | C=SOLD | G=K7870, K7910, K7875 & K7872A loose | H=Key in bag | I=Tony sold Far Landscaping | K=2023-03-17 | L=2023-04-24
+1251 mounted:K7910,K7875,K7870 | A=KBCDZ15CEN3M47775 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus sold B&M Hardwood | K=2023-03-17 | L=2023-04-21
+1252 mounted:K7910,K7875,K7870 | A=KBCDZ15CCN3M47776 | B=Springville | C=SOLD | G=K7870, K7910, K7875, radio | H=Key in bag | I=Tony sold KHL Leasing | K=2023-03-17 | L=2023-05-01
+1253 mounted:K7910,K7875,K7870 | A=KBCDZ15CCP3A48176 | B=Springville | C=HOLD | G=K7870, K7910, K7875, DCU6700, K6704a | H=Key in bag | I=Eric Sold Patriot Rentals | K=2023-03-27 | L=2023-05-31
+1254 mounted:K7910,K7875,K7870 | A=KBCDZ15CLN3M47773 | B=Springville | C=215.0 | G=K7870, K7910, K7875 | H=Key in bag | I=Rus sold R Cherrington | K=2023-03-27 | L=2023-04-20
+1255 mounted:K7910,K7875,K7870 | A=KBCDZ15CCP3A47996 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Randy sold Valley Design Build | K=2023-03-27
+1256 mounted:K7910,K7875,K7870 | A=KBCDZ15CEP3A48015 | B=Springville | C=RENTAL | G=K7870, K7910, K7875 | H=Key in bag | I=Move to rental fleet | K=2023-03-30 | L=2023-06-27
+1257 mounted:K7910,K7875,K7870 | A=KBCDZ15CKP3B48315 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Skip sold James Garcia | K=2023-03-30 | L=2023-07-11
+1258 mounted:K7910,K7875,K7870 | A=KBCDZ15CEP3B48390 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Tony sold KHL Leasing | K=2023-03-30 | L=2023-04-27
+1259 mounted:K7910,K7872,K7870 | A=KBCDZ15CLP3A48030 | B=Springville | C=SOLD | G=K7870, K7910, K7872 | H=Key in bag | I=Randy sold Chowder Prop | K=2023-03-30 | L=2023-07-18
+1260 mounted:K7910,K7872,K7870 | A=KBCDZ15CLP3A48027 | B=Springville | C=SOLD | G=K7870, K7910, K7872 | H=Key in bag | I=Rus sold All Equip | K=2023-04-11 | L=2023-08-04
+1261 mounted:K7910,K7875,K7870 | A=KBCDZ15CEP3B48325 | B=Springville | C=RENTAL | G=K7870, K7910, K7875 | H=Key in bag | I=Move to rental fleet | K=2023-04-11 | L=2023-06-27
+1262 mounted:K7910,K7875,K7872,K7870 | A=KBCDZ15CAP3A48141 | B=Springville | C=HOLD | G=K7870, K7910, K7875 K7872 radio | H=Key in bag | I=Randy sold 4b construction | K=2023-04-11 | L=2023-06-21
+1263 mounted:K7910,K7872,K7870 | A=KBCDZ15CEP3B48454 | B=Springville | C=SOLD | G=K7870, K7910, K7872 | H=Key in bag | I=Victor sold Deep Blue Pools | K=2023-04-11 | L=2023-07-18
+1264 mounted:K7910,K7875,K7870 | A=KBCDZ15CHP3A48045 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus sold Michael Griggs | K=2023-04-18 | L=2023-07-18
+1265 mounted:K7910,K7875,K7872,K7870,K7877 | A=KBCDZ15CTP3A48020 | B=Springville | C=SOLD | G=K7870, K7910, K7875 & K7872, K7877 | H=NO Bag from Sandy | I=Rus sold | K=2023-05-01 | L=2023-05-02
+1266 mounted:K7910,K7875,K7870 | A=KBCDZ15CPP3B48300 | B=Springville | C=HOLD | G=K7870, K7910, K7875, KSK | H=Key in bag | I=Rus sold Mr Energy | K=2023-06-01 | L=2023-07-31
+1267 mounted:K7910,K7875,K7872,K7870 | A=KBCDZ15CHP3D49236 | B=Springville | C=SOLD | G=K7870, K7910, K7875 & K7872 loose | H=Key in bag | I=David sold JL CONCRETE | K=2023-06-26 | L=2023-06-30
+1268 mounted:K7910,K7875,K7870 | A=KBCDZ15CLP3E49481 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=PCM Industries (David) | K=2023-07-05 | L=2023-07-11
+1269 mounted:K7910,K7870 | A=KBCDZ15CHP3B48548 | B=Springville | C=SOLD | G=K7870, K7910 | H=Key in bag | I=Scott/ Dealer Transfer Goodman AG | K=2023-06-01 | L=2023-07-24
+1270 mounted:K7910,K7870 | A=KBCDZ15CVP3B48545 | B=Springville | C=215.0 | G=K7870, K7910 | H=Key in bag | I=Scott dealer transfer Western Imp | K=2023-03-06 | L=2023-09-14
+1271 mounted:K7910,K7875,K7870 | A=KBCDZ15CHP3G50105 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Randy sold Cook Builders | K=2023-09-25 | L=2023-10-26
+1272 mounted:K7910,K7875,K7872,K7870 | A=KBCDZ15CLP3G50216 | B=Springville | C=SOLD | G=K7870, K7910, K7875 mounted K7872 loose | H=Key in bag | I=Rus sold JKL LLC | K=2023-09-25 | L=2023-11-16
+1273 mounted:K7910,K7875,K7870 | A=KBCDZ15CHP3G50329 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus sold Dan Telschow | K=2023-09-28 | L=2023-10-09
+1274 mounted:K7910,K7875,K7870 | A=KBCDZ15CAP3F49918 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus Enviro Pest Control | K=2023-10-30 | L=2024-01-26
+1275 mounted:K7910,K7875,K7870 | A=KBCDZ15CVP3F49920 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus Dennis Adorhain | K=2023-10-30
+1276 mounted:K7910,K7875,K7872,K7870 | A=KBCDZ15CLP3J50828 | B=Springville | C=SOLD | G=K7870, K7910, K7875 & K7872 loose | H=Key in bag | I=Dave sold Landscape by Design | K=2023-11-01 | L=2023-11-02
+1277 mounted:K7910,K7875,K7870 | A=KBCDZ15CCP3F50007 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=David sold ROB MOMMOTT | K=2023-11-01
+1278 mounted:K7910,K7872,K7870 | A=KBCDZ15CCP3G50026 | B=Springville | C=HOLD | G=K7870, K7910, K7872 | H=Key in bag | I=Scott Dealer transfer Goodman Ag | K=2023-11-01 | L=2023-12-13
+1279 mounted:K7910,K7875,K7870 | A=KBCDZ15CPP3G50045 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Kenny KNM Concrete | K=2023-11-01 | L=2024-02-01
+1280 mounted:K7910,K7875,K7870 | A=KBCDZ15CAP3H50749 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave sold Adam Frederico | K=2023-11-06
+1281 mounted:K7910,K7875,K7870,K7877 | A=KBCDZ15CCP3J50999 | B=Springville | C=Sold | G=K7870, K7910, K7875, K7877, Radio | H=Key in bag | I=Randy sold Hoskins Rentals | K=2023-11-06 | L=2024-02-06
+1282 mounted:K7910,K7870,K7874 | A=KBCDZ15CHP3J50958 | B=Springville | C=Sold | G=K7870, K7910, K7874, Radio | H=Key in bag | I=Randy sold Hoskins Rentals | K=2023-11-15 | L=2024-02-07
+1283 mounted:K7910,K7875,K7870 | A=KBCDZ15CHP3J50913 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=David Decorative Enterprises | K=2023-11-15 | L=2024-03-01
+1284 mounted:K7910,K7875,K7870,K7877 | A=KBCDZ15CPP3J50884 | B=Springville | C=SOLD | G=K7870, K7910, K7875 & K7877 loose | H=Key in bag | I=Kenny Black Dog Stone | K=2023-11-15 | L=2024-03-19
+1285 mounted:K7910,K7875,K7870 | A=KBCDZ15CPP3J50979 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Mike Sold Doyal Leasing | K=2023-11-06 | L=2024-03-11
+1286 mounted:K7910,K7875,K7870 | A=KBCDZ15CHP3J51110 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Kenny Backyard Pickle Ball | K=2023-11-15 | L=2024-03-22
+1287 mounted:K7910,K7875,K7870 | A=KBCDZ15CAP3J51055 | B=Springville | C=SOLD | G=K7870, K7910, K7875 radio Telematics KSK | H=Key in bag | I=Mike sold Core | K=2023-11-15 | L=2024-04-23
+1288 mounted:K7910,K7875,K7870 | A=KBCDZ15CEP3J50945 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus Warwick Builders | K=2023-11-15 | L=2024-06-19
+1289 mounted:K7910,K7875,K7872,K7870,K7877 | A=KBCDZ15CCN3M47610 | B=Springville | C=SOLD | G=K7870, K7910, K7875 (K7877, K7872) | H=Key in bag | I=Randy sold Chowder Property | K=2023-11-22 | L=2024-02-12
+1290 mounted:K7910,K7875,K7870 | A=KBCDZ15CTP3J51113 | B=Springville | C=HOLD | G=K7870, K7910, K7875 77700-06377A | H=Key in bag | I=Mike Shady Brook Landscaping | K=2023-12-26 | L=2024-04-04
+1291 mounted:K7910,K7870 | A=KBCDZ15CPP3K51584 | B=Springville | C=SOLD | G=K7870, K7910 | H=Key in bag | I=Dealer transfer Idaho Tractor | K=2024-01-02 | L=2024-02-24
+1292 mounted:K7910,K7875,K7872,K7870 | A=  | B=Springville | C=SOLD | G=K7870, K7910, K7875 & K7872 loose | H=Key in bag | I=Rus Vigilante | K=2024-01-02 | L=2024-04-29
+1293 mounted:K7910,K7875,K7872,K7870 | A=KBCDZ15CJP3K51605 | B=Springville | C=SOLD | G=K7870, K7910, K7875, 77700-13485 & K7872 loose | H=Key in bag | I=Randy Modern x Landscape | K=2024-01-02 | L=2024-04-25
+1294 mounted:K7910,K7875,K7870 | A=KBCDZ15CKP3L51685 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Dave sold Pullham Const | K=2024-01-05 | L=2024-05-07
+1295 mounted:K7910,K7875,K7870 | A=KBCDZ15CKP3K51392 | B=Springville | C=SOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Rus Western Meadows | K=2024-01-08 | L=2024-05-14
+1296 mounted:K7910,K7875,K7870 | A=KBCDZ15CCP3L51696 | B=Springville | C=SOLD | G=K7870, K7910, K7875, 77700-13485 | H=Key in bag | I=Dave sold Rare Breed | K=2024-01-08 | L=2024-07-22
+1297 mounted:K7910,K7870 | A=KBCDZ15CKP3L51671 | B=Springville | C=SOLD | G=K7870, K7910 | H=Key in bag | I=Mike sold 360 Const | K=2024-01-19 | L=2024-05-22
+1298 mounted:K7910,K7875,K7870 | A=KBCDZ15CJP3K51586 | B=Springville | C=SOLD | G=K7870, K7910, K7875, 77700-06377 | H=Key in bag | I=Kenny Utah Lawn | K=2024-01-24 | L=2024-06-06
+1299 mounted:K7910,K7875,K7870 | A=KBCDZ15CCP3L51732 | B=Springville | C=HOLD | G=K7870, K7910, K7875 | H=Key in bag | I=Mike Efrain F. Barron / Wood Creek Landscape | K=2024-01-24 | L=2024-04-25
+1300 mounted:K7937,K7917,K7922,K7919,K7915 | A=KX057-5R3A | B=KBCDZ37CHS3C22231 | C=Springville | D=SHOP | G=K7915, K7937,K7917, K7919,K7922 | I=SOLD JORDAN:TRIPLE V RANCH | K=2025-05-12 | M=False
+1306 mounted:K7910,K7870 | A=KX040-5R3A | B=KBCDZ18CCR3M11135 | C=Springville | D=NORTH LOT | G=K7910 / K7870 | I=PENDING SALE KENNY:IRON HORSE | K=2025-05-19 | M=False
+1308 K7875 | B=K7875-3001 | C=1.0 | D=RUS | E=SOLD
+1315 K7875 | B=K7875-3003 | C=1.0 | D=RUSS
+1326 K7917 | A=K7917-3001 | B=1.0 | C=Dave | D=Robinson Excavation 8545
+1333 mounted:K7968,K7966 | A=KX018-4R1 | B=KBCGF15CHRZL48493 | C=Springville | D=SHOP | E=DIAMOND  | F=Submitted to KTC | G=K7966-1019, k7968-1006 | K=2025-03-03 | M=False
+1334 mounted:K7966 | A=KX018-4R1 | B=KBCGF15CJRZK48452 | C=Springville | D=HILL | E=FALLING WATERS LANDSCAPING | F=Final Signature | G=K7966-1016 | K=2025-03-03 | M=False
+1335 mounted:K7910,K7870 | A=KX030-4R2 | B=KBCGN12CTRZG41938 | C=Springville | D=SOLD | E=Stalling Contruction  | G=K7910B / K7870 | K=2025-03-06 | M=False
+1336 mounted:K7910,K7875,K7872,K7870,K7877 | A=KX033-4R3A | B=KBCCZ48CHR3K22432 | C=Springville | D=SOLD | G=K7870-3012, K7872-2009, K7875-2009, K7877-2003, K7910-5003 | K=2025-03-05 | M=True
+1338 mounted:K7910,K7875 | A=KX040-5R3A | B=KBCDZ18CHS3A11341 | C=Springville | D=SOLD | E=DISCOUNT RENTALS  | F=sold Not Delivered | G=K7875-1041 / K7910-1007STG | K=2025-05-19 | M=False
+1339 mounted:K7262,K7915 | A=U48-5R3A | B=KBCDZ47CAR3B11949 | C=Springville | D=HILL | E=SOLD DIP POOLS | G=K7915, K7262 | H=Key in bag | K=2024-04-17 | L=2025-09-08 | M=True
+1340 mounted:K7937,K7919,K7915 | A=KX057-5R3A | B=KBCDZ37CLS3C22308 | C=Springville | D=HILL | E=PACKMAN POOLS | F=Doc sent to Customer | G=k7937-1007, k7919-4001, k7921-2001, k7915-115 | K=2025-05-14 | M=False
+1341 mounted:K7937,K7915 | A=KX057-5R3A | B=KBCDZ37CTS3C22444 | C=Springville | D=NORTH LOT | E=DEALER TRANSFER | F=SHIPPED | G=K7915-135, K7937-3002 | K=2025-05-23 | M=False
+1342 mounted:K7429,K7402,K7405 | A=KX080-4S2R3A | B=KBCDZ84CJP3K16234 | C=Springville | D=SOLD | G=K7402, K7405, K7429, DCU6700  | H=Key in bag | I=Dave JSX | L=2024-05-06 | M=False
+1362 K7877 | A=K7877-2009 | C=0.0 | F=SOLD - BY JESS OAXIS CONSTRUCTION
+1369 mounted:K7910,K7870 | A=KX040-5R3A | B=KBCDZ18CTS3C12337 | C=Springville | D=SHOP | E=SWS INVSESTMENTS | F=SHIPPED | G=K7910 / K7870 | K=2025-06-18 | M=False | N=False
+1380 mounted:K7919 | A=KX057-5R3A | B=KBCDZ37CJS3C22268 | C=Springville | D=NORTH LOT | E=SOLID GROUND LANDSCAPING | F=SHIPPED | G=K7919-4002 ,  | K=2025-05-23 | M=False | N=False
+1381 mounted:K7429,K7402,K7405 | A=KX080-5R3A | B=KBCDZ85CTR3D10985 | C=Springville | D=NORTH LOT | E=Zach Whitchurch | F=sold Not Delivered | G=K7405-103, K7402-104, DCU, K7429-1003 | H=Key in bag | K=2024-06-19 | M=True | N=False
+1382 mounted:K7875 | A=U35-4R1A | B=KBCCZ78CCR3F26562 | C=Springville | D=SHOP | E=ask and partners | F=SHIPPED | G=K7875 | M=False | N=False
+1393 K7875 | A=K7875-1001STG | B=1.0 | C=SOLD: FX Construction
+1394 K7910 | A=K7910-1030 | B=1.0 | C=Chris | D=Sold: Scott Overman
+1396 mounted:K7968,K7969,K7966 | A=KX018-4R1 | B=KBCGF15CCRZL48472 | C=St. George | D=SHOWROOM | E=Red Rock Rental | F=Sold | G=K7969-1012, K7966-1017, K7968-1010 | H=transfered from springville, | I=2025-03-03 | K=2025-12-20 | L=False
+1398 mounted:K7910,K7875,K7870 | A=KX040-4R1A | B=KBCDZ15CER3J55369 | C=St. George | D=Lobby | E=K7910-1011, K7875-2003, K7870-1010 | F=Key in bag | G=K7910-1011, K7875-2003, K7870-1010 | H=2024-11-21 | K=True
+1399 mounted:K7910,K7875,K7870 | A=KX040-5R3A | B=KBCDZ18CVS3D13000 | C=St George | D=Yard | E=Sold: Rich Electric | F=Paid Check #5423 | G=K7870-1012, K7910-1010, K7875-1049 | I=2025-08-13 | L=False
+1407 mounted:K7402,K7405 | A=KX080-5R3A | B=KBCDZ85CTR3D10873 | C=St. George | D=Yard | E=RENTAL | G=K7405-106,K7402-106, DCU, K7428 | H=Key in bag | I=converted to retnal , Keyless start enabled and code is 1111 | M=True
+1421 mounted:K7969,K7966 | A=KX018-4R1 | B=KBCGF15CHSZD48583 | C=Sandy  | D=Front Lot | G=HK01-3 -31975, K7966-1011, K7969-2000 | K=2025-07-10
+1427 1MHD | A=1MHD185292BNA91N | B=18'' TB | C=132-23-25 | E=WUENSCHEL CONCRETE | F=kx040 sn# 13065 | G=arrived 1/19/26
+1428 1MHD | A=1MHD245292BNB11N | B=24'' GB | C=132-23-26 | E=WUENSCHEL CONCRETE | F=kx040 sn# 13066 | G=arrived 1/19/26
+1429 1MHD | A=1MHD185292BNC71N | B=18'' GB | C=132-23-27 | E=WUENSCHEL CONCRETE | F=kx040 sn# 13067 | G=arrived 1/19/26
+1436 mounted:K7910,K7872,K7870 | A=KX040-5R3A | B=KBCDZ18CES3A11793 | C=Springville | D=SHOP | E=KP Landscape (SOLD) | G=K7872-1020 / K7910 / K7870 | K=2025-06-18 | M=False | N=False
+1437 K7872 | B=K7872-2010 | D=1.0 | G=sold - skip boosted equip
+1440 K7872 | B=K7872-2011 | D=1.0 | E=DWAYNE BRADSHAW
+1447 K7969 | A=K7969-101 | B=Sold with rental kx18 | C=Sandy
+1448 K7872 | A=K7872-2004 | C=Sandy | D=Victor | F=victor sold to reinheit 1/29
+1451 K7427 | A=K7427 | B=KX080 24" TB | C=2025-10-13 | E=Stright Line | F=KX080?? | H=Order Canceled by customer- took to longer to get in. 
+1461 K7875 | A=K7875-4009 | C=1.0 | D=KENNY
+1463 K7967 | A=K7967-3001 | B=9'' TB | C=2025-12-23 | E=Falling Waters  | F=KX018
+1464 K7967 | A=K7967-3000 | B=9'' TB  | C=2025-12-30 | E=DIAMOND PROPERTIES | F=KX018 | H=Has Rental Loaner 
+1466 K7427 | A=K7427 | B=KX080 24: TB | C=2025-12-10 | D=8552.0 | E=Discount Rentals  | F=KX080 12723 | G=Ordered 
+1467 K7968 | A=K7968-2000 | B=12"  TB  | C=2026-01-12 | E=Western Meadows  | F=KX018 48592 | H=Arrived 2-23-26 emailed Rus
+1468 K7968 | A=K7968-2001 | B=12"  TB  | C=2026-01-12 | E=Western Meadows  | F=KX018 48580 | H=Arrived 2-23-26 Emailed Rus 
+1470 K7968 | A=K7968-2000 | C=1.0 | D=Rus | F=We owe/rus
+1471 K7968 | A=K7968-2001 | C=1.0 | D=Rus | F=We owe/rus
+1472 K7968 | A=K7968-2002 | B=12'' TB | C=2026-01-15 | E=BEN PORTER | F=KX018 48583 | H=ARRIVED 2-23-26, Emailed Jordan  CURRENTLY USING 16'' TB FROM THE U17 RENTAL K7969A (ABBY HAS UPDATED THIS)
+1474 K7968 | A=K7968-2002 | C=1.0 | D=JORDAN
+1486 mounted:K7910,K7875,K7872,K7870 | A=KX030-4R2 | B=KBCGN12CJPZM41317 | C=SANDY | E=CENTRAL VALLEY DRILLING | F=Final Signature | G=K7870-3013, K7910-5002, K7875-2007, K7872A-2005
+1489 K7872 | B=K7872-2007 | D=0.0 | E=SOLD, BY RUS TO SLATE CANYON LANDSCAPE
+1526 K7131 | A=K7131-1002 | B=U27 HYDRAULIC THUMB KIT | C=2026-01-30 | D=? | E=5T HOMES | F=U27-4R2 | H=MACHINE BEING DELIVERED 2-2-26 TO USE UNTIL THE THUMB COMES IN 
+1530 K7922 | A=K7922-4002 | C=1.0 | D=Jess | F=Sold to Elite Rock Walls 3/16/26
+1533 K7922 | A=K7922-3001 | B=36" TB | C=2026-03-17 | D=3001.0 | E=ALBERT PAVING
+1542 mounted:K7969,K7966 | A=U17-5 | B=KBCAZ26CCS3M11600 | C=Sandy | D=Front Lot | E=FRDM | F=Submitted to KTC | G=K7966-2010 , K7969-2003 , K7911-1001 , 
+1543 mounted:K7910,K7875,K7870 | A=KX040-5R3A | B=KBCDZ18CES3A11762 | C=Springville | D=NORTH LOT | E=Slate Canyon | G=k7870, k7910, k7875-4011 | K=2025-06-18 | M=False | N=False
+1544 mounted:K7910,K7870 | A=KX040-5R3A | B=KBCDZ18CLS3C12431 | C=Springville | D=NORTH LOT | E=transfer | G=K7910 / K7870 | M=False | N=False
+1548 mounted:K7910,K7875,K7872,K7870,K7877 | A=KX040-4R1A | B=KBCDZ15CAR3E54035 | C=Sandy | D=Front Lot | E=HARWARD EQUIPMENT  | F=Waiting Cust Docs  | G=K7870-4000 , K7910-6001 , K7875-4008 , K7877-5006 , K7872-4002 | H=Key in bag | K=2024-08-07 | M=True
+1553 K7874 | A=K7874-3000 | B=1.0
+1554 K7872 | A=K7872-4000 | C=1.0
+1555 K7875 | A=K7875-5001 | B=valley design build
+1556 K7877 | A=K7877-5000 | B=valley design build
+1559 K7131 | A=K7131 | B=u27 thumb  | C=2026-02-27 | D=30323.0 | E=Jose dicenzo | F=U27 45691
+1562 K7877 | B=K7877-5001 | D=1.0
+1563 K7922 | A=K7922-3001 | C=1.0 | D=VICTOR | E=SOLD
+1565 K7877 | A=K7877-4000 | C=1.0
+1566 mounted:K7910,K7875 | A=KX040-4R3AP | B=KBCDZ15CCR3E54050 | C=Springville | D=NORTH LOT | E=VALLEY DESIGN BUILD (SOLD) | G=K7910-1022, K7875-1042, 77700-13485 | H=Key in bag | K=2024-07-15 | M=True | N=False
+1568 K7919 | B=K7919-3003 | D=1.0 | E=SOLD: FROST LANDSCAPE
+1569 K7915 | B=K7915-3003 | D=1.0 | E=SOLD: FROST LANDSCAPE
+1576 K7919 | A=K7919-3003 | C=1.0 | E=SO 17001 | F=delivered 3/31, on 12965
+1577 K7917 | A=K7917-2009 | C=1.0 | E=SO 17001 | F=delivered 3/31, on 12965
+1580 K7968 | A=K7968 | B=12"" TB  | C=2024-11-19 | D=14625.0 | E=RS  RESTORATIONS  | F=U17 61355 | G=ON WB ORDER 3-17-26
+1583 K7877 | A=K7877-5003 | C=1.0 | D=RUSS | F=russ took 4/1
+1611 K7968 | B=K7968-???? | D=1.0 | E=SOLD JARED AINSWORTH
+1612 K7875 | B=K7875-5003 | D=1.0 | E=SOLD BY RUS 
+1613 K7877 | A=K7877-5002 | C=1.0 | F=russ took 4/1
+1623 K7968 | A=K7968-2026352 | B=12'' TB KX18 | C=2026-03-17 | D=16948.0 | E=Jared Ainsworth  | F=KX018 sn#48597 | H=ARRIVED 4/2/26 | I=has loaner
+1640 mounted:K7966 | A=U17-5 | B=KBCAZ26CCS3K11373 | C=Sandy | D=Front Lot | E=TRANSFER TO ID TRACTOR | G=DCU6770-866226063114031 , K7966-2009 | K=2026-03-02 | M=False
+1641 K7910 | A=K7910-7019 | C=1.0 | E=INSTALLED ON LMS 
+1642 K7870 | A=K7870-5011 | C=1.0
+1643 K7872 | A=K7872-4008 | C=1.0
+1644 K7875 | A=K7875-5002 | C=1.0
+1657 mounted:K7937,K7919,K7915 | A=KX057-5R3A | B=KBCDZ37CVS3E22960 | C=Sandy | D=Front Lot | E=DUDLEY LANDSCAPE | G=K7915-137 , K7937-1007 , K7919-104 | K=2025-07-14 | L=2026-04-20 | M=True
+1659 mounted:K7976 | A=U27-4R1 | B=KBCGH12CETZA47653 | C=Sandy  | D=Front Lot | G=K7130-1000 , K7976-2001
+1661 mounted:K7937,K7917,K7919,K7915 | A=KX057-5R3AP | B=KBCDZ37CCS3D22551 | C=Springville | D=HILL | E=DEALER TRANSFER TO AG | F=Transfer to Springville | G=K7915A-1015, K7919-2006,K7937B-3004, K7917-4000 | I=Cory delivered on way to Christmas Party | K=2025-07-31 | M=True | N=False
+1664 K7917 | A=K7917-2002 | C=1.0
+1665 K7870 | A=K7870-5010 | C=1.0
+1668 K7918 | A=K7918 | B=K7918-1004 | D=1.0 | E=WASATCH BACK EXCAVATION 
+1669 mounted:K7937,K7915 | A=KX057-5R3A | B=KBCDZ37CKS3C22365 | C=Springville | D=SHOWROOM | E=WASATCH BACK EX | F=SHIPPED | G=K7915 / K7937 | M=False | N=False
+1679 mounted:K7429,K7402,K7405 | A=KX080-5R3A | B=KBCDZ85CPS3J13111 | C=Sandy | D=Front Display | E=MOSS EXCAVATING | F=Waiting on Customer Docs | G=DCU6770-4677185780 , K7402-3003 , K7405-3000 , K7429-3003
+1684 K7875 | A=K7875-5023 | B=WUENSCHEL CONCRETE
+1685 K7872 | A=K7872-4006 | C=1.0 | D=Kenny | F=pulled for kenny
+1689 K7969 | A=K7969-3001 | C=0.0 | F=sold - frdm
+1691 K7976 | A=K7976-1000 | B=0.0 | C=SOLD - SUMMERHAYS
+1693 K7874 | A=K7874-3001 | B=0.0 | D=SOLD LUKAS GOURLEY
+1694 K7877 | A=K7877-4001 | C=1.0 | D=Kenny | E=Lukas Gourley
+1700 K7968 | A=K7968-202635 | C=1.0 | D=RUS | E=WESTERN MEADOWS
+1702 K7917 | A=K7917-2000 | C=0.0 | D=Dave | E=Wholesale Landscape  | F=delivered
+1709 mounted:K7917 | A=True | B=True | C=KX057-5R3A | D=KBCDZ37CCS3F23195 | E=Sandy | F=Yard | G=RANDY  K7917-2001 | H=TYRELL NISH (CASH SALE) | I=Sold Not delivered | K=K7915 K7915-3001, K7937B-1008, K7919-3004, K7919-3004, K7922-3002, K6748, AP-BR510-1171331K, DCU6770-866226062959071, AP-EA35-1211534K
+1710 K7922 | B=k7922-3002 | D=1.0
+1711 K7870 | A=K7870-5000 | C=0.0 | E=INSTALLED ON KX033 SN: 23979 | G=missing 5/6
+1712 K7910 | A=K7910-7000 | C=0.0 | E=INSTALLED ON KX033 SN: 23979  | G=missing 5/6
+1735 K6167 | A=K6167H | B=36 pin tb | C=2026-04-08 | D=8856.0 | E=Rus | F=Calvin Duddly | G=KX057 sn# 22964
+1736 K6136 | A=K6136H | B=48'' pin GB | C=2026-04-08 | D=8856.0 | E=Rus | F=Calvin Duddly | G=KX057 sn# 22965
+1738 K7970 | B=K7970-3001 | D=1.0 | F=INSTALLED ON 11781
+1739 K7426 | A=K7426 | B=18'' TB | C=2026-04-23 | D=30423.0 | E=Chris  | F=Red Hills  | G=KX080 sn#13111 | H=Customer picked up in STG 5-14-26
+1761 K7872 | A=K7872 | B=K7872-4011 | C=Sandy | D=1.0 | E=DAVE | F=Modern Utah Landscape  | G=Sold
+1777 K7466 | A=K7466 | B=K7466-???? | D=1.0 | E=DAVE | F=UTAH LAWN
+1783 K7441 | A=K7441 | B=K7441-3000 | D=1.0 | E=VICTOR | F=WKB LANDSCAPE - 17422 | G=SOLD
+1808 K7875 | A=K7875-4005 | C=1.0 | D=JORDAN | E=PARRIS RV | G=Jordan sold with 23868
+1809 K7872 | A=K7872-4007 | C=1.0 | D=JORDAN | E=SAM
+1810 K7875 | A=K7875-4000 | C=1.0 | D=JORDAN | E=SAM
+1825 K7969 | A=K7969-3002 | C=KENNY | D=GRANTSVILLE IRRIGATION: 17248 | E=SOLD | F=  
+1836 K7922 | A=K7922-3004 | C=0.0 | D=jess | E=Paragon Land Pros LLC 
+1851 HD040 | A=HD040-5383 | B=HYD PIN GABBER COUPLER  | C=2026-04-06 | D=17124.0 | E=Randy  | F=Jaden Ingle  | G=KX040 SN# 14685 | I=install in process - Arrived - ORDER DATE 4-15 CONFIRMATION 179653
+1852 BR19 | A=BR19-KB0015 | B=3 BUTTON KIT  | C=2026-04-06 | D=17124.0 | E=Randy  | F=Jaden Ingle  | G=KX040 SN# 14685 | I=-install in processArrived - ORDER DATE 4-15 CONFIRMATION 179653
+1854 EZG | A=EZG-5115-13 | B=THUMB KIT FOR PIN GABBER | C=2026-04-06 | D=17124.0 | E=Randy  | F=Jaden Ingle  | G=KX040 SN# 14685 | I=-install in processArrived - ORDER DATE 4-15 CONFIRMATION 179653
+1855 1MHD | A=1MHD125383AYC51N | B=12'' TB WITH PINS  | C=2026-04-06 | D=17124.0 | E=Randy  | F=Jaden Ingle  | G=KX040 SN# 14685 | I=install in process-ORDER DATE 4-15 CONFIRMATION 179653
+1856 1MHD | A=1MHD245383AYC81N | B=24TB WITH PINS | C=2026-04-06 | D=17124.0 | E=Randy  | F=Jaden Ingle  | G=KX040 SN# 14685 | I=install in process-Arrived - ORDER DATE 4-15 CONFIRMATION 179653
+1867 K7872 | A=K7872-5013 | C=0.0 | E=sold: monarch lux scapes
+1868 K7915 | A=K7915-3004 | C=0.0 | E=SOLD: TCR | F= 
+1888 K7937 | A=K7937B-1006
+1889 K7874 | B=K7874-1000 | D=1.0
+1890 K7874 | B=K7874-2001 | D=1.0
+1896 K7919 | A=K7919-4002 | C=1.0 | D=VICTOR | E=TITAN
+1902 K7426 | A=K7426-4002 | C=1.0 | D=rental bucket
+1912 K7441 | A=K7441-4000 | C=1.0 | D=kenny | E=tekton builders | G=kenny delivered 8/5
+1920 K7875 | A=K7875-5017 | C=1.0 | D=victor | E=kr plumbing
+1921 K7976 | A=K7976-2520928 | C=1.0 | D=VICTOR | E=R&S DRILLING - SOLD
+1922 K7976 | A=K7976-2520926 | C=1.0 | D=Dave | E=Jasper plumbing
+1923 K7872 | A=K7872-5013 | C=1.0 | D=VICTOR | E=BRIAN PAULSON -  | F=SOLD
+1925 K7922 | A=K7922-3003 | C=1.0 | D=JORDAN | E=Valley Wide Fence- Estimate 17599
+1926 K7922 | A=K7922-4000 | C=1.0 | D=KENNY | E=Deets Construction - SOLD
+1947 K7877 | A=K7877-4003 | C=1.0 | E=converted to rental
+1948 K7919 | A=K7919-5000 | C=1.0 | D=KENNY | E=Deets Construction- SOLD
+1950 K7917 | A=K7917-2003 | C=1.0 | D=KENNY | E=Deets Construction - SOLD
+1951 K7922 | A=K7922-4000 | C=0.0 | E=Converted to rental
+1952 K7429 | A=K7429-4006 | C=0.0 | E=Converted to rental
+1964 K7922 | A=K7922-4001 | C=0.0 | D=VICTOR | E=Dave Winburn; 17712
+1965 K7875 | A=K7875 | B=24'' GB | C=2026-07-27 | E=Dave | F=IJ Landscaping  | G=KX040 SN# 14775 | I=Dave delivered 8-25-26
+1966 K7874 | A=K7874 | B=18'' TB  | C=2026-07-27 | E=Dave  | F=Hedge Hog Electric | G=KX040 SN#15269 | I=dave delivered 8-25-26
+1969 K7875 | A=K7875C-2026107 | C=1.0 | D=DAVE A.  | E=IJ LANDSCAPE
+1979 K7874 | A=K7874A-2026107 | C=1.0 | D=Dave | E=Hedgehog electric | F=No fast field
+1996 K7877 | A=K7877-5005 | C=1.0 | D=JESS | E=IJ LANDSCAPE
+2010 K7402 | A=K7402-4002 | C=0.0 | E=ADDED TO RENTAL FLEET | G=Missing 8/20
+2039 K7875 | A=K7875-5006 | C=1.0 | D=Randy | E=Sheridan Forge | G=on 17482
+2040 K7877 | A=K7877-5004 | C=0.0 | D=JORDAN | E=PARK CITY RENTALS
+2041 K7877 | A=K7877-5009 | C=1.0 | D=Dave | E=IJ Landscape
+2055 K7968 | A=K7968 | B=32076.0 | C=1.0 | E=RELETLESS 
+2156 K6167 | A=K6167 | B=36'' Pin grabber TB  | C=2026-11-20 | D=pro-9237 | E=Dave | F=ESP | G=U55 SN# 14415 | I=installed 
+2162 K7872 | A=K7872 | B=K7872-5001 | C=Sandy | E=Modern Utah Landscape 18287 | F=Sold | I=12" Trenching Bucket - Fits KX030 / KX033 / U35 / KX040 - RIMSS shows sold 2026-12-07 to Modern Utah Landscape by Dave Anderson; Sold Sheet shows Victor | J=David
+2171 K7877 | A=K7877 | B=K7877-4002 | C=Springville | D=TENT | F=Sold | I=36" GRADING BUCKET (SOLD) - Fits KX033 / KX040 / U35
+2172 K7877 | A=K7877 | B=K7877-1004STG | C=St. George | E=Quality Sprinkler & Landscaping | F=Sold | I=36" Grading Bucket - Fits KX033 / KX040 / U35 | J=Kenny

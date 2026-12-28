@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crimson Blaze | Defense Decision Intelligence™</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap" rel="stylesheet" />
+  <style>
+    /* ── Permanent, hand-written CSS replacing the Tailwind CDN script.
+       No external script to fail to load on mobile networks -- this is
+       the whole reason the nav/tabs were breaking. Every utility class
+       still used in the markup below is defined here directly. ── */
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    /* Tailwind's Preflight reset used to strip default browser button
+       chrome automatically -- removing Tailwind removed that too. Several
+       buttons on this page (e.g. "Our Story") never set their own
+       background because they were relying on that reset for a
+       transparent look. Without it, mobile browsers especially fall back
+       to a default white/gray button face, which is why white text on
+       those buttons went invisible. This restores the same reset. */
+    button {
+      background: none;
+      border: none;
+      color: inherit;
+      font: inherit;
+      -webkit-appearance: none;
+      appearance: none;
+      cursor: pointer;
+    }
+    /* Same story as the button reset above: Tailwind's Preflight used to
+       strip the browser's default underline from every <a> automatically.
+       Without it, the .nav-link elements (top-right nav + mobile menu)
+       fall back to the browser's default underlined-link look, since
+       .nav-link itself was never actually given its own CSS rule here.
+       This was missing from this copy of the file -- that's the entire
+       reason the tabs were still underlined. */
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* positioning */
+    .fixed { position: fixed; }
+    .absolute { position: absolute; }
+    .relative { position: relative; }
+    .inset-0 { top: 0; right: 0; bottom: 0; left: 0; }
+    .top-0 { top: 0; }
+    .bottom-0 { bottom: 0; }
+    .left-0 { left: 0; }
+    .right-0 { right: 0; }
+    .right-6 { right: 1.5rem; }
+    .top-6 { top: 1.5rem; }
+    .top-1\/2 { top: 50%; }
+    .-right-20 { right: -5rem; }
+    .-translate-y-1\/2 { transform: translateY(-50%); }
+    .-z-10 { z-index: -10; }
+    .z-10 { z-index: 10; }
+    .z-40 { z-index: 40; }
+    .z-50 { z-index: 50; }
+
+    /* display */
+    .flex { display: flex; }
+    .flex-col { display: flex; flex-direction: column; }
+    .flex-1 { flex: 1 1 0%; }
+    .flex-wrap { flex-wrap: wrap; }
+    .grid { display: grid; }
+    .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hidden { display: none; }
+    .block { display: block; }
+    .items-center { align-items: center; }
+    .items-start { align-items: flex-start; }
+    .justify-between { justify-content: space-between; }
+    .justify-center { justify-content: center; }
+    .self-center { align-self: center; }
+
+    /* sizing */
+    .w-full { width: 100%; }
+    .w-4 { width: 1rem; }
+    .w-6 { width: 1.5rem; }
+    .w-8 { width: 2rem; }
+    .w-10 { width: 2.5rem; }
+    .w-12 { width: 3rem; }
+    .h-full { height: 100%; }
+    .h-auto { height: auto; }
+    .h-0\.5 { height: 0.125rem; }
+    .h-8 { height: 2rem; }
+    .h-10 { height: 2.5rem; }
+    .h-px { height: 1px; }
+    .min-w-64 { min-width: 16rem; }
+    .max-w-4xl { max-width: 56rem; }
+    .max-w-5xl { max-width: 64rem; }
+    .max-w-6xl { max-width: 72rem; }
+
+    /* spacing */
+    .mx-auto { margin-left: auto; margin-right: auto; }
+    .m-0 { margin: 0; }
+    .p-0 { padding: 0; }
+    .p-2 { padding: 0.5rem; }
+    .p-5 { padding: 1.25rem; }
+    .p-7 { padding: 1.75rem; }
+    .p-8 { padding: 2rem; }
+    .gap-1\.5 { gap: 0.375rem; }
+    .gap-2 { gap: 0.5rem; }
+    .gap-3 { gap: 0.75rem; }
+    .gap-4 { gap: 1rem; }
+    .gap-5 { gap: 1.25rem; }
+    .gap-6 { gap: 1.5rem; }
+    .gap-8 { gap: 2rem; }
+    .gap-12 { gap: 3rem; }
+    .gap-16 { gap: 4rem; }
+    .gap-px { gap: 1px; }
+    .mb-3 { margin-bottom: 0.75rem; }
+    .mb-4 { margin-bottom: 1rem; }
+    .mb-6 { margin-bottom: 1.5rem; }
+    .mb-8 { margin-bottom: 2rem; }
+    .mb-12 { margin-bottom: 3rem; }
+    .mb-14 { margin-bottom: 3.5rem; }
+    .mb-16 { margin-bottom: 4rem; }
+    .mt-4 { margin-top: 1rem; }
+    .mt-10 { margin-top: 2.5rem; }
+    .mt-16 { margin-top: 4rem; }
+    .mt-20 { margin-top: 5rem; }
+    .my-6 { margin-top: 1.5rem; margin-bottom: 1.5rem; }
+    .pt-2 { padding-top: 0.5rem; }
+    .pt-16 { padding-top: 4rem; }
+    .pt-28 { padding-top: 7rem; }
+    .pt-36 { padding-top: 9rem; }
+    .pb-8 { padding-bottom: 2rem; }
+    .pb-16 { padding-bottom: 4rem; }
+    .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+    .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+    .px-8 { padding-left: 2rem; padding-right: 2rem; }
+    .px-10 { padding-left: 2.5rem; padding-right: 2.5rem; }
+    .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+    .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+    .py-20 { padding-top: 5rem; padding-bottom: 5rem; }
+    .py-24 { padding-top: 6rem; padding-bottom: 6rem; }
+    .py-28 { padding-top: 7rem; padding-bottom: 7rem; }
+    .py-36 { padding-top: 9rem; padding-bottom: 9rem; }
+
+    /* typography */
+    .text-sm { font-size: 0.875rem; }
+    .text-xs { font-size: 0.75rem; }
+    .text-2xl { font-size: 1.5rem; }
+    .text-center { text-align: center; }
+    .text-left { text-align: left; }
+    .text-white { color: #fff; }
+    .text-red-500 { color: #ef4444; }
+    .tracking-widest { letter-spacing: 0.1em; }
+    .uppercase { text-transform: uppercase; }
+    .font-semibold { font-weight: 600; }
+
+    /* color */
+    .bg-black { background-color: #000; }
+    .bg-red-600 { background-color: #dc2626; }
+    .bg-red-700 { background-color: #b91c1c; }
+
+    /* misc */
+    .overflow-hidden { overflow: hidden; }
+    .overflow-x-hidden { overflow-x: hidden; }
+    .object-cover { object-fit: cover; }
+    .pointer-events-none { pointer-events: none; }
+    .select-none { user-select: none; }
+
+    /* transitions / hover */
+    .transition-all { transition-property: all; transition-timing-function: cubic-bezier(0.4,0,0.2,1); }
+    .transition-colors { transition-property: color, background-color, border-color; transition-timing-function: cubic-bezier(0.4,0,0.2,1); }
+    .duration-300 { transition-duration: 300ms; }
+    .hover\:scale-105:hover { transform: scale(1.05); }
+    .hover\:text-red-400:hover { color: #f87171; }
+    .hover\:text-red-500:hover { color: #ef4444; }
+
+    /* ── Responsive (Tailwind default breakpoints: sm 640px / md 768px / lg 1024px).
+       Placed after the base rules above -- same specificity (one class),
+       so within each breakpoint the prefixed rule wins by source order. ── */
+    @media (min-width: 640px) {
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    @media (min-width: 768px) {
+      .md\:flex { display: flex; }
+      .md\:hidden { display: none; }
+      .md\:grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+      .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .md\:ml-6 { margin-left: 1.5rem; }
+      .md\:translate-x-10 { transform: translateX(2.5rem); }
+    }
+    @media (min-width: 1024px) {
+      .lg\:col-span-2 { grid-column: span 2 / span 2; }
+      .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    /* Belt-and-suspenders for the mobile menu specifically: it only ever
+       carries "flex-col" (never a bare "flex" class) in the markup below,
+       so its shown/hidden state is pinned directly to the element id
+       rather than relying on utility-class combinations alone. */
+    #mobileMenu.hidden { display: none !important; }
+    #mobileMenu:not(.hidden) { display: flex !important; flex-direction: column; }
+  </style>
+</head>
+<body class="bg-black text-white m-0 p-0 overflow-x-hidden" style="font-family: 'Merriweather', Georgia, serif;">
+
+  <!-- NAVIGATION -->
+  <nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4" style="background: linear-gradient(180deg, rgba(0,0,0,0.97) 0%, rgba(10,0,0,0.85) 100%); border-bottom: 1px solid rgba(139,0,0,0.4); backdrop-filter: blur(12px);">
+    <div class="flex items-center gap-3">
+      <img src="assets/logo.png" style="height: 80px; width: auto;" alt="Crimson Blaze Logo">
+      <div style="display:flex; flex-direction:column; gap:2px;">
+        <div style="font-family:'Cinzel',serif; font-weight:700; font-size:1.2rem; letter-spacing:0.12em; color:#F8F8FF; line-height:1;">CRIMSON BLAZE LEGALTECH</div>
+        <div style="font-family:'Cinzel',serif; font-size:0.85rem; letter-spacing:0.25em; color:#D00000; line-height:1;">DEFENSE DECISION INTELLIGENCE™</div>
+      </div>
+    </div>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="#home" onclick="showPage('home')" class="nav-link text-sm tracking-widest uppercase transition-colors duration-300 hover:text-red-500" style="font-family:'Cinzel',serif; color:#F8F8FF; font-size:0.85rem; letter-spacing:0.2em;">Home</a>
+      <a href="#platform" onclick="showPage('platform')" class="nav-link text-sm tracking-widest uppercase transition-colors duration-300 hover:text-red-500" style="font-family:'Cinzel',serif; color:#F8F8FF; font-size:0.85rem; letter-spacing:0.2em;">Platform</a>
+      <a href="#pricing" onclick="showPage('pricing')" class="nav-link text-sm tracking-widest uppercase transition-colors duration-300 hover:text-red-500" style="font-family:'Cinzel',serif; color:#F8F8FF; font-size:0.85rem; letter-spacing:0.2em;">Pricing</a>
+      <a href="#impact" onclick="showPage('impact')" class="nav-link text-sm tracking-widest uppercase transition-colors duration-300 hover:text-red-500" style="font-family:'Cinzel',serif; color:#F8F8FF; font-size:0.85rem; letter-spacing:0.2em;">Impact</a>
+      <a href="#founder" onclick="showPage('founder')" class="nav-link text-sm tracking-widest uppercase transition-colors duration-300 hover:text-red-500" style="font-family:'Cinzel',serif; color:#F8F8FF; font-size:0.85rem; letter-spacing:0.2em;">Founder</a>
+      <a href="#contact" onclick="showPage('contact')" class="nav-link text-sm tracking-widest uppercase transition-colors duration-300 hover:text-red-500" style="font-family:'Cinzel',serif; color:#F8F8FF; font-size:0.85rem; letter-spacing:0.2em;">Contact</a>
+      <a href="https://app.crimsonblazelegaltech.com" class="nav-link text-sm tracking-widest uppercase transition-colors duration-300 hover:text-red-500" style="font-family:'Cinzel',serif; color:#D4AF37; font-size:0.85rem; letter-spacing:0.2em;">Log In</a>
+      <a href="#contact" onclick="showPage('contact')" class="nav-link px-5 py-2 text-xs tracking-widest uppercase transition-all duration-300" style="font-family:'Cinzel',serif; background: linear-gradient(135deg, #8B0000, #DC143C); border: 1px solid rgba(220,20,60,0.5); letter-spacing:0.18em; color:#F8F8FF; font-size:0.85rem;">Request Access</a>
+    </div>
+    <button class="md:hidden flex flex-col gap-1.5 p-2" id="mobileBtn" type="button">
+      <span class="block w-6 h-0.5 bg-red-600"></span>
+      <span class="block w-4 h-0.5 bg-red-600"></span>
+      <span class="block w-6 h-0.5 bg-red-600"></span>
+    </button>
+  </nav>
+
+  <div id="mobileMenu" class="fixed top-0 left-0 right-0 bottom-0 z-40 hidden flex-col items-center justify-center gap-8" style="background: rgba(0,0,0,0.98);">
+    <button class="absolute top-6 right-6 text-red-500 text-2xl" id="mobileClose" type="button">✕</button>
+    <a href="#home" onclick="showPage('home')" class="nav-link" style="font-family:'Cinzel',serif; font-size:2.3rem; letter-spacing:0.2em; color:#C0C0C0;">HOME</a>
+    <a href="#platform" onclick="showPage('platform')" class="nav-link" style="font-family:'Cinzel',serif; font-size:2rem; letter-spacing:0.2em; color:#C0C0C0;">PLATFORM</a>
+    <a href="#pricing" onclick="showPage('pricing')" class="nav-link" style="font-family:'Cinzel',serif; font-size:2rem; letter-spacing:0.2em; color:#C0C0C0;">PRICING</a>
+    <a href="#impact" onclick="showPage('impact')" class="nav-link" style="font-family:'Cinzel',serif; font-size:2rem; letter-spacing:0.2em; color:#C0C0C0;">IMPACT</a>
+    <a href="#founder" onclick="showPage('founder')" class="nav-link" style="font-family:'Cinzel',serif; font-size:2rem; letter-spacing:0.2em; color:#C0C0C0;">FOUNDER</a>
+    <a href="#contact" onclick="showPage('contact')" class="nav-link" style="font-family:'Cinzel',serif; font-size:2rem; letter-spacing:0.2em; color:#C0C0C0;">CONTACT</a>
+    <a href="https://app.crimsonblazelegaltech.com" class="nav-link" style="font-family:'Cinzel',serif; font-size:2rem; letter-spacing:0.2em; color:#D4AF37;">LOG IN</a>
+  </div>
+
+  <!-- HOME PAGE -->
+  <div id="page-home">
+
+    <!-- HERO -->
+    <section id="home" class="relative flex items-center justify-center overflow-hidden">
+      <img src="https://preview.webstudio.ai/cgi/image/dev/68244555ea0864e4f31ddfe42f9e2310c4578186232a21a73b9eab55a4549e6b.png?width=1344&height=768&format=auto"
+           class="absolute inset-0 w-full h-full object-cover" style="opacity:0.55;" alt="Background">
+
+      <div class="absolute inset-0"
+           style="background: linear-gradient(180deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.3) 40%, rgba(0,0,0,0.85) 100%);">
+      </div>
+
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: linear-gradient(rgba(139,0,0,0.06) 1px, transparent 1px),
+                                linear-gradient(90deg, rgba(139,0,0,0.06) 1px, transparent 1px);
+                  background-size: 60px 60px;">
+      </div>
+
+      <div class="relative z-10 max-w-6xl mx-auto px-6 pt-28">
+
+        <div class="flex items-center gap-3 mb-8">
+          <div class="h-px w-12 bg-red-700"></div>
+          <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#D00000; text-transform:uppercase;">
+            CRIMSON BLAZE LEGALTECH
+          </span>
+          <div class="h-px w-12 bg-red-700"></div>
+        </div>
+
+        <div class="relative">
+          <div style="font-family:'Cinzel',serif; font-size:clamp(2.8rem,7vw,6rem); font-weight:900; line-height:0.95; letter-spacing:-0.02em; color:#F8F8FF; text-transform:uppercase;">
+            <div>DEFENSE</div>
+            <div style="margin-left:clamp(1rem,5vw,5rem); color:transparent; -webkit-text-stroke:1.5px rgba(230,20,20,1);">
+              DECISION
+            </div>
+            <div style="margin-left:clamp(2rem,10vw,10rem); color:transparent; -webkit-text-stroke:1.5px rgba(230,20,20,1);">
+              INTELLIGENCE™
+            </div>
+          </div>
+
+          <div class="mt-4 mb-6"
+               style="width:clamp(400px,40vw,400px); height:4px; background:linear-gradient(90deg,#8B0000,#C0C0C0,transparent);">
+          </div>
+
+          <p style="width:100%; font-family:'Cinzel',serif; font-weight:900; font-size:clamp(2.9rem,3vw,3.6rem); color:#F8F8FF; line-height:1.2; margin-bottom:1rem;">
+            Rewriting the Rules of Criminal Defense<br/>
+            <span style="font-family:'Kaushan Script',cursive; font-weight:600; color:#C1121F; font-size:clamp(1.6rem,2vw,2.2rem);">
+              Judicial intelligence. Case strategy. Motion, brief, and writ drafting. All in one platform.
+            </span>
+          </p>
+
+          <p style="font-family:'Cinzel',serif; font-size:0.85rem; letter-spacing:0.04em; color:#D4AF37; background:rgba(139,0,0,0.12); border:1px solid rgba(212,175,55,0.35); display:inline-block; padding:0.6rem 1.1rem; margin-bottom:2rem; clip-path:polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));">
+            Judge Intelligence &amp; Case Analysis are verified for Potter &amp; Randall Counties today, expanding county by county. Motion drafting, Brief/Writ Builder, and statute/case-law research are available statewide now.
+          </p>
+
+          <div class="flex flex-wrap gap-4">
+            <button type="button"
+                    onclick="showPage('platform');"
+                    class="px-8 py-4 text-sm tracking-widest uppercase font-semibold transition-all duration-300 hover:scale-105"
+                    style="font-family:'Cinzel',serif; background:linear-gradient(135deg,#8B0000 0%,#DC143C 100%);
+                           border:1px solid rgba(220,20,60,0.4); font-size:1rem; letter-spacing:0.22em; color:#F8F8FF;
+                           clip-path:polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));">
+              Explore the Platform
+            </button>
+
+            <button type="button"
+                    onclick="showPage('founder');"
+                    class="px-8 py-4 text-sm tracking-widest uppercase transition-all duration-300 hover:text-red-400"
+                    style="font-family:'Cinzel',serif; border:1px solid rgba(192,192,192,0.25); font-size:1rem;
+                           letter-spacing:0.22em; color:#F8F8FF;
+                           clip-path:polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));">
+              Our Story
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-px"
+             style="border:1px solid rgba(139,0,0,0.3);">
+
+          <div class="p-8 flex flex-col gap-2"
+               style="background:rgba(10,0,0,0.75); border-right:1px solid rgba(139,0,0,0.2);">
+            <span style="font-family:'Cinzel',serif; font-size:2rem; font-weight:700; color:#DC143C;">
+              101 of 174 Jurisdictions
+            </span>
+            <span style="font-family:'Merriweather',serif; font-size:1rem; color:#FFFFFF; letter-spacing:0.1em; font-style:italic;">
+              Plea‑based resolution is now a global pattern, not a U.S. anomaly.
+            </span>
+            <span style="font-family:'Cinzel',serif; font-size:0.85rem; color:#C7C7C7; letter-spacing:0.1em;">
+              Paolini, Kantorowicz‑Reznichenko & Voigt (2025)
+            </span>
+          </div>
+
+          <div class="p-8 flex flex-col gap-2"
+               style="background:rgba(10,0,0,0.75); border-right:1px solid rgba(139,0,0,0.2);">
+            <span style="font-family:'Cinzel',serif; font-size:2rem; font-weight:700; color:#DC143C;">
+              &lt;2% Go to Trial
+            </span>
+            <span style="font-family:'Merriweather',serif; font-size:1rem; color:#FFFFFF; letter-spacing:0.1em; font-style:italic;">
+              Fewer than 2% of cases reach a jury — making pre‑trial outcome data the decisive lever of defense.
+            </span>
+            <span style="font-family:'Cinzel',serif; font-size:0.85rem; color:#C7C7C7; letter-spacing:0.1em;">
+              ABA Plea Bargain Task Force (2023)
+            </span>
+          </div>
+
+          <div class="p-8 flex flex-col gap-2"
+               style="background:rgba(10,0,0,0.75); border-right:1px solid rgba(139,0,0,0.2);">
+            <span style="font-family:'Cinzel',serif; font-size:2rem; font-weight:700; color:#DC143C;">
+              An All‑Time High
+            </span>
+            <span style="font-family:'Merriweather',serif; font-size:1rem; color:#FFFFFF; letter-spacing:0.1em; font-style:italic;">
+              Texas felony filings reached record levels — pushing defenders into triage.
+            </span>
+            <span style="font-family:'Cinzel',serif; font-size:0.85rem; color:#C7C7C7; letter-spacing:0.1em;">
+              Texas OCA | FY2023
+            </span>
+          </div>
+
+          <div class="p-8 flex flex-col gap-2"
+               style="background:rgba(10,0,0,0.75);">
+            <span style="font-family:'Cinzel',serif; font-size:2rem; font-weight:700; color:#DC143C;">
+              35 Hours Average
+            </span>
+            <span style="font-family:'Merriweather',serif; font-size:1rem; color:#FFFFFF; letter-spacing:0.1em; font-style:italic;">
+              Required for competent felony defense — time most teams don't have.
+            </span>
+            <span style="font-family:'Cinzel',serif; font-size:0.85rem; color:#C7C7C7; letter-spacing:0.1em;">
+              RAND / NCSC / ABA (2023)
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BILLY BEANE / MONEYBALL SECTION -->
+    <div class="relative z-10 max-w-4xl mx-auto px-6 pt-16 pb-8 text-center">
+      <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#D00000; text-transform:uppercase; margin-bottom:0.5rem;">
+        STATISTICAL ADVANTAGE
+      </div>
+      <h2 style="font-family:'Cinzel',serif; font-size:clamp(1.8rem,3.5vw,2.5rem); font-weight:700; color:#D4AF37; letter-spacing:0.04em; text-transform:uppercase; margin-bottom:1rem;">
+        Moneyball for Criminal Defense
+      </h2>
+      <p style="font-family:'Merriweather'; font-weight:300; color:#C0C0C0; font-size:clamp(1.2rem,2.2vw,1.4rem); line-height:1.7; margin:0 auto 1rem;">
+        In baseball, Billy Beane used analytics to beat teams with four times the payroll and proved that data wins games. In criminal defense, you're up against a system with infinite dockets and institutional memory. <span style="color:#D00000;">Crimson Blaze</span> applies that same <em>Moneyball</em> mindset to criminal defense — real judicial data, verified from the record, engineered to give the defense the decisive strategic edge.
+      </p>
+
+      <div class="relative">
+        <img src="assets/Moneyball_baseball.jpg"
+             class="w-full h-auto object-cover"
+             style="clip-path:polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%); opacity:0.9;"
+             alt="Moneyball Criminal Defense" />
+
+        <div class="absolute top-0 right-0 w-10 h-10"
+             style="border-top:2px solid #8B0000; border-right:2px solid #8B0000;"></div>
+        <div class="absolute bottom-0 left-0 w-10 h-10"
+             style="border-bottom:2px solid #8B0000; border-left:2px solid #8B0000;"></div>
+      </div>
+    </div>
+
+    <!-- CATEGORY DEFINITION SECTION (DDI) -->
+    <section class="relative py-28 overflow-hidden"
+             style="background: linear-gradient(135deg, #0A0000 0%, #111 50%, #0D0000 100%);">
+
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: repeating-linear-gradient(45deg, rgba(139,0,0,0.04) 0px, rgba(139,0,0,0.04) 1px, transparent 1px, transparent 60px);">
+      </div>
+
+      <div class="absolute right-0 top-1/2 -translate-y-1/2 select-none pointer-events-none"
+           style="font-family:'Cinzel',serif; font-size:12rem; font-weight:900; color:rgba(139,0,0,0.04); line-height:1; white-space:nowrap;">
+        DDI
+      </div>
+
+      <div class="relative max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+
+        <div>
+          <div class="flex items-center gap-3 mb-6">
+            <div style="width:3px; height:48px; background: linear-gradient(180deg, #8B0000, #DC143C);"></div>
+            <div>
+              <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#D00000; text-transform:uppercase; margin-bottom:4px;">
+                Category Definition
+              </div>
+              <h2 style="font-family:'Cinzel',serif; font-size:clamp(2rem,3.5vw,2.5rem); font-weight:700; color:#F8F8FF; letter-spacing:0.04em; line-height:1.2;">
+                Defense Decision<br/>Intelligence™
+              </h2>
+            </div>
+          </div>
+
+          <div class="h-px mb-8"
+               style="background: linear-gradient(90deg, rgba(139,0,0,0.6), transparent);">
+          </div>
+
+          <p style="font-family:'Merriweather',serif; font-size:1rem; line-height:2; color:rgba(240,240,240,0.95); font-weight:400; text-align:left;">
+             <strong style="color:#B10000;">Defense Decision Intelligence™ (DDI™)</strong> is the <em>Moneyball</em> engine of modern criminal defense — a category-defining vertical AI framework that replaces instinct and tradition with verified outcome intelligence. By transforming authenticated district court records into structured case intelligence, <strong style="color:#B10000;">DDI™</strong> exposes the patterns that actually shape results: judicial tendencies, case-resolution behavior, plea and dismissal trends, and conviction outcomes by court. Just as sabermetrics revolutionized baseball by revealing hidden competitive advantages, <strong style="color:#B10000;">DDI™</strong> rewrites the rules of defense strategy by revealing what actually drives outcomes across Texas courtrooms. No guesswork. No assumptions. Only data-driven clarity and a competitive edge the defense has never had before.
+            <br><br>
+            <strong style="color:#B10000;">DDI™</strong> pairs this core intelligence with an aggressive operational lineup: a library of 65 attorney-editable, tailored motion frameworks across 13 defense-focused categories; composite judicial scoring through the Blaze Resolution Index™ (BRI™); strategic case analysis via the Texas Trial Strategist™; a Brief Builder and Writ Builder for Rule 38.1 appellate briefs and Article 11.07 habeas corpus writs on the CCA's mandatory form; and an AI Secretary suite that handles email triage, scheduling, and task prioritization to eliminate operational overhead.
+            <br><br>
+            This is Moneyball for criminal defense.
+          </p>
+
+          <div class="my-6 p-5" style="background: linear-gradient(135deg, rgba(139,0,0,0.25), rgba(15,0,0,0.95)); border: 1px solid rgba(220,20,60,0.35); border-left: 4px solid #DC143C; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));">
+            <p style="font-family:'Kaushan Script'; font-size:1.55rem; color:#FDFDF9; font-weight:300; letter-spacing:0.06em; line-height:1.6;">Hidden patterns. Strategic leverage.</p>
+          </div>
+
+          <p style="font-family:'Merriweather',serif; font-size:1rem; line-height:2; color:#BFBFBF; font-weight:400; text-align:left; margin-top:1.5rem;">
+            Crimson Blaze does not provide legal advice. DDI™ delivers clarity, pattern recognition, and decision‑support intelligence that strengthens attorney judgment — it never replaces it.
+          </p>
+        </div>
+
+        <div class="relative md:translate-x-10 md:ml-6">
+          <img src="https://preview.webstudio.ai/cgi/image/dev/d15aaad2731e9a856361608d754442832c2d279ff28577edcdcbb3f771878323.png?width=1344&height=768&format=auto"
+               alt="Legal intelligence visualization"
+               class="w-full h-auto"
+               style="opacity:0.85; transform: scale(1.25); transform-origin: center; clip-path: polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%);" />
+
+          <div class="absolute inset-0"
+               style="background: linear-gradient(135deg, rgba(139,0,0,0.15), transparent);
+                      clip-path: polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%);">
+          </div>
+
+          <div class="absolute top-0 right-0 w-8 h-8"
+               style="border-top: 2px solid #8B0000; border-right: 2px solid #8B0000;">
+          </div>
+          <div class="absolute bottom-0 left-0 w-8 h-8"
+               style="border-bottom: 2px solid #8B0000; border-left: 2px solid #8B0000;">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PLATFORM PREVIEW / COMING SOON -->
+    <section id="platform-preview" class="relative py-24 overflow-hidden" style="background:#050000;">
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: repeating-linear-gradient(-45deg, rgba(139,0,0,0.03) 0px, rgba(139,0,0,0.03) 1px, transparent 1px, transparent 70px);">
+      </div>
+
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <div class="flex items-center gap-3 mb-6">
+            <div style="width:3px; height:48px; background:linear-gradient(180deg,#8B0000,#DC143C);"></div>
+            <div>
+              <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#D00000; text-transform:uppercase;">
+                Restricted Access Portal
+              </div>
+              <h2 style="font-family:'Cinzel',serif; font-size:clamp(2rem,3.5vw,2.6rem); font-weight:700; color:#F8F8FF; letter-spacing:0.04em; line-height:1.2;">
+                Defense Intelligence for<br/>Licensed Counsel
+              </h2>
+            </div>
+          </div>
+          <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.9; margin-bottom:0.75rem;">
+  <strong style="color:#B10000;">Texas Trial Strategist™</strong> is restricted to licensed Texas criminal defense attorneys.
+  At registration, attorneys provide their bar number and complete a binding attestation confirming:
+</p>
+<div style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.9; margin-bottom:1rem;">
+  <div style="padding-left:1.3rem; position:relative; margin-bottom:0.6rem;"><span style="position:absolute; left:0; color:#c9a84c;">◆</span>They hold an active State Bar of Texas license in good standing (or an active license in another U.S. jurisdiction AND are actively admitted pro hac vice in a pending Texas court proceeding).</div>
+  <div style="padding-left:1.3rem; position:relative; margin-bottom:0.6rem;"><span style="position:absolute; left:0; color:#c9a84c;">◆</span>They have provided accurate, verifiable attorney identification credentials (including your Texas Bar Card number or state bar registration details).</div>
+  <div style="padding-left:1.3rem; position:relative; margin-bottom:0.6rem;"><span style="position:absolute; left:0; color:#c9a84c;">◆</span>They are not currently suspended, disbarred, or otherwise restricted from practicing law in any jurisdiction.</div>
+  <div style="padding-left:1.3rem; position:relative; margin-bottom:0.6rem;"><span style="position:absolute; left:0; color:#c9a84c;">◆</span>They are not a prosecutor, district attorney, assistant district attorney, county attorney, law enforcement officer, police officer, or any government employee whose role conflicts with the platform's defense‑only purpose.</div>
+  <div style="padding-left:1.3rem; position:relative; margin-bottom:0.6rem;"><span style="position:absolute; left:0; color:#c9a84c;">◆</span>They understand that falsely claiming to be a licensed attorney can constitute a criminal offense under Texas Penal Code § 38.122, a third‑degree felony punishable by up to 10 years in prison and a $10,000 fine.</div>
+  <div style="padding-left:1.3rem; position:relative; margin-bottom:0.6rem;"><span style="position:absolute; left:0; color:#c9a84c;">◆</span>Any false statement may result in immediate account termination. Knowingly false claims of attorney licensure may also be referred to appropriate authorities as described above.</div>
+  <div style="padding-left:1.3rem; position:relative; margin-bottom:0.6rem;"><span style="position:absolute; left:0; color:#c9a84c;">◆</span>They agree to the Platform License Agreement, which requires independent professional judgment, attorney responsibility for all legal work, compliance with Texas Disciplinary Rules of Professional Conduct (TDRPC), a personal/non‑transferable license, the prosecutor exclusion, and Texas law and venue in Randall County or Potter County, Texas, for any disputes.</div>
+</div>
+<p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.9;">
+  Every registration is personally reviewed against State Bar records — typically same business day. Any attorney identified as a prosecutor, state employee, or not in good standing is <em>immediately</em> revoked.
+</p>
+        </div>
+        <div class="relative">
+          <div style="width:100%; min-height:260px; background:rgba(10,0,0,0.9); border:1px solid rgba(139,0,0,0.4);
+                      clip-path:polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%); display:flex; align-items:center; justify-content:center; padding:2rem;">
+            <div style="text-align:center;">
+              <div style="font-family:'Cinzel',serif; font-size:0.85rem; letter-spacing:0.3em; color:#DC143C; text-transform:uppercase; margin-bottom:0.75rem;">
+                Credential Verification Required
+              </div>
+              <div style="font-family:'Cinzel',serif; font-size:1.5rem; color:#FFFFFF; margin-bottom:0.75rem; font-weight:700;">
+                Licensed Counsel Only
+              </div>
+              <p style="font-family:'Merriweather',serif; font-size:0.95rem; color:#A0A0A0; line-height:1.8; max-width:340px; margin:0 auto;">
+                Analytical software strictly for licensed defense attorneys. Crimson Blaze does not render legal advice or represent members of the public.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO WE SERVE -->
+    <section class="relative py-28 overflow-hidden" style="background:#0A0000;">
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: repeating-linear-gradient(-45deg, rgba(139,0,0,0.03) 0px, rgba(139,0,0,0.03) 1px, transparent 1px, transparent 70px);">
+      </div>
+
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex items-center gap-4 mb-12">
+          <div style="width:3px; height:48px; background:linear-gradient(180deg,#8B0000,#DC143C);"></div>
+          <div>
+            <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#D00000; text-transform:uppercase;">
+              Who We Serve
+            </div>
+            <h2 style="font-family:'Cinzel',serif; font-size:clamp(2rem,3.5vw,2.6rem); font-weight:700; color:#F8F8FF; letter-spacing:0.04em; line-height:1.2;">
+              Built Exclusively for the<br/>Defense Profession
+            </h2>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+
+          <div class="p-8 relative"
+               style="background:rgba(20,0,0,0.85); border:1px solid rgba(139,0,0,0.3);
+                      clip-path:polygon(0 0, 94% 0, 100% 6%, 100% 100%, 6% 100%, 0 94%);">
+            <h3 style="font-family:'Cinzel',serif; font-size:1.4rem; color:#DC143C; margin-bottom:0.5rem;">
+              Criminal Defense Attorneys
+            </h3>
+            <p style="font-family:'Merriweather',serif; font-size:0.95rem; color:#C8C8C8; line-height:1.8;">
+              Judicial intelligence, sentencing analytics, and strategic case insight — plus motion, brief, and writ drafting — for licensed counsel handling high‑stakes criminal matters.
+            </p>
+          </div>
+
+          <div class="p-8 relative"
+               style="background:rgba(20,0,0,0.85); border:1px solid rgba(139,0,0,0.3);
+                      clip-path:polygon(0 6%, 6% 0, 100% 0, 100% 94%, 94% 100%, 0 100%);">
+            <h3 style="font-family:'Cinzel',serif; font-size:1.4rem; color:#DC143C; margin-bottom:0.5rem;">
+              Public Defender Offices
+            </h3>
+            <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.8;">
+              High‑volume teams use DDI™ to triage caseloads, surface judicial tendencies, and organize verified outcome data.
+            </p>
+          </div>
+
+          <div class="p-8 relative"
+               style="background:rgba(20,0,0,0.85); border:1px solid rgba(139,0,0,0.3);
+                      clip-path:polygon(0 0, 94% 0, 100% 6%, 100% 100%, 6% 100%, 0 94%);">
+            <h3 style="font-family:'Cinzel',serif; font-size:1.4rem; color:#DC143C; margin-bottom:0.5rem;">
+              Defense‑Led Legal Teams
+            </h3>
+            <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.8;">
+              Structured legal intelligence for attorney‑supervised teams, turning complex case data into actionable insight while keeping attorneys firmly in control.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <section class="relative py-20 overflow-hidden"
+             style="background:linear-gradient(135deg,#1A0000,#0A0000); border-top:1px solid rgba(139,0,0,0.3);">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <h2 style="font-family:'Cinzel',serif; font-size:clamp(1.8rem,3vw,2.4rem); color:#D00000; font-weight:700; letter-spacing:0.04em; margin-bottom:1rem;">
+          The System Has Data. Now the Defense Does Too.
+        </h2>
+
+        <p style="font-family:'Kaushan Script', cursive; font-size:1.7rem; color:#F8F8FF; max-width:700px; margin:0 auto 2rem; line-height:1.9;">
+          "Good Lawyers Know the Law. Great Lawyers Know the Judge."
+        </p>
+
+        <button type="button"
+                onclick="showPage('contact');"
+                class="px-10 py-4 text-sm tracking-widest uppercase font-semibold transition-all duration-300 hover:scale-105"
+                style="font-family:'Cinzel',serif; background:linear-gradient(135deg,#8B0000,#DC143C);
+                       border:1px solid rgba(220,20,60,0.4); color:#F8F8FF; letter-spacing:0.22em;
+                       clip-path:polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));">
+          Request Access
+        </button>
+
+      </div>
+    </section>
+  </div><!-- end page-home -->
+
+  <!-- PLATFORM PAGE -->
+  <div id="page-platform" class="hidden">
+
+    <!-- TEXAS TRIAL STRATEGIST -->
+    <section class="relative py-24 overflow-hidden" style="background:#0A0000;">
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: repeating-linear-gradient(-45deg, rgba(139,0,0,0.03) 0px, rgba(139,0,0,0.03) 1px, transparent 1px, transparent 70px);">
+      </div>
+
+      <div class="max-w-6xl mx-auto px-6 mb-16 text-center">
+        <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#D00000; text-transform:uppercase; margin-bottom:0.75rem;">
+          Sabermetrics for Criminal Defense
+        </div>
+        <h1 style="font-family:'Cinzel',serif; font-size:clamp(2.2rem,4vw,3.2rem); color:#F8F8FF; font-weight:700; letter-spacing:0.04em; line-height:1.2; margin-bottom:1.2rem;">
+          The Moneyball Advantage in Court
+        </h1>
+        <p style="font-family:'Merriweather',serif; font-size:1.2rem; line-height:2; color:#C0C0C0; max-width:820px; margin:0 auto;">
+          In baseball, Moneyball proved that legacy intuition loses to empirical data. In criminal defense, prosecutors rely on an institutional data monopoly while defense attorneys rely on memory and hallway rumors. <span style="color:#DC143C; font-weight:700;">Crimson Blaze</span> changes the math. By engineering raw public court dockets into high-yield sabermetric intelligence, our platform empowers licensed counsel to out-think, out-prepare, and out-maneuver the opposition.
+        </p>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+        <div>
+          <div class="flex items-center gap-3 mb-3">
+            <div style="width:40px; height:2px; background:linear-gradient(90deg,#DC143C,#888);"></div>
+            <span style="font-family:'Cinzel',serif; font-size:1em; letter-spacing:0.35em; color:#D00000; text-transform:uppercase; font-weight:700;">
+              Proprietary Tool I
+            </span>
+          </div>
+
+          <h3 style="font-family:'Cinzel',serif; font-size:clamp(1.8rem,3vw,2.5rem); color:#F8F8FF; font-weight:700; margin-bottom:1.2rem;">
+            The Texas Trial Strategist™
+          </h3>
+
+          <p style="font-family:'Merriweather',serif; font-size:1rem; line-height:1.9; color:#C0C0C0; margin-bottom:1.2rem;">
+            A structured analytical engine that converts verified court records into immediate tactical clarity. Just as sabermetrics isolates a hitter's true discipline, the <span style="color:#DC143C; font-weight:700;">Texas Trial Strategist™</span> decodes judge-level tendencies, motion-grant behavior, and outcome patterns from manually verified case data — giving Texas criminal defense attorneys grounded, data-driven leverage.
+          </p>
+
+          <p style="color:#D00000; font-family:'Kaushan Script',cursive; font-size:1.35rem; font-weight:300; letter-spacing:0.02em; margin-bottom:1.5rem;">
+            "Eliminate courtroom blind spots with empirical sabermetric intelligence."
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+            <div style="background:rgba(15,0,0,0.6); border:1px solid rgba(139,0,0,0.3); padding:1.2rem; clip-path:polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%);">
+              <h5 style="font-family:'Cinzel',serif; font-size:1.3rem; color:#DC143C; margin-bottom:0.3rem;">01</h5>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C0C0C0; line-height:1.6;">
+                <strong>Tailored Motion Drafts</strong> — Court-ready motions auto-filled from your case facts, charge, and judge — not a blank template. Case-law retrieval is fact-driven, not just category-driven: it reads what actually happened in your case and ranks results by controlling-authority tier — U.S. Supreme Court, then the Texas Court of Criminal Appeals, then the Seventh Court of Appeals — ahead of merely persuasive opinions. When your facts raise more than one distinct legal issue, each gets its own labeled section with its own authority instead of only the issue matching the motion's primary category. Draft, exhibits, and proposed order generated together, ready to file in minutes instead of hours.
+              </p>
+            </div>
+
+            <div style="background:rgba(15,0,0,0.6); border:1px solid rgba(139,0,0,0.3); padding:1.2rem; clip-path:polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%);">
+              <h5 style="font-family:'Cinzel',serif; font-size:1.3rem; color:#DC143C; margin-bottom:0.3rem;">02</h5>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C0C0C0; line-height:1.6;">
+                <strong>Strategic Issue Spotting</strong> — Enter your case facts in plain language and the platform automatically flags constitutional and evidentiary vulnerabilities across 14 issue categories — Miranda, warrantless search, chain of custody, eyewitness identification, Brady violations, and more — each paired with controlling case authority the moment they're detected.
+              </p>
+            </div>
+
+            <div style="background:rgba(15,0,0,0.6); border:1px solid rgba(139,0,0,0.3); padding:1.2rem; clip-path:polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%);">
+              <h5 style="font-family:'Cinzel',serif; font-size:1.3rem; color:#DC143C; margin-bottom:0.3rem;">03</h5>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C0C0C0; line-height:1.6;">
+                <strong>Judge Intelligence &amp; BRI™ Scoring</strong> — Know exactly how a specific judge handles a specific charge before you ever walk into the courtroom — sentencing bands, dismissal rates, and motion-grant behavior scored from verified local dockets.
+              </p>
+            </div>
+
+            <div style="background:rgba(15,0,0,0.6); border:1px solid rgba(139,0,0,0.3); padding:1.2rem; clip-path:polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%);">
+              <h5 style="font-family:'Cinzel',serif; font-size:1.3rem; color:#DC143C; margin-bottom:0.3rem;">04</h5>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C0C0C0; line-height:1.6;">
+                <strong>Outcome Pathway Simulator</strong> — Pulls the dismissal rate, prison risk, and deferred/plea rate for this exact judge and charge, then puts the plea path side-by-side against the no-deal path — the documented gap between them, not a guess.
+              </p>
+            </div>
+
+            <div style="background:rgba(15,0,0,0.6); border:1px solid rgba(139,0,0,0.3); padding:1.2rem; clip-path:polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%);">
+              <h5 style="font-family:'Cinzel',serif; font-size:1.3rem; color:#DC143C; margin-bottom:0.3rem;">05</h5>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C0C0C0; line-height:1.6;">
+                <strong>Brief &amp; Writ Builder</strong> — Guided appellate brief drafting under Rule 38.1 and Article 11.07 habeas writs on the CCA's mandatory form, with AI assistance that drafts arguments from your own notes and finds supporting pages in an uploaded case record for the issue you name.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <div id="demo-video" class="relative w-full flex items-center justify-center self-center">
+          <div style="width:100%; background:rgba(139,0,0,0.14); border:1.5px solid rgba(220,20,60,0.45);
+                      box-shadow:0 20px 50px rgba(0,0,0,0.85);
+                      clip-path:polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%); padding:1.5rem;">
+            <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#DC143C; text-transform:uppercase; margin-bottom:0.8rem; text-align:center;">
+              Interface Showcase
+            </div>
+            <div style="font-family:'Cinzel',serif; font-size:clamp(1.3rem,2.2vw,1.8rem); color:#F8F8FF; margin-bottom:1rem; font-weight:700; letter-spacing:0.04em; text-align:center;">
+              Platform Demo Walkthrough
+            </div>
+
+            <div style="margin-bottom:1.6rem;">
+              <div style="font-family:'Cinzel',serif; font-size:0.85rem; letter-spacing:0.1em; color:#C0C0C0; text-transform:uppercase; margin-bottom:0.5rem; text-align:center;">Quick Highlight Reel — All Features</div>
+              <video controls preload="metadata" playsinline style="width:100%; max-width:640px; display:block; margin:0 auto; background:#000;">
+                <source src="assets/demo-clips/highlight-reel.mp4" type="video/mp4" />
+                Your browser doesn't support embedded video. <a href="assets/demo-clips/highlight-reel.mp4" style="color:#DC143C;">Download this clip</a> instead.
+              </video>
+            </div>
+
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1.2rem;">
+
+              <div>
+                <div style="font-family:'Cinzel',serif; font-size:0.85rem; letter-spacing:0.1em; color:#C0C0C0; text-transform:uppercase; margin-bottom:0.5rem; text-align:center;">Case Analysis</div>
+                <video controls preload="metadata" playsinline style="width:100%; display:block; background:#000;">
+                  <source src="assets/demo-clips/case-analysis.mp4" type="video/mp4" />
+                  Your browser doesn't support embedded video. <a href="assets/demo-clips/case-analysis.mp4" style="color:#DC143C;">Download this clip</a> instead.
+                </video>
+              </div>
+
+              <div>
+                <div style="font-family:'Cinzel',serif; font-size:0.85rem; letter-spacing:0.1em; color:#C0C0C0; text-transform:uppercase; margin-bottom:0.5rem; text-align:center;">Motion Library</div>
+                <video controls preload="metadata" playsinline style="width:100%; display:block; background:#000;">
+                  <source src="assets/demo-clips/motion-library.mp4" type="video/mp4" />
+                  Your browser doesn't support embedded video. <a href="assets/demo-clips/motion-library.mp4" style="color:#DC143C;">Download this clip</a> instead.
+                </video>
+              </div>
+
+              <div>
+                <div style="font-family:'Cinzel',serif; font-size:0.85rem; letter-spacing:0.1em; color:#C0C0C0; text-transform:uppercase; margin-bottom:0.5rem; text-align:center;">Brief Builder</div>
+                <video controls preload="metadata" playsinline style="width:100%; display:block; background:#000;">
+                  <source src="assets/demo-clips/brief-builder.mp4" type="video/mp4" />
+                  Your browser doesn't support embedded video. <a href="assets/demo-clips/brief-builder.mp4" style="color:#DC143C;">Download this clip</a> instead.
+                </video>
+              </div>
+
+              <div>
+                <div style="font-family:'Cinzel',serif; font-size:0.85rem; letter-spacing:0.1em; color:#C0C0C0; text-transform:uppercase; margin-bottom:0.5rem; text-align:center;">Writ Builder</div>
+                <video controls preload="metadata" playsinline style="width:100%; display:block; background:#000;">
+                  <source src="assets/demo-clips/writ-builder.mp4" type="video/mp4" />
+                  Your browser doesn't support embedded video. <a href="assets/demo-clips/writ-builder.mp4" style="color:#DC143C;">Download this clip</a> instead.
+                </video>
+              </div>
+
+              <div>
+                <div style="font-family:'Cinzel',serif; font-size:0.85rem; letter-spacing:0.1em; color:#C0C0C0; text-transform:uppercase; margin-bottom:0.5rem; text-align:center;">AI Secretary</div>
+                <video controls preload="metadata" playsinline style="width:100%; display:block; background:#000;">
+                  <source src="assets/demo-clips/ai-secretary.mp4" type="video/mp4" />
+                  Your browser doesn't support embedded video. <a href="assets/demo-clips/ai-secretary.mp4" style="color:#DC143C;">Download this clip</a> instead.
+                </video>
+              </div>
+
+            </div>
+            <div style="display:inline-block; margin-top:1.2rem; padding:0.5rem 1.4rem; border:1px solid rgba(220,20,60,0.5); background:rgba(20,0,0,0.9); font-family:'Cinzel',serif; font-size:1rem; color:#DC143C; letter-spacing:0.18em; font-weight:600;">
+              RESTRICTED ATTORNEY ACCESS
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BLAZE RESOLUTION INDEX -->
+    <section class="relative py-24 overflow-hidden" style="background:#0D0D0D;">
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: linear-gradient(rgba(192,192,192,0.02) 1px, transparent 1px),
+                                      linear-gradient(90deg, rgba(192,192,192,0.02) 1px, transparent 1px);
+                  background-size:48px 48px;"></div>
+
+      <div class="absolute -right-20 top-1/2 -translate-y-1/2 select-none pointer-events-none"
+           style="font-family:'Cinzel',serif; font-size:18rem; font-weight:900; color:rgba(192,192,192,0.02);">
+        BRI
+      </div>
+
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex items-start gap-8 mb-16 flex-wrap">
+          <div class="flex-1 min-w-64">
+            <div class="flex items-center gap-2 mb-4">
+              <div style="width:40px; height:2px; background:linear-gradient(90deg,#C0C0C0,#888);"></div>
+              <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#D00000; text-transform:uppercase;">
+                Proprietary Tool II
+              </span>
+            </div>
+
+            <h2 style="font-family:'Cinzel',serif; font-size:clamp(2rem,3.5vw,2.8rem); font-weight:700; color:#F8F8FF; letter-spacing:0.04em; line-height:1.2;">
+              Blaze Resolution<br/>Index™
+            </h2>
+
+            <div class="mt-4 h-px" style="background:linear-gradient(90deg,rgba(192,192,192,0.5),transparent); max-width:300px;"></div>
+          </div>
+
+          <div class="flex-1 min-w-64 pt-2">
+            <p style="font-family:'Merriweather',serif; font-size:1rem; line-height:2; color:rgba(230,230,230,1); font-weight:300;">
+              Every judge has a measurable strike zone. <span style="color:#DC143C; font-weight:700;">The Blaze Resolution Index™ (BRI™)</span> is our flagship composite sabermetric score built from verified public court records. <span style="color:#DC143C; font-weight:700;">BRI™</span> measures how completely a judge's docket is controlled by government‑favorable outcomes across conviction rates, incarceration pressure, probation stability, docket velocity, and motion dismissal patterns.
+            </p>
+          </div>
+        </div>
+
+        <div class="mb-8"
+             style="border:1px solid rgba(192,192,192,0.15);
+                    clip-path:polygon(0 0,100% 0,100% calc(100% - 20px),calc(100% - 20px) 100%,0 100%);">
+          <img src="assets/Moneyball_Blaze.png"
+               alt="Crimson Blaze — The Moneyball of Criminal Defense"
+               style="width:100%; height:auto; display:block;" />
+        </div>
+
+        <div class="grid md:grid-cols-1 gap-3">
+          <div class="flex flex-col gap-4">
+            <div class="p-7 flex gap-5 items-start"
+                 style="background:rgba(15,15,15,0.9); border:1px solid rgba(192,192,192,0.1); border-left:3px solid rgba(192,192,192,0.4);">
+              <div style="font-family:'Cinzel',serif; font-size:1.5rem; color:#DC143C;">I</div>
+              <div>
+                <div style="font-family:'Cinzel',serif; font-size:1.2rem; color:#F8F8FF; font-weight:600;">Informational, Not Advisory</div>
+                <p style="font-family:'Merriweather',serif; font-size:1rem; color:#999; font-style:italic;">
+                  <span style="color:#DC143C; font-weight:700;">BRI™</span> does not tell attorneys what to do. It shows them what the verified data says. Decisions always remain with licensed counsel.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-7 flex gap-5 items-start"
+                 style="background:rgba(15,15,15,0.9); border:1px solid rgba(192,192,192,0.1); border-left:3px solid rgba(139,0,0,0.6);">
+              <div style="font-family:'Cinzel',serif; font-size:1.5rem; color:#DC143C;">II</div>
+              <div>
+                <div style="font-family:'Cinzel',serif; font-size:1.2rem; color:#F8F8FF; font-weight:600;">Composite Structure</div>
+                <p style="font-family:'Merriweather',serif; font-size:1rem; color:#999; font-style:italic;">
+                  Built from independently calculated components derived from verified case data, then combined into a single, interpretable frame inside Case Analysis output as Panel A.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-7 flex gap-5 items-start"
+                 style="background:rgba(15,15,15,0.9); border:1px solid rgba(192,192,192,0.1); border-left:3px solid rgba(192,192,192,0.2);">
+              <div style="font-family:'Cinzel',serif; font-size:1.5rem; color:#DC143C;">III</div>
+              <div>
+                <div style="font-family:'Cinzel',serif; font-size:1.2rem; color:#fff; font-weight:600;">Built for Defense Teams</div>
+                <p style="font-family:'Merriweather',serif; font-size:1rem; color:#999; font-style:italic;">
+                  Structured outputs designed for attorneys — not data scientists. Clear, defensible intelligence that strengthens professional judgment.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 p-5"
+             style="background:rgba(139,0,0,0.08); border:1px solid rgba(139,0,0,0.2); border-left:3px solid #8B0000;">
+          <p style="font-family:'Merriweather',serif; font-size:0.72rem; color:rgba(192,192,192,0.6); line-height:1.7;">
+            <span style="font-family:'Cinzel',serif; color:#DC143C; font-size:1rem; letter-spacing:0.15em;">
+              IMPORTANT NOTICE:
+            </span>
+            <span style="color:#DC143C; font-weight:700;">Blaze Resolution Index™</span> is an informational analytics system built from verified public court records.
+            It does not constitute legal advice, strategic direction, or outcome prediction.
+            All legal decisions remain solely with licensed counsel.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MONEYBALL PLATFORM GRID (11 REAL ATTORNEY-FACING FEATURES) -->
+    <section class="relative py-24 overflow-hidden" style="background:#0A0000;">
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: repeating-linear-gradient(45deg, rgba(139,0,0,0.03) 0px, rgba(139,0,0,0.03) 1px, transparent 1px, transparent 60px);">
+      </div>
+      <div class="max-w-6xl mx-auto px-6 relative z-10">
+        <div class="text-center mb-14">
+          <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#D00000; text-transform:uppercase; margin-bottom:10px;">
+            The Defense Roster
+          </div>
+          <h2 style="font-family:'Cinzel',serif; font-size:clamp(1.8rem,3.5vw,2.6rem); font-weight:700; color:#F8F8FF; letter-spacing:0.03em;">
+            13 Attorney-Facing Features. One Sabermetric System.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- 01: Case Analysis Engine -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#D00000;">01 — CORE INTAKE</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">PRIMARY ENGINE</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">Case Analysis Engine</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                The core intake engine. Evaluates judge, charge, history, and case facts to produce a complete tactical, data-grounded strategic roadmap in seconds.
+              </p>
+            </div>
+          </div>
+
+          <!-- 02: Judge Intelligence Metrics / BRI™ -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">02 — SABERMETRICS</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">PROPRIETARY</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">Judge Intelligence / BRI™</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                The underlying scoring system. Measures judge-specific docket control and government-favorable outcome trends, surfaced directly inside Case Analysis output as Panel A.
+              </p>
+            </div>
+          </div>
+
+          <!-- 03: Motion Library -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">03 — AUTOMATION</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">65 TEMPLATES</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">Motion Library</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                65 attorney-editable templates across 13 defense categories. Research is fact-driven, not just category-driven, and ranked by controlling-authority tier. When your facts raise more than one legal issue, each gets its own labeled section with its own authority — not just whichever issue matches the motion's category.
+              </p>
+            </div>
+          </div>
+
+          <!-- 04: Statute Search -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">04 — LEGAL DATABASE</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">3,600 STATUTES</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">Statute Search</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                Instant, structured retrieval across 3,600 verified statutes spanning 8 state sources, including Penal, CCP, Transportation, and Health & Safety codes.
+              </p>
+            </div>
+          </div>
+
+          <!-- 05: Case Law Search -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">05 — JURISPRUDENCE</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">FULL-TEXT</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">Case Law Search</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                Full-text search across Texas and federal appellate opinions, ranked by controlling-authority tier — U.S. Supreme Court, then Texas Court of Criminal Appeals, then the Seventh Court of Appeals — so binding precedent always surfaces ahead of merely persuasive opinions.
+              </p>
+            </div>
+          </div>
+
+          <!-- 06: Judge Compare -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">06 — BENCHMARKING</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">HEAD-TO-HEAD</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">Judge Compare</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                Head-to-head comparative analysis between judicial dockets. Contrast disposition habits, dismissal willingness, and sentencing variances side-by-side.
+              </p>
+            </div>
+          </div>
+
+          <!-- 07: Pathway Simulator -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">07 — OUTCOME MODELING</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">PLEA VS. NO-DEAL</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">Pathway Simulator</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                Dismissal rate, prison risk, and deferred/plea rate for this judge and charge, with the plea path weighed directly against the no-deal path — the documented gap in this court, not a recommendation.
+              </p>
+            </div>
+          </div>
+
+          <!-- 08: Fee Justification Report -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">08 — PRACTICE MANAGEMENT</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">CLIENT VALUE</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">Fee Justification Report</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                A client-ready strategy and fee document, generated in seconds. The attorney reviews and edits every section before anything is sent — nothing reaches a client unapproved.
+              </p>
+            </div>
+          </div>
+
+          <!-- 09: My Cases -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">09 — CASE PORTAL</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">ATTORNEYS ONLY</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">My Cases</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                Encrypted, attorney-specific repository to manage saved case analyses, motion drafts, and historical reports under strict credential protection.
+              </p>
+            </div>
+          </div>
+
+          <!-- 10: AI Secretary -->
+          <div class="p-7 flex flex-col justify-between lg:col-span-2" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 97% 0, 100% 5%, 100% 100%, 3% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">10 — PRACTICE SUITE</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">8 SUB-TOOLS</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">AI Secretary Suite</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7; margin-bottom:1rem;">
+                Eliminates administrative friction with an integrated suite of 8 attorney-focused automation sub-tools:
+              </p>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs" style="font-family:'Cinzel',serif; color:#C0C0C0;">
+                <div class="p-2" style="background:rgba(20,20,20,0.8); border:1px solid rgba(139,0,0,0.2);">• Email Drafting</div>
+                <div class="p-2" style="background:rgba(20,20,20,0.8); border:1px solid rgba(139,0,0,0.2);">• Email Triage</div>
+                <div class="p-2" style="background:rgba(20,20,20,0.8); border:1px solid rgba(139,0,0,0.2);">• Scheduling</div>
+                <div class="p-2" style="background:rgba(20,20,20,0.8); border:1px solid rgba(139,0,0,0.2);">• Task Prioritization</div>
+                <div class="p-2" style="background:rgba(20,20,20,0.8); border:1px solid rgba(139,0,0,0.2);">• Daily Briefings</div>
+                <div class="p-2" style="background:rgba(20,20,20,0.8); border:1px solid rgba(139,0,0,0.2);">• Contact Briefs</div>
+                <div class="p-2" style="background:rgba(20,20,20,0.8); border:1px solid rgba(139,0,0,0.2);">• Agenda Gen</div>
+                <div class="p-2" style="background:rgba(20,20,20,0.8); border:1px solid rgba(139,0,0,0.2);">• Meeting Audits</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 11: Fact-Scanning Engine -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">11 — ISSUE DETECTION</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">33 ISSUE TYPES</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">Fact-Scanning Engine</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                Reads the case facts as you enter them and automatically flags constitutional and evidentiary vulnerabilities — Miranda, warrantless search, chain of custody, eyewitness identification, Brady, and more — each paired with controlling case authority. The safety net for what a packed docket makes easy to miss.
+              </p>
+            </div>
+          </div>
+
+          <!-- 12: Brief Builder -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">12 — APPELLATE DRAFTING</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">RULE 38.1</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">Brief Builder</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                Guided, section-by-section drafting of a Texas appellate brief under Tex. R. App. P. 38.1 — AI-assisted argument drafting from your own notes, live Rule 9.4(i) word-count tracking, automatic citation verification, and Word export with real computed Table of Contents and Index of Authorities page numbers.
+              </p>
+            </div>
+          </div>
+
+          <!-- 13: Writ Builder -->
+          <div class="p-7 flex flex-col justify-between" style="background:#0D0D0D; border:1px solid rgba(139,0,0,0.35); border-top:3px solid #DC143C; clip-path:polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);">
+            <div>
+              <div class="flex justify-between items-center mb-3">
+                <span style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:#DC143C;">13 — HABEAS CORPUS</span>
+                <span class="px-2 py-0.5 text-xs font-semibold" style="font-family:'Cinzel',serif; background:rgba(220,20,60,0.15); color:#DC143C; border:1px solid rgba(220,20,60,0.3);">ART. 11.07</span>
+              </div>
+              <h3 style="font-family:'Cinzel',serif; font-size:1.25rem; color:#F8F8FF; font-weight:700; margin-bottom:0.75rem;">Writ Builder</h3>
+              <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+                Drafts a Texas Article 11.07 post-conviction writ of habeas corpus directly on the Court of Criminal Appeals' mandatory prescribed form — Questions 1–17 in the exact required order, a dynamic Grounds for Relief section, and AI assist that sharpens your own facts without ever inventing new ones. Exports to Word and PDF.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PLATFORM CTA -->
+    <section class="relative py-24 overflow-hidden"
+             style="background:linear-gradient(135deg,#1A0000,#0A0000); border-top:1px solid rgba(139,0,0,0.3);">
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: repeating-linear-gradient(-45deg, rgba(139,0,0,0.04) 0px, rgba(139,0,0,0.04) 1px, transparent 1px, transparent 70px);">
+      </div>
+
+      <div class="max-w-5xl mx-auto px-6 text-center">
+
+        <h2 style="font-family:'Cinzel',serif; font-size:clamp(2rem,3.5vw,2.6rem); color:#F8F8FF; font-weight:700; letter-spacing:0.04em; margin-bottom:1rem;">
+          Defense Intelligence Built for Licensed Counsel
+        </h2>
+
+        <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; max-width:700px; margin:0 auto 2rem; line-height:1.9;">
+          Texas Trial Strategist™ and Blaze Resolution Index™ deliver structured, attorney‑controlled clarity —
+          transforming verified public records into organized, defensible intelligence for the defense profession.
+        </p>
+
+        <button type="button"
+                onclick="showPage('contact');"
+                class="px-10 py-4 text-sm tracking-widest uppercase font-semibold transition-all duration-300 hover:scale-105"
+                style="font-family:'Cinzel',serif; background:linear-gradient(135deg,#8B0000,#DC143C);
+                       border:1px solid rgba(220,20,60,0.4); color:#fff; letter-spacing:0.22em;
+                       clip-path:polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));">
+          Request Access
+        </button>
+
+      </div>
+    </section>
+
+  </div><!-- end page-platform -->
+
+  <!-- PRICING PAGE -->
+  <div id="page-pricing" class="hidden">
+
+    <section class="relative pt-36 pb-24 overflow-hidden" style="background:#0A0000;">
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: repeating-linear-gradient(-45deg, rgba(139,0,0,0.03) 0px, rgba(139,0,0,0.03) 1px, transparent 1px, transparent 70px);">
+      </div>
+
+      <div class="max-w-6xl mx-auto px-6 mb-16 text-center">
+        <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#D00000; text-transform:uppercase; margin-bottom:0.75rem;">
+          Texas Trial Strategist™
+        </div>
+        <h1 style="font-family:'Cinzel',serif; font-size:clamp(2.2rem,4vw,3.2rem); color:#F8F8FF; font-weight:700; letter-spacing:0.04em; line-height:1.2; margin-bottom:1.2rem;">
+          Pricing
+        </h1>
+        <p style="font-family:'Merriweather',serif; font-size:1.15rem; line-height:1.9; color:#C0C0C0; max-width:780px; margin:0 auto;">
+          Three tiers, priced by your practice county and which features you need. Now launched statewide, with founding pricing locked in for the first 25 attorneys in Texas.
+        </p>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-6 grid gap-6" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
+
+        <div style="background:rgba(10,10,10,0.6); border:1px solid rgba(220,20,60,0.25); border-radius:8px; padding:2rem 1.75rem;">
+          <div style="font-family:'Cinzel',serif; color:#D4AF37; font-size:1.3rem; font-weight:700; margin-bottom:0.75rem; letter-spacing:0.03em;">Trial</div>
+          <p style="font-family:'Merriweather',serif; font-size:0.9rem; color:#9a9088; line-height:1.6; margin-bottom:1.25rem; min-height:90px;">
+            Case Analysis (where available), Motion Library, Statute &amp; Case Law Search, AI Secretary.
+          </p>
+          <div style="font-family:'Merriweather',serif; font-size:0.95rem; color:#E8E8E8; line-height:1.9;">
+            Potter/Randall: <strong style="color:#D4AF37;">$399/mo</strong><br/>
+            Other counties: <strong style="color:#D4AF37;">$249/mo</strong>
+          </div>
+        </div>
+
+        <div style="background:rgba(10,10,10,0.6); border:1px solid rgba(220,20,60,0.25); border-radius:8px; padding:2rem 1.75rem;">
+          <div style="font-family:'Cinzel',serif; color:#D4AF37; font-size:1.3rem; font-weight:700; margin-bottom:0.75rem; letter-spacing:0.03em;">Appellate</div>
+          <p style="font-family:'Merriweather',serif; font-size:0.9rem; color:#9a9088; line-height:1.6; margin-bottom:1.25rem; min-height:90px;">
+            Brief Builder, Writ Builder, Statute &amp; Case Law Search, AI Secretary.
+          </p>
+          <div style="font-family:'Merriweather',serif; font-size:0.95rem; color:#E8E8E8; line-height:1.9;">
+            Any county: <strong style="color:#D4AF37;">$449/mo</strong>
+          </div>
+        </div>
+
+        <div style="background:rgba(10,10,10,0.6); border:1px solid rgba(220,20,60,0.25); border-radius:8px; padding:2rem 1.75rem;">
+          <div style="font-family:'Cinzel',serif; color:#D4AF37; font-size:1.3rem; font-weight:700; margin-bottom:0.75rem; letter-spacing:0.03em;">Bundle</div>
+          <p style="font-family:'Merriweather',serif; font-size:0.9rem; color:#9a9088; line-height:1.6; margin-bottom:1.25rem; min-height:90px;">
+            Everything available for your county.
+          </p>
+          <div style="font-family:'Merriweather',serif; font-size:0.95rem; color:#E8E8E8; line-height:1.9;">
+            Potter/Randall: <strong style="color:#D4AF37;">$549/mo</strong><br/>
+            Other counties: <strong style="color:#D4AF37;">$499/mo</strong>
+          </div>
+        </div>
+
+        <div style="background:rgba(212,175,55,0.08); border:1px solid #D4AF37; border-radius:8px; padding:2rem 1.75rem;">
+          <div style="font-family:'Cinzel',serif; color:#D4AF37; font-size:1.3rem; font-weight:700; margin-bottom:0.75rem; letter-spacing:0.03em;">Founding / Charter</div>
+          <p style="font-family:'Merriweather',serif; font-size:0.9rem; color:#9a9088; line-height:1.6; margin-bottom:1.25rem; min-height:90px;">
+            Bundle tier. Open to the first 25 attorneys statewide, admin-granted — not available at self-serve checkout. Judge Intelligence is Potter &amp; Randall only; all other bundle features work statewide. In exchange for the discounted rate, Founding and Charter attorneys agree to give periodic feedback on the platform. Email <a href="/cdn-cgi/l/email-protection#b1c5dec3d8f1d2c3d8dcc2dedfd3ddd0cbd4ddd4d6d0ddc5d4d2d99fd2dedc" style="color:#D4AF37;"><span class="__cf_email__" data-cfemail="f2869d809bb291809b9f819d9c909e9388979e9795939e8697919adc919d9f">[email&#160;protected]</span></a> to claim a spot.
+          </p>
+          <div style="font-family:'Merriweather',serif; font-size:0.95rem; color:#E8E8E8; line-height:1.9;">
+            Founding (first 10): <strong style="color:#D4AF37;">$299/mo</strong><br/>
+            Charter (next 15): <strong style="color:#D4AF37;">$349/mo</strong>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="max-w-4xl mx-auto px-6 text-center" style="margin-top:3rem;">
+        <p style="font-family:'Merriweather',serif; font-size:0.95rem; color:#9a9088; line-height:1.8;">
+          Annual prepay saves 15%, locked in for the full 12-month term. Founding and Charter rates stay locked in for as long as your subscription stays continuously active, with no gap in service.
+        </p>
+
+        <button type="button"
+                onclick="showPage('contact');"
+                class="px-10 py-4 text-sm tracking-widest uppercase font-semibold transition-all duration-300 hover:scale-105"
+                style="font-family:'Cinzel',serif; background:linear-gradient(135deg,#8B0000,#DC143C);
+                       border:1px solid rgba(220,20,60,0.4); color:#fff; letter-spacing:0.22em; margin-top:2rem;
+                       clip-path:polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));">
+          Request Access
+        </button>
+      </div>
+
+    </section>
+
+  </div><!-- end page-pricing -->
+
+  <!-- IMPACT / MISSION PAGE -->
+  <div id="page-impact" class="hidden">
+
+    <section class="relative pt-36 pb-16 overflow-hidden" style="background: linear-gradient(180deg, #0A0000 0%, #060606 100%);">
+      <div class="absolute inset-0 pointer-events-none" style="background-image: radial-gradient(ellipse at 30% 30%, rgba(139,0,0,0.14) 0%, transparent 60%);"></div>
+      <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+        <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#D00000; text-transform:uppercase; margin-bottom:1rem;">
+          Mission &amp; Impact
+        </div>
+        <h1 style="font-family:'Cinzel',serif; font-size:clamp(2.2rem,5vw,3.6rem); font-weight:900; color:#F8F8FF; letter-spacing:0.03em; line-height:1.15; margin-bottom:1.5rem;">
+          Profit With Purpose,<br/>Built Into the Architecture.
+        </h1>
+       <p style="font-family:'Kaushan Script',cursive; font-size:1.8rem; max-width:600px; margin:0 auto; line-height:1.7; background:linear-gradient(90deg,#E8E8E8 0%,#C0C0C0 35%,#DC143C 75%,#8B0000 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent;">
+		Igniting Clarity. Fueling Justice.
+		</p>
+      </div>
+    </section>
+
+    <!-- THE FUND -->
+    <section class="relative py-20 overflow-hidden" style="background:#0A0000;">
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: repeating-linear-gradient(-45deg, rgba(139,0,0,0.03) 0px, rgba(139,0,0,0.03) 1px, transparent 1px, transparent 70px);">
+      </div>
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <div class="flex items-center gap-3 mb-6">
+            <div style="width:3px; height:48px; background:linear-gradient(180deg,#8B0000,#DC143C);"></div>
+            <div>
+              <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#DC143C; text-transform:uppercase;">
+                The Crimson Legacy Fund
+              </div>
+              <h2 style="font-family:'Cinzel',serif; font-size:clamp(1.8rem,3.5vw,2.4rem); font-weight:700; color:#fff; letter-spacing:0.03em; line-height:1.25;">
+                Justice Shouldn't Depend<br/>on Who Can Pay
+              </h2>
+            </div>
+          </div>
+          <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.9; margin-bottom:1.5rem;">
+			Justice shouldn't depend on who can afford a defense. The Crimson Legacy Fund exists to close that gap directly — not as a donation drive, but as something the business itself is built to produce. A fixed share of Crimson Blaze's revenue is set aside as it grows, so the platform's success automatically funds legal defense for people who can't otherwise afford it.      </p>
+          <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.9;">
+          </p>
+        </div>
+        <div class="relative">
+          <img src="assets/scales_of_justice.jpg"
+               alt="Scales of justice"
+               class="w-full h-auto object-cover"
+               style="clip-path:polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%); opacity:0.92;" />
+          <div class="absolute top-0 right-0 w-10 h-10"
+               style="border-top:2px solid #8B0000; border-right:2px solid #8B0000;"></div>
+          <div class="absolute bottom-0 left-0 w-10 h-10"
+               style="border-bottom:2px solid #8B0000; border-left:2px solid #8B0000;"></div>
+          <div class="mt-6 p-5" style="background:rgba(139,0,0,0.1); border:1.5px solid rgba(220,20,60,0.35); border-left:3px solid #DC143C;">
+            <div style="font-family:'Cinzel',serif; font-size:0.9rem; letter-spacing:0.25em; color:#D00000; text-transform:uppercase; margin-bottom:0.5rem;">
+              Not a Charity Add-On
+            </div>
+            <div style="font-family:'Cinzel',serif; font-size:1.3rem; color:#F8F8FF; margin-bottom:0.5rem; font-weight:700; line-height:1.3;">
+              Baked Into the Business Model From Day One
+            </div>
+            <p style="font-family:'Merriweather',serif; font-size:0.95rem; color:#A0A0A0; line-height:1.8;">
+              A fixed percentage of annual recurring revenue is set aside automatically once Crimson Blaze reaches meaningful scale — no separate fundraising, no year-to-year discretion.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="relative py-20 overflow-hidden" style="background:#0D0D0D;">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-14">
+          <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.3em; color:#D00000; text-transform:uppercase; margin-bottom:10px;">
+            How the Fund Works
+          </div>
+          <h2 style="font-family:'Cinzel',serif; font-size:clamp(1.8rem,3vw,2.4rem); font-weight:700; color:#E8E8E8;">
+            Structured. Direct. Accountable.
+          </h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="p-7" style="background:#0A0A0A; border:1px solid rgba(139,0,0,0.35); border-top:2px solid #DC143C;">
+            <div style="font-family:'Cinzel',serif; font-size:1.5rem; color:#D00000; margin-bottom:0.5rem;">01</div>
+            <h3 style="font-family:'Cinzel',serif; font-size:1.2rem; color:#F8F8FF; font-weight:600; margin-bottom:0.5rem;">Fund Activates at Scale</h3>
+            <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+               The fund isn't discretionary or manually triggered. It's a fixed percentage of ARR, hard-coded to begin flowing automatically the moment Crimson Blaze crosses its scale threshold — no board vote, no separate fundraising campaign.
+            </p>
+          </div>
+          <div class="p-7" style="background:#0A0A0A; border:1px solid rgba(139,0,0,0.35); border-top:2px solid #DC143C;">
+            <div style="font-family:'Cinzel',serif; font-size:1.5rem; color:#D00000; margin-bottom:0.5rem;">02</div>
+            <h3 style="font-family:'Cinzel',serif; font-size:1.2rem; color:#F8F8FF; font-weight:600; margin-bottom:0.5rem;">Funds Flow to the Individual</h3>
+            <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; line-height:1.7;">
+              Individuals apply directly for financial assistance covering their legal defense — attorney fees, not just ancillary costs like record retrieval or expert witnesses — and choose their own licensed attorney. Funds go directly to the individual. Clean. Compliant. Mission‑aligned. The company that profits from this system reinvests in the people it was built to serve.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="relative py-24 overflow-hidden" style="background:#0A0000;">
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: repeating-linear-gradient(45deg, rgba(139,0,0,0.03) 0px, rgba(139,0,0,0.03) 1px, transparent 1px, transparent 60px);">
+      </div>
+      <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+        <h2 style="font-family:'Cinzel',serif; font-size:clamp(1.8rem,3vw,2.4rem); color:#F8F8FF; font-weight:700; letter-spacing:0.03em; margin-bottom:1.5rem;">
+          Why This Exists
+        </h2>
+        <p style="font-family:'Merriweather',serif; font-size:1.05rem; color:#C8C8C8; line-height:2; margin-bottom:1.5rem;">
+          The criminal defense bar has been underserved, underfunded, and overlooked by legal technology for decades. This platform was built by someone who lived inside that gap — and who watched, firsthand, how information gaps and time pressure distort outcomes for people who trusted the system to work.
+        </p>
+        <p style="font-family:'Kaushan Script',cursive; font-size:1.6rem; color:#D00000; line-height:1.7;">
+          "The company that profits from this system reinvests in the people it was built to serve."
+        </p>
+      </div>
+    </section>
+
+    <!-- IMPACT CTA -->
+    <section class="relative py-20 overflow-hidden"
+             style="background:linear-gradient(135deg,#1A0000,#0A0000); border-top:1px solid rgba(139,0,0,0.3);">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        <h2 style="font-family:'Cinzel',serif; font-size:clamp(1.8rem,3vw,2.4rem); color:#DC143C; font-weight:700; letter-spacing:0.04em; margin-bottom:1rem;">
+          Read the Full Story Behind the Mission
+        </h2>
+        <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; max-width:600px; margin:0 auto 2rem; line-height:1.8;">
+          Learn how eight years in Texas criminal defense — and everything since — shaped why this platform exists.
+        </p>
+        <button type="button"
+                onclick="showPage('founder');"
+                class="px-10 py-4 text-sm tracking-widest uppercase font-semibold transition-all duration-300 hover:scale-105"
+                style="font-family:'Cinzel',serif; background:linear-gradient(135deg,#8B0000,#DC143C);
+                       border:1px solid rgba(220,20,60,0.4); color:#fff; letter-spacing:0.22em;
+                       clip-path:polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));">
+          Read the Founder's Story
+        </button>
+      </div>
+    </section>
+
+  </div><!-- end page-impact -->
+
+  <!-- FOUNDER PAGE -->
+  <div id="page-founder" class="hidden">
+
+    <section class="relative py-28 overflow-hidden" style="background:#0A0000;">
+      <div class="absolute inset-0 pointer-events-none"
+           style="background-image: repeating-linear-gradient(-45deg, rgba(139,0,0,0.03) 0px, rgba(139,0,0,0.03) 1px, transparent 1px, transparent 70px);">
+      </div>
+
+      <div class="max-w-6xl mx-auto px-6">
+
+        <!-- TOP ROW: photo + name/title -->
+        <div class="grid md:grid-cols-2 gap-16 items-start">
+
+          <div class="relative" style="max-width:420px;">
+            <!-- deepened black/red glow behind the portrait — boosted -->
+            <div class="absolute inset-0 -z-10"
+                 style="background: radial-gradient(ellipse at center, rgba(255,20,60,0.55) 0%, rgba(220,20,60,0.4) 25%, rgba(139,0,0,0.3) 45%, rgba(0,0,0,0.97) 65%, #000 100%); filter: blur(42px); transform: scale(1.3);">
+            </div>
+
+            <img src="assets/jersey_pic.jpg"
+                 class="w-full h-auto object-cover relative"
+                 style="clip-path:polygon(0 0, 92% 0, 100% 8%, 100% 100%, 8% 100%, 0 92%); opacity:0.92;"
+                 alt="Founder Photo" />
+
+            <div class="absolute top-0 right-0 w-10 h-10"
+                 style="border-top:3px solid #FF2244; border-right:3px solid #FF2244; box-shadow: 3px -3px 32px rgba(255,34,68,1), 0 0 60px rgba(220,20,60,0.7);"></div>
+            <div class="absolute bottom-0 left-0 w-10 h-10"
+                 style="border-bottom:3px solid #FF2244; border-left:3px solid #FF2244; box-shadow: -3px 3px 32px rgba(255,34,68,1), 0 0 60px rgba(220,20,60,0.7);"></div>
+          </div>
+
+          <div>
+            <h2 style="font-family:'Cinzel',serif; font-size:clamp(2rem,3.5vw,2.6rem); color:#fff; font-weight:700; margin-bottom:1rem;">
+              Tori Patrick<br/>Founder &amp; CEO
+            </h2>
+
+            <div class="h-px mb-6"
+                 style="background:linear-gradient(90deg, rgba(139,0,0,0.6), transparent); max-width:300px;">
+            </div>
+
+            <p style="font-family:'Kaushan Script',cursive; font-size:1.6rem; color:#D00000; line-height:1.7;">
+              Every sport had its <strong>Moneyball</strong> moment — the point where someone stopped trusting gut instinct and started trusting data. Baseball had Billy Beane. Criminal defense never had anyone. <strong>Until now.</strong>
+            </p>
+          </div>
+
+        </div>
+
+       <!-- FOUNDER STORY: two real columns, each holding complete sections —
+     not CSS multi-column text reflow, which cuts sections mid-paragraph. -->
+<div class="mt-16 grid md:grid-cols-2 gap-16" style="align-items:start;">
+
+  <!-- LEFT COLUMN: Origin, complete -->
+  <div>
+    <h3 style="font-family:'Cinzel',serif; font-size:1.5rem; color:#DC143C; margin-bottom:0.75rem;">
+      Origin
+    </h3>
+    <p style="font-family:'Merriweather',serif; font-size:1.0625rem; color:#C8C8C8; line-height:1.75;">
+      This wasn't built by a Stanford engineer, a BigLaw partner, or a legaltech VC with a whiteboard full of ideas. It was built by someone who lived inside the chaos of criminal defense.
+      <br><br>
+      For eight years, I worked as a paralegal in Texas criminal defense — supporting attorneys in cases where the margin for error was measured in decades of someone's life. I watched cases get lost the same way bad front offices lose seasons: not from lack of talent, but from decisions made from instinct instead of information. The intake rushed through. The witness never pressure-tested. The judge everyone assumed would play it straight, because nobody had the data to prove otherwise. Every case was a roster decision made blind.
+      <br><br>
+      Then I lived it from the other side. Before I ever went to prison, I uncovered serious issues in my own case — issues that showed me exactly how information gaps and time pressure distort outcomes. I fought. I didn't win. I spent 3.5 years as a TDCJ inmate. Someone I care about is still inside because of it — a season lost that better data could have changed.
+      <br><br>
+      That loss is in every line of code I wrote.
+    </p>
+  </div>
+
+  <!-- RIGHT COLUMN: Building Crimson Blaze + The Mission, both complete -->
+  <div>
+    <h3 style="font-family:'Cinzel',serif; font-size:1.5rem; color:#DC143C; margin-bottom:0.75rem; margin-top:0;">
+      Building Crimson Blaze
+    </h3>
+    <p style="font-family:'Merriweather',serif; font-size:1.0625rem; color:#C8C8C8; line-height:1.75; margin-bottom:1.5rem;">
+      When I got out, I had nothing. No money. No car. No job. I wasn't building a business — I was just trying to survive day‑to‑day. But people started showing up anyway, dozens of them, with no marketing, no advertising, finding me only by word of mouth because the system had failed them too.
+      <br><br>
+      I couldn't legally help them directly, so I built the system no one else had the perspective — or the desperation — to create: a serverless full stack, all of it, from a run-down trailer with no electricity, mice in the walls, a dying tablet, a mobile hotspot, and candlelight.
+      <br><br>
+      I didn't study this problem like an outsider looking for an edge. I lived inside it. And like every good analyst eventually realizes: the data was there the whole time. Buried in dockets, in dismissal patterns, in the way each judge actually rules versus how they're rumored to rule. Nobody had ever bothered to find the data, structure it, and put it in front of the people who need it most.
+      <br><br>
+      I built Crimson Blaze over the past 19 months as a solo founder — no co‑founder, no technical background, no stable housing, no vehicle.
+    </p>
+
+    <h3 style="font-family:'Cinzel',serif; font-size:1.5rem; color:#DC143C; margin-bottom:0.75rem;">
+      The Mission
+    </h3>
+    <p style="font-family:'Merriweather',serif; font-size:1.0625rem; color:#C8C8C8; line-height:1.75;">
+      So I built <strong style="color:#DC143C;">Defense Decision Intelligence™</strong> — a system that structures judicial outcomes, identifies motion applicability, models sentencing patterns, and gives defense attorneys clarity. I also built a manual, human-reviewed State Bar of Texas verification process to ensure trust and compliance from day one. Think <strong style="color:#DC143C;"><em>Moneyball</em></strong> for criminal defense.
+      <br><br>
+      This isn't just about Texas. This is about transforming how defense strategy is done everywhere.
+      <br><br>
+       <p style="font-family:'Kaushan Script',cursive; font-size:1.3rem; max-width:800px; margin:0 auto; line-height:1.5; background:linear-gradient(90deg,#E8E8E8 0%,#C0C0C0 35%,#DC143C 75%,#8B0000 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent;">
+	   My name is Tori Patrick, Founder &amp; CEO of Crimson Blaze Legaltech, and this is what I built.
+    </p>
+  </div>
+
+</div>
+</div><!-- closes the max-w-6xl wrapper opened right after this section's background-grid div -- this was missing, and left every element after it (including the entire Contact page) nested inside the hidden Founder page in the DOM -->
+
+     </section>
+  </div><!-- end page-founder -->
+
+  <!-- CONTACT PAGE -->
+  <div id="page-contact" class="hidden">
+    <section class="relative py-36 overflow-hidden" style="background:#0A0000;">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <div style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.35em; color:#D00000; text-transform:uppercase; margin-bottom:1rem;">
+          Request Access
+        </div>
+        <h1 style="font-family:'Cinzel',serif; font-size:clamp(2.2rem,4vw,3.2rem); color:#F8F8FF; font-weight:700; margin-bottom:1.5rem;">
+          Get In Touch
+        </h1>
+        <p style="font-family:'Merriweather',serif; font-size:1rem; color:#C8C8C8; max-width:600px; margin:0 auto 2.5rem; line-height:1.8;">
+          Interested in bringing Defense Decision Intelligence™ to your practice or jurisdiction? Request access below.
+        </p>
+        <div class="p-5 mb-8 text-left" style="background:rgba(20,15,0,0.6); border:1px solid rgba(212,175,55,0.4); clip-path:polygon(0 0, 96% 0, 100% 4%, 100% 100%, 4% 100%, 0 96%);">
+          <div style="font-family:'Cinzel',serif; font-size:0.85rem; letter-spacing:0.25em; color:#D4AF37; text-transform:uppercase; margin-bottom:0.4rem;">
+            Founding Pilot Program
+          </div>
+          <p style="font-family:'Merriweather',serif; font-size:0.95rem; color:#D0D0D0; line-height:1.6;">
+            Open to criminal defense attorneys statewide. The first 10 attorneys to request access get the full Bundle tier at $299/mo, locked in for as long as your subscription stays active. The next 15 are $349/mo. After that, standard pricing applies. To apply, email <a href="/cdn-cgi/l/email-protection#01756e7368416273686c726e6f636d607b646d6466606d756462692f626e6c" style="color:#D4AF37; text-decoration:underline;"><span class="__cf_email__" data-cfemail="90e4ffe2f9d0f3e2f9fde3fffef2fcf1eaf5fcf5f7f1fce4f5f3f8bef3fffd">[email&#160;protected]</span></a> directly and mention the pilot program.
+          </p>
+        </div>
+        <div class="p-8 text-left" style="background:rgba(15,15,15,0.9); border:1px solid rgba(139,0,0,0.3); clip-path:polygon(0 0, 96% 0, 100% 4%, 100% 100%, 4% 100%, 0 96%);">
+          <form id="request-access-form" onsubmit="submitRequestAccess(event)" class="flex flex-col gap-5">
+            <div>
+              <label style="font-family:'Cinzel',serif; font-weight:700; font-size:1rem; letter-spacing:0.15em; color:#D00000; display:block; margin-bottom:0.5rem;">FULL NAME</label>
+              <input id="ra-name" type="text" required style="width:100%; background:rgba(0,0,0,0.8); border:1px solid rgba(192,192,192,0.2); padding:0.8rem; color:#F8F8FF; font-family:'Inter',sans-serif;" placeholder="John Doe, Esq.">
+            </div>
+            <div>
+              <label style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.15em; color:#D00000; display:block; margin-bottom:0.5rem;">STATE BAR NUMBER</label>
+              <input id="ra-bar" type="text" required style="width:100%; background:rgba(0,0,0,0.8); border:1px solid rgba(192,192,192,0.2); padding:0.8rem; color:#F8F8FF; font-family:'Inter',sans-serif;" placeholder="12345678">
+            </div>
+            <div>
+              <label style="font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.15em; color:#D00000; display:block; margin-bottom:0.5rem;">EMAIL ADDRESS</label>
+              <input id="ra-email" type="email" required style="width:100%; background:rgba(0,0,0,0.8); border:1px solid rgba(192,192,192,0.2); padding:0.8rem; color:#F8F8FF; font-family:'Inter',sans-serif;" placeholder="attorney@lawfirm.com">
+            </div>
+            <button id="ra-submit-btn" type="submit" class="mt-4 py-4 text-sm tracking-widest uppercase font-semibold" style="font-family:'Cinzel',serif; background:linear-gradient(135deg,#8B0000,#DC143C); border:1px solid rgba(220,20,60,0.4); color:#F8F8FF; letter-spacing:0.22em;">
+              Submit Verification Request
+            </button>
+            <div id="ra-status" style="font-family:'Merriweather',serif; font-size:0.95rem; margin-top:0.5rem;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer style="padding:2rem 1.5rem; text-align:center; border-top:1px solid rgba(192,192,192,0.15); font-family:'Inter',sans-serif; font-size:0.85rem; color:rgba(248,248,255,0.6);">
+    <a href="https://app.crimsonblazelegaltech.com/#terms" style="color:rgba(248,248,255,0.6); text-decoration:none; margin:0 0.75rem;">Terms of Service</a>
+    <span style="color:rgba(192,192,192,0.3);">|</span>
+    <a href="https://app.crimsonblazelegaltech.com/#privacy-policy" style="color:rgba(248,248,255,0.6); text-decoration:none; margin:0 0.75rem;">Privacy Policy</a>
+    <span style="color:rgba(192,192,192,0.3);">|</span>
+    <a href="/terms-of-use.html" style="color:rgba(248,248,255,0.6); text-decoration:none; margin:0 0.75rem;">Website Terms of Use</a>
+    <div style="margin-top:0.75rem;">&copy; Crimson Blaze Legaltech, LLC. All rights reserved.</div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    async function submitRequestAccess(event) {
+      event.preventDefault();
+      const btn = document.getElementById('ra-submit-btn');
+      const status = document.getElementById('ra-status');
+      const name = document.getElementById('ra-name').value.trim();
+      const barNumber = document.getElementById('ra-bar').value.trim();
+      const email = document.getElementById('ra-email').value.trim();
+
+      btn.disabled = true;
+      btn.textContent = 'Submitting...';
+      status.textContent = '';
+
+      try {
+        const res = await fetch('https://api.crimsonblazelegaltech.com/leads/request-access', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, barNumber, email }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || data.ok === false) {
+          throw new Error(data.error || 'Something went wrong. Please try again.');
+        }
+        document.getElementById('request-access-form').reset();
+        status.style.color = '#4ADE80';
+        status.textContent = 'Request submitted -- we\'ll be in touch soon.';
+        btn.textContent = 'Submit Verification Request';
+      } catch (e) {
+        status.style.color = '#F87171';
+        status.textContent = e.message || 'Something went wrong. Please try again.';
+        btn.textContent = 'Submit Verification Request';
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function showPage(pageId) {
+      const pages = ['home', 'platform', 'pricing', 'impact', 'founder', 'contact'];
+      pages.forEach(p => {
+        const el = document.getElementById('page-' + p);
+        if (el) {
+          if (p === pageId) {
+            el.classList.remove('hidden');
+          } else {
+            el.classList.add('hidden');
+          }
+        }
+      });
+      window.scrollTo(0, 0);
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (mobileMenu) mobileMenu.classList.add('hidden');
+    }
+
+    // A URL like crimsonblazelegaltech.com/#demo-video needs to land on the
+    // "platform" page (where that element actually lives, inside a
+    // class="hidden" div) and scroll to it -- showPage()'s own
+    // window.scrollTo(0, 0) would otherwise undo a plain browser anchor
+    // jump, and a hidden element can't be scrolled to in the first place.
+    (function handleInitialHash() {
+      const targetId = window.location.hash.slice(1);
+      if (!targetId) return;
+      const target = document.getElementById(targetId);
+      if (!target) return;
+      const pageEl = target.closest('[id^="page-"]');
+      if (pageEl) showPage(pageEl.id.replace('page-', ''));
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    })();
+
+    document.getElementById('mobileBtn').addEventListener('click', function() {
+      document.getElementById('mobileMenu').classList.remove('hidden');
+    });
+
+    document.getElementById('mobileClose').addEventListener('click', function() {
+      document.getElementById('mobileMenu').classList.add('hidden');
+    });
+  </script>
+</body>
+</html>

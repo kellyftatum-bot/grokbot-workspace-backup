@@ -1,0 +1,2 @@
+# /help/not-secure-warning — Why does my site say "not secure"?
+That warning means your site doesn't have a working security certificate (the padlock). Browsers show it in big letters, and many visitors leave. Common causes: the certificate expired, the site moved and the certificate didn't, or the "www" version was never covered. Check: open your site with https:// in front. If the padlock is missing, your host or site builder can usually turn on a free certificate. [Show us what's broken]

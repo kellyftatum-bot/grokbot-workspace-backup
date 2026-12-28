@@ -1,0 +1,100 @@
+
+> test
+> tsx --test tests/*.test.ts
+
+✔ unknown tool and county slugs return 404 and known slugs return 200 (9278.424119ms)
+✔ /api/health and /county-prices.csv return 200 without a trailing-slash redirect (47.181394ms)
+✔ canonical host redirects to apex https and keeps the path (1.18678ms)
+✔ calculator matches published contract math (0.677003ms)
+✔ county price csv keeps source urls, verification, and the public-record note (0.758686ms)
+✔ indexable descriptions are unique and self-canonical paths are apex-relative (6.304224ms)
+✖ Nov 9 contract file is merged without dropping older primary rows (1.56311ms)
+✔ canonical metadata, sitemap, and robots use the apex https origin (2.414252ms)
+✔ published source has no grok.me or non-apex site origin (3.029299ms)
+✔ missing pages stay out of the sitemap and do not get a canonical (1.160783ms)
+✔ dynamic routes reject unknown params and the not-found page stays out of the index (1.068633ms)
+✔ site copy avoids the banned descriptor (1.961039ms)
+✖ Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Briefpoint notes, list-vs-net, lastmod (0.534725ms)
+✖ Dec 14 weekly data: two new tools, Bay County, Jacksonville, Allegany and Schoharie contracts, Deliberately.ai price, Passim AI correction, lastmod (0.431807ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 11
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9663.255216
+
+✖ failing tests:
+
+test at tests/site.test.ts:123:1
+✖ Nov 9 contract file is merged without dropping older primary rows (1.56311ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Dec 21, 2026'
+  - 'Dec 14, 2026'
+         ^
+  
+      at TestContext.<anonymous> (/workspace/ds-dec21/repo/tests/site.test.ts:124:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Dec 21, 2026',
+    expected: 'Dec 14, 2026',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/site.test.ts:434:1
+✖ Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Briefpoint notes, list-vs-net, lastmod (0.534725ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Dec 21, 2026'
+  - 'Dec 14, 2026'
+         ^
+  
+      at TestContext.<anonymous> (/workspace/ds-dec21/repo/tests/site.test.ts:435:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Dec 21, 2026',
+    expected: 'Dec 14, 2026',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/site.test.ts:512:1
+✖ Dec 14 weekly data: two new tools, Bay County, Jacksonville, Allegany and Schoharie contracts, Deliberately.ai price, Passim AI correction, lastmod (0.431807ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Dec 21, 2026'
+  - 'Dec 14, 2026'
+         ^
+  
+      at TestContext.<anonymous> (/workspace/ds-dec21/repo/tests/site.test.ts:513:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Dec 21, 2026',
+    expected: 'Dec 14, 2026',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,150 @@
+===== price_Brady.txt
+insert | OLD: | Brady Our Story Pricing Security Watch Demo Resources Log in Try | NEW: | Brady Our Story Pricing Security MCP Watch Demo Resources Log in Try
+replace | OLD: Starting at $45/mo. Try for Free Read Our Story → Watch the demo Built on | NEW: Starting at $45/mo. Try for Free How It Works → Trusted by Law Firms Nationwide
+insert | OLD: for Free Read Our Story → Watch the demo Built on trusted | NEW: for Free How It Works → Trusted by Law Firms Nationwide Watch the demo A Smarter Way
+delete | OLD: Our Story → Watch the demo Built on trusted infrastructure Claude Deepgram Clerk Cloudflare Google Drive Stripe A Smarter Way to Prepare for | NEW: Law Firms Nationwide Watch the demo A Smarter Way to Prepare for
+replace | OLD: Export clips for court Ask Wilson (25 credits) Draft memos and letters Draft | NEW: Export clips for court Ask Wilson (15 credits) Draft memos and letters Draft
+insert | OLD: issue analysis Export clips for court Ask Wilson (25 credits) Draft memos | NEW: issue analysis Export clips for court Up to 150 pages of docs/mo Ask Wilson (15 credits) Draft memos
+replace | OLD: Export clips for court Ask Wilson (25 credits) Draft memos and letters Draft | NEW: 150 pages of docs/mo Ask Wilson (15 credits) Draft memos and letters Draft
+insert | OLD: issue analysis Export clips for court Ask Wilson (75 credits) Draft memos | NEW: issue analysis Export clips for court Up to 400 pages of docs/mo Ask Wilson (30 credits) Draft memos
+replace | OLD: Export clips for court Ask Wilson (75 credits) Draft memos and letters Draft | NEW: 400 pages of docs/mo Ask Wilson (30 credits) Draft memos and letters Draft
+insert | OLD: issue analysis Export clips for court Ask Wilson (up to 300 credits) | NEW: issue analysis Export clips for court More than 400 pages of docs/mo Ask Wilson (up to 300 credits)
+insert | OLD: phone reports Email support Contact us Frequently Asked Questions Straight answers on | NEW: phone reports Email support Contact us Built on trusted infrastructure Claude Deepgram Clerk Cloudflare Google Drive Stripe Frequently Asked Questions Straight answers on
+insert | OLD: Platform Watch Demo Caseroom Pricing Security Use Cases DUI Defense Traffic Stops | NEW: Platform Watch Demo Caseroom Pricing Security MCP Use Cases DUI Defense Traffic Stops
+===== price_Briefpoint.txt
+replace | OLD: Customers Pricing Security About Log in Book a demo Product Core Interrogatory Answers | NEW: Customers Pricing Security About Log in Request a demo Product Core Interrogatory Answers
+replace | OLD: Customers Pricing Security About Log in Book a demo 1 2 3 4 | NEW: Customers Pricing Security About Log in Request a demo 1 2 3 4
+replace | OLD: a team assigned to your rollout. Get a quote See the $150 plan | NEW: a team assigned to your rollout. Request a quote See the $150 plan
+replace | OLD: implementation manager, then we go live Get a quote Or call (415) 528-6928 | NEW: implementation manager, then we go live Request a rollout quote Or call (415)
+insert | OLD: then we go live Get a quote Or call (415) 528-6928 What | NEW: then we go live Request a rollout quote Or call (415) 528-6928 What
+replace | OLD: fees Unlimited document downloads Book a demo Everything included Respond Responses to interrogatories, | NEW: fees Unlimited document downloads Book a 30-minute walkthrough Arrange by email Everything included Respond Responses to interrogatories,
+replace | OLD: Get a quote for your team. Pick a time. We’ll draft a set live, walk | NEW: Get a quote for your team. Tell us how to reach your team. We’ll discuss your rollout, answer security
+replace | OLD: your team. Pick a time. We’ll draft a set live, walk through your rollout and security questions, and | NEW: how to reach your team. We’ll discuss your rollout, answer security questions and
+replace | OLD: a set live, walk through your rollout and security questions, and send you | NEW: reach your team. We’ll discuss your rollout, answer security questions and prepare an enterprise quote. Security
+replace | OLD: live, walk through your rollout and security questions, and send you a quote. Security at Briefpoint Talk to | NEW: your rollout, answer security questions and prepare an enterprise quote. Security at Briefpoint Talk to
+replace | OLD: at Briefpoint Talk to us first 228,552 documents automated on Briefpoint Loading available | NEW: at Briefpoint Talk to us first 229,851 documents automated on Briefpoint Arrange a
+replace | OLD: first 228,552 documents automated on Briefpoint Loading available times… Pick a time on Calendly The written | NEW: first 229,851 documents automated on Briefpoint Arrange a walkthrough on a sample case. Request by email · Choose a time The written discovery platform
+delete | OLD: Loading available times… Pick a time on Calendly The written discovery platform for litigation | NEW: by email · Choose a time The written discovery platform for litigation
+===== price_CaseDesk.txt
+insert | OLD: Why CaseDesk Practice areas What's inside Compare Pricing About Download Why CaseDesk | NEW: Why CaseDesk Practice areas What's inside Screens Compare Pricing About Download Windows macOS
+insert | OLD: What's inside Compare Pricing About Download Why CaseDesk Practice areas What's inside | NEW: inside Screens Compare Pricing About Download Windows macOS Linux Why CaseDesk Practice areas What's inside
+insert | OLD: Why CaseDesk Practice areas What's inside Compare Pricing FAQ About What's new | NEW: Why CaseDesk Practice areas What's inside Screens Compare Pricing FAQ About What's new
+===== price_CaseMark.txt
+insert | OLD: fee. Pay as you go Source Para Workspace Pay as you go | NEW: fee. Pay as you go Source Workspace Para Pay per use Deposition bundle
+delete | OLD: Pay as you go Source Para Workspace Pay as you go Priced by | NEW: as you go Source Workspace Para Pay per use Deposition bundle Includes
+replace | OLD: you go Source Para Workspace Pay as you go Priced by the job. Upload a transcript | NEW: you go Source Workspace Para Pay per use Deposition bundle Includes transcription, video sync and clipping, a certified bundle and a deposition summary. $ 69 Up to 3 hours $ 99 Up to 7 hours Start a job Or by workflow Transcription $5 + $5/hour
+replace | OLD: Pay as you go Priced by the job. Upload a transcript or a record set and pay when you run it. Legal summaries Deposition summaries and other | NEW: hours Start a job Or by workflow Transcription $5 + $5/hour Video sync $5 + $5/hour Video clips $5/clip · Capped at $25 per video Certified bundle $5 per bundle Legal summaries $25 per summary Medical
+delete | OLD: when you run it. Legal summaries Deposition summaries and other legal summaries with source citations. $25 / summary Page-line, narrative and | NEW: bundle $5 per bundle Legal summaries $25 per summary Medical chronology or
+replace | OLD: legal summaries with source citations. $25 / summary Page-line, narrative and analysis formats InsightPass included Try a legal summary Medical summaries Medical chronologies and | NEW: $5 per bundle Legal summaries $25 per summary Medical chronology or analysis $25
+replace | OLD: included Try a legal summary Medical summaries Medical chronologies and summaries. Capped at $100 for a record | NEW: Legal summaries $25 per summary Medical chronology or analysis $25 + $0.01/page · Capped at $100 OCR, merge and
+replace | OLD: chronologies and summaries. Capped at $100 for a record set of up to | NEW: + $0.01/page · Capped at $100 OCR, merge and Bates $5 + $0.02/page · No cap Translation $5 + $0.10/page For medical records over 25,000 pages, request a quote . InsightPass included InsightPass
+replace | OLD: summaries. Capped at $100 for a record set of up to 25,000 pages. $25 + $0.01/page Cited treatment timelines InsightPass included Larger record set or your own chronology format? Contact us. Try a medical summary Transcript outputs Certified, readable and condensed transcripts, priced per output. $5 each Certified and condensed PDF, DOCX and word index PTX, LEF and MDB for trial software Try it InsightPass included InsightPass asks what the | NEW: records over 25,000 pages, request a quote . InsightPass included InsightPass asks what the
+insert | OLD: It is included with every summary. Monthly plans Firms with steady volume | NEW: It is included with every summary. Try a legal summary Try a medical summary Monthly plans Firms with steady volume
+insert | OLD: on monthly plans. Source plans for court reporting and litigation support firms | NEW: on monthly plans. Source plans for litigation support, court reporting, and medical records retrieval
+replace | OLD: monthly plans. Source plans for court reporting and litigation support firms start at | NEW: Source plans for litigation support, court reporting, and medical records retrieval firms start
+replace | OLD: Source plans for court reporting and litigation support firms start at $500 a month. | NEW: for litigation support, court reporting, and medical records retrieval firms start at $500 a month.
+===== price_CaseSuite.txt
+replace | OLD: CaseSuite .ai Features Pricing Super Agents Evidence Review CaseCam Ask body cam footage what | NEW: CaseSuite .ai Features Pricing Super Agents Products CaseCam Ask body cam footage what
+insert | OLD: topic, cited to page and line Contact Try Demo Login Get Started | NEW: topic, cited to page and line Document Drafting The firm's own templates, with the facts drafted from the file Calendar Hearings on the matter, time on the bill Contact Try Demo Login Get Started
+replace | OLD: Demo Login Get Started Home Pricing Basic Plan: Free Trial — No Credit | NEW: Demo Login Get Started Home Pricing Solo Plan: Free Trial — No Credit
+replace | OLD: that fits your practice. Start with Basic to try it free. See it | NEW: that fits your practice. Start with Solo to try it free. See it
+replace | OLD: believe it yourself — try our Basic plan free, no credit card required | NEW: believe it yourself — try our Solo plan free, no credit card required
+replace | OLD: there a free trial? Yes! Our Basic plan includes a free trial with | NEW: there a free trial? Yes! Our Solo plan includes a free trial with
+replace | OLD: AI tools before committing. Start with Basic to see it and believe it | NEW: AI tools before committing. Start with Solo to see it and believe it
+replace | OLD: yourself. 2 What's included in the Basic plan free trial? The Basic plan | NEW: yourself. 2 What's included in the Solo plan free trial? The Solo plan
+replace | OLD: the Basic plan free trial? The Basic plan free trial gives you full | NEW: the Solo plan free trial? The Solo plan free trial gives you full
+insert | OLD: Management, and secure cloud storage. You get 10 AI credits to try | NEW: Management, and secure cloud storage. You also get AI credits to try everything
+delete | OLD: and secure cloud storage. You get 10 AI credits to try everything out. | NEW: secure cloud storage. You also get AI credits to try everything out.
+replace | OLD: out. 3 Can I upgrade from Basic to Elite or Premium? Absolutely! You | NEW: out. 3 Can I upgrade from Solo to Firm or Practice? Absolutely! You
+replace | OLD: Can I upgrade from Basic to Elite or Premium? Absolutely! You can upgrade | NEW: Can I upgrade from Solo to Firm or Practice? Absolutely! You can upgrade
+replace | OLD: upgrade from Basic to Elite or Premium? Absolutely! You can upgrade your plan | NEW: upgrade from Solo to Firm or Practice? Absolutely! You can upgrade your plan
+replace | OLD: immediately. 4 What's the difference between Elite and Premium? Elite supports up to | NEW: immediately. 4 What's the difference between Firm and Practice? Firm supports up to
+replace | OLD: What's the difference between Elite and Premium? Elite supports up to 5 users with | NEW: What's the difference between Firm and Practice? Firm supports up to 5 users, perfect
+replace | OLD: Premium? Elite supports up to 5 users with 20 AI credits, perfect for small to medium firms. | NEW: Practice? Firm supports up to 5 users, perfect for small to medium firms.
+replace | OLD: perfect for small to medium firms. Premium supports up to 20 users with | NEW: perfect for small to medium firms. Practice supports up to 20 users and
+replace | OLD: Premium supports up to 20 users with 20 AI credits, ideal for growing teams. | NEW: Practice supports up to 20 users and includes more AI credits, ideal for growing teams.
+replace | OLD: Mastercard, and American Express. Annual plans offer up to 15% savings compared to monthly billing. 6 Is my data secure? Yes, | NEW: Mastercard, and American Express. Annual plans cost less than paying monthly. 6 Is my data secure? Yes,
+insert | OLD: are used for AI-powered features like CaseCam analysis and Deposition Summarization. Basic | NEW: are used for AI-powered features like drafting, chatting with your documents, CaseCam analysis and Deposition Summarization. Credits
+delete | OLD: like CaseCam analysis and Deposition Summarization. Basic includes 10 credits, while Elite and Premium include 20 credits. Credits refresh monthly based on your | NEW: documents, CaseCam analysis and Deposition Summarization. Credits refresh monthly based on your
+insert | OLD: refresh monthly based on your plan. 8 Do you offer training and | NEW: refresh monthly based on your plan. What each plan's credits get you: • Solo, 20 credits: about 13 drafts or 60 chat answers* • Firm, 50 credits: about 32 drafts or 150 chat answers* • Practice, 200 credits: about 130 drafts or 600 chat answers* * An estimate, for drafts of about 1,000 words and chat answers of about 300. Actual use depends on AI costs and how much the AI reads and writes: cases with more files use more. 8 Do you offer training and
+replace | OLD: Get Started? Start with our free Basic plan trial — no credit card | NEW: Get Started? Start with our free Solo plan trial — no credit card
+delete | OLD: law practice with powerful AI tools. Twitter LinkedIn Product Features Pricing Super Agents | NEW: law practice with powerful AI tools. LinkedIn Product Features Pricing Super Agents
+insert | OLD: Pricing Super Agents CaseCam CaseCam Demo Roadmap Compare Company About Blog Contact | NEW: Pricing Super Agents CaseCam CaseCam Demo Deposition Summarizer Document Drafting Calendar Roadmap Compare Company About Blog Contact
+===== price_Conseal.txt
+replace | OLD: that protects documents entirely on your machine Conseal finds and removes sensitive information | NEW: that protects documents entirely on your device Conseal finds and removes sensitive information
+replace | OLD: information from documents on your own machine. The files never leave it. Download | NEW: information from documents on your own device. The files never leave it. Download
+replace | OLD: Mac Your documents never leave your machine. Disconnect from the internet and Conseal | NEW: Mac Your documents never leave your device. Disconnect from the internet and Conseal
+insert | OLD: data never leaves your device. 7-day free trial $29.99 /month Free for | NEW: data never leaves your device. 7-day 14-day free trial , was 7 days
+insert | OLD: leaves your device. 7-day free trial $29.99 /month Free for 7 days, | NEW: your device. 7-day 14-day free trial , was 7 days $29.99 /month Free for 14 days,
+replace | OLD: free trial $29.99 /month Free for 7 days, then $29.99/month. Billed monthly. Cancel | NEW: 7 days $29.99 /month Free for 14 days, then $29.99/month. Billed monthly. Cancel
+===== price_Deliberately.txt
+insert | OLD: Guide Articles Customer Referral Program Claude Connector Child Support Calculator Articles Deliberately.ai | NEW: Guide Articles Customer Referral Program Claude For Legal Connector Child Support Calculator Articles Deliberately.ai
+===== price_EvidenceCopilot.txt
+replace | OLD: your practice Every plan includes the full workspace — transcription with citations, inconsistency flags, redaction, | NEW: your practice Every plan includes the review workspace: import from a link, transcription with citations, jail call triage,
+replace | OLD: full workspace — transcription with citations, inconsistency flags, redaction, multi-camera sync, exhibit packs, | NEW: from a link, transcription with citations, jail call triage, conflict flags, redaction, court-style transcripts and the
+replace | OLD: transcription with citations, inconsistency flags, redaction, multi-camera sync, exhibit packs, and the evidence agent. The only | NEW: jail call triage, conflict flags, redaction, court-style transcripts and the evidence assistant. Plans differ
+replace | OLD: sync, exhibit packs, and the evidence agent. The only difference between plans is media volume and team controls. Solo | NEW: redaction, court-style transcripts and the evidence assistant. Plans differ in media hours and team controls. Solo
+replace | OLD: only difference between plans is media volume and team controls. Solo / Small | NEW: evidence assistant. Plans differ in media hours and team controls. Solo / Small
+replace | OLD: Firm $39 per user / month 15 hours of media processing included Everything | NEW: Firm $39 per user / month 60 hours of media processing included Everything
+replace | OLD: Team $99 per user / month 60 hours of media processing included Everything | NEW: Team $99 per user / month 200 hours of media processing included Everything
+insert | OLD: (Claude, ChatGPT, Cursor) ✓ ✓ ✓ Media-processing hours / user / mo | NEW: (Claude, ChatGPT, Cursor) ✓ ✓ ✓ Import from a link, folder and zip upload (20 GB per file) ✓ ✓ ✓ Discovery log with file fingerprints ✓ ✓ ✓ Jail call triage view ✓ ✓ ✓ Other languages with English alongside ✓ ✓ ✓ Word / PDF transcripts and captioned clips ✓ ✓ ✓ View-only sharing links ✓ ✓ ✓ Two-step sign-in, AI off per case, export and deletion ✓ ✓ ✓ Media-processing hours / user / mo
+delete | OLD: Media-processing hours / user / mo 15 60 100 Overage rate per hour | NEW: Media-processing hours / user / mo 60 200 100 Overage rate per
+insert | OLD: / user / mo 15 60 100 Overage rate per hour $4 | NEW: hours / user / mo 60 200 100 Overage rate per hour $4
+replace | OLD: Security Comparisons Guides Resources Blog News Locations FAQ Book a demo Company Contact | NEW: Security Comparisons Guides Resources Blog News Features FAQ Book a demo Company About
+insert | OLD: Locations FAQ Book a demo Company Contact Sign in © 2026 Evidence | NEW: Features FAQ Book a demo Company About Contact Sign in © 2026 Evidence
+===== price_Legati.txt
+replace | OLD: jail calls and phone extractions in one searchable record. Book a 30-minute demo Watch the | NEW: jail calls and phone extractions in the same case. Book a 30-minute demo Watch the
+replace | OLD: then there’s the phone. Phone extractions, searchable with everything else. Upload the Cellebrite | NEW: then there’s the phone. Phone extractions, in the same case, with their own search. Upload the
+replace | OLD: the phone. Phone extractions, searchable with everything else. Upload the Cellebrite UFDR file and | NEW: extractions, in the same case, with their own search. Upload the Cellebrite UFDR file and
+insert | OLD: Upload the Cellebrite UFDR file and the messages, call logs and media | NEW: Upload the Cellebrite UFDR file and Legati opens the messages, call logs and media
+replace | OLD: the messages, call logs and media join the case’s index, with no separate reader app to | NEW: the messages, call logs and media in Phone Review, with no separate reader app to
+replace | OLD: PHONE-0001 · Cellebrite UFDR Driver’s phone In the case index Messages 4,812 4,812 Call logs 1,206 | NEW: PHONE-0001 · Cellebrite UFDR Driver’s phone Ready in Phone Review Messages 4,812 4,812 Call logs 1,206
+replace | OLD: 1,206 1,206 Media 3,377 3,377 Search the case: the push into the bushes 3 | NEW: 1,206 1,206 Media 3,377 3,377 Search this phone: the push into the bushes 1
+replace | OLD: case: the push into the bushes 3 results PHONE-0001 msg 2417 Text message · | NEW: phone: the push into the bushes 1 result PHONE-0001 msg 2417 Text message ·
+delete | OLD: pushed me into the bushes. ” VIDEO-0012 1:30 Body cam · Driver “ Why’d you push me into the bushes? ” RPT-0417 p. 2 Officer’s report · ¶ 2 “ Subject was compliant throughout the stop. No use of force to report. ” Fig. 5 — One search across | NEW: pushed me into the bushes. ” Fig. 5 — One search on
+replace | OLD: ” Fig. 5 — One search across the driver’s phone, his body cam | NEW: ” Fig. 5 — One search on the driver’s phone, in Phone Review.
+replace | OLD: One search across the driver’s phone, his body cam and the officer’s report. Illustrative: a fictional traffic stop. People | NEW: One search on the driver’s phone, in Phone Review. Illustrative: a fictional traffic stop. People
+===== price_MyCase.txt
+delete | OLD: Start Your 10-Day Free Trial Today | MyCase Skip to main content 8am LawPay | NEW: Start Your 10-Day Free Trial Today Skip to main content 8am LawPay
+insert | OLD: Legal AI 8am IQ Case Assistant AI-powered case analysis and research assistant | NEW: Legal AI 8am IQ Case Assistant Get AI-powered answers quickly from a natural
+replace | OLD: AI 8am IQ Case Assistant AI-powered case analysis and research assistant so you can | NEW: 8am IQ Case Assistant Get AI-powered answers quickly from a natural language chat. Create follow-up actions and send client portal messages in
+replace | OLD: Case Assistant AI-powered case analysis and research assistant so you can get the answers you need quickly. MyCase | NEW: language chat. Create follow-up actions and send client portal messages in the same conversation. MyCase Basic Not
+replace | OLD: assistant so you can get the answers you need quickly. MyCase Basic Not included MyCase Pro | NEW: send client portal messages in the same conversation. MyCase Basic Not included MyCase Pro
+replace | OLD: MyCase Advanced Included 8am MyCase MCP Search and retrieve MyCase data directly from | NEW: MyCase Advanced Included 8am MyCase MCP Retrieve data and perform actions in MyCase directly
+replace | OLD: Included 8am MyCase MCP Search and retrieve MyCase data directly from Claude with | NEW: 8am MyCase MCP Retrieve data and perform actions in MyCase directly from Claude, with our
+delete | OLD: MyCase MCP Search and retrieve MyCase data directly from Claude with our official | NEW: data and perform actions in MyCase directly from Claude, with our official
+replace | OLD: and retrieve MyCase data directly from Claude with our official Claude MCP connector. | NEW: perform actions in MyCase directly from Claude, with our official Claude MCP connector.
+insert | OLD: MyCase Pro Included MyCase Advanced Included Messages Internal and external messaging integrated | NEW: MyCase Pro Included MyCase Advanced Included Internal Messages Share internal messages with your
+replace | OLD: Pro Included MyCase Advanced Included Messages Internal and external messaging integrated with your cases keeping all case | NEW: Included MyCase Advanced Included Internal Messages Share internal messages with your team to keep all
+replace | OLD: and external messaging integrated with your cases keeping all case communication in one place. | NEW: Messages Share internal messages with your team to keep all case communication in one place
+replace | OLD: keeping all case communication in one place. MyCase Basic Not included MyCase Pro | NEW: keep all case communication in one place MyCase Basic Not included MyCase Pro
+insert | OLD: your firm for quick team communication. MyCase Basic Not included MyCase Pro | NEW: your firm for quick team communication. MyCase Basic Not included MyCase Pro Included MyCase Advanced Included Client Portal Messages Deliver client messages and case updates through a secure portal. Standardize routine updates with message templates. MyCase Basic Not included MyCase Pro
+===== price_Otter.txt
+insert | OLD: Pricing | Otter.ai Use Cases Something for everyone Sales | NEW: Pricing | Otter.ai 2027 Head Start Sale: 40% off Pro annual and Business annual. Claim Pro | Claim Business . Subject to Otter.ai General Promotional Offer Terms Use Cases Something for everyone Sales
+===== price_Passim.txt
+replace | OLD: you pay. Accounts created before November 1 don’t get a new trial: once | NEW: you pay. Accounts created before November 1, 2026, don’t get a new trial: once
+replace | OLD: billing. People who joined before November 1 keep $25 a month if they | NEW: billing. People who joined before November 1, 2026, keep $25 a month if they
+replace | OLD: across every assistant. Joined before November 1? You keep $25 a month for | NEW: across every assistant. Joined before November 1, 2026? You keep $25 a month for
+===== price_RuleX.txt
+replace | OLD: verifiable technology. The RuleX community 6,000+ Professionals using RuleX Independent attorneys, law firms and legal | NEW: verifiable technology. The RuleX community 6,000+ Registered users Independent attorneys, law firms and legal
+insert | OLD: RuleX Pricing Academy Free legal tools Federal court deadline calculator Federal holiday | NEW: RuleX Pricing Academy Free legal tools Deadline to answer a complaint Discovery response deadline Removal deadline: 30 days Federal court deadline calculator Guides Sanctions
+insert | OLD: legal tools Federal court deadline calculator Federal holiday calendar Date difference calculator | NEW: 30 days Federal court deadline calculator Guides Sanctions for AI fake citations Court rules on AI disclosure Federal discovery with legal AI All
+replace | OLD: tools Federal court deadline calculator Federal holiday calendar Date difference calculator E-signature evidence checklist Guides Verify AI case citations Legal AI research | NEW: Court rules on AI disclosure Federal discovery with legal AI All guides and tools →
+delete | OLD: E-signature evidence checklist Guides Verify AI case citations Legal AI research workflow Harvey alternatives for solo attorneys All guides and tools → Legal | NEW: disclosure Federal discovery with legal AI All guides and tools → Legal
+===== price_Sonix.txt
+replace | OLD: languages, and award-winning accuracy. Monthly Annual 1 month free Pay As You Go For | NEW: languages, and award-winning accuracy. Monthly Annual 2 months free Pay As You Go For
+replace | OLD: For individuals with steady needs $25/mo $275/yr Save $25 Start with Core Start | NEW: For individuals with steady needs $25/mo $250/yr Save $50 Start with Core Start
+replace | OLD: with steady needs $25/mo $275/yr Save $25 Start with Core Start with Core | NEW: with steady needs $25/mo $250/yr Save $50 Start with Core Start with Core
+replace | OLD: user included +$25/mo per extra seat +$275/yr per extra seat Email 48-hour response | NEW: user included +$25/mo per extra seat +$250/yr per extra seat Email 48-hour response
+replace | OLD: Popular Advanced For growing teams $50/mo $550/yr Save $50 Start with Advanced Start | NEW: Popular Advanced For growing teams $50/mo $500/yr Save $100 Start with Advanced Start
+replace | OLD: For growing teams $50/mo $550/yr Save $50 Start with Advanced Start with Advanced | NEW: For growing teams $50/mo $500/yr Save $100 Start with Advanced Start with Advanced
+replace | OLD: user included +$25/mo per extra seat +$275/yr per extra seat Email + chat | NEW: user included +$25/mo per extra seat +$250/yr per extra seat Email + chat
+replace | OLD: response Pro For high-volume teams $80/mo $880/yr Save $80 Start with Pro Start | NEW: response Pro For high-volume teams $80/mo $800/yr Save $160 Start with Pro Start
+replace | OLD: For high-volume teams $80/mo $880/yr Save $80 Start with Pro Start with Pro | NEW: For high-volume teams $80/mo $800/yr Save $160 Start with Pro Start with Pro
+replace | OLD: user included +$25/mo per extra seat +$275/yr per extra seat Priority email + | NEW: user included +$25/mo per extra seat +$250/yr per extra seat Priority email +
+replace | OLD: user included +$25/mo per extra seat +$275/yr per extra seat 1 user included | NEW: user included +$25/mo per extra seat +$250/yr per extra seat 1 user included
+replace | OLD: user included +$25/mo per extra seat +$275/yr per extra seat 1 user included | NEW: user included +$25/mo per extra seat +$250/yr per extra seat 1 user included
+replace | OLD: user included +$25/mo per extra seat +$275/yr per extra seat Support Self-serve Help | NEW: user included +$25/mo per extra seat +$250/yr per extra seat Support Self-serve Help
+replace | OLD: — We're hiring! Press Contact Security Fun fact: I've transcribed more meetings than you've attended. You're welcome. EN · DA · DE · | NEW: — We're hiring! Press Contact Security AI taking over the world? Nah, I'm just here for the transcriptions and vibes. EN · DA · DE ·
+===== price_Spellbook.txt
+delete | OLD: Reviews Login Login Book a demo Book a demo Start using Spellbook today Need to discuss your specific use case? Contact us. Name* Work Email* Please enter your business email (not Gmail, Yahoo, etc.) Yes, in-house legal Yes, transactional law at a firm Yes, litigation No, I work with legal tech No, but I'd love to try Spellbook Are you a legal professional* 1-10 11-50 51-200 201-500 501-1000 1001-5000 5001-10000 10000+ Company Size* Company Required fields * Continue to book time Trusted by 5,00 | NEW: Reviews Login Login Book a demo Pricing Contract AI that pays for

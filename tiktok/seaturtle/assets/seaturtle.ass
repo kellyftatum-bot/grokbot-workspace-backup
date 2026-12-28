@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins Black,147,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,8,4,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:00.98,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}I was born on
+Dialogue: 0,0:00:00.98,0:00:01.56,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}a beach that
+Dialogue: 0,0:00:01.56,0:00:02.89,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}looked {\c&H0000E6FF&}clean{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:02.89,0:00:03.38,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}By the time I
+Dialogue: 0,0:00:03.38,0:00:03.84,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}was old enough
+Dialogue: 0,0:00:03.84,0:00:04.80,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}to swim,
+Dialogue: 0,0:00:04.80,0:00:05.34,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}it {\c&H0000E6FF&}wasn't{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:06.36,0:00:07.82,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}This isn't {\c&H0000E6FF&}food{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.82,0:00:08.42,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}It's a {\c&H0000E6FF&}lie{\c&H00FFFFFF&} my
+Dialogue: 0,0:00:08.42,0:00:09.34,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}ocean tells me.
+Dialogue: 0,0:00:10.47,0:00:10.96,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}If you see one
+Dialogue: 0,0:00:10.96,0:00:11.58,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}piece{\c&H00FFFFFF&} on the
+Dialogue: 0,0:00:11.58,0:00:12.25,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}sand,
+Dialogue: 0,0:00:12.25,0:00:13.06,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}pick it {\c&H0000E6FF&}up{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:13.06,0:00:13.72,Cap,,0,0,0,,{\an5\pos(520,1400)\fscx93\fscy110\t(0,80,\fscx85\fscy100)}That's the whole {\c&H0000E6FF&}job{\c&H00FFFFFF&}.

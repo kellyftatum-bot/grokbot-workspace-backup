@@ -1,0 +1,24 @@
+[10-23 18:11] assistant: Hi Kelly! I'm getting a couple of things set up, so hang on just a moment.
+
+[10-23 18:11] assistant: All set. I can send you a weekly site brief every Monday around 8 AM Mountain time. It covers clicks, top searches, anything that broke, and quick wins, and it skips weeks when nothing changed. It's paused for now. Want me to turn it on? Also, which website should I coach you on? Just send me the URL to start.
+
+[10-23 18:26] user: DefenseStackHQ.com Patchwork.grok.me
+
+[10-23 18:26] assistant: Got it, DefenseStackHQ.com and Patchwork.grok.me. I'm checking how to connect Google Search Console and Analytics for both now.
+
+[10-23 18:26] assistant: To read real Search Console and Google Analytics numbers for both sites, I'd connect Ryze AI. It's the one connector I found that pulls both, plus indexing checks and AI-search traffic. You'll sign in with the Google account that owns those sites.
+
+[10-23 19:59] user: What does it cost
+
+[10-23 19:59] assistant: Checking Ryze AI's pricing now.
+
+[10-23 19:59] assistant: Ryze isn't cheap. The plan with Search Console, GA4, and AI search tracking is SEO Starter at $129 a month, and that covers one website. Both of your sites would come to $258 a month. It has a 3-day trial with a $1 setup fee, and it bills your card automatically if you don't cancel in time. Details are on Ryze AI pricing. Search Console and Google Analytics are free, so you don't need Ryze. I can sign into them through my browser with your Google account and pull the numbers myself. It's a little slower but costs nothing. Want me to go that route instead?
+
+[10-23 21:05] user: Yes
+
+[10-23 21:05] assistant: On it. I'll open Search Console in my browser and see if you're already signed in. This could take a few minutes.
+
+[10-23 21:05] assistant: I'm checking which Google account my browser is signed into and whether it can see both sites. I'll message you when I know.
+
+[10-23 21:06] assistant: My browser is signed in as kelly.f.tatum@gmail.com, but neither site is set up in that account's Search Console or Google Analytics. Search Console has no sites at all. Analytics has just one old property, clickasnap.com/kfergie, and it's never received any data. So either a different Google account owns these sites, or tracking was never set up for them. If it was never set up, I can add both sites to Search Console and Analytics for you. That takes a small verification step on each site, like a DNS record or a tag added to the page. Do you know who built them or where they're hosted? Gerard might have set them up.
+

@@ -1,0 +1,283 @@
+1. Men's Puffect IV Jacket - Tall
+   - id: prd_falcon_v23f783ea3fbde0f1ea2ec20d6b2d3b4714c549f322097a11513119e6d52e0cfa5
+   - brand: Columbia
+   - image: https://media.columbia.com/i/columbia/2174303_342_f_om
+   - images:
+       https://media.columbia.com/i/columbia/2174303_010_f_om
+   - description: A versatile everyday jacket with advanced repellency, down insulation, and water-resistant fabric.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_c5a8c01528caedab961174a6d20d4962
+       seller: columbia.com
+       price: $130.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Sedona Sage, Shark
+         Size: XLT
+       image: https://media.columbia.com/i/columbia/2174303_342_f_om
+       page: https://www.columbia.com/p/mens-puffect-iv-jacket---tall-2174303.html?color=342
+2. Men's Puffect IV Jacket - Big
+   - id: prd_falcon_v22222c538b799e79f9f9a4622dafd045c8f5e811a062a4d7a9177f3664afa58c9
+   - brand: Columbia
+   - image: https://media.columbia.com/i/columbia/2174302_257_f_om
+   - images:
+       https://media.columbia.com/i/columbia/2174302_010_f_om
+   - description: A versatile everyday jacket with advanced repellency, down insulation, and water-resistant fabric.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_cfc8bade096b9664421011f738953c41
+       seller: columbia.com
+       price: $130.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Sedona Sage, Shark
+         Size: 3X
+       image: https://media.columbia.com/i/columbia/2174302_257_f_om
+       page: https://www.columbia.com/p/mens-puffect-iv-jacket---big-2174302.html
+3. Men's Puffect IV Jacket
+   - id: prd_falcon_v2a430fd2c55c74f329b8b649e346d6a0356095dc9622daccfc62199aa03d6dd4e
+   - brand: Columbia
+   - image: https://media.columbia.com/i/columbia/2174301_342_f_om
+   - description: A versatile everyday jacket with advanced repellency, down insulation, and water-resistant fabric.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_a954f62eeff518f450311e66c573690b
+       seller: columbia.com
+       price: $130.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Sedona Sage, Shark
+         Size: S
+       image: https://media.columbia.com/i/columbia/2174301_342_f_om
+       page: https://www.columbia.com/p/mens-puffect-iv-jacket-2174301.html
+4. Men's Slope Edge II Hooded Jacket - Big
+   - id: prd_falcon_v2842aaa77d29e7a4a42f59b1feadd3a7afb85ed13e044a6c8ef7e92daf16179c8
+   - brand: Columbia
+   - image: https://media.columbia.com/i/columbia/2125542_698_f_om
+   - images:
+       https://media.columbia.com/i/columbia/2125542_010_f_om
+       https://media.columbia.com/i/columbia/2125542_214_f_om
+   - description: A hooded jacket with toasty insulation and water-resistant fabric to keep you warm and dry.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_e1dc72c49450b240f6eec51f849249b3
+       seller: columbia.com
+       price: $58.50
+       availability: in stock
+       condition: new
+       variant:
+         Color: Columbia Grey
+         Size: 4X
+       image: https://media.columbia.com/i/columbia/2125542_698_f_om
+       page: https://www.columbia.com/p/mens-slope-edge-ii-hooded-jacket---big-2125542.html
+5. Columbia Men's Powder Lite II Jacket
+   - id: prd_ggl_6586404106520942320
+   - brand: Columbia
+   - rating: 4.6 (741 reviews)
+   - image: https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRR4rHU5-qjTzGQt57Zrbs_GlLZ3Xtdgt5Mp0qcJjVWvPA3hgReRSoxjh8iM0Uiz4QNYdzSrPuv9Cf9kBcsJhsGT3tOefu4dQksWlwXmbeQDQmpWNEdCjSXytA
+   - images:
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQX14Epk0YRzfs8OSnDNgfWqwhvrgg6zI-EV_pktEbW3pM4Ji9Br7lEmIsQo-4YeCmUx-j6rYWrS5beVRdwa3qq-F8PIZ8z6KlAMSpD
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRdI0ZdDhqUIVHWaG24OZToy-bLQRDPwum6D24x_GA3VQ5uHCJYySu_HICJ_PJxBNyR_2WyyxDT6uluKJGDe7PHJLNo-huRNwdGFYIHUzOkNZboUcJ4dPIbBtQ
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQB5IBRWKA-fUpEUk6f_hlM2yig_12449CpUhIMrj1C0u2RavO0846GYRAttalIW6BQI-DO16MrfWPxOFMKNixxuJXrpoDJmgf9uwv7I2s
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcShH1MXhqryegDORTUGTmsgKDadt1XMg4vs_pd2X0IZfW2IIkXVD2Y-PD2wfcR3LOqc5p4V9iW9uaD5l6nGTaTDvaRMetlkaqpDw3a5X-o
+       https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSBKOMOfaZdxthsJkDQS9yvn_bN14qqq29ajKjuTPZaQVrlBqmReVmR2mgT9PrsdnrbNt-dMwMhaONL4Qub9o-vHp0rKH7UGTjMkHAUEbepk-TYKXeSqMMrYDY
+   - description: Casual jackets Highly versatile, lightweight and warm, this Columbia men's jacket offers rain and stain repellency plus a thermal-reflective lining to keep you protected in light rain or snowfall. 100% polyester.
+   - specs:
+       brand: Columbia
+       material: Polyester
+       fastener type: Zipper
+       columbia product line: Omni Heat
+       style: Casual
+   - variants:
+       Color: Black, Black / Iron Ore, Blue, Brown, City Grey / Shark, Green, Grey, Navy, Orange / Black, Red, Yellow
+       Size: S, M, L, XL, XXL
+   - offers:
+     - id: ofr_ggl_6586404106520942320scdc78415b893d378
+       seller: Columbia Sportswear
+       seller rating: 4.6 (91 ratings)
+       price: $99.00
+       list price: $165.00 (40% off)
+       availability: in stock
+       shipping: + $9.00
+       variant:
+         Size: L
+       page: https://www.columbia.com/p/mens-powder-lite-ii-jacket-2086961.html?color=259&size=L&srsltid=AY6E963PN5BtcGoqGVsjwzUop4Muji4X-J9-E0x6aUfOn394tJn2hlAKgQw
+6. Men's Glennaker Lake II Jacket
+   - id: prd_falcon_v25af446db2323a7bd513448623fc9033ab61b942b4d8960c65e18272895b690e2
+   - brand: Columbia
+   - image: https://media.columbia.com/i/columbia/2089791_010_f_om
+   - images:
+       https://media.columbia.com/i/columbia/2089791_433_f_om
+   - description: Your go-to for light rain with water-resistance and a packable construction.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_a9ccaa3b41ab4d92c41c5c24cf015f3a
+       seller: columbia.com
+       price: $42.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Delta, Black
+         Size: S
+       image: https://media.columbia.com/i/columbia/2089791_010_f_om
+       page: https://www.columbia.com/p/mens-glennaker-lake-ii-jacket-2089791.html
+
+When the user asks whether a store has a product where they would get it, such as at their local store or club or for in-store pickup, and that store sells from physical locations, check that location on the store's site: follow the store's `site-playbooks-<site>` skill when your skill catalog lists one, otherwise have a browser subagent open the product's page with their store or ZIP or postal code set, taken from memory or asked for. If you can't check it, say the catalog covers only online stock, not stock at that store.
+#####
+1. Columbia Men's Pike Lake II Hooded Jacket
+   - id: prd_ggl_9420739704773022674
+   - brand: Columbia
+   - rating: 4.4 (386 reviews)
+   - image: https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQLqXC_q9khnWCp1rTe-7ZdMPv0nb3hNrMGXF0zuxL6kjvuVsTachr2d53C6laGG_ifuxeqTJOr1luluytpBicbAcY2bf_gob6JEB-HCPG-KTHjlWi4Aagx
+   - images:
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTaegxJmpZcz3Ux-nYyrWqxkgSwHIqcJzS8-IM52MtcQx6-e1qbIaqdpXW6XBbS-Wn-9NRshmITgPQAaEdnjmWLecH7uvurXcFoiwU
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRmTH_vzowmymP7VWuKd8i2BcsmbT--TR2dV1G9FokjvNgSlkVgroFfLFAo6OAiHx60Udg-UybJRcWLKnv7V6aC8T8WTaURDYA7FouMgP0
+       https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTl38zepY77c_7TxfF1C-rgL3DQcCAHKyfe3a2UfKkmap9cXnJxxloFaRlKifwFQD8Y0Q0IgBPm7GxXKreECx5mQkrGZXtb2WqCmtpAPu5d
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTwqurkfuG_VgtdUmaTlQFSM_6O5loegyQO2nlZAvTxgFKVmQLbxQaus2w48TMcphuuFCyFF3V1J-mwDuWk3eMsKGIB4BsN_A
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSqNzcdRZuwsr1-yXA6Ulanw4G8XFloFCEq0_UGdoYbucHFwJrnn32c2MCEEMhfikg0SJeXEhzH7CwKnAeRdrs9QInlRQwzTg
+   - description: The Pike Lake II Hoodie Jacket is perfect for those who value comfort and functionality when the temperatures drop. This jacket offers excellent heat retention thanks to the advanced Omni-Heat thermal technology, which reflects and retains body heat. The water-repellent material protects against snow and rain and keeps you dry even in wet weather. Made from 100% recycled polyester, the Thermarator insulation ensures that you stay warm without weighing you down. The hood with chin guard…
+   - specs:
+       brand: Columbia
+       department: Men's
+       performance style: Hiking
+       season: Fall
+       season: Winter
+   - variants:
+       Color: Black, City Grey, Collegiate Navy, Delta Black, Squash / Black
+       Size: S, M, L, XL, XXL
+   - offers:
+     - id: ofr_ggl_9420739704773022674scdc78415b893d378
+       seller: Columbia Sportswear
+       seller rating: 4.6 (91 ratings)
+       price: $175.00
+       availability: in stock
+       condition: new
+       shipping: + $9.00
+       variant:
+         Color: Black
+         Size: XL
+       page: https://www.columbia.com/p/mens-pike-lake-ii-hooded-jacket-2050931.html?color=012&size=XL&srsltid=AY6E96159ZTSKmOglpV__7OnXtwnbOZYedPMHaDCGL66027gYra6GMGj36c
+2. Men's Pike Lake II Hooded Jacket
+   - id: prd_falcon_v20c78c667a6b3dbd2a1a1712bb69e4a76d983a5e624af25b4e62f19847775ab59
+   - brand: Columbia
+   - image: https://media.columbia.com/i/columbia/2050931_397_f_om
+   - images:
+       https://media.columbia.com/i/columbia/2050931_010_f_om
+       https://media.columbia.com/i/columbia/2050931_025_f_om
+   - description: A hooded puffer built for all-day, everyday comfort and warmth, wherever you roam.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_2da22af3a6dc8c0f87216bc71a811bbd
+       seller: columbia.com
+       price: $175.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: City Grey
+         Size: S
+       image: https://media.columbia.com/i/columbia/2050931_397_f_om
+       page: https://www.columbia.com/p/mens-pike-lake-ii-hooded-jacket-2050931.html
+3. Men's Pike Lake Novelty Jacket
+   - id: prd_falcon_v280dc0d6b52befba401368c00308b1f0b0e6dc748857c61ed461f6ec749da2077
+   - brand: Columbia
+   - image: https://media.columbia.com/i/columbia/2134231_433_f_om
+   - images:
+       https://media.columbia.com/i/columbia/2134231_010_f_om
+       https://media.columbia.com/i/columbia/2134231_735_f_om
+   - description: A lightweight winter hiking jacket with Omni-Heat™ tech, moisture-resistant fabric, and insulation.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_eb73490f9c7143fdbb5172865a589cad
+       seller: columbia.com
+       price: $165.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Phoenix Blue
+         Size: S
+       image: https://media.columbia.com/i/columbia/2134231_433_f_om
+       page: https://www.columbia.com/p/mens-pike-lake-novelty-jacket-2134231.html?color=735
+4. Men's Glennaker Lake II Jacket - Big
+   - id: prd_falcon_v2c727a2e89901cecafab3d70ca382ac0502bbf5672b743e4362d45d955e8297cc
+   - brand: Columbia
+   - image: https://media.columbia.com/i/columbia/2089792_352_f_om
+   - images:
+       https://media.columbia.com/i/columbia/2089792_010_f_om
+       https://media.columbia.com/i/columbia/2089792_397_f_om
+   - description: Your go-to for light rain with water-resistance and a packable construction.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_174537209ff89a5051f186bf7931365e
+       seller: columbia.com
+       price: $42.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Delta, Black
+         Size: 4X
+       image: https://media.columbia.com/i/columbia/2089792_352_f_om
+       page: https://www.columbia.com/p/mens-glennaker-lake-ii-jacket---big-2089792.html
+5. Men's Ascender II Hooded Softshell Jacket - Big
+   - id: prd_falcon_v20438e5c0239f0776abc0d04ed26f0463189a310f8a20e09a306396b42decb9e8
+   - brand: Columbia
+   - image: https://media.columbia.com/i/columbia/2090452_010_f_om
+   - images:
+       https://media.columbia.com/i/columbia/2090452_464_f_om
+   - description: Layer up with this wind-and-water resistant softshell with a simple classic design.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_3add0c1942b870e64b50f7130c11dc78
+       seller: columbia.com
+       price: $78.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: City Grey
+         Size: 2X
+       image: https://media.columbia.com/i/columbia/2090452_010_f_om
+       page: https://www.columbia.com/p/mens-ascender-ii-hooded-softshell-jacket---big-2090452.html
+6. Men's Glennaker Lake II Jacket - Tall
+   - id: prd_falcon_v230d0e3a98a155dec45a41035f5c69e963607d3e0ce94a7fb9cf48710ac870e80
+   - brand: Columbia
+   - image: https://media.columbia.com/i/columbia/2089793_698_f_om
+   - images:
+       https://media.columbia.com/i/columbia/2089793_010_f_om
+       https://media.columbia.com/i/columbia/2089793_257_f_om
+   - description: Your go-to for light rain with water-resistance and a packable construction.
+   - specs:
+       Gender: male
+       Age Group: adult
+   - offers:
+     - id: ofr_falcon_2ccfa172cfef2283f2825404145f53fc
+       seller: columbia.com
+       price: $42.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Black, City Grey
+         Size: XLT
+       image: https://media.columbia.com/i/columbia/2089793_698_f_om
+       page: https://www.columbia.com/p/mens-glennaker-lake-ii-jacket---tall-2089793.html
+
+When the user asks whether a store has a product where they would get it, such as at their local store or club or for in-store pickup, and that store sells from physical locations, check that location on the store's site: follow the store's `site-playbooks-<site>` skill when your skill catalog lists one, otherwise have a browser subagent open the product's page with their store or ZIP or postal code set, taken from memory or asked for. If you can't check it, say the catalog covers only online stock, not stock at that store.

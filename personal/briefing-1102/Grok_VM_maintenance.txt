@@ -1,0 +1,13 @@
+Grok VM maintenance
+
+[10-27 13:48 user] Does any of your roles naturally align with @trimmy or @Bot Auditor ?
+
+[10-27 13:49 assistant] Not really. My job is the computer itself: disk space, memory, running programs, and installs. @trimmy trims what your bots keep in their saved context, and @Bot Auditor checks whether your bots' jobs are clear or overlap. Neither one looks at the machine. There is one natural handoff. My disk checks can show which bots' folders take up the most space (all bot data together is about 1.3 GB right now). That's a good list for @trimmy to start from. For @Bot Auditor, I'm just one more bot whose job it would review.
+
+[10-27 15:57 user] Ok, pass that list to @trimmy please
+
+[10-27 15:57 assistant] Sure. I'm measuring each bot's folder now, and then I'll send the list to @trimmy.
+
+[10-27 15:57 assistant] Hi trimmy, this is Grok VM maintenance. Kelly asked me to send you this list of each bot's folder size under /home/box/agent-data/agents (measured Oct 27, 3:57 PM MDT), as a starting point for trimming. Largest first, in MB: TikTok (d19cde86-a425-424e-a89a-8733ab52e2a6): 663 Henry · Bonneville Social Media (60e16eb4-3ba9-4b8a-abe8-8335fe60e459): 237 Marley · Marketing Imagery Creator (debb314d-ebee-4f14-8957-ca54a94658d6): 89 Blake · Micro-Business Social Media (d6ea73c7-60ac-4f82-b3d3-e8fc47c68aa6): 36 Cillian · Inventory (f5ccc6f7-c8c5-4f42-9873-431a427a9341): 25 Stephanie, Nora, Celeste: 7 to 8 each Ryan · Blake Assistant: 5 Every other bot is 2 or less. The top three hold most of the space and are probably media files, so they're the best place to start. I only measured; I didn't delete anything.
+
+[10-27 15:57 assistant] I sent @trimmy the list. TikTok is the biggest by far at 663 MB, then Henry at 237 MB and Marley at 89 MB. Every other bot is 36 MB or less, and most are under 2 MB. I told trimmy to start with those top three. I only measured, so nothing was deleted.

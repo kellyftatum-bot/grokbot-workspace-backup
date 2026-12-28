@@ -1,0 +1,52 @@
+[10-23 21:21] assistant: Hi Kelly, I'm Clean Slate. I'll start by checking whether any of your credit reports are already on my computer, so I know if we can go straight to finding errors and collections.
+
+[10-23 21:21] assistant: Nothing's there yet, so step one is getting your three free reports from AnnualCreditReport.com, the official free site. It asks for your SSN and security questions, so you'll fill that part in yourself. Then download each report as a PDF and drop them here in the chat.
+
+[10-23 21:22] assistant: Opening AnnualCreditReport.com on my computer now, then I'll hand the screen to you.
+
+[10-23 21:22] assistant: The site's loading on my computer now. I'll hand the screen to you once the request form is up.
+
+[10-23 21:22] assistant: AnnualCreditReport.com's request form is open. Fill in your name, birthdate, SSN and address, answer each bureau's security questions, and save each of the three reports as a PDF. Tell me when you're done and I'll take it from there.
+
+[10-23 21:25] user: Done
+
+[10-23 21:25] assistant: Thanks, I'm looking for the downloaded reports now.
+
+[10-23 21:25] assistant: Your personal info went through, but I don't see any reports downloaded yet. Each bureau has its own identity check, so you need to click Get Report for TransUnion, Equifax and Experian, answer their security questions, and save each report as a PDF. I'm handing the screen back so you can do those three.
+
+[10-23 21:25] assistant: Click Get Report for each bureau (TransUnion, Equifax, Experian), verify your identity, and download or print each report to PDF. Hand back when all three are saved.
+
+[10-23 21:28] user: I got one open, I need you to save it or whatever
+
+[10-23 21:28] assistant: On it, I'll save that report as a PDF now.
+
+[10-23 21:28] assistant: Saving it now. I'll tell you when the file's on my computer so you can open the next bureau.
+
+[10-23 21:28] assistant: Your Equifax report is saved, all 26 pages. Go ahead and open TransUnion or Experian next, and once it's up just tell me and I'll save that one too.
+
+[10-23 21:28] assistant: Equifax is saved. Open the TransUnion or Experian report (verify your identity), then hand back and I'll save it.
+
+[10-23 21:29] user: Get me back to the screen
+
+[10-23 21:29] assistant: Here you go, handing the screen back to you now.
+
+[10-23 21:29] assistant: Open the TransUnion or Experian report and verify your identity, then hand back and I'll save it.
+
+[10-23 21:32] user: Done
+
+[10-23 21:32] assistant: Got it, saving that report now.
+
+[10-23 21:32] assistant: I'll let you know as soon as it's saved.
+
+[10-23 21:32] assistant: Your Experian report is saved too (32 pages), so I've got Equifax and Experian. TransUnion's button was grayed out on the site earlier, which usually means they couldn't verify you online and will mail it instead. If you want to try again, I'm handing the screen back. Meanwhile I'm starting to go through the two reports I have for collections, errors and outdated items.
+
+[10-23 21:32] assistant: Optional: try TransUnion's Get Report again. If it won't work, just hand back and we'll go with Equifax and Experian.
+
+[10-23 21:34] assistant: Good news: your Equifax and Experian reports are clean. Neither one shows any collections, charge-offs, late payments or public records, and every account says paid as agreed. So there's nothing negative to remove, just some personal-info errors worth fixing, mostly on Experian. Errors I'd dispute Experian spells your name "KELLY FERGURSON." Experian lists "3790 S 3200 W," which looks like your address with the directions swapped. It also has Salt Lake City as your city instead of West Valley City. Experian lists the same apartments under different unit numbers: 1601 W 400 S appears with no unit, APT56 and APT92, and 176 N Redwood Rd appears as both APT29 and APT26. Things only you can confirm Did you open a Synchrony Car Care / Discount Tire card around Oct 21? It's only on Experian, and I don't see a credit check that goes with it. Have you lived in Hope, AR or Nashville, AR, or at 6671 S Redwood Rd Ste 200 in West Jordan? Which unit numbers are right for those two apartments? Did you work at Spherion or Nesco Resource? Did you apply with Cyprus Credit Union around Apr 23, or ask Home Depot/Citi for a higher limit around Jul 9? Answer whatever you know and I'll draft the dispute letters from there. TransUnion is still missing whenever you can get it.
+
+[10-23 21:36] user: There's nothing to dispute except the spelling of my last name
+
+[10-23 21:36] assistant: Got it, just the name. I'm drafting the Experian letter to fix the spelling now.
+
+[10-23 21:36] assistant: Here's the Experian letter asking them to correct "FERGURSON" to FERGUSON under FCRA §611. Before mailing it, fill in your birthdate and the last 4 of your SSN, sign it, and include a copy of your ID and a bill with your address. Send it certified mail to Experian, P.O. Box 4500, Allen, TX 75013. They have 30 days to respond once they get it. Fixing it through Experian's online dispute center is usually faster, if you'd rather do it that way. I haven't sent anything. Just let me know once it's mailed and I'll track the deadline.
+

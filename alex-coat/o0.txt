@@ -1,0 +1,198 @@
+Nike men's puffer jacket
+1. Nike Men's Club Therma-FIT Down Loose Puffer Jacket
+   - id: prd_ggl_8890761857770673644
+   - brand: Nike
+   - rating: 1.0 (1 reviews)
+   - image: https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTwPaa2dtq83Ka1cwz4Qh9decsbJt6mEUXSDq845VNf1N2iRJXYpUS4J8cA8ieXTwfQVXUMIZ2cvfZVPlla-mHPshrbM4ZJ12SSg7Mb7xoToX0K1jKTayrn
+   - images:
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS7Og4iu9-Vjuft9UdKjs-EluwZGmRRRZ48L4Tuira76gIlnuL9e6D8-YxBo6pXoruz-tg8yjlqCXkJKfkOfCz5xceiKFyCy8fqQw0P
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTeFWJ8ulUGXqwB1IUQkWOL8yxqXGU83xI6F6XwYXtEEGEuEbC1eQKCvzQfL2ME1gNHEkfZdXDTCXMlQHVjYoAL4b_YdbYlsnJdakUPETYSUHeyLkUadUVR1A
+       https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTDyx1wIjhHUKebV9iQ6o_GriQBEtTW0O3yzEgd_Lk3FUhkMETanQGjXR-qXlE0w2v4VjjgjoaCPsjRwPkqhGV1OgNHcSOffEvsindvOdgP
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRaEybAhrxs4SqIyBFHkWc_4mZ9ZMxA6ZfxX68C3RwQIfDub_5EfsOckWxG2dJToSq_2lf6TiSwNwR7ehxPlXvAbi-t38oVcPRfYViD8UJ-xaDNmkpQ6SDy
+       https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT-eAvNGQKIryZPv_VmPPJ8OOg0gCLpvI2HJWCue-qbBT1jd79MWsewdWrQQqNEwFobJgdh-uV1baYM_str43K4E-qjr1x0
+   - description: Nothing helps you fight the cold in style like a puffer. Ours is made with Ripstop fabric that's water-resistant and windproof. Nike Therma-FIT tech and down fill combine to help you stay toasty. Benefits:Nike Therma-FIT technology helps manage your body's natural heat to help keep you warm in cold-weather conditions. Down insulation adds warmth without added weight%2C for a lightweight construction that packs in the heat. Water-resistant fabric is designed to resist water permeation during…
+   - specs:
+       brand: Nike
+       season: Winter
+       material: Polyester
+       material: Down
+       fastener type: Zipper
+   - variants:
+       Size: XS, S, M, L, L Tall, XL, XXL, 3XL
+   - offers:
+     - id: ofr_ggl_8890761857770673644sa48abda7c8bd1c4f
+       seller: Macy's
+       seller rating: 4.6 (980 ratings)
+       price: $157.50
+       list price: $225.00 (30% off)
+       availability: in stock
+       condition: new
+       shipping: Free
+       labels: 30% OFF
+       page: https://www.macys.com/shop/product/nike-club-mens-therma-fit-down-loose-puffer-jacket?ID=26348663&pla_country=US&CAGPSPN=pla&swatchColor=Parachute%20Beige/White&swatchSize=M
+2. Nike Men's Sportswear Club Therma-FIT Puffer Jacket
+   - id: prd_falcon_v248946ad123619f9c2a16585fd51e591ee59c90e4fd35435759fbbd7aab805f10
+   - brand: Nike
+   - image: https://slimages.macysassets.com/is/image/MCY/products/7/optimized/38465007_fpx.tif
+   - images:
+       https://slimages.macysassets.com/is/image/MCY/products/3/optimized/38465003_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/8/optimized/38465008_fpx.tif
+       https://images.dickssportinggoods.com/is/image/dkscdn/25NIKMCASUMSFCLBPFAAF_Black_is
+   - description: This woven jacket from Nike is crafted with smooth, water-resistant fabric and equipped with Therma-FIT tech to help you stay warm and dry. The loose fit is roomy through the body making it easy to layer without feeling too bulky.
+   - specs:
+       Gender: Men's
+   - variants:
+       Color: Diffused Blue/White, Black
+       Size: S
+   - offers:
+     - id: ofr_falcon_c69edaa7a2b17038da6fc793fac7cd06
+       seller: macys.com
+       price: $150.00
+       list price: $200.00 (25% off)
+       availability: in stock
+       condition: new
+       variant:
+         Color: Diffused Blue/White
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/7/optimized/38465007_fpx.tif
+       page: https://www.macys.com/shop/product/nike-mens-sportswear-club-therma-fit-puffer-jacket?ID=20729974
+     - id: ofr_falcon_ff79afebb407ad15f3d5a71a507550df
+       seller: dickssportinggoods.com
+       price: $200.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Black
+         Size: S
+       image: https://images.dickssportinggoods.com/is/image/dkscdn/25NIKMCASUMSFCLBPFAAF_Black_is
+       page: https://www.dickssportinggoods.com/p/nike-mens-sportswear-club-therma-fit-puffer-jacket-25nikmcasumsfclbpfaaf/25nikmcasumsfclbpfaaf?sku=27195904
+3. Nike Club Puffer Jacket 550 - Men's
+   - id: prd_falcon_v2ec72a5aca898048b40a391ca25beae4dc1a70b55da96fbfeb0af3136cd4b0b5e
+   - brand: Nike
+   - image: https://assets.footlocker.com/is/image/FLDM/B2975010_01
+   - images:
+       https://assets.footlocker.com/is/image/FLDM/B2975010_02
+       https://assets.footlocker.com/is/image/FLDM/B2975010_03
+   - description: Stay warm, stay chic, and embrace the cold with the Nike Club Puffer Jacket 550. Featuring Nike Storm-FIT technology, this jacket resists cold winds and water to keep you comfy during harsh weather. The woven fabric offers a smooth and lightweight feel, while the full-length zip provides a secure fit. Elevate your winter look with the Nike Club Puffer Jacket 550. Bungee cord at the hem allows an adjustable fit. Machine wash. Body/Lining: 100% polyester; Fill: Grey duck down (Minimum 85%…
+   - offers:
+     - id: ofr_falcon_db07b80536cdbd5172d315c6d333eff6
+       seller: footlocker.com
+       price: $200.00
+       availability: in stock
+       condition: new
+       image: https://assets.footlocker.com/is/image/FLDM/B2975010_01
+       page: https://www.footlocker.com/product/~/B2975010.html
+4. Men's Sportswear Club Therma-FIT Puffer Jacket
+   - id: prd_falcon_v2f22ae2a55ef03cfdf5943cecd0844a0ee1e02c5a7f25bd47980c7b028af266fd
+   - brand: Nike
+   - image: https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34216843_fpx.tif
+   - images:
+       https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34216706_fpx.tif
+       https://slimages.macysassets.com/is/image/MCY/products/7/optimized/38465007_fpx.tif
+   - description: This woven jacket from Nike is crafted with smooth, water-resistant fabric and equipped with Therma-FIT tech to help you stay warm and dry. The loose fit is roomy through the body making it easy to layer without feeling too bulky.
+   - variants:
+       Color: Black/White, Iron Gray/White
+       Size: S
+   - offers:
+     - id: ofr_falcon_7c41c40e03261867f5c9558fedb6a20c
+       seller: macys.com
+       price: $120.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Black/White
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34216843_fpx.tif
+       page: https://www.macys.com/shop/product/nike-mens-sportswear-club-therma-fit-puffer-jacket?ID=20729974
+     - id: ofr_falcon_496cfb63c4e42717d8b4afdea1cb350d
+       seller: macys.com
+       price: $150.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Iron Gray/White
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34216843_fpx.tif
+       page: https://www.macys.com/shop/product/nike-mens-sportswear-club-therma-fit-puffer-jacket?ID=20729974&amp%3BswatchColor=Black/White
+5. Men's Sportswear Club Puffer Jacket
+   - id: prd_falcon_v2d1609a6a035bef732ea4ebf464cc6ea60606e3ef7806d93444d6a0632db67df6
+   - brand: Nike
+   - image: https://slimages.macysassets.com/is/image/MCY/products/6/optimized/38790076_fpx.tif
+   - images:
+       https://slimages.macysassets.com/is/image/MCY/products/6/optimized/40807866_fpx.tif
+   - description: This Nike Club men's puffer jacket combines lightweight warmth with a relaxed, versatile design for cold-weather wear. Made with durable ripstop fabric, it features water-resistant and windproof construction to help protect against the elements. Nike Therma-FIT technology helps manage the body's natural heat, while down insulation provides lightweight warmth. The loose fit allows easy layering, and an embroidered Nike Futura logo adds signature style. Additional details include zippered hand…
+   - offers:
+     - id: ofr_falcon_581a64bfcbc7c35a2e2b565b52808b9b
+       seller: macys.com
+       price: $135.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Parachute Beige/White
+         Size: S
+       image: https://slimages.macysassets.com/is/image/MCY/products/6/optimized/38790076_fpx.tif
+       page: https://www.macys.com/shop/product/nike-club-mens-therma-fit-down-loose-puffer-jacket?ID=26348663
+6. Nike Men's Minnesota Vikings NFL Rivalries Anorak Jacket
+   - id: prd_falcon_v22a6662e2ff332ae8bdf6d70d1dd26f82055b4963738c82c6e2e3ce7d5b556e30
+   - brand: Nike
+   - image: https://images.dickssportinggoods.com/is/image/GolfGalaxy/26NIKMFANGNFLVKNGSABD
+   - images:
+       https://images.dickssportinggoods.com/is/image/GolfGalaxy/03AT0KFF9MNRL_DarkPurple_FRT_cfz9zoss
+       https://images.dickssportinggoods.com/is/image/GolfGalaxy/03AT0KFF9MNRL_DarkPurple_BCK_243roe1q
+   - description: Design Long sleeve, 1/2 zip hooded anorack jacket On-field gear worn by players, coaches and team staff Two-panel scuba hood with drawstring Front pouch pocket with hook-and-loop closure Two side pockets Rib-knit hem Water-repellent taffeta fabric has a lightweight feel Lower sleeve overlay features Dri-FIT technology Loose Fit: Roomy and relaxed over your body Style and Team Spirit Team details in silicone print at left chest Additional Details Machine wash, tumble dry low Officially licensed…
+   - specs:
+       Gender: Men's
+   - offers:
+     - id: ofr_falcon_8eb34738a94bb8dc5e818fcf8c1965e1
+       seller: dickssportinggoods.com
+       price: $195.00
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+       image: https://images.dickssportinggoods.com/is/image/GolfGalaxy/26NIKMFANGNFLVKNGSABD
+       page: https://www.dickssportinggoods.com/p/nike-mens-minnesota-vikings-nfl-rivalries-anorak-jacket-26nikmfangnflvkngsabd/26nikmfangnflvkngsabd
+7. Nike SF Club 550 Puffer Jacket - Men's
+   - id: prd_falcon_v2873ccf952c46b6078c8e9fa7c07ac0436ef6c1cd1d345361d39298f7b972f5e2
+   - brand: Nike
+   - image: https://images.footlocker.com/is/image/EBFL2/B2975297
+   - description: Stay warm, stay chic, and embrace the cold with the Nike Club Puffer Jacket 550. Featuring Nike Storm-FIT technology, this jacket resists cold winds and water to keep you comfy during harsh weather. The woven fabric offers a smooth and lightweight feel, while the full-length zip provides a secure fit. Elevate your winter look with the Nike Club Puffer Jacket 550. Bungee cord at the hem allows an adjustable fit. Machine wash. Body/Lining: 100% polyester; Fill: Grey duck down (Minimum 85%…
+   - specs:
+       Gender: male
+       Age Group: adult
+       Body/Lining: 100% polyester
+       Fill: Grey duck down (Minimum 85% down)/(APA version: 85% grey duck down/15% feathers)
+       Care: Machine wash
+   - offers:
+     - id: ofr_falcon_1b3f00ffa0e83de93195e8dfe7002412
+       seller: footlocker.com
+       price: $200.00
+       availability: in stock
+       condition: new
+       variant:
+         Color: Mosswood Brown/Cannon/White
+       image: https://images.footlocker.com/is/image/EBFL2/B2975297
+       page: https://www.footlocker.com/product/model/nike-sf-club-550-puffer-jacket-mens/450641.html
+8. Nike Men's Miami Dolphins NFL Rivalries Anorak Jacket
+   - id: prd_falcon_v2992ad2cf5f02089410ba82f7977db2f6fcf3862fefe842843dbaf9462798d98e
+   - brand: Nike
+   - image: https://images.dickssportinggoods.com/is/image/GolfGalaxy/26NIKMFANG7EBB2DF577C
+   - images:
+       https://images.dickssportinggoods.com/is/image/GolfGalaxy/03AT0GKI9PMDB_Blue_FRT_x2d119bz
+       https://images.dickssportinggoods.com/is/image/GolfGalaxy/03AT0GKI9PMDB_Blue_BCK_xd3wjdco
+   - description: Design Long sleeve, 1/2 zip hooded anorack jacket On-field gear worn by players, coaches and team staff Two-panel scuba hood with drawstring Front pouch pocket with hook-and-loop closure Two side pockets Rib-knit hem Water-repellent taffeta fabric has a lightweight feel Lower sleeve overlay features Dri-FIT technology Loose Fit: Roomy and relaxed over your body Style and Team Spirit Team details in silicone print at left chest Additional Details Machine wash, tumble dry low Officially licensed…
+   - specs:
+       Gender: Men's
+   - offers:
+     - id: ofr_falcon_2ff94b0ef21822160759812568c3f016
+       seller: dickssportinggoods.com
+       price: $92.50
+       list price: $185.00 (50% off)
+       availability: in stock
+       condition: new
+       variant:
+         Size: S
+       image: https://images.dickssportinggoods.com/is/image/GolfGalaxy/26NIKMFANG7EBB2DF577C
+       page: https://www.dickssportinggoods.com/p/nike-mens-miami-dolphins-nfl-rivalries-anorak-jacket-26nikmfang7ebb2df577c/26nikmfang7ebb2df577c?sku=28465763
+
+When the user asks whether a store has a product where they would get it, such as at their local store or club or for in-store pickup, and that store sells from physical locations, check that location on the store's site: follow the store's `site-playbooks-<site>` skill when your skill catalog lists one, otherwise have a browser subagent open the product's page with their store or ZIP or postal code set, taken from memory or asked for. If you can't check it, say the catalog covers only online stock, not stock at that store.

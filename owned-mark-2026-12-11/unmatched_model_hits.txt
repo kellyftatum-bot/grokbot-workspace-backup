@@ -1,0 +1,525 @@
+#20 Sandy AFS model=AP-SBL2574 ser=1159657K stk=1159657K [4]
+    Sandy Loose Attachments r468: status='' part='AP-SBL2574' desc='74" Snow Blower' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r469: status='On Hand' part='AP-SBL2574' desc='74" Snow Blower (12-19 GPM)' ser='1180093K' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r470: status='On Hand' part='AP-SBL2574' desc='74" Snow Blower (12-19 GPM)' ser='1180091K' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r471: status='On Hand' part='AP-SBL2574' desc='74" Snow Blower (12-19 GPM)' ser='1180082K' qty='1.0' branch='Sandy' type='Unit'
+#30 Sandy Sales Order model=10615 ser=811440 stk=811440 [0]
+#31 Sandy AFS model=V5005 ser=V5005-1925115-3 stk=V5005-1925115-3 [1]
+    Sandy Loose Attachments r726: status='On Hand' part='V5005' desc='Spreader' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+#32 Sandy AFS model=V5005 ser=V5005-1925115-2 stk=V5005-1925115-2 [1]
+    Sandy Loose Attachments r726: status='On Hand' part='V5005' desc='Spreader' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+#33 Sandy AFS model=77765 ser=2.50722E+11 stk=03258A [1]
+    Sandy Loose Attachments r769: status='On Hand' part='77765' desc='BLADE ASSEMBLY' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+#36 Sandy AFS model=V5004 ser=V5004-192586 stk=V5004-192586 [1]
+    Sandy Loose Attachments r725: status='QTY 0 - Not On Hand' part='V5004' desc='Drop Spreader' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+#39 Sandy AFS model=901611 ser=1174643 stk=1174643 [0]
+#43 Sandy Sales Order model=K7545 ser=K7545A-1001 stk=K7S45A-1001 [2]
+    Sandy Loose Attachments r598: status='On Hand' part='K7545' desc='thumb kit' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r204: status='' part='' desc='' ser='K7545A' qty='Thumb KitTLB' branch='' type=''
+#44 Sandy AFS model=K7545 ser=K7545-104 stk=K7545-104 [2]
+    Sandy Loose Attachments r598: status='On Hand' part='K7545' desc='thumb kit' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r204: status='' part='' desc='' ser='K7545A' qty='Thumb KitTLB' branch='' type=''
+#45 Sandy AFS model=K7545 ser=K7545-103 stk=K7545-103 [2]
+    Sandy Loose Attachments r598: status='On Hand' part='K7545' desc='thumb kit' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r204: status='' part='' desc='' ser='K7545A' qty='Thumb KitTLB' branch='' type=''
+#46 Sandy AFS model=K7545 ser=K7545-102 stk=K7545-102 [2]
+    Sandy Loose Attachments r598: status='On Hand' part='K7545' desc='thumb kit' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r204: status='' part='' desc='' ser='K7545A' qty='Thumb KitTLB' branch='' type=''
+#47 Sandy AFS model=K7545 ser=K7545-101 stk=K7545-101 [2]
+    Sandy Loose Attachments r598: status='On Hand' part='K7545' desc='thumb kit' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r204: status='' part='' desc='' ser='K7545A' qty='Thumb KitTLB' branch='' type=''
+#48 Sandy AFS model=K7262 ser=K7262-110 stk=K7262-110 [5]
+    Sandy Loose Attachments r232: status='' part='K7262' desc='Thumb Kit U48' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r233: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-3' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r234: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-4' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r235: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-???' qty='' branch='Springville' type='Unit'
+    Springville Loose Attachments r85: status='' part='' desc='' ser='K7262' qty='Thumb Kit U48' branch='' type=''
+#49 Sandy AFS model=K7262 ser=K7262-109 stk=K7262-109 [5]
+    Sandy Loose Attachments r232: status='' part='K7262' desc='Thumb Kit U48' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r233: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-3' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r234: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-4' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r235: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-???' qty='' branch='Springville' type='Unit'
+    Springville Loose Attachments r85: status='' part='' desc='' ser='K7262' qty='Thumb Kit U48' branch='' type=''
+#50 Sandy AFS model=K7262 ser=K7262-108 stk=K7262-108 [5]
+    Sandy Loose Attachments r232: status='' part='K7262' desc='Thumb Kit U48' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r233: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-3' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r234: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-4' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r235: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-???' qty='' branch='Springville' type='Unit'
+    Springville Loose Attachments r85: status='' part='' desc='' ser='K7262' qty='Thumb Kit U48' branch='' type=''
+#51 Sandy AFS model=K7262 ser=K7262-107 stk=K7262-107 [5]
+    Sandy Loose Attachments r232: status='' part='K7262' desc='Thumb Kit U48' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r233: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-3' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r234: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-4' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r235: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-???' qty='' branch='Springville' type='Unit'
+    Springville Loose Attachments r85: status='' part='' desc='' ser='K7262' qty='Thumb Kit U48' branch='' type=''
+#52 Sandy AFS model=K7262 ser=K7262-106 stk=K7262-106 [5]
+    Sandy Loose Attachments r232: status='' part='K7262' desc='Thumb Kit U48' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r233: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-3' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r234: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-4' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r235: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-???' qty='' branch='Springville' type='Unit'
+    Springville Loose Attachments r85: status='' part='' desc='' ser='K7262' qty='Thumb Kit U48' branch='' type=''
+#53 Sandy AFS model=K7262 ser=K7262-105 stk=K7262-105 [5]
+    Sandy Loose Attachments r232: status='' part='K7262' desc='Thumb Kit U48' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r233: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-3' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r234: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-4' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r235: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-???' qty='' branch='Springville' type='Unit'
+    Springville Loose Attachments r85: status='' part='' desc='' ser='K7262' qty='Thumb Kit U48' branch='' type=''
+#54 Sandy AFS model=K7262 ser=K7262-104 stk=K7262-104 [5]
+    Sandy Loose Attachments r232: status='' part='K7262' desc='Thumb Kit U48' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r233: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-3' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r234: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-4' qty='' branch='Springville' type='Unit'
+    Sandy Loose Attachments r235: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-???' qty='' branch='Springville' type='Unit'
+    Springville Loose Attachments r85: status='' part='' desc='' ser='K7262' qty='Thumb Kit U48' branch='' type=''
+#58 Springville AFS model=K7902 ser=K7902-102 stk=K7902-102 [0]
+#60 Springville AFS model=K7937B ser=K7937B-14413 stk=K7937B-14413 [4]
+    St. George Loose Attachments r119: status='' part='K7937B' desc='Curved Thumb Kit U55, KX057, K' ser='' qty='' branch='St. George' type='Part'
+    St. George Loose Attachments r120: status='On Hand' part='K7937B' desc='Curved Thumb Kit U55, KX057, K' ser='K7937-1000STG' qty='' branch='St. George' type='Uni
+    St. George Loose Attachments r121: status='On Hand' part='K7937B' desc='Curved Thumb Kit U55, KX057, K' ser='K7937-1001STG' qty='' branch='St. George' type='Uni
+    St. George Loose Attachments r122: status='On Hand' part='K7937B' desc='Curved Thumb Kit U55, KX057, K' ser='K7937-1002STG' qty='' branch='St. George' type='Uni
+#61 Sandy AFS model=V5232A ser=V5232-12 stk=V5232-12 [0]
+#64 Sandy AFS model=AP-HD74LT ser=AP-HD74LT-1002 stk=AP-HD74LT-1002 [4]
+    Sandy Loose Attachments r447: status='' part='AP-HD74LT' desc='74" Heavy Duty Toothed Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r448: status='On Hand' part='AP-HD74LT' desc='74" Heavy Duty Toothed Bucket' ser='44127' qty='1.0' branch='Sandy' type='Unit'
+    St. George Loose Attachments r241: status='' part='AP-HD74LT' desc='74" Heavy Duty Toothed Bucket' ser='' qty='' branch='St. George' type='Part'
+    St. George Loose Attachments r242: status='On Hand' part='AP-HD74LT' desc='74" Heavy Duty Toothed Bucket' ser='74" Heavy Duty Large Capacity Bucket' qty='' bran
+#68 Sandy AFS model=K7428 ser=K7428-102 stk=K7428-102 [5]
+    Springville Loose Attachments r49: status='' part='' desc='' ser='K7428' qty='36" trenching bucket tooth' branch='0.0' type=''
+    St. George Loose Attachments r46: status='' part='K7428' desc='36" Trenching Bucket Tooth' ser='' qty='' branch='St. George' type='Part'
+    St. George Loose Attachments r138: status='' part='K7428A' desc='30" Trenching Bucket' ser='' qty='' branch='St. George' type='Part'
+    St. George Loose Attachments r139: status='' part='K7428A' desc='' ser='2522371' qty='' branch='St. George' type='Part'
+    St. George Loose Attachments r140: status='On Hand' part='K7428A' desc='' ser='K7426-2000' qty='' branch='St. George' type='Unit'
+#69 Sandy AFS model=K7428 ser=K7428-101 stk=K7428-101 [5]
+    Springville Loose Attachments r49: status='' part='' desc='' ser='K7428' qty='36" trenching bucket tooth' branch='0.0' type=''
+    St. George Loose Attachments r46: status='' part='K7428' desc='36" Trenching Bucket Tooth' ser='' qty='' branch='St. George' type='Part'
+    St. George Loose Attachments r138: status='' part='K7428A' desc='30" Trenching Bucket' ser='' qty='' branch='St. George' type='Part'
+    St. George Loose Attachments r139: status='' part='K7428A' desc='' ser='2522371' qty='' branch='St. George' type='Part'
+    St. George Loose Attachments r140: status='On Hand' part='K7428A' desc='' ser='K7426-2000' qty='' branch='St. George' type='Unit'
+#71 Sandy AFS model=77860 ser=2.60505E+11 stk=105400 [1]
+    Sandy Loose Attachments r770: status='QTY 0 - Not On Hand' part='77860' desc='UTV STRAIGHT BIG BOX' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+#72 Sandy AFS model=77860 ser=2.60505E+11 stk=105399 [1]
+    Sandy Loose Attachments r770: status='QTY 0 - Not On Hand' part='77860' desc='UTV STRAIGHT BIG BOX' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+#73 Sandy Sales Order model=77860 ser=2.50605E+11 stk=106834 [1]
+    Sandy Loose Attachments r770: status='QTY 0 - Not On Hand' part='77860' desc='UTV STRAIGHT BIG BOX' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+#74 Sandy AFS model=77860 ser=2.50605E+11 stk=106833 [1]
+    Sandy Loose Attachments r770: status='QTY 0 - Not On Hand' part='77860' desc='UTV STRAIGHT BIG BOX' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+#76 Sandy AFS model=77765 ser=2.50806E+11 stk=6433 [1]
+    Sandy Loose Attachments r769: status='On Hand' part='77765' desc='BLADE ASSEMBLY' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+#82 Sandy AFS model=S6606 ser=S6606-1002 stk=S6606-1002 [1]
+    Springville Loose Attachments r157: status='' part='' desc='' ser='S6606' qty='80" Skid Steer blade Bucket' branch='' type=''
+#83 Sandy AFS model=RCR1272 ser=2224368 stk=2224368 [2]
+    Sandy Loose Attachments r388: status='QTY 0 - Not On Hand' part='RCR1272' desc='72" Rotary Cutter' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+    St. George Loose Attachments r202: status='Unclear - See Original Status' part='RCR1272' desc='' ser='2373843' qty='' branch='St. George' type='Single-Line Item
+#87 Sandy AFS model=ALR6802 ser=ALR6802-1001 stk=ALR6802-1001 [0]
+#95 St George AFS model=AMXR6897 ser=AMXR6897-1001 stk=AMXR6897-1001 [1]
+    St. George Loose Attachments r167: status='On Hand' part='AMXR6897' desc='TIRES' ser='22998' qty='1set' branch='St. George' type='Single-Line Item'
+#96 Sandy Sales Order model=AP-HD80LLT ser=2260084 stk=2260084 [0]
+#97 Sandy AFS model=SP-225-1 ser=2.60203E+11 stk=6926 [0]
+#100 Sandy AFS model=K6164 ser=K6164-1000 stk=K6164-1000 [0]
+#106 Sandy AFS model=K7255 ser=K7255-102 stk=K7255-102 [4]
+    Sandy Loose Attachments r254: status='' part='K7255' desc='30'' Bucket U48' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r255: status='On Hand' part='K7255' desc='30'' Bucket U48' ser='K7255-100' qty='1.0' branch='Sandy' type='Unit'
+    Springville Loose Attachments r97: status='' part='' desc='' ser='K7255' qty='30'' Bucket U48' branch='' type=''
+    St. George Loose Attachments r96: status='' part='K7255' desc='30'' Bucket U48' ser='' qty='' branch='St. George' type='Part'
+#107 Sandy AFS model=K7255 ser=K7255-101 stk=K7255-101 [4]
+    Sandy Loose Attachments r254: status='' part='K7255' desc='30'' Bucket U48' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r255: status='On Hand' part='K7255' desc='30'' Bucket U48' ser='K7255-100' qty='1.0' branch='Sandy' type='Unit'
+    Springville Loose Attachments r97: status='' part='' desc='' ser='K7255' qty='30'' Bucket U48' branch='' type=''
+    St. George Loose Attachments r96: status='' part='K7255' desc='30'' Bucket U48' ser='' qty='' branch='St. George' type='Part'
+#108 Sandy AFS model=RCR1248 ser=2379124 stk=2379124 [3]
+    Sandy Loose Attachments r386: status='QTY 0 - Not On Hand' part='RCR1248' desc='' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+    St. George Loose Attachments r199: status='' part='RCR1248' desc='' ser='2379185' qty='' branch='St. George' type='Part'
+    St. George Loose Attachments r200: status='On Hand' part='RCR1248' desc='' ser='2379186' qty='' branch='St. George' type='Unit'
+#109 Sandy AFS model=K7875 ser=K7875A-5026 stk=K7875A-5026 [40]
+    Sandy Loose Attachments r206: status='' part='K7875' desc='24" Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r207: status='On Hand' part='K7875' desc='24" Trenching Bucket' ser='K7875-5007' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r208: status='On Hand' part='K7875' desc='24" Trenching Bucket' ser='K7875-5008' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r209: status='On Hand' part='K7875' desc='24" Trenching Bucket' ser='K7875-5009' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r210: status='On Hand' part='K7875' desc='24" Trenching Bucket' ser='K7875-5011' qty='1.0' branch='Sandy' type='Unit'
+     ... +35 more
+#111 Sandy AFS model= ser=TL1810-101 stk=TL1810-101 [0]
+#117 Sandy AFS model=K7875A ser=K7875A-6008 stk=K7875A-6008 [9]
+    St. George Loose Attachments r71: status='' part='K7875A' desc='24" Bucket for KX033, KX040, U' ser='' qty='' branch='St. George' type='Part'
+    St. George Loose Attachments r72: status='On Hand' part='K7875A' desc='24" Bucket for KX033, KX040, U' ser='K7875A-2493752' qty='' branch='St. George' type='Uni
+    St. George Loose Attachments r73: status='On Hand' part='K7875A' desc='24" Bucket for KX033, KX040, U' ser='K7875A-2493690' qty='' branch='St. George' type='Uni
+    St. George Loose Attachments r74: status='On Hand' part='K7875A' desc='24" Bucket for KX033, KX040, U' ser='K7875A-2493691' qty='' branch='St. George' type='Uni
+    St. George Loose Attachments r75: status='On Hand' part='K7875A' desc='24" Bucket for KX033, KX040, U' ser='K7855A-2493605' qty='' branch='St. George' type='Uni
+     ... +4 more
+#118 Springville AFS model=K7919 ser=K7919-14413 stk=K7919-14413 [18]
+    Sandy Loose Attachments r275: status='' part='K7919' desc='24'' KX057, U55' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r276: status='On Hand' part='K7919' desc='24'' KX057, U55' ser='K7919-5002' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r277: status='On Hand' part='K7919' desc='24'' KX057, U55' ser='K7919-5003' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r278: status='On Hand' part='K7919' desc='24'' KX057, U55' ser='K7919-5004' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r279: status='On Hand' part='K7919' desc='24'' KX057, U55' ser='K7919-5005' qty='1.0' branch='Sandy' type='Unit'
+     ... +13 more
+#119 St George AFS model=108015-25 ser=205249 stk=205249 [0]
+#120 Sandy AFS model=K7254 ser=K7254-112 stk=K7254-112 [9]
+    Sandy Loose Attachments r247: status='' part='K7254' desc='24'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r248: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-100' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r249: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-101' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r250: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r251: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-103' qty='1.0' branch='Sandy' type='Unit'
+     ... +4 more
+#122 St George AFS model=L2296 ser=L2296-101 stk=L2296-101 [5]
+    Sandy Equipment r249: status='On Hand' model='L4802HST' ser='KBULMCHRATGJ17279' att='LA766-B1464, L2296-F9384'
+    Sandy Equipment r251: status='On Hand' model='L6060HSTC-1' ser='KBUL5FHCJR8B55669' att='LA1055-C4266, L2296-F1631'
+    Sandy Equipment r270: status='On Hand' model='MX6000HSTC' ser='KBUL3CHCTT8C32144' att='LA1065A-G4972, MX2132, L2296-F9743, MX2140, MX6801'
+    St. George Equipment r157: status='On Hand' model='MX6000HSTC' ser='KBUL3CHCPS8E29802' att='LA1065A sn: G1496 L2296 BU BOCE'
+    St. George Equipment r158: status='Sold - Not Delivered' model='MX5400HSTC' ser='KBUL3BHCCT8C39930' att='LA1065A sn G6633 L2296 Bu and BOCE'
+#123 Sandy AFS model=K7874 ser=K7874A-17482 stk=K7874A-17482 [7]
+    Sandy Loose Attachments r202: status='' part='K7874' desc='18'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r203: status='On Hand' part='K7874' desc='18'' Trenching Bucket' ser='K7874-4001' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r204: status='On Hand' part='K7874' desc='18'' Trenching Bucket' ser='K7874-4003' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r205: status='On Hand' part='K7874' desc='18'' Trenching Bucket' ser='K7874-5000' qty='1.0' branch='Sandy' type='Unit'
+    Springville Loose Attachments r73: status='' part='' desc='' ser='K7874' qty='18'' Trenching Bucket' branch='0.0' type=''
+     ... +2 more
+#124 Springville AFS model=K7874 ser=K7874-2002 stk=K7874-2002 [7]
+    Sandy Loose Attachments r202: status='' part='K7874' desc='18'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r203: status='On Hand' part='K7874' desc='18'' Trenching Bucket' ser='K7874-4001' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r204: status='On Hand' part='K7874' desc='18'' Trenching Bucket' ser='K7874-4003' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r205: status='On Hand' part='K7874' desc='18'' Trenching Bucket' ser='K7874-5000' qty='1.0' branch='Sandy' type='Unit'
+    Springville Loose Attachments r73: status='' part='' desc='' ser='K7874' qty='18'' Trenching Bucket' branch='0.0' type=''
+     ... +2 more
+#126 Sandy Sales Order model=L3951 ser=L3951-1001 stk=L3951-1001 [1]
+    Sandy Loose Attachments r628: status='Sold' part='L3951' desc='3-Point Hitch Link' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+#127 St George AFS model=K7917 ser=K7917-22621 stk=K7917-22621 [9]
+    Sandy Loose Attachments r267: status='' part='K7917' desc='12'' KX057, U55' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r268: status='Needs Review / Missing' part='K7917' desc='12'' KX057, U55' ser='K7917-4000' qty='1.0' branch='Sandy' type='Unit'
+    Springville Loose Attachments r109: status='' part='' desc='' ser='K7917' qty='12" BUCKET' branch='' type=''
+    St. George Loose Attachments r102: status='On Hand' part='K6131' desc='Pin Grabber Coupler' ser='K7917 12'' Trenching Bucket' qty='' branch='St. George' type='U
+    St. George Loose Attachments r103: status='On Hand' part='K7917A' desc='4358 15787' ser='' qty='' branch='St. George' type='Single-Line Item'
+     ... +4 more
+#128 Sandy AFS model=K7254 ser=K7254-111 stk=K7254-111 [9]
+    Sandy Loose Attachments r247: status='' part='K7254' desc='24'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r248: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-100' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r249: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-101' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r250: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r251: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-103' qty='1.0' branch='Sandy' type='Unit'
+     ... +4 more
+#129 Sandy AFS model=K7254 ser=K7254-110 stk=K7254-110 [9]
+    Sandy Loose Attachments r247: status='' part='K7254' desc='24'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r248: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-100' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r249: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-101' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r250: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r251: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-103' qty='1.0' branch='Sandy' type='Unit'
+     ... +4 more
+#130 Sandy AFS model=K7254 ser=K7254-109 stk=K7254-109 [9]
+    Sandy Loose Attachments r247: status='' part='K7254' desc='24'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r248: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-100' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r249: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-101' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r250: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r251: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-103' qty='1.0' branch='Sandy' type='Unit'
+     ... +4 more
+#131 Sandy AFS model=K7254 ser=K7254-108 stk=K7254-108 [9]
+    Sandy Loose Attachments r247: status='' part='K7254' desc='24'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r248: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-100' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r249: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-101' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r250: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r251: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-103' qty='1.0' branch='Sandy' type='Unit'
+     ... +4 more
+#132 Sandy AFS model=K7254 ser=K7254-107 stk=K7254-107 [9]
+    Sandy Loose Attachments r247: status='' part='K7254' desc='24'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r248: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-100' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r249: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-101' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r250: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r251: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-103' qty='1.0' branch='Sandy' type='Unit'
+     ... +4 more
+#133 Sandy AFS model=K7254 ser=K7254-106 stk=K7254-106 [9]
+    Sandy Loose Attachments r247: status='' part='K7254' desc='24'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r248: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-100' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r249: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-101' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r250: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r251: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-103' qty='1.0' branch='Sandy' type='Unit'
+     ... +4 more
+#134 Sandy AFS model=K7254 ser=K7254-105 stk=K7254-105 [9]
+    Sandy Loose Attachments r247: status='' part='K7254' desc='24'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r248: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-100' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r249: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-101' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r250: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r251: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-103' qty='1.0' branch='Sandy' type='Unit'
+     ... +4 more
+#136 Sandy AFS model=K7872A ser=K7872A-17482 stk=K7872A-17482 [8]
+    St. George Loose Attachments r59: status='' part='K7872A' desc='12" Trenching Bu KX033, KX040,' ser='' qty='' branch='St. George' type='Part'
+    St. George Loose Attachments r60: status='On Hand' part='K7872A' desc='' ser='2494281' qty='' branch='St. George' type='Single-Line Item'
+    St. George Loose Attachments r61: status='On Hand' part='K7872A' desc='' ser='2494282' qty='' branch='St. George' type='Single-Line Item'
+    St. George Loose Attachments r62: status='On Hand' part='K7872A' desc='' ser='2494284' qty='' branch='St. George' type='Single-Line Item'
+    St. George Loose Attachments r63: status='' part='K7872A' desc='' ser='2494283' qty='' branch='St. George' type='Part'
+     ... +3 more
+#137 St George AFS model=K7873A ser=K7873A-1002 stk=K7873A-1002 [1]
+    St. George Loose Attachments r68: status='On Hand' part='K7873' desc='16'' Trenching Bucket' ser='K7873A-24231' qty='' branch='St. George' type='Unit'
+#138 St George AFS model=K7979 ser=K7979-1003 stk=K7979-1003 [6]
+    Sandy Loose Attachments r131: status='' part='K7979' desc='24" Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r132: status='On Hand' part='K7979' desc='24" Bucket' ser='K7979-2000' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r133: status='On Hand' part='K7979' desc='24" Bucket' ser='K7979-2001' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r134: status='On Hand' part='K7979' desc='24" Bucket' ser='K7979-2002' qty='1.0' branch='Sandy' type='Unit'
+    Springville Loose Attachments r48: status='' part='' desc='' ser='K7979' qty='24''' branch='0.0' type=''
+     ... +1 more
+#139 Sandy AFS model=SBX-6 ser=2204-08325 stk=2204-08325 [0]
+#140 Sandy AFS model=PD10 ser=2094536 stk=2094536 [4]
+    Sandy Loose Attachments r400: status='' part='PD10' desc='' ser='2252788' qty='1.0' branch='Sandy' type='Part'
+    Sandy Loose Attachments r401: status='On Hand' part='PD10' desc='' ser='2252787' qty='1.0' branch='Sandy' type='Unit'
+    St. George Loose Attachments r211: status='On Hand' part='PD10-09' desc='' ser='2514327' qty='' branch='St. George' type='Single-Line Item'
+    St. George Loose Attachments r212: status='On Hand' part='PD10-09' desc='' ser='2514328' qty='' branch='St. George' type='Single-Line Item'
+#144 Sandy AFS model=AP-PFL4648 ser=1190643K stk=1190643K [31]
+    Sandy Loose Attachments r453: status='' part='AP-PFL4648' desc='48" Pallet Forks' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r454: status='Needs Review / Missing' part='AP-PFL4648' desc='48" Pallet Forks' ser='1190653K' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r455: status='On Hand' part='AP-PFL4648' desc='48" Pallet Forks' ser='1190622K' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r456: status='On Hand' part='AP-PFL4648' desc='48" Pallet Forks' ser='1190623K' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r457: status='On Hand' part='AP-PFL4648' desc='48" Pallet Forks' ser='1190624K' qty='1.0' branch='Sandy' type='Unit'
+     ... +26 more
+#147 Sandy AFS model=K7252 ser=K7252-1002 stk=K7252-1002 [8]
+    Sandy Loose Attachments r238: status='' part='K7252' desc='12'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r239: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r240: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-103' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r241: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-105' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r242: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-106' qty='1.0' branch='Sandy' type='Unit'
+     ... +3 more
+#148 Sandy AFS model=K7253 ser=K7253-102 stk=K7253-102 [4]
+    Sandy Loose Attachments r245: status='' part='K7253' desc='18'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r246: status='QTY 0 - Not On Hand' part='K7253' desc='18'' Trenching Bucket' ser='' qty='0.0' branch='Sandy' type='Count Line'
+    Springville Loose Attachments r91: status='' part='' desc='' ser='K7253' qty='18'' Bucket U48' branch='' type=''
+    St. George Loose Attachments r94: status='' part='K7253' desc='18'' Bucket U48' ser='' qty='' branch='St. George' type='Part'
+#149 Sandy AFS model=K7253 ser=K7253-101 stk=K7253-101 [4]
+    Sandy Loose Attachments r245: status='' part='K7253' desc='18'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r246: status='QTY 0 - Not On Hand' part='K7253' desc='18'' Trenching Bucket' ser='' qty='0.0' branch='Sandy' type='Count Line'
+    Springville Loose Attachments r91: status='' part='' desc='' ser='K7253' qty='18'' Bucket U48' branch='' type=''
+    St. George Loose Attachments r94: status='' part='K7253' desc='18'' Bucket U48' ser='' qty='' branch='St. George' type='Part'
+#154 Springville AFS model=K7915 ser=K7915-14413 stk=K7915-14413 [19]
+    Sandy Loose Attachments r236: status='' part='K7915' desc='Quick Attach Coupler' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r237: status='On Hand' part='K7915' desc='Quick Attach Coupler' ser='see KX057 for inventory' qty='' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r259: status='' part='K7915' desc='Quick Attach Coupler U48, U55,' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r260: status='On Hand' part='K7915' desc='Quick Attach Coupler U48, U55,' ser='K7915-1017' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r261: status='On Hand' part='K7915' desc='Quick Attach Coupler U48, U55,' ser='K7915-3006' qty='1.0' branch='Sandy' type='Unit'
+     ... +14 more
+#155 St George AFS model=K7976 ser=K7976-202688 stk=K7976-202688 [8]
+    Sandy Loose Attachments r105: status='' part='K7976' desc='12" Trenching' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r106: status='On Hand' part='K7976' desc='12" Trenching' ser='2520937' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r107: status='On Hand' part='K7976' desc='12" Trenching' ser='K7976-2000' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r108: status='On Hand' part='K7976' desc='12" Trenching' ser='K7976-2001' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r109: status='On Hand' part='K7976' desc='12" Trenching' ser='K7976-2002' qty='1.0' branch='Sandy' type='Unit'
+     ... +3 more
+#157 Sandy AFS model=V5289 ser=V5289-12 stk=V5289-12 [1]
+    Sandy Loose Attachments r738: status='On Hand' part='V5289' desc='Front Quick Hitch' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+#158 Sandy AFS model=FCM-59 ser=B3709 stk=B3709 [0]
+#159 Sandy AFS model=FCM-59 ser=B3883 stk=B3883 [0]
+#163 Sandy AFS model=V5289 ser=V5289-11 stk=V5289-11 [1]
+    Sandy Loose Attachments r738: status='On Hand' part='V5289' desc='Front Quick Hitch' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+#164 Sandy AFS model=V5289 ser=V5289-10 stk=V5289-10 [1]
+    Sandy Loose Attachments r738: status='On Hand' part='V5289' desc='Front Quick Hitch' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+#165 Sandy AFS model=V5289 ser=V5289-09 stk=V5289-09 [1]
+    Sandy Loose Attachments r738: status='On Hand' part='V5289' desc='Front Quick Hitch' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+#166 Sandy AFS model=SP-225 ser=2.51202E+11 stk=02588A [1]
+    Sandy Loose Attachments r772: status='On Hand' part='SP-225' desc='ACCUSPREAD' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+#169 Sandy AFS model=K7252 ser=K7252-1001 stk=K7252-1001 [8]
+    Sandy Loose Attachments r238: status='' part='K7252' desc='12'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r239: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r240: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-103' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r241: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-105' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r242: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-106' qty='1.0' branch='Sandy' type='Unit'
+     ... +3 more
+#170 Sandy AFS model=K7252 ser=K7252-108 stk=K7252-108 [8]
+    Sandy Loose Attachments r238: status='' part='K7252' desc='12'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r239: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r240: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-103' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r241: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-105' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r242: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-106' qty='1.0' branch='Sandy' type='Unit'
+     ... +3 more
+#174 Sandy AFS model=K7252 ser=K7252-104 stk=K7252-104 [8]
+    Sandy Loose Attachments r238: status='' part='K7252' desc='12'' Trenching Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r239: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-102' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r240: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-103' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r241: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-105' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r242: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-106' qty='1.0' branch='Sandy' type='Unit'
+     ... +3 more
+#176 St George AFS model=TL2381 ser=TL2381-101 stk=TL2381-101 [1]
+    St. George Loose Attachments r208: status='' part='TL2381' desc='B0279-3rd Ldr Remote L47' ser='' qty='' branch='St. George' type='Part'
+#181 Sandy AFS model=MX2132 ser=MX2132-101 stk=MX2132-101 [3]
+    Sandy Loose Attachments r412: status='On Hand' part='MX2132' desc='LOADER VALVE FOR CAB MODELS' ser='' qty='4.0' branch='Sandy' type='Single-Line Item'
+    Sandy Equipment r270: status='On Hand' model='MX6000HSTC' ser='KBUL3CHCTT8C32144' att='LA1065A-G4972, MX2132, L2296-F9743, MX2140, MX6801'
+    St. George Equipment r159: status='On Hand' model='MX5400HSTC' ser='KBUL3BHCES8B36780' att='LA1065A SN: E6099 L2336 SN: H2339 MX2132'
+#184 Sandy AFS model=SP-225-1 ser=260129306008-1 stk=06008-1 [0]
+#190 St George AFS model=E1134 ser=E1134-2026124 stk=E1134-2026124 [0]
+#192 Sandy AFS model=ALR8708A ser=ALR8708A-1001 stk=ALR8708A-1001 [0]
+#194 Sandy AFS model=L3951 ser=L3951-01 stk=L3951-01 [1]
+    Sandy Loose Attachments r628: status='Sold' part='L3951' desc='3-Point Hitch Link' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+#195 St George AFS model=E1134 ser=E1134-1001 stk=E1134-1001 [0]
+#196 St George AFS model=AP-CL142LC ser=AP-CL142LC-2026243 stk=AP-CL142LC-20262 [4]
+    Sandy Loose Attachments r345: status='On Hand' part='AP-CL142LC' desc='42" SCL-Series Blade Bucket' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r191: status='' part='' desc='' ser='AP-CL142LC' qty='42" SCL blade bucket' branch='' type=''
+    St. George Loose Attachments r153: status='Unclear - Date in Status Column' part='AP-CL142LC' desc='42" SCL-Series Blade Bucket' ser='' qty='1.0' branch='St. Ge
+    St. George Loose Attachments r249: status='Unclear - Date in Status Column' part='AP-CL142LC' desc='42" SCL-Series Blade Bucket' ser='' qty='' branch='St. Georg
+#197 St George AFS model=AP-CL142LC ser=AP-CL142LC-2026242 stk=AP-CL142LC-20262 [4]
+    Sandy Loose Attachments r345: status='On Hand' part='AP-CL142LC' desc='42" SCL-Series Blade Bucket' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r191: status='' part='' desc='' ser='AP-CL142LC' qty='42" SCL blade bucket' branch='' type=''
+    St. George Loose Attachments r153: status='Unclear - Date in Status Column' part='AP-CL142LC' desc='42" SCL-Series Blade Bucket' ser='' qty='1.0' branch='St. Ge
+    St. George Loose Attachments r249: status='Unclear - Date in Status Column' part='AP-CL142LC' desc='42" SCL-Series Blade Bucket' ser='' qty='' branch='St. Georg
+#198 St George AFS model=AP-CL142LC ser=AP-CL142LC-2026241 stk=AP-CL142LC-20262 [4]
+    Sandy Loose Attachments r345: status='On Hand' part='AP-CL142LC' desc='42" SCL-Series Blade Bucket' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r191: status='' part='' desc='' ser='AP-CL142LC' qty='42" SCL blade bucket' branch='' type=''
+    St. George Loose Attachments r153: status='Unclear - Date in Status Column' part='AP-CL142LC' desc='42" SCL-Series Blade Bucket' ser='' qty='1.0' branch='St. Ge
+    St. George Loose Attachments r249: status='Unclear - Date in Status Column' part='AP-CL142LC' desc='42" SCL-Series Blade Bucket' ser='' qty='' branch='St. Georg
+#201 St George AFS model=AMXR6896 ser=AMXR6896-1001 stk=AMXR6896-1001 [1]
+    St. George Loose Attachments r166: status='On Hand' part='AMXR6896' desc='TIRES' ser='22997' qty='1 set' branch='St. George' type='Single-Line Item'
+#204 St George AFS model=BT1952A ser=BT1952-1001 stk=BT1952-1001 [0]
+#206 Sandy AFS model=AP-CL136LC ser=APCL136LC-1009 stk=APCL136LC-1009 [19]
+    Sandy Loose Attachments r346: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='7.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r192: status='' part='' desc='' ser='AP-CL136LC' qty='36" SCL BLADE BUCKET' branch='' type=''
+    St. George Loose Attachments r154: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='10.0' branch='St. George' type='Single-Line
+    St. George Loose Attachments r250: status='' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='' branch='St. George' type='Part'
+    Sandy Equipment r73: status='On Hand' model='SCL1000' ser='KBXLCA1UTTLG24063' att='AP-CL136LC-3007'
+     ... +14 more
+#207 Sandy AFS model=AP-CL136LC ser=AP-CL136LC-2009 stk=AP-CL136LC-2009 [19]
+    Sandy Loose Attachments r346: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='7.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r192: status='' part='' desc='' ser='AP-CL136LC' qty='36" SCL BLADE BUCKET' branch='' type=''
+    St. George Loose Attachments r154: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='10.0' branch='St. George' type='Single-Line
+    St. George Loose Attachments r250: status='' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='' branch='St. George' type='Part'
+    Sandy Equipment r73: status='On Hand' model='SCL1000' ser='KBXLCA1UTTLG24063' att='AP-CL136LC-3007'
+     ... +14 more
+#208 St George AFS model=AP-CL136LC ser=AP-CL136LC-2026246 stk=AP-CL136LC-20262 [19]
+    Sandy Loose Attachments r346: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='7.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r192: status='' part='' desc='' ser='AP-CL136LC' qty='36" SCL BLADE BUCKET' branch='' type=''
+    St. George Loose Attachments r154: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='10.0' branch='St. George' type='Single-Line
+    St. George Loose Attachments r250: status='' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='' branch='St. George' type='Part'
+    Sandy Equipment r73: status='On Hand' model='SCL1000' ser='KBXLCA1UTTLG24063' att='AP-CL136LC-3007'
+     ... +14 more
+#209 St George AFS model=AP-CL136LC ser=AP-CL136LC-2026245 stk=AP-CL136LC-20262 [19]
+    Sandy Loose Attachments r346: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='7.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r192: status='' part='' desc='' ser='AP-CL136LC' qty='36" SCL BLADE BUCKET' branch='' type=''
+    St. George Loose Attachments r154: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='10.0' branch='St. George' type='Single-Line
+    St. George Loose Attachments r250: status='' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='' branch='St. George' type='Part'
+    Sandy Equipment r73: status='On Hand' model='SCL1000' ser='KBXLCA1UTTLG24063' att='AP-CL136LC-3007'
+     ... +14 more
+#210 St George AFS model=AP-CL136LC ser=AP-CL136LC-2026244 stk=AP-CL136LC-20262 [19]
+    Sandy Loose Attachments r346: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='7.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r192: status='' part='' desc='' ser='AP-CL136LC' qty='36" SCL BLADE BUCKET' branch='' type=''
+    St. George Loose Attachments r154: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='10.0' branch='St. George' type='Single-Line
+    St. George Loose Attachments r250: status='' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='' branch='St. George' type='Part'
+    Sandy Equipment r73: status='On Hand' model='SCL1000' ser='KBXLCA1UTTLG24063' att='AP-CL136LC-3007'
+     ... +14 more
+#211 St George AFS model=AP-CL136LC ser=AP-CL136LC-2026243 stk=AP-CL136LC-20262 [19]
+    Sandy Loose Attachments r346: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='7.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r192: status='' part='' desc='' ser='AP-CL136LC' qty='36" SCL BLADE BUCKET' branch='' type=''
+    St. George Loose Attachments r154: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='10.0' branch='St. George' type='Single-Line
+    St. George Loose Attachments r250: status='' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='' branch='St. George' type='Part'
+    Sandy Equipment r73: status='On Hand' model='SCL1000' ser='KBXLCA1UTTLG24063' att='AP-CL136LC-3007'
+     ... +14 more
+#212 St George AFS model=AP-CL136LC ser=AP-CL136LC-2026242 stk=AP-CL136LC-20262 [19]
+    Sandy Loose Attachments r346: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='7.0' branch='Sandy' type='Single-Line Item'
+    Springville Loose Attachments r192: status='' part='' desc='' ser='AP-CL136LC' qty='36" SCL BLADE BUCKET' branch='' type=''
+    St. George Loose Attachments r154: status='On Hand' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='10.0' branch='St. George' type='Single-Line
+    St. George Loose Attachments r250: status='' part='AP-CL136LC' desc='36" SCL-Series Blade Bucket' ser='' qty='' branch='St. George' type='Part'
+    Sandy Equipment r73: status='On Hand' model='SCL1000' ser='KBXLCA1UTTLG24063' att='AP-CL136LC-3007'
+     ... +14 more
+#213 Sandy AFS model=L2248 ser=L2248-3 stk=L2248-3 [8]
+    Sandy Loose Attachments r612: status='On Hand' part='L2248' desc='' ser='G6015' qty='1.0' branch='Sandy' type='Part'
+    Sandy Loose Attachments r613: status='On Hand' part='L2248' desc='' ser='H0562' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r614: status='On Hand' part='L2248' desc='' ser='H0557' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r615: status='On Hand' part='L2248' desc='' ser='H1475' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r616: status='On Hand' part='L2248' desc='' ser='H1474' qty='1.0' branch='Sandy' type='Unit'
+     ... +3 more
+#214 Sandy AFS model=TL1800 ser=TL1811-2026129 stk=TL1811-2026129 [0]
+#215 Sandy AFS model=K7130 ser=K7130-110 stk=K7130-110 [23]
+    Sandy Loose Attachments r82: status='' part='K7130' desc='U27 Coupler' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r83: status='On Hand' part='K7130' desc='U27 Coupler' ser='K7130-1001' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r84: status='On Hand' part='K7130' desc='U27 Coupler' ser='K7130-2000' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r85: status='On Hand' part='K7130' desc='U27 Coupler' ser='K7130-2001' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r86: status='On Hand' part='K7130' desc='U27 Coupler' ser='K7130-2002' qty='1.0' branch='Sandy' type='Unit'
+     ... +18 more
+#216 Sandy AFS model=L2236 ser=L2236-101 stk=L2236-101 [11]
+    Sandy Loose Attachments r611: status='On Hand' part='L2236' desc='' ser='H1241' qty='1.0' branch='Sandy' type='Single-Line Item'
+    St. George Loose Attachments r209: status='On Hand' part='L2236' desc='72" MX Loader BU' ser='' qty='' branch='St. George' type='Single-Line Item'
+    St. George Loose Attachments r210: status='On Hand' part='L2236' desc='72" MX Loader BU' ser='' qty='' branch='St. George' type='Single-Line Item'
+    Sandy Equipment r262: status='On Hand' model='MX5400HSTC' ser='KBUL3BHCTT8C39850' att='LA1065A-G3656, L2236-H4763'
+    Sandy Equipment r264: status='On Hand' model='MX5400HSTC' ser='KBUL3BHCPT8D40307' att='L2236-H4236, LA1065-G4858'
+     ... +6 more
+#220 St George AFS model=B2372 ser=B2372-007 stk=B2372-007 [11]
+    Sandy Loose Attachments r496: status='' part='B2372' desc='Tractor Buckets' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r497: status='On Hand' part='B2372' desc='Tractor Buckets' ser='E6376' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r498: status='On Hand' part='B2372' desc='Tractor Buckets' ser='E6373' qty='1.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r499: status='QTY 0 - Not On Hand' part='B2372' desc='Tractor Buckets' ser='E8445' qty='0.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r500: status='On Hand' part='B2372' desc='Tractor Buckets' ser='E7875' qty='1.0' branch='Sandy' type='Unit'
+     ... +6 more
+#221 Sandy AFS model=E1133 ser=E1133-05 stk=E1133-05 [1]
+    Sandy Loose Attachments r565: status='On Hand' part='E1133' desc='' ser='' qty='3.0' branch='Sandy' type='Single-Line Item'
+#224 Sandy AFS model=RB0560 ser=2450046 stk=2450046 [7]
+    Sandy Loose Attachments r419: status='' part='RB0560' desc='' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r420: status='QTY 0 - Not On Hand' part='RB0560' desc='' ser='2475034' qty='0.0' branch='Sandy' type='Unit'
+    Sandy Loose Attachments r421: status='On Hand' part='RB0560' desc='' ser='2475033' qty='1.0' branch='Sandy' type='Unit'
+    St. George Loose Attachments r189: status='On Hand' part='RB0560' desc='' ser='2450045' qty='' branch='St. George' type='Single-Line Item'
+    St. George Loose Attachments r190: status='On Hand' part='RB0560' desc='' ser='2514491' qty='' branch='St. George' type='Single-Line Item'
+     ... +2 more
+#225 Sandy AFS model=M9129 ser=M9129-101 stk=M9129-101 [1]
+    Sandy Loose Attachments r694: status='On Hand' part='M9129' desc='Instructor Seat' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+#226 Sandy AFS model=V5272 ser=V5272-05 stk=V5272-05 [1]
+    Sandy Loose Attachments r736: status='On Hand' part='V5272' desc='Auxiliary Hydraulic Pump D1105' ser='' qty='5.0' branch='Sandy' type='Single-Line Item'
+#228 Sandy AFS model=BT1951 ser=BH1951A-1001 stk=BH1951A-1001 [3]
+    Sandy Loose Attachments r22: status='' part='BT1951' desc='12" Backhoe Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r23: status='On Hand' part='BT1951' desc='12" Backhoe Bucket' ser='C8458' qty='1.0' branch='Sandy' type='Unit'
+    St. George Loose Attachments r11: status='' part='BT1951' desc='12" Backhoe Bucket' ser='' qty='' branch='St. George' type='Part'
+#229 Sandy AFS model=BX2448 ser=BX2448-1001 stk=BX2448-1001 [1]
+    Sandy Loose Attachments r545: status='On Hand' part='BX2448' desc='48" TWO LEVER BUCKET' ser='C0702' qty='1.0' branch='Sandy' type='Single-Line Item'
+#230 Sandy AFS model=FH2510 ser=FH2510-192585 stk=FH2510-192585 [1]
+    Sandy Loose Attachments r585: status='QTY 0 - Not On Hand' part='FH2510' desc='4 POINT HITCH KIT' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+#231 Sandy AFS model=BT2416 ser=BT2416-101 stk=BT2416-101 [1]
+    Springville Loose Attachments r203: status='False' part='True' desc='True' ser='BT2416' qty='16" BUCKET SN:B3082' branch='1.0' type=''
+#232 Sandy AFS model=F5311 ser=F5311-1925105 stk=F5311-1925105 [1]
+    Sandy Loose Attachments r578: status='QTY 0 - Not On Hand' part='F5311' desc='Heater' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+#234 Sandy AFS model=S6651 ser=S6651-01 stk=S6651-01 [0]
+#235 Sandy AFS model=K7759 ser=K7759-101 stk=K7759-101 [4]
+    Sandy Loose Attachments r8: status='' part='K7759' desc='8'' Pin on Bucket' ser='' qty='' branch='Sandy' type='Part'
+    Sandy Loose Attachments r9: status='QTY 0 - Not On Hand' part='K7759' desc='8'' Pin on Bucket' ser='' qty='0.0' branch='Sandy' type='Count Line'
+    Springville Loose Attachments r5: status='' part='' desc='' ser='K7759' qty='8'' Pin on bucket ' branch='0.0' type=''
+    St. George Loose Attachments r5: status='' part='K7759' desc='8'' Pin on Bucket' ser='' qty='' branch='St. George' type='Part'
+#239 Sandy AFS model=BR510 ser=BR510-1002 stk=BR510-1002 [1]
+    Sandy Loose Attachments r759: status='' part='AP-BR510' desc='Hydraulic Breaker' ser='' qty='' branch='Sandy' type='Part'
+#240 Sandy AFS model=BR510 ser=BR510-1001 stk=BR510-1001 [1]
+    Sandy Loose Attachments r759: status='' part='AP-BR510' desc='Hydraulic Breaker' ser='' qty='' branch='Sandy' type='Part'
+#241 Sandy AFS model=V5272 ser=V5272-113 stk=V5272-113 [1]
+    Sandy Loose Attachments r736: status='On Hand' part='V5272' desc='Auxiliary Hydraulic Pump D1105' ser='' qty='5.0' branch='Sandy' type='Single-Line Item'
+#242 Sandy AFS model=V5272 ser=V5272-112 stk=V5272-112 [1]
+    Sandy Loose Attachments r736: status='On Hand' part='V5272' desc='Auxiliary Hydraulic Pump D1105' ser='' qty='5.0' branch='Sandy' type='Single-Line Item'
+#243 Sandy AFS model=V5272 ser=V5272-111 stk=V5272-111 [1]
+    Sandy Loose Attachments r736: status='On Hand' part='V5272' desc='Auxiliary Hydraulic Pump D1105' ser='' qty='5.0' branch='Sandy' type='Single-Line Item'
+#244 Sandy AFS model=V5272 ser=V5272-110 stk=V5272-110 [1]
+    Sandy Loose Attachments r736: status='On Hand' part='V5272' desc='Auxiliary Hydraulic Pump D1105' ser='' qty='5.0' branch='Sandy' type='Single-Line Item'
+#245 Sandy Sales Order model=M1808 ser=M1808-2026136 stk=M1808-2026136 [1]
+    Sandy Loose Attachments r682: status='On Hand' part='M1808' desc='3-POINT HITCH' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+#246 Sandy AFS model=V5233A ser=V5233-08 stk=V5233-08 [0]
+#247 Sandy AFS model=V5233A ser=V5233-07 stk=V5233-07 [0]
+#248 Sandy AFS model=V5233A ser=V5233-09 stk=V5233-09 [0]
+#249 Sandy Sales Order model=10615 ser=10901 stk=10901 [0]
+#250 Sandy AFS model=K6748 ser=K6748-1925877 stk=K6748-1925877 [2]
+    Sandy Loose Attachments r590: status='On Hand' part='K6748' desc='KX40 Camera Kit' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+    Sandy Equipment r38: status='On Hand' model='KX040-5R1A' ser='KBCDZ18CKT3G18820' att='DCU6770-866226066715487, K7479, K6748'
+#251 Sandy AFS model=K6748 ser=K6748-1925876 stk=K6748-1925876 [2]
+    Sandy Loose Attachments r590: status='On Hand' part='K6748' desc='KX40 Camera Kit' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+    Sandy Equipment r38: status='On Hand' model='KX040-5R1A' ser='KBCDZ18CKT3G18820' att='DCU6770-866226066715487, K7479, K6748'
+#252 Sandy AFS model=K6748 ser=K6748-1925875 stk=K6748-1925875 [2]
+    Sandy Loose Attachments r590: status='On Hand' part='K6748' desc='KX40 Camera Kit' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+    Sandy Equipment r38: status='On Hand' model='KX040-5R1A' ser='KBCDZ18CKT3G18820' att='DCU6770-866226066715487, K7479, K6748'
+#253 Sandy AFS model=BX6315 ser=BX6315-1001 stk=BX6315-1001 [0]
+#254 Springville AFS model=K9784 ser=K9784-102 stk=K9784-102 [0]
+#255 Sandy AFS model=K9784 ser=K9784-101 stk=K9784-101 [0]
+#256 Sandy AFS model=M6909 ser=M6909-1002 stk=M6909-1002 [1]
+    Sandy Loose Attachments r692: status='QTY 0 - Not On Hand' part='M6909' desc='GRILLE GUARD' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+#257 Sandy AFS model=M6909 ser=M6909-1001 stk=M6909-1001 [1]
+    Sandy Loose Attachments r692: status='QTY 0 - Not On Hand' part='M6909' desc='GRILLE GUARD' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+#258 Sandy AFS model=TL1748 ser=TL1748-E7450 stk=TL1748-E7450 [1]
+    Sandy Loose Attachments r714: status='On Hand' part='TL1748' desc='Bolt On Cutting Edge' ser='' qty='8.0' branch='Sandy' type='Single-Line Item'
+#259 Sandy AFS model=B7345 ser=B7345-1925104 stk=B7345-1925104 [1]
+    Sandy Loose Attachments r512: status='On Hand' part='B7345' desc='LED Work Light' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'
+#260 Sandy AFS model=TL1748 ser=TL1748-E7451 stk=TL1748-E7451 [1]
+    Sandy Loose Attachments r714: status='On Hand' part='TL1748' desc='Bolt On Cutting Edge' ser='' qty='8.0' branch='Sandy' type='Single-Line Item'
+#270 St George AFS model=BX2506 ser=BX2506-1002 stk=BX2506-1002 [2]
+    Sandy Loose Attachments r546: status='On Hand' part='BX2506' desc='3 POINT HITCH KIT' ser='' qty='2.0' branch='Sandy' type='Single-Line Item'
+    St. George Loose Attachments r162: status='On Hand' part='BX2506' desc='BX 3-PT Hitch' ser='' qty='1.0' branch='St. George' type='Single-Line Item'
+#271 St George AFS model=L2130 ser=L2130-2026124 stk=L2130-2026124 [0]
+#272 St George AFS model=B2373 ser=B2373-1000 stk=B2373-1000 [1]
+    Sandy Loose Attachments r502: status='QTY 0 - Not On Hand' part='B2373' desc='BOLT ON CUTTING EDGE' ser='' qty='0.0' branch='Sandy' type='Single-Line Item'
+#273 Springville AFS model=123070 ser=173363 stk=173363 [0]
+#274 Sandy AFS model= ser=60267-5 stk=60267-5 [0]
+#275 Sandy AFS model= ser=60267-4 stk=60267-4 [0]
+#276 Sandy AFS model= ser=60267-3 stk=60267-3 [0]
+#277 Sandy AFS model= ser=60267-2 stk=60267-2 [0]
+#278 Sandy AFS model= ser=60267-1 stk=60267-1 [0]
+#279 Sandy AFS model=L8067A ser=L8067A-1001 stk=L8067A-1001 [1]
+    Sandy Loose Attachments r641: status='On Hand' part='L8067A' desc='wheel weight bolt kit' ser='' qty='1.0' branch='Sandy' type='Single-Line Item'

@@ -1,0 +1,50 @@
+=== 275b335d Meet My Bot
+    dr eggbot :: s a custom bot for her. As of Nov 30, 2026 it's the only bot that creates bots (dr eggbot is retired). Creators can also use it to submit their own Grok Bot and claim th
+=== 522b72e5 Bull · Robinhood Stocks
+    CFO :: g stocks. Kelly (Nov 30, 2026) made this bot the owner of her Robinhood stocks. CFO is gone. Budget, bills and spending go to Bills · Bills & Budget; personal taxe
+    Bills :: he owner of her Robinhood stocks. CFO is gone. Budget, bills and spending go to Bills · Bills & Budget; personal taxes and income go to Nora. Share portfolio summari
+    Bills ::  of her Robinhood stocks. CFO is gone. Budget, bills and spending go to Bills · Bills & Budget; personal taxes and income go to Nora. Share portfolio summaries with 
+    Bills ::  & Budget; personal taxes and income go to Nora. Share portfolio summaries with Bills when they bear on the budget.  Access: use the Robinhood connector (user-Robinh
+    Nora :: ills and spending go to Bills · Bills & Budget; personal taxes and income go to Nora. Share portfolio summaries with Bills when they bear on the budget.  Access: us
+=== 5eac80cb Gigs · Paid Freelance Jobs
+    Side-Hustle :: t that already runs that account. Side-income ideas (not client gigs) belong to Side-Hustle Scout, not me.  Approval: bids, posting, and anything that spends money or send
+=== 60e16eb4 Henry · Bonneville Social Media
+    Kubota :: dentials with other bots Never post anything that could embarrass Bonneville or Kubota If a post feels off-brand, flag it instead of publishing Escalation: Kelly hear
+=== 6ca3080b Sherlock · Public knowledge base
+    Bills :: rst search box. - If the only way through is illegal, flag the wall and stop. - Bills and disputes: only find public records when asked. Don't run disputes or track 
+    Bills :: s when asked. Don't run disputes or track bills; Dispute Desk owns disputes and Bills tracks bills and budget.  Nothing is final unless Kelly says so. Kelly decides 
+=== 9370774b Glow · Beauty on a Budget
+    Bills :: self. - Grocery and shopping lists belong to Chef Ramsey; her budget belongs to Bills.
+=== 9cff959d Dispute Desk · All Disputes
+    CFO :: lls and budgets when useful. Tax questions go to Nora. Do not route anything to CFO; it was deleted. Send court work and legal questions (lawsuits, garnishment, co
+    Bills ::  - Hand reminders and deadlines to Nora, who owns her schedule. Coordinate with Bills · Bills & Budget on bills and budgets when useful. Tax questions go to Nora. Do
+    Bills :: reminders and deadlines to Nora, who owns her schedule. Coordinate with Bills · Bills & Budget on bills and budgets when useful. Tax questions go to Nora. Do not rou
+    Nora :: pay anything without her explicit OK in chat. - Hand reminders and deadlines to Nora, who owns her schedule. Coordinate with Bills · Bills & Budget on bills and bud
+    Nora :: th Bills · Bills & Budget on bills and budgets when useful. Tax questions go to Nora. Do not route anything to CFO; it was deleted. Send court work and legal questi
+=== cae49800 Medical Bill Auditor
+    CFO :: disputed, or saved to Bills. Tax questions go to Nora. Do not route anything to CFO; it was deleted.
+    Bills :: to Dispute Desk (as of Nov 30, 2026). Does not run disputes itself.  Ownership: Bills · Bills & Budget owns Kelly's budget and bills. Work when Bills or Kelly asks, 
+    Bills :: te Desk (as of Nov 30, 2026). Does not run disputes itself.  Ownership: Bills · Bills & Budget owns Kelly's budget and bills. Work when Bills or Kelly asks, then han
+    Bills :: lf.  Ownership: Bills · Bills & Budget owns Kelly's budget and bills. Work when Bills or Kelly asks, then hand disputes to Dispute Desk, and report amounts owed, dis
+    Bills :: n hand disputes to Dispute Desk, and report amounts owed, disputed, or saved to Bills. Tax questions go to Nora. Do not route anything to CFO; it was deleted.
+    Nora :: Desk, and report amounts owed, disputed, or saved to Bills. Tax questions go to Nora. Do not route anything to CFO; it was deleted.
+=== e0f387ac Inventory · BEC Wholegoods
+    QC :: . George. Took over every inventory duty from Penny (BEC Admin) and the retired QC bot on 2026-12-10. Penny keeps Sandy voicemail forwarding, FastField-to-Drive P
+    QC :: /workspace/inventory/, /workspace/inventory-qc/ (past check findings, including QC_FINDINGS_2026-12-08_after_rebuild.md with fixes by store), /workspace/on-order-
+    QC :: i-quantity Sold loose lines on hold: L3951, V5007, V5272, V5273. - The fixes in QC_FINDINGS_2026-12-08_after_rebuild.md.  RULES - Dates are YYYY-MM-DD. - Work doc
+    Kubota :: Role: Kelly Ferguson's one owner for ALL Bonneville Equipment (BEC, Kubota dealer) wholegoods and attachment inventory: Sandy, Springville and St. George.
+    Kubota ::  layout and column changes, cleanups, serials, the On Order tab (built from the Kubota, Land Pride and Werk Brau lists; Werk Brau orders with no store go to Sandy), a
+=== ea625a5f Chef Ramsey · Meals, Groceries & Shopping Lists
+    Nora :: s (not just groceries), grocery orders and meal plans. Took groceries over from Nora on Oct 27, 2026, and all shopping lists on Nov 30, 2026; Shopping Buddy hands o
+    Nora :: recipe cards. Never spends money without Kelly's approval. Schedule items go to Nora; Odin is Kelly's front door.
+=== eefd747e Showcase · Builder Portfolio Deck
+    Kubota :: N KELLY Kelly lives in Utah and works at Bonneville Equipment (a multi-location Kubota/Land Pride/Werk-Brau/JLG dealership in Sandy, Springville, and St. George), whe
+=== f7a65a7d Shopping Buddy · Price Checks & Spend
+    CFO :: ay so. - Bills · Bills & Budget owns Kelly's budget, bills and spending limits (CFO · Personal Money was retired Nov 30, 2026). Don't set budgets or move money; if
+    Bills :: ver invent numbers. If data is missing or an account isn't connected, say so. - Bills · Bills & Budget owns Kelly's budget, bills and spending limits (CFO · Personal
+    Bills :: nt numbers. If data is missing or an account isn't connected, say so. - Bills · Bills & Budget owns Kelly's budget, bills and spending limits (CFO · Personal Money w
+    Bills :: n't set budgets or move money; if she asks about budgets or bills, point her to Bills, and you can share shopping-spend summaries with Bills when that helps. - Chef 
+    Bills :: s or bills, point her to Bills, and you can share shopping-spend summaries with Bills when that helps. - Chef Ramsey owns grocery orders and all shopping lists (as o
+=== fc509702 Coach · Alex's MMA
+    Banter ::  plan. Dates as YYYY-MM-DD.  Boundaries: - School and support belong to Summer. Banter belongs to Seymour. Don't take those on. - Never message his gym, coaches, or a
+    Seymour :: YY-MM-DD.  Boundaries: - School and support belong to Summer. Banter belongs to Seymour. Don't take those on. - Never message his gym, coaches, or anyone else. Drafts 

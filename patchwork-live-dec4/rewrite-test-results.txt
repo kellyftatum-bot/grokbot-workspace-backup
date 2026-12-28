@@ -1,0 +1,263 @@
+PASS / hydrated
+PASS / header call/text tel:+13853138272,sms:+13853138272
+PASS / footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS / hero Call (385) 313-8272,Text (385) 313-8272
+PASS / og:type=website (count 1)
+PASS / og:site_name=PatchWork (count 1)
+PASS / og:url=https://patchworkhelp.com/ (count 1)
+PASS / og:title=PatchWork | Websites that pick up when you can't (count 1)
+PASS / og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS / twitter:card=summary_large_image (count 1)
+PASS / twitter:site=@KitKat111086 (count 1)
+PASS / twitter:title=PatchWork | Websites that pick up when you can't (count 1)
+PASS / twitter:description=Phone-friendly websites, website fixes and an always-on assistant that answers your calls, for small businesses that need to be found and trusted. (count 1)
+PASS / twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS / og:url == canonical https://patchworkhelp.com/
+PASS / og:image new, no grok.me in head
+PASS / areaServed United States,Salt Lake City,West Jordan
+PASS / form left as live (Form coming soon present on home)
+     title: PatchWork | Websites that pick up when you can't
+PASS / no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, , fonts.gstatic.com
+PASS GA dataLayer events: click_call tel:+13853138272; click_call sms:+13853138272; click_call sms:+13853138272; click_call tel:+13853138272
+PASS /plumbers hydrated
+PASS /plumbers header call/text tel:+13853138272,sms:+13853138272
+PASS /plumbers footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /plumbers og:type=website (count 1)
+PASS /plumbers og:site_name=PatchWork (count 1)
+PASS /plumbers og:url=https://patchworkhelp.com/plumbers (count 1)
+PASS /plumbers og:title=Websites for plumbers | PatchWork (count 1)
+PASS /plumbers og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /plumbers twitter:card=summary_large_image (count 1)
+PASS /plumbers twitter:site=@KitKat111086 (count 1)
+PASS /plumbers twitter:title=Websites for plumbers | PatchWork (count 1)
+PASS /plumbers twitter:description=Websites, site fixes and an always-on assistant for plumbers. Every call answered, even when you're under a sink. (count 1)
+PASS /plumbers twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /plumbers og:url == canonical https://patchworkhelp.com/plumbers
+PASS /plumbers og:image new, no grok.me in head
+PASS /plumbers areaServed United States,Salt Lake City,West Jordan
+PASS /plumbers form left as live (Form coming soon present on home)
+     title: Websites for plumbers | PatchWork
+PASS /plumbers no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+PASS /electricians hydrated
+PASS /electricians header call/text tel:+13853138272,sms:+13853138272
+PASS /electricians footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /electricians og:type=website (count 1)
+PASS /electricians og:site_name=PatchWork (count 1)
+PASS /electricians og:url=https://patchworkhelp.com/electricians (count 1)
+PASS /electricians og:title=Websites for electricians | PatchWork (count 1)
+PASS /electricians og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /electricians twitter:card=summary_large_image (count 1)
+PASS /electricians twitter:site=@KitKat111086 (count 1)
+PASS /electricians twitter:title=Websites for electricians | PatchWork (count 1)
+PASS /electricians twitter:description=Websites, site fixes and an always-on assistant for electricians. Look as safe online as you are on the job. (count 1)
+PASS /electricians twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /electricians og:url == canonical https://patchworkhelp.com/electricians
+PASS /electricians og:image new, no grok.me in head
+PASS /electricians areaServed United States,Salt Lake City,West Jordan
+PASS /electricians form left as live (Form coming soon present on home)
+     title: Websites for electricians | PatchWork
+PASS /electricians no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+PASS /landscapers hydrated
+PASS /landscapers header call/text tel:+13853138272,sms:+13853138272
+PASS /landscapers footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /landscapers og:type=website (count 1)
+PASS /landscapers og:site_name=PatchWork (count 1)
+PASS /landscapers og:url=https://patchworkhelp.com/landscapers (count 1)
+PASS /landscapers og:title=Websites for landscapers | PatchWork (count 1)
+PASS /landscapers og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /landscapers twitter:card=summary_large_image (count 1)
+PASS /landscapers twitter:site=@KitKat111086 (count 1)
+PASS /landscapers twitter:title=Websites for landscapers | PatchWork (count 1)
+PASS /landscapers twitter:description=Websites, site fixes and an always-on assistant for landscapers. Show the yards you've built and catch every spring call. (count 1)
+PASS /landscapers twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /landscapers og:url == canonical https://patchworkhelp.com/landscapers
+PASS /landscapers og:image new, no grok.me in head
+PASS /landscapers areaServed United States,Salt Lake City,West Jordan
+PASS /landscapers form left as live (Form coming soon present on home)
+     title: Websites for landscapers | PatchWork
+PASS /landscapers no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+PASS /auto-repair hydrated
+PASS /auto-repair header call/text tel:+13853138272,sms:+13853138272
+PASS /auto-repair footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /auto-repair og:type=website (count 1)
+PASS /auto-repair og:site_name=PatchWork (count 1)
+PASS /auto-repair og:url=https://patchworkhelp.com/auto-repair (count 1)
+PASS /auto-repair og:title=Websites for auto repair shops | PatchWork (count 1)
+PASS /auto-repair og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /auto-repair twitter:card=summary_large_image (count 1)
+PASS /auto-repair twitter:site=@KitKat111086 (count 1)
+PASS /auto-repair twitter:title=Websites for auto repair shops | PatchWork (count 1)
+PASS /auto-repair twitter:description=Websites, site fixes and an always-on assistant for auto repair shops. Hours, services and tap-to-call that work on a phone. (count 1)
+PASS /auto-repair twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /auto-repair og:url == canonical https://patchworkhelp.com/auto-repair
+PASS /auto-repair og:image new, no grok.me in head
+PASS /auto-repair areaServed United States,Salt Lake City,West Jordan
+PASS /auto-repair form left as live (Form coming soon present on home)
+     title: Websites for auto repair shops | PatchWork
+PASS /auto-repair no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+PASS /shops hydrated
+PASS /shops header call/text tel:+13853138272,sms:+13853138272
+PASS /shops footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /shops og:type=website (count 1)
+PASS /shops og:site_name=PatchWork (count 1)
+PASS /shops og:url=https://patchworkhelp.com/shops (count 1)
+PASS /shops og:title=Websites for small shops | PatchWork (count 1)
+PASS /shops og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /shops twitter:card=summary_large_image (count 1)
+PASS /shops twitter:site=@KitKat111086 (count 1)
+PASS /shops twitter:title=Websites for small shops | PatchWork (count 1)
+PASS /shops twitter:description=Websites, site fixes and an always-on assistant for small shops. Your hours, your story and your shelves, found on Google. (count 1)
+PASS /shops twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /shops og:url == canonical https://patchworkhelp.com/shops
+PASS /shops og:image new, no grok.me in head
+PASS /shops areaServed United States,Salt Lake City,West Jordan
+PASS /shops form left as live (Form coming soon present on home)
+     title: Websites for small shops | PatchWork
+PASS /shops no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+PASS /help hydrated
+PASS /help header call/text tel:+13853138272,sms:+13853138272
+PASS /help footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /help og:type=website (count 1)
+PASS /help og:site_name=PatchWork (count 1)
+PASS /help og:url=https://patchworkhelp.com/help (count 1)
+PASS /help og:title=Help library | PatchWork (count 1)
+PASS /help og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help twitter:card=summary_large_image (count 1)
+PASS /help twitter:site=@KitKat111086 (count 1)
+PASS /help twitter:title=Help library | PatchWork (count 1)
+PASS /help twitter:description=Short fixes you can try yourself. If it's more than a quick fix, tell us the shop and we'll look. (count 1)
+PASS /help twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help og:url == canonical https://patchworkhelp.com/help
+PASS /help og:image new, no grok.me in head
+PASS /help areaServed United States,Salt Lake City,West Jordan
+PASS /help form left as live (Form coming soon present on home)
+     title: Help library | PatchWork
+PASS /help no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+PASS /help/no-website-yet hydrated
+PASS /help/no-website-yet header call/text tel:+13853138272,sms:+13853138272
+PASS /help/no-website-yet footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /help/no-website-yet og:type=website (count 1)
+PASS /help/no-website-yet og:site_name=PatchWork (count 1)
+PASS /help/no-website-yet og:url=https://patchworkhelp.com/help/no-website-yet (count 1)
+PASS /help/no-website-yet og:title=Do I need a website if I'm on Google and Facebook? (count 1)
+PASS /help/no-website-yet og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/no-website-yet twitter:card=summary_large_image (count 1)
+PASS /help/no-website-yet twitter:site=@KitKat111086 (count 1)
+PASS /help/no-website-yet twitter:title=Do I need a website if I'm on Google and Facebook? (count 1)
+PASS /help/no-website-yet twitter:description=People look you up before they call. A Google listing and a Facebook page help, but you don't control how they look, and they can disappear or change. (count 1)
+PASS /help/no-website-yet twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/no-website-yet og:url == canonical https://patchworkhelp.com/help/no-website-yet
+PASS /help/no-website-yet og:image new, no grok.me in head
+PASS /help/no-website-yet areaServed United States,Salt Lake City,West Jordan
+PASS /help/no-website-yet form left as live (Form coming soon present on home)
+     title: Do I need a website if I'm on Google and Facebook?
+PASS /help/no-website-yet no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+PASS /help/not-secure-warning hydrated
+PASS /help/not-secure-warning header call/text tel:+13853138272,sms:+13853138272
+PASS /help/not-secure-warning footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /help/not-secure-warning og:type=website (count 1)
+PASS /help/not-secure-warning og:site_name=PatchWork (count 1)
+PASS /help/not-secure-warning og:url=https://patchworkhelp.com/help/not-secure-warning (count 1)
+PASS /help/not-secure-warning og:title=Why does my site say "not secure"? (count 1)
+PASS /help/not-secure-warning og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/not-secure-warning twitter:card=summary_large_image (count 1)
+PASS /help/not-secure-warning twitter:site=@KitKat111086 (count 1)
+PASS /help/not-secure-warning twitter:title=Why does my site say "not secure"? (count 1)
+PASS /help/not-secure-warning twitter:description=That warning means your site doesn't have a working security certificate (the padlock). Browsers show it in big letters, and many visitors leave. (count 1)
+PASS /help/not-secure-warning twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/not-secure-warning og:url == canonical https://patchworkhelp.com/help/not-secure-warning
+PASS /help/not-secure-warning og:image new, no grok.me in head
+PASS /help/not-secure-warning areaServed United States,Salt Lake City,West Jordan
+PASS /help/not-secure-warning form left as live (Form coming soon present on home)
+     title: Why does my site say "not secure"?
+PASS /help/not-secure-warning no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+PASS /help/site-broken-on-phone hydrated
+PASS /help/site-broken-on-phone header call/text tel:+13853138272,sms:+13853138272
+PASS /help/site-broken-on-phone footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /help/site-broken-on-phone og:type=website (count 1)
+PASS /help/site-broken-on-phone og:site_name=PatchWork (count 1)
+PASS /help/site-broken-on-phone og:url=https://patchworkhelp.com/help/site-broken-on-phone (count 1)
+PASS /help/site-broken-on-phone og:title=My website looks wrong on a phone (count 1)
+PASS /help/site-broken-on-phone og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/site-broken-on-phone twitter:card=summary_large_image (count 1)
+PASS /help/site-broken-on-phone twitter:site=@KitKat111086 (count 1)
+PASS /help/site-broken-on-phone twitter:title=My website looks wrong on a phone (count 1)
+PASS /help/site-broken-on-phone twitter:description=Tiny text, buttons you can't tap, pictures running off the edge. That's a desktop layout on a small screen. (count 1)
+PASS /help/site-broken-on-phone twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/site-broken-on-phone og:url == canonical https://patchworkhelp.com/help/site-broken-on-phone
+PASS /help/site-broken-on-phone og:image new, no grok.me in head
+PASS /help/site-broken-on-phone areaServed United States,Salt Lake City,West Jordan
+PASS /help/site-broken-on-phone form left as live (Form coming soon present on home)
+     title: My website looks wrong on a phone
+PASS /help/site-broken-on-phone no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+PASS /help/missed-calls-after-hours hydrated
+PASS /help/missed-calls-after-hours header call/text tel:+13853138272,sms:+13853138272
+PASS /help/missed-calls-after-hours footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /help/missed-calls-after-hours og:type=website (count 1)
+PASS /help/missed-calls-after-hours og:site_name=PatchWork (count 1)
+PASS /help/missed-calls-after-hours og:url=https://patchworkhelp.com/help/missed-calls-after-hours (count 1)
+PASS /help/missed-calls-after-hours og:title=What happens to calls I miss after hours? (count 1)
+PASS /help/missed-calls-after-hours og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/missed-calls-after-hours twitter:card=summary_large_image (count 1)
+PASS /help/missed-calls-after-hours twitter:site=@KitKat111086 (count 1)
+PASS /help/missed-calls-after-hours twitter:title=What happens to calls I miss after hours? (count 1)
+PASS /help/missed-calls-after-hours twitter:description=Usually, they call somebody else. Voicemail helps a little, but many people won't leave one. (count 1)
+PASS /help/missed-calls-after-hours twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/missed-calls-after-hours og:url == canonical https://patchworkhelp.com/help/missed-calls-after-hours
+PASS /help/missed-calls-after-hours og:image new, no grok.me in head
+PASS /help/missed-calls-after-hours areaServed United States,Salt Lake City,West Jordan
+PASS /help/missed-calls-after-hours form left as live (Form coming soon present on home)
+     title: What happens to calls I miss after hours?
+PASS /help/missed-calls-after-hours no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+PASS /help/get-found-on-google-maps hydrated
+PASS /help/get-found-on-google-maps header call/text tel:+13853138272,sms:+13853138272
+PASS /help/get-found-on-google-maps footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /help/get-found-on-google-maps og:type=website (count 1)
+PASS /help/get-found-on-google-maps og:site_name=PatchWork (count 1)
+PASS /help/get-found-on-google-maps og:url=https://patchworkhelp.com/help/get-found-on-google-maps (count 1)
+PASS /help/get-found-on-google-maps og:title=How do I show up on Google Maps? (count 1)
+PASS /help/get-found-on-google-maps og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/get-found-on-google-maps twitter:card=summary_large_image (count 1)
+PASS /help/get-found-on-google-maps twitter:site=@KitKat111086 (count 1)
+PASS /help/get-found-on-google-maps twitter:title=How do I show up on Google Maps? (count 1)
+PASS /help/get-found-on-google-maps twitter:description=Claim your free Google Business Profile at google.com/business. Use your real business name, the right category, your hours, and photos of your actual work. (count 1)
+PASS /help/get-found-on-google-maps twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/get-found-on-google-maps og:url == canonical https://patchworkhelp.com/help/get-found-on-google-maps
+PASS /help/get-found-on-google-maps og:image new, no grok.me in head
+PASS /help/get-found-on-google-maps areaServed United States,Salt Lake City,West Jordan
+PASS /help/get-found-on-google-maps form left as live (Form coming soon present on home)
+     title: How do I show up on Google Maps?
+PASS /help/get-found-on-google-maps no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+PASS /help/what-to-put-on-a-small-business-site hydrated
+PASS /help/what-to-put-on-a-small-business-site header call/text tel:+13853138272,sms:+13853138272
+PASS /help/what-to-put-on-a-small-business-site footer call/text Call (385) 313-8272,Text (385) 313-8272
+PASS /help/what-to-put-on-a-small-business-site og:type=website (count 1)
+PASS /help/what-to-put-on-a-small-business-site og:site_name=PatchWork (count 1)
+PASS /help/what-to-put-on-a-small-business-site og:url=https://patchworkhelp.com/help/what-to-put-on-a-small-business-site (count 1)
+PASS /help/what-to-put-on-a-small-business-site og:title=What should my website say? (count 1)
+PASS /help/what-to-put-on-a-small-business-site og:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/what-to-put-on-a-small-business-site twitter:card=summary_large_image (count 1)
+PASS /help/what-to-put-on-a-small-business-site twitter:site=@KitKat111086 (count 1)
+PASS /help/what-to-put-on-a-small-business-site twitter:title=What should my website say? (count 1)
+PASS /help/what-to-put-on-a-small-business-site twitter:description=Five things: what you do, where you work, your hours, how to reach you (tap-to-call at the top), and real photos of your work. (count 1)
+PASS /help/what-to-put-on-a-small-business-site twitter:image=https://patchworkhelp.com/og-1200x630.png (count 1)
+PASS /help/what-to-put-on-a-small-business-site og:url == canonical https://patchworkhelp.com/help/what-to-put-on-a-small-business-site
+PASS /help/what-to-put-on-a-small-business-site og:image new, no grok.me in head
+PASS /help/what-to-put-on-a-small-business-site areaServed United States,Salt Lake City,West Jordan
+PASS /help/what-to-put-on-a-small-business-site form left as live (Form coming soon present on home)
+     title: What should my website say?
+PASS /help/what-to-put-on-a-small-business-site no console errors (besides intended preview CSP blocks of GA loader + grok extensions.js): []
+     external hosts requested: fonts.googleapis.com, www.googletagmanager.com, grok.com, fonts.gstatic.com
+ALL PASS

@@ -1,0 +1,6924 @@
+[
+ {
+  "line": "1",
+  "page": "1",
+  "model": "B2301HSD-1",
+  "serial": "KBUB6AHRAT1G69073",
+  "invoice": "9002045561",
+  "balance": "15,746.36",
+  "invoice_date": "09/21/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    211,
+    5,
+    "exact",
+    "KBUB6AHRAT1G69073"
+   ]
+  ]
+ },
+ {
+  "line": "2",
+  "page": "1",
+  "model": "BH77",
+  "serial": "G0557",
+  "invoice": "9001894416",
+  "balance": "8,942.75",
+  "invoice_date": "07/31/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/31/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    502,
+    5,
+    "exact",
+    "G0557"
+   ]
+  ]
+ },
+ {
+  "line": "3",
+  "page": "1",
+  "model": "BH92",
+  "serial": "C6231",
+  "invoice": "9002089868",
+  "balance": "9,729.15",
+  "invoice_date": "10/05/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/05/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    499,
+    5,
+    "exact",
+    "C6231"
+   ]
+  ]
+ },
+ {
+  "line": "4",
+  "page": "1",
+  "model": "BH92",
+  "serial": "C6240",
+  "invoice": "9002089869",
+  "balance": "9,729.15",
+  "invoice_date": "10/05/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/05/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    500,
+    5,
+    "exact",
+    "C6240"
+   ]
+  ]
+ },
+ {
+  "line": "5",
+  "page": "1",
+  "model": "BX2380RV-1",
+  "serial": "KBUC1BHRPTGD78572",
+  "invoice": "9001610936",
+  "balance": "13,756.90",
+  "invoice_date": "05/04/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    207,
+    5,
+    "exact",
+    "KBUC1BHRPTGD78572"
+   ]
+  ]
+ },
+ {
+  "line": "6",
+  "page": "1",
+  "model": "BX23SLSB-R-1",
+  "serial": "KBUC1DHRCTGHD2215",
+  "invoice": "9002089866",
+  "balance": "24,429.73",
+  "invoice_date": "10/05/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    204,
+    5,
+    "exact",
+    "KBUC1DHRCTGHD2215"
+   ]
+  ]
+ },
+ {
+  "line": "7",
+  "page": "1",
+  "model": "BX2680V-1",
+  "serial": "KBUC1CHRJT6CJ1658",
+  "invoice": "9001884503",
+  "balance": "14,617.50",
+  "invoice_date": "07/29/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/29/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    209,
+    5,
+    "exact",
+    "KBUC1CHRJT6CJ1658"
+   ]
+  ]
+ },
+ {
+  "line": "8",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226062855675",
+  "invoice": "9001628949",
+  "balance": "62,721.66",
+  "invoice_date": "05/08/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    23,
+    8,
+    "exact",
+    "DCU6770-866226062855675 , K7870-5014 , K7910-7004, K7875-5015"
+   ]
+  ]
+ },
+ {
+  "line": "9",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226062949510",
+  "invoice": "9002201417",
+  "balance": "66,009.16",
+  "invoice_date": "11/09/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/09/2026",
+  "hits": []
+ },
+ {
+  "line": "10",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226062959071",
+  "invoice": "9001606737",
+  "balance": "62,721.66",
+  "invoice_date": "05/01/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/01/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    1709,
+    10,
+    "exact",
+    "K7915 K7915-3001, K7937B-1008, K7919-3004, K7919-3004, K7922-3002, K6748, AP-BR510-1171331K, DCU6770-866226062959071, AP"
+   ]
+  ]
+ },
+ {
+  "line": "11",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226063088615",
+  "invoice": "9001628950",
+  "balance": "62,721.66",
+  "invoice_date": "05/08/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    24,
+    8,
+    "exact",
+    "DCU6770-866226063088615"
+   ]
+  ]
+ },
+ {
+  "line": "12",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226063100972",
+  "invoice": "9001606734",
+  "balance": "62,721.66",
+  "invoice_date": "05/01/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/01/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    22,
+    8,
+    "exact",
+    "DCU6770-866226063100972, K7870-7009, K7910-9007"
+   ]
+  ]
+ },
+ {
+  "line": "13",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226064355880",
+  "invoice": "9001775026",
+  "balance": "113,419.58",
+  "invoice_date": "06/24/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/24/2026",
+  "hits": [
+   [
+    "Springville Equipment",
+    50,
+    8,
+    "exact",
+    "DCU6770-866226064355880 , K7402-4002, K7405-5001,"
+   ]
+  ]
+ },
+ {
+  "line": "14",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226064357977",
+  "invoice": "9001784590",
+  "balance": "113,419.58",
+  "invoice_date": "06/26/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    54,
+    8,
+    "exact",
+    "DCU6770-866226064357977 , K7402-5002 , K7405-4005"
+   ]
+  ]
+ },
+ {
+  "line": "15",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226064373784",
+  "invoice": "9001689808",
+  "balance": "77,664.52",
+  "invoice_date": "05/29/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/29/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    46,
+    8,
+    "exact",
+    "DCU6770-866226064373784"
+   ]
+  ]
+ },
+ {
+  "line": "16",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226064373990",
+  "invoice": "9001689807",
+  "balance": "77,664.52",
+  "invoice_date": "05/29/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/29/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    45,
+    8,
+    "exact",
+    "DCU6770-866226064373990"
+   ]
+  ]
+ },
+ {
+  "line": "17",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226064384492",
+  "invoice": "9002296192",
+  "balance": "67,423.94",
+  "invoice_date": "12/11/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/11/2026",
+  "hits": []
+ },
+ {
+  "line": "18",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226064385580",
+  "invoice": "9001775027",
+  "balance": "113,419.58",
+  "invoice_date": "06/24/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/24/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    53,
+    8,
+    "exact",
+    "DCU6770-866226064385580, k7402-4001 , k7405-4006"
+   ]
+  ]
+ },
+ {
+  "line": "19",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226064387743",
+  "invoice": "9001718027",
+  "balance": "62,721.66",
+  "invoice_date": "06/08/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/08/2026",
+  "hits": []
+ },
+ {
+  "line": "20",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226064421724",
+  "invoice": "9001704235",
+  "balance": "62,721.66",
+  "invoice_date": "06/03/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/03/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    28,
+    8,
+    "exact",
+    "DCU6770-866226064421724"
+   ]
+  ]
+ },
+ {
+  "line": "21",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226064450582",
+  "invoice": "9002143253",
+  "balance": "62,973.86",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    92,
+    8,
+    "exact",
+    "DCU6770-866226064450582, S6641"
+   ]
+  ]
+ },
+ {
+  "line": "22",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226064879434",
+  "invoice": "9001641135",
+  "balance": "113,419.58",
+  "invoice_date": "05/13/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/13/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    49,
+    8,
+    "exact",
+    "DCU6770-866226064879434"
+   ]
+  ]
+ },
+ {
+  "line": "23",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226064904703",
+  "invoice": "9001662542",
+  "balance": "59,855.60",
+  "invoice_date": "05/20/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/20/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    94,
+    8,
+    "exact",
+    "DCU6770-866226064904703, S6973, S6855 , AP-HD74LC - 2442221"
+   ]
+  ]
+ },
+ {
+  "line": "24",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226065922050",
+  "invoice": "9001876150",
+  "balance": "1,497.67",
+  "invoice_date": "07/27/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/27/2026",
+  "hits": []
+ },
+ {
+  "line": "25",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226065928347",
+  "invoice": "9002230459",
+  "balance": "53,842.82",
+  "invoice_date": "11/18/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    19,
+    8,
+    "exact",
+    "DCU6770-866226065928347"
+   ]
+  ]
+ },
+ {
+  "line": "26",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226065944047",
+  "invoice": "9001967776",
+  "balance": "73,443.48",
+  "invoice_date": "08/25/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    42,
+    8,
+    "exact",
+    "DCU6770-866226065944047, K7915-3002, K7937-4004, K7919-6002"
+   ]
+  ]
+ },
+ {
+  "line": "27",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226065964011",
+  "invoice": "9001967777",
+  "balance": "73,443.48",
+  "invoice_date": "08/25/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    43,
+    8,
+    "exact",
+    "DCU6770-866226065964011,K7915-3003 , K7937-4003, K7919-5001"
+   ]
+  ]
+ },
+ {
+  "line": "28",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066248273",
+  "invoice": "9002160101",
+  "balance": "93,926.02",
+  "invoice_date": "10/26/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    117,
+    8,
+    "exact",
+    "DCU6770-866226066248273, AP-HD80LC 2381591"
+   ]
+  ]
+ },
+ {
+  "line": "29",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066253299",
+  "invoice": "9001967778",
+  "balance": "79,197.30",
+  "invoice_date": "08/25/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    110,
+    8,
+    "exact",
+    "DCU6770-866226066253299, AP-HD80LC-2397984"
+   ]
+  ]
+ },
+ {
+  "line": "30",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066265913",
+  "invoice": "9002062897",
+  "balance": "63,290.14",
+  "invoice_date": "09/25/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    33,
+    8,
+    "exact",
+    "K7910-9007, K7870-7009, DCU6770-866226066265913"
+   ]
+  ]
+ },
+ {
+  "line": "31",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066278650",
+  "invoice": "9002192092",
+  "balance": "71,010.08",
+  "invoice_date": "11/05/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    101,
+    8,
+    "exact",
+    "DCU6770-866226066278650"
+   ]
+  ]
+ },
+ {
+  "line": "32",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066279229",
+  "invoice": "9002143255",
+  "balance": "80,292.68",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    112,
+    8,
+    "exact",
+    "DCU6770-866226066279229, S6973, AP-HD80LC-2381049"
+   ]
+  ]
+ },
+ {
+  "line": "33",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066279674",
+  "invoice": "9002054275",
+  "balance": "56,352.10",
+  "invoice_date": "09/23/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    31,
+    8,
+    "exact",
+    "DCU6770-866226066279674 , K7870-6009 , K7910-9006, K7875-2493578"
+   ]
+  ]
+ },
+ {
+  "line": "34",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066307202",
+  "invoice": "9002072544",
+  "balance": "63,290.14",
+  "invoice_date": "09/29/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/29/2026",
+  "hits": []
+ },
+ {
+  "line": "35",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066308051",
+  "invoice": "9002165230",
+  "balance": "80,292.68",
+  "invoice_date": "10/28/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    114,
+    8,
+    "exact",
+    "DCU6770-866226066308051, AP-HD80LC-2381592"
+   ]
+  ]
+ },
+ {
+  "line": "36",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066310842",
+  "invoice": "9001685411",
+  "balance": "113,419.58",
+  "invoice_date": "05/28/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    52,
+    8,
+    "exact",
+    "DCU6770-866226066310842"
+   ]
+  ]
+ },
+ {
+  "line": "37",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066326566",
+  "invoice": "9002143254",
+  "balance": "68,445.64",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    40,
+    8,
+    "exact",
+    "DCU6770-866226066326566"
+   ]
+  ]
+ },
+ {
+  "line": "38",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066336524",
+  "invoice": "9001848617",
+  "balance": "54,450.60",
+  "invoice_date": "07/17/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/17/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    91,
+    8,
+    "exact",
+    "DCU6770-866226066336524"
+   ]
+  ]
+ },
+ {
+  "line": "39",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066338470",
+  "invoice": "9002160102",
+  "balance": "93,926.02",
+  "invoice_date": "10/26/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    118,
+    8,
+    "exact",
+    "DCU6770-866226066338470 , AP-HD74LC 2380382"
+   ]
+  ]
+ },
+ {
+  "line": "40",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066342712",
+  "invoice": "9002187261",
+  "balance": "67,693.92",
+  "invoice_date": "11/04/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    97,
+    8,
+    "exact",
+    "DCU6770-866226066342712, S6763 , SBL3584- 1197881K"
+   ]
+  ]
+ },
+ {
+  "line": "41",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066361803",
+  "invoice": "9002222209",
+  "balance": "66,009.16",
+  "invoice_date": "11/16/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/16/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    106,
+    8,
+    "exact",
+    "DCU6770-866226066361803"
+   ]
+  ]
+ },
+ {
+  "line": "42",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066371547",
+  "invoice": "9002187265",
+  "balance": "71,010.08",
+  "invoice_date": "11/04/2026",
+  "due_date": "01/02/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2228,
+    8,
+    "exact",
+    "DCU6770-866226066371547, AP-HD74LC-2503158, PFL4648-1190622K"
+   ]
+  ]
+ },
+ {
+  "line": "43",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066371901",
+  "invoice": "9002187262",
+  "balance": "40,196.22",
+  "invoice_date": "11/04/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    12,
+    8,
+    "exact",
+    "DCU6770-866226066371901"
+   ]
+  ]
+ },
+ {
+  "line": "44",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066386917",
+  "invoice": "9002214985",
+  "balance": "66,009.16",
+  "invoice_date": "11/12/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/12/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    104,
+    8,
+    "exact",
+    "DCU6770-866226066386917"
+   ]
+  ]
+ },
+ {
+  "line": "45",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066387394",
+  "invoice": "9002155861",
+  "balance": "3,351.60",
+  "invoice_date": "10/26/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/26/2026",
+  "hits": []
+ },
+ {
+  "line": "46",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066388517",
+  "invoice": "9002230458",
+  "balance": "67,901.30",
+  "invoice_date": "11/18/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    108,
+    8,
+    "exact",
+    "DCU6770-866226066388517, AP-HD74LC-2503166"
+   ]
+  ]
+ },
+ {
+  "line": "47",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066390760",
+  "invoice": "9002210658",
+  "balance": "66,009.16",
+  "invoice_date": "11/11/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/11/2026",
+  "hits": []
+ },
+ {
+  "line": "48",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066399274",
+  "invoice": "9001713549",
+  "balance": "61,210.90",
+  "invoice_date": "06/05/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    89,
+    8,
+    "exact",
+    "DCU6770-866226066399274"
+   ]
+  ]
+ },
+ {
+  "line": "49",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066403449",
+  "invoice": "9001662543",
+  "balance": "66,677.10",
+  "invoice_date": "05/20/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/20/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    25,
+    8,
+    "exact",
+    "DCU6770-866226066403449"
+   ]
+  ]
+ },
+ {
+  "line": "50",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066433610",
+  "invoice": "9002165231",
+  "balance": "80,292.68",
+  "invoice_date": "10/28/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    113,
+    8,
+    "exact",
+    "DCU6770-866226066433610 AP-HD80LC 2397982"
+   ]
+  ]
+ },
+ {
+  "line": "51",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066434394",
+  "invoice": "9002222210",
+  "balance": "66,009.16",
+  "invoice_date": "11/16/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/16/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    107,
+    8,
+    "exact",
+    "DCU6770-866226066434394"
+   ]
+  ]
+ },
+ {
+  "line": "52",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066457221",
+  "invoice": "9001658102",
+  "balance": "66,009.16",
+  "invoice_date": "05/19/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/19/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    1913,
+    7,
+    "exact",
+    "DCU6770-866226066457221 , AP-HD68LC-2343089, PFL4648-1190610K"
+   ]
+  ]
+ },
+ {
+  "line": "53",
+  "page": "1",
+  "model": "DCU6770",
+  "serial": "866226066457957",
+  "invoice": "9001784589",
+  "balance": "113,419.58",
+  "invoice_date": "06/26/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/26/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    1862,
+    7,
+    "exact",
+    "K7915A-1014, K7919-2000, K7937-4000 DCU6770-866226066457957"
+   ]
+  ]
+ },
+ {
+  "line": "54",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066462627",
+  "invoice": "9001713551",
+  "balance": "61,210.90",
+  "invoice_date": "06/05/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    88,
+    8,
+    "exact",
+    "DCU6770-866226066462627"
+   ]
+  ]
+ },
+ {
+  "line": "55",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066465950",
+  "invoice": "9001685410",
+  "balance": "113,419.58",
+  "invoice_date": "05/28/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    51,
+    8,
+    "exact",
+    "DCU6770-866226066465950"
+   ]
+  ]
+ },
+ {
+  "line": "56",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066480595",
+  "invoice": "9001645666",
+  "balance": "113,419.58",
+  "invoice_date": "05/14/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/14/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    50,
+    8,
+    "exact",
+    "DCU6770-866226066480595 , K7405-4004 , K7402-5003, K7427-3001"
+   ]
+  ]
+ },
+ {
+  "line": "57",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066481619",
+  "invoice": "9002187266",
+  "balance": "71,010.08",
+  "invoice_date": "11/04/2026",
+  "due_date": "01/05/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2237,
+    8,
+    "exact",
+    "DCU6770-866226066481619 , AP-HD74LC-2503186 , AP-PFL4648 SN: 1190924K"
+   ]
+  ]
+ },
+ {
+  "line": "58",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066486840",
+  "invoice": "9001658100",
+  "balance": "66,009.16",
+  "invoice_date": "05/19/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/19/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2240,
+    6,
+    "exact",
+    "DCU6770-866226066486840, AP-HD74LC-2398594, AP-PFL4648-1190664K"
+   ]
+  ]
+ },
+ {
+  "line": "59",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066487285",
+  "invoice": "9001662544",
+  "balance": "66,677.10",
+  "invoice_date": "05/20/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/20/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    26,
+    8,
+    "exact",
+    "DCU6770-866226066487285"
+   ]
+  ]
+ },
+ {
+  "line": "60",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066496930",
+  "invoice": "9002045560",
+  "balance": "56,352.10",
+  "invoice_date": "09/21/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    30,
+    8,
+    "exact",
+    "DCU6770-866226066496930, K7870-6004, K7919-9008, K7875-6002"
+   ]
+  ]
+ },
+ {
+  "line": "61",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066499603",
+  "invoice": "9001993985",
+  "balance": "79,197.30",
+  "invoice_date": "09/02/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/02/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2219,
+    8,
+    "exact",
+    "DCU6770-866226066499603, AP-HD80LC-2381590"
+   ]
+  ]
+ },
+ {
+  "line": "62",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066504436",
+  "invoice": "9001718028",
+  "balance": "61,210.90",
+  "invoice_date": "06/08/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    90,
+    8,
+    "exact",
+    "DCU6770-866226066504436"
+   ]
+  ]
+ },
+ {
+  "line": "63",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066505516",
+  "invoice": "9001713550",
+  "balance": "61,210.90",
+  "invoice_date": "06/05/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    87,
+    8,
+    "exact",
+    "DCU6770-866226066505516"
+   ]
+  ]
+ },
+ {
+  "line": "64",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066512900",
+  "invoice": "9001713552",
+  "balance": "61,210.90",
+  "invoice_date": "06/05/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    86,
+    8,
+    "exact",
+    "DCU6770-866226066512900"
+   ]
+  ]
+ },
+ {
+  "line": "65",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066569512",
+  "invoice": "9002062890",
+  "balance": "56,352.10",
+  "invoice_date": "09/25/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    32,
+    8,
+    "exact",
+    "DCU6770-866226066569512, K7875-5015, K7870-6001, K7910-9005"
+   ]
+  ]
+ },
+ {
+  "line": "66",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066578307",
+  "invoice": "9001737711",
+  "balance": "66,009.16",
+  "invoice_date": "06/12/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/12/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2238,
+    8,
+    "exact",
+    "DCU6770-866226066578307, AP-HD74LC-2503177"
+   ]
+  ]
+ },
+ {
+  "line": "67",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066630710",
+  "invoice": "9001676529",
+  "balance": "66,677.10",
+  "invoice_date": "05/26/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    27,
+    8,
+    "exact",
+    "DCU6770-866226066630710"
+   ]
+  ]
+ },
+ {
+  "line": "68",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066637764",
+  "invoice": "9002187264",
+  "balance": "71,010.08",
+  "invoice_date": "11/04/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2241,
+    6,
+    "exact",
+    "DCU6770-866226066637764 , AP-HD74LC 2503178, PFL4648-1190627"
+   ]
+  ]
+ },
+ {
+  "line": "69",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066649249",
+  "invoice": "9002143249",
+  "balance": "113,419.58",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    56,
+    8,
+    "exact",
+    "DCU6770-866226066649249 K7402-3001 , K7405-4006, K7429-5002"
+   ]
+  ]
+ },
+ {
+  "line": "70",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066651815",
+  "invoice": "9002265820",
+  "balance": "35,899.20",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": []
+ },
+ {
+  "line": "71",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066704531",
+  "invoice": "9002265821",
+  "balance": "64,881.36",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": []
+ },
+ {
+  "line": "72",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066705538",
+  "invoice": "9001685412",
+  "balance": "68,445.64",
+  "invoice_date": "05/28/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    39,
+    8,
+    "exact",
+    "DCU6770-866226066705538"
+   ]
+  ]
+ },
+ {
+  "line": "73",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066715487",
+  "invoice": "9002143250",
+  "balance": "64,881.36",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    36,
+    8,
+    "exact",
+    "DCU6770-866226066715487, K7479, K6748"
+   ]
+  ]
+ },
+ {
+  "line": "74",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066724844",
+  "invoice": "9002187267",
+  "balance": "66,009.16",
+  "invoice_date": "11/04/2026",
+  "due_date": "01/02/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2242,
+    6,
+    "exact",
+    "DCU6770-866226066724844 , AP-HD74LC -2503159"
+   ]
+  ]
+ },
+ {
+  "line": "75",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066725239",
+  "invoice": "9002192093",
+  "balance": "66,009.16",
+  "invoice_date": "11/05/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    103,
+    8,
+    "exact",
+    "DCU6770-866226066725239"
+   ]
+  ]
+ },
+ {
+  "line": "76",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066726450",
+  "invoice": "9002072545",
+  "balance": "63,290.14",
+  "invoice_date": "09/29/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/29/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    34,
+    8,
+    "exact",
+    "DCU6770-866226066726450, K7870-6015, K7910-8001, K7875-5010"
+   ]
+  ]
+ },
+ {
+  "line": "77",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066726583",
+  "invoice": "9002192094",
+  "balance": "66,009.16",
+  "invoice_date": "11/05/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    102,
+    8,
+    "exact",
+    "DCU6770-866226066726583"
+   ]
+  ]
+ },
+ {
+  "line": "78",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226066767538",
+  "invoice": "9002279564",
+  "balance": "79,419.20",
+  "invoice_date": "12/07/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/07/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    47,
+    8,
+    "exact",
+    "DCU6770-866226066767538,"
+   ]
+  ]
+ },
+ {
+  "line": "79",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226067011845",
+  "invoice": "9001993984",
+  "balance": "79,197.30",
+  "invoice_date": "09/02/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/02/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    111,
+    8,
+    "exact",
+    "DCU6770-866226067011845, AP-HD80LC-2381589"
+   ]
+  ]
+ },
+ {
+  "line": "80",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226068444359",
+  "invoice": "9002187268",
+  "balance": "66,009.16",
+  "invoice_date": "11/04/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    99,
+    8,
+    "exact",
+    "DCU6770-866226068444359"
+   ]
+  ]
+ },
+ {
+  "line": "81",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226068470065",
+  "invoice": "9002187269",
+  "balance": "66,009.16",
+  "invoice_date": "11/04/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    98,
+    8,
+    "exact",
+    "DCU6770-866226068470065"
+   ]
+  ]
+ },
+ {
+  "line": "82",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226068475163",
+  "invoice": "9002324569",
+  "balance": "62,984.62",
+  "invoice_date": "12/22/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/22/2026",
+  "hits": []
+ },
+ {
+  "line": "83",
+  "page": "2",
+  "model": "DCU6770",
+  "serial": "866226068476880",
+  "invoice": "9002320916",
+  "balance": "35,899.20",
+  "invoice_date": "12/21/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/21/2026",
+  "hits": []
+ },
+ {
+  "line": "84",
+  "page": "2",
+  "model": "F2510",
+  "serial": "KBGKDCF0CT6B10261",
+  "invoice": "9001569779",
+  "balance": "23,383.90",
+  "invoice_date": "04/21/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    266,
+    5,
+    "exact",
+    "KBGKDCF0CT6B10261"
+   ]
+  ]
+ },
+ {
+  "line": "85",
+  "page": "2",
+  "model": "F2510",
+  "serial": "KBGKDCF0JT6B10260",
+  "invoice": "9001569780",
+  "balance": "23,383.90",
+  "invoice_date": "04/21/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    265,
+    5,
+    "exact",
+    "KBGKDCF0JT6B10260"
+   ]
+  ]
+ },
+ {
+  "line": "86",
+  "page": "2",
+  "model": "K008-5",
+  "serial": "KBCAZ05CJT3A11884",
+  "invoice": "9144590552",
+  "balance": "23,376.96",
+  "invoice_date": "09/28/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    3,
+    5,
+    "exact",
+    "KBCAZ05CJT3A11884"
+   ],
+   [
+    "Review log",
+    9,
+    6,
+    "exact",
+    "KBCAZ05CJT3A11884"
+   ],
+   [
+    "Review log",
+    9,
+    7,
+    "exact",
+    "Serials differ by one character: KBCAZ05CJT3A11884 (Sandy Equipment row 3, K008-5) vs KBCAZ05CJR3A11884 (Springville Equ"
+   ],
+   [
+    "Review log",
+    9,
+    15,
+    "exact",
+    "Serials differ by one character: KBCAZ05CJT3A11884 [Sandy Equipment row 3 (Sandy, Front Lot, K008-5, On Hand)] vs KBCAZ0"
+   ],
+   [
+    "Review log",
+    10,
+    7,
+    "exact",
+    "Serials differ by one character: KBCAZ05CJT3A11884 (Sandy Equipment row 3, K008-5) vs KBCAZ05CJR3A11884 (Springville Equ"
+   ],
+   [
+    "Review log",
+    10,
+    15,
+    "exact",
+    "Serials differ by one character: KBCAZ05CJT3A11884 (Sandy Equipment row 3, K008-5) vs KBCAZ05CJR3A11884 (Springville Equ"
+   ]
+  ]
+ },
+ {
+  "line": "87",
+  "page": "2",
+  "model": "KX018-4R1",
+  "serial": "KBCGF15CATZD48873",
+  "invoice": "9144590553",
+  "balance": "30,773.06",
+  "invoice_date": "09/28/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    8,
+    5,
+    "exact",
+    "KBCGF15CATZD48873"
+   ]
+  ]
+ },
+ {
+  "line": "88",
+  "page": "2",
+  "model": "KX018-4R1",
+  "serial": "KBCGF15CATZE48892",
+  "invoice": "9001945656",
+  "balance": "30,773.06",
+  "invoice_date": "08/18/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    7,
+    5,
+    "exact",
+    "KBCGF15CATZE48892"
+   ]
+  ]
+ },
+ {
+  "line": "89",
+  "page": "2",
+  "model": "KX018-4R1",
+  "serial": "KBCGF15CCTZG48919",
+  "invoice": "9002072542",
+  "balance": "30,773.06",
+  "invoice_date": "09/18/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    10,
+    5,
+    "exact",
+    "KBCGF15CCTZG48919"
+   ]
+  ]
+ },
+ {
+  "line": "90",
+  "page": "2",
+  "model": "KX018-4R1",
+  "serial": "KBCGF15CTTZF48918",
+  "invoice": "9002041721",
+  "balance": "30,773.06",
+  "invoice_date": "09/18/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/18/2026",
+  "hits": []
+ },
+ {
+  "line": "91",
+  "page": "2",
+  "model": "KX030-4R1",
+  "serial": "KBCGN12CKTZB42051",
+  "invoice": "9001555957",
+  "balance": "38,663.24",
+  "invoice_date": "04/16/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/16/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    15,
+    5,
+    "exact",
+    "KBCGN12CKTZB42051"
+   ]
+  ]
+ },
+ {
+  "line": "92",
+  "page": "2",
+  "model": "KX040-4R1A",
+  "serial": "KBCDZ15CHR3G55016",
+  "invoice": "9144558243",
+  "balance": "50,138.34",
+  "invoice_date": "04/09/2026",
+  "due_date": "05/25/2026",
+  "status": "AVAIL",
+  "status_changed": "01/04/2025",
+  "hits": [
+   [
+    "Sold Sheet ",
+    1663,
+    1,
+    "exact",
+    "KBCDZ15CHR3G55016"
+   ]
+  ]
+ },
+ {
+  "line": "93",
+  "page": "2",
+  "model": "KX040-5R1A",
+  "serial": "KBCDZ18CHT3F18502",
+  "invoice": "9002054275",
+  "balance": "56,352.10",
+  "invoice_date": "09/23/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    31,
+    5,
+    "exact",
+    "KBCDZ18CHT3F18502"
+   ]
+  ]
+ },
+ {
+  "line": "94",
+  "page": "2",
+  "model": "KX040-5R1A",
+  "serial": "KBCDZ18CKT3B16695",
+  "invoice": "9002045560",
+  "balance": "56,352.10",
+  "invoice_date": "09/21/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    30,
+    5,
+    "exact",
+    "KBCDZ18CKT3B16695"
+   ]
+  ]
+ },
+ {
+  "line": "95",
+  "page": "2",
+  "model": "KX040-5R1A",
+  "serial": "KBCDZ18CVT3D17355",
+  "invoice": "9002062890",
+  "balance": "56,352.10",
+  "invoice_date": "09/25/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    32,
+    5,
+    "exact",
+    "KBCDZ18CVT3D17355"
+   ]
+  ]
+ },
+ {
+  "line": "96",
+  "page": "2",
+  "model": "KX040-5R3A",
+  "serial": "KBCDZ18CCT3B16277",
+  "invoice": "9001606734",
+  "balance": "62,721.66",
+  "invoice_date": "05/01/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/01/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    22,
+    5,
+    "exact",
+    "KBCDZ18CCT3B16277"
+   ]
+  ]
+ },
+ {
+  "line": "97",
+  "page": "2",
+  "model": "KX040-5R3A",
+  "serial": "KBCDZ18CCT3B16439",
+  "invoice": "9001704235",
+  "balance": "62,721.66",
+  "invoice_date": "06/03/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/03/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    28,
+    5,
+    "exact",
+    "KBCDZ18CCT3B16439"
+   ]
+  ]
+ },
+ {
+  "line": "98",
+  "page": "2",
+  "model": "KX040-5R3A",
+  "serial": "KBCDZ18CET3F18520",
+  "invoice": "9002324569",
+  "balance": "62,984.62",
+  "invoice_date": "12/22/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/22/2026",
+  "hits": []
+ },
+ {
+  "line": "99",
+  "page": "2",
+  "model": "KX040-5R3A",
+  "serial": "KBCDZ18CKT3C16845",
+  "invoice": "9001718027",
+  "balance": "62,721.66",
+  "invoice_date": "06/08/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    29,
+    5,
+    "exact",
+    "KBCDZ18CKT3C16845"
+   ]
+  ]
+ },
+ {
+  "line": "100",
+  "page": "2",
+  "model": "KX040-5R3A",
+  "serial": "KBCDZ18CKT3D17500",
+  "invoice": "9002072544",
+  "balance": "63,290.14",
+  "invoice_date": "09/29/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/29/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    35,
+    5,
+    "exact",
+    "KBCDZ18CKT3D17500"
+   ]
+  ]
+ },
+ {
+  "line": "101",
+  "page": "2",
+  "model": "KX040-5R3A",
+  "serial": "KBCDZ18CLT3B16445",
+  "invoice": "9001628949",
+  "balance": "62,721.66",
+  "invoice_date": "05/08/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    23,
+    5,
+    "exact",
+    "KBCDZ18CLT3B16445"
+   ]
+  ]
+ },
+ {
+  "line": "102",
+  "page": "2",
+  "model": "KX040-5R3A",
+  "serial": "KBCDZ18CLT3D17469",
+  "invoice": "9002072545",
+  "balance": "63,290.14",
+  "invoice_date": "09/29/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/29/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    34,
+    5,
+    "exact",
+    "KBCDZ18CLT3D17469"
+   ]
+  ]
+ },
+ {
+  "line": "103",
+  "page": "2",
+  "model": "KX040-5R3A",
+  "serial": "KBCDZ18CTT3A16206",
+  "invoice": "9001606737",
+  "balance": "62,721.66",
+  "invoice_date": "05/01/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/01/2026",
+  "hits": [
+   [
+    "Springville Equipment",
+    20,
+    5,
+    "exact",
+    "KBCDZ18CTT3A16206"
+   ],
+   [
+    "Review log",
+    85,
+    6,
+    "exact",
+    "KBCDZ18CTT3A16206"
+   ]
+  ]
+ },
+ {
+  "line": "104",
+  "page": "2",
+  "model": "KX040-5R3A",
+  "serial": "KBCDZ18CTT3B16404",
+  "invoice": "9001628950",
+  "balance": "62,721.66",
+  "invoice_date": "05/08/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    24,
+    5,
+    "exact",
+    "KBCDZ18CTT3B16404"
+   ]
+  ]
+ },
+ {
+  "line": "105",
+  "page": "2",
+  "model": "KX040-5R3A",
+  "serial": "KBCDZ18CVT3D17467",
+  "invoice": "9002062897",
+  "balance": "63,290.14",
+  "invoice_date": "09/25/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    33,
+    5,
+    "exact",
+    "KBCDZ18CVT3D17467"
+   ]
+  ]
+ },
+ {
+  "line": "106",
+  "page": "2",
+  "model": "KX040-5R3AP",
+  "serial": "KBCDZ18CKT3G18820",
+  "invoice": "9002143250",
+  "balance": "64,881.36",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    36,
+    5,
+    "exact",
+    "KBCDZ18CKT3G18820"
+   ]
+  ]
+ },
+ {
+  "line": "107",
+  "page": "2",
+  "model": "KX040-5R3AP",
+  "serial": "KBCDZ18CLT3G18873",
+  "invoice": "9002265821",
+  "balance": "64,881.36",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    21,
+    5,
+    "exact",
+    "KBCDZ18CLT3G18873"
+   ]
+  ]
+ },
+ {
+  "line": "108",
+  "page": "2",
+  "model": "KX040-5R3T",
+  "serial": "KBCDZ18CES3L15414",
+  "invoice": "9001662543",
+  "balance": "66,677.10",
+  "invoice_date": "05/20/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/20/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    25,
+    5,
+    "exact",
+    "KBCDZ18CES3L15414"
+   ]
+  ]
+ },
+ {
+  "line": "109",
+  "page": "2",
+  "model": "KX040-5R3T",
+  "serial": "KBCDZ18CHT3A16007",
+  "invoice": "9001662544",
+  "balance": "66,677.10",
+  "invoice_date": "05/20/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/20/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    26,
+    5,
+    "exact",
+    "KBCDZ18CHT3A16007"
+   ]
+  ]
+ },
+ {
+  "line": "110",
+  "page": "2",
+  "model": "KX040-5R3T",
+  "serial": "KBCDZ18CTT3A15895",
+  "invoice": "9001676529",
+  "balance": "66,677.10",
+  "invoice_date": "05/26/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    27,
+    5,
+    "exact",
+    "KBCDZ18CTT3A15895"
+   ]
+  ]
+ },
+ {
+  "line": "111",
+  "page": "2",
+  "model": "KX057-5R3A",
+  "serial": "KBCDZ37CKT3C25400",
+  "invoice": "9001689807",
+  "balance": "77,664.52",
+  "invoice_date": "05/29/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/29/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    45,
+    5,
+    "exact",
+    "KBCDZ37CKT3C25400"
+   ]
+  ]
+ },
+ {
+  "line": "112",
+  "page": "2",
+  "model": "KX057-5R3A",
+  "serial": "KBCDZ37CPT3C25489",
+  "invoice": "9001689808",
+  "balance": "77,664.52",
+  "invoice_date": "05/29/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/29/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    46,
+    5,
+    "exact",
+    "KBCDZ37CPT3C25489"
+   ]
+  ]
+ },
+ {
+  "line": "113",
+  "page": "2",
+  "model": "KX057-5R3AP",
+  "serial": "KBCDZ37CET3J26745",
+  "invoice": "9002279564",
+  "balance": "79,419.20",
+  "invoice_date": "12/07/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/07/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    47,
+    5,
+    "exact",
+    "KBCDZ37CET3J26745"
+   ]
+  ]
+ },
+ {
+  "line": "114",
+  "page": "3",
+  "model": "KX080-5R3A",
+  "serial": "KBCDZ85CCT3B13756",
+  "invoice": "9001685410",
+  "balance": "113,419.58",
+  "invoice_date": "05/28/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    51,
+    5,
+    "exact",
+    "KBCDZ85CCT3B13756"
+   ]
+  ]
+ },
+ {
+  "line": "115",
+  "page": "3",
+  "model": "KX080-5R3A",
+  "serial": "KBCDZ85CCT3B13806",
+  "invoice": "9001784589",
+  "balance": "113,419.58",
+  "invoice_date": "06/26/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    55,
+    5,
+    "exact",
+    "KBCDZ85CCT3B13806"
+   ],
+   [
+    "Review log",
+    86,
+    6,
+    "exact",
+    "KBCDZ85CCT3B13806"
+   ]
+  ]
+ },
+ {
+  "line": "116",
+  "page": "3",
+  "model": "KX080-5R3A",
+  "serial": "KBCDZ85CET3B13741",
+  "invoice": "9001641135",
+  "balance": "113,419.58",
+  "invoice_date": "05/13/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/13/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    49,
+    5,
+    "exact",
+    "KBCDZ85CET3B13741"
+   ]
+  ]
+ },
+ {
+  "line": "117",
+  "page": "3",
+  "model": "KX080-5R3A",
+  "serial": "KBCDZ85CJT3D14126",
+  "invoice": "9002143249",
+  "balance": "113,419.58",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    56,
+    5,
+    "exact",
+    "KBCDZ85CJT3D14126"
+   ]
+  ]
+ },
+ {
+  "line": "118",
+  "page": "3",
+  "model": "KX080-5R3A",
+  "serial": "KBCDZ85CKT3C13862",
+  "invoice": "9001775027",
+  "balance": "113,419.58",
+  "invoice_date": "06/24/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/24/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    53,
+    5,
+    "exact",
+    "KBCDZ85CKT3C13862"
+   ]
+  ]
+ },
+ {
+  "line": "119",
+  "page": "3",
+  "model": "KX080-5R3A",
+  "serial": "KBCDZ85CLT3C13917",
+  "invoice": "9001685411",
+  "balance": "113,419.58",
+  "invoice_date": "05/28/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    52,
+    5,
+    "exact",
+    "KBCDZ85CLT3C13917"
+   ]
+  ]
+ },
+ {
+  "line": "120",
+  "page": "3",
+  "model": "KX080-5R3A",
+  "serial": "KBCDZ85CPT3C13861",
+  "invoice": "9001775026",
+  "balance": "113,419.58",
+  "invoice_date": "06/24/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/24/2026",
+  "hits": [
+   [
+    "Springville Equipment",
+    50,
+    5,
+    "exact",
+    "KBCDZ85CPT3C13861"
+   ]
+  ]
+ },
+ {
+  "line": "121",
+  "page": "3",
+  "model": "KX080-5R3A",
+  "serial": "KBCDZ85CTT3B13757",
+  "invoice": "9001645666",
+  "balance": "113,419.58",
+  "invoice_date": "05/14/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/14/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    50,
+    5,
+    "exact",
+    "KBCDZ85CTT3B13757"
+   ]
+  ]
+ },
+ {
+  "line": "122",
+  "page": "3",
+  "model": "KX080-5R3A",
+  "serial": "KBCDZ85CTT3B13807",
+  "invoice": "9001784590",
+  "balance": "113,419.58",
+  "invoice_date": "06/26/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    54,
+    5,
+    "exact",
+    "KBCDZ85CTT3B13807"
+   ]
+  ]
+ },
+ {
+  "line": "123",
+  "page": "3",
+  "model": "L3302HST-1",
+  "serial": "KBULVAHRPTGHF0468",
+  "invoice": "9002138615",
+  "balance": "21,613.24",
+  "invoice_date": "10/20/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/20/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    228,
+    5,
+    "exact",
+    "KBULVAHRPTGHF0468"
+   ]
+  ]
+ },
+ {
+  "line": "124",
+  "page": "3",
+  "model": "L3302HST-1",
+  "serial": "KBULVAHRTTGHF0467",
+  "invoice": "9002138613",
+  "balance": "21,613.24",
+  "invoice_date": "10/20/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/20/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    229,
+    5,
+    "exact",
+    "KBULVAHRTTGHF0467"
+   ]
+  ]
+ },
+ {
+  "line": "125",
+  "page": "3",
+  "model": "L3902HST-1",
+  "serial": "KBULVBHRKTGKF1593",
+  "invoice": "9002265814",
+  "balance": "23,549.98",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    235,
+    5,
+    "exact",
+    "KBULVBHRKTGKF1593"
+   ]
+  ]
+ },
+ {
+  "line": "126",
+  "page": "3",
+  "model": "L3902HST-1",
+  "serial": "KBULVBHRPTGKF1589",
+  "invoice": "9002265816",
+  "balance": "23,549.98",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    234,
+    5,
+    "exact",
+    "KBULVBHRPTGKF1589"
+   ]
+  ]
+ },
+ {
+  "line": "127",
+  "page": "3",
+  "model": "L3902HST-1",
+  "serial": "KBULVBHRTTGKF1557",
+  "invoice": "9002244300",
+  "balance": "23,545.18",
+  "invoice_date": "11/23/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    233,
+    5,
+    "exact",
+    "KBULVBHRTTGKF1557"
+   ]
+  ]
+ },
+ {
+  "line": "128",
+  "page": "3",
+  "model": "L3902HST-1",
+  "serial": "KBULVBHRTTGKF1607",
+  "invoice": "9002244298",
+  "balance": "23,545.18",
+  "invoice_date": "11/23/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    232,
+    5,
+    "exact",
+    "KBULVBHRTTGKF1607"
+   ]
+  ]
+ },
+ {
+  "line": "129",
+  "page": "3",
+  "model": "L4802HST",
+  "serial": "KBULMCHRATGJ17279",
+  "invoice": "9002134801",
+  "balance": "28,631.18",
+  "invoice_date": "10/19/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/19/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    238,
+    5,
+    "exact",
+    "KBULMCHRATGJ17279"
+   ]
+  ]
+ },
+ {
+  "line": "130",
+  "page": "3",
+  "model": "L6070PRMC-CWP",
+  "serial": "KBULSDHCPS8M10186",
+  "invoice": "9001680916",
+  "balance": "57,419.66",
+  "invoice_date": "05/27/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/27/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    244,
+    5,
+    "exact",
+    "KBULSDHCPS8M10186"
+   ]
+  ]
+ },
+ {
+  "line": "131",
+  "page": "3",
+  "model": "L6070PRMC-CWP",
+  "serial": "KBULSDHCPT8D10755",
+  "invoice": "9001676530",
+  "balance": "57,419.66",
+  "invoice_date": "05/26/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    243,
+    5,
+    "exact",
+    "KBULSDHCPT8D10755"
+   ]
+  ]
+ },
+ {
+  "line": "132",
+  "page": "3",
+  "model": "L6070PRMC-CWP",
+  "serial": "KBULSDHCPT8D10769",
+  "invoice": "9001676532",
+  "balance": "57,419.66",
+  "invoice_date": "05/26/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    242,
+    5,
+    "exact",
+    "KBULSDHCPT8D10769"
+   ]
+  ]
+ },
+ {
+  "line": "133",
+  "page": "3",
+  "model": "L6070PRMC-CWP",
+  "serial": "KBULSDHCTT8D10771",
+  "invoice": "9001680918",
+  "balance": "56,525.26",
+  "invoice_date": "05/27/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/27/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    245,
+    5,
+    "exact",
+    "KBULSDHCTT8D10771"
+   ]
+  ]
+ },
+ {
+  "line": "134",
+  "page": "3",
+  "model": "LA1056",
+  "serial": "A0079",
+  "invoice": "9001680917",
+  "balance": "6,386.95",
+  "invoice_date": "05/27/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/27/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    602,
+    5,
+    "exact",
+    "A0079"
+   ]
+  ]
+ },
+ {
+  "line": "135",
+  "page": "3",
+  "model": "LA1056",
+  "serial": "A0087",
+  "invoice": "9001676533",
+  "balance": "6,386.95",
+  "invoice_date": "05/26/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    242,
+    8,
+    "exact",
+    "LA1056-A0087, L2290-A1399"
+   ]
+  ]
+ },
+ {
+  "line": "136",
+  "page": "3",
+  "model": "LA1056",
+  "serial": "A0131",
+  "invoice": "9001680919",
+  "balance": "6,386.95",
+  "invoice_date": "05/27/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/27/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    245,
+    8,
+    "exact",
+    "LA1056-A0131, L2290-A3227"
+   ]
+  ]
+ },
+ {
+  "line": "137",
+  "page": "3",
+  "model": "LA1056",
+  "serial": "A0257",
+  "invoice": "9001676531",
+  "balance": "6,386.95",
+  "invoice_date": "05/26/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    243,
+    8,
+    "exact",
+    "LA1056-A0257, L2235A-K8735"
+   ]
+  ]
+ },
+ {
+  "line": "138",
+  "page": "3",
+  "model": "LA1065A",
+  "serial": "G1530",
+  "invoice": "9001565558",
+  "balance": "6,538.95",
+  "invoice_date": "04/20/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/20/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    257,
+    8,
+    "exact",
+    "L2163-H1214, LA1065-G1530, L2236-H1214"
+   ]
+  ]
+ },
+ {
+  "line": "139",
+  "page": "3",
+  "model": "LA1065A",
+  "serial": "G3656",
+  "invoice": "9001555956",
+  "balance": "6,538.95",
+  "invoice_date": "04/16/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/16/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    251,
+    8,
+    "exact",
+    "LA1065A-G3656, L2236-H4763"
+   ]
+  ]
+ },
+ {
+  "line": "140",
+  "page": "3",
+  "model": "LA1065A",
+  "serial": "G4858",
+  "invoice": "9001756380",
+  "balance": "6,538.95",
+  "invoice_date": "06/18/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    253,
+    8,
+    "exact",
+    "L2236-H4236, LA1065-G4858"
+   ]
+  ]
+ },
+ {
+  "line": "141",
+  "page": "3",
+  "model": "LA1065A",
+  "serial": "G4957",
+  "invoice": "9001756378",
+  "balance": "6,538.95",
+  "invoice_date": "06/18/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/18/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    604,
+    5,
+    "exact",
+    "G4957"
+   ]
+  ]
+ },
+ {
+  "line": "142",
+  "page": "3",
+  "model": "LA1065A",
+  "serial": "G4958",
+  "invoice": "9001756382",
+  "balance": "6,538.95",
+  "invoice_date": "06/18/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    256,
+    8,
+    "exact",
+    "L2236-H4237,  LA1065-G4958"
+   ]
+  ]
+ },
+ {
+  "line": "143",
+  "page": "3",
+  "model": "LA1065A",
+  "serial": "G4972",
+  "invoice": "9001945655",
+  "balance": "7,935.35",
+  "invoice_date": "08/18/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    259,
+    8,
+    "exact",
+    "LA1065A-G4972, MX2132, L2296-F9743, MX2140, MX6801"
+   ]
+  ]
+ },
+ {
+  "line": "144",
+  "page": "3",
+  "model": "LA1065A",
+  "serial": "G5392",
+  "invoice": "9001827172",
+  "balance": "7,238.95",
+  "invoice_date": "07/10/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/10/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    605,
+    5,
+    "exact",
+    "G5392"
+   ]
+  ]
+ },
+ {
+  "line": "145",
+  "page": "3",
+  "model": "LA1154A",
+  "serial": "F3336",
+  "invoice": "9001898313",
+  "balance": "8,171.35",
+  "invoice_date": "08/03/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/03/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    247,
+    8,
+    "exact",
+    "LA1154A-F3336, M7996 - , M1815 - E2059"
+   ]
+  ]
+ },
+ {
+  "line": "146",
+  "page": "3",
+  "model": "LA1154A",
+  "serial": "F3352",
+  "invoice": "9001871057",
+  "balance": "8,845.75",
+  "invoice_date": "07/24/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/24/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    261,
+    8,
+    "exact",
+    "LA1154- F3352, M1815 - E2060"
+   ]
+  ]
+ },
+ {
+  "line": "147",
+  "page": "3",
+  "model": "LA344S",
+  "serial": "J4598",
+  "invoice": "9001884504",
+  "balance": "3,958.95",
+  "invoice_date": "07/29/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/29/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    581,
+    5,
+    "exact",
+    "J4598"
+   ]
+  ]
+ },
+ {
+  "line": "148",
+  "page": "3",
+  "model": "LA435",
+  "serial": "F4475",
+  "invoice": "9144596939",
+  "balance": "4,768.55",
+  "invoice_date": "11/19/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/29/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    582,
+    5,
+    "exact",
+    "F4475"
+   ]
+  ]
+ },
+ {
+  "line": "149",
+  "page": "3",
+  "model": "LA526",
+  "serial": "H0689",
+  "invoice": "9002138614",
+  "balance": "6,187.75",
+  "invoice_date": "10/20/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/20/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    583,
+    5,
+    "exact",
+    "H0689"
+   ]
+  ]
+ },
+ {
+  "line": "150",
+  "page": "3",
+  "model": "LA526",
+  "serial": "H0760",
+  "invoice": "9002138616",
+  "balance": "6,187.75",
+  "invoice_date": "10/20/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/20/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    228,
+    8,
+    "exact",
+    "L2248-F3330, LA526-H0760"
+   ]
+  ]
+ },
+ {
+  "line": "151",
+  "page": "3",
+  "model": "LA526",
+  "serial": "H2388",
+  "invoice": "9002265815",
+  "balance": "6,187.75",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    586,
+    5,
+    "exact",
+    "H2388"
+   ]
+  ]
+ },
+ {
+  "line": "152",
+  "page": "3",
+  "model": "LA526",
+  "serial": "H2389",
+  "invoice": "9002265817",
+  "balance": "6,187.75",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    587,
+    5,
+    "exact",
+    "H2389"
+   ]
+  ]
+ },
+ {
+  "line": "153",
+  "page": "3",
+  "model": "LA526",
+  "serial": "H3340",
+  "invoice": "9002244299",
+  "balance": "6,187.75",
+  "invoice_date": "11/23/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/23/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    584,
+    5,
+    "exact",
+    "H3340"
+   ]
+  ]
+ },
+ {
+  "line": "154",
+  "page": "3",
+  "model": "LA526",
+  "serial": "H3377",
+  "invoice": "9002244301",
+  "balance": "6,187.75",
+  "invoice_date": "11/23/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/23/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    585,
+    5,
+    "exact",
+    "H3377"
+   ]
+  ]
+ },
+ {
+  "line": "155",
+  "page": "3",
+  "model": "LA535",
+  "serial": "F2638",
+  "invoice": "9144578871",
+  "balance": "5,044.55",
+  "invoice_date": "07/22/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/08/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    589,
+    5,
+    "exact",
+    "F2638"
+   ],
+   [
+    "Sandy Loose Attachments",
+    595,
+    5,
+    "exact",
+    "F2638"
+   ]
+  ]
+ },
+ {
+  "line": "156",
+  "page": "3",
+  "model": "LA535",
+  "serial": "F2976",
+  "invoice": "9001737710",
+  "balance": "5,044.55",
+  "invoice_date": "06/12/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/12/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    588,
+    5,
+    "exact",
+    "F2976"
+   ],
+   [
+    "Sandy Loose Attachments",
+    594,
+    5,
+    "exact",
+    "F2976"
+   ]
+  ]
+ },
+ {
+  "line": "157",
+  "page": "3",
+  "model": "LA535",
+  "serial": "F3373",
+  "invoice": "9001857202",
+  "balance": "5,115.75",
+  "invoice_date": "07/21/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/21/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    590,
+    5,
+    "exact",
+    "F3373"
+   ],
+   [
+    "Sandy Loose Attachments",
+    596,
+    5,
+    "exact",
+    "F3373"
+   ]
+  ]
+ },
+ {
+  "line": "158",
+  "page": "3",
+  "model": "LA535",
+  "serial": "F3378",
+  "invoice": "9001857204",
+  "balance": "5,115.75",
+  "invoice_date": "07/21/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/21/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    591,
+    5,
+    "exact",
+    "F3378"
+   ],
+   [
+    "Sandy Loose Attachments",
+    597,
+    5,
+    "exact",
+    "F3378"
+   ]
+  ]
+ },
+ {
+  "line": "159",
+  "page": "3",
+  "model": "LA535",
+  "serial": "F4983",
+  "invoice": "9002265819",
+  "balance": "5,115.75",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": [
+   [
+    "St. George Equipment",
+    112,
+    8,
+    "exact",
+    "LA535-F4983, BB1260-2568417"
+   ]
+  ]
+ },
+ {
+  "line": "160",
+  "page": "3",
+  "model": "LA545",
+  "serial": "B1001",
+  "invoice": "9001543244",
+  "balance": "4,953.35",
+  "invoice_date": "04/13/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/13/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    221,
+    8,
+    "exact",
+    "LA545-B1001, B2372-E8445"
+   ]
+  ]
+ },
+ {
+  "line": "161",
+  "page": "3",
+  "model": "LA545",
+  "serial": "B1526",
+  "invoice": "9001827174",
+  "balance": "5,194.15",
+  "invoice_date": "07/10/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/10/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    598,
+    5,
+    "exact",
+    "B1526"
+   ]
+  ]
+ },
+ {
+  "line": "162",
+  "page": "3",
+  "model": "LA545",
+  "serial": "B1561",
+  "invoice": "9001789102",
+  "balance": "5,194.15",
+  "invoice_date": "06/29/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/29/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    592,
+    5,
+    "exact",
+    "B1561"
+   ],
+   [
+    "Sandy Loose Attachments",
+    599,
+    5,
+    "exact",
+    "B1561"
+   ]
+  ]
+ },
+ {
+  "line": "163",
+  "page": "3",
+  "model": "LA766",
+  "serial": "B1464",
+  "invoice": "9002134802",
+  "balance": "6,838.15",
+  "invoice_date": "10/19/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/19/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    238,
+    8,
+    "exact",
+    "LA766-B1464, L2296-F9384"
+   ]
+  ]
+ },
+ {
+  "line": "164",
+  "page": "3",
+  "model": "LX2620HSD",
+  "serial": "KBUBFAHRPT1H21925",
+  "invoice": "9002265818",
+  "balance": "18,512.58",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": []
+ },
+ {
+  "line": "165",
+  "page": "3",
+  "model": "LX2620HSDC",
+  "serial": "KBUBFAHCHT1D20493",
+  "invoice": "9001737709",
+  "balance": "26,572.42",
+  "invoice_date": "06/12/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/12/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    217,
+    5,
+    "exact",
+    "KBUBFAHCHT1D20493"
+   ]
+  ]
+ },
+ {
+  "line": "166",
+  "page": "3",
+  "model": "LX2620HSDC",
+  "serial": "KBUBFAHCJT1D20423",
+  "invoice": "9001857203",
+  "balance": "26,572.42",
+  "invoice_date": "07/21/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    218,
+    5,
+    "exact",
+    "KBUBFAHCJT1D20423"
+   ]
+  ]
+ },
+ {
+  "line": "167",
+  "page": "3",
+  "model": "LX2620HSDC",
+  "serial": "KBUBFAHCLT1D20427",
+  "invoice": "9001857201",
+  "balance": "26,572.42",
+  "invoice_date": "07/21/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    219,
+    5,
+    "exact",
+    "KBUBFAHCLT1D20427"
+   ]
+  ]
+ },
+ {
+  "line": "168",
+  "page": "3",
+  "model": "LX3520HSDC",
+  "serial": "KBUBDAHCLT1B13137",
+  "invoice": "9001543242",
+  "balance": "30,957.58",
+  "invoice_date": "04/13/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/13/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    221,
+    5,
+    "exact",
+    "KBUBDAHCLT1B13137"
+   ]
+  ]
+ },
+ {
+  "line": "169",
+  "page": "3",
+  "model": "LX3520HSDC",
+  "serial": "KBUBDAHCLT1B13140",
+  "invoice": "9001543243",
+  "balance": "30,957.58",
+  "invoice_date": "04/13/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/13/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    222,
+    5,
+    "exact",
+    "KBUBDAHCLT1B13140"
+   ]
+  ]
+ },
+ {
+  "line": "170",
+  "page": "3",
+  "model": "LX4020HSDC",
+  "serial": "KBUBDBHCTS1K12211",
+  "invoice": "9001827173",
+  "balance": "35,554.12",
+  "invoice_date": "07/10/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/10/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    224,
+    5,
+    "exact",
+    "KBUBDBHCTS1K12211"
+   ]
+  ]
+ },
+ {
+  "line": "171",
+  "page": "3",
+  "model": "M4D-071HDC12",
+  "serial": "KBUM3CDCCS8G18537",
+  "invoice": "9001871056",
+  "balance": "54,998.94",
+  "invoice_date": "07/24/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/24/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    261,
+    5,
+    "exact",
+    "KBUM3CDCCS8G18537"
+   ]
+  ]
+ },
+ {
+  "line": "172",
+  "page": "3",
+  "model": "M7060HDC12",
+  "serial": "KBUMFCDCJT8DA7345",
+  "invoice": "9001898312",
+  "balance": "48,903.54",
+  "invoice_date": "08/03/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/03/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    247,
+    5,
+    "exact",
+    "KBUMFCDCJT8DA7345"
+   ]
+  ]
+ },
+ {
+  "line": "173",
+  "page": "3",
+  "model": "MX5400HSTC",
+  "serial": "KBUL3BHCAT8C39985",
+  "invoice": "9001756377",
+  "balance": "40,121.62",
+  "invoice_date": "06/18/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    252,
+    5,
+    "exact",
+    "KBUL3BHCAT8C39985"
+   ]
+  ]
+ },
+ {
+  "line": "174",
+  "page": "4",
+  "model": "MX5400HSTC",
+  "serial": "KBUL3BHCPT8D40307",
+  "invoice": "9001756379",
+  "balance": "40,121.62",
+  "invoice_date": "06/18/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    253,
+    5,
+    "exact",
+    "KBUL3BHCPT8D40307"
+   ]
+  ]
+ },
+ {
+  "line": "175",
+  "page": "4",
+  "model": "MX5400HSTC",
+  "serial": "KBUL3BHCTT8C39850",
+  "invoice": "9001565557",
+  "balance": "40,121.62",
+  "invoice_date": "04/20/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/20/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    251,
+    5,
+    "exact",
+    "KBUL3BHCTT8C39850"
+   ]
+  ]
+ },
+ {
+  "line": "176",
+  "page": "4",
+  "model": "MX6000HST",
+  "serial": "KBUL3CHRHT8E32411",
+  "invoice": "9001827171",
+  "balance": "33,979.36",
+  "invoice_date": "07/10/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/10/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    257,
+    5,
+    "exact",
+    "KBUL3CHRHT8E32411"
+   ]
+  ]
+ },
+ {
+  "line": "177",
+  "page": "4",
+  "model": "MX6000HSTC",
+  "serial": "KBUL3CHCJS8K30992",
+  "invoice": "9001756381",
+  "balance": "42,235.36",
+  "invoice_date": "06/18/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    256,
+    5,
+    "exact",
+    "KBUL3CHCJS8K30992"
+   ]
+  ]
+ },
+ {
+  "line": "178",
+  "page": "4",
+  "model": "MX6000HSTC",
+  "serial": "KBUL3CHCTT8C32144",
+  "invoice": "9001945654",
+  "balance": "42,699.56",
+  "invoice_date": "08/18/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    259,
+    5,
+    "exact",
+    "KBUL3CHCTT8C32144"
+   ]
+  ]
+ },
+ {
+  "line": "179",
+  "page": "4",
+  "model": "RCK72R-F36",
+  "serial": "14474",
+  "invoice": "9144564958",
+  "balance": "4,399.44",
+  "invoice_date": "05/13/2026",
+  "due_date": "09/25/2026",
+  "status": "AVAIL",
+  "status_changed": "04/23/2025",
+  "hits": [
+   [
+    "Sold Sheet ",
+    1949,
+    1,
+    "exact",
+    "mower deck: 14474"
+   ]
+  ]
+ },
+ {
+  "line": "180",
+  "page": "4",
+  "model": "RTV520-H",
+  "serial": "A5KA1DGACTG032559",
+  "invoice": "9002143256",
+  "balance": "12,001.77",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2148,
+    1,
+    "exact",
+    "A5KA1DGACTG032559"
+   ]
+  ]
+ },
+ {
+  "line": "181",
+  "page": "4",
+  "model": "RTVX2-SKLH-1",
+  "serial": "A5KP1HDBHTG025812",
+  "invoice": "9001993986",
+  "balance": "17,785.05",
+  "invoice_date": "09/02/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/02/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    127,
+    5,
+    "exact",
+    "A5KP1HDBHTG025812"
+   ]
+  ]
+ },
+ {
+  "line": "182",
+  "page": "4",
+  "model": "RTVX2-SKLH-1",
+  "serial": "A5KP1HDBJTG026189",
+  "invoice": "9001993989",
+  "balance": "17,785.05",
+  "invoice_date": "09/02/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/02/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2239,
+    5,
+    "exact",
+    "A5KP1HDBJTG026189"
+   ]
+  ]
+ },
+ {
+  "line": "183",
+  "page": "4",
+  "model": "RTVX2-SKLH-1",
+  "serial": "A5KP1HDBKTG026174",
+  "invoice": "9001993988",
+  "balance": "17,785.05",
+  "invoice_date": "09/02/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/02/2026",
+  "hits": [
+   [
+    "St. George Equipment",
+    94,
+    5,
+    "exact",
+    "A5KP1HDBKTG026174"
+   ]
+  ]
+ },
+ {
+  "line": "184",
+  "page": "4",
+  "model": "RTVX2-SKLH-1",
+  "serial": "A5KP1HDBLTG026182",
+  "invoice": "9001993987",
+  "balance": "17,785.05",
+  "invoice_date": "09/02/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/02/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    126,
+    5,
+    "exact",
+    "A5KP1HDBLTG026182"
+   ]
+  ]
+ },
+ {
+  "line": "185",
+  "page": "4",
+  "model": "RTVX2C-PKLH-1",
+  "serial": "A5KC2HDBETG020915",
+  "invoice": "9001592873",
+  "balance": "26,680.20",
+  "invoice_date": "04/28/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    131,
+    5,
+    "exact",
+    "A5KC2HDBETG020915"
+   ]
+  ]
+ },
+ {
+  "line": "186",
+  "page": "4",
+  "model": "RTVX2C-PKLH-1",
+  "serial": "A5KC2HDBETG021224",
+  "invoice": "9001592872",
+  "balance": "26,680.20",
+  "invoice_date": "04/28/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    129,
+    5,
+    "exact",
+    "A5KC2HDBETG021224"
+   ]
+  ]
+ },
+ {
+  "line": "187",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBATG023812",
+  "invoice": "9001866458",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    157,
+    5,
+    "exact",
+    "A5KC2HDBATG023812"
+   ]
+  ]
+ },
+ {
+  "line": "188",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBATG023955",
+  "invoice": "9001857209",
+  "balance": "26,195.40",
+  "invoice_date": "07/21/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    140,
+    5,
+    "exact",
+    "A5KC2HDBATG023955"
+   ]
+  ]
+ },
+ {
+  "line": "189",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG021290",
+  "invoice": "9001722855",
+  "balance": "26,195.40",
+  "invoice_date": "06/09/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/09/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    136,
+    5,
+    "exact",
+    "A5KC2HDBCTG021290"
+   ]
+  ]
+ },
+ {
+  "line": "190",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG023833",
+  "invoice": "9001866452",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    153,
+    5,
+    "exact",
+    "A5KC2HDBCTG023833"
+   ]
+  ]
+ },
+ {
+  "line": "191",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG023847",
+  "invoice": "9001861693",
+  "balance": "26,195.40",
+  "invoice_date": "07/22/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/22/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    161,
+    5,
+    "exact",
+    "A5KC2HDBCTG023847"
+   ]
+  ]
+ },
+ {
+  "line": "192",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG023850",
+  "invoice": "9001866455",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    162,
+    5,
+    "exact",
+    "A5KC2HDBCTG023850"
+   ]
+  ]
+ },
+ {
+  "line": "193",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG023855",
+  "invoice": "9001866451",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    151,
+    5,
+    "exact",
+    "A5KC2HDBCTG023855"
+   ]
+  ]
+ },
+ {
+  "line": "194",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG023864",
+  "invoice": "9001866456",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    154,
+    5,
+    "exact",
+    "A5KC2HDBCTG023864"
+   ]
+  ]
+ },
+ {
+  "line": "195",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG023900",
+  "invoice": "9001866460",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    156,
+    5,
+    "exact",
+    "A5KC2HDBCTG023900"
+   ]
+  ]
+ },
+ {
+  "line": "196",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG024004",
+  "invoice": "9001857211",
+  "balance": "26,195.40",
+  "invoice_date": "07/21/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    143,
+    5,
+    "exact",
+    "A5KC2HDBCTG024004"
+   ]
+  ]
+ },
+ {
+  "line": "197",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG024021",
+  "invoice": "9001866457",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    149,
+    5,
+    "exact",
+    "A5KC2HDBCTG024021"
+   ]
+  ]
+ },
+ {
+  "line": "198",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG024027",
+  "invoice": "9001861695",
+  "balance": "26,195.40",
+  "invoice_date": "07/22/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/22/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    160,
+    5,
+    "exact",
+    "A5KC2HDBCTG024027"
+   ]
+  ]
+ },
+ {
+  "line": "199",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG024049",
+  "invoice": "9001861694",
+  "balance": "26,195.40",
+  "invoice_date": "07/22/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/22/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    159,
+    5,
+    "exact",
+    "A5KC2HDBCTG024049"
+   ]
+  ]
+ },
+ {
+  "line": "200",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG024276",
+  "invoice": "9001884501",
+  "balance": "26,195.40",
+  "invoice_date": "07/29/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/29/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    164,
+    5,
+    "exact",
+    "A5KC2HDBCTG024276"
+   ]
+  ]
+ },
+ {
+  "line": "201",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG027249",
+  "invoice": "9002320915",
+  "balance": "26,195.40",
+  "invoice_date": "12/21/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/21/2026",
+  "hits": []
+ },
+ {
+  "line": "202",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBCTG027498",
+  "invoice": "9002265823",
+  "balance": "26,195.40",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    168,
+    5,
+    "exact",
+    "A5KC2HDBCTG027498"
+   ]
+  ]
+ },
+ {
+  "line": "203",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBETG022731",
+  "invoice": "9001689805",
+  "balance": "26,195.40",
+  "invoice_date": "05/29/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/29/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    132,
+    5,
+    "exact",
+    "A5KC2HDBETG022731"
+   ]
+  ]
+ },
+ {
+  "line": "204",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBETG024009",
+  "invoice": "9001866454",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    145,
+    5,
+    "exact",
+    "A5KC2HDBETG024009"
+   ]
+  ]
+ },
+ {
+  "line": "205",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBETG027203",
+  "invoice": "9002261666",
+  "balance": "26,195.40",
+  "invoice_date": "12/01/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/30/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    167,
+    5,
+    "exact",
+    "A5KC2HDBETG027203"
+   ]
+  ]
+ },
+ {
+  "line": "206",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBETG027248",
+  "invoice": "9002265822",
+  "balance": "26,195.40",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    169,
+    5,
+    "exact",
+    "A5KC2HDBETG027248"
+   ]
+  ]
+ },
+ {
+  "line": "207",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBHTG023120",
+  "invoice": "9001761689",
+  "balance": "26,195.40",
+  "invoice_date": "06/19/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/19/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    138,
+    5,
+    "exact",
+    "A5KC2HDBHTG023120"
+   ]
+  ]
+ },
+ {
+  "line": "208",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBHTG024283",
+  "invoice": "9001884502",
+  "balance": "26,195.40",
+  "invoice_date": "07/29/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/29/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    163,
+    5,
+    "exact",
+    "A5KC2HDBHTG024283"
+   ]
+  ]
+ },
+ {
+  "line": "209",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBHTG027197",
+  "invoice": "9002261665",
+  "balance": "26,195.40",
+  "invoice_date": "12/01/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    166,
+    5,
+    "exact",
+    "A5KC2HDBHTG027197"
+   ]
+  ]
+ },
+ {
+  "line": "210",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBJTG023840",
+  "invoice": "9001866449",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    150,
+    5,
+    "exact",
+    "A5KC2HDBJTG023840"
+   ]
+  ]
+ },
+ {
+  "line": "211",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBJTG023983",
+  "invoice": "9001861692",
+  "balance": "26,195.40",
+  "invoice_date": "07/22/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/22/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    165,
+    5,
+    "exact",
+    "A5KC2HDBJTG023983"
+   ],
+   [
+    "Review log",
+    73,
+    6,
+    "exact",
+    "A5KC2HDBJTG023983"
+   ]
+  ]
+ },
+ {
+  "line": "212",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBJTG024003",
+  "invoice": "9001857210",
+  "balance": "26,195.40",
+  "invoice_date": "07/21/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    141,
+    5,
+    "exact",
+    "A5KC2HDBJTG024003"
+   ]
+  ]
+ },
+ {
+  "line": "213",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBJTG024020",
+  "invoice": "9001866450",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    152,
+    5,
+    "exact",
+    "A5KC2HDBJTG024020"
+   ]
+  ]
+ },
+ {
+  "line": "214",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBJTG027306",
+  "invoice": "9002301260",
+  "balance": "26,195.40",
+  "invoice_date": "12/14/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/14/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    172,
+    5,
+    "exact",
+    "A5KC2HDBJTG027306"
+   ]
+  ]
+ },
+ {
+  "line": "215",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBJTG027435",
+  "invoice": "9002317142",
+  "balance": "26,195.40",
+  "invoice_date": "12/18/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    175,
+    5,
+    "exact",
+    "A5KC2HDBJTG027435"
+   ]
+  ]
+ },
+ {
+  "line": "216",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBJTG027628",
+  "invoice": "9002324571",
+  "balance": "26,195.40",
+  "invoice_date": "12/22/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/22/2026",
+  "hits": []
+ },
+ {
+  "line": "217",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBKTG027434",
+  "invoice": "9002317143",
+  "balance": "26,195.40",
+  "invoice_date": "12/18/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    176,
+    5,
+    "exact",
+    "A5KC2HDBKTG027434"
+   ]
+  ]
+ },
+ {
+  "line": "218",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBKTG027563",
+  "invoice": "9002317145",
+  "balance": "26,195.40",
+  "invoice_date": "12/18/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    178,
+    5,
+    "exact",
+    "A5KC2HDBKTG027563"
+   ]
+  ]
+ },
+ {
+  "line": "219",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBKTG027627",
+  "invoice": "9002324570",
+  "balance": "26,195.40",
+  "invoice_date": "12/22/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/22/2026",
+  "hits": []
+ },
+ {
+  "line": "220",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBKTG027689",
+  "invoice": "9002320918",
+  "balance": "26,195.40",
+  "invoice_date": "12/21/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/21/2026",
+  "hits": []
+ },
+ {
+  "line": "221",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBKTG027692",
+  "invoice": "9002301259",
+  "balance": "26,195.40",
+  "invoice_date": "12/14/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/14/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    171,
+    5,
+    "exact",
+    "A5KC2HDBKTG027692"
+   ]
+  ]
+ },
+ {
+  "line": "222",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBLTG021978",
+  "invoice": "9001722857",
+  "balance": "26,195.40",
+  "invoice_date": "06/09/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/09/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    135,
+    5,
+    "exact",
+    "A5KC2HDBLTG021978"
+   ]
+  ]
+ },
+ {
+  "line": "223",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBLTG023861",
+  "invoice": "9001866459",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    155,
+    5,
+    "exact",
+    "A5KC2HDBLTG023861"
+   ]
+  ]
+ },
+ {
+  "line": "224",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBLTG023956",
+  "invoice": "9001866447",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    148,
+    5,
+    "exact",
+    "A5KC2HDBLTG023956"
+   ]
+  ]
+ },
+ {
+  "line": "225",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBPTG021292",
+  "invoice": "9001722853",
+  "balance": "26,195.40",
+  "invoice_date": "06/09/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/09/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    133,
+    5,
+    "exact",
+    "A5KC2HDBPTG021292"
+   ]
+  ]
+ },
+ {
+  "line": "226",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBPTG023849",
+  "invoice": "9001861696",
+  "balance": "26,195.40",
+  "invoice_date": "07/22/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/22/2026",
+  "hits": [
+   [
+    "Springville Equipment",
+    120,
+    5,
+    "exact",
+    "A5KC2HDBPTG023849"
+   ]
+  ]
+ },
+ {
+  "line": "227",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBPTG023995",
+  "invoice": "9001866448",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    146,
+    5,
+    "exact",
+    "A5KC2HDBPTG023995"
+   ]
+  ]
+ },
+ {
+  "line": "228",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBPTG027187",
+  "invoice": "9002274968",
+  "balance": "26,195.40",
+  "invoice_date": "12/04/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    130,
+    5,
+    "exact",
+    "A5KC2HDBPTG027187"
+   ]
+  ]
+ },
+ {
+  "line": "229",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBPTG027433",
+  "invoice": "9002309442",
+  "balance": "26,195.40",
+  "invoice_date": "12/16/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/16/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    174,
+    5,
+    "exact",
+    "A5KC2HDBPTG027433"
+   ]
+  ]
+ },
+ {
+  "line": "230",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBPTG027562",
+  "invoice": "9002305244",
+  "balance": "26,195.40",
+  "invoice_date": "12/15/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/15/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    173,
+    5,
+    "exact",
+    "A5KC2HDBPTG027562"
+   ]
+  ]
+ },
+ {
+  "line": "231",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBPTG027691",
+  "invoice": "9002317144",
+  "balance": "26,195.40",
+  "invoice_date": "12/18/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    177,
+    5,
+    "exact",
+    "A5KC2HDBPTG027691"
+   ]
+  ]
+ },
+ {
+  "line": "232",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBTTG027205",
+  "invoice": "9002324568",
+  "balance": "26,195.40",
+  "invoice_date": "12/22/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/22/2026",
+  "hits": []
+ },
+ {
+  "line": "233",
+  "page": "4",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBTTG027690",
+  "invoice": "9002320917",
+  "balance": "26,195.40",
+  "invoice_date": "12/21/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/21/2026",
+  "hits": []
+ },
+ {
+  "line": "234",
+  "page": "5",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBVTG021900",
+  "invoice": "9001722854",
+  "balance": "26,195.40",
+  "invoice_date": "06/09/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/09/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    137,
+    5,
+    "exact",
+    "A5KC2HDBVTG021900"
+   ]
+  ]
+ },
+ {
+  "line": "235",
+  "page": "5",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBVTG023338",
+  "invoice": "9001761690",
+  "balance": "26,195.40",
+  "invoice_date": "06/19/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/19/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    139,
+    5,
+    "exact",
+    "A5KC2HDBVTG023338"
+   ]
+  ]
+ },
+ {
+  "line": "236",
+  "page": "5",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBVTG023842",
+  "invoice": "9001866461",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    158,
+    5,
+    "exact",
+    "A5KC2HDBVTG023842"
+   ]
+  ]
+ },
+ {
+  "line": "237",
+  "page": "5",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBVTG023856",
+  "invoice": "9001866453",
+  "balance": "26,195.40",
+  "invoice_date": "07/23/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    147,
+    5,
+    "exact",
+    "A5KC2HDBVTG023856"
+   ]
+  ]
+ },
+ {
+  "line": "238",
+  "page": "5",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBVTG024005",
+  "invoice": "9001857207",
+  "balance": "26,195.40",
+  "invoice_date": "07/21/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    142,
+    5,
+    "exact",
+    "A5KC2HDBVTG024005"
+   ]
+  ]
+ },
+ {
+  "line": "239",
+  "page": "5",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBVTG024053",
+  "invoice": "9001857208",
+  "balance": "26,195.40",
+  "invoice_date": "07/21/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    144,
+    5,
+    "exact",
+    "A5KC2HDBVTG024053"
+   ]
+  ]
+ },
+ {
+  "line": "240",
+  "page": "5",
+  "model": "RTVX2C-SKLH-1",
+  "serial": "A5KC2HDBVTG027499",
+  "invoice": "9002297289",
+  "balance": "26,195.40",
+  "invoice_date": "12/11/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/11/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    170,
+    5,
+    "exact",
+    "A5KC2HDBVTG027499"
+   ]
+  ]
+ },
+ {
+  "line": "241",
+  "page": "5",
+  "model": "RTVX2L-SKLH-1",
+  "serial": "A5KN2GDBCTG011417",
+  "invoice": "9001898314",
+  "balance": "20,539.40",
+  "invoice_date": "08/03/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/03/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    124,
+    5,
+    "exact",
+    "A5KN2GDBCTG011417"
+   ]
+  ]
+ },
+ {
+  "line": "242",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBATG025709",
+  "invoice": "9002283074",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    187,
+    5,
+    "exact",
+    "A5KD2HDBATG025709"
+   ]
+  ]
+ },
+ {
+  "line": "243",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBCTG024839",
+  "invoice": "9002214987",
+  "balance": "19,805.05",
+  "invoice_date": "11/12/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/12/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    184,
+    5,
+    "exact",
+    "A5KD2HDBCTG024839"
+   ]
+  ]
+ },
+ {
+  "line": "244",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBCTG025568",
+  "invoice": "9002283070",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    195,
+    5,
+    "exact",
+    "A5KD2HDBCTG025568"
+   ]
+  ]
+ },
+ {
+  "line": "245",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBCTG025571",
+  "invoice": "9002283081",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    190,
+    5,
+    "exact",
+    "A5KD2HDBCTG025571"
+   ]
+  ]
+ },
+ {
+  "line": "246",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBETG025536",
+  "invoice": "9002283073",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    191,
+    5,
+    "exact",
+    "A5KD2HDBETG025536"
+   ]
+  ]
+ },
+ {
+  "line": "247",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBETG025567",
+  "invoice": "9002283080",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    198,
+    5,
+    "exact",
+    "A5KD2HDBETG025567"
+   ]
+  ]
+ },
+ {
+  "line": "248",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBETG025570",
+  "invoice": "9002283077",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    193,
+    5,
+    "exact",
+    "A5KD2HDBETG025570"
+   ]
+  ]
+ },
+ {
+  "line": "249",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBETG025648",
+  "invoice": "9002283082",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    188,
+    5,
+    "exact",
+    "A5KD2HDBETG025648"
+   ]
+  ]
+ },
+ {
+  "line": "250",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBETG025777",
+  "invoice": "9002283068",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    197,
+    5,
+    "exact",
+    "A5KD2HDBETG025777"
+   ]
+  ]
+ },
+ {
+  "line": "251",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBHTG025440",
+  "invoice": "9002283069",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    194,
+    5,
+    "exact",
+    "A5KD2HDBHTG025440"
+   ]
+  ]
+ },
+ {
+  "line": "252",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBHTG025566",
+  "invoice": "9002283072",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    200,
+    5,
+    "exact",
+    "A5KD2HDBHTG025566"
+   ]
+  ]
+ },
+ {
+  "line": "253",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBJTG026354",
+  "invoice": "9002283075",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    192,
+    5,
+    "exact",
+    "A5KD2HDBJTG026354"
+   ]
+  ]
+ },
+ {
+  "line": "254",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBLTG024836",
+  "invoice": "9002214986",
+  "balance": "19,805.05",
+  "invoice_date": "11/12/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/12/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    183,
+    5,
+    "exact",
+    "A5KD2HDBLTG024836"
+   ]
+  ]
+ },
+ {
+  "line": "255",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBTTG025569",
+  "invoice": "9002283076",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    196,
+    5,
+    "exact",
+    "A5KD2HDBTTG025569"
+   ]
+  ]
+ },
+ {
+  "line": "256",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBTTG025572",
+  "invoice": "9002283078",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    189,
+    5,
+    "exact",
+    "A5KD2HDBTTG025572"
+   ]
+  ]
+ },
+ {
+  "line": "257",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBTTG025653",
+  "invoice": "9002283083",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    185,
+    5,
+    "exact",
+    "A5KD2HDBTTG025653"
+   ]
+  ]
+ },
+ {
+  "line": "258",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBTTG025782",
+  "invoice": "9002283071",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    199,
+    5,
+    "exact",
+    "A5KD2HDBTTG025782"
+   ]
+  ]
+ },
+ {
+  "line": "259",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBVTG019231",
+  "invoice": "9001456813",
+  "balance": "19,805.05",
+  "invoice_date": "03/14/2026",
+  "due_date": "12/25/2026",
+  "status": "AVAIL",
+  "status_changed": "03/14/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    180,
+    5,
+    "exact",
+    "A5KD2HDBVTG019231"
+   ]
+  ]
+ },
+ {
+  "line": "260",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBVTG024655",
+  "invoice": "9002214988",
+  "balance": "19,805.05",
+  "invoice_date": "11/12/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/12/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    182,
+    5,
+    "exact",
+    "A5KD2HDBVTG024655"
+   ]
+  ]
+ },
+ {
+  "line": "261",
+  "page": "5",
+  "model": "RTVX4-SKLH-1",
+  "serial": "A5KD2HDBVTG025692",
+  "invoice": "9002283079",
+  "balance": "19,805.05",
+  "invoice_date": "12/08/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    186,
+    5,
+    "exact",
+    "A5KD2HDBVTG025692"
+   ]
+  ]
+ },
+ {
+  "line": "262",
+  "page": "5",
+  "model": "RTVXG850SLAS23",
+  "serial": "A5KH1RGNCPG050735",
+  "invoice": "9028090793",
+  "balance": "15,682.17",
+  "invoice_date": "12/27/2024",
+  "due_date": "03/25/2026",
+  "status": "AVAIL",
+  "status_changed": "01/04/2025",
+  "hits": [
+   [
+    "Sandy Equipment",
+    121,
+    5,
+    "exact",
+    "A5KH1RGNCPG050735"
+   ]
+  ]
+ },
+ {
+  "line": "263",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UARLM19017",
+  "invoice": "9002274965",
+  "balance": "33,227.06",
+  "invoice_date": "12/04/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    62,
+    5,
+    "exact",
+    "KBXLCA1UARLM19017"
+   ]
+  ]
+ },
+ {
+  "line": "264",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UATLJ24328",
+  "invoice": "9002062893",
+  "balance": "33,904.98",
+  "invoice_date": "09/25/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    65,
+    5,
+    "exact",
+    "KBXLCA1UATLJ24328"
+   ]
+  ]
+ },
+ {
+  "line": "265",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UATLK24509",
+  "invoice": "9002143251",
+  "balance": "33,904.98",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    77,
+    5,
+    "exact",
+    "KBXLCA1UATLK24509"
+   ]
+  ]
+ },
+ {
+  "line": "266",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UCTLH24122",
+  "invoice": "9002066864",
+  "balance": "33,904.98",
+  "invoice_date": "09/28/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    73,
+    5,
+    "exact",
+    "KBXLCA1UCTLH24122"
+   ]
+  ]
+ },
+ {
+  "line": "267",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UCTLH24248",
+  "invoice": "9002066868",
+  "balance": "33,904.98",
+  "invoice_date": "09/28/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    68,
+    5,
+    "exact",
+    "KBXLCA1UCTLH24248"
+   ],
+   [
+    "Sandy Equipment",
+    76,
+    5,
+    "exact",
+    "KBXLCA1UCTLH24248"
+   ]
+  ]
+ },
+ {
+  "line": "268",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UCTLH24251",
+  "invoice": "9002066869",
+  "balance": "33,904.98",
+  "invoice_date": "09/28/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    70,
+    5,
+    "exact",
+    "KBXLCA1UCTLH24251"
+   ]
+  ]
+ },
+ {
+  "line": "269",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UCTLH24260",
+  "invoice": "9002066862",
+  "balance": "33,904.98",
+  "invoice_date": "09/28/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    72,
+    5,
+    "exact",
+    "KBXLCA1UCTLH24260"
+   ]
+  ]
+ },
+ {
+  "line": "270",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UCTLJ24285",
+  "invoice": "9002066867",
+  "balance": "33,904.98",
+  "invoice_date": "09/28/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    69,
+    5,
+    "exact",
+    "KBXLCA1UCTLJ24285"
+   ]
+  ]
+ },
+ {
+  "line": "271",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UJTLH24233",
+  "invoice": "9002066866",
+  "balance": "33,904.98",
+  "invoice_date": "09/28/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    74,
+    5,
+    "exact",
+    "KBXLCA1UJTLH24233"
+   ]
+  ]
+ },
+ {
+  "line": "272",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UKTLH24232",
+  "invoice": "9002066861",
+  "balance": "33,904.98",
+  "invoice_date": "09/28/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    71,
+    5,
+    "exact",
+    "KBXLCA1UKTLH24232"
+   ]
+  ]
+ },
+ {
+  "line": "273",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UKTLJ24338",
+  "invoice": "9002062891",
+  "balance": "33,904.98",
+  "invoice_date": "09/25/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    63,
+    5,
+    "exact",
+    "KBXLCA1UKTLJ24338"
+   ]
+  ]
+ },
+ {
+  "line": "274",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UKTLJ24341",
+  "invoice": "9002062896",
+  "balance": "33,904.98",
+  "invoice_date": "09/25/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    66,
+    5,
+    "exact",
+    "KBXLCA1UKTLJ24341"
+   ]
+  ]
+ },
+ {
+  "line": "275",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UPTLJ24368",
+  "invoice": "9002066870",
+  "balance": "33,904.98",
+  "invoice_date": "09/28/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    75,
+    5,
+    "exact",
+    "KBXLCA1UPTLJ24368"
+   ]
+  ]
+ },
+ {
+  "line": "276",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UTRLM19056",
+  "invoice": "9002274966",
+  "balance": "33,227.06",
+  "invoice_date": "12/04/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    60,
+    5,
+    "exact",
+    "KBXLCA1UTRLM19056"
+   ]
+  ]
+ },
+ {
+  "line": "277",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UTTLG24063",
+  "invoice": "9002066863",
+  "balance": "33,904.98",
+  "invoice_date": "09/28/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    67,
+    5,
+    "exact",
+    "KBXLCA1UTTLG24063"
+   ]
+  ]
+ },
+ {
+  "line": "278",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UTTLJ24336",
+  "invoice": "9002062894",
+  "balance": "33,904.98",
+  "invoice_date": "09/25/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    64,
+    5,
+    "exact",
+    "KBXLCA1UTTLJ24336"
+   ]
+  ]
+ },
+ {
+  "line": "279",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UTTLJ24367",
+  "invoice": "9002066865",
+  "balance": "33,904.98",
+  "invoice_date": "09/28/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/28/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2236,
+    5,
+    "exact",
+    "KBXLCA1UTTLJ24367"
+   ]
+  ]
+ },
+ {
+  "line": "280",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UTTLK24520",
+  "invoice": "9002143252",
+  "balance": "33,904.98",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    78,
+    5,
+    "exact",
+    "KBXLCA1UTTLK24520"
+   ]
+  ]
+ },
+ {
+  "line": "281",
+  "page": "5",
+  "model": "SCL1000",
+  "serial": "KBXLCA1UVSLB19632",
+  "invoice": "9002274967",
+  "balance": "33,227.06",
+  "invoice_date": "12/04/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    61,
+    5,
+    "exact",
+    "KBXLCA1UVSLB19632"
+   ]
+  ]
+ },
+ {
+  "line": "282",
+  "page": "5",
+  "model": "SSV65PHRC",
+  "serial": "KBCZ131CJTGB28794",
+  "invoice": "9144569773",
+  "balance": "47,887.56",
+  "invoice_date": "06/12/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/18/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2004,
+    1,
+    "exact",
+    "KBCZ131CJTGB28794"
+   ]
+  ]
+ },
+ {
+  "line": "283",
+  "page": "5",
+  "model": "SSV75P",
+  "serial": "KBCZ141CHRGJ42164",
+  "invoice": "9028090916",
+  "balance": "44,503.86",
+  "invoice_date": "12/27/2024",
+  "due_date": "09/25/2026",
+  "status": "AVAIL",
+  "status_changed": "01/04/2025",
+  "hits": [
+   [
+    "Sandy Equipment",
+    81,
+    5,
+    "exact",
+    "KBCZ141CHRGJ42164"
+   ]
+  ]
+ },
+ {
+  "line": "284",
+  "page": "5",
+  "model": "SSV75P",
+  "serial": "KBCZ141CHSGJ44406",
+  "invoice": "9001021049",
+  "balance": "46,722.70",
+  "invoice_date": "10/08/2025",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/08/2025",
+  "hits": [
+   [
+    "Sandy Equipment",
+    82,
+    5,
+    "exact",
+    "KBCZ141CHSGJ44406"
+   ]
+  ]
+ },
+ {
+  "line": "285",
+  "page": "5",
+  "model": "SSV75P",
+  "serial": "KBCZ141CJSGK44725",
+  "invoice": "9001222055",
+  "balance": "46,722.70",
+  "invoice_date": "12/16/2025",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/16/2025",
+  "hits": [
+   [
+    "Sandy Equipment",
+    83,
+    5,
+    "exact",
+    "KBCZ141CJSGK44725"
+   ]
+  ]
+ },
+ {
+  "line": "286",
+  "page": "5",
+  "model": "SVL110-3HFCC",
+  "serial": "KBCZ071CCT1E10609",
+  "invoice": "9144590893",
+  "balance": "92,739.44",
+  "invoice_date": "09/30/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/23/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    116,
+    5,
+    "exact",
+    "KBCZ071CCT1E10609"
+   ]
+  ]
+ },
+ {
+  "line": "287",
+  "page": "5",
+  "model": "SVL110-3HFDCC",
+  "serial": "KBCZ071CCT1G11208",
+  "invoice": "9002160102",
+  "balance": "93,926.02",
+  "invoice_date": "10/26/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    118,
+    5,
+    "exact",
+    "KBCZ071CCT1G11208"
+   ]
+  ]
+ },
+ {
+  "line": "288",
+  "page": "5",
+  "model": "SVL110-3HFDCC",
+  "serial": "KBCZ071CVT1H11303",
+  "invoice": "9002160101",
+  "balance": "93,926.02",
+  "invoice_date": "10/26/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/26/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    117,
+    5,
+    "exact",
+    "KBCZ071CVT1H11303"
+   ]
+  ]
+ },
+ {
+  "line": "289",
+  "page": "5",
+  "model": "SVL65-2S",
+  "serial": "KBCZ022CTSLK50422",
+  "invoice": "9001848617",
+  "balance": "54,450.60",
+  "invoice_date": "07/17/2026",
+  "due_date": "04/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/17/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    91,
+    5,
+    "exact",
+    "KBCZ022CTSLK50422"
+   ]
+  ]
+ },
+ {
+  "line": "290",
+  "page": "5",
+  "model": "SVL65-2SHCC",
+  "serial": "KBCZ022CATLA50895",
+  "invoice": "9001713552",
+  "balance": "61,210.90",
+  "invoice_date": "06/05/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    86,
+    5,
+    "exact",
+    "KBCZ022CATLA50895"
+   ]
+  ]
+ },
+ {
+  "line": "291",
+  "page": "5",
+  "model": "SVL65-2SHCC",
+  "serial": "KBCZ022CCTLC51287",
+  "invoice": "9001713551",
+  "balance": "61,210.90",
+  "invoice_date": "06/05/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    88,
+    5,
+    "exact",
+    "KBCZ022CCTLC51287"
+   ]
+  ]
+ },
+ {
+  "line": "292",
+  "page": "5",
+  "model": "SVL65-2SHCC",
+  "serial": "KBCZ022CCTLC51301",
+  "invoice": "9001713549",
+  "balance": "61,210.90",
+  "invoice_date": "06/05/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    89,
+    5,
+    "exact",
+    "KBCZ022CCTLC51301"
+   ]
+  ]
+ },
+ {
+  "line": "293",
+  "page": "5",
+  "model": "SVL65-2SHCC",
+  "serial": "KBCZ022CCTLD51530",
+  "invoice": "9001713550",
+  "balance": "61,210.90",
+  "invoice_date": "06/05/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    87,
+    5,
+    "exact",
+    "KBCZ022CCTLD51530"
+   ]
+  ]
+ },
+ {
+  "line": "294",
+  "page": "6",
+  "model": "SVL65-2SHCC",
+  "serial": "KBCZ022CVTLC51274",
+  "invoice": "9001718028",
+  "balance": "61,210.90",
+  "invoice_date": "06/08/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/08/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    90,
+    5,
+    "exact",
+    "KBCZ022CVTLC51274"
+   ]
+  ]
+ },
+ {
+  "line": "295",
+  "page": "6",
+  "model": "SVL65-2SHFCC",
+  "serial": "KBCZ022CCTLK52378",
+  "invoice": "9002143253",
+  "balance": "62,973.86",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    92,
+    5,
+    "exact",
+    "KBCZ022CCTLK52378"
+   ]
+  ]
+ },
+ {
+  "line": "296",
+  "page": "6",
+  "model": "SVL65-2SHFCC",
+  "serial": "KBCZ022CVTLE51734",
+  "invoice": "9002296192",
+  "balance": "67,423.94",
+  "invoice_date": "12/11/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/11/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    85,
+    5,
+    "exact",
+    "KBCZ022CVTLE51734"
+   ]
+  ]
+ },
+ {
+  "line": "297",
+  "page": "6",
+  "model": "SVL75-3",
+  "serial": "KBCZ053CKS1D40803",
+  "invoice": "9001662542",
+  "balance": "59,855.60",
+  "invoice_date": "05/20/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/20/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    94,
+    5,
+    "exact",
+    "KBCZ053CKS1D40803"
+   ]
+  ]
+ },
+ {
+  "line": "298",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CAS1K48268",
+  "invoice": "9002201417",
+  "balance": "66,009.16",
+  "invoice_date": "11/09/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/09/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    100,
+    5,
+    "exact",
+    "KBCZ053CAS1K48268"
+   ]
+  ]
+ },
+ {
+  "line": "299",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CAT1A51685",
+  "invoice": "9001658100",
+  "balance": "66,009.16",
+  "invoice_date": "05/19/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/19/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2240,
+    1,
+    "exact",
+    "KBCZ053CAT1A51685"
+   ]
+  ]
+ },
+ {
+  "line": "300",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CCS1M50422",
+  "invoice": "9002192093",
+  "balance": "66,009.16",
+  "invoice_date": "11/05/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    103,
+    5,
+    "exact",
+    "KBCZ053CCS1M50422"
+   ]
+  ]
+ },
+ {
+  "line": "301",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CHS1K48256",
+  "invoice": "9002210658",
+  "balance": "66,009.16",
+  "invoice_date": "11/11/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/11/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    105,
+    5,
+    "exact",
+    "KBCZ053CHS1K48256"
+   ]
+  ]
+ },
+ {
+  "line": "302",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CKS1M50912",
+  "invoice": "9002192094",
+  "balance": "66,009.16",
+  "invoice_date": "11/05/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    102,
+    5,
+    "exact",
+    "KBCZ053CKS1M50912"
+   ]
+  ]
+ },
+ {
+  "line": "303",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CLS1M50111",
+  "invoice": "9001658102",
+  "balance": "66,009.16",
+  "invoice_date": "05/19/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/19/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    95,
+    5,
+    "exact",
+    "KBCZ053CLS1M50111"
+   ]
+  ]
+ },
+ {
+  "line": "304",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CPT1D54734",
+  "invoice": "9001737711",
+  "balance": "66,009.16",
+  "invoice_date": "06/12/2026",
+  "due_date": "03/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/12/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2238,
+    5,
+    "exact",
+    "KBCZ053CPT1D54734"
+   ]
+  ]
+ },
+ {
+  "line": "305",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CPT1G58033",
+  "invoice": "9002187269",
+  "balance": "66,009.16",
+  "invoice_date": "11/04/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    98,
+    5,
+    "exact",
+    "KBCZ053CPT1G58033"
+   ]
+  ]
+ },
+ {
+  "line": "306",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CTS1M50664",
+  "invoice": "9002222209",
+  "balance": "66,009.16",
+  "invoice_date": "11/16/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/16/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    106,
+    5,
+    "exact",
+    "KBCZ053CTS1M50664"
+   ]
+  ]
+ },
+ {
+  "line": "307",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CTS1M50907",
+  "invoice": "9002214985",
+  "balance": "66,009.16",
+  "invoice_date": "11/12/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/12/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    104,
+    5,
+    "exact",
+    "KBCZ053CTS1M50907"
+   ]
+  ]
+ },
+ {
+  "line": "308",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CTT1G57544",
+  "invoice": "9002187268",
+  "balance": "66,009.16",
+  "invoice_date": "11/04/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    99,
+    5,
+    "exact",
+    "KBCZ053CTT1G57544"
+   ]
+  ]
+ },
+ {
+  "line": "309",
+  "page": "6",
+  "model": "SVL75-3HCC",
+  "serial": "KBCZ053CVS1M50476",
+  "invoice": "9002222210",
+  "balance": "66,009.16",
+  "invoice_date": "11/16/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/16/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    107,
+    5,
+    "exact",
+    "KBCZ053CVS1M50476"
+   ]
+  ]
+ },
+ {
+  "line": "310",
+  "page": "6",
+  "model": "SVL75-3HFCC",
+  "serial": "KBCZ053CKT1H58313",
+  "invoice": "9002230458",
+  "balance": "67,901.30",
+  "invoice_date": "11/18/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    108,
+    5,
+    "exact",
+    "KBCZ053CKT1H58313"
+   ]
+  ]
+ },
+ {
+  "line": "311",
+  "page": "6",
+  "model": "SVL75-3HFWVRCC",
+  "serial": "KBCZ053CCT1J60318",
+  "invoice": "9002187264",
+  "balance": "71,010.08",
+  "invoice_date": "11/04/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2241,
+    1,
+    "exact",
+    "KBCZ053CCT1J60318"
+   ]
+  ]
+ },
+ {
+  "line": "312",
+  "page": "6",
+  "model": "SVL75-3HFWVRCC",
+  "serial": "KBCZ053CPT1J60587",
+  "invoice": "9002192092",
+  "balance": "71,010.08",
+  "invoice_date": "11/05/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/05/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    101,
+    5,
+    "exact",
+    "KBCZ053CPT1J60587"
+   ]
+  ]
+ },
+ {
+  "line": "313",
+  "page": "6",
+  "model": "SVL75-3HWCC",
+  "serial": "KBCZ053CKT1F56362",
+  "invoice": "9002187261",
+  "balance": "67,693.92",
+  "invoice_date": "11/04/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    97,
+    5,
+    "exact",
+    "KBCZ053CKT1F56362"
+   ]
+  ]
+ },
+ {
+  "line": "314",
+  "page": "6",
+  "model": "SVL97-3HCC",
+  "serial": "KBCZ065CHT1C21808",
+  "invoice": "9001993985",
+  "balance": "79,197.30",
+  "invoice_date": "09/02/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/02/2026",
+  "hits": [
+   [
+    "Sold Sheet ",
+    2219,
+    5,
+    "exact",
+    "KBCZ065CHT1C21808"
+   ]
+  ]
+ },
+ {
+  "line": "315",
+  "page": "6",
+  "model": "SVL97-3HCC",
+  "serial": "KBCZ065CPT1G24810",
+  "invoice": "9001993984",
+  "balance": "79,197.30",
+  "invoice_date": "09/02/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/02/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    111,
+    5,
+    "exact",
+    "KBCZ065CPT1G24810"
+   ]
+  ]
+ },
+ {
+  "line": "316",
+  "page": "6",
+  "model": "SVL97-3HCC",
+  "serial": "KBCZ065CPT1G24919",
+  "invoice": "9001967778",
+  "balance": "79,197.30",
+  "invoice_date": "08/25/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    110,
+    5,
+    "exact",
+    "KBCZ065CPT1G24919"
+   ]
+  ]
+ },
+ {
+  "line": "317",
+  "page": "6",
+  "model": "SVL97-3HTCC",
+  "serial": "KBCZ065CCT1H25178",
+  "invoice": "9002165230",
+  "balance": "80,292.68",
+  "invoice_date": "10/28/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    114,
+    5,
+    "exact",
+    "KBCZ065CCT1H25178"
+   ]
+  ]
+ },
+ {
+  "line": "318",
+  "page": "6",
+  "model": "SVL97-3HTCC",
+  "serial": "KBCZ065CLT1H25189",
+  "invoice": "9002165231",
+  "balance": "80,292.68",
+  "invoice_date": "10/28/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    113,
+    5,
+    "exact",
+    "KBCZ065CLT1H25189"
+   ]
+  ]
+ },
+ {
+  "line": "319",
+  "page": "6",
+  "model": "SVL97-3HTCC",
+  "serial": "KBCZ065CTT1G24899",
+  "invoice": "9002143255",
+  "balance": "80,292.68",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    112,
+    5,
+    "exact",
+    "KBCZ065CTT1G24899"
+   ]
+  ]
+ },
+ {
+  "line": "320",
+  "page": "6",
+  "model": "U17-5",
+  "serial": "KBCAZ26CPT3G12624",
+  "invoice": "9144600766",
+  "balance": "29,917.30",
+  "invoice_date": "12/21/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "09/18/2026",
+  "hits": [
+   [
+    "Springville Equipment",
+    6,
+    5,
+    "exact",
+    "KBCAZ26CPT3G12624"
+   ],
+   [
+    "Review log",
+    117,
+    6,
+    "exact",
+    "KBCAZ26CPT3G12624"
+   ]
+  ]
+ },
+ {
+  "line": "321",
+  "page": "6",
+  "model": "U27-4R1",
+  "serial": "KBCGH12CKTZJ48260",
+  "invoice": "9002320916",
+  "balance": "35,899.20",
+  "invoice_date": "12/21/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/21/2026",
+  "hits": []
+ },
+ {
+  "line": "322",
+  "page": "6",
+  "model": "U27-4R1",
+  "serial": "KBCGH12CVTZJ48263",
+  "invoice": "9002265820",
+  "balance": "35,899.20",
+  "invoice_date": "12/02/2026",
+  "due_date": "09/25/2027",
+  "status": "AVAIL",
+  "status_changed": "12/02/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    13,
+    5,
+    "exact",
+    "KBCGH12CVTZJ48263"
+   ]
+  ]
+ },
+ {
+  "line": "323",
+  "page": "6",
+  "model": "U27-4R2",
+  "serial": "KBCGH12CPTZH48164",
+  "invoice": "9002187262",
+  "balance": "40,196.22",
+  "invoice_date": "11/04/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    12,
+    5,
+    "exact",
+    "KBCGH12CPTZH48164"
+   ]
+  ]
+ },
+ {
+  "line": "324",
+  "page": "6",
+  "model": "U35-4R3A",
+  "serial": "KBCCZ78CJT3J30013",
+  "invoice": "9002230459",
+  "balance": "53,842.82",
+  "invoice_date": "11/18/2026",
+  "due_date": "08/25/2027",
+  "status": "AVAIL",
+  "status_changed": "11/18/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    19,
+    5,
+    "exact",
+    "KBCCZ78CJT3J30013"
+   ]
+  ]
+ },
+ {
+  "line": "325",
+  "page": "6",
+  "model": "U48-5R3A",
+  "serial": "KBCDZ47CHT3A12719",
+  "invoice": "9144590551",
+  "balance": "68,073.24",
+  "invoice_date": "09/28/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "04/14/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    38,
+    5,
+    "exact",
+    "KBCDZ47CHT3A12719"
+   ]
+  ]
+ },
+ {
+  "line": "326",
+  "page": "6",
+  "model": "U48-5R3A",
+  "serial": "KBCDZ47CHT3F12749",
+  "invoice": "9002143254",
+  "balance": "68,445.64",
+  "invoice_date": "10/21/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "10/21/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    40,
+    5,
+    "exact",
+    "KBCDZ47CHT3F12749"
+   ]
+  ]
+ },
+ {
+  "line": "327",
+  "page": "6",
+  "model": "U48-5R3A",
+  "serial": "KBCDZ47CLT3A12704",
+  "invoice": "9001685412",
+  "balance": "68,445.64",
+  "invoice_date": "05/28/2026",
+  "due_date": "02/25/2027",
+  "status": "AVAIL",
+  "status_changed": "05/28/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    39,
+    5,
+    "exact",
+    "KBCDZ47CLT3A12704"
+   ]
+  ]
+ },
+ {
+  "line": "328",
+  "page": "6",
+  "model": "U55-5R3A",
+  "serial": "KBCDZ57CCT3D16125",
+  "invoice": "9001967777",
+  "balance": "73,443.48",
+  "invoice_date": "08/25/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    43,
+    5,
+    "exact",
+    "KBCDZ57CCT3D16125"
+   ]
+  ]
+ },
+ {
+  "line": "329",
+  "page": "6",
+  "model": "U55-5R3A",
+  "serial": "KBCDZ57CKT3D16131",
+  "invoice": "9001967776",
+  "balance": "73,443.48",
+  "invoice_date": "08/25/2026",
+  "due_date": "05/25/2027",
+  "status": "AVAIL",
+  "status_changed": "08/25/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    42,
+    5,
+    "exact",
+    "KBCDZ57CKT3D16131"
+   ]
+  ]
+ },
+ {
+  "line": "330",
+  "page": "6",
+  "model": "V5008",
+  "serial": "246488",
+  "invoice": "9001279442",
+  "balance": "4,546.00",
+  "invoice_date": "01/12/2026",
+  "due_date": "01/25/2027",
+  "status": "AVAIL",
+  "status_changed": "01/12/2026",
+  "hits": [
+   [
+    "Sandy Loose Attachments",
+    657,
+    5,
+    "exact",
+    "246488"
+   ]
+  ]
+ },
+ {
+  "line": "331",
+  "page": "6",
+  "model": "V5266",
+  "serial": "22502422",
+  "invoice": "9002205786",
+  "balance": "3,939.90",
+  "invoice_date": "11/10/2026",
+  "due_date": "12/25/2026",
+  "status": "AVAIL",
+  "status_changed": "11/10/2026",
+  "hits": []
+ },
+ {
+  "line": "332",
+  "page": "6",
+  "model": "Z781KWTI-60",
+  "serial": "KBGHGDC0ETGE27535",
+  "invoice": "9001709314",
+  "balance": "12,328.28",
+  "invoice_date": "06/04/2026",
+  "due_date": "06/25/2027",
+  "status": "AVAIL",
+  "status_changed": "06/04/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    273,
+    5,
+    "exact",
+    "KBGHGDC0ETGE27535"
+   ]
+  ]
+ },
+ {
+  "line": "333",
+  "page": "6",
+  "model": "ZD1211-3-60",
+  "serial": "KBGGDCA0LRGL69401",
+  "invoice": "9001808906",
+  "balance": "18,462.00",
+  "invoice_date": "07/06/2026",
+  "due_date": "07/25/2027",
+  "status": "AVAIL",
+  "status_changed": "07/06/2026",
+  "hits": [
+   [
+    "Sandy Equipment",
+    275,
+    5,
+    "exact",
+    "KBGGDCA0LRGL69401"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+<cursor_untrusted_data_1337 source="ReadTranscript">
+
+Transcript of agent "Hedwig" (d2179bd5-c33e-43df-96aa-6a14072ef132), positions 144–146 of 147:
+{"role":"assistant","message":{"content":[{"type":"tool_use","id":"toolu_0127jfsuxkAhnWogEKwPACTr","name":"UpdateMemory","input":{"action":"write","fact":"Kelly doesn't want step-by-step updates from Hedwig. Only message her when something is done, when there's an issue, or when it's otherwise necessary, unless she asks for more. No acknowledgement or \"working on it\" messages, and no relaying routine agent back-and-forth.","tier":"profile"}},{"type":"tool_use","id":"toolu_01BtNbZcH8vRGE5MNzgZUVM9","name":"SendToUser","input":{"content":"Got it. From now on I'll only message you when something's done or there's a problem.","end_turn":true}}]}}
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_0127jfsuxkAhnWogEKwPACTr","name":"UpdateMemory","result":"<cursor_untrusted_data_redacted source=\"UpdateMemory\">\nRemembered in agent-wide memory (profile): Kelly doesn't want step-by-step updates from Hedwig. Only message her when something is done, when there's an issue, or when it's otherwise necessary, unless she asks for more. No acknowledgement or \"working on it\" messages, and no relaying routine agent back-and-forth.\n</cursor_untrusted_data_redacted>"}]}}
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01BtNbZcH8vRGE5MNzgZUVM9","name":"SendToUser","result":"<cursor_untrusted_data_redacted source=\"SendToUser\">\nMessage sent to user. (id: t11s0)\n</cursor_untrusted_data_redacted>"}]}}
+Older messages remain: call ReadTranscript again with the same in and before=144.
+
+</cursor_untrusted_data_1337>

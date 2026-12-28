@@ -1,0 +1,283 @@
+Suggested model,Model family/group,Category,Seen on,Current sheet units,Tracker Equipment count,Sold Sheet rows,Used Equipment rows,On-order machine lines,Raw variants seen,Notes
+K008,K008,Compact Excavator,Sold Sheet,0,0,3,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+K008-5,K008,Compact Excavator,Sandy Equipment; Sold Sheet; Springville Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),2,2,15,0,1,,
+KX018-4R1,KX018,Compact Excavator,Sandy Equipment; Sold Sheet; Springville Equipment; Tracker Equipment; Tracker on-order; Used Equipment; Tracker Equipment Master (catalog),7,6,19,1,2,,
+KX018-4R2,KX018,Compact Excavator,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+KX030-4R1,KX030,Compact Excavator,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),1,1,4,0,1,,
+KX030-4R2,KX030,Compact Excavator,Sold Sheet; Springville Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),1,1,2,0,2,,
+KX033-4R1A,KX033,Compact Excavator,Sold Sheet; Tracker on-order; Tracker Equipment Master (catalog),0,0,3,0,1,,
+KX033-4R3A,KX033,Compact Excavator,Sold Sheet; Springville Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),1,1,2,0,3,,
+KX040,KX040,Compact Excavator,St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,1,0,0,0,,
+KX040-4,KX040,Compact Excavator,St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),2,2,0,0,0,,
+KX040-4R1A,KX040,Compact Excavator,Sold Sheet,0,0,11,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX040-4R1T,KX040,Compact Excavator,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX040-4R3A,KX040,Compact Excavator,Sold Sheet; Used Equipment,0,0,29,1,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX040-4R3AP,KX040,Compact Excavator,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX040-4R3T,KX040,Compact Excavator,Sold Sheet,0,0,4,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX040-4R3TP,KX040,Compact Excavator,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX040-53A,KX040,Compact Excavator,St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),2,2,0,0,0,,
+KX040-5R1A,KX040,Compact Excavator,Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),11,6,3,0,1,,
+KX040-5R3A,KX040,Compact Excavator,Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),24,27,37,0,10,,
+KX040-5R3AP,KX040,Compact Excavator,Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),0,1,2,0,2,,
+KX040-5R3T,KX040,Compact Excavator,Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),6,6,9,0,0,,
+KX040-5R3TP,KX040,Compact Excavator,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,2,,
+KX057,KX057,Compact Excavator,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX057-5,KX057,Compact Excavator,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX057-5R1,KX057,Compact Excavator,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX057-5R1A,KX057,Compact Excavator,Sold Sheet; Tracker Equipment Master (catalog),0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX057-5R1AP,KX057,Compact Excavator,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX057-5R3A,KX057,Compact Excavator,Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),8,8,31,0,0,,
+KX057-5R3AP,KX057,Compact Excavator,Sold Sheet; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),1,1,2,0,7,,
+KX080,KX080,Compact Excavator,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX080 MOUNT,KX080,Compact Excavator,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX080-4S2R3A,KX080,Compact Excavator,Sold Sheet; Used Equipment,0,0,3,1,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX080-5,KX080,Compact Excavator,Sandy Equipment,4,0,0,0,0,,
+KX080-5R3A,KX080,Compact Excavator,Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),9,13,13,0,1,,
+KX080-5S2R3A,KX080,Compact Excavator,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+KX40-5R3A,KX40,Compact Excavator,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+KX40-5R3TP,KX40,Compact Excavator,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+U10-5,U10,Compact Excavator,Sold Sheet; Tracker Equipment Master (catalog),0,0,3,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+U17,U17,Compact Excavator,Sold Sheet,0,0,7,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+U17-5,U17,Compact Excavator,Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),4,4,15,0,5,,
+U17-5R1,U17,Compact Excavator,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+U17VR1,U17,Compact Excavator,Sold Sheet,0,0,3,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+U27,U27,Compact Excavator,Sold Sheet,0,0,3,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+U27-4,U27,Compact Excavator,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+U27-4R1,U27,Compact Excavator,Sold Sheet; Tracker on-order; Tracker Equipment Master (catalog),0,0,1,0,4,,
+U27-4R2,U27,Compact Excavator,Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),3,3,1,0,2,,
+U35-4R1A,U35,Compact Excavator,Sold Sheet; Tracker Equipment Master (catalog),0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+U35-4R3A,U35,Compact Excavator,Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),4,3,2,0,2,,
+U48-5R1A,U48,Compact Excavator,Sold Sheet; Tracker Equipment Master (catalog),0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+U48-5R3A,U48,Compact Excavator,Sandy Equipment; Sold Sheet; Springville Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),4,4,4,0,1,,
+U55-5,U55,Compact Excavator,Sandy Equipment,3,0,0,0,0,,
+U55-5R1,U55,Compact Excavator,Used Equipment,0,0,0,1,0,,
+U55-5R1A,U55,Compact Excavator,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+U55-5R3A,U55,Compact Excavator,Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),5,8,6,0,1,,
+SCL1000,SCL1000,Compact Loader (SCL),Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),33,32,65,0,20,,
+SVL110-3,SVL110,Compact Track Loader,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL110-3HFCC,SVL110,Compact Track Loader,Sandy Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),2,2,0,0,9,,
+SVL110-3HFDCC,SVL110,Compact Track Loader,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),2,2,1,0,2,,
+SVL65-2,SVL65,Compact Track Loader,Sold Sheet; Tracker Equipment Master (catalog),0,0,5,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL65-2C,SVL65,Compact Track Loader,Sold Sheet,0,0,5,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL65-2HC,SVL65,Compact Track Loader,Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),2,2,22,0,0,,
+SVL65-2HCC,SVL65,Compact Track Loader,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+SVL65-2HFC,SVL65,Compact Track Loader,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL65-2HFWC,SVL65,Compact Track Loader,Sold Sheet; Tracker Equipment Master (catalog),0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL65-2HWC,SVL65,Compact Track Loader,Sold Sheet,0,0,5,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL65-2SHCC,SVL65,Compact Track Loader,Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),12,12,6,0,9,SVL65-2sHCC (10),
+SVL65-2SHFCC,SVL65,Compact Track Loader,Sandy Equipment; Springville Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),3,3,0,0,2,,
+SVL65-2SHFWRCC,SVL65,Compact Track Loader,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL65-2SHWCC,SVL65,Compact Track Loader,Springville Equipment; Tracker Equipment; Tracker Equipment Master (catalog),2,2,0,0,0,,
+SVL65-2s,SVL65,Compact Track Loader,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker Equipment Master (catalog),1,1,1,0,0,SVL65-2S (1),
+SVL65-HFC,SVL65,Compact Track Loader,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+SVL75,SVL75,Compact Track Loader,St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,1,0,0,0,,
+SVL75-2,SVL75,Compact Track Loader,Used Equipment,0,0,0,1,0,,
+SVL75-2HC,SVL75,Compact Track Loader,Used Equipment,0,0,0,1,0,,
+SVL75-3,SVL75,Compact Track Loader,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker Equipment Master (catalog),1,1,5,0,0,,
+SVL75-3CH,SVL75,Compact Track Loader,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL75-3CHF,SVL75,Compact Track Loader,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL75-3CHW,SVL75,Compact Track Loader,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL75-3HC,SVL75,Compact Track Loader,Sold Sheet,0,0,43,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL75-3HCC,SVL75,Compact Track Loader,Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),37,36,38,0,27,,
+SVL75-3HFC,SVL75,Compact Track Loader,Sold Sheet,0,0,7,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL75-3HFCC,SVL75,Compact Track Loader,Sandy Equipment; Sold Sheet; Springville Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),7,6,13,0,2,,
+SVL75-3HFVC,SVL75,Compact Track Loader,Sold Sheet; Tracker Equipment Master (catalog),0,0,3,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL75-3HFVRCC,SVL75,Compact Track Loader,Sold Sheet,0,0,3,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL75-3HFWCC,SVL75,Compact Track Loader,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL75-3HFWVCC,SVL75,Compact Track Loader,Sold Sheet; Tracker Equipment Master (catalog),0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL75-3HFWVRCC,SVL75,Compact Track Loader,Sandy Equipment; Sold Sheet; Springville Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),6,6,1,0,8,,
+SVL75-3HWC,SVL75,Compact Track Loader,Sold Sheet,0,0,6,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL75-3HWCC,SVL75,Compact Track Loader,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),3,3,4,0,7,,
+SVL7575-3HCC,SVL7575,Compact Track Loader,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL85-3HCC,SVL85,Compact Track Loader,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,6,,
+SVL85-3HFTRCC,SVL85,Compact Track Loader,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,4,,
+SVL97-2,SVL97,Compact Track Loader,Sold Sheet; Tracker Equipment Master (catalog),0,0,3,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL97-2C,SVL97,Compact Track Loader,Used Equipment,0,0,0,1,0,,
+SVL97-2HC,SVL97,Compact Track Loader,Sold Sheet; Used Equipment; Tracker Equipment Master (catalog),0,0,8,1,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL97-2HCC,SVL97,Compact Track Loader,Sold Sheet; Tracker Equipment Master (catalog),0,0,6,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL97-2HFC,SVL97,Compact Track Loader,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL97-2HFCC,SVL97,Compact Track Loader,Sold Sheet,0,0,3,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL97-3,SVL97,Compact Track Loader,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SVL97-3HCC,SVL97,Compact Track Loader,Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),17,17,11,0,12,SVL-97-3HCC (1),
+SVL97-3HFCC,SVL97,Compact Track Loader,Sandy Equipment; Sold Sheet; Springville Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),6,5,12,0,7,,
+SVL97-3HFTCC,SVL97,Compact Track Loader,Sandy Equipment; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),3,3,0,0,0,,
+SVL97-3HTCC,SVL97,Compact Track Loader,Sandy Equipment; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),8,7,0,0,7,,
+F2510,F2510,Front Mower,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker Equipment Master (catalog),2,2,1,0,0,,
+F2690,F2690,Front Mower,Sold Sheet; Used Equipment,0,0,3,1,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+F3710,F3710,Front Mower,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker Equipment Master (catalog),1,1,4,0,0,,
+F5206,F5206,Front Mower,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+F5220B,F5220,Front Mower,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+F5311,F5311,Front Mower,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+F8289,F8289,Front Mower,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SSV65,SSV65,Skid Steer,Sold Sheet; Springville Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,1,2,0,0,,
+SSV65-2SPHRC,SSV65,Skid Steer,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,6,,
+SSV65HRC,SSV65,Skid Steer,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SSV65P,SSV65,Skid Steer,Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),2,1,3,0,0,,
+SSV65PHFC,SSV65,Skid Steer,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SSV65PHFRC,SSV65,Skid Steer,Sold Sheet; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,2,2,0,0,,
+SSV65PHRC,SSV65,Skid Steer,Sold Sheet; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),3,4,5,0,1,,
+SSV75,SSV75,Skid Steer,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SSV75-2SPHFRVC,SSV75,Skid Steer,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,4,,
+SSV75-2SPHRC,SSV75,Skid Steer,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,8,,
+SSV75HRC,SSV75,Skid Steer,Sold Sheet; Tracker Equipment Master (catalog),0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+SSV75P,SSV75,Skid Steer,Sandy Equipment; Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),5,5,1,0,0,,
+SSV75PHFRC,SSV75,Skid Steer,Sold Sheet; Tracker on-order; Tracker Equipment Master (catalog),0,0,6,0,3,,
+SSV75PHRC,SSV75,Skid Steer,Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Used Equipment; Tracker Equipment Master (catalog),12,11,20,1,0,,
+BX1880V-1,BX1880,Sub-Compact Tractor,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),1,1,3,0,1,,
+BX23SLB-R-1,BX23,Sub-Compact Tractor,Sold Sheet,0,0,6,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+BX23SLSB-R14-1,BX23,Sub-Compact Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+BX2380RV-1,BX2380,Sub-Compact Tractor,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),1,1,3,0,2,,
+BX23S,BX23S,Sub-Compact Tractor,St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),2,2,0,0,0,BX23s (2),
+BX23SLSB-R-1,BX23S,Sub-Compact Tractor,Sandy Equipment; Sold Sheet; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),5,5,16,0,6,,
+BX2414,BX2414,Sub-Compact Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+BX2680V-1,BX2680,Sub-Compact Tractor,Sandy Equipment; Sold Sheet; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),4,4,4,0,0,,
+BX2810,BX2810,Sub-Compact Tractor,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+BX2811,BX2811,Sub-Compact Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+BX2812A,BX2812,Sub-Compact Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+BX2822,BX2822,Sub-Compact Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+BX2822A,BX2822,Sub-Compact Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+BX2825,BX2825,Sub-Compact Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+B1673,B1673,Tractor,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+B2301,B2301,Tractor,Sandy Equipment,1,0,0,0,0,,
+B2301HSD-1,B2301,Tractor,Sold Sheet; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),1,2,1,0,2,,
+B2371,B2371,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+B2373,B2373,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+B2516A,B2516,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+B26 TLB,B26,Tractor,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+B2601HSD,B2601,Tractor,Sandy Equipment; Sold Sheet,1,0,1,0,0,,
+B2601HSD-1,B2601,Tractor,Sold Sheet; St George  Equipment; Tracker on-order; Tracker Equipment Master (catalog),1,0,4,0,3,,
+B3030HSDC,B3030,Tractor,Used Equipment,0,0,0,1,0,,
+BX23SLS TLB,BX23,Tractor,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+BX2380V-1,BX2380,Tractor,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+L2194A,L2194,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+L2236,L2236,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+L2502HST,L2502,Tractor,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),1,1,1,0,1,,
+L2502HST-1,L2502,Tractor,Tracker on-order,0,0,0,0,2,,
+L3302DT,L3302,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+L3302HST,L3302,Tractor,Sandy Equipment; Sold Sheet; St George  Equipment; Tracker Equipment; Tracker on-order; Used Equipment; Tracker Equipment Master (catalog),3,3,6,1,3,,
+L3302HST-1,L3302,Tractor,Tracker on-order,0,0,0,0,7,,
+L3560,L3560,Tractor,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+L3560HST-LE,L3560,Tractor,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+L3560HSTC-LE,L3560,Tractor,Sold Sheet; Tracker Equipment Master (catalog),0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+L3770DLXC,L3770,Tractor,Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),0,2,0,0,2,,
+L3770DLXT,L3770,Tractor,St George  Equipment,2,0,0,0,0,,
+L3902HST,L3902,Tractor,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),2,3,4,0,5,,
+L3902HST-1,L3902,Tractor,Tracker on-order,0,0,0,0,7,,
+L3970PRMC,L3970,Tractor,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,1,,
+L4060D,L4060,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+L4060HSTC,L4060,Tractor,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+L4060HSTC-LE,L4060,Tractor,St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,1,0,0,0,,
+L4270,L4270,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+L4433,L4433,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+L4470PRMC,L4470,Tractor,St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,1,0,0,0,,
+L4470PRMC-CWP,L4470,Tractor,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,1,,
+L4484,L4484,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+L4485,L4485,Tractor,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+L47,L47,Tractor,Sold Sheet; Tracker on-order; Tracker Equipment Master (catalog),0,0,1,0,1,,
+L47 TLB,L47,Tractor,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+L4802HST,L4802,Tractor,Sandy Equipment; Sold Sheet; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),3,2,4,0,4,,
+L5070PRMC,L5070,Tractor,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,1,,
+L6060DHU-1,L6060,Tractor,Sandy Equipment,1,0,0,0,0,,
+L6060HSTC,L6060,Tractor,Sold Sheet; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,1,4,0,0,,
+L6070 PRMC,L6070,Tractor,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+L6070PRMC-CWP,L6070,Tractor,Sandy Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),5,7,0,0,2,,
+L6070PRMCWP,L6070,Tractor,St George  Equipment,1,0,0,0,0,,
+L7060PRMC,L7060,Tractor,St George  Equipment,1,0,0,0,0,,
+L8170,L8170,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+L9467,L9467,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+LX2610HSD,LX2610,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+LX2620HSD,LX2620,Tractor,Sandy Equipment; Sold Sheet; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),2,1,5,0,3,,
+LX2620HSDC,LX2620,Tractor,Sandy Equipment; Sold Sheet; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),7,8,1,0,0,,
+LX2620HSX,LX2620,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+LX2620SUHSD,LX2620,Tractor,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,2,,
+LX2945,LX2945,Tractor,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+LX2954,LX2954,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+LX2980,LX2980,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+LX3520,LX3520,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+LX3520HSD,LX3520,Tractor,Sold Sheet; St George  Equipment; Tracker Equipment Master (catalog),1,0,1,0,0,,
+LX3520HSDC,LX3520,Tractor,Sandy Equipment; Sold Sheet; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),4,5,2,0,1,,
+LX4020,LX4020,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+LX4020HSD,LX4020,Tractor,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,2,,
+LX4020HSDC,LX4020,Tractor,Sandy Equipment; Sold Sheet; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),2,2,3,0,1,,
+LX6971,LX6971,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+LX6972,LX6972,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M4,M4,Tractor,Sandy Equipment,1,0,0,0,0,,
+M4D-071HDC12,M4,Tractor,Sold Sheet; Tracker Equipment; Tracker Equipment Master (catalog),0,1,4,0,0,,
+M4029,M4029,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M5,M5,Tractor,Sold Sheet,0,0,5,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M5-091HDC-1,M5,Tractor,Tracker on-order,0,0,0,0,3,,
+M5-091HDC12,M5,Tractor,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+M5-111,M5,Tractor,Sold Sheet; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,1,1,0,0,,
+M5-111HDC12-1,M5,Tractor,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,1,,
+M62,M62,Tractor,Sold Sheet; Tracker on-order,0,0,1,0,1,,
+M62 TLB,M62,Tractor,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+M6871,M6871,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M6874,M6874,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M6S-111DTQ2,M6S,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M7-154,M7,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M7040HSD12,M7040,Tractor,St George  Equipment,1,0,0,0,0,,
+M7060,M7060,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M7060HDC12,M7060,Tractor,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker Equipment Master (catalog),1,2,1,0,0,,
+M7355,M7355,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+m7375,M7375,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+m7385,M7385,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M7387,M7387,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M7610,M7610,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M7649,M7649,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+M9564,M9564,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+MX2140,MX2140,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+MX4900HST,MX4900,Tractor,Tracker on-order; Tracker Equipment Master (catalog),0,0,0,0,3,,
+MX4900HSTC,MX4900,Tractor,Sold Sheet; Tracker on-order; Tracker Equipment Master (catalog),0,0,3,0,3,,
+MX5400HST,MX5400,Tractor,Sold Sheet; St George  Equipment; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),1,1,5,0,1,,
+MX5400HSTC,MX5400,Tractor,Sandy Equipment; Sold Sheet; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),5,4,3,0,0,,
+MX6000,MX6000,Tractor,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+MX6000HST,MX6000,Tractor,Sandy Equipment; Sold Sheet; Tracker on-order; Tracker Equipment Master (catalog),1,0,2,0,1,,
+MX6000HSTC,MX6000,Tractor,Sandy Equipment; Sold Sheet; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),5,5,4,0,0,,
+S770,S770,Used / other make,Used Equipment,0,0,0,1,0,,Non-Kubota or trade-in model; not in the tracker machine-family list.
+TR320,TR320,Used / other make,Used Equipment,0,0,0,1,0,,Non-Kubota or trade-in model; not in the tracker machine-family list.
+RTV520,RTV520,Utility Vehicle,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTV520-H,RTV520,Utility Vehicle,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),2,2,8,0,4,,
+RTV520D-AS-A,RTV520,Utility Vehicle,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTV-X1100C,RTVX1100,Utility Vehicle,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTV-X1100CWL-H,RTVX1100,Utility Vehicle,Sold Sheet,0,0,46,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTV-X1130,RTVX1130,Utility Vehicle,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTV-X1130WL-H,RTVX1130,Utility Vehicle,Sold Sheet,0,0,5,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTV-X1140,RTVX1140,Utility Vehicle,Sold Sheet,0,0,3,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTV-X1140WL-H,RTVX1140,Utility Vehicle,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTVX2,RTVX2,Utility Vehicle,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTVX2-PKLH24,RTVX2,Utility Vehicle,Sold Sheet,0,0,4,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTVX2-SKLH-1,RTVX2,Utility Vehicle,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),3,4,9,0,4,,
+RTVX2C-PDLHS-1,RTVX2,Utility Vehicle,Sold Sheet; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),2,2,2,0,0,,
+RTVX2C-PKLH-1,RTVX2,Utility Vehicle,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker Equipment Master (catalog),3,2,2,0,0,,
+RTVX2C-SKLH-1,RTVX2,Utility Vehicle,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),40,38,89,0,20,,
+RTVX2L-SKLH-1,RTVX2,Utility Vehicle,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),1,1,3,0,6,,
+RTVX4,RTVX4,Utility Vehicle,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTVX4-PKLHS-1,RTVX4,Utility Vehicle,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+RTVX4-SKLH-1,RTVX4,Utility Vehicle,Sandy Equipment; Sold Sheet; Tracker Equipment; Tracker on-order; Tracker Equipment Master (catalog),5,5,9,0,12,,
+RTV-XG850,RTVXG850,Utility Vehicle,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+RTV-XG850-SLAS23,RTVXG850,Utility Vehicle,Sandy Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,1,0,0,0,,
+RTV-XG850RLA23,RTVXG850,Utility Vehicle,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+RTV-XG850RLA24,RTVXG850,Utility Vehicle,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+RTV-XG850WL-H,RTVXG850,Utility Vehicle,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+RTVXG850GLAS24,RTVXG850,Utility Vehicle,Sold Sheet,0,0,2,0,0,RTV-XG850GLAS24 (1),Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+WHF14NC-36-2,WHF14,Walk-behind mower,Sold Sheet; Tracker Equipment Master (catalog),0,0,3,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+WHF15NC-48-2,WHF15,Walk-behind mower,Sold Sheet; Tracker Equipment Master (catalog),0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+R04P,R04,Wheel Loader,Sold Sheet,0,0,2,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+R430R43,R430,Wheel Loader,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+R540R43,R540,Wheel Loader,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+R640R43,R640,Wheel Loader,Sold Sheet; Springville Equipment; St George  Equipment; Tracker Equipment; Tracker on-order; Used Equipment; Tracker Equipment Master (catalog),4,4,8,1,4,,
+Z231KW-42,Z231,Zero-Turn Mower,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+Z232KW-42,Z232,Zero-Turn Mower,Sold Sheet; Tracker Equipment Master (catalog),0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+Z242-KW-48,Z242,Zero-Turn Mower,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+Z421,Z421,Zero-Turn Mower,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+Z421 KWTNC-60,Z421,Zero-Turn Mower,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+Z421KWNC-54,Z421,Zero-Turn Mower,Sold Sheet; Tracker Equipment Master (catalog),0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+Z422 KWT-60,Z422,Zero-Turn Mower,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.
+Z422KWTNC-60,Z422,Zero-Turn Mower,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+Z452KWI-54,Z452,Zero-Turn Mower,Sold Sheet; Tracker Equipment Master (catalog),0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+Z452KWTI-60,Z452,Zero-Turn Mower,Sold Sheet; St George  Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,1,2,0,0,,
+Z781KWITW-60,Z781,Zero-Turn Mower,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+Z781KWTI-60,Z781,Zero-Turn Mower,Sandy Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,1,0,0,0,,
+ZD1021-3-60,ZD1021,Zero-Turn Mower,Sold Sheet,0,0,1,0,0,,Seen only on the Sold Sheet (historical); not currently on hand in the sheet or tracker Equipment tab.
+ZD1211-3-60,ZD1211,Zero-Turn Mower,Sandy Equipment; Tracker Equipment; Tracker Equipment Master (catalog),1,1,0,0,0,,
+ZD1211-3-72,ZD1211,Zero-Turn Mower,Tracker Equipment Master (catalog),0,0,0,0,0,,Listed in the tracker Equipment Master catalog; not seen as an on-hand unit on the current sheet or tracker Equipment tab.

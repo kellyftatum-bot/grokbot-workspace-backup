@@ -1,0 +1,51 @@
+===== Sandy Equipment
+SE7 K7966 | 2026-12-09 | On Hand | KX018-4R1 | sn=KBCGF15CATZE48892 | Sandy/Lobby | WG=K7966A-2011 | sales= | cust= | notes= | other=
+SE8 K7966 | 2026-12-10 | On Hand | KX018-4R1 | sn=KBCGF15CATZD48873 | Sandy/Front Lot | WG=K7966-3001 | sales= | cust= | notes= | other=
+SE9 K7966 | 2026-12-10 | On Hand | KX018-4R1 | sn=KBCZ053CVS1L48918 | Sandy/Front Lot | WG=K7966-2099 | sales= | cust= | notes= | other=
+SE15 K7910,K7870 | 2026-12-10 | On Hand | KX030-4R1 | sn=KBCGN12CKTZB42051 | Sandy/Front Lot | WG=K7870-5003 , K7910-7001 , | sales= | cust= | notes= | other=
+SE22 K7910,K7875,K7872,K7870 | 2026-11-20 | Pending - Docs Sent to Customer | KX040-5R3A | sn=KBCDZ18CPT3A16238 | Sandy/Front Lot | WG=DCU6770-866226063152288, K7910-7005 , K7870-5013, K7875-5005, K7872-5009,  | sales=Jordan | cust= | notes= | other=
+SE23 K7910,K7870 | 2026-12-11 | On Hand | KX040-5R3A | sn=KBCDZ18CCT3B16277 | Sandy/Overflow | WG=DCU6770-866226063100972, K7870-7009, K7910-9007 | sales= | cust= | notes= | other=
+SE25 K7910,K7875,K7870 | 2026-12-10 | On Hand | KX040-5R3A | sn=KBCDZ18CLT3B16445 | Sandy/Front Lot | WG=DCU6770-866226062855675 , K7870-5014 , K7910-7004, K7875-5015 | sales= | cust= | notes= | other=
+SE26 COUPLER,THUMB | 2026-12-10 | On Hand | KX040-5R3A | sn=KBCDZ18CTT3B16404 | Sandy/Front Lot | WG=DCU6770-866226063088615 | sales= | cust=NEEDS THUMB, COUPLER | notes= | other=
+SE28 COUPLER,THUMB | 2026-12-10 | On Hand | KX040-5R3T | sn=KBCDZ18CHT3A16007 | Sandy/Front Lot | WG=DCU6770-866226066487285 | sales= | cust=NEEDS THUMB, COUPLER | notes= | other=
+SE29 COUPLER,THUMB | 2026-12-10 | On Hand | KX040-5R3T | sn=KBCDZ18CTT3A15895 | Sandy/Front Lot | WG=DCU6770-866226066630710 | sales= | cust=NEEDS THUMB, COUPLER | notes= | other=
+SE30 COUPLER,THUMB | 2026-12-10 | On Hand | KX040-5R3A | sn=KBCDZ18CCT3B16439 | Sandy/Front Lot | WG=DCU6770-866226064421724 | sales= | cust=NEEDS THUMB, COUPLER | notes= | other=
+SE31 COUPLER,THUMB | 2026-12-10 | On Hand | KX040-5R3A | sn=KBCDZ18CKT3C16845 | Sandy/Overflow | WG=DCU6770-866266064387743 | sales= | cust=NEEDS THUMB, COUPLER | notes= | other=
+SE32 K7875,K7870,K7919 | 2026-12-10 | On Hand | KX040-5R1A | sn=KBCDZ18CKT3B16695 | Sandy/Overflow | WG=DCU6770-866226066496930, K7870-6004, K7919-9008, K7875-6002 | sales= | cust= | notes= | other=
+SE33 K7910,K7875,K7870 | 2026-12-10 | On Hand | KX040-5R1A | sn=KBCDZ18CHT3F18502 | Sandy/Overflow | WG=DCU6770-866226066279674 , K7870-6009 , K7910-9006, K7875-2493578 | sales= | cust= | notes= | other=
+SE34 K7910,K7875,K7870 | 2026-12-10 | On Hand | KX040-5R1A | sn=KBCDZ18CVT3D17355 | Sandy/Front Lot | WG=DCU6770-866226066569512, K7875-5015, K7870-6001, K7910-9005 | sales= | cust= | notes= | other=
+SE35 K7910,K7870 | 2026-12-11 | On Hand | KX040-5R1A | sn=KBCDZ18CVT3D17467 | Sandy/Overflow | WG=K7910-9007, K7870-7009, DCU6770-866226066265913 | sales= | cust= | notes= | other=
+SE36 K7910,K7875,K7870 | 2026-12-10 | On Hand | KX040-5R1A | sn=KBCDZ18CLT3D17469 | Sandy/Overflow | WG=DCU6770-866226066726450, K7870-6015, K7910-8001, K7875-5010 | sales= | cust= | notes= | other=
+SE37 K7910,K7875,K7870 | 2026-12-10 | On Hand | KX040-5R1A | sn=KBCDZ18CKT3D17500 | Sandy/Overflow | WG=K7870-6000, K7910-9009, K7875-2493579 | sales= | cust= | notes= | other=
+SE41 COUPLER,THUMB | 2026-12-10 | On Hand | U48-5R3A | sn=KBCDZ47CLT3A12704 | Sandy/Front Lot | WG=DCU6770-866226066705538 | sales= | cust=NEEDS THUMB, COUPLER | notes= | other=
+SE44 K7937,K7919,K7915 | 2026-12-10 | On Hand | U55-5 | sn=KBCDZ57CKT3D16131 | Sandy/Overflow | WG=DCU6770-866226065944047, K7915-3002, K7937-4004, K7919-6002 | sales= | cust= | notes= | other=
+SE45 K7937,K7919,K7915 | 2026-12-10 | On Hand | U55-5 | sn=KBCDZ57CCT3D16125 | Sandy/Overflow | WG=DCU6770-866226065964011,K7915-3003 , K7937-4003, K7919-5001 | sales= | cust= | notes= | other=
+SE53 K7427,K7402,K7405 | 2026-12-09 | On Hand | KX080-5 | sn=KBCDZ85CTT3B13757 | Sandy/Front Display | WG=DCU6770-866226066480595 , K7405-4004 , K7402-5003, K7427-3001 | sales= | cust= | notes= | other=
+SE56 K7402,K7405 | 2026-12-10 | On Hand | KX080-5R3A | sn=KBCDZ85CKT3C13862 | Sandy/Front Lot | WG=DCU6770-866226064385580, k7402-4001 , k7405-4006 | sales= | cust= | notes=MOVE TO SPRINGVILLE  | other=
+SE57 K7402,K7405 | 2026-12-10 | On Hand | KX080-5R3A | sn=KBCDZ85CTT3B13807 | Sandy/Overflow | WG=DCU6770-866226064357977 , K7402-5002 , K7405-4005 | sales= | cust= | notes=MOVE TO SPRINGVILLE  | other=
+SE58 K7429,K7402,K7405 | 2026-12-10 | Hold - do not sell | KX080-5R3A | sn=KBCDZ85CCT3B13806 | Sandy/Front Lot | WG=NO DCU DONT SELL K7405-5003, k7402-4005, K7429-4005 | sales= | cust= | notes=MOVE TO SPRINGVILLE  | other=
+SE59 K7429,K7402,K7405 | 2026-12-10 | On Hand | KX080-5R3A | sn=KBCDZ85CJT3D14126 | Sandy/Overflow | WG=DCU6770-866226066649249 K7402-3001 , K7405-4006, K7429-5002 | sales= | cust= | notes= | other=
+===== Springville Equipment
+SVE8 K7966 | 2026-12-11 | On Hand | KX018-4R1 | sn=KBCGF15CJTZD48870 | Springville/HILL | WG=K7966, | sales= | cust= | notes= | other=
+SVE9 K7966 | 2026-12-11 | On Hand | KX018-4R1 | sn=KBCGF15CVTZD48869 | Springville/HILL | WG=K7966, | sales= | cust= | notes= | other=
+SVE21 K7910 | 2026-12-11 | Quoted | KX040-5R3T | sn=KBCDZ18CPS3M15758 | Springville/Showroom | WG=K7910B-1001SP / 7870-1000SP | sales=Jordan | cust=ASSET MANAGMENT | notes= | other=
+SVE25 K7910,K7875,K7870 | 2026-12-11 | On Hand | KX040-5R3A | sn=KBCDZ18CCT3B16577 | Springville/NORTH LOT | WG=K7910-1005SP / K7870-5015 / K7875-6005 | sales= | cust= | notes= | other=
+SVE37 K7937 | 2026-12-11 | On Hand | U55-5R3A | sn=KBCDZ57CPT3D16144 | Springville/HILL | WG=k7937-1000SP / K7937-2001SP | sales= | cust= | notes= | other=
+SVE40 K7937,K7915 |  | Pending - Docs Sent to Customer | U55-5R3A | sn=KBCDZ57CHR3E14576 | Springville/Showroom | WG=K7937-102, K7915-104 | sales= | cust= | notes= | other=
+SVE46 K7429,K7402,K7405 | 2026-12-11 | Pending - Waiting on Customer Docs | KX080-5R3A | sn=KBCDZ85CKT3C13957 | Springville/ALLEY | WG=K7429-3002 / K7402-3002 / K7405B-3003 | sales= | cust= | notes= | other=
+SVE47 K7402,K7405 | 2026-12-10 | On Hand | KX080-5R3A | sn=KBCDZ85CPT3C13861 | Springville/Overflow | WG=DCU6770-866226064355880 , K7402-4002, K7405-5001, | sales= | cust= | notes=MOVE TO SPRINGVILLE  | other=
+SVE48 K7429,K7402,K7405 | 2026-12-11 | On Hand | KX080-5R3A | sn=KBCDZ85CCT3B13764 | Springville/NORTH LOT | WG=K7429-23340 / K7402-5001 / K7405B-4000 | sales= | cust= | notes= | other=
+===== St. George Equipment
+SGE5 K7970,K7966 | 2026-12-11 | On Hand | U17-5 | sn=KBCAZ26CPT3F12233 | St. George/Yard | WG=K7970-2007, K7966-sn 1000STG | sales= | cust= | notes= | other=
+SGE6 K7970,K7966,COUPLER | 2026-12-11 | On Hand | U17-5 | sn=KBCAZ26CAT3F12224 | St. George/Yard | WG=K7970-2004 BU, K7966 coupler sn??? | sales= | cust= | notes= | other=
+SGE9 COUPLER | 2026-12-11 | On Hand | U27-4R2 | sn=KBCGH12CJTZE48014 | St. George/Yard | WG=K7130 coupler | sales= | cust= | notes= | other=
+SGE14 COUPLER,THUMB | 2026-12-11 | On Hand | KX040 | sn=12147 | St. George/Yard | WG=Bucket, Coupler and Thumb, This unit has some hours, (Rental Confusion) | sales= | cust= | notes= | other=
+SGE20 K7910,K7875 | 2026-12-11 | On Hand | KX040-5R3T | sn=16111 | St. George/Yard | WG=Bland, 6-Way Blade, K7875A-2493604, K7910- | sales= | cust= | notes= | other=
+SGE23 COUPLER,THUMB |  | On Hand | KX040-4 | sn=54458 | St. George/Yard | WG=Thumb 1029, Bucket 1046, Coupler 1039 | sales= | cust= | notes=RENTAL UNIT | other=
+SGE24 COUPLER,THUMB |  | On Hand | KX040-4 | sn=54696 | St. George/Yard | WG=Thumb 1023, Bucket 1035, Coupler 1010 | sales= | cust= | notes=RENTAL UNIT | other=
+SGE31 K7937,K7915,THUMB | 2026-12-11 | On Hand | KX057-5R3AP | sn=KBCDZ37CHT3F25981 | St. George/Yard | WG=k7920A-2520824, K7915,thumb K7937 sn 177076-50060-3 | sales= | cust= | notes= | other=
+SGE33 K7402,K7405 | 2026-12-11 | On Hand | KX080-5R3A | sn=KBCDZ85CCT3B13828 | St. George/Yard | WG=K7402-1000, K7405-1000, | sales= | cust= | notes= | other=
+SGE36 COUPLER | 2026-12-11 | On Hand | R640R43 | sn=KBC5Z63CPTZE13115 | St. George/Yard | WG=K7164 Coupler, K7175 Bucket | sales= | cust= | notes= | other=
+SGE37 COUPLER | 2026-12-11 | On Hand | R640R43 | sn=KBC5Z63CVTZC13017 | St. George/Yard | WG=K7164 Coupler, K7175 Bucket | sales= | cust= | notes= | other=
+SGE47 COUPLER | 2026-12-11 | On Hand | SCL1000 | sn=21757 | St. George/Yard | WG=C6720 SS Coupler, bucket APCL136LC | sales= | cust= | notes= | other=
+===== Used Equipment

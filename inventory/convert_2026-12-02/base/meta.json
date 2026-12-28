@@ -1,0 +1,85 @@
+{
+ "Sandy Equipment": {
+  "rows": 265,
+  "cols": 23,
+  "kind": "eq"
+ },
+ "Springville Equipment": {
+  "rows": 126,
+  "cols": 23,
+  "kind": "eq"
+ },
+ "St. George Equipment": {
+  "rows": 166,
+  "cols": 23,
+  "kind": "eq"
+ },
+ "Sandy Loose Attachments": {
+  "rows": 784,
+  "cols": 20,
+  "kind": "la"
+ },
+ "Springville Loose Attachments": {
+  "rows": 217,
+  "cols": 20,
+  "kind": "la"
+ },
+ "St. George Loose Attachments": {
+  "rows": 312,
+  "cols": 20,
+  "kind": "la"
+ },
+ "All Inventory": {
+  "rows": 414,
+  "cols": 16,
+  "kind": "ai"
+ },
+ "All Attachments": {
+  "rows": 869,
+  "cols": 15,
+  "kind": "aa",
+  "excluded_qty0": 148
+ },
+ "Review": {
+  "rows": 221,
+  "cols": 8,
+  "kind": "rv"
+ },
+ "Counts": {
+  "rows": 84,
+  "cols": 7,
+  "kind": "ct",
+  "section_rows": [
+   0,
+   7,
+   23,
+   79
+  ],
+  "header_rows": [
+   1,
+   8,
+   24,
+   80
+  ]
+ },
+ "Legend": {
+  "rows": 70,
+  "cols": 3,
+  "kind": "lg",
+  "section_rows": [
+   0,
+   7,
+   29,
+   36,
+   41,
+   47,
+   64,
+   66
+  ],
+  "header_rows": [
+   8,
+   30,
+   42
+  ]
+ }
+}

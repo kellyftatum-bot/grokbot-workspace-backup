@@ -1,0 +1,1056 @@
+1 - A=   | B=2026-07-15 | C=2026-08-27 | D=2026-11-11 | E=Attachments | F=Description | G=QOO | H=QTY | I=Salesman | J=Customer and Sale Order Number | K=Sale Status  | L=Notes
+2 - A=K008 / U10
+3 FCE5CD E=ST01-2 | F=Amulet Thumb Kit 
+4 - B=T | D=T | F=ST01-2-31900
+5 FCE5CD E=K7759 | F=8'' Pin on Bucket 
+6 FFFFFF 
+7 FCE5CD E=K7760 | F=10'' Pin on Bucket
+8 FFFFFF 
+9 FCE5CD E=K7768 | F=12'' Pin on Bucket 
+10 FCE5CD E=K9776 | F=14" Pin on Bucket
+11 FFFFFF 
+12 FCE5CD E=K7769 | F=16'' Pin on Bucket
+13 FCE5CD E=BT1950A | F=10" Backhoe Bucket
+14 FFFFFF 
+15 FCE5CD E=BT1951 | F=12" Backhoe Bucket
+16 FFFFFF 
+17 FCE5CD B=x | D=T | E=BT1952 | F=16" Backhoe Bucket sn: 1001
+18 FFFFFF 
+19 FCE5CD E=BT2931 | F=12" BackHoe Bucket 
+20 FCE5CD E=BT2937
+21 FCE5CD E=BT4554 | F=18" Backhoe bucket
+22 FCE5CD E=BT4555 | F=24" QUICK ATTACH BUCKET
+23 - A=KX018 / U17
+24 FCE5CD E=K7911 | F=Hyd. Thumb 
+25 FCE5CD E=HK01-3 | F=Amulet Thumb Kit 
+26 - B=T | C=T | D=T | F=HK01-3-32079 | H=1.0
+27 - B=T | C=T | D=T | F=HK01-3-32077 | H=1.0
+28 - B=T | C=T | F=HK01-3-31977 | H=1.0 | I=JORDAN | J=PLANE AROUND / Mark Droped at Sandy | K=SOLD  | L=2026-09-25
+29 - B=T | C=T | D=T | F=HK01-3-31893 | H=1.0 | I=CHRIS  | J=RIVERVIEW FINANCIAL CORP-This is on the Shelf in STG | K=SOLD  | L=2026-01-31
+30 FCE5CD E=K7966 | F=KX41, KX18, U17 Quick Attach Coupler
+31 - B=T | C=T | D=T | F=K7966-1000STG | L=2026-06-25
+32 - B=T | C=T | D=T | F=K7966-1001STG | L=2026-06-25
+33 - B=T | C=T | D=T | F=K7966-1002STG | L=2026-06-25
+34 FCE5CD E=K7967 | F=9" Trenching Bucket
+35 FCE5CD E=K7968 | F=12'' Trenching Bucket
+36 FCE5CD E=K7969 | F=16'' Trenching Bucket 
+37 FCE5CD E=K7970 | F=18'' Trenching Bucket
+38 - B=T | C=T | D=T | F=K7970-2004
+39 - B=T | C=T | D=T | F=K7970-2005
+40 - B=T | C=T | D=T | F=K7970-2006
+41 - B=T | C=T | D=T | E=K7970 | F=K7970-2007
+42 - 
+43 FCE5CD E=K7779 | F=9" Pin on Bucket
+44 - 
+45 FCE5CD E=K7780 | F=12" Pin on Bucket
+46 FCE5CD E=K7785 | F=18" Pin on Bucket
+47 - 
+48 - A=U27
+49 FCE5CD E=K7131 | F=Thumb Kit U25
+50 FCE5CD E=K7130 | F=U27 Coupler
+51 - B=T | C=T | D=T | F=K7130-108
+52 FCE5CD E=K7975 | F=9''
+53 - 
+54 - E=K7976 | F=12" | J=C
+55 - E=K7977 | F=K7977
+56 - 
+57 - E=K7978 | F=18'' Trenching U27
+58 - B=T | C=T | D=T | E=K7979 | F=24'' Grading Bucket. | J=No SN From Eberhard
+59 - 
+60 - E=K7428 | F=36" Trenching Bucket Tooth
+61 FFFFFF 
+62 - A=KX033 / KX040 / U35
+63 FCE5CD E=K7910B | F=Thumb Kit KX033, KX040, U35
+64 - B=T | E=K7910 | F=1000stg | J=On U35 sn: 27791
+65 - B=T | E=K7910 | F=1102.0 | J=On KX040 sn: 12147
+66 - B=T | C=T | E=K7910 | F=1013.0 | J=Trans from Sandy 1/27/2026
+67 - B=T | C=T | D=T | E=K7910 | F=1014.0 | J=Trans from Sandy 1/27/2026
+68 - B=T | C=T | E=K7910 | F=1002.0
+69 FCE5CD E=K7870 | F=Quick Attach Coupler KX033, KX040, U35
+70 - B=T | E=K7870 | F=2000STG | J=ON U35 sn: 27846
+71 - B=T | E=K7870 | F=2001STG | J=On U35 sn: 27791
+72 - B=T | C=T | E=K7870 | F=2002STG
+73 - B=T | C=T | E=K7870 | F=2003STG
+74 FCE5CD E=K7872A | F=12" Trenching Bu KX033, KX040, U35
+75 - B=T | C=T | D=T | E=K7872A | F=2494281.0
+76 - B=T | C=T | D=T | E=K7872A | F=2494282.0
+77 - B=T | E=K7872A | F=2494284.0 | J=On U35 sn 27846
+78 - B=T | C=T | D=T | E=K7872A | F=2494283.0
+79 - B=T | C=T | E=K7872A | F=K7872A-2494075
+80 - B=T | C=T | D=T | E=K7872A | F=K7872A-2494073
+81 - F=K7872A-2494074 | I=David | J=RS Restoration | K=2026-06-24
+82 FCE5CD E=K7873 | F=16'' Trenching Bucket
+83 - C=x | D=T | F=K7873A-24231 | J=This is a take off from one of Chris's deals
+84 FCE5CD E=K7874 | F=18'' Trenching Bucket
+85 - F=K7874-4000 | H=1.0 | I=STG | J=TRANSFER
+86 - 
+87 FCE5CD E=K7875A | F=24" Bucket for KX033, KX040, U35
+88 - B=T | C=T | F=K7875A-2493752
+89 - B=T | C=T | F=K7875A-2493690
+90 - B=T | F=K7875A-2493691 | J=On U35-27791
+91 - B=T | C=T | D=T | F=K7855A-2493605
+92 - B=T | C=T | F=K7875A-2493604
+93 - B=T | C=T | D=T | F=K7875A-2493753
+94 - D=T | F=K7875A-2493752
+95 FCE5CD E=K7876 | F=30'' KX040 
+96 - B=T | C=T | D=T | F=K7876-1002
+97 FCE5CD C=T | F=K7876-1003
+98 FCE5CD E=K7877 | F=36" Grading Bucket
+99 - B=T | C=T | D=T | E=K7877 | F=K7877-1004STG
+100 - F=k7877-1000STG
+101 - B=T | C=T | F=K7877-1003STG
+102 - A=U48 
+103 - E=  | F=Thumb Kit U48
+104 - 
+105 FCE5CD E=K7915 | F=Quick Attach Coupler U48, U55, KX057 | L=See 57 inventory
+106 - B=T | C=T | D=T | F=K7915-2003
+107 - B=T | C=T | D=T | F=K7915-2004
+108 - B=T | C=T | F=K7915-1000STG
+109 - B=T | C=T | D=T | F=K7915-1001STG
+110 - B=T | C=T | D=T | F=K7915-1002STG
+111 FCE5CD B=T | C=T | D=T | E=K7252 | F=12'' Trenching U48 | J=NO SN:
+112 FCE5CD E=K7253 | F=18'' Bucket U48
+113 FCE5CD E=K7254 | F=24'' Bucket U48 
+114 FCE5CD E=K7255 | F=30'' Bucket U48
+115 FCE5CD E=K7256 | F=36'' Bucket U48
+116 FFFFFF 
+117 - A=  U55, KX057
+118 FCE5CD E=K7915 | F=Quick Attach Coupler U48, U55, KX057 | J=SEE U48 INVENTORY
+119 FCE5CD E=K6124 | F=Hydraulic Thumb Pin Grabber 
+120 FFFFFF 
+121 FCE5CD E=K6131 | F=Pin Grabber Coupler
+122 FFFFFF 
+123 FCE5CD F=K7917 12'' Trenching Bucket
+124 - B=T | C=T | D=T | E=K7917A | F=4358 15787
+125 - B=T | C=T | D=T | E=K7917A | F=2522127.0
+126 - B=T | C=T | D=T | E=K7917A | F=2522128.0
+127 - B=T | C=T | D=T | E=K7917A | F=2522130.0
+128 - B=T | C=T | D=T | E=K7917A | F=2522129.0
+129 FCE5CD E=K7918 | F=18" Trenching Bucket U55, KX057
+130 FCE5CD F=K7919A 24" Trenching Bucket
+131 - B=T | C=T | D=T | E=K7919A | F=2522195.0
+132 - B=T | C=T | D=T | E=K7919A | F=2522196.0
+133 - F=K7920A 30" Trenching Bucket
+134 - B=T | C=T | D=T | E=K7920A | F=2520824.0
+135 - B=T | C=T | D=T | E=K7920A | F=2520823.0
+136 - F=K7921A 36" Trenching Bucket
+137 - B=T | E=K7921A | F=2522215.0
+138 - B=T | D=T | E=K7921A | F=2522220.0
+139 FCE5CD E=K7924 | F=48'' grading Bucket w K7878 cutting  | J=  
+140 - 
+141 FCE5CD E=K7937B | F=Curved Thumb Kit U55, KX057, KX161
+142 FFFFFF B=T | C=T | F=K7937-1000STG
+143 FFFFFF B=T | C=T | D=T | F=K7937-1001STG
+144 FFFFFF B=T | C=T | D=T | F=K7937-1002STG
+145 - A=KX080
+146 FCE5CD E=K7405B | F=Hydraulic Thumb
+147 - B=T | F=K7405-1000STG | J=On KX080 sn 13828
+148 - B=T | C=T | F=K7405-1001STG
+149 FCE5CD E=K7402  | F=Quick Attach Coupler KX080
+150 - B=F | D=T | F=K7402-4000STG | J=Transfered from Sandy to replace bent unit
+151 - B=F | C=F | D=T | F=K7402-3004STG | J=Transfered from Sandy to replace bent unit
+152 FCE5CD E=K7426A | F=18'' Trenching Bucket KX080 | L=2026-05-13
+153 - B=T | C=T | D=T | F=K7425-2522262
+154 - B=T | C=T | F=K7426-2522261
+155 - B=T | C=T | D=T | F=K7426-WC-155
+156 FCE5CD E=K7427 | F=24" Trenching Bucket KX080
+157 - 
+158 FCE5CD E=K7429 | F=36'' trenching Bucket KX080
+159 FCE5CD B=T | C=T | D=T | F=K74293A-2522431 | K=2026-07-28
+160 FCE5CD B=T | C=T | D=T | F=K7429A-2522422 | K=2026-07-28
+161 FCE5CD E=K7428A | F=30" Trenching Bucket
+162 - B=T | C=T | D=T | E=K7428A | F=2522371.0
+163 - F=K7426-2000
+164 FCE5CD E=K7441 | F=48'' Grading Bucket KX080
+165 - F=K7441-100 | J=MISSING??
+166 - E=K7422 | F=52'' 
+167 - 
+168 FCE5CD E=K7433 | F=60'' Grading Bucket
+169 - F=K7433-no sn,  | I=Chris | J=WE Owe,- Red Hills Aluminum | L=2026-05-08
+170 FFFFFF F=k7491 Counter Weight | I=Chris | J=WE Owe,- Red Hills Aluminum | L=2026-05-08
+171 - A=R640
+172 - E=K7164 | F=Hydraulic Thumb
+173 - B=T | C=T | E=K7175 | F=Bucket R640-50000-5
+174 - F=13185-20000-8 Bucket For R640
+175 - B=T | C=T | D=T | E=K7176 | F=BOCE FOR 74" BUCKET
+176 - A=SCL1000
+177 - C=X | E=AP-CL142LC | F=42" SCL-Series Blade Bucket | H=1.0 | I=Dave | J=G&R Body  Corporation and Modern Utah Landscape | K=2026-10-02 | L=(2) Two buckets Deliver to Sandy store
+178 FFFFFF C=X | D=T | E=AP-CL136LC | F=36" SCL-Series Blade Bucket | H=10.0
+179 - E=AP-CL148HC | F=48" High Capacity SCL Bucket
+180 - E=AP-CPF1242  | F=1189587K | I=KENNY | J=SOLD Ramirez Brother | L=Cory to TJ in Fillmore to delivery 6/17
+181 - E=AP-CPF1242  | F=1189588K | I=CORY | J=WILLIMA FISHER
+182 FFFFFF E=AP-CPF-1236 | F=1220971K | H=1.0 | J=Transfer to STG for SO- 30641 Complete pools - TL 10-28-26
+183 - B=T | C=X | D=T | E=C6720 | F=SCL-Series Coupling Plate | H=5.0 | J=No SN
+184 - A=Tractor B, BX, L, LX Series 
+185 - B=F | E=BX2414 | L=2026-08-18
+186 - B=F | C=T | E=BX2506 | F=BX 3-PT Hitch | H=1.0 | J=System ID # 24234 | L=2026-08-19
+187 - B=T | C=T | D=T | E=BX6316 | F=BX Thumb | L=2026-07-16
+188 - B=T | C=T | E=BX6316 | F=BX Thumb | L=2026-07-16
+189 - B=F | C=F | D=T | E=LA1065A | F=G1496 | J=In Shop, Use Next
+190 - B=T | C=T | E=AMXR6896 | F=WGID#-22997 TIRES | H=1 set | J=Take off from MX6000
+191 - B=T | C=T | E=AMXR6897 | F=WGID#-22998 TIRES | H=1set | J=Take off from MX6000
+192 - B=T | C=T | D=T | E=BS20 | F=2479384.0 | K=2026-02-26
+193 - B=T | C=T | D=T | E=BS30 | F=2487368.0
+194 - B=T | C=T | E=BS30 | F=2435178.0
+195 - B=T | C=T | D=T | E=QH05 | F=2363991.0 | J=BX Quick Hitch
+196 - B=T | C=T | D=T | E=QH05 | F=2363992.0 | J=BX Quick Hitch
+197 - B=T | C=T | D=T | E=QH05 | F=2363989.0 | J=transferred from sandy 
+198 - B=T | C=T | E=QH16 | F=2019143.0 | I=Cory | J=Sold: Floyd Walch
+199 - B=T | C=T | D=T | E=QH20 | F=2430054 Cat II QA
+200 - B=T | C=T | E=BB1248 | F=2478347.0
+201 - B=T | E=BB1248 | F=2478346.0 | I=Cory | J=Sold to: Fred and Kathy Sorensen
+202 - B=T | E=BB1248 | F=2378486.0 | J=Sold to: Greg McCallon
+203 - B=T | C=T | E=BB1254 | F=2505378.0
+204 - B=T | C=T | D=T | E=BB1254 | F=2505379.0
+205 - B=T | C=T | E=BB1260 | F=2394519.0 | J=Trans From Sandy 6/3/2026
+206 - B=T | C=T | E=BB1260 | F=2456061.0 | K=2026-02-26
+207 - B=T | C=T | E=BB1260 | F=2456062.0 | K=2026-02-26
+208 - B=T | E=BB1260 | F=2032134.0 | J=Sold to Brandon Stiles | K=2026-08-13 | L=SEND TO ST GEORGE NEXT TRUCK
+209 - B=T | C=T | E=BB1266 | F=2489261.0
+210 - B=T | C=T | E=BB1266 | F=2489262.0
+211 - B=F | C=F | D=T | E=RB0548 | F=2553014.0
+212 - B=F | C=F | D=T | E=RB0548 | F=2553013.0
+213 - B=T | C=T | D=T | E=RB0560 | F=2450045.0
+214 - B=T | C=T | D=T | E=RB0560 | F=2514491.0
+215 - B=T | C=T | D=T | E=RB0560 | F=2514492.0
+216 - B=T | C=T | D=T | E=RB0560 | F=2457324.0 | I=  | J=Trans from Sandy 6/3/2026
+217 - C=T | E=BB2572 | F=2487292.0
+218 - B=T | C=T | D=T | E=GS0548 | F=2531934.0 | K=2026-06-26
+219 - E=GS0548 | F=2531935.0 | I=Cory | J=Sold to: Steve Biggs  | K=2026-06-26 | L=2026-07-13
+220 - B=T | C=T | E=STB1596 | F=2516676.0 | J=Snow Blade | K=2026-08-19
+221 - B=F | C=x | D=T | E=sA10 | F=2497299.0 | K=2026-09-23
+222 - B=T | C=T | D=T | E=SA10 | F=2438595.0
+223 - 
+224 - E=RCR1248 | F=2379185.0
+225 - C=T | F=2379186.0
+226 - B=T | C=T | E=RCR1260 | F=2373843.0
+227 - C=T | D=T | E=RCR1272 | F=2224368.0 | K=Trans from Sandy
+228 - B=F | C=F | D=T | E=RGR1274 | F=2553927.0 | I=Cory | J=On Sales Order for: Garren Fulmer
+229 - B=T | C=T | D=T | E=RTA1258 | F=2461665.0 | J=Trans from Sandy 6/3/2026
+230 - B=T | C=T | D=T | E=RB1672 | F=2338112.0 | J=Trans from Sandy 6/3/2026
+231 - C=x | D=T | E=RB2684 | F=2552464.0 | N=2026-10-05
+232 - C=x | D=T | E=RB2684 | F=2552463.0 | N=2026-10-05
+233 - E=TL2381 | F=B0279-3rd Ldr Remote L47
+234 - D=T | E=L2236 | F=72" MX Loader BU | J=Extra
+235 - D=T | E=L2236 | F=72" MX Loader BU | J=Extra
+236 - B=T | C=T | D=T | E=PD10-09 | F=2514327.0
+237 - B=T | C=T | D=T | E=PD10-09 | F=2514328.0
+238 - B=T | C=T | E=PD15 | F=2489898.0 | J=Traded out Boom to correct sn | K=Sold
+239 - B=T | C=T | D=T | E=PD15 | F=2489899.0
+240 - B=T | C=T | D=T | E=PD15 | F=2011747.0
+241 - B=T | C=T | D=T | E=HD25 | F=2505177.0
+242 - B=T | C=T | E=BH70 | F=B5709 | L=BH1627 Mount, BT1951A BU, BH1976 Thumb, BX9468 Flip Pads | N=2025-07-15
+243 - B=T | C=T | D=T | E=BH77 | F=G0473 | I=Cory | J=Aaron Vazquez-Waiting for sub frame | L=BT1952A Bucket | N=2026-01-17
+244 - B=T | C=T | E=BH77 | F=F8991 | L=BT1951A & BT1952A Bu | N=2026-01-22
+245 - C=T | E=BH77 | F=G0447 | L=BH1976 Thumb, Bucket from another Inv.  | N=2026-08-06
+246 FFFFFF C=F | D=T | E=BH92 | F=C6077 | N=2026-10-05
+247 FFFFFF C=T | E=BH92 | F=C5185 | L=BH4982, BT300A | N=2026-10-16
+248 FFFFFF D=T | E=Ell34&1136 | F=NA | I=Cory | J=Sales Order for: Garren Fulmer
+249 FFFFFF C=x | E=BH4988 | F=subframe-E1891 | N=2026-09-25
+250 - A=SSV65 / SSV75 / SVL65 / SVL75 / SVL97 | M=SSV65 / SSV75 / SVL65 / SVL75 / SVL97
+251 - B=T | C=T | E=AP-HD80LC | F=2382276.0 | I=Chris | J=Sold to Hurricane City | K=2026-09-01 | L=On Used SVL95 sn 33351
+252 - B=T | C=T | E=AP-HD80LC | F=2382273.0 | I=CHRIS
+253 - B=T | C=T | E=AP-HD80LC | F=2382271.0
+254 - B=T | C=T | E=AP-HD80LC | F=2382275.0
+255 - B=T | C=T | E=AP-HD80LC | F=2382274.0
+256 - B=T | C=T | E=AP-HD80LC | F=2382272.0
+257 - E=AP-HD80LC | F=80"  Bucket sn 2166288
+258 - E=AP-HD80LC | F=23811039.0
+259 - E=AP-HD80LC | F=2381038.0
+260 - E=AP-HD80LC | J=Trans for Sandy 6/3/2026 | K=2026-06-25 | L=Installed on SVL110-10609
+261 - E=AP-HD80LC | F=2381051.0 | J=Trans for Sandy 6/3/2026 | L=Installed on AP-HD80LC-2381051
+262 - E=AP-HD80LC | F=2381039.0 | J=Moved onto SVL110 sn 10116
+263 - B=T | C=T | E=AP-HD74LC | F=2396788.0
+264 - B=T | C=T | E=AP-HD74LC | F=2396790.0 | J=ap-c
+265 - B=T | C=T | E=AP-HD74LC | F=2396651.0 | I=CHRIS | J=TRIPLE S
+266 - B=T | C=T | E=AP-HD74LC | F=2495541.0
+267 - B=T | C=T | E=AP-HD74LC | F=2396787.0
+268 - B=T | C=T | E=AP-HD74LC | F=2396789.0
+269 - B=T | C=T | E=AP-HD74LC | F=2396652.0
+270 - B=T | C=T | E=AP-HD74LC | F=2495542.0
+271 - B=T | C=T | E=AP-HD74LC | F=2396934.0
+272 - B=T | E=AP-HD74LC | F=2396933.0
+273 - E=AP-HD74LC | F=2398588.0 | J=TRANSFERRED FROM SANDY
+274 - E=AP-HD74LC | F=2398595.0 | J=Trans from Sandy 6/3/2026 | L=Moveed over to: SSV75-45451
+275 - E=AP-HD74LC | F=2398596.0 | J=Trans from Sandy 6/3/2026 (Wrong sn 2358596) | L=Moved to SVL75-3HC-45509
+276 - B=T | C=T | E=AP-HD74LC | F=2441834.0 | J=Trans from Sandy 6/3/2026
+277 - B=T | C=T | E=AP-HD74LC | F=2441833.0 | J=Trans from Sandy 6/3/2026
+278 - E=AP-HD74LC | F=2441832.0
+279 - E=AP-HD74LT  | F=74" Heavy Duty Toothed Bucket
+280 - F=74" Heavy Duty Large Capacity Bucket 
+281 - E=AP-HD74LLC | F=2380371.0 | K=REC 9/4/2025
+282 - F=68" Heavy Duty Large Capacity Bucket 
+283 - E=AP-68LC | F=2529951.0 | K=2026-09-23
+284 - C=x | E=AP-68LC | F=2529952.0 | K=2026-09-23
+285 - C=x | E=AP-HD68LC | F=2381597.0 | J=INTERMOUNTAIN HEALTHCARE | K=REC 9/4/2025
+286 - E=AP-HD68LC | F=2397470.0 | J=SOLD WAYNE MULLEN   | K=REC 9/4/2025
+287 - F=2394502.0 | J=GARYN MCANALLY 
+288 - E=AP-HD68LC | F=2460092.0 | J=Trans from Sandy 6/3/2026 | L=Installed onto  SVL65-2 sn50952
+289 - E=AP-HD68LC | F=2460091.0 | J=Trans from Sandy 6/3/2026 | L=Installed onto  SSV65-28720
+290 - E=AP-CL142LC | F=42" SCL-Series Blade Bucket | J=SUMMERHAYS LANDSCAPE & FARMS  | K=2026-09-21 | L=PLEASE TRANSFER TO SANDY - JORDAN 
+291 - E=AP-CL136LC | F=36" SCL-Series Blade Bucket
+292 - E=AP-CL236LC | F=No SN | J=SS Coupler | K=2026-05-13
+293 - B=T | C=T | D=T | E=PFL1242 | F=2515434.0
+294 - B=T | C=T | D=T | E=PFL1242 | F=2515433.0
+295 - B=T | C=T | D=T | E=PFL1242 | F=2515435.0
+296 - B=T | C=T | D=T | E=PFL1242 | F=2474616.0 | K=2026-02-26
+297 - B=T | C=T | D=T | E=PFL1242 | F=2449972.0
+298 - B=T | C=T | D=T | E=PFL1242 | F=2474617.0 | K=2026-02-26
+299 - B=T | C=T | D=T | E=PFL1242 | F=2474618.0 | K=2026-02-26
+300 - B=T | C=T | D=T | E=PFL1242 | F=2449973.0
+301 - B=T | C=T | D=T | E=PFL1242 | F=2449974.0
+302 - B=T | E=PFL2042  | F=2455268.0 | I=Cory | J=Sold to Brandon stiles | K=2026-08-13
+303 - B=T | C=T | E=PFL2042  | F=2455269.0
+304 - B=T | C=T | D=T | E=PFL3048 | F=2450076.0 | K=2026-02-26
+305 - B=T | C=T | D=T | E=PFL3048 | F=2450077.0 | K=2026-02-26
+306 - E=PFL3048 | F=2450078.0 | J=Sold to Tripple L Ranch | K=2026-02-26
+307 - B=T | C=T | D=T | E=AP-PFL4648 | F=1190638K | J=Trans from Sandy 6/3/2026
+308 - B=T | C=T | D=T | E=AP-PFL4648 | F=1190640K | J=Trans from Sandy 6/3/2026
+309 - B=T | C=T | D=F | E=AP-PFL4648 | F=1190656K | J=Trans from Sandy 6/3/2026
+310 - B=T | C=T | E=AP-PFL4648 | F=1190657K | J=Trans from Sandy 6/3/2026
+311 - B=T | C=T | E=AP-PFL4648 | F=1190658K | J=Trans from Sandy 6/3/2026
+312 - B=T | C=T | D=T | E=AP-PFL4648 | F=1190639K | J=Trans from Sandy 6/3/2026
+313 - B=T | C=T | E=AP-PFL4648  | F=1189547K | I=Chris | J=Sold to Hurricane City | K=2026-09-01
+314 - B=T | C=T | E=AP-PFL4648  | F=1189546K | L=On Display in Showroom
+315 - B=T | C=T | D=T | E=AP-PFL4648 | F=1201700K | K=2026-02-26
+316 - B=T | C=T | D=T | E=AP-PFL4648 | F=1201701K | K=2026-02-26
+317 - B=T | C=T | D=T | E=AP-PFL4648 | F=1201702K | K=2026-02-26
+318 - B=T | C=T | D=T | E=AP-PFL4648  | F=1201697K | K=2026-02-26
+319 - B=T | C=T | D=T | E=AP-PFL4648  | F=1201698K | K=2026-02-26
+320 - B=T | C=T | D=T | E=AP-PFL4648  | F=1201699K | K=2026-02-26
+321 - B=T | C=T | D=T | E=AP-PFL4648  | F=1201688K | K=2026-02-26
+322 - B=T | C=T | D=T | E=AP-PFL4648  | F=1201689K | K=2026-02-26
+323 - B=T | C=T | D=T | E=AP-PFL4648  | F=1201690K | K=2026-02-26
+324 - B=T | C=T | D=T | E=AP-PFL4648  | F=1201577K | K=2026-02-26
+325 - B=T | C=T | D=T | E=AP-PFL4648  | F=1201578K | K=2026-02-26
+326 - B=T | C=T | D=T | E=AP-PFL4648  | F=1201579K | K=2026-02-26
+327 - E=AP-SC6072 | F=1208409K | J=Sale Pending: Kolob Canyon | K=2026-02-26
+328 - E=AP-SRB1574 | F=1139758K   Rock Bucket | J=Provident Agriculture, LLC  | K=2026-05-07 | L=Transferred to Sandy
+329 - C=x | D=T | E=AP-SRB1572 | F=1140541K | K=2026-09-23
+330 - C=x | D=T | E=AP-SRB1572 | F=1140542K | K=2026-09-23
+331 - E=15MHD18 | F=18" HD BUCKET
+332 - B=T | C=T | E=SB60 | F=60" SNOW BLOWER SN:40949 | J=Consign, Randy Fields
+333 - E=AP-TH35 | F=Tilt Hitch sn 1213172K | I=Cory | J=SO Ryan Southwell | L=Sent E-Mail to let him know that it is here
+334 434343 A=BOCE
+335 - C=T | E=B2372 | F=WGID 24151 | J=Bolt on Cutting Edge for B-series | L=Take off of Invoice # 9001438733
+336 - 
+337 - 
+338 - 
+339 - 
+340 - 
+341 - 
+342 - 
+343 - 
+344 - 
+345 - 
+346 - 
+347 - 
+348 - 
+349 - 
+350 - 
+351 - 
+352 - 
+353 - 
+354 - 
+355 - 
+356 - 
+357 - 
+358 - 
+359 - 
+360 - 
+361 - 
+362 - 
+363 - 
+364 - 
+365 - 
+366 - 
+367 - 
+368 - 
+369 - 
+370 - 
+371 - 
+372 - 
+373 - 
+374 - 
+375 - 
+376 - 
+377 - 
+378 - 
+379 - 
+380 - 
+381 - 
+382 - 
+383 - 
+384 - 
+385 - 
+386 - 
+387 - 
+388 - 
+389 - 
+390 - 
+391 - 
+392 - 
+393 - 
+394 - 
+395 - 
+396 - 
+397 - 
+398 - 
+399 - 
+400 - 
+401 - 
+402 - 
+403 - 
+404 - 
+405 - 
+406 - 
+407 - 
+408 - 
+409 - 
+410 - 
+411 - 
+412 - 
+413 - 
+414 - 
+415 - 
+416 - 
+417 - 
+418 - 
+419 - 
+420 - 
+421 - 
+422 - 
+423 - 
+424 - 
+425 - 
+426 - 
+427 - 
+428 - 
+429 - 
+430 - 
+431 - 
+432 - 
+433 - 
+434 - 
+435 - 
+436 - 
+437 - 
+438 - 
+439 - 
+440 - 
+441 - 
+442 - 
+443 - 
+444 - 
+445 - 
+446 - 
+447 - 
+448 - 
+449 - 
+450 - 
+451 - 
+452 - 
+453 - 
+454 - 
+455 - 
+456 - 
+457 - 
+458 - 
+459 - 
+460 - 
+461 - 
+462 - 
+463 - 
+464 - 
+465 - 
+466 - 
+467 - 
+468 - 
+469 - 
+470 - 
+471 - 
+472 - 
+473 - 
+474 - 
+475 - 
+476 - 
+477 - 
+478 - 
+479 - 
+480 - 
+481 - 
+482 - 
+483 - 
+484 - 
+485 - 
+486 - 
+487 - 
+488 - 
+489 - 
+490 - 
+491 - 
+492 - 
+493 - 
+494 - 
+495 - 
+496 - 
+497 - 
+498 - 
+499 - 
+500 - 
+501 - 
+502 - 
+503 - 
+504 - 
+505 - 
+506 - 
+507 - 
+508 - 
+509 - 
+510 - 
+511 - 
+512 - 
+513 - 
+514 - 
+515 - 
+516 - 
+517 - 
+518 - 
+519 - 
+520 - 
+521 - 
+522 - 
+523 - 
+524 - 
+525 - 
+526 - 
+527 - 
+528 - 
+529 - 
+530 - 
+531 - 
+532 - 
+533 - 
+534 - 
+535 - 
+536 - 
+537 - 
+538 - 
+539 - 
+540 - 
+541 - 
+542 - 
+543 - 
+544 - 
+545 - 
+546 - 
+547 - 
+548 - 
+549 - 
+550 - 
+551 - 
+552 - 
+553 - 
+554 - 
+555 - 
+556 - 
+557 - 
+558 - 
+559 - 
+560 - 
+561 - 
+562 - 
+563 - 
+564 - 
+565 - 
+566 - 
+567 - 
+568 - 
+569 - 
+570 - 
+571 - 
+572 - 
+573 - 
+574 - 
+575 - 
+576 - 
+577 - 
+578 - 
+579 - 
+580 - 
+581 - 
+582 - 
+583 - 
+584 - 
+585 - 
+586 - 
+587 - 
+588 - 
+589 - 
+590 - 
+591 - 
+592 - 
+593 - 
+594 - 
+595 - 
+596 - 
+597 - 
+598 - 
+599 - 
+600 - 
+601 - 
+602 - 
+603 - 
+604 - 
+605 - 
+606 - 
+607 - 
+608 - 
+609 - 
+610 - 
+611 - 
+612 - 
+613 - 
+614 - 
+615 - 
+616 - 
+617 - 
+618 - 
+619 - 
+620 - 
+621 - 
+622 - 
+623 - 
+624 - 
+625 - 
+626 - 
+627 - 
+628 - 
+629 - 
+630 - 
+631 - 
+632 - 
+633 - 
+634 - 
+635 - 
+636 - 
+637 - 
+638 - 
+639 - 
+640 - 
+641 - 
+642 - 
+643 - 
+644 - 
+645 - 
+646 - 
+647 - 
+648 - 
+649 - 
+650 - 
+651 - 
+652 - 
+653 - 
+654 - 
+655 - 
+656 - 
+657 - 
+658 - 
+659 - 
+660 - 
+661 - 
+662 - 
+663 - 
+664 - 
+665 - 
+666 - 
+667 - 
+668 - 
+669 - 
+670 - 
+671 - 
+672 - 
+673 - 
+674 - 
+675 - 
+676 - 
+677 - 
+678 - 
+679 - 
+680 - 
+681 - 
+682 - 
+683 - 
+684 - 
+685 - 
+686 - 
+687 - 
+688 - 
+689 - 
+690 - 
+691 - 
+692 - 
+693 - 
+694 - 
+695 - 
+696 - 
+697 - 
+698 - 
+699 - 
+700 - 
+701 - 
+702 - 
+703 - 
+704 - 
+705 - 
+706 - 
+707 - 
+708 - 
+709 - 
+710 - 
+711 - 
+712 - 
+713 - 
+714 - 
+715 - 
+716 - 
+717 - 
+718 - 
+719 - 
+720 - 
+721 - 
+722 - 
+723 - 
+724 - 
+725 - 
+726 - 
+727 - 
+728 - 
+729 - 
+730 - 
+731 - 
+732 - 
+733 - 
+734 - 
+735 - 
+736 - 
+737 - 
+738 - 
+739 - 
+740 - 
+741 - 
+742 - 
+743 - 
+744 - 
+745 - 
+746 - 
+747 - 
+748 - 
+749 - 
+750 - 
+751 - 
+752 - 
+753 - 
+754 - 
+755 - 
+756 - 
+757 - 
+758 - 
+759 - 
+760 - 
+761 - 
+762 - 
+763 - 
+764 - 
+765 - 
+766 - 
+767 - 
+768 - 
+769 - 
+770 - 
+771 - 
+772 - 
+773 - 
+774 - 
+775 - 
+776 - 
+777 - 
+778 - 
+779 - 
+780 - 
+781 - 
+782 - 
+783 - 
+784 - 
+785 - 
+786 - 
+787 - 
+788 - 
+789 - 
+790 - 
+791 - 
+792 - 
+793 - 
+794 - 
+795 - 
+796 - 
+797 - 
+798 - 
+799 - 
+800 - 
+801 - 
+802 - 
+803 - 
+804 - 
+805 - 
+806 - 
+807 - 
+808 - 
+809 - 
+810 - 
+811 - 
+812 - 
+813 - 
+814 - 
+815 - 
+816 - 
+817 - 
+818 - 
+819 - 
+820 - 
+821 - 
+822 - 
+823 - 
+824 - 
+825 - 
+826 - 
+827 - 
+828 - 
+829 - 
+830 - 
+831 - 
+832 - 
+833 - 
+834 - 
+835 - 
+836 - 
+837 - 
+838 - 
+839 - 
+840 - 
+841 - 
+842 - 
+843 - 
+844 - 
+845 - 
+846 - 
+847 - 
+848 - 
+849 - 
+850 - 
+851 - 
+852 - 
+853 - 
+854 - 
+855 - 
+856 - 
+857 - 
+858 - 
+859 - 
+860 - 
+861 - 
+862 - 
+863 - 
+864 - 
+865 - 
+866 - 
+867 - 
+868 - 
+869 - 
+870 - 
+871 - 
+872 - 
+873 - 
+874 - 
+875 - 
+876 - 
+877 - 
+878 - 
+879 - 
+880 - 
+881 - 
+882 - 
+883 - 
+884 - 
+885 - 
+886 - 
+887 - 
+888 - 
+889 - 
+890 - 
+891 - 
+892 - 
+893 - 
+894 - 
+895 - 
+896 - 
+897 - 
+898 - 
+899 - 
+900 - 
+901 - 
+902 - 
+903 - 
+904 - 
+905 - 
+906 - 
+907 - 
+908 - 
+909 - 
+910 - 
+911 - 
+912 - 
+913 - 
+914 - 
+915 - 
+916 - 
+917 - 
+918 - 
+919 - 
+920 - 
+921 - 
+922 - 
+923 - 
+924 - 
+925 - 
+926 - 
+927 - 
+928 - 
+929 - 
+930 - 
+931 - 
+932 - 
+933 - 
+934 - 
+935 - 
+936 - 
+937 - 
+938 - 
+939 - 
+940 - 
+941 - 
+942 - 
+943 - 
+944 - 
+945 - 
+946 - 
+947 - 
+948 - 
+949 - 
+950 - 
+951 - 
+952 - 
+953 - 
+954 - 
+955 - 
+956 - 
+957 - 
+958 - 
+959 - 
+960 - 
+961 - 
+962 - 
+963 - 
+964 - 
+965 - 
+966 - 
+967 - 
+968 - 
+969 - 
+970 - 
+971 - 
+972 - 
+973 - 
+974 - 
+975 - 
+976 - 
+977 - 
+978 - 
+979 - 
+980 - 
+981 - 
+982 - 
+983 - 
+984 - 
+985 - 
+986 - 
+987 - 
+988 - 
+989 - 
+990 - 
+991 - 
+992 - 
+993 - 
+994 - 
+995 - 
+996 - 
+997 - 
+998 - 
+999 - 
+1000 - 
+1001 - 
+1002 - 
+1003 - 
+1004 - 
+1005 - 
+1006 - 
+1007 - 
+1008 - 
+1009 - 
+1010 - 
+1011 - 
+1012 - 
+1013 - 
+1014 - 
+1015 - 
+1016 - 
+1017 - 
+1018 - 
+1019 - 
+1020 - 
+1021 - 
+1022 - 
+1023 - 
+1024 - 
+1025 - 
+1026 - 
+1027 - 
+1028 - 
+1029 - 
+1030 - 
+1031 - 
+1032 - 
+1033 - 
+1034 - 
+1035 - 
+1036 - 
+1037 - 
+1038 - 
+1039 - 
+1040 - 
+1041 - 
+1042 - 
+1043 - 
+1044 - 
+1045 - 
+1046 - 
+1047 - 
+1048 - 
+1049 - 
+1050 - 
+1051 - 
+1052 - 
+1053 - 
+1054 - 
+1055 - 
+1056 - 

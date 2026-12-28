@@ -1,0 +1,117 @@
+Walmart 2026 YTD item categorization
+================================================================
+  Rows: 1663   shopping lines: 1612   excluded: 51
+  Orders: 120   charged (excl. cancelled-not-charged): 120
+  Shopping total (net of refunds): $11294.68
+
+YTD by category (net of refunds)
+----------------------------------------------------------------
+  groceries                          $6115.73   54.1%  (1095 lines)
+  household/cleaning                 $1139.10   10.1%  (105 lines)
+  personal care & health             $1234.06   10.9%  (142 lines)
+  clothes                             $140.87    1.2%  (15 lines)
+  kids/Alex                           $335.01    3.0%  (44 lines)
+  pets                                $780.91    6.9%  (63 lines)
+  chickens/farm                       $209.49    1.9%  (19 lines)
+  electronics                         $151.63    1.3%  (9 lines)
+  gifts/seasonal & holiday decor      $189.04    1.7%  (11 lines)
+  impulse/fun                         $316.64    2.8%  (46 lines)
+  subscriptions/digital                 $0.00    0.0%  (0 lines)
+  other                               $682.20    6.0%  (63 lines)
+
+Excluded from shopping (not in category totals)
+----------------------------------------------------------------
+  fuel                                $640.52  (17 lines)
+  walmart_cash_load                   $137.81  (15 lines)
+  parse_artifact_ordered_price         $84.01  (10 lines)
+  canceled                             $20.91  (3 lines)
+  parse_artifact_weight_duplicate      $14.56  (6 lines)
+  fuel orders (order totals):         $622.05  (17 orders)
+
+Monthly shopping totals (net)
+----------------------------------------------------------------
+  2026-01  $939.78
+  2026-02  $1085.18
+  2026-03  $821.95
+  2026-04  $1044.61
+  2026-05  $1284.08
+  2026-06  $731.39
+  2026-07  $1277.82
+  2026-08  $1157.13
+  2026-09  $864.53
+  2026-10  $1090.39
+  2026-11  $997.82
+
+Top 15 most-repeated shopping items (by number of line purchases)
+----------------------------------------------------------------
+   1.  33x     $34.35  Maruchan Ramen Noodle Soup, Pork Flavor Instant Noodles, 3 oz
+   2.  25x     $75.38  Great Value Whole Vitamin D Milk, Gallon
+   3.  14x    $173.01  Snake River Giant Meal Worms Live Fish Bait, 30 Count
+   4.  11x    $237.36  Miller High Life American Beer, 30 Pack, 12 fl oz Aluminum Cans, 4.6% ABV
+   5.   9x     $68.18  Dr Pepper Strawberries and Cream Soda Pop, 12 fl oz, 12 Pack Cans
+   6.   9x     $40.76  Great Value Root Beer Soda Pop, 12 fl oz, 12 Pack Cans
+   7.   9x     $40.52  Milo's Lemonade, Refrigerated Juice Drink, 128 fl oz Gallon, 100% Natural, No Preservatives, Made Fresh Daily
+   8.   8x     $62.44  Fresh Honeydew Melon, Each
+   9.   8x     $40.37  Ocean Spray® Cran-Watermelon™ Cranberry Watermelon Juice Drink, 64 fl oz Bottle
+  10.   8x     $39.68  Ocean Spray® White Cran-Strawberry Juice Drink, 3L Bottle
+  11.   8x     $36.31  Ocean Spray® White Cran-Peach Juice Drink, 64 fl oz Bottle
+  12.   8x     $35.82  Coffee mate Toll House Non Dairy Brown Butter Chocolate Chip Cookie Flavored Liquid Coffee Creamer, 32 fl oz
+  13.   8x     $35.76  Grandma Sycamore's White Bread, 24 oz
+  14.   8x     $23.68  Lender's Original Plain Bagels, 6 count, Pre-sliced Refrigerated Bagels, 17.1 oz Bag
+  15.   8x     $17.48  Fresh Iceberg Lettuce, Each
+
+Reconciliation vs Finance-posted Walmart gross
+----------------------------------------------------------------
+  Finance-posted Walmart gross: $12562.64
+  Scraped charged order totals (all charged orders, incl. tax & later-refunded): $12622.10
+  Scraped order totals excluding fuel: $12000.05
+  Scraped shopping item lines (no tax, no fuel/canceled/cash/artifacts): $11294.68
+  Gap (scraped charged order totals − Finance gross): $59.46
+
+OTHER (included in shopping) unique names:
+
+    9     $72.71  Your preference
+    2     $53.48  Piece Count: 12
+    2     $47.47  Final cost by weight
+    8     $37.57  Count: 1
+    1     $31.26  Shape: Medium
+    1     $29.97  Camco Rhino RV Sewer Hose Elbow with Drain Lock Adapter for Camping, 1 Pack - Orange (39730)
+    1     $29.24  Count: 300
+    2     $26.52  Actual Color: Clear
+    1     $24.97  Chemical Guys Total Express Clean & Shine Kit, 6 Items Included
+    1     $22.97  22" 550mm Scrubblade Black Edition Silicone Wiper Blade
+    1     $22.97  21" 530MM BLACK EDITION SILICONE SCRUBBLADE WIPER BLADE
+    1     $22.72  Count: 6
+    1     $21.47  Total Count: 18
+    1     $16.97  Ozark Trail 15L Waterproof Backpack, Forest Green, Unisex Adult
+    1     $16.96  Skechers 1 Piece Car Steering Wheel Cover Memory Foam Polyester Black - Universal Fit, 23SK13
+    1     $16.58  Actual Color: Black & Gold
+    1     $16.52  Wt 2.37 lb
+    1     $15.69  Finish: Black
+    1     $14.77  Ozark Trail AC Electric Air Pump
+    1     $12.44  Volume Capacity: 72
+    1     $11.37  Super Tech Cabin Air Filter 5280, Replacement Air/Dust Filter for F-Series, Expedition, and Navigator
+    1      $9.98  Prestone® Universal Antifreeze + Coolant, 50/50 Prediluted, Extended Life, All Vehicles, 1 Gallon
+    1      $9.88  Actual Color: White
+    1      $9.00  Nathan Sports Safety Strobelight Bundle 2-Pack Tango Red/Sulfur Spring
+    1      $8.20  Wt 3.07 lb
+    1      $7.62  Post-it Super Sticky Dispenser Pop-up Notes, 3 in. x 3 in., Energy Boost, 4 Pads
+    1      $7.50  Camco TST MAX RV Toilet Treatment Drop-Ins - Septic Safe - Lavender, 15 Count (41559)
+    1      $7.23  Wt 1.82 lb
+    1      $7.22  Actual Color: Yellow
+    1      $7.19  Wt 3.65 lb
+    1      $5.97  Actual Color: Teal
+    1      $5.88  Total Count: 100
+    1      $4.97  Count: 16
+    1      $4.94  Actual Color: Geometric Blue
+    1      $3.42  1.00 oz
+    1      $3.28  Total Count: 1
+    1      $2.82  Wt 1.43 lb
+    1      $2.77  Fas-n-tite Upholstery Nails, Steel, Bright Finish, Antique Brass, 25 pack
+    1      $2.72  Wt 1.38 lb
+    1      $2.00  Unique RV Digest-It Classic Toilet Treatment Pods for RV Black Water Holding Tanks (20 Count)
+    1      $1.67  Actual Color: Purple
+    1      $1.28  Wt 2.56 lb
+    1      $0.76  Wt 0.67 lb
+    1      $0.65  Wt 0.66 lb
+    1      $0.63  Wt 0.55 lb

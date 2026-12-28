@@ -1,0 +1,92 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins Black,147,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,8,4,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.32,0:00:01.15,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Okay.
+Dialogue: 0,0:00:01.15,0:00:01.78,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}We need to talk
+Dialogue: 0,0:00:01.78,0:00:02.41,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}about bees,
+Dialogue: 0,0:00:02.41,0:00:03.44,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}because I am so
+Dialogue: 0,0:00:03.44,0:00:04.54,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}fed up right now.
+Dialogue: 0,0:00:04.54,0:00:05.04,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Like,
+Dialogue: 0,0:00:05.04,0:00:05.97,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}genuinely,
+Dialogue: 0,0:00:05.97,0:00:07.52,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}deeply fed up.
+Dialogue: 0,0:00:07.52,0:00:08.72,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}On their {\c&H0000E6FF&}behalf{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:09.27,0:00:10.18,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Here's the thing.
+Dialogue: 0,0:00:10.18,0:00:10.99,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}About one in
+Dialogue: 0,0:00:10.99,0:00:12.10,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}every {\c&H0000E6FF&}three{\c&H00FFFFFF&} bites
+Dialogue: 0,0:00:12.10,0:00:12.98,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}of food you eat
+Dialogue: 0,0:00:12.98,0:00:13.49,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}depends{\c&H00FFFFFF&} on
+Dialogue: 0,0:00:13.49,0:00:14.27,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}pollinators
+Dialogue: 0,0:00:14.27,0:00:15.08,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}like bees.
+Dialogue: 0,0:00:15.08,0:00:15.62,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Apples,
+Dialogue: 0,0:00:15.62,0:00:16.37,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}berries,
+Dialogue: 0,0:00:16.37,0:00:17.02,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}almonds,
+Dialogue: 0,0:00:17.02,0:00:17.59,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}squash,
+Dialogue: 0,0:00:17.59,0:00:19.08,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}and {\c&H0000E6FF&}plenty{\c&H00FFFFFF&} more.
+Dialogue: 0,0:00:19.08,0:00:19.40,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Bees are
+Dialogue: 0,0:00:19.40,0:00:19.95,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}basically
+Dialogue: 0,0:00:19.95,0:00:20.42,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}running{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:20.42,0:00:21.42,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}produce{\c&H00FFFFFF&} aisle.
+Dialogue: 0,0:00:21.42,0:00:22.24,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}For free.
+Dialogue: 0,0:00:22.24,0:00:22.67,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And how are we
+Dialogue: 0,0:00:22.67,0:00:23.11,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}thanking
+Dialogue: 0,0:00:23.11,0:00:23.89,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}them?
+Dialogue: 0,0:00:23.89,0:00:24.95,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Badly.
+Dialogue: 0,0:00:24.95,0:00:25.64,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Bees and {\c&H0000E6FF&}other{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.64,0:00:26.32,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}pollinators{\c&H00FFFFFF&} are
+Dialogue: 0,0:00:26.32,0:00:26.97,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}declining.
+Dialogue: 0,0:00:26.97,0:00:28.02,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Habitat{\c&H00FFFFFF&} loss,
+Dialogue: 0,0:00:28.02,0:00:28.86,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}pesticides,
+Dialogue: 0,0:00:28.86,0:00:29.49,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}disease,
+Dialogue: 0,0:00:29.49,0:00:30.60,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}and more.
+Dialogue: 0,0:00:30.60,0:00:31.70,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}It's a lot.
+Dialogue: 0,0:00:31.70,0:00:32.85,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}They are {\c&H0000E6FF&}tired{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:32.85,0:00:33.37,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And here's the
+Dialogue: 0,0:00:33.37,0:00:34.16,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}part that really
+Dialogue: 0,0:00:34.16,0:00:34.92,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}gets me.
+Dialogue: 0,0:00:34.92,0:00:35.60,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Dandelions{\c&H00FFFFFF&} are
+Dialogue: 0,0:00:35.60,0:00:36.18,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}one of the
+Dialogue: 0,0:00:36.18,0:00:36.95,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}earliest{\c&H00FFFFFF&} foods
+Dialogue: 0,0:00:36.95,0:00:38.01,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}bees can find in
+Dialogue: 0,0:00:38.01,0:00:38.82,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}spring.
+Dialogue: 0,0:00:38.82,0:00:39.35,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}They wake up
+Dialogue: 0,0:00:39.35,0:00:40.03,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}hungry{\c&H00FFFFFF&} after
+Dialogue: 0,0:00:40.03,0:00:40.42,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}winter,
+Dialogue: 0,0:00:40.42,0:00:41.23,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}and we mow the
+Dialogue: 0,0:00:41.23,0:00:41.84,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}snacks.
+Dialogue: 0,0:00:41.84,0:00:42.94,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Or {\c&H0000E6FF&}spray{\c&H00FFFFFF&} them.
+Dialogue: 0,0:00:42.94,0:00:44.02,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}On {\c&H0000E6FF&}purpose{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:44.02,0:00:44.78,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}So here's your
+Dialogue: 0,0:00:44.78,0:00:45.44,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}one job.
+Dialogue: 0,0:00:45.44,0:00:45.86,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Leave{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:45.86,0:00:46.49,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}dandelions{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:46.49,0:00:47.23,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}your lawn.
+Dialogue: 0,0:00:47.23,0:00:47.89,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Skip {\c&H0000E6FF&}mowing{\c&H00FFFFFF&} or
+Dialogue: 0,0:00:47.89,0:00:48.56,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}spraying{\c&H00FFFFFF&} them
+Dialogue: 0,0:00:48.56,0:00:49.43,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}for a while.
+Dialogue: 0,0:00:49.43,0:00:50.11,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Then {\c&H0000E6FF&}plant{\c&H00FFFFFF&} a few
+Dialogue: 0,0:00:50.11,0:00:50.58,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}native
+Dialogue: 0,0:00:50.58,0:00:51.31,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}flowers.
+Dialogue: 0,0:00:51.31,0:00:52.05,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}That's it.
+Dialogue: 0,0:00:52.05,0:00:52.72,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}That's the {\c&H0000E6FF&}whole{\c&H00FFFFFF&}
+Dialogue: 0,0:00:52.72,0:00:53.10,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}job.
+Dialogue: 0,0:00:53.10,0:00:53.69,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Your lawn gets a
+Dialogue: 0,0:00:53.69,0:00:54.42,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}little{\c&H00FFFFFF&} messy,
+Dialogue: 0,0:00:54.42,0:00:55.35,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}and the bees get
+Dialogue: 0,0:00:55.35,0:00:56.38,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}breakfast.
+Dialogue: 0,0:00:56.38,0:00:57.39,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Honestly?
+Dialogue: 0,0:00:57.39,0:00:58.31,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Fair {\c&H0000E6FF&}trade{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:58.72,0:00:59.23,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Follow{\c&H00FFFFFF&} me,
+Dialogue: 0,0:00:59.23,0:00:59.97,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}because I'm not
+Dialogue: 0,0:00:59.97,0:01:00.52,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}done being mad
+Dialogue: 0,0:01:00.52,0:01:01.34,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}about this.

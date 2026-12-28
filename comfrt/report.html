@@ -1,0 +1,2423 @@
+<html><head><meta charset="utf-8"><style>body{font-family:'DejaVu Sans',Arial,sans-serif;font-size:9.5pt;margin:0}
+h1{font-size:17pt}h2{font-size:13pt;margin-top:16px;border-bottom:1px solid #999}h3{font-size:11pt;margin-top:12px}
+table{border-collapse:collapse;width:100%;margin:6px 0;font-size:7.6pt}
+th,td{border:1px solid #aaa;padding:2px 4px;vertical-align:top;word-break:break-word}
+th{background:#eee}a{color:#1a4f9c;text-decoration:none}@page{size:Letter landscape;margin:12mm}</style></head><body><h1>Comfrt "Regular" / Strikethrough Price Evidence</h1>
+<p><strong>Prepared for:</strong> Kelly Ferguson<br />
+<strong>Prepared:</strong> December 16, 2026 (MT)<br />
+<strong>Purpose:</strong> Evidence file for a possible Utah small-claims claim under the Utah Consumer Sales Practices Act. This is general information and filing preparation, not legal representation. Nothing is filed without Kelly's approval.</p>
+<h2>1. Summary of findings</h2>
+<ul>
+<li>Across every archived capture retrieved from January 2025 through December 2026, each of the eight products Kelly bought was always shown at a price <strong>below</strong> a crossed-out higher price. The only exception in the product data is one Pastel Sweatpants variant (Canary / M) listed at $60 against a $60 compare-at price on May 18, 2025.</li>
+<li>The crossed-out price stayed fixed for long stretches while the selling price moved up and down: Signature Hoodie $120 (Jan 2025 to Nov 13, 2026 captures), Signature Sweatpants $70, Pastel Sweatpants $70 then $60 (from May 2025), Dream Cloud Pet Sofa Bed $99, Weighted Hoodie $170, Snak Hoodie $140, Pastel Paw Hoodie $50 (through June 2026).</li>
+<li>The selling price changed often (for example, the Signature Hoodie ranged from $39 to $65 on the sampled pages), but in no sampled capture did any product's selling price reach its crossed-out price.</li>
+<li>The homepage and product pages carried rotating sale banners the whole time: "New Years Sale", "Winter Sale", "Spring Sale", "Tariff Sale", "Summer Sale", "Fall Sale", "Up To 60% OFF", "Up to 70% OFF Sitewide", "Up to 80% Off", and on Dec 16, 2026, "ComfrtCore™ Sale" and "Up to 70% Off*".</li>
+<li>The label on the crossed-out price changed over time: "Compare Price" (2025), then "Traditional retail" (Jan 2026, Pastel Sweatpants), "Comparable Product Value*" (June 2026), and now <strong>"Comp value"</strong>. Comfrt's current "Comp value" disclosure says: <em>"Comp. Value represents the price that was previously offered for the product or the estimated market price for comparable items elsewhere. As prices often fluctuate, we cannot guarantee that the comp value price reflects the prevailing market price at any given time."</em> An earlier disclosure said: <em>"Savings Based on Offering Prices, Not Actual Sales."</em></li>
+<li><strong>Correction to the figures used earlier:</strong> on Dec 16, 2026 the crossed-out "Comp value" prices shown on the live pages (Kelly's video and my own fetch of the live pages) were: Signature Hoodie <strong>$150</strong>, Signature Sweatpants <strong>$70</strong>, Pet Sofa Bed $99, Pastel Hoodie – Mega <strong>$150</strong>, Pastel Sweatpants <strong>$60</strong>, Snak Hoodie <strong>$140</strong>, Weighted Hoodie <strong>$170</strong>, Pastel Paw Hoodie $75. Earlier notes listed $59, $59, $110, $90, $110 and $120 for some of these. Those numbers do not match the video or the live pages, so this report uses the verified figures.</li>
+</ul>
+<h2>2. Law</h2>
+<ul>
+<li><strong>Utah Code § 13-11-4(2)(h)</strong> (effective 5/6/2026): a supplier commits a deceptive act or practice if it "indicates that a specific price advantage exists, if the specific price advantage does not." <a href="https://le.utah.gov/xcode/Title13/Chapter11/C13-11-S4_2026050620260506.html">le.utah.gov</a></li>
+<li><strong>Utah Code § 13-11-19(2)</strong> (effective 5/7/2025): "A consumer who suffers loss as a result of a violation of this chapter may recover actual damages plus court costs." Subsection (5) lets the court award a reasonable attorney fee, but that matters little in small claims, where parties usually appear without lawyers. <a href="https://le.utah.gov/xcode/Title13/Chapter11/C13-11-S19_2025050720250507.html">le.utah.gov</a></li>
+<li><strong>Utah Code § 13-11-2(4)</strong> (effective 5/7/2025): the Act is to be construed liberally to "make state regulation of consumer sales practices consistent with the policies of the Federal Trade Commission Act relating to consumer protection." <a href="https://le.utah.gov/xcode/Title13/Chapter11/C13-11-S2_2025050720250507.html">le.utah.gov</a></li>
+<li><strong>16 CFR 233.1, FTC Guides Against Deceptive Pricing (former price comparisons)</strong>, current eCFR text (Title 16 up to date as of Dec 14, 2026): a former price is a legitimate basis for a comparison only if it "is the actual, bona fide price at which the article was offered to the public on a regular basis for a reasonably substantial period of time." Under (b), the price must be one "at which the product was openly and actively offered for sale, for a reasonably substantial period of time, in the recent, regular course of his business." Under (d), a price comparison is fictitious where the advertiser "might use a price at which he never offered the article at all." <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-233/section-233.1">ecfr.gov</a>. These are FTC guides, not a Utah statute. They help show what counts as a price advantage that "does not" exist.</li>
+</ul>
+<h2>3. Method</h2>
+<ul>
+<li>Product URLs: comfrt.com/products/signature-fit-unisex-hoodie, /signature-fit-sweatpants, /pet-sofa-bed, /pastel-collection (Pastel Hoodie – Mega), /pastel-sweatpants, /snak-hoodie, /weighted-hoodie, /pastel-paw-hoodie, plus the homepage.</li>
+<li>The Wayback Machine CDX API listed every capture from Jan 1, 2025 to Dec 31, 2026. From those lists I sampled captures, usually one page capture and one Shopify product-data capture (<code>.js</code>) per month where available, and downloaded them with curl.</li>
+<li>From each page capture I read the price and crossed-out price shown at the top of the product page, the label next to the crossed-out price, and the sale banner text. From each <code>.js</code> capture I read the Shopify <code>price</code> and <code>compare_at_price</code> for every variant.</li>
+<li>On HTML pages the price at the top is the price of the variant the page loaded with, which depends on color and size. Prices in the <code>.js</code> data cover every variant. Both are recorded in <code>snapshots.csv</code>.</li>
+<li>Snapshot links use the form <code>https://web.archive.org/web/&lt;timestamp&gt;/&lt;original URL&gt;</code>. Wayback timestamps are in UTC.</li>
+</ul>
+<h2>4. Archive coverage</h2>
+<table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Captures in CDX (HTTP 200, page + .js)</th>
+<th>First capture</th>
+<th>Last capture</th>
+<th>Months with captures</th>
+<th>Sampled rows in CSV</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Signature Hoodie</td>
+<td>399</td>
+<td>2025-01-01</td>
+<td>2026-12-10</td>
+<td>21</td>
+<td>40</td>
+</tr>
+<tr>
+<td>Signature Sweatpants</td>
+<td>387</td>
+<td>2025-01-01</td>
+<td>2026-12-10</td>
+<td>21</td>
+<td>40</td>
+</tr>
+<tr>
+<td>Dream Cloud Pet Sofa Bed</td>
+<td>28</td>
+<td>2025-08-25</td>
+<td>2026-06-22</td>
+<td>8</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Pastel Hoodie (Mega)</td>
+<td>384</td>
+<td>2025-01-01</td>
+<td>2026-12-10</td>
+<td>20</td>
+<td>36</td>
+</tr>
+<tr>
+<td>Pastel Sweatpants</td>
+<td>377</td>
+<td>2025-01-01</td>
+<td>2026-12-10</td>
+<td>20</td>
+<td>36</td>
+</tr>
+<tr>
+<td>Snak Hoodie</td>
+<td>19</td>
+<td>2026-06-17</td>
+<td>2026-12-08</td>
+<td>3</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Weighted Hoodie</td>
+<td>26</td>
+<td>2025-03-28</td>
+<td>2026-11-12</td>
+<td>13</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Pastel Paw Hoodie</td>
+<td>20</td>
+<td>2025-05-23</td>
+<td>2026-06-22</td>
+<td>11</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Homepage</td>
+<td>347</td>
+<td>2025-01-01</td>
+<td>2026-12-09</td>
+<td>23</td>
+<td>24</td>
+</tr>
+</tbody>
+</table>
+<h2>5. Price tables by product</h2>
+<p>"Page" rows show the price and crossed-out price displayed at the top of the product page. "Data (.js)" rows show the Shopify product-level price and compare-at price, followed by the variant breakdown (price/compare-at: number of variants).</p>
+<h3>Signature Hoodie  (<code>/products/signature-fit-unisex-hoodie</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Capture date</th>
+<th>Source</th>
+<th>Price shown</th>
+<th>Crossed-out price</th>
+<th>Label</th>
+<th>Banner / sale text / variant data</th>
+<th>Snapshot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-01-16</td>
+<td>Page</td>
+<td>$55</td>
+<td>$120</td>
+<td>Compare Price</td>
+<td>New Years Sale; Up To 60% OFF</td>
+<td><a href="https://web.archive.org/web/20250116025012/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-02-17</td>
+<td>Page</td>
+<td>$49</td>
+<td>$120</td>
+<td>Compare Price</td>
+<td>Up To 60% OFF; Winter Sale</td>
+<td><a href="https://web.archive.org/web/20250217062729/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-03-22</td>
+<td>Page</td>
+<td>$59</td>
+<td>$120</td>
+<td>Compare Price</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250322184518/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-03-27</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>65/120:81; 59/120:9; 55/120:8; 39/120:6; 49/120:6; 45/120:2</td>
+<td><a href="https://web.archive.org/web/20250327142842/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2025-04-12</td>
+<td>Page</td>
+<td>$55</td>
+<td>$120</td>
+<td>Compare Price</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250412234403/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-04-14</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>65/120:88; 39/120:6; 55/120:5; 49/120:5; 59/120:5; 45/120:3</td>
+<td><a href="https://web.archive.org/web/20250414075420/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2025-05-17</td>
+<td>Page</td>
+<td>$45</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Spring Sale; Tariff Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250517011030/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-05-17</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>65/120:35; 55/120:27; 39/120:22; 45/120:11; 49/120:9; 59/120:5; 69/120:2; 75/120:1</td>
+<td><a href="https://web.archive.org/web/20250517011034/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2025-06-18</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/120:53; 65/120:15; 45/120:14; 55/120:13; 49/120:9; 69/120:4; 59/120:3; 100/120:1</td>
+<td><a href="https://web.archive.org/web/20250618123011/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2025-06-23</td>
+<td>Page</td>
+<td>$39</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250623201023/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-07-11</td>
+<td>Page</td>
+<td>$39</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250711131525/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-07-15</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/120:77; 45/120:23; 49/120:10; 55/120:1; 100/120:1</td>
+<td><a href="https://web.archive.org/web/20250715071824/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2025-08-10</td>
+<td>Page</td>
+<td>$49</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250810184629/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-08-10</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/120:48; 45/120:15; 59/120:13; 49/120:13; 65/120:11; 55/120:11; 100/120:1</td>
+<td><a href="https://web.archive.org/web/20250810184632/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2025-09-16</td>
+<td>Page</td>
+<td>$65</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20250916063435/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-09-16</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>65/120:61; 39/120:23; 49/120:11; 45/120:7; 55/120:5; 59/120:4; 100/120:1</td>
+<td><a href="https://web.archive.org/web/20250916063437/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2025-10-16</td>
+<td>Page</td>
+<td>$49</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251016062830/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-10-19</td>
+<td>Data (.js)</td>
+<td>$49</td>
+<td>$120</td>
+<td></td>
+<td>49/120:126</td>
+<td><a href="https://web.archive.org/web/20251019101132/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2025-11-10</td>
+<td>Page</td>
+<td>$49</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251110132939/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-11-10</td>
+<td>Data (.js)</td>
+<td>$45</td>
+<td>$120</td>
+<td></td>
+<td>49/120:112; 45/120:14</td>
+<td><a href="https://web.archive.org/web/20251110132941/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2025-12-09</td>
+<td>Page</td>
+<td>$55</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20251209092133/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-12-09</td>
+<td>Data (.js)</td>
+<td>$45</td>
+<td>$120</td>
+<td></td>
+<td>49/120:99; 45/120:14; 55/120:13</td>
+<td><a href="https://web.archive.org/web/20251209092135/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-01-19</td>
+<td>Page</td>
+<td>$49</td>
+<td>$105</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260119075448/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-01-19</td>
+<td>Data (.js)</td>
+<td>$45</td>
+<td>$120</td>
+<td></td>
+<td>49/120:103; 55/120:28; 45/120:9</td>
+<td><a href="https://web.archive.org/web/20260119075451/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-02-07</td>
+<td>Page</td>
+<td>$55</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260207224204/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-02-15</td>
+<td>Data (.js)</td>
+<td>$45</td>
+<td>$120</td>
+<td></td>
+<td>49/120:42; 65/120:35; 55/120:26; 59/120:25; 45/120:10; 69/120:2</td>
+<td><a href="https://web.archive.org/web/20260215101610/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-03-16</td>
+<td>Page</td>
+<td>$49</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260316133635/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-03-19</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>49/120:53; 45/120:23; 55/120:22; 69/120:14; 59/120:13; 65/120:11; 39/120:4</td>
+<td><a href="https://web.archive.org/web/20260319190435/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-04-16</td>
+<td>Page</td>
+<td>$39</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260416211606/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-04-19</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/120:66; 49/120:46; 45/120:15; 55/120:12; 69/120:10; 65/120:7; 59/120:5</td>
+<td><a href="https://web.archive.org/web/20260419143916/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-05-20</td>
+<td>Page</td>
+<td>$49</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260520001340/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-05-20</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/120:70; 49/120:66; 45/120:17; 69/120:12; 55/120:9; 65/120:5; 59/120:3</td>
+<td><a href="https://web.archive.org/web/20260520001355/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-06-29</td>
+<td>Page</td>
+<td>$39</td>
+<td>$120</td>
+<td>Comparable Product Value*</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260629060624/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-07-24</td>
+<td>Page</td>
+<td>$49</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260724011140/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-11-01</td>
+<td>Page</td>
+<td>$39</td>
+<td>$120</td>
+<td>Comp value</td>
+<td>Up to 70% Off</td>
+<td><a href="https://web.archive.org/web/20261101074014/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-11-01</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/120:185; 45/120:2; 49/120:2</td>
+<td><a href="https://web.archive.org/web/20261101074023/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-11-02</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/120:185; 45/120:2; 49/120:2</td>
+<td><a href="https://web.archive.org/web/20261102151015/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-11-13</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/120:185; 45/120:2; 49/120:2</td>
+<td><a href="https://web.archive.org/web/20261113075716/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-11-22</td>
+<td>Page</td>
+<td>$39</td>
+<td>$150</td>
+<td>Comp value</td>
+<td>Up to 80% Off</td>
+<td><a href="https://web.archive.org/web/20261122021410/https://comfrt.com/products/signature-fit-unisex-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-12-10</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/150:185; 45/170:2; 49/120:2</td>
+<td><a href="https://web.archive.org/web/20261210200729/https://comfrt.com/products/signature-fit-unisex-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live page</td>
+<td>$39</td>
+<td>$150</td>
+<td>Comp value</td>
+<td>ComfrtCore™ Sale; Up to 70% Off*</td>
+<td><a href="https://comfrt.com/products/signature-fit-unisex-hoodie">live</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/150:185; 45/170:2; 49/120:2</td>
+<td><a href="https://comfrt.com/products/signature-fit-unisex-hoodie.js">live</a></td>
+</tr>
+</tbody>
+</table>
+<h3>Signature Sweatpants  (<code>/products/signature-fit-sweatpants</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Capture date</th>
+<th>Source</th>
+<th>Price shown</th>
+<th>Crossed-out price</th>
+<th>Label</th>
+<th>Banner / sale text / variant data</th>
+<th>Snapshot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-01-16</td>
+<td>Page</td>
+<td>$49</td>
+<td>$70</td>
+<td>Compare Price</td>
+<td>New Years Sale; Up To 60% OFF</td>
+<td><a href="https://web.archive.org/web/20250116025023/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-02-17</td>
+<td>Page</td>
+<td>$39</td>
+<td>$70</td>
+<td>Compare Price</td>
+<td>Up To 60% OFF; Winter Sale</td>
+<td><a href="https://web.archive.org/web/20250217062729/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-03-22</td>
+<td>Page</td>
+<td>$39</td>
+<td>$70</td>
+<td>Compare Price</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250322114310/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-03-28</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>55/70:39; 29/70:26; 39/70:18; 49/70:16; 45/70:9; 35/70:4</td>
+<td><a href="https://web.archive.org/web/20250328051949/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-04-12</td>
+<td>Page</td>
+<td>$39</td>
+<td>$70</td>
+<td>Compare Price</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250412182609/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-04-14</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>55/70:39; 29/70:27; 49/70:17; 39/70:15; 35/70:7; 45/70:7</td>
+<td><a href="https://web.archive.org/web/20250414073914/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-05-17</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>29/70:48; 35/70:19; 39/70:13; 55/70:13; 45/70:10; 49/70:9</td>
+<td><a href="https://web.archive.org/web/20250517024300/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-05-18</td>
+<td>Page</td>
+<td>$45</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Spring Sale; Tariff Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250518042320/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-06-18</td>
+<td>Page</td>
+<td>$29</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Pre-Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250618123133/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-06-23</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>29/70:95; 35/70:10; 39/70:5; 55/70:1; 45/70:1</td>
+<td><a href="https://web.archive.org/web/20250623201425/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-07-11</td>
+<td>Page</td>
+<td>$29</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250711131929/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-07-18</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>29/70:99; 35/70:9; 39/70:3; 49/70:1</td>
+<td><a href="https://web.archive.org/web/20250718173806/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-08-09</td>
+<td>Page</td>
+<td>$49</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250809154004/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-08-10</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>29/70:70; 39/70:15; 49/70:11; 35/70:10; 45/70:6</td>
+<td><a href="https://web.archive.org/web/20250810184420/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-09-16</td>
+<td>Page</td>
+<td>$49</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Fall Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250916163523/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-09-16</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>29/70:43; 49/70:38; 35/70:14; 45/70:10; 39/70:7</td>
+<td><a href="https://web.archive.org/web/20250916163525/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-10-12</td>
+<td>Page</td>
+<td>$39</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251012175046/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-10-19</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$70</td>
+<td></td>
+<td>39/70:126</td>
+<td><a href="https://web.archive.org/web/20251019101136/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-11-10</td>
+<td>Page</td>
+<td>$39</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251110132918/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-11-10</td>
+<td>Data (.js)</td>
+<td>$35</td>
+<td>$70</td>
+<td></td>
+<td>39/70:112; 35/70:14</td>
+<td><a href="https://web.archive.org/web/20251110132922/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-12-09</td>
+<td>Page</td>
+<td>$39</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20251209093226/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-12-12</td>
+<td>Data (.js)</td>
+<td>$35</td>
+<td>$70</td>
+<td></td>
+<td>39/70:86; 45/70:28; 35/70:12</td>
+<td><a href="https://web.archive.org/web/20251212063117/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-01-19</td>
+<td>Data (.js)</td>
+<td>$35</td>
+<td>$70</td>
+<td></td>
+<td>39/70:100; 45/70:28; 35/70:12</td>
+<td><a href="https://web.archive.org/web/20260119075510/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-01-20</td>
+<td>Page</td>
+<td>$39</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260120153622/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-02-15</td>
+<td>Page</td>
+<td>$35</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260215103646/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-02-15</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>45/70:68; 39/70:41; 29/70:23; 35/70:15</td>
+<td><a href="https://web.archive.org/web/20260215103648/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-03-24</td>
+<td>Page</td>
+<td>$39</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260324082116/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-03-24</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>29/70:60; 45/70:38; 39/70:30; 35/70:19</td>
+<td><a href="https://web.archive.org/web/20260324082129/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-04-19</td>
+<td>Page</td>
+<td>$39</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260419144603/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-04-19</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>29/70:52; 39/70:43; 45/70:39; 35/70:20</td>
+<td><a href="https://web.archive.org/web/20260419144615/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-05-10</td>
+<td>Page</td>
+<td>$39</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260510172004/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-05-20</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>29/70:76; 39/70:58; 45/70:26; 35/70:15</td>
+<td><a href="https://web.archive.org/web/20260520010458/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-06-22</td>
+<td>Page</td>
+<td>$29</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260622001415/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-07-16</td>
+<td>Page</td>
+<td>$39</td>
+<td>$70</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260716193719/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-11-03</td>
+<td>Data (.js)</td>
+<td>$35</td>
+<td>$70</td>
+<td></td>
+<td>35/70:203</td>
+<td><a href="https://web.archive.org/web/20261103063341/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-11-19</td>
+<td>Page</td>
+<td>$35</td>
+<td>$70</td>
+<td>Comp value</td>
+<td>Extra 20% off $95+ with code EARLYACCESS; Up to 70% Off</td>
+<td><a href="https://web.archive.org/web/20261119073912/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-11-22</td>
+<td>Page</td>
+<td>$35</td>
+<td>$70</td>
+<td>Comp value</td>
+<td>Black Friday: 25% off apparel &amp; accessories $95 min.; Up to 80% Off</td>
+<td><a href="https://web.archive.org/web/20261122021416/https://comfrt.com/products/signature-fit-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-11-27</td>
+<td>Data (.js)</td>
+<td>$35</td>
+<td>$70</td>
+<td></td>
+<td>35/70:203</td>
+<td><a href="https://web.archive.org/web/20261127071005/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-12-08</td>
+<td>Data (.js)</td>
+<td>$35</td>
+<td>$70</td>
+<td></td>
+<td>35/70:203</td>
+<td><a href="https://web.archive.org/web/20261208115428/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-12-10</td>
+<td>Data (.js)</td>
+<td>$35</td>
+<td>$70</td>
+<td></td>
+<td>35/70:203</td>
+<td><a href="https://web.archive.org/web/20261210104742/https://comfrt.com/products/signature-fit-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live page</td>
+<td>$35</td>
+<td>$70</td>
+<td>Comp value</td>
+<td>ComfrtCore™ Sale; Up to 70% Off*</td>
+<td><a href="https://comfrt.com/products/signature-fit-sweatpants">live</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live data (.js)</td>
+<td>$35</td>
+<td>$70</td>
+<td></td>
+<td>35/70:203</td>
+<td><a href="https://comfrt.com/products/signature-fit-sweatpants.js">live</a></td>
+</tr>
+</tbody>
+</table>
+<h3>Dream Cloud Pet Sofa Bed  (<code>/products/pet-sofa-bed</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Capture date</th>
+<th>Source</th>
+<th>Price shown</th>
+<th>Crossed-out price</th>
+<th>Label</th>
+<th>Banner / sale text / variant data</th>
+<th>Snapshot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-08-28</td>
+<td>Page</td>
+<td>$65</td>
+<td>$99</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250828022109/https://comfrt.com/products/pet-sofa-bed">link</a></td>
+</tr>
+<tr>
+<td>2025-09-10</td>
+<td>Page</td>
+<td>$65</td>
+<td>$99</td>
+<td>strikethrough (no label shown)</td>
+<td>Fall Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250910205806/https://comfrt.com/products/pet-sofa-bed">link</a></td>
+</tr>
+<tr>
+<td>2025-11-12</td>
+<td>Page</td>
+<td>$59</td>
+<td>$99</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251112081932/https://comfrt.com/products/pet-sofa-bed">link</a></td>
+</tr>
+<tr>
+<td>2026-01-14</td>
+<td>Page</td>
+<td>$59</td>
+<td>$99</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260114140559/https://comfrt.com/products/pet-sofa-bed">link</a></td>
+</tr>
+<tr>
+<td>2026-02-16</td>
+<td>Page</td>
+<td>$59</td>
+<td>$99</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260216190342/https://comfrt.com/products/pet-sofa-bed">link</a></td>
+</tr>
+<tr>
+<td>2026-04-19</td>
+<td>Page</td>
+<td>$59</td>
+<td>$99</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260419151645/https://comfrt.com/products/pet-sofa-bed">link</a></td>
+</tr>
+<tr>
+<td>2026-05-19</td>
+<td>Page</td>
+<td>$59</td>
+<td>$99</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260519233433/https://comfrt.com/products/pet-sofa-bed">link</a></td>
+</tr>
+<tr>
+<td>2026-06-22</td>
+<td>Page</td>
+<td>$59</td>
+<td>$99</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260622001415/https://comfrt.com/products/pet-sofa-bed">link</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live page</td>
+<td>$59</td>
+<td>$99</td>
+<td>Comp value</td>
+<td>ComfrtCore™ Sale; Up to 70% Off*</td>
+<td><a href="https://comfrt.com/products/pet-sofa-bed">live</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live data (.js)</td>
+<td>$59</td>
+<td>$99</td>
+<td></td>
+<td>59/99:2</td>
+<td><a href="https://comfrt.com/products/pet-sofa-bed.js">live</a></td>
+</tr>
+</tbody>
+</table>
+<h3>Pastel Hoodie (Mega)  (<code>/products/pastel-collection</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Capture date</th>
+<th>Source</th>
+<th>Price shown</th>
+<th>Crossed-out price</th>
+<th>Label</th>
+<th>Banner / sale text / variant data</th>
+<th>Snapshot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-01-21</td>
+<td>Page</td>
+<td>$65</td>
+<td>$120</td>
+<td>Compare Price</td>
+<td>New Years Sale; Up To 60% OFF</td>
+<td><a href="https://web.archive.org/web/20250121113000/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2025-02-18</td>
+<td>Page</td>
+<td>$65</td>
+<td>$120</td>
+<td>Compare Price</td>
+<td>Up To 60% OFF; Winter Sale</td>
+<td><a href="https://web.archive.org/web/20250218084851/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2025-03-22</td>
+<td>Page</td>
+<td>$65</td>
+<td>$120</td>
+<td>Compare Price</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250322205604/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2025-03-27</td>
+<td>Data (.js)</td>
+<td>$59</td>
+<td>$120</td>
+<td></td>
+<td>65/120:40; 59/120:2</td>
+<td><a href="https://web.archive.org/web/20250327145937/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2025-04-13</td>
+<td>Page</td>
+<td>$65</td>
+<td>$120</td>
+<td>Compare Price</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250413010724/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2025-04-14</td>
+<td>Data (.js)</td>
+<td>$65</td>
+<td>$120</td>
+<td></td>
+<td>65/120:42</td>
+<td><a href="https://web.archive.org/web/20250414092559/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2025-05-18</td>
+<td>Page</td>
+<td>$49</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Spring Sale; Tariff Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250518051904/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2025-05-18</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>55/120:56; 49/120:10; 65/120:8; 45/120:5; 59/120:2; 39/120:2; 75/120:1</td>
+<td><a href="https://web.archive.org/web/20250518153023/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2025-06-23</td>
+<td>Page</td>
+<td>$59</td>
+<td>$100</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250623220703/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2025-06-23</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>65/120:35; 39/120:25; 55/120:9; 59/120:6; 45/120:4; 49/120:3; 100/120:1; 69/120:1</td>
+<td><a href="https://web.archive.org/web/20250623220706/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2025-07-11</td>
+<td>Page</td>
+<td>$65</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250711142118/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2025-07-11</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>65/120:37; 39/120:18; 45/120:10; 49/120:6; 55/120:6; 59/120:5; 100/120:1; 69/120:1</td>
+<td><a href="https://web.archive.org/web/20250711142121/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2025-08-09</td>
+<td>Page</td>
+<td>$65</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250809061702/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2025-08-09</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>65/120:43; 55/120:15; 45/120:8; 49/120:8; 59/120:7; 39/120:1; 100/120:1; 69/120:1</td>
+<td><a href="https://web.archive.org/web/20250809171415/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2025-09-14</td>
+<td>Page</td>
+<td>$59</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Fall Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250914143204/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2025-09-19</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>65/120:26; 55/120:19; 39/120:16; 49/120:9; 45/120:7; 59/120:5; 100/120:1; 69/120:1</td>
+<td><a href="https://web.archive.org/web/20250919223806/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2025-10-12</td>
+<td>Page</td>
+<td>$45</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251012180330/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2025-10-19</td>
+<td>Data (.js)</td>
+<td>$49</td>
+<td>$120</td>
+<td></td>
+<td>49/120:84</td>
+<td><a href="https://web.archive.org/web/20251019103341/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2025-11-10</td>
+<td>Page</td>
+<td>$49</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251110134437/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2025-11-10</td>
+<td>Data (.js)</td>
+<td>$49</td>
+<td>$120</td>
+<td></td>
+<td>49/120:84</td>
+<td><a href="https://web.archive.org/web/20251110134439/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2025-12-06</td>
+<td>Data (.js)</td>
+<td>$49</td>
+<td>$120</td>
+<td></td>
+<td>49/120:81; 55/120:3</td>
+<td><a href="https://web.archive.org/web/20251206225641/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2025-12-09</td>
+<td>Page</td>
+<td>$49</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20251209105927/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2026-01-24</td>
+<td>Page</td>
+<td>$49</td>
+<td>$99</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260124181305/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2026-01-24</td>
+<td>Data (.js)</td>
+<td>$49</td>
+<td>$120</td>
+<td></td>
+<td>49/120:78; 55/120:6</td>
+<td><a href="https://web.archive.org/web/20260124181307/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2026-02-08</td>
+<td>Page</td>
+<td>$55</td>
+<td>$99</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260208022302/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2026-02-08</td>
+<td>Data (.js)</td>
+<td>$45</td>
+<td>$120</td>
+<td></td>
+<td>55/120:41; 49/120:24; 59/120:18; 45/120:1</td>
+<td><a href="https://web.archive.org/web/20260208022306/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2026-03-15</td>
+<td>Page</td>
+<td>$45</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260315025542/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2026-03-19</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>65/120:30; 49/120:23; 55/120:14; 59/120:10; 45/120:6; 39/120:1</td>
+<td><a href="https://web.archive.org/web/20260319202747/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2026-04-12</td>
+<td>Page</td>
+<td>$39</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Spring Sale; Spring Sale: Up to 70% Off + extra 20% Off Select Styles</td>
+<td><a href="https://web.archive.org/web/20260412234911/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2026-04-16</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>65/120:35; 49/120:17; 39/120:10; 45/120:9; 59/120:7; 55/120:6</td>
+<td><a href="https://web.archive.org/web/20260416220631/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2026-05-20</td>
+<td>Page</td>
+<td>$39</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260520014202/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2026-05-20</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>65/120:29; 39/120:22; 49/120:19; 59/120:7; 45/120:4; 55/120:3</td>
+<td><a href="https://web.archive.org/web/20260520014215/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2026-06-17</td>
+<td>Page</td>
+<td>$49</td>
+<td>$120</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260617173404/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2026-11-17</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/150:83; 49/120:25; 65/120:4; 55/120:3; 45/170:2; 59/120:2</td>
+<td><a href="https://web.archive.org/web/20261117202804/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>2026-11-22</td>
+<td>Page</td>
+<td>$39</td>
+<td>$150</td>
+<td>Comp value</td>
+<td>Black Friday: 25% off apparel &amp; accessories $95 min.; Up to 80% Off</td>
+<td><a href="https://web.archive.org/web/20261122021425/https://comfrt.com/products/pastel-collection">link</a></td>
+</tr>
+<tr>
+<td>2026-12-10</td>
+<td>Data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/150:83; 49/120:25; 65/120:4; 55/120:3; 45/170:2; 59/120:2</td>
+<td><a href="https://web.archive.org/web/20261210082616/https://comfrt.com/products/pastel-collection.js">link</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live page</td>
+<td>$39</td>
+<td>$150</td>
+<td>Comp value</td>
+<td>ComfrtCore™ Sale; Up to 70% Off*</td>
+<td><a href="https://comfrt.com/products/pastel-collection">live</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live data (.js)</td>
+<td>$39</td>
+<td>$120</td>
+<td></td>
+<td>39/150:83; 49/120:25; 65/120:4; 55/120:3; 45/170:2; 59/120:2</td>
+<td><a href="https://comfrt.com/products/pastel-collection.js">live</a></td>
+</tr>
+</tbody>
+</table>
+<h3>Pastel Sweatpants  (<code>/products/pastel-sweatpants</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Capture date</th>
+<th>Source</th>
+<th>Price shown</th>
+<th>Crossed-out price</th>
+<th>Label</th>
+<th>Banner / sale text / variant data</th>
+<th>Snapshot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-01-16</td>
+<td>Page</td>
+<td>$29</td>
+<td>$70</td>
+<td>Compare Price</td>
+<td>New Years Sale; Up To 60% OFF</td>
+<td><a href="https://web.archive.org/web/20250116033922/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-02-18</td>
+<td>Page</td>
+<td>$35</td>
+<td>$70</td>
+<td>Compare Price</td>
+<td>Up To 60% OFF; Winter Sale</td>
+<td><a href="https://web.archive.org/web/20250218084859/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-03-22</td>
+<td>Page</td>
+<td>$45</td>
+<td>$70</td>
+<td>Compare Price</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250322201507/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-03-27</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>55/70:21; 29/70:6; 49/70:6; 45/70:5; 35/70:4</td>
+<td><a href="https://web.archive.org/web/20250327144536/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-04-12</td>
+<td>Page</td>
+<td>$49</td>
+<td>$70</td>
+<td>Compare Price</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250412183615/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-04-14</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$70</td>
+<td></td>
+<td>55/70:21; 49/70:7; 35/70:6; 45/70:4; 29/70:4</td>
+<td><a href="https://web.archive.org/web/20250414095942/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-05-18</td>
+<td>Page</td>
+<td>$39</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Spring Sale; Tariff Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250518052010/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-05-18</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>39/60:50; 29/60:15; 35/60:8; 45/60:7; 55/60:3; 60/60:1</td>
+<td><a href="https://web.archive.org/web/20250518052013/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-06-18</td>
+<td>Page</td>
+<td>$29</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Pre-Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250618141415/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-06-18</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>29/60:56; 49/60:11; 35/60:7; 45/60:4; 39/60:4; 55/60:2</td>
+<td><a href="https://web.archive.org/web/20250618141418/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-07-11</td>
+<td>Page</td>
+<td>$29</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250711142828/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-07-13</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>29/60:52; 49/60:11; 35/60:10; 39/60:7; 45/60:4</td>
+<td><a href="https://web.archive.org/web/20250713065925/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-08-09</td>
+<td>Page</td>
+<td>$45</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250809171626/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-08-09</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>49/60:22; 29/60:21; 45/60:16; 39/60:13; 35/60:12</td>
+<td><a href="https://web.archive.org/web/20250809171629/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-09-14</td>
+<td>Page</td>
+<td>$39</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20250914141703/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-09-16</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>49/60:42; 29/60:13; 45/60:11; 35/60:10; 39/60:8</td>
+<td><a href="https://web.archive.org/web/20250916175123/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-10-17</td>
+<td>Page</td>
+<td>$39</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251017061917/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-10-17</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>39/60:60; 35/60:13; 29/60:11</td>
+<td><a href="https://web.archive.org/web/20251017061922/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-11-09</td>
+<td>Page</td>
+<td>$39</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251109184106/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2025-11-16</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>39/60:81; 29/60:3</td>
+<td><a href="https://web.archive.org/web/20251116184122/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-12-09</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>39/60:73; 45/60:8; 29/60:3</td>
+<td><a href="https://web.archive.org/web/20251209111316/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2025-12-12</td>
+<td>Page</td>
+<td>$39</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20251212080652/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-01-16</td>
+<td>Page</td>
+<td>$39</td>
+<td>$60</td>
+<td>Traditional retail</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260116065312/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-01-19</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>39/60:71; 45/60:10; 29/60:3</td>
+<td><a href="https://web.archive.org/web/20260119104104/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-02-08</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>45/60:64; 39/60:16; 29/60:4</td>
+<td><a href="https://web.archive.org/web/20260208003405/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-02-15</td>
+<td>Page</td>
+<td>$45</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260215105831/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-03-24</td>
+<td>Page</td>
+<td>$45</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260324092413/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-03-24</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>45/60:50; 39/60:19; 29/60:11; 35/60:4</td>
+<td><a href="https://web.archive.org/web/20260324092425/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-04-16</td>
+<td>Page</td>
+<td>$39</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260416221602/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-04-16</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>45/60:47; 39/60:16; 29/60:13; 35/60:8</td>
+<td><a href="https://web.archive.org/web/20260416221614/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-05-07</td>
+<td>Page</td>
+<td>$29</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260507085957/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-05-20</td>
+<td>Data (.js)</td>
+<td>$29</td>
+<td>$60</td>
+<td></td>
+<td>45/60:39; 29/60:26; 39/60:14; 35/60:5</td>
+<td><a href="https://web.archive.org/web/20260520015717/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-06-17</td>
+<td>Page</td>
+<td>$39</td>
+<td>$60</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260617173404/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-11-22</td>
+<td>Page</td>
+<td>$35</td>
+<td>$60</td>
+<td>Comp value</td>
+<td>Black Friday: 25% off apparel &amp; accessories $95 min.; Up to 80% Off</td>
+<td><a href="https://web.archive.org/web/20261122021425/https://comfrt.com/products/pastel-sweatpants">link</a></td>
+</tr>
+<tr>
+<td>2026-12-08</td>
+<td>Data (.js)</td>
+<td>—</td>
+<td>—</td>
+<td></td>
+<td>Wayback returned 'Temporarily Offline'</td>
+<td><a href="https://web.archive.org/web/20261208121322/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>2026-12-10</td>
+<td>Data (.js)</td>
+<td>$35</td>
+<td>$60</td>
+<td></td>
+<td>35/60:119</td>
+<td><a href="https://web.archive.org/web/20261210092338/https://comfrt.com/products/pastel-sweatpants.js">link</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live page</td>
+<td>$35</td>
+<td>$60</td>
+<td>Comp value</td>
+<td>ComfrtCore™ Sale; Up to 70% Off*</td>
+<td><a href="https://comfrt.com/products/pastel-sweatpants">live</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live data (.js)</td>
+<td>$35</td>
+<td>$60</td>
+<td></td>
+<td>35/60:119</td>
+<td><a href="https://comfrt.com/products/pastel-sweatpants.js">live</a></td>
+</tr>
+</tbody>
+</table>
+<h3>Snak Hoodie  (<code>/products/snak-hoodie</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Capture date</th>
+<th>Source</th>
+<th>Price shown</th>
+<th>Crossed-out price</th>
+<th>Label</th>
+<th>Banner / sale text / variant data</th>
+<th>Snapshot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-06-17</td>
+<td>Page</td>
+<td>$59</td>
+<td>$140</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260617173404/https://comfrt.com/products/snak-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-11-11</td>
+<td>Page</td>
+<td>$59</td>
+<td>$140</td>
+<td>Comp value</td>
+<td>Extra 20% off $95+ with code EARLYACCESS; Up to 70% Off</td>
+<td><a href="https://web.archive.org/web/20261111141202/https://comfrt.com/products/snak-hoodie?">link</a></td>
+</tr>
+<tr>
+<td>2026-11-12</td>
+<td>Page</td>
+<td>$59</td>
+<td>$140</td>
+<td>Comp value</td>
+<td>Extra 20% off $95+ with code EARLYACCESS; Up to 70% Off</td>
+<td><a href="https://web.archive.org/web/20261112052523/https://comfrt.com/products/snak-hoodie?">link</a></td>
+</tr>
+<tr>
+<td>2026-11-22</td>
+<td>Page</td>
+<td>$59</td>
+<td>$140</td>
+<td>Comp value</td>
+<td>Black Friday: 25% off apparel &amp; accessories $95 min.; Up to 80% Off</td>
+<td><a href="https://web.archive.org/web/20261122021425/https://comfrt.com/products/snak-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-11-27</td>
+<td>Data (.js)</td>
+<td>$59</td>
+<td>$140</td>
+<td></td>
+<td>59/140:35</td>
+<td><a href="https://web.archive.org/web/20261127065821/https://comfrt.com/products/snak-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-12-08</td>
+<td>Data (.js)</td>
+<td>$59</td>
+<td>$140</td>
+<td></td>
+<td>59/140:35</td>
+<td><a href="https://web.archive.org/web/20261208115139/https://comfrt.com/products/snak-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-12-08</td>
+<td>Page</td>
+<td>$59</td>
+<td>$140</td>
+<td>Comp value</td>
+<td>Up to 70% Off*</td>
+<td><a href="https://web.archive.org/web/20261208162716/https://comfrt.com/products/snak-hoodie?">link</a></td>
+</tr>
+<tr>
+<td>2026-12-08</td>
+<td>Page</td>
+<td>$59</td>
+<td>$140</td>
+<td>Comp value</td>
+<td>Up to 70% Off*</td>
+<td><a href="https://web.archive.org/web/20261208210007/https://comfrt.com/products/snak-hoodie?">link</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live page</td>
+<td>$59</td>
+<td>$140</td>
+<td>Comp value</td>
+<td>ComfrtCore™ Sale; Up to 70% Off*</td>
+<td><a href="https://comfrt.com/products/snak-hoodie">live</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live data (.js)</td>
+<td>$59</td>
+<td>$140</td>
+<td></td>
+<td>59/140:35</td>
+<td><a href="https://comfrt.com/products/snak-hoodie.js">live</a></td>
+</tr>
+</tbody>
+</table>
+<h3>Weighted Hoodie  (<code>/products/weighted-hoodie</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Capture date</th>
+<th>Source</th>
+<th>Price shown</th>
+<th>Crossed-out price</th>
+<th>Label</th>
+<th>Banner / sale text / variant data</th>
+<th>Snapshot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-03-28</td>
+<td>Page</td>
+<td>$99</td>
+<td>$170</td>
+<td>Compare Price</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250328084803/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-04-22</td>
+<td>Page</td>
+<td>$95</td>
+<td>$170</td>
+<td>Compare Price</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250422035954/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-05-19</td>
+<td>Page</td>
+<td>$85</td>
+<td>$170</td>
+<td>strikethrough (no label shown)</td>
+<td>Spring Sale; Tariff Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250519002233/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-08-14</td>
+<td>Page</td>
+<td>$79</td>
+<td>$170</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250814055229/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-12-19</td>
+<td>Page</td>
+<td>$75</td>
+<td>$170</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20251219122738/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-01-29</td>
+<td>Page</td>
+<td>$75</td>
+<td>$170</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260129132102/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-02-19</td>
+<td>Page</td>
+<td>$89</td>
+<td>$170</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260219083156/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-03-16</td>
+<td>Page</td>
+<td>$79</td>
+<td>$170</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260316171018/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-04-18</td>
+<td>Page</td>
+<td>$85</td>
+<td>$170</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260418204535/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-05-29</td>
+<td>Page</td>
+<td>$75</td>
+<td>$170</td>
+<td>strikethrough (no label shown)</td>
+<td>Pre-Summer Sale</td>
+<td><a href="https://web.archive.org/web/20260529030143/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-05-29</td>
+<td>Data (.js)</td>
+<td>$75</td>
+<td>$170</td>
+<td></td>
+<td>75/170:24; 85/170:2; 79/170:2</td>
+<td><a href="https://web.archive.org/web/20260529030157/https://comfrt.com/products/weighted-hoodie.js">link</a></td>
+</tr>
+<tr>
+<td>2026-06-29</td>
+<td>Page</td>
+<td>$75</td>
+<td>$170</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260629060621/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-07-21</td>
+<td>Page</td>
+<td>—</td>
+<td>—</td>
+<td></td>
+<td>Canadian (en-ca) version of the page; displayed prices not used</td>
+<td><a href="https://web.archive.org/web/20260721041512/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-11-12</td>
+<td>Page</td>
+<td>$75</td>
+<td>$170</td>
+<td>Comp value</td>
+<td>Extra 20% off $95+ with code EARLYACCESS; Up to 70% Off</td>
+<td><a href="https://web.archive.org/web/20261112135755/https://comfrt.com/products/weighted-hoodie">link</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live page</td>
+<td>$75</td>
+<td>$170</td>
+<td>Comp value</td>
+<td>ComfrtCore™ Sale; Up to 70% Off*</td>
+<td><a href="https://comfrt.com/products/weighted-hoodie">live</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live data (.js)</td>
+<td>$75</td>
+<td>$170</td>
+<td></td>
+<td>75/170:28</td>
+<td><a href="https://comfrt.com/products/weighted-hoodie.js">live</a></td>
+</tr>
+</tbody>
+</table>
+<h3>Pastel Paw Hoodie  (<code>/products/pastel-paw-hoodie</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Capture date</th>
+<th>Source</th>
+<th>Price shown</th>
+<th>Crossed-out price</th>
+<th>Label</th>
+<th>Banner / sale text / variant data</th>
+<th>Snapshot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-05-23</td>
+<td>Page</td>
+<td>$29</td>
+<td>$50</td>
+<td>Compare Price</td>
+<td>Memorial Day Sale; Up To 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250523222429/https://comfrt.com/products/pastel-paw-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-06-24</td>
+<td>Page</td>
+<td>$29</td>
+<td>$50</td>
+<td>Compare Price</td>
+<td>Memorial Day Sale; Up To 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250624045314/https://comfrt.com/products/pastel-paw-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-09-08</td>
+<td>Page</td>
+<td>$19</td>
+<td>$50</td>
+<td>strikethrough (no label shown)</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250908112043/https://comfrt.com/products/pastel-paw-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-10-09</td>
+<td>Page</td>
+<td>$25</td>
+<td>$50</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251009204930/https://comfrt.com/products/pastel-paw-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-11-12</td>
+<td>Page</td>
+<td>$25</td>
+<td>$50</td>
+<td>strikethrough (no label shown)</td>
+<td>50% Off; Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251112175030/https://comfrt.com/products/pastel-paw-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2025-12-21</td>
+<td>Page</td>
+<td>$25</td>
+<td>$50</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20251221153902/https://comfrt.com/products/pastel-paw-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-02-14</td>
+<td>Page</td>
+<td>$29</td>
+<td>$50</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260214231642/https://comfrt.com/products/pastel-paw-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-03-14</td>
+<td>Page</td>
+<td>$29</td>
+<td>$50</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260314131723/https://comfrt.com/products/pastel-paw-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-04-17</td>
+<td>Page</td>
+<td>$25</td>
+<td>$50</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260417093026/https://comfrt.com/products/pastel-paw-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-05-19</td>
+<td>Page</td>
+<td>$29</td>
+<td>$50</td>
+<td>strikethrough (no label shown)</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260519233433/https://comfrt.com/products/pastel-paw-hoodie">link</a></td>
+</tr>
+<tr>
+<td>2026-06-22</td>
+<td>Page</td>
+<td>$19</td>
+<td>$50</td>
+<td>strikethrough (no label shown)</td>
+<td></td>
+<td><a href="https://web.archive.org/web/20260622001415/https://comfrt.com/products/pastel-paw-hoodie">link</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live page</td>
+<td>$19</td>
+<td>$75</td>
+<td>Comp value</td>
+<td>ComfrtCore™ Sale; Up to 70% Off*</td>
+<td><a href="https://comfrt.com/products/pastel-paw-hoodie">live</a></td>
+</tr>
+<tr>
+<td>Dec 16, 2026 (live)</td>
+<td>Live data (.js)</td>
+<td>$19</td>
+<td>$75</td>
+<td></td>
+<td>19/75:48</td>
+<td><a href="https://comfrt.com/products/pastel-paw-hoodie.js">live</a></td>
+</tr>
+</tbody>
+</table>
+<h3>Homepage banners</h3>
+<table>
+<thead>
+<tr>
+<th>Capture date</th>
+<th>Banner / sale text</th>
+<th>Snapshot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-01-16</td>
+<td>New Years Sale; Up To 60% OFF</td>
+<td><a href="https://web.archive.org/web/20250116025026/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2025-02-14</td>
+<td>Up To 60% OFF; Winter Sale</td>
+<td><a href="https://web.archive.org/web/20250214171232/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2025-03-22</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250322184749/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2025-04-12</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250412182713/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2025-05-18</td>
+<td>Spring Sale; Up To 65% OFF</td>
+<td><a href="https://web.archive.org/web/20250518053803/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2025-06-18</td>
+<td>Pre-Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250618124440/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2025-07-10</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250710153937/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2025-08-07</td>
+<td>Summer Sale; Up to 70% OFF</td>
+<td><a href="https://web.archive.org/web/20250807200921/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2025-09-15</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20250915122416/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2025-10-12</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251012174913/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2025-11-09</td>
+<td>Up to 70% OFF Sitewide</td>
+<td><a href="https://web.archive.org/web/20251109182722/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2025-12-12</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20251212064724/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-01-16</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260116221127/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-02-07</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260207223002/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-03-15</td>
+<td>(no sale banner text extracted)</td>
+<td><a href="https://web.archive.org/web/20260315165055/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-04-13</td>
+<td>Extra 20% Off select styles with code SPRINGSALE; Spring Sale; Spring Sale: Up to 70% Off + extra 20% Off Select Styles; The Spring Sale is Here</td>
+<td><a href="https://web.archive.org/web/20260413000921/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-05-19</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260519232009/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-06-12</td>
+<td>Up to 70% Off Sitewide</td>
+<td><a href="https://web.archive.org/web/20260612170709/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-07-22</td>
+<td>Up to 70% Off</td>
+<td><a href="https://web.archive.org/web/20260722050254/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-08-29</td>
+<td>Up to 70% Off</td>
+<td><a href="https://web.archive.org/web/20260829061025/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-10-24</td>
+<td>Up to 70% Off</td>
+<td><a href="https://web.archive.org/web/20261024104617/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-11-10</td>
+<td>Wayback "Temporarily Offline"</td>
+<td><a href="https://web.archive.org/web/20261110174927/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-11-12</td>
+<td>Extra 20% off $95+ with code EARLYACCESS; Take an extra 10% off styles you love; Take an extra 15% off farewell styles; Up to 70% Off</td>
+<td><a href="https://web.archive.org/web/20261112135750/https://comfrt.com/">link</a></td>
+</tr>
+<tr>
+<td>2026-12-09</td>
+<td>Take an extra 10% off styles you love; Take an extra 15% off farewell styles; Up to 70% Off*</td>
+<td><a href="https://web.archive.org/web/20261209143351/https://comfrt.com/">link</a></td>
+</tr>
+</tbody>
+</table>
+<h2>6. What the archives show, product by product</h2>
+<ul>
+<li><strong>Signature Hoodie:</strong> 40 sampled archive files, 2025-01-16 to 2026-12-10. Continuous sale. Every sampled capture shows a crossed-out price, $120 from Jan 2025 through the Nov 13, 2026 data capture, then $150 on the Nov 22, 2026 page and on Dec 16, 2026. One page (Jan 19, 2026) showed $105. Page prices ranged from $39 to $65. Kelly's purchase was Oct 23, 2026. The nearest captures are Jul 24, 2026 ($49, crossed out $120) and Nov 1, 2026 ($39, crossed out $120). There is no capture from October 2026.</li>
+<li><strong>Signature Sweatpants:</strong> 40 sampled archive files, 2025-01-16 to 2026-12-10. Continuous sale. Crossed-out price $70 in every capture from Jan 2025 through Dec 16, 2026. Page prices ranged from $29 to $49.</li>
+<li><strong>Dream Cloud Pet Sofa Bed:</strong> 8 sampled archive files, 2025-08-28 to 2026-06-22. Continuous sale. Crossed-out price $99 in every capture from Aug 2025 through Dec 16, 2026. Page prices were $65 (Aug–Sep 2025) and $59 after that. There are no captures after June 22, 2026 until the live page on Dec 16, 2026, so nothing archived covers the Oct 23, 2026 purchase.</li>
+<li><strong>Pastel Hoodie (Mega):</strong> 36 sampled archive files, 2025-01-21 to 2026-12-10. Continuous sale. Crossed-out price $120 in most captures from Jan 2025 to June 2026. The displayed page showed $100 (Jun 2025) and $99 (Jan–Feb 2026). From Nov 2026 the page is titled "Pastel Hoodie – Mega" and shows $150. Page prices ranged from $39 to $65.</li>
+<li><strong>Pastel Sweatpants:</strong> 35 sampled archive files, 2025-01-16 to 2026-12-10. Continuous sale. Crossed-out price $70 (Jan–Apr 2025), then $60 (May 2025 through Dec 16, 2026). Page prices ranged from $29 to $49. One variant (Canary / M) was listed at $60 with a $60 compare-at price on May 18, 2025.</li>
+<li><strong>Snak Hoodie:</strong> 8 sampled archive files, 2026-06-17 to 2026-12-08. Continuous sale across the available captures. Crossed-out price $140 from the first capture (Jun 17, 2026) through Dec 16, 2026, with a price of $59 every time. There are no captures before June 2026.</li>
+<li><strong>Weighted Hoodie:</strong> 14 sampled archive files, 2025-03-28 to 2026-11-12. Continuous sale. Crossed-out price $170 in every capture from Mar 2025 through Dec 16, 2026. Page prices ranged from $75 to $99. The Jul 21, 2026 capture is the Canadian (en-ca) version, so its displayed prices were not used. The Nov 12, 2026 capture (the day of Kelly's purchase) shows $75 with $170 crossed out, labeled "Comp value".</li>
+<li><strong>Pastel Paw Hoodie:</strong> 11 sampled archive files, 2025-05-23 to 2026-06-22. Continuous sale. Crossed-out price $50 from May 2025 through Jun 22, 2026, with page prices of $19 to $29. On Dec 16, 2026 it shows $19 with $75 crossed out. This item was returned, so it is excluded from damages except for the $9.95 shipping.</li>
+</ul>
+<p><strong>Bottom line:</strong> In the sampled captures, none of these products was ever offered at its crossed-out price. The "sale" ran continuously under a series of sale names, and the crossed-out price stayed the same for months or years while the selling price moved. That supports the argument that the crossed-out price was not a price at which the item was "openly and actively offered for sale, for a reasonably substantial period of time" (16 CFR 233.1(b)), and that the advertised price advantage "does not" exist (§ 13-11-4(2)(h)). The archives are samples, not a day-by-day record, and they cannot show prices before January 2025.</p>
+<h2>7. Kelly's purchases and advertised savings</h2>
+<p>The amounts paid come from Kelly's order pages. The crossed-out prices are the "Comp value" figures shown on the live product pages on Dec 16, 2026. Where the archived crossed-out price near the purchase date was different, the table shows that too.</p>
+<table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Item</th>
+<th>Qty</th>
+<th>Line price(s)</th>
+<th>Crossed-out price, Dec 16, 2026</th>
+<th>Advertised savings vs. line price (Dec 16 figure)</th>
+<th>Crossed-out price in archive nearest purchase</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2516046980 (Oct 23, 2026)</td>
+<td>Signature Hoodie, Navy / Steel / Stone</td>
+<td>3</td>
+<td>$27.20, $30.60, $27.20</td>
+<td>$150</td>
+<td>$365.00</td>
+<td>120 (Nov 1, 2026 page)</td>
+</tr>
+<tr>
+<td>2516046980 (Oct 23, 2026)</td>
+<td>Signature Sweatpants, Navy / Steel / Stone</td>
+<td>3</td>
+<td>$27.20, $30.60, $27.20</td>
+<td>$70</td>
+<td>$125.00</td>
+<td>70 (Nov 3, 2026 data)</td>
+</tr>
+<tr>
+<td>2516046980 (Oct 23, 2026)</td>
+<td>Dream Cloud Pet Sofa Bed, Cookies &amp; Cream, S</td>
+<td>1</td>
+<td>$59.00</td>
+<td>$99</td>
+<td>$40.00</td>
+<td>99 (Jun 22, 2026 page)</td>
+</tr>
+<tr>
+<td>2516054475 (Oct 23, 2026)</td>
+<td>Pastel Hoodie – Mega (4 bundles)</td>
+<td>4</td>
+<td>$27.20, $27.20, $27.20, $27.20</td>
+<td>$150</td>
+<td>$491.20</td>
+<td>150 (Nov 17, 2026 data, main variants)</td>
+</tr>
+<tr>
+<td>2516054475 (Oct 23, 2026)</td>
+<td>Pastel Sweatpants (4 bundles)</td>
+<td>4</td>
+<td>$27.20, $27.20, $27.20, $27.20</td>
+<td>$60</td>
+<td>$131.20</td>
+<td>60 (Nov 22, 2026 page)</td>
+</tr>
+<tr>
+<td>2517234955 (Nov 12, 2026)</td>
+<td>Snak Hoodie, Black L</td>
+<td>1</td>
+<td>$59.00</td>
+<td>$140</td>
+<td>$81.00</td>
+<td>140 (Nov 11–12, 2026 pages)</td>
+</tr>
+<tr>
+<td>2518687034 (Nov 26, 2026)</td>
+<td>Weighted Hoodie, Onyx Black M</td>
+<td>1</td>
+<td>$75.00</td>
+<td>$170</td>
+<td>$95.00</td>
+<td>170 (Nov 12, 2026 page)</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Total</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>$1,328.40</strong></td>
+<td><strong>$1,238.40</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Order #2516046980 was a "Signature Fit Bundle": subtotal $229.00, discount $34.35, tax $14.52, total $209.17. The line prices above are before that $34.35 discount. Order #2516054475: four Pastel Bundles at $54.40 each, subtotal $217.60, tax $16.20, total $233.80. Order #2517234955: $59 plus $9.95 shipping and $4.59 tax, total $73.54. Order #2518687034: $75 less the WELCOME20 code ($13.50), tax $3.72, total $65.22.</p>
+<p><strong>Excluded:</strong> Order #2516778068 (Nov 6, 2026), Pastel Paw Hoodie, Lavender L, was returned on Nov 27, 2026, and Kelly paid only $9.95 shipping. It is left out of the merchandise figures. The $9.95 shipping is listed separately below.</p>
+<h2>8. Damages</h2>
+<p><strong>The advertised savings are not automatically Kelly's damages.</strong> § 13-11-19(2) lets a consumer "who suffers loss" recover "actual damages plus court costs." The advertised savings ($1,328.40 using the Dec 16, 2026 crossed-out prices, or $1,238.40 using the archived crossed-out prices nearest each purchase) measure the discount Comfrt claimed to give, not money Kelly lost. She received the items and keeps them unless she returns them. A court would want to know what she actually lost because of the pricing, and in fake-pricing cases that loss is often hard to measure. Kelly should expect Comfrt to argue that she got the goods at the price it regularly charges, so she lost nothing.</p>
+<p>Amounts actually paid for merchandise, after discounts and codes, excluding tax and shipping:</p>
+<table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Merchandise paid</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>#2516046980</td>
+<td>$229.00 − $34.35 = $194.65</td>
+</tr>
+<tr>
+<td>#2516054475</td>
+<td>$217.60</td>
+</tr>
+<tr>
+<td>#2517234955</td>
+<td>$59.00</td>
+</tr>
+<tr>
+<td>#2518687034</td>
+<td>$75.00 − $13.50 = $61.50</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>$532.75</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Conservative figure: $120.50 plus court costs.</strong> This is the merchandise Kelly paid for on the two orders she can still return: the Snak Hoodie ($59.00, returnable until Dec 25, 2026) and the Weighted Hoodie ($61.50 after the code, returnable until Jan 6, 2027). It treats her loss as recoverable only where she can still hand the goods back, which avoids the argument that she kept and used everything. If she returns them, she gets that money back directly, which may be faster than a lawsuit. If she keeps them, a court may award little or nothing.</li>
+<li><strong>Stronger figure to ask for: $532.75 plus the $9.95 shipping on the returned Pastel Paw Hoodie, for $542.70, plus court costs.</strong> This is a full refund of what she paid for the affected merchandise, on the theory that the purchases were induced by a price advantage that did not exist and that Comfrt should not keep money obtained through it (§ 13-11-2(2) lists "disgorging money or any thing of value obtained in violation of this chapter" among the Act's purposes). Kelly would offer to return the items. Expect the court to push back unless she can show a real loss. Utah small claims covers claims up to $20,000, so the amount is within the limit.</li>
+<li>For reference only: the advertised savings total $1,328.40 using the Dec 16, 2026 crossed-out prices. This shows the size of the claimed discount. It is not a damages figure.</li>
+<li>Tax and shipping (other than the $9.95) are not included in these figures. Kelly can decide whether to add them.</li>
+</ul>
+<h2>9. Gaps and limitations</h2>
+<ul>
+<li><strong>No captures from the purchase dates themselves.</strong> There are no October 2026 captures for any product. For the Oct 23, 2026 orders, the nearest captures are Jul 24, 2026 and Nov 1, 2026 (Signature Hoodie), and November 2026 for the others. The crossed-out price Kelly actually saw at checkout on Oct 23, 2026 is not archived. Her order pages do not show crossed-out prices.</li>
+<li><strong>Dream Cloud Pet Sofa Bed:</strong> sampled captures run Aug 2025 to Jun 2026, plus the live page.</li>
+<li><strong>Snak Hoodie:</strong> captures only from Jun 17, 2026 onward.</li>
+<li><strong>Pastel Paw Hoodie:</strong> captures from May 2025 to Jun 2026 only.</li>
+<li><strong>Weighted Hoodie:</strong> the Jul 21, 2026 capture is the Canadian version and was not used.</li>
+<li>Two downloads failed because the Wayback Machine returned "Temporarily Offline": the homepage capture of Nov 10, 2026 and the Pastel Sweatpants <code>.js</code> capture of Dec 8, 2026. Nearby captures cover both dates.</li>
+<li>Many captures from Aug to Nov 2026 are HTTP 302 redirects and contain no page content.</li>
+<li>The archives are a sample (about monthly), not every capture. Prices on days between captures are unknown.</li>
+<li>Nothing before January 2025 was checked.</li>
+<li>Kelly's own screenshots or promo emails from October and November 2026 would be the best proof of the crossed-out prices she saw when she bought.</li>
+</ul>
+<h2>10. Files</h2>
+<ul>
+<li><code>/workspace/comfrt/Comfrt_Price_Evidence.md</code> (this report) and <code>/workspace/comfrt/Comfrt_Price_Evidence.pdf</code></li>
+<li><code>/workspace/comfrt/snapshots.csv</code>: every sampled capture with timestamp, prices, label, banner, and snapshot URL</li>
+<li><code>/workspace/comfrt/snap/</code>: downloaded archived pages; <code>/workspace/comfrt/live/</code>: live pages fetched Dec 16, 2026; <code>/workspace/comfrt/cdx/</code>: CDX capture lists</li>
+</ul></body></html>

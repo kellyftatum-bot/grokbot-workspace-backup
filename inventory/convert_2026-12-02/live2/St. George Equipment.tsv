@@ -1,0 +1,167 @@
+Branch	Location	Machine Model	Serial Number	Status	Status Group	Wholegood Attachments	Salesman	Customer / Sales Order	Notes	KEY	Intake Date	Out Date	PDI Done	Hours at Last Inventory	Last Inventory Check	Inventory Check History	Highlight in Source	Model Group	Row Type	Source Row	Original Status Text	Other Data (unlabeled columns)
+		K008				K7759												K008	Model Group	2		
+		U10																U10	Model Group	4		
+		U17																U17	Model Group	6		
+St. George	Yard	U17-5	KBCAZ26CPT3F12233	On Hand	On Hand	Blank									2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-10-26: Yes		U17	Unit	7		
+St. George	Yard	U17-5	KBCAZ26CAT3F12224	On Hand	On Hand	Blank									2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-10-26: Yes		U17	Unit	8		
+		KX018				K7966,												KX018	Model Group	9		
+		U27				K7976, K7977, K7978, K7979												U27	Model Group	11		
+St. George	Yard	U27-4R2	KBCGH12CJTZE48014	On Hand	On Hand	Blank					2026-08-06				2026-10-26	2026-08-14: Yes; 2026-10-26: Yes		U27	Unit	12		
+		KX030																KX030	Model Group	13		
+		KX033				K7870, K7910, K7875												KX033	Model Group	15		
+																			Incomplete Row	16		
+		KX040				K7870, K7910, K7875												KX040	Model Group	17		
+St. George	Yard	KX040	12147	On Hand	On Hand	Bucket, Coupler and Thumb, This unit has some hours, (Rental Confusion)				RTG					2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		KX040	Unit	18		
+St. George	Yard	KX040-5R3A	KBCDZ18CCT3C16761	On Hand	On Hand	Blank					2026-06-08				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		KX040	Unit	19		
+St. George	Yard	KX040-5R3A	KBCDZ18CCT3C16968	On Hand	On Hand	Blank					2026-06-08				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		KX040	Unit	20		
+St. George	Yard	KX040-5R3A	KBCDZ18CPT3C16844	On Hand	On Hand	Blank					2026-06-08				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		KX040	Unit	21		
+St. George	Yard	KX040-5R3A	KBCDZ18CPT3C16763	On Hand	On Hand	Blank					2026-06-08				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		KX040	Unit	22		
+St. George	Yard	KX040-5R3T	16233	On Hand	On Hand	Blank, 6-Way Blade					2026-05-22				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		KX040	Unit	23		
+St. George	Yard	KX040-5R3T	16111	On Hand	On Hand	Bland, 6-Way Blade					2026-05-22				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		KX040	Unit	24		
+St. George	Yard	KX040-53A	17915	On Hand	On Hand	Blank, Camera, Mirrors					2026-09-28				2026-10-26	2026-08-14: Yes; 2026-10-26: Yes		KX040	Unit	25		
+St. George	Yard	KX040-53A	17985	On Hand	On Hand	Blank, Camera, Mirrors					2026-09-28				2026-10-26	2026-08-14: Yes; 2026-10-26: Yes		KX040	Unit	26		
+St. George	Yard	KX040-5R1A	KBCDZ18CAS3A11689	Sold	Sold	Blank		Age discount			2025-08-12		Yes		2026-09-29	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes		KX040	Unit	27	SOLD	
+St. George	Yard	KX040-4	54458	On Hand	On Hand	Thumb 1029, Bucket 1046, Coupler 1039			RENTAL UNIT								Green	KX040	Unit	28		
+St. George	Yard	KX040-4	54696	On Hand	On Hand	Thumb 1023, Bucket 1035, Coupler 1010			RENTAL UNIT								Green	KX040	Unit	29		
+		U35																U35	Model Group	30		
+St. George	Yard	U35-4R3A	27791	On Hand	On Hand	K7870-2000, K7910A-1000, K7872-5007		g and r body		RTG	2025-09-11				2026-09-29	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes		U35	Unit	32		
+		U48				K7915, K7262, K7254												U48	Model Group	33		
+		U55				K7915, K7905 K7919												U55	Model Group	35		
+St. George	Yard	U55-5R3A	KBCDZ57CPT3F16232	On Hand	On Hand	Blank					2026-09-23				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		U55	Unit	36		
+		KX057				K7915, K7937B, K7919												KX057	Model Group	37		
+St. George	Yard	KX057-5R3AP	KBCDZ37CHT3F25981	On Hand	On Hand	Blank					2026-09-02				2026-10-26	2026-08-14: Yes; 2026-10-26: Yes		KX057	Unit	38		
+St. George	Yard	KX057-5R3A	KBCDZ37CJT3F25942	On Hand	On Hand	Blank					2026-08-24				2026-10-26	2026-08-14: Yes; 2026-10-26: Yes		KX057	Unit	39		
+St. George	Yard	KX057-5R3A	KBCDZ37CET3F25982	On Hand	On Hand	Blank					2026-08-24				2026-10-26	2026-08-14: Yes; 2026-10-26: Yes		KX057	Unit	40		
+		KX080				K7402, K7405, K7429												KX080	Model Group	41		
+St. George	Yard	KX080-5R3A	KBCDZ85CCT3B13828	On Hand	On Hand	K7402-1000, K7405-1000,					2026-06-22				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: x; 2026-10-26: Yes		KX080	Unit	42		
+St. George	Yard	KX080-5R3A	13834	On Hand	On Hand	Blank					2026-05-22				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		KX080	Unit	43		
+St. George		R630/R640	\	On Hand	On Hand													KX080	Unit	44		
+St. George	Yard	R640R43	KBC5Z63CPTZE13115	On Hand	On Hand	K7164 Coupler, K7175 Bucket					2026-08-05				2026-10-26	2026-07-15: x; 2026-08-14: Yes; 2026-10-26: Yes		KX080	Unit	45		
+St. George	Yard	R640R43	KBC5Z63CVTZC13017	On Hand	On Hand	K7164 Coupler, K7175 Bucket					2026-08-05				2026-10-26	2026-07-15: x; 2026-08-14: Yes; 2026-10-26: Yes		KX080	Unit	46		
+		SCL1000				AP-CL136L, AP-CL142												SCL1000	Model Group	47		
+St. George	Yard	SCL1000	KBXLCA1UTTLF23797	On Hand	On Hand	AP-CL136LC					2026-10-26				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SCL1000	Unit	48		
+St. George	Yard	SCL1000	KBXLCA1UHTLF23794	On Hand	On Hand	AP-CL136LC					2026-10-26				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SCL1000	Unit	49		
+St. George	Yard	SCL1000	KBXLCA1UKTLF23785	On Hand	On Hand	AP-CL136LC					2026-10-26				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SCL1000	Unit	50		
+St. George	Yard	SCL1000	KBXLCA1UATLD23494	On Hand	On Hand	AP-CL136LC					2026-10-26				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SCL1000	Unit	51		
+St. George	Yard	SCL1000	KBXLCA1ULTLD23495	On Hand	On Hand	AP-CL136LC					2026-10-26				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SCL1000	Unit	52		
+St. George	Yard	SCL1000	21577	On Hand	On Hand	No Bucket- C6720 SS Coupler					2026-07-13				2026-08-14	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: No		SCL1000	Unit	53		
+St. George		SCL1000		On Hand	On Hand											2026-07-15: No; 2026-08-14: No; 2026-09-29: No		SCL1000	Unit	54		
+St. George	Yard	SCL1000	21985	On Hand	On Hand	AP-CL136LC					2026-07-13				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes		SCL1000	Unit	55		
+St. George	Yard	SCL1000	21757	On Hand	On Hand	C6720 SS Coupler					2026-07-13				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes		SCL1000	Unit	56		
+St. George	Yard	SCL1000	21782	Needs Review	Review	No Bucket- C6720 SS Coupler	Kenny	SOLD			2026-07-13				2026-08-14	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: No		SCL1000	Unit	57		
+		SSV65				AP-HD68LC												SSV65	Model Group	58		
+St. George	Yard	SSV65P	KBCZ131CETGG29208	On Hand	On Hand	AP-HD68LC-2529951					2026-09-28				2026-10-26	2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SSV65	Unit	59		
+St. George	Yard	SSV65PHRC	KBCZ131CJTGB28777	On Hand	On Hand	AP-HD68LC-2529952		Picked up by TJ for David-Door was not taken			2026-07-15	'Nov 18th			2026-10-26	2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes		SSV65	Unit	60		
+St. George	Yard	SSV65PHRC	KBCZ131CTTGB28807	On Hand	On Hand	AP-HD74LC-2495542					2026-08-05				2026-10-26	2026-07-15: x; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes		SSV65	Unit	61		
+St. George	Yard	SSV65PHRC	KBCZ131CVTGB28720	On Hand	On Hand	AP-HD68LC-2460091									2026-09-29	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes		SSV65	Unit	62		
+St. George	Yard	SSV65PHFRC	KBCZ131CVTGA28620	On Hand	On Hand	S6970 Front Door Kit, PFL4648-1189546K	David	TREE SOURCE	Display -SBR1572 sn 1139757K		2026-04-06				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		SSV65	Unit	63		
+		SSV75				AP-HD74LC												SSV75	Model Group	64		
+St. George	Yard	SVL75-3HCC	KBCZ053CCT1D54665	Pending - Sales Order	Pending	AP-HD74CL-2396789	Chris	PAUL R. GOOCH			2026-06-12				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SSV75	Unit	65	SALES ORDER	
+St. George	Yard	SSV75PHRC	45383	On Hand	On Hand	AP-HD80LC-216688	SEAVER	DEALER TRANSFER			2026-03-31				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		SSV75	Unit	66		
+St. George	Yard	SSV75PHRC	45396	On Hand	On Hand	AP-HD74LC-2398588	SEAVER	DEALER TRANSFER			2026-03-31				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-10-26: Yes	Yellow	SSV75	Unit	67		
+St. George	Yard	SSV75PHRC	45451	On Hand	On Hand	AP-HD74TL-2398595					2026-03-31				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-10-26: Yes		SSV75	Unit	68		
+St. George	Yard	SSV75P	KBCZ141CCSGF43877	On Hand	On Hand	AP-HD74LC-2441834			Oil Leak						2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-10-26: Yes		SSV75	Unit	69		
+St. George	Yard	SSV75PHRC	KBCZ141CCSGF43894	On Hand	On Hand	AP-HD74LC-2398598	SEAVER	DEALER TRANSFER			2025-08-25				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-10-26: Yes		SSV75	Unit	70		
+St. George	Yard	SSV75PHRC	KBCZ141CCSGF43807	On Hand	On Hand	AP-HD74LC-2398597	SEAVER	DEALER TRANSFER			2025-09-29				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-10-26: Yes		SSV75	Unit	71		
+		SVL65				AP-HD68LC												SVL65	Model Group	72		
+St. George	Yard	SVL65-2SHCC	KBCZ022CCTLH52034	On Hand	On Hand	Blank					2026-10-16				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SVL65	Unit	73		
+St. George	Yard	SVL65-2SHCC	KBCZ022CTTLH52092	On Hand	On Hand	AP-HD74LC-2441833					2026-10-16				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SVL65	Unit	74		
+St. George	Yard	SVL65-2SHCC	KBCZ022CCTLJ52183	On Hand	On Hand	AP-HD80LC-2382271					2026-10-12				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SVL65	Unit	75		
+St. George	Yard	SVL65-2SHCC	KBCZ022CCTLA50952	On Hand	On Hand	AP-HD68LC-2460092									2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		SVL65	Unit	76		
+St. George	Yard	SVL65-2SHCC	KBCZ022CLSLM50727	On Hand	On Hand	USED: AP-HD74SL-2441899			PAINT BU						2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		SVL65	Unit	77		
+St. George	Yard	SVL65-2HC	KBCZ021CKSLJ39891	On Hand	On Hand	AP-HD68LC-2440410			Display-PFL4648-1189547K		2025-12-22				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		SVL65	Unit	78		
+		SVL75				AP-HD74LC												SVL75	Model Group	79		
+St. George	Yard	SVL75-3HCC	KBCZ053CAS1M50933	Quoted	On Hand	AP-HD74LC-2396652	Chris	TRIPLE S			2026-10-28				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SVL75	Unit	80	Quoted	
+St. George	Yard	SVL75-3HCC	KBCZ053CCT1H58203	On Hand	On Hand	AP-HD74LC-2396788					2026-10-28				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SVL75	Unit	81		
+St. George	Yard	SVL75-3HCC	KBCZ053CCT1G57008	On Hand	On Hand	AP-HD74LC-2396787					2026-10-28				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SVL75	Unit	82		
+St. George	Yard	SVL75-3HCC	KBCZ053CCS1M49827	On Hand	On Hand	AP-HD74LC-2396790					2026-10-28				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SVL75	Unit	83		
+St. George	Yard	SVL75-3HCC	KBCZ053CLS1M50822	On Hand	On Hand	AP-HD74LC-2398597					2026-10-29				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SVL75	Unit	84		
+St. George	Yard	SVL75-3HCC	KBCZ053CKS1M50859	On Hand	On Hand	AP-HD74LC-2396651					2026-10-29				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SVL75	Unit	85		
+St. George	Yard	SVL75-3HCC	KBCZ053CJS1M49972	On Hand	On Hand	AP-HD74LC-2398598					2026-10-29				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SVL75	Unit	86		
+St. George	Yard	SVL75	52460	On Hand	On Hand	AP-HD74LC-2495558		Transfer							2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		SVL75	Unit	87		
+St. George	Yard	SVL75-3HCC	KBCZ053CHT1D54663	On Hand	On Hand	Transf from Springville, AP-HD74LC-239633									2026-10-26	2026-07-15: No; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes		SVL75	Unit	88		
+Sandy	Overflow	SVL75-3HCC	KBCZ053CES1H45246	On Hand	On Hand	DCU6770-866226066480116		stg transfer			2026-05-20				2026-10-26	2026-07-15: No; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes		SVL75	Unit	89		
+		SVL97				AP-HD80LC, DCU6700, S6780												SVL97	Model Group	90		
+St. George	Yard	SVL97-3HTCC	KBCZ065CET1H25289	On Hand	On Hand	AP-HD80LC-2166294					2026-10-22				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-10-26: Yes		SVL97	Unit	91		
+St. George	Yard	SVL97-3HTCC	KBCZ065CHT1H25209	Pending - Docs Sent to Customer	Pending	AP-HD80Cl-2166288	Chris	Sold to:			2026-10-22				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-10-26: Yes		SVL97	Unit	92	Doc sent to Customer	
+St. George	Yard	SVL97-3HCC	KBCZ065CAT1H25188	On Hand	On Hand	SP-HD80LC-2382273	Chris				2026-10-12				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-10-26: Yes		SVL97	Unit	93		
+St. George	Yard	SVL97-3HCC	KBCZ065CJT1G25099	On Hand	On Hand	AP-HD80LC-2382274					2026-10-12				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-10-26: Yes		SVL97	Unit	94		
+St. George	Yard	SVL97-3HCC	KBCZ065CCT1C21804	On Hand	On Hand	AP-HD80LC-2382272									2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-10-26: Yes		SVL97	Unit	95		
+St. George	Yard	SVL97-3HFTCC	KBCZ065CJT1B20843	On Hand	On Hand	AP-HD80LC-2381051									2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: x; 2026-10-26: Yes		SVL97	Unit	96		
+		SVL110																SVL110	Model Group	97		
+St. George	Yard	SVL110-3HFCC	KBCZ071CAT1F10860	On Hand	On Hand	AP-HD2382275					2026-08-14				2026-10-26	2026-08-14: Yes; 2026-10-26: Yes		SVL110	Unit	98		
+		RTV-520																RTV-520	Model Group	99		
+		RTV-850																RTV-850	Model Group	101		
+		RTV-X1100																RTV-X1100	Model Group	103		
+						Xfer to SPV			2025-07-08			'TRUE							Incomplete Row	104		
+		RTVX2																RTVX2	Model Group	105		
+St. George	Yard	RTVX2C-PDLHS-1	A5KC2HDBETG025080	On Hand	On Hand	Cab, Prem, Sand,Pro K, Dump, Alloy									2026-10-26	2026-10-26: Yes		RTVX2	Unit	106		
+St. George	Yard	RTVX2C-PDLHS-1	A5KC2HDBTTG025065	On Hand	On Hand						2026-09-18				2026-10-26	2026-08-14: x; 2026-10-26: Yes		RTVX2	Unit	107		
+		RTV-X																RTV-X	Model Group	108		
+		BX23S																BX23S	Model Group	110		
+St. George	Yard	BX23SLSB-R-1	KBUC1DHRATGJD2682	On Hand	On Hand	BX2414 BOCE, BT2931A 12" BU					2026-10-06				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		BX23S	Unit	111		
+St. George	Yard	BX23SLSB-R-1	KBUC1DHRKTGFD0925	On Hand	On Hand	BX2414 BOCE, BT2931A 12" BU					2026-06-22				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		BX23S	Unit	112		
+St. George	Yard	BX23SLSB-R-1	KBUC1DHRHTGFD1260	On Hand	On Hand	BX2414 BOCE, BT2931A 12" BU					2026-06-22				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		BX23S	Unit	113		
+St. George	Yard	BX23S	c3606	On Hand	On Hand					RTG					2026-09-29	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes		BX23S	Unit	114		
+St. George	Yard	BX23S	C3671	On Hand	On Hand					RTG					2026-09-29	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes		BX23S	Unit	115		
+St. George	Front Lot	BX2680V-1	KBUC1CHRVS6AH9563	On Hand	On Hand	LA344-J2377										2026-07-15: No; 2026-08-14: No; 2026-09-29: No		BX23S	Unit	116		
+		BX1880																BX1880	Model Group	117		
+															2026-09-29	2026-07-15: Yes; 2026-09-29: Yes			Incomplete Row	118		
+		BX2680																BX2680	Model Group	119		
+St. George	Yard	BX2680V-1	KBUC1CHRCS6CJ0003	On Hand	On Hand	LA344S-J45576, BX2414 BOCE					2026-09-18				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		BX2680	Unit	120		
+St. George	Yard	BX2680V-1	KBUC1CHRHT6CJ1649	On Hand	On Hand	LA344S-J4726, BX2414 BOCE										2026-07-15: No; 2026-08-14: No; 2026-09-29: No		BX2680	Unit	121		
+		B2301																B2301	Model Group	122		
+St. George	Yard	B2301HSD-1	KBUB6AHRPT1A68643	On Hand	On Hand	R-4, LA435 Loader sn F3385, B2371 54" BU BOCE					2026-07-15				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes		B2301	Unit	123		
+		B2601																B2601	Model Group	124		
+St. George	Yard	B2601HSD-1	KBUB6BHRHT1D94037	Sold	Sold	R-4, LA435 Loader sn F3391, B2372 60" BU				Crate	2026-07-15				2026-08-14	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: No		B2601	Unit	126	Sold	
+		LX2620																LX2620	Model Group	129		
+St. George	Yard-Crated	LX2620HSD	KBUBFAHRCT1H21878	On Hand	On Hand	LA535-F4008 B2372BU	Cory	NANCY WALSH			2026-09-23				2026-10-26	2026-07-15: No; 2026-08-14: x; 2026-09-29: No; 2026-10-26: Yes		LX2620	Unit	130		
+St. George	Yard-Crated	LX2620HSDC	KBUBFAHCCT1B19597	On Hand	On Hand	LA535 SN F3414					2026-07-21				2026-10-26	2026-07-15: No; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes		LX2620	Unit	131		
+St. George	Yard-Crated	LX2620HSDC	KBUBFAHCTT1B19679	On Hand	On Hand	LA535-F2639 in Crate									2026-09-29	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes		LX2620	Unit	132		
+St. George	Yard-Crated	LX2620HSDC	KBUBFAHCVT1C20034	Pending - Waiting on Customer Docs	Pending	LA535-F3001 in Crate	Cory	Joshua Dewey							2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		LX2620	Unit	133	Waiting on Customer Docs	
+St. George	Showroom	LX2620HSDC	KBUBFAHCPS1H17366	On Hand	On Hand	LA535 sn F0168					2025-10-27				2026-09-29	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes		LX2620	Unit	134		
+		LX3520																LX3520	Model Group	135		
+St. George	Yard	LX3520HSD	KBUBDAHRCT1C13277	On Hand	On Hand	LA545-B1605				Crate	2026-08-17				2026-10-26	2026-08-14: Yes; 2026-10-26: Yes		LX3520	Unit	136		
+St. George	Yard	LX3520HSDC	KBUBDAHCTT1B13158	On Hand	On Hand	LA545-B1608				Crate	2026-08-17				2026-10-26	2026-08-14: Yes; 2026-10-26: Yes		LX3520	Unit	137		
+St. George	Yard	LX3520HSDC	KBUBDAHCCT1C13203	On Hand	On Hand	LA545-B1609					2026-08-17				2026-10-26	2026-08-14: Yes; 2026-10-26: Yes		LX3520	Unit	138		
+		LX4020																LX4020	Model Group	139		
+St. George	Yard	LX4020HSDC	KBUBDBHCTT1A12403	On Hand	On Hand	In Crate, LA545 sn B1277				Crate					2026-10-26	2026-08-14: Yes; 2026-10-26: Yes		LX4020	Unit	140		
+		L2502																L2502	Model Group	141		
+		L3302																L3302	Model Group	142		
+St. George	Yard	L3302HST	KBULVAHRPTGHF0342	On Hand	On Hand	LA526 sn H0565, BB1260-2489261, QH16-2019143				Crate	2026-08-28				2026-10-26	2026-10-26: Yes		L3302	Unit	143		
+		L3560																L3560	Model Group	144		
+		L3902																L3902	Model Group	146		
+															2026-09-29	2026-07-15: Yes; 2026-09-29: Yes			Incomplete Row	147		
+St. George		L3770	FF	On Hand	On Hand													L3902	Unit	148		
+St. George	Yard	L3770DLXT	KBULSFHCHT8B10397	On Hand	On Hand	LA806-A0314-Bucket on Seperate invoice									2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes		L3902	Unit	149		
+St. George	Assembly	L3770DLXT	KBULSFHCAT8C10786	On Hand	On Hand	R4, LA806 LDR sn: A0962 -Bucket on Seperate invoice					2026-05-22				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		L3902	Unit	150		
+		L4060																L4060	Model Group	151		
+St. George	Yard	L4060HSTC-LE	KBUL5BHCVR8L54651	Pending - Waiting on Attachments	Pending	LOADER: LA805-D7186, BUCKET: L2236 SN: H1719, L2265 Valve		Sale Pending Brent Bullock		RTG	2025-03-06		Yes		2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		L4060	Unit	152	Waiting on Attachments	
+		L4802																L4802	Model Group	153		
+St. George	Yard	L4802HST	KBULMCHRJTGD16475	Sold - Not Delivered	Sold	LA766-B0768, RGR1274-2553925	Cory	Sold To: Karl Spencer		In Set up	2025-07-31				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		L4802	Unit	154	Sold Not delivered	
+St. George	Front Lot	L4802HST	KBULMCHRTTGB16224	Pending - Waiting on Customer Docs	Pending	LA766: B0119, L2291: A3156		TRANSFER TO STG- NOLAND LEAVITT			2026-03-06				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		L4802	Unit	155	Waiting on Customer Docs	
+		L6060																L6060	Model Group	156		
+St. George	Yard	L6060HSTC	KBUL5FHCJR8B55669	On Hand	On Hand	LA1055 sn C4266		DEALER TRANSFER/Burks Tractor	Cory PU in Sandy	RTG	2025-12-19	2026-10-16			2026-09-29	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes		L6060	Unit	157		
+		L4470																L4470	Model Group	158		
+St. George	Yard-Crated	L4470PRMC	KBULSBHCVT8D10426	On Hand	On Hand	LA806-A2185 L2290 BU					2026-09-23				2026-10-26	2026-08-14: x; 2026-10-26: Yes		L4470	Unit	159		
+		L6070																L6070	Model Group	160		
+St. George	Yard-Crated	L7060PRMC	KBULSDHCTT8B10604	On Hand	On Hand	LA1065-A1159 Bucket L2290 BU					2026-09-18				2026-10-26	2026-07-15: No; 2026-08-14: Yes; 2026-09-29: No; 2026-10-26: Yes		L6070	Unit	161		
+St. George	Yard-Crated	L6070PRMC-CWP	KBULSDHCVT8D10745	On Hand	On Hand	LA1065-A0748-Bucket on Seperate invoice									2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		L6070	Unit	162		
+St. George	Yard-Crated	L6070PRMCWP	KBULSDHCJT8A10331	On Hand	On Hand	R4 Tires, LA1056- A0128-Bucket on Seperate invoice					2026-05-22				2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		L6070	Unit	163		
+		MX4900																MX4900	Model Group	164		
+		MX5400																MX5400	Model Group	166		
+St. George	Yard	MX6000HSTC	KBUL3CHCPS8E29802	Pending - Waiting on Items to Complete Sale	Pending	LA1065A sn: G6632 L2296 BU BOCE	Cory	Sold: George the Greek			2026-08-28				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		MX5400	Unit	167	Waiting items to complete sale	
+St. George	Yard	MX5400HSTC	KBUL3BHCCT8C39930	Sold - Not Delivered	Sold	LA1065A sn G6633 L2296 Bu and BOCE	Cory	SOLD TO Malcolm Tonneson			2026-08-28				2026-10-26	2026-07-15: No; 2026-08-14: No; 2026-09-29: No; 2026-10-26: Yes		MX5400	Unit	168	Sold Not delivered	
+St. George	Showroom	MX5400HSTC	KBUL3BHCES8B36780	On Hand	On Hand	LA1065A SN: E6099 L2336 SN: H2339 MX2132		DONALD GRADY			2025-04-16				2026-09-29	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes		MX5400	Unit	169		
+Sandy	Front Lot	MX5400HST	KBUL3BHRPR8F35014	On Hand	On Hand	LA1065A SN: E1949, L2236-H4265		Age discount john nelson			2025-11-07		Yes			2026-07-15: No; 2026-08-14: No; 2026-09-29: No		MX5400	Unit	170		
+		M-Series																M-Series	Model Group	171		
+St. George	Yard	M5-111	74432	On Hand	On Hand	LA1854 sn D0836	Cory	Seamus Egan								2026-10-26: x		M-Series	Unit	172		
+St. George	Yard	M7040HSD12	KBUMFCDCJT8BA6920	On Hand	On Hand	LA1154A-F4722					2026-09-28				2026-10-26	2026-08-14: x; 2026-10-26: Yes		M-Series	Unit	173		
+		F3710																F3710	Model Group	174		
+		M62																M62	Model Group	176		
+		WHF14																WHF14	Model Group	178		
+		Zero Turn Mower																Zero Turn Mower	Model Group	181		
+St. George	Showroom	Z452KWTI-60	10958	On Hand	On Hand	Tranfered to STG				RTG					2026-10-26	2026-07-15: Yes; 2026-08-14: Yes; 2026-09-29: Yes; 2026-10-26: Yes		Zero Turn Mower	Unit	182		
+																			Incomplete Row	183		
+																			Incomplete Row	184		
+																			Incomplete Row	185		

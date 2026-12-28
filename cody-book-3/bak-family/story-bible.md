@@ -1,0 +1,45 @@
+# BOOK 3: Blame it on Cody!!!! Cody Meets Patricia — Story Bible
+Inherits all canon from /workspace/blame-it-on-cody/story-bible.md and /workspace/cody-book-2/story-bible.md.
+Audience: teens; humor a notch older (sarcasm, phone/social jokes, mild adult-life jokes: bills, HOA, group chat, coffee). Nothing crude. First person, past tense, Alex narrating.
+
+## Setting & timeline
+- Summer between 8th and 9th grade, Ruby Hollow, Utah. Ch1 Sat mid-June → Ch20 the morning of the first day at Ruby Hollow High (late August).
+- Ch1-3: second Saturday of June, clearing out Nana Ferguson's house on Sego Lily Lane (Nana is ALIVE and well; she is downsizing to a condo in St. George and asked Mom and Alex to clean out the attic before the house sells). Ch4-6: following week. Ch7-9: late June, HOA Summer Kickoff Pool Party (Sat). Ch10-12: early July (Fourth weekend). Ch13: clinic's 30th Anniversary Community Health Fair in Founders Park (Sat, mid-July). Ch14-15: that night and the next 3 days; box in Ruby Hollow Self Storage unit 22. Ch16-17: late July. Ch18: Sego County Fair (first weekend of August). Ch19-20: mid/late August.
+
+## Family
+- Mom = Kelly Ferguson ("Mrs. Ferguson" to Cody). Single mom (Alex's dad left when he was little). Just promoted from front desk to Office Manager, Ruby Hollow Medical Clinic: billing, schedules, insurance, a regional boss (Mr. Thackeray, Zoom-heavy, says "circle back"). Look: brown hair pulled back, dark rectangular cat-eye glasses, blue-and-orange plaid flannel over rust top, jeans. Mug: "DEATH BEFORE DECAF" (gift from Dr. Patel). Lives on sticky-note lists. Moms group chat: "Ruby Hollow Meadows Moms 💕" (247 unread).
+- Nana Ferguson (Mom's mom; just "Nana", no first name): raised Kelly and Rob alone, worked nights at the cannery. Strict out of exhaustion, loving. ALIVE: playful, long brown braid, sunglasses on her head, plays pickleball in St. George. Never describe her as dead or gone.
+- Uncle Rob (Spokane): Mom's little brother. Broke his arm at 5 in "The Flying Circus" (Kelly, 8, + Patricia: garage roof, umbrellas). That night Nana said "I need you to be my grown-up girl now," and Kelly boxed Patricia and wrote the label.
+- Backyard hens (reddish-brown): named by Patricia ch5: Me-Time, Savings Account, Eight Hours, and Deductible (the bossy one).
+- Alex is 14 (birthday in May). Phone: cracked screen. Helps at Gearheads summer camp (Ms. Tran) Tues/Thurs.
+
+## Patricia
+- Kelly's monster. Fuzzy lavender-purple, about Cody's size (tall, roundish), wild shaggy violet hair, big white googly eyes, huge pink lips, pink-lined belly pocket. Smells like toast and grape bubble gum. Loud, dramatic, sassy, allergic to responsibility, fiercely loyal to eight-year-old Kelly. Talks in ALL-CAPS bursts and old 1990s slang ("as IF," "talk to the hand," "da bomb"). Still furious about losing Mall Madness (1996) to Rob ("HE CHEATED. THE CREDIT CARD WAS RIGGED.").
+- "Biscuit" = eight-year-old Kelly's teasing nickname after Patricia ate a whole tube of raw refrigerator biscuits. Patricia HATES it. Mom's Book 2 memory (tan, beach ball, "he", toast) was thirty years fuzzy; Patricia is outraged ("TAN?! A BEIGE BOY?!"). The "bark" in the backyard (Book 2 ch19) was Meatloaf, the Okerlunds' beagle.
+- Survived ~30 years (boxed 1996) because a speck of Kelly never stopped missing her. In the storage unit she dims (gray) fast; Mom calling her PATRICIA (not Biscuit) out loud brings her back (ch15).
+- Pocket contents: purple scrunchie, a Tamagotchi (still alive, named Pickles), a Lisa Frank folder, half a friendship bracelet, a note from Kelly age 8: "Dear Patricia, Promise you won't forget how to have fun. Even if I do. Love, Kelly (age 8) P.S. If I get boring, BITE ME (not hard)."
+
+## Cody/Pocket (post-Molt)
+- Cody: much taller than Alex, glossy dark olive, neat curled mustache, low honk-rumble, whisper still louder than his voice; colors with mood (gold proud, pink-red embarrassed, blue-gray sad, purple angry, mango crush, peach relief). Develops a huge crush on Patricia (mango) — mostly unrequited, then mutual friendship/"summer fling" banter, kept sweet.
+- Pocket: guinea-pig size, glasses, brown tuft, lives in flannel pocket over the heart inside the navy Gearheads jacket. Alex wears the jacket in July heat; running joke. Keeps the GROWTH LOG; starts a "PATRICIA INCIDENT LOG".
+
+## Others this book
+- Deb Stringham, Ruby Hollow Meadows HOA president: visor, clipboard, laminated rules, power-washes her driveway daily. Drenched by cannonball ch8.
+- Brayden Pulsipher: junior lifeguard at the HOA pool; Chip commentates the cannonball.
+- Dez & Mabel; Nora Lindqvist & Bluebell (small blue humming monster, now fully awake). Hazel posts nothing, sees everything.
+- Coach Hadley & Rosie run the Ruby Hollow Drive-In's summer "Throwback Midnight" (ch16).
+- Dr. Pruett & Rumpus, Ms. Babcock & Doris advise in ch14 about grown-ups' monsters.
+- Video: "@codyblamesitall" account? No: Cody posts to Alex's account by accident, handle @alex_builds_stuff; video titled "MY MOM IS DA BOMB" — 104k views; comments.
+
+## Partnership Agreement
+- Clauses 1-10 (Book 1), Eleven (Book 2). Clause Twelve (ch20), the Grown-Up Amendment: "Grown-ups get monsters too. Nobody in this house goes back in a box. Play is not extra; it's on the list, at the TOP. If somebody forgets how, somebody else reminds them, kindly (water balloons permitted). And if anything goes wrong: it was us." Signed Kelly Ferguson, Patricia (lipstick kiss), Alex, Cody, Pocket.
+
+## Canon added ch08-20
+- Thackeray's first name: Doug. Mom now reports to Renee Bluth (regional VP), runs community pilot program; ribbon cutting first day of school.
+- Video caption "MY MOM IS DA BOMB" (@alex_builds_stuff), 409k views; Patricia shows as purple smudge.
+- Dale: storage attendant, unit 22 (dad's imaginary dog Boots). Glenda: nurse at Alex's birth. Mom is 38.
+- Half-heart necklace BE/FRI + Nana's half -> BEST FRIENDS. Pickles the Tamagotchi.
+- Deb: permanent 14(c) variance; pool sign rule 23 "Cannonballs permitted on the last day of summer. - D.S."
+- Rob stayed a week, fixed the car tick. Summer List items 1-7 checked; 8 NEVER STOP ongoing.
+- Ch19 (Aug 19-20, 3am): Cody & Patricia try to leave for Pruett's farm with notes; Mom: "You stay... That's a clause." Alex invokes Clause Ten (farm = jar with cows). Pocket starts HOUSEHOLD LOG: "Both monsters stay."
+- Ch20: Clause Twelve signed at breakfast first day of 9th grade (Mom also writes "Kelly (age 8)"; Cody fingertip dot; "it was Cody" upside down in corner). Drop-off: Mom yells "YOU'RE DA BOMB!"; "Ready?" "Go." Ends "It was us."

@@ -1,0 +1,2078 @@
+<!DOCTYPE html>
+<html  lang="en-US">
+<head id="Head"><meta content="text/html; charset=UTF-8" http-equiv="Content-Type" /> <meta name="REVISIT-AFTER" content="1 DAYS" /> <meta name="RATING" content="GENERAL" /> <meta name="RESOURCE-TYPE" content="DOCUMENT" /> <meta content="text/javascript" http-equiv="Content-Script-Type" /> <meta content="text/css" http-equiv="Content-Style-Type" /> <title>
+	Auto Repair Shop | Salt Lake City, UT | Kruger Auto Repair
+</title><meta id="MetaDescription" name="description" content="Kruger Auto Repair is an auto repair shop in Salt Lake City UT. Our team provides trusted auto service at an affordable price. Stop by today!" /><meta id="MetaKeywords" name="keywords" content="auto repair bountiful ut, auto repair salt lake city ut, auto repair salt lake city utah, Kruger Auto Repair, tires salt lake city utah" /><meta id="MetaRobots" name="robots" content="INDEX, FOLLOW" /><link href="/Resources/Shared/stylesheets/dnndefault/7.0.0/default.css?cdv=1050" type="text/css" rel="stylesheet"/><link href="/DesktopModules/PortalToolkit/module.css?cdv=1050" type="text/css" rel="stylesheet"/><link href="/DesktopModules/LFLocations/module.css?cdv=1050" type="text/css" rel="stylesheet"/><link href="/DesktopModules/CouponClient/module.css?cdv=1050" type="text/css" rel="stylesheet"/><link href="/Portals/39/Skins/responsive/skin.css?cdv=1050" type="text/css" rel="stylesheet"/><script src="/Resources/libraries/jQuery/03_05_01/jquery.js?cdv=1050" type="text/javascript"></script><script src="/Resources/libraries/jQuery-Migrate/03_04_00/jquery-migrate.js?cdv=1050" type="text/javascript"></script><script src="/Resources/libraries/jQuery-UI/01_13_02/jquery-ui.min.js?cdv=1050" type="text/javascript"></script><link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" /><link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/v4-shims.css" /><link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.7.2/css/all.css" /><link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.7.2/css/v4-shims.css" />
+    <style>
+    .DNNModuleContent {
+        overflow: visible;
+		
+    }
+	#ta-widget-container {      
+		min-height:unset !important;
+	
+	}
+    /* Login/Logout button styled to match original anchor */
+        #poweredbynd #login span button#dnn_dnnLOGIN_loginLink,
+        #poweredbynd #login span button#dnn_dnnLOGIN_loginLink:link,
+        #poweredbynd #login span button#dnn_dnnLOGIN_loginLink:visited {
+            background: none !important;
+            background-color: transparent !important;
+            border: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            cursor: pointer !important;
+            color: #fff !important;
+            text-decoration: underline !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            display: inline !important;
+            outline: none !important;
+            box-shadow: none !important;
+            -webkit-appearance: none !important;
+            appearance: none !important;
+        }
+            #poweredbynd #login span button#dnn_dnnLOGIN_loginLink:hover {
+                text-decoration: none !important;
+                color: #fff !important;
+            }
+    </style>
+ 
+  <script>
+     (function() {
+ 	const originalCreateElement = document.createElement;
+ 	// Define script categories based on consent type
+ 	const scriptCategories = {
+ 		advertising: [
+ 			"https://connect.facebook.net/en_US/fbevents.js"
+ 		],
+ 		functional: []
+ 	};
+
+ 	const unblockedScripts = [];
+ 	let lastConsentState = localStorage.getItem("lvcmAdvertising");
+
+ 	function shouldBlockScript(src, category) {
+ 		if (typeof src !== "string") return false;
+
+ 		// Allow ASP.NET and inline scripts
+ 		if (!src || src.includes("__doPostBack") || src.includes("WebResource.axd") || src.includes("ScriptResource.axd")) {
+ 			console.log(`[ALLOW] ASP.NET script detected: ${src}`);
+ 			return false;
+ 		}
+
+ 		const consentKey = `lvcm${category.charAt(0).toUpperCase() + category.slice(1)}`;
+ 		const consentValue = localStorage.getItem(consentKey);
+ 		const consentGranted = consentValue !== "0";
+
+ 		//console.log(`[CHECK] Script: ${src} | Category: ${category} | Consent: ${consentValue} (${consentGranted ? "GRANTED" : "DENIED"})`);
+
+ 		const shouldBlock = !consentGranted &&
+ 			scriptCategories[category].some(script => src.includes(script)) &&
+ 			!unblockedScripts.includes(src);
+ 		return shouldBlock;
+ 	}
+
+ 	// Function to check if a script already exists in the document
+ 	function scriptExists(src) {
+ 		return document.querySelector(`script[src='${src}']`) !== null;
+ 	}
+ 	// Override document.createElement to intercept script creation dynamically
+ 	document.createElement = function(tagName) {
+ 		if (tagName.toLowerCase() === "script") {
+ 			const script = originalCreateElement.call(document, tagName);
+ 			const originalSetAttribute = script.setAttribute.bind(script);
+
+                Object.defineProperty(script, "src", {
+                    configurable: true,
+                    enumerable: true,
+ 				get: () => script.getAttribute("src"),
+ 				set: (value) => {
+
+ 					if (typeof value !== "string") {
+ 						originalSetAttribute("src", value);
+ 						return;
+ 					}
+ 					if (!value || value.includes("__doPostBack") || value.includes("WebResource.axd") || value.includes("ScriptResource.axd")) {
+ 						console.log(`[ALLOW] ASP.NET script (allowed): ${value}`);
+ 						originalSetAttribute("src", value);
+ 						return;
+ 					}
+
+ 					const isTracked = Object.values(scriptCategories).some(urls => urls.some(u => value.includes(u)));
+ 					if (!isTracked) {
+ 						originalSetAttribute("src", value);
+ 						return;
+ 					}
+
+ 					originalSetAttribute("src", value);
+
+ 					if (scriptExists(value)) {
+ 						originalSetAttribute("type", "javascript/blocked");
+ 						return;
+ 					}
+
+ 					for (const category in scriptCategories) {
+ 						if (shouldBlockScript(value, category)) {
+ 							originalSetAttribute("type", "javascript/blocked");
+ 							break;
+ 						}
+ 					}
+ 				}
+ 			});
+ 			return script;
+ 		}
+ 		return originalCreateElement.call(document, tagName);
+ 	};
+
+ 	// Function to manage blocked scripts based on user consent
+ 	function handleBlockedScripts() {
+ 		Object.keys(scriptCategories).forEach(category => {
+ 			const consentKey = `lvcm${category.charAt(0).toUpperCase() + category.slice(1)}`;
+ 			const consentValue = localStorage.getItem(consentKey);
+ 			const consentGranted = consentValue !== "0";
+
+ 			if (!consentGranted) {
+ 				scriptCategories[category].forEach(scriptSrc => {
+ 					document.querySelectorAll("script").forEach(script => {
+ 						if (script.innerHTML.includes(scriptSrc)) {
+ 							script.innerHTML = script.innerHTML.replace(scriptSrc, "javascript/blocked");
+ 						}
+ 					});
+ 				});
+ 			} else {
+ 				//console.log(`[ALLOW] Restoring previously blocked scripts for category: ${category}`);
+ 				document.querySelectorAll("script[type='javascript/blocked']").forEach(blockedScript => {
+ 					const src = blockedScript.getAttribute("src");
+ 					if (scriptCategories[category].includes(src)) {
+ 						const newScript = document.createElement("script");
+ 						newScript.src = src;
+ 						newScript.type = "application/javascript";
+ 						document.body.appendChild(newScript);
+ 						blockedScript.remove();
+ 					}
+ 				});
+ 			}
+ 		});
+ 	}
+
+ 	// On page load, process scripts based on consent
+ 	document.addEventListener("DOMContentLoaded", () => {
+ 		handleBlockedScripts();
+ 	});
+
+ 	// Listen for consent updates and reload page if necessary
+ 	document.addEventListener("consentUpdate", () => {
+ 		handleBlockedScripts();
+ 		const newConsentState = localStorage.getItem("lvcmAdvertising");
+ 		if (newConsentState !== lastConsentState) {
+ 			setTimeout(() => location.reload(), 500);
+ 		}
+ 	});
+ })();
+  </script>
+<meta name="google-site-verification" content="RAvYD2l78plGe8_hSylR7Eo7cT1zWpnEizmW-lr_Nm8" />
+
+<meta name="msvalidate.01" content="6B32F48EA7DFB0243A3F513517B8F4F7" />
+
+<meta name="google-site-verification" content="KaQWHY3Na7QHifbVPQoAPWer_loBzqOst6f9I9KbdJU" />
+
+<meta name="msvalidate.01" content="8222738CE61FAE8813CE8B45A76209AF" />
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+  
+  ga('require', 'displayfeatures');
+  ga('send', 'pageview');
+</script>
+<link href="https://www.johnkrugerautomotive.com/" rel="canonical" /></head>
+<body id="Body">
+    <script> var skinInfo = {"LocationsUrl":"https://www.johnkrugerautomotive.com/Location"}</script>
+
+<script type='text/javascript'>
+
+                var dynamicForms;
+                var formName = '.DnnModule-DynamicForms';
+                var dynamicFormClass = '.DnnModule-DynamicForms';
+                var serverSideFormDataPresent = false;
+                var serverSideFormDetails = null;
+
+                function GetFirstElementText(arrayElements) {
+                    var firstElementText = '';
+                
+                    if (arrayElements.length > 0) {
+                        firstElementText = arrayElements[0].innerText;
+                    }
+                    
+                    return firstElementText;
+                }
+
+                function getDynamicFormsUtagLinkObject(tealiumEvent, index)
+                {
+                    var tfObj = {
+                        'ga4_id': 'G-RE45FF749R',
+                        'site_company_name': 'Kruger Automotive (Salt Lake City, UT)',
+                        'site_id': 'd273eb41-4a3c-4d59-bf13-32b006c2da56',
+                        'site_internal_id': '1002364',
+                        'site_platform': 'Net Driven',
+                        'site_section': 'Home',
+                        'site_sub_section': ''
+                    };
+
+                    if (serverSideFormDataPresent && serverSideFormDetails) {
+                            tfObj.form_name = serverSideFormDetails.form_name;
+                            tfObj.form_type = serverSideFormDetails.form_type;
+                            tfObj.form_id   = serverSideFormDetails.form_id;
+                        }
+                    else {
+                            tfObj.form_name = $(dynamicForms[index]).find('h1').text();
+                            tfObj.form_type = $(dynamicForms[index]).find('h1').text();
+                            tfObj.form_id   = $(dynamicForms[index]).find('h1').text();
+                        }
+                    tfObj.page_h1 = GetFirstElementText(document.getElementsByTagName('h1'));
+                    tfObj.page_title = GetFirstElementText(document.getElementsByTagName('title'));
+                    tfObj.page_title_count = tfObj.page_title.length.toString();
+                    tfObj.tealium_event = tealiumEvent;
+
+                    if (tealiumEvent === 'form_submit') {
+                                                
+                        var $form = $(dynamicForms[index]);
+
+                   function setIfPresent(key, selector) {
+                        var $el = $form.find(selector);
+                        if ($el.length) {
+                            var val = '';
+                            if ($el.is(':radio')) {
+                                var $checked = $el.filter(':checked');
+                                val = $checked.length ? $checked.val() : '';
+                            } else if ($el.is(':checkbox')) {
+                                var vals = [];
+                                $el.filter(':checked').each(function () {
+                                    if (this.value) vals.push(this.value.trim());
+                                });
+                                val = vals.join(', ');
+                            } else if ($el.is('input:text')) {
+                                var vals = [];
+                                if (formName == dynamicFormClass) {
+                                    vals.push($el.val());
+                                } else {
+                                    $el.find('input:text').each(function () {
+                                        if (this.value) vals.push(this.value.trim());
+                                    });
+                                }
+                                val = vals.join(', ');
+                            }
+                            if (val && val.trim() !== '') {
+                                tfObj[key] = val.trim();
+                            }
+                        }
+                    }     
+            setIfPresent('form_submission_first_name', '[id$="FirstName"], [name$="FirstName"]');
+            setIfPresent('form_submission_last_name', '[id$="LastName"], [name$="LastName"]');
+            setIfPresent('form_submission_email', '[id$="Email"], [name$="Email"]');
+            setIfPresent('form_submission_phone_number', '[id$="Tele"], [name$="Tele"]');
+            setIfPresent('form_submission_address',          '[id$="Address"], [name$="Address"]');
+            setIfPresent('form_submission_city',             '[id$="City"], [name$="City"]');
+            setIfPresent('form_submission_state',            '[id$="State"], [name$="State"]');
+            setIfPresent('form_submission_postal_code',      '[id$="Zip"], [name$="Zip"], [id$="PostalCode"], [name$="PostalCode"]');
+            setIfPresent('form_submission_location_name',    '[id$="Location"], [name$="Location"]');
+            setIfPresent('form_submission_service_required', '[id$="Service"], [name$="Service"]');
+            setIfPresent('form_submission_parts_required',   '[id$="Parts"], [name$="Parts"]');
+            setIfPresent('form_submission_id',               '[id$="FormId"], [name$="FormId"], [id$="form_id"], [name$="form_id"]');
+        }
+
+                    return tfObj;
+                }
+
+                function submitDynamicFormToTealium(index) {                    
+                    var tfObj = getDynamicFormsUtagLinkObject('form_submit', index); 
+                    utag.link(tfObj);
+                }
+            
+$(function() {
+                        function initializeUtag() {
+utag_data = {
+  "site_company_name": "Kruger Automotive (Salt Lake City, UT)",
+  "site_phone_main": "(801) 483-3040",
+  "site_id": "d273eb41-4a3c-4d59-bf13-32b006c2da56",
+  "site_internal_id": "1002364",
+  "site_platform": "Net Driven",
+  "site_section": "Home",
+  "site_sub_section": "",
+  "tealium_event": "standard_view",
+  "ga4_id": "G-RE45FF749R"
+}; 
+            
+            utag_data.page_h1 = GetFirstElementText(document.getElementsByTagName('h1')); 
+            utag_data.page_title = GetFirstElementText(document.getElementsByTagName('title'));
+            utag_data.page_title_count = utag_data.page_title.length.toString();
+}
+serverSideFormDataPresent = false;
+var ndContactModuleIds = ['5922','18649'];
+
+            var form_interact_event = function() {
+                if (window.form_interacted){
+                    return;
+                }
+                let index = 0;
+                var tfObj = getDynamicFormsUtagLinkObject('form_interaction', index);
+                tfObj.tealium_event = "form_interaction";
+                utag.link(tfObj);
+                window.form_interacted = true;
+            };
+
+            var elements = document.getElementsByTagName("input");
+            Array.from(elements).forEach(function(element) {
+              element.addEventListener('click', form_interact_event);
+            });
+
+            function tealiumCallback(){
+                
+                dynamicForms = $(formName);
+                let index = 0;
+                if (dynamicForms.length > 0)
+                {
+                    dynamicForms.toArray().every(form => {
+                    var dfInner = form.querySelector('[id*="_ctr"]');
+                    var dfMatch = dfInner ? dfInner.id.match(/ctr(\d+)/) : null;
+                    var dfModuleId = dfMatch ? dfMatch[1] : '';
+                    var isContactForm = ndContactModuleIds.indexOf(dfModuleId) !== -1;
+
+                    if (form.children[1].innerText == 'CONTACT US' || form.parentElement.id.includes('Footer') || form.parentElement.id.includes('footer')) {
+                            return true; //keep looping
+                        }
+                        else{
+                                if (!serverSideFormDataPresent) {
+                            var tfObj = getDynamicFormsUtagLinkObject('form_load', index);
+                            utag.link(tfObj);
+                            if (!isContactForm) {
+                            var firstDynFormBtnSave;
+                            if(formName == dynamicFormClass) {
+                             firstDynFormBtnSave = $($(dynamicForms[index]).find('input[name*=btnSave]')[0]);
+                                 if (firstDynFormBtnSave.length > 0)
+                                    {
+                                        firstDynFormBtnSave.attr('onclick', firstDynFormBtnSave.attr('onclick').replace('__doPostBack', 'submitDynamicFormToTealium(' + index + '); __doPostBack'))
+                                    }
+                             }
+                                else {
+                                    firstDynFormBtnSave = $($(dynamicForms[index]).find('input[type*=submit]')[0]);
+                                        if (firstDynFormBtnSave.length > 0)
+                                        {
+                                            var currentOnClick = firstDynFormBtnSave.attr('onclick');
+                                            var newHandler = 'submitDynamicFormToTealium(' + index + ');';
+                                            var finalHandler;
+
+                                            if (currentOnClick) {
+                                                if (currentOnClick.indexOf('__doPostBack') !== -1) {
+                                                    // Insert before __doPostBack
+                                                    finalHandler = currentOnClick.replace('__doPostBack', newHandler + '__doPostBack');
+                                                } else {
+                                                    // Prepend to existing handler
+                                                    finalHandler = newHandler + currentOnClick;
+                                                }
+                                            } else {
+                                                // Set new handler
+                                                finalHandler = newHandler + 'return true;';
+                                            }
+
+                                            firstDynFormBtnSave.attr('onclick', finalHandler);
+                                        }
+                            }
+                        }   // end if(!isContactForm)
+                        }
+                            return false; //stop looping
+                        }
+                        index++;
+                    });
+                }
+                if (utag.data.tealium_event.substr(utag.data.tealium_event.length - 4) === 'view') { utag.view(utag_data); }
+            
+
+}
+
+                initializeUtag();
+                const script = document.createElement('script');
+                script.src = 'https://tags.tiqcdn.com/utag/dtms/netdriven-eas/prod/utag.js';
+                script.onload = () => {
+                    tealiumCallback();
+                };
+                document.body.appendChild(script);
+            
+});
+                    </script>
+
+<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "Organization",
+	"name": "Kruger Auto Repair",
+	"telephone": "(801) 483-3040",
+	"logo": "https://www.johnkrugerautomotive.com/Portals/39/logo.png",
+	"alternateName": "Kruger Auto Repair"
+}
+</script>
+
+
+    <script>
+        if (typeof jQuery == 'undefined') {
+            var headTag = document.getElementsByTagName("head")[0];
+            var jqTag = document.createElement('script');
+            jqTag.type = 'text/javascript';
+            jqTag.src = '/Resources/libraries/jQuery/03_02_01/jquery.js';
+            headTag.appendChild(jqTag);
+        }
+    </script>
+    <link rel="stylesheet" href="/Resources/nd/fix.css?v=334" />
+    <link rel="stylesheet" href="/Resources/nd/pop404.css?v=334" />
+    <script src="/Resources/nd/default.js?v=334"></script>
+    <script type="text/javascript">
+        (function () {
+            var alias = "www.johnkrugerautomotiv" + "e.com";
+            var path = "/Default.aspx?TabId=14993&language=en-US";
+
+            if (alias.indexOf("/") > 0) {
+                alias = alias.substring(0, alias.indexOf("/"));
+            }
+            var alias2nd = alias.split('.').slice(-2).join('.');
+            var windowLocation2nd = location.hostname.split('.').slice(-2).join('.');
+
+            if (windowLocation2nd != alias2nd && document.location.host != 'web.a' + 'rchiv' + 'e.org') {
+                document.location.href = document.location.protocol + "//" + alias + path;
+            }
+        })();
+    </script>
+    <div></div>
+	<script type="text/javascript">
+        var is404Tab =  true;
+        var isHomeTab =  true;
+
+        $(document).ready(function () {
+            if (window.location.pathname.startsWith("/privacy") || window.location.pathname.startsWith("/terms")) {
+                var $moduleContent = $('#dnn_ctr_ModuleContent').find('span').first().children('div');
+                $moduleContent.first().before(document.getElementById("prefixContent").innerHTML);
+                $moduleContent.children().last().before(document.getElementById("suffixContent").innerHTML);
+            }
+            if ($('#http404Overlay').length) {
+                $('#http404Overlay').on('click', function () {
+                    $('#http404Overlay').css('display', 'none');
+                });
+                var utag_data_error = utag_data;
+                utag_data_error.site_sub_section = "error";
+                utag_data_error.site_section = "error";
+                utag_data_error.tealium_event = "error_view";
+                utag.link(utag_data_error);
+            }
+        });
+
+        if (isHomeTab) {
+            if (window.location.pathname.startsWith('/login') ||
+                window.location.pathname.startsWith('/terms') ||
+                window.location.pathname.startsWith('/privacy') ||
+                window.location.pathname.startsWith('/accessibility')) {
+                $('body').append('<style>div{padding:0 !important; margin:0 auto !important;} #dnn_ContentPane{margin-top:80px !important;} #main-content{overflow:hidden;}</style>');
+            }
+        }
+    </script>
+
+    <form method="post" action="/" onsubmit="javascript:return WebForm_OnSubmit();" id="Form" enctype="multipart/form-data">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['Form'];
+if (!theForm) {
+    theForm = document.Form;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV0VJcO48nJV2-r75S5jRxszmsoIlKeesqav8ysissGkfjRgqAw1&amp;t=638562346700000000" type="text/javascript"></script>
+
+<script type='text/javascript'> $(document).ready(function () { if($('#slider16817')[0] != null) { $('#slider16817').s3Slider({ timeOut: 4998});} });</script>
+<script src="/ScriptResource.axd?d=NJmAwtEo3Ipe5W6i7QFHDcDCVLLm4QA8pOC5KkuV0hw-AUIHMTkVB5iecAGWQSi6zLq09VASld_G5SBGuApLxE6ZdYeP7_l1t8F3d1mb9C1cqQLqXrUOMCjztBC8aTKWTMC98g2&amp;t=7a0cc936" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=dwY9oWetJoJ4rh9tJNCxQUWQ1CgOgjDyx4K6Vs-Rr7RKD64TpiEOyGtLPNnuXSKv-p7UZHLn5NFu4m4pJDpwYjcs_J6C3Mk2qVtHikXeQhFKUV6qxPDjrFmA8jPKtl7S_pJtNady8rj__h9p0&amp;t=7a0cc936" type="text/javascript"></script>
+<script src="/DesktopModules/Dynamic Forms/js/jquery.rating.pack.js" type="text/javascript"></script>
+<script src="/DesktopModules/Dynamic Forms/js/jquery.ezmark.min.js" type="text/javascript"></script>
+<script src="https://www.google.com/recaptcha/api.js" type="text/javascript"></script>
+<script src="/Portals/39/DynamicForms_Module_16809.js" type="text/javascript"></script>
+<script src="/DesktopModules/Dynamic Forms/js/DynamicForms_Config.js" type="text/javascript"></script>
+<script src="/DesktopModules/Dynamic Forms/js/jquery.blockUI.js" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+function WebForm_OnSubmit() {
+dnn.controls.submitComp.onsubmit();
+return true;
+}
+//]]>
+</script>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="AjgBrAb03yckMpPJEB+uO/Zd04lCmtCuMz1feH8d4VNpeLDoYk4Nmbea1e8+ryqJDFoaPyOL2FNkggGER5A75MSllUs0yjF0fhwddJ+iC2zkp5+LzROKLXiqyp5VvpCPnW0egQU+UQkiUTwyyONC7TJupEbqkg7M7qrZA/7NB2+LKNZ0" />
+</div><script src="/js/dnn.js?cdv=1050" type="text/javascript"></script><script src="/js/dnn.xmlhttp.js?cdv=1050" type="text/javascript"></script><script src="/js/dnn.xmlhttp.jsxmlhttprequest.js?cdv=1050" type="text/javascript"></script><script src="/js/dnn.controls.js?cdv=1050" type="text/javascript"></script><script src="/js/dnn.modalpopup.js?cdv=1050" type="text/javascript"></script><script src="/Resources/Shared/Scripts/jquery/jquery.hoverIntent.min.js?cdv=1050" type="text/javascript"></script><script src="/DesktopModules/AdminBar/responsive/v3.js?cdv=1050" type="text/javascript"></script><script src="/js/dnncore.js?cdv=1050" type="text/javascript"></script><script src="/js/dnn.dom.positioning.js?cdv=1050" type="text/javascript"></script><script src="/js/dnn.controls.dnnmenu.js?cdv=1050" type="text/javascript"></script><script src="/Resources/Shared/Scripts/dnn.jquery.js?cdv=1050" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ScriptManager', 'Form', [], [], [], 90, '');
+//]]>
+</script>
+
+        <div id="NDDialogContainer" style=" height: 0; overflow: visible;"></div>
+        
+        
+         <!-- Need -->
+ <!-- Need -->
+ <!-- Need -->
+ <!-- Need -->
+ <!-- Need -->
+ <!-- Need -->
+<script>
+(function() {
+    var meta = document.createElement("meta");
+    meta.setAttribute('name','viewport');
+    var content = 'initial-scale=1';
+    //content += 1 / window.devicePixelRatio;
+    content += ',width=device-width';
+	//content += window.innerWidth;
+    meta.setAttribute('content', content);
+    document.getElementsByTagName('head')[0].appendChild(meta);
+})();
+</script>
+
+<!--CDF(Javascript|/DesktopModules/AdminBar/responsive/v3.js?cdv=1050|DnnBodyProvider|100)-->
+
+<script src="//a2.nd-cdn.us/Skinning/responsive/rwdImageMaps.min.js"></script>
+<script src="/DesktopModules/AdminBar/adminpanel.js" type="text/javascript" defer></script>
+<link href='//fonts.googleapis.com/css?family=Open+Sans:400,300,600' rel='stylesheet' type='text/css'>
+<link href="//a2.nd-cdn.us/Skinning/fonts/nd-icons.css" rel="stylesheet"/>
+
+
+<script>
+$(document).ready(function(e) {$('img[usemap]').rwdImageMaps();});
+</script>
+
+<!-- Logged in Only -->
+ <!-- Net Driven Admin Panel -->
+
+<!-- Typekit Script Here -->
+<script type="text/javascript">try {Typekit.load({async: true, active: function() {$.getScript('//a.nd-cdn.us/Skinning/SmartNav/smartnav-responsive.js');}})} catch(e) {$.getScript('//a.nd-cdn.us/Skinning/SmartNav/smartnav-responsive.js');}</script>
+
+
+<!-- NET DRIVEN RESPONSIVE CONTROL PANEL -->
+<script>
+	$("html").responsive({
+		site_type	      : "elite", 			//Elite or Premium
+
+		/* Vehicle Lookup Bar Widget */
+		vlb_responsive    : true,				//Sets whether the VLB will be converted on phone view.
+		vlb_message       : "Shop For Tires",   //Sets the text of the VLB buttons
+		vlb_icon          : "ndicon-tire3", 	//Name of the icon class you want to use
+
+		/* Mobile Buttons */
+		button_section    : "first-row",		//Name of the class where the buttons will be placed on the site.
+		buttons_per_row   : 1,
+
+		/* Footer */
+		footer1icon       : "fa fa-comments-o",
+		footer2icon       : "fa fa-link",
+		footer3icon       : "ndicon-tire4",
+		footer4icon       : "fa fa-comments-o"
+	});
+
+
+</script>
+
+
+	    <style>
+			#nd-middlebar.third-row {padding: 2% 0;}
+             #nd-middlebar.third-row{background: url(/Portals/39/Skins/responsive/img/serv-bg.jpg) no-repeat top center;}
+			
+			
+			
+			
+
+            .serviceselect{position: relative;margin: 30px auto 0; padding:0 20px; box-sizing: border-box; max-width:520px; width:100%;}
+
+.serviceselect-body{width:100%; max-width: 515px; position: absolute;left: 0px;top: 100%;z-index: 1;overflow: hidden;;height:0; }
+.serviceselect-body >div{display: flex;align-items: center;justify-content: center;flex-direction: column;}
+.serviceselect-body >div >a{transition:all ease-in-out 0.2s;display: flex;align-items: center;justify-content: center; text-decoration: none; width: 100%;height: 70px;color: #fff;font-weight: 400;text-transform: uppercase; position: relative; font-size:1.3rem;border-bottom: 1px solid #070bff;text-align: left;justify-content: flex-start;padding-left: 20px;height: 40px;background: #ed1c24;}
+.serviceselect-body >div >a:after {background:#fff; content:""; bottom:0; right:0; left:0; z-index:1; visibility:visible; height:3px; position:absolute; width:0%; transition: all 150ms ease-in-out; -webkit-transition: all 150ms ease-in-out;}
+.serviceselect-body >div >a:hover:after {width:100%;}
+.serviceselect-body >div >a:last-child{border:none;}
+
+.serviceselect >a{transition:all ease-in-out 0.2s; width:100%; max-width:515px; text-decoration: none;display: flex;height: 50px;border: none;background: white;align-items: center;justify-content: flex-end;outline: none;text-align: left;padding-left: 20px;height: 40px;width:100%; box-sizing: border-box;}
+	@media only screen and (min-width: 1500px){
+		.serviceselect >a{width: 500px;}
+	}
+
+.serviceselect >a:hover, .serviceselect >a:focus, .serviceselect >a:active{cursor:pointer;}
+.serviceselect >a .fa, .serviceselect >a span{color:#222;}
+.serviceselect span{transition:color ease-in-out 0.2s; text-transform: uppercase;font-weight: 500;font-size:1rem;margin-right: auto;margin-left: auto;color:#ababab;margin-left: 0;
+}
+.serviceselect >a .fa{transition:color ease-in-out 0.2s;font-size: 34px;padding-right: 0;height: 40px;display: flex;width: 50px;display: flex;align-items: center;justify-content: center;position: relative;color:#999;}
+.serviceselect >a .fa:after{content: "";position: absolute;left: 0;top: 0;bottom: 0;height: 30px;border-left: 1px solid #999;margin: auto;}
+.serviceselect-body.collapsed{position:relative;}
+    </style>
+<div id="dnn_SocialPane" class="DNNEmptyPane"></div>
+<div id="quoting-buttons">
+<!-- <a id="nd-quotebadge" href="http://www.johnkrugerautomotive.com/shop-for-tires/advanced-quoting.aspx"><i class="ndicon-clipboard"></i>View<br/>Quotes</a>
+<a id="nd-quotebadge" style="display:none;" class="tire-cart ndcustomcolorclass" href="http://www.johnkrugerautomotive.com/auto-repairs/schedule-a-repair.aspx?s=cc&mode=pay"><i class="fa fa-shopping-cart"></i>View my<br/>tire cart</a> -->
+</div>
+
+<div class="mobileButtons">
+<link href='https://fonts.googleapis.com/css?family=Open+Sans+Condensed:700' rel='stylesheet' type='text/css'>
+    <ul>
+        <div id="mobile-buttons">
+            <a name="menu" class="button fb-left left-button nd-mobile-button" id="mobileMenuBtn"><span class="fa fa-align-justify"></span><br/><label>Menu</label></a>
+            <a name="phone" target="_blank" class="menu-phone right-button nd-mobile-button ndcustomcolorclass"><span class="fa fa-phone"></span><br/><label>Call Us</label></a>
+            <a name="find" class="menu-location right-button nd-mobile-button seo-loc"><span class="fa fa-map-marker"></span><br/><label>Find Us</label></a>
+        </div>
+    </ul>
+</div>
+<div class="mobileOverlay">
+    <div class="call-dropdown nd-mobile-popup">
+        <a class="fa fa-times-circle-o close-button"></a>
+        <div class="contents"></div>
+    </div>
+    <div class="location-dropdown nd-mobile-popup">
+        <a class="fa fa-times-circle-o close-button"></a>
+        <div class="contents"></div>
+    </div>
+</div>
+
+<div id="nd-background">
+
+            <div id="contentheader" class="wrapper">
+                <div class="container">
+                    <a id="dnn_dnnLogo_hypLogo" title="John Kruger Automotive" aria-label="John Kruger Automotive" href="https://www.johnkrugerautomotive.com/"><img id="dnn_dnnLogo_imgLogo" class="nd-topfixedlogo" src="/Portals/39/logo.png" alt="John Kruger Automotive" /></a>
+                    <div id="dnn_HeaderContactPane"><div class="DnnModule DnnModule-DNN_HTML DnnModule-16818"><a name="16818"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr16818_ContentPane"><!-- Start_Module_16818 --><div id="dnn_ctr16818_ModuleContent" class="DNNModuleContent ModDNNHTMLC">
+	<div id="dnn_ctr16818_HtmlModule_lblContent" class="Normal">
+		<div class="webfont" id="headercontact"> <div class="phone">(801) 483-3040</div> <div class="google_reviews"> <a href="https://www.google.com/search?q=Kruger+Auto+Repair&stick=H4sIAAAAAAAA_-NgU1I1qLAwNzVKMzVKskxKSzE2T02xMqgwMUpLMTKxNDaxMDEwTzFNXcQq5F1Ump5apOBYWpKvEJRakJhZBAA8TVOwPgAAAA&hl=en&mat=CUIlgqAFX80sElcBNqvzOhDOcoPH3Z_EA315hz7JJ2L7br18aWgkOTo9niIgMgYzBKmc_a56nVVFGxYiACqfl4rUQzq73M7bM7XV_L78O7Acw2MwXQgtH6nZwiE1NHT3bCA&authuser=0#lrd=0x8752f52b9bfd37ed:0x42fd249348407d5e,1,,," target="_blank"> <img src="/portals/39/Skins/responsive/img/banner-ReviewGoogle.jpg" alt="Google Rewiews"> </a> </div> <div class="address">301 West 1600 South, Salt Lake City, UT 84115</div> <div class="hours">Monday - Friday* 9AM-5:30PM</div> <div class="hours">*Closed on Thursdays</div> </div> 
+	</div>
+
+</div><!-- End_Module_16818 --></div>
+
+</div>
+
+
+</div></div>
+                </div>
+            </div>
+
+
+            <div id="nd-menubar" class="wrapper fixed">
+                <div id="contentnav" class="webfont">
+                        <div id="dnnMenu">
+    <ul class="topLevel">
+	    
+	<li class="item first selected">
+		
+			<a id="menuItem14993" href="https://www.johnkrugerautomotive.com/">Home</a>
+		
+	</li>
+
+	<li class="item haschild">
+		
+			<a id="menuItem5161" href="https://www.johnkrugerautomotive.com/Auto-Repairs">Auto Repairs</a>
+		
+            <div class="subLevel">
+			    <ul>
+				    
+	<li class="item first">
+		
+			<a id="menuItem5277" href="https://www.johnkrugerautomotive.com/Auto-Repairs/Schedule-A-Repair"><span>Schedule A Repair</span></a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem15067" href="https://www.johnkrugerautomotive.com/Auto-Repairs/Brake-Repairs"><span>Brake Repairs</span></a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem14717" href="https://www.johnkrugerautomotive.com/Auto-Repairs/Bumper-to-Bumper"><span>Bumper to Bumper</span></a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem16127" href="https://www.johnkrugerautomotive.com/Auto-Repairs/Cooling-Services-A-C-Repair"><span>Cooling Services &amp; A/C Repair</span></a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem14995" href="https://www.johnkrugerautomotive.com/Auto-Repairs/Diagnostic-Center"><span>Diagnostic Center</span></a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem6095" href="https://www.johnkrugerautomotive.com/Auto-Repairs/Honda-Toyota-Repair"><span>Honda &amp; Toyota Repair</span></a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem14975" href="https://www.johnkrugerautomotive.com/Auto-Repairs/Specialty-Subaru-Services"><span>Specialty Subaru Services</span></a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem16128" href="https://www.johnkrugerautomotive.com/Auto-Repairs/Steering-Suspension"><span>Steering &amp; Suspension</span></a>
+		
+	</li>
+
+	<li class="item last">
+		
+			<a id="menuItem5279" href="https://www.johnkrugerautomotive.com/Auto-Repairs/Car-Care-Tips"><span>Car Care Tips</span></a>
+		
+	</li>
+
+			    </ul>
+            </div>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem16140" href="https://www.johnkrugerautomotive.com/Auto-Repairs/Specialty-Subaru-Services">Subaru Services</a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem5165" href="https://www.johnkrugerautomotive.com/Location">Location</a>
+		
+	</li>
+
+	<li class="item haschild">
+		
+			<a id="menuItem5166" href="https://www.johnkrugerautomotive.com/About-Us">About Us</a>
+		
+            <div class="subLevel">
+			    <ul>
+				    
+	<li class="item first">
+		
+			<a id="menuItem5293" href="https://www.johnkrugerautomotive.com/About-Us/News"><span>News</span></a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem5294" href="https://www.johnkrugerautomotive.com/About-Us/Jobs"><span>Jobs</span></a>
+		
+	</li>
+
+	<li class="item last">
+		
+			<a id="menuItem6096" href="https://www.johnkrugerautomotive.com/About-Us/Testimonials"><span>Testimonials</span></a>
+		
+	</li>
+
+			    </ul>
+            </div>
+		
+	</li>
+
+	<li class="item last">
+		
+			<a id="menuItem5167" href="https://www.johnkrugerautomotive.com/Contact-Us">Contact Us</a>
+		
+	</li>
+
+    </ul>
+</div>
+
+
+
+                </div>
+            </div>
+
+			    <script>
+					$('.subLevel, .subLevelRight').each(function(index, element) {
+						var subItems = $(this).children('ul').children('li').length;
+						if(subItems <= 4){$(this).addClass('single-column');}
+						else if(subItems > 4 && subItems <= 8){$(this).addClass('double-column');}
+						else if(subItems >= 9){$(this).addClass('triple-column');}
+					});
+               </script>
+
+                <div class="banner">
+                	<div id="dnn_BannerPane"><div class="DnnModule DnnModule-DNN_HTML DnnModule-18577"><a name="18577"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr18577_ContentPane"><!-- Start_Module_18577 --><div id="dnn_ctr18577_ModuleContent" class="DNNModuleContent ModDNNHTMLC">
+	<div id="dnn_ctr18577_HtmlModule_lblContent" class="Normal">
+	<div id="specialize-car-bnnr"> <h2 class="webfont">Kruger Automotive specializes in cars from 2006-Now.</h2> </div>
+</div>
+
+</div><!-- End_Module_18577 --></div>
+
+</div>
+
+
+</div></div>
+                </div>
+
+                <div id="nd-middlebar" class="wrapper first-row">
+                   <div class="container">
+                     	<div id="dnn_TopContentPane"><div class="DnnModule DnnModule-DNN_HTML DnnModule-16807"><a name="16807"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr16807_ContentPane"><!-- Start_Module_16807 --><div id="dnn_ctr16807_ModuleContent" class="DNNModuleContent ModDNNHTMLC">
+	<div id="dnn_ctr16807_HtmlModule_lblContent" class="Normal">
+	<!-- <img alt="Banner" src="/portals/39/Skins/responsive/img/hp-banner.png" /> -->
+<div class="wrapper sub zoom-out" id="nd-buttons">
+    <a title="Schedule Services" class="sub-item one shrink" href="//www.johnkrugerautomotive.com/Auto-Repairs/Schedule-A-Repair"><img alt="Schedule Services Holladay, UT" src="/portals/39/Skins/responsive/img/sub1.png" /></a>
+    <a title="Diagnostic Services" class="sub-item one shrink" href="//www.johnkrugerautomotive.com/auto-repairs/diagnostic-center.aspx"><img alt="Car Diagnostic Holladay, UT" src="/portals/39/Skins/responsive/img/sub2.png" /></a>
+    <a title="Subaru Services" class="sub-item two shrink" href="//www.johnkrugerautomotive.com/Auto-Repairs/Specialty-Subaru-Services"><img alt="Kruger Auto Repair Subaru Services" src="/portals/39/Skins/responsive/img/sub5.png" /></a>
+    <!-- <a title="Reviews" class="sub-item two shrink" href="//www.johnkrugerautomotive.com/about-us/testimonials.aspx" ><img alt="Kruger Auto Repair Reviews" src="/portals/39/Skins/responsive/img/sub3.png" /></a> -->
+    <a title="Auto Services" class="sub-item four shrink" href="//www.johnkrugerautomotive.com/auto-repairs.aspx"><img alt="Auto Services Holladay, UT" src="/portals/39/Skins/responsive/img/sub4.png" /></a>
+</div>
+<div class="honda-banner" style="margin: 30px 0; text-align: center"><a href="/Auto-Repairs/Honda-Toyota-Repair"><img alt="Honda banner" src="/portals/39/Skins/master/img/HONDA-TOYOTA-BANNER.png" style="max-width:100%" /></a></div>
+
+</div>
+
+</div><!-- End_Module_16807 --></div>
+
+</div>
+
+
+</div></div>
+                    </div>
+                </div>
+
+				<div id="nd-middlebar" class="wrapper second-row">
+                	<div class="container">
+                   		<div id="dnn_MiddleContentPane"><div class="DnnModule DnnModule-DNN_HTML DnnModule-16810"><a name="16810"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr16810_ContentPane"><!-- Start_Module_16810 --><div id="dnn_ctr16810_ModuleContent" class="DNNModuleContent ModDNNHTMLC">
+	<div id="dnn_ctr16810_HtmlModule_lblContent" class="Normal">
+	<div class="wrapper webfont" id="hometext" style="margin-top: 150px;"> <h1>We are Kruger Auto Repair</h1> <p> We are your <a href="//www.johnkrugerautomotive.com/auto-repairs.aspx">automotive service center</a> of choice. Whether it be for an <a href="//www.johnkrugerautomotive.com/auto-repairs/lube-oil-filter-change.aspx">oil change</a>, <a href="//www.johnkrugerautomotive.com/auto-repairs/engine-diagnostics-and-performance.aspx">engine diagnostic</a>, or mechanical repair. We even back our work by nationwide warranty for 24-months/24,000 miles as a <a href="//www.johnkrugerautomotive.com/auto-repairs/bumper-to-bumper.aspx">Bumper-to-Bumper service center</a>. We specialize in <a href="/auto-repairs/honda-toyota-repair.aspx">Hondas</a>, <a href="/auto-repairs/honda-toyota-repair.aspx">Toyotas</a>, and <a href="/auto-repairs/subaru-repair.aspx">Subarus</a>. Drop your car off today and leave us a <a href="https://plus.google.com/116700182763647875262" target="_blank">review on Google</a> after your visit! </p> <!-- <img alt="" src="/portals/39/Skins/responsive/img/welcome-img.png" /> --> <div class="keydrop-sect"><img src="/portals/39/Skins/responsive/img/keydrop.png" alt="Key Drop" /></div> </div> 
+</div>
+
+</div><!-- End_Module_16810 --></div>
+
+</div>
+
+
+</div></div>
+                    </div>
+                </div>
+
+                <div id="nd-middlebar" class="wrapper third-row">
+                	<div class="container">
+                   		<div id="dnn_MiddleContentPane2"><div class="DnnModule DnnModule-DNN_HTML DnnModule-16811"><a name="16811"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr16811_ContentPane"><!-- Start_Module_16811 --><div id="dnn_ctr16811_ModuleContent" class="DNNModuleContent ModDNNHTMLC">
+	<div id="dnn_ctr16811_HtmlModule_lblContent" class="Normal">
+	<div class="webfont" id="hometext">
+<h1>Browse Our Services</h1>
+<img alt="" src="/portals/39/Skins/responsive/img/underline.png" />
+</div>
+</div>
+
+</div><!-- End_Module_16811 --></div>
+
+</div>
+
+
+</div><div class="DnnModule DnnModule-DNN_HTML DnnModule-16813"><a name="16813"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr16813_ContentPane"><!-- Start_Module_16813 --><div id="dnn_ctr16813_ModuleContent" class="DNNModuleContent ModDNNHTMLC">
+	<div id="dnn_ctr16813_HtmlModule_lblContent" class="Normal">
+		<!-- <div id="hometext" class="webfont"> <a href="//www.johnkrugerautomotive.com/auto-repairs.aspx">Click Here To View All of Our Available Services</a> </div> -->
+<div class="serviceselect webfont2">
+    <a id="servicebtn" href="javascript:void(0)">
+      <span class="webfont">Select Service</span> <i class="fa fa-caret-down"></i>
+    </a>
+    <div class="serviceselect-body">
+      <div>
+        <a href="/Auto-Repair/cat/axle-cv-joint-driveshaft-repair">Axle, CV Joint, Driveshaft Repair</a>
+        <a href="/Auto-Repair/cat/belts-hoses">Belts &amp; Hoses</a>
+        <a href="/Auto-Repair/cat/brake-repair">Brake Repair</a>
+        <a href="/Auto-Repair/cat/climate-control-systems">Climate Control Systems</a>
+        <a href="/Auto-Repair/cat/cooling-system-repair">Cooling System Repair</a>
+        <a href="/Auto-Repair/cat/differential-repair">Differential Repair</a>
+        <a href="/Auto-Repair/cat/electrical-and-electronic-systems">Electrical and Electronic Systems</a>
+        <a href="/Auto-Repair">All Services</a>
+      </div>
+    </div>
+  </div>
+	</div>
+
+</div><!-- End_Module_16813 --></div>
+
+</div>
+
+
+</div><div class="DnnModule DnnModule-DNN_HTML DnnModule-16814"><a name="16814"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr16814_ContentPane"><!-- Start_Module_16814 --><div id="dnn_ctr16814_ModuleContent" class="DNNModuleContent ModDNNHTMLC">
+	<div id="dnn_ctr16814_HtmlModule_lblContent" class="Normal">
+	<div class="webfont" id="hometext">
+  <!-- <h1>Auto Repairs Made Easy</h1>
+  <h2>Your Downtown Auto Shop</h2> -->
+  <h3>We Specialize in:</h3>
+  <div class="car-logos">
+    <img
+      alt="Special Car Repairs Salt Lake City, UT"
+      src="/portals/39/Skins/responsive/img/logos-cars.png"
+    />
+    <!-- <img
+      alt="Honda Repair Salt Lake City, UT"
+      src="/portals/39/Skins/responsive/img/logo-honda.png"
+    />
+    <img
+      alt="Toyota Repair Salt Lake City, UT"
+      src="/portals/39/Skins/responsive/img/logo-toyota.png"
+    />
+    <img
+      alt="Subaru Repair Salt Lake City, UT"
+      src="/portals/39/Skins/responsive/img/logo-subaru.png"
+    /> -->
+  </div>
+</div>
+
+</div>
+
+</div><!-- End_Module_16814 --></div>
+
+</div>
+
+
+</div></div>
+                        <div id="dnn_WidgetPane" class="DNNEmptyPane"></div>
+                        <div id="dnn_WidgetPane2" class="DNNEmptyPane"></div>
+
+                        <div class="wrapper">
+                            <div id="dnn_LeftPane" class="DNNEmptyPane"></div>
+                            <div id="dnn_RightPane" class="DNNEmptyPane"></div>
+                        </div>
+                    </div>
+                </div>
+                <!--<script>
+					$('#links').prepend('<div class="searchbuttons"><a class="by-size" href="http://www.johnkrugerautomotive.com/shop-for-tires.aspx">Shop By Size</a><a class="by-brand" href="http://www.johnkrugerautomotive.com/shop-for-tires.aspx">Shop By Brand</a></div>')
+				</script>-->
+                <div id="nd-middlebar" class="wrapper fourth-row">
+                	<div class="container">
+                   		<div id="dnn_MiddleContentPane3" class="DNNEmptyPane"></div>
+                    </div>
+                </div>
+                <div id="nd-middlebar" class="wrapper sixth-row">
+                	<div class="container">
+                   		<div id="dnn_MiddleContentPane4" class="DNNEmptyPane"></div>
+                    </div>
+                </div>
+                <div id="nd-middlebar" class="wrapper seventh-row">
+                	<div class="container">
+                   		<div id="dnn_MiddleContentPane5" class="DNNEmptyPane"></div>
+                    </div>
+                </div>
+
+               <div class="bg2">
+                <div id="nd-middlebar" class="wrapper eighth-row">
+                	<div class="container">
+                    <div class="wrapper coupon-section">
+                        <div id="dnn_HomeSidePane" class="marker"><div class="DnnModule DnnModule-DNN_HTML DnnModule-16819"><a name="16819"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr16819_ContentPane"><!-- Start_Module_16819 --><div id="dnn_ctr16819_ModuleContent" class="DNNModuleContent ModDNNHTMLC">
+	<div id="dnn_ctr16819_HtmlModule_lblContent" class="Normal">
+	<div class="webfont find-us" id="hometext"> <a href="//www.johnkrugerautomotive.com/location.aspx"><h2 class="webfont">Find Us <span class="fas fa-arrow-right"></span></h2> </a></div>
+</div>
+
+</div><!-- End_Module_16819 --></div>
+
+</div>
+
+
+</div></div>
+                        <div id="dnn_HomeContentPane" class="marker"><div class="DnnModule DnnModule-NetDrivenModulesCouponClient DnnModule-16817"><a name="16817"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr16817_ContentPane"><!-- Start_Module_16817 --><div id="dnn_ctr16817_ModuleContent" class="DNNModuleContent ModNetDrivenModulesCouponClientC">
+	<div id="dnn_ctr16817_View_ND_Coupons" class="ND_Coupons" style="">
+    
+    
+<style>
+.coupon-overlay {
+    bottom: 33%; 
+    background: rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.6); 
+    color: #f1f1f1; 
+    opacity:0;
+    color: white;
+    font-size: 26px;
+    height:30px;
+    position:absolute;
+    font-weight:bold;
+    cursor:pointer;
+    z-index:5;
+    display:inline-block;
+}
+
+.prevImg{
+    left:0;    
+}
+
+.nextImg{
+    right:0;
+}
+
+.sliderImage:hover .coupon-overlay{
+  opacity: 1;
+}
+
+@media only screen and (max-width: 980px){ 
+    .sliderImage .coupon-overlay{
+      opacity: 1;
+    }
+}
+</style>
+<div class="couponsliderview">
+    <div id="dnn_ctr16817_View_Scroller_slider1" style="width:100%;overflow:hidden;height:240px;">
+        <div id="dnn_ctr16817_View_Scroller_OuterSlider" style="overflow:hidden; width:100%; height:100%; "><script type="text/javascript" src="/DesktopModules/CouponClient/s3Slider.js?v=1"></script><div id='slider16817' style='margin-left:auto; margin-right:auto; width:100%; text-align:left; height:100%'><ul id='sliderContent' class='slider16817Content' style='width:100%;height:100%'>
+<li id='li38840' style='display: list-item; list-style: none; position:relative;' class='sliderImage slider16817Image'>
+    <a href='https://www.johnkrugerautomotive.com/Auto-Repairs/Diagnostic-Center'  onclick='return registerCouponClick(this);'>
+        <div class='slider16817prevClick'><div class='coupon-overlay prevImg' style='padding:19px 8%;'><div class='coupon-txt'><</div></div></div>
+        <img class='sliderIMG_1122-2018430121829diagnostic' alt='Diagnostic Center' src='//c1.nd-cdn.us/1122-2018430121829diagnostic.jpg' />
+        <div class='slider16817nextClick'><div class='coupon-overlay nextImg' style='padding:19px 8%;'><div class='coupon-txt'>></div></div></div>
+    </a>
+    <span style='height:0px; display: inline'>.</span>
+</li>
+<li id='li37174' style='display: none; list-style: none; position:relative;' class='sliderImage slider16817Image'>
+    <a href='https://www.johnkrugerautomotive.com/Coupons'  onclick='return registerCouponClick(this);'>
+        <div class='slider16817prevClick'><div class='coupon-overlay prevImg' style='padding:19px 8%;'><div class='coupon-txt'><</div></div></div>
+        <img class='sliderIMG_1141-201842075039bookappointment' alt='John Kruger Automotive Specializes in Subaru Service Repairs' src='//c1.nd-cdn.us/1141-201842075039bookappointment.jpg' />
+        <div class='slider16817nextClick'><div class='coupon-overlay nextImg' style='padding:19px 8%;'><div class='coupon-txt'>></div></div></div>
+    </a>
+    <span style='height:0px; display: none'>.</span>
+</li>
+<li id='li29172' style='display: none; list-style: none; position:relative;' class='sliderImage slider16817Image'>
+    <a href='https://www.johnkrugerautomotive.com/About-Us'  onclick='return registerCouponClick(this);'>
+        <div class='slider16817prevClick'><div class='coupon-overlay prevImg' style='padding:19px 8%;'><div class='coupon-txt'><</div></div></div>
+        <img class='sliderIMG_1141-201842075115aboutus' alt='Want to know more about us? Click here to learn more!' src='//c1.nd-cdn.us/1141-201842075115aboutus.jpg' />
+        <div class='slider16817nextClick'><div class='coupon-overlay nextImg' style='padding:19px 8%;'><div class='coupon-txt'>></div></div></div>
+    </a>
+    <span style='height:0px; display: none'>.</span>
+</li>
+<li id='li14460' style='display: none; list-style: none; position:relative;' class='sliderImage slider16817Image'>
+    <a href='https://www.johnkrugerautomotive.com/Coupons'  onclick='return registerCouponClick(this);'>
+        <div class='slider16817prevClick'><div class='coupon-overlay prevImg' style='padding:19px 8%;'><div class='coupon-txt'><</div></div></div>
+        <img class='sliderIMG_1141-201842075231specials' alt='John Kruger Automotive Savings' src='//c1.nd-cdn.us/1141-201842075231specials.jpg' />
+        <div class='slider16817nextClick'><div class='coupon-overlay nextImg' style='padding:19px 8%;'><div class='coupon-txt'>></div></div></div>
+    </a>
+    <span style='height:0px; display: none'>.</span>
+</li><div class='clear sliderImage slider16817Image'>&nbsp;</div></ul></div></div>
+    </div>
+</div>
+    
+    
+    
+    
+</div>
+
+<script type="text/javascript">
+    function registerCouponClick(name, title) {
+        var href = $(name).attr("href");
+        var alt = title || $(name).find("img").attr("alt");
+
+        var domain = function (url) {
+            return url.replace('#','').replace('//', '').replace('http://', '').replace('https://', '').split('/')[0];
+        };
+
+        if (typeof ga !== "undefined") {
+            if (domain(href) !== "" && domain(location.href) !== domain(href))
+                ga('send', 'event', 'Coupons', 'Off Site Link Click', alt);
+            else
+                ga('send', 'event', 'Coupons', 'Click', alt);
+        }
+        
+        var utag_data_click = utag_data;
+        utag_data_click.site_sub_section = "promotion_detail";
+        utag_data_click.tealium_event = "promo_click";
+        utag.link(utag_data_click);
+        
+        return true;
+    }
+</script>
+</div><!-- End_Module_16817 --></div>
+
+</div>
+
+
+</div><div class="DnnModule DnnModule-DNN_HTML DnnModule-18578"><a name="18578"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr18578_ContentPane"><!-- Start_Module_18578 --><div id="dnn_ctr18578_ModuleContent" class="DNNModuleContent ModDNNHTMLC">
+	<div id="dnn_ctr18578_HtmlModule_lblContent" class="Normal">
+	<div class="webfont find-us2" id="hometext"> <a href="//www.johnkrugerautomotive.com/location.aspx"><h2 class="webfont">Find Us <span class="fas fa-arrow-right"></span></h2> </a></div>
+</div>
+
+</div><!-- End_Module_18578 --></div>
+
+</div>
+
+
+</div></div>
+                    </div>
+                   		<div id="dnn_MiddleContentPane6" class="DNNEmptyPane"></div>
+                    </div>
+                </div>
+                <div id="nd-middlebar" class="wrapper ninth-row">
+                	<div class="container">
+                    <div id="dnn_MiddleContentPane7" class="DNNEmptyPane"></div>
+                    </div>
+                </div>
+               </div>
+
+        <div id="main-content">
+            <div class="container">
+                <div id="contentmain" class="wrapper">
+					<div id="dnn_CTCFilterPane" class="DNNEmptyPane"></div>
+                    <div id="dnn_SidePane" class="DNNEmptyPane"></div>
+                    <div id="dnn_ContentPane" class="DNNEmptyPane"></div>
+
+					<script type="text/javascript">
+						if($('#dnn_SidePane').hasClass('DNNEmptyPane') || $('#dnn_SidePane > div').css('display') == 'none'){$('#dnn_ContentPane').addClass('full-width');} else {$('#dnn_ContentPane').addClass('shared-width');}
+					</script>
+
+                </div>
+            </div>
+        </div>
+        <div id="sub-content">
+        	<div class="container">
+        		<div id="dnn_BottomContentPane"><div class="DnnModule DnnModule-PortalToolkit DnnModule-16824"><a name="16824"></a></div></div>
+        	</div>
+        </div>
+
+
+
+	<div id="bgbottom">
+        <div id="netdriven">
+
+            <div id="BottomFooter" class="wrapper">
+
+                <div id="FooterPane1Container">
+                	<div id="dnn_FooterPane1"><div class="DnnModule DnnModule-DynamicForms DnnModule-16809"><a name="16809"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr16809_ContentPane"><!-- Start_Module_16809 --><div id="dnn_ctr16809_ModuleContent" class="DNNModuleContent ModDynamicFormsC">
+	
+<script>
+    $(function () {
+        $('#DS-headerTabs').tabs({ show: 'fade', hide: 'fade' });
+    });
+
+    
+</script>
+
+<div class="dnnForm dnnDynForms dnnClear" id="EntryForm">
+    <a name="dftoppage"></a>
+    <span><span class="" id="dnn_ctr16809_DynamicForms_myDNNMenu"></span></span>
+    
+    <script language="javascript">
+  // Get a reference to the PageRequestManager.
+  var prm = Sys.WebForms.PageRequestManager.getInstance();
+ 
+  // Using that prm reference, hook _initializeRequest
+  // and _endRequest, to run our code at the begin and end
+
+ // of any async postbacks that occur.
+if (null != prm)
+{
+  prm.add_initializeRequest(InitializeRequest);
+  prm.add_endRequest(EndRequest);
+}
+ 
+  // Executed anytime an async postback occurs.
+  function InitializeRequest(sender, args) 
+  {
+    // Change the Container div's CSS class to .Progress.
+   // $get('dnn_ctr455_DynamicForms_tblQuestions').className = 'Progress';
+   // $get('Body').className = 'Progress';
+ 
+     jQuery('input[type=radio].star').rating();
+
+     
+
+    try
+     {
+
+     jQuery.blockUI({ message: '<div class="DynamicForms_AJAXModalMessage"><br /><br /><img src="/DesktopModules/Dynamic Forms/Progress.gif" /><br /><br />Processing...</div><BR>' });
+    
+
+      }
+    catch(err)
+    {
+    //Handle errors here
+     }
+
+    
+
+
+
+
+  }
+ 
+  // Executed when the async postback completes.
+  function EndRequest(sender, args) 
+  {
+    // Change the Container div's class back to .Normal.
+   //$get('dnn_ctr455_DynamicForms_tblQuestions').className = 'DynamicForms_MainTable';
+
+    //jQuery('#dynamicforms_ajaxbackground').remove();
+ 
+    // Get a reference to the element that raised the postback
+    //   which is completing, and enable it.
+    // $get(sender._postBackSettings.sourceElement.id).disabled = false;
+    //$get('dnn_ctr455_DynamicForms_lnkSave').disabled = false;
+
+     
+
+     
+    try
+     {
+
+    jQuery.unblockUI();
+    }
+    catch(err)
+    {
+    //Handle errors here
+     }
+
+    
+
+   try
+     {
+    
+    //call initial JavaScript
+   eval(document.getElementById('dnn_ctr16809_DynamicForms_DataSprings_Onload2').value);
+
+    }
+    
+     catch(err)
+    {
+    //Handle er
+ 
+      }
+
+
+    try
+     {
+
+     loadMask();	
+    }
+    catch(err)
+    {
+    //Handle errors here
+     }
+
+
+    try
+     {
+
+     loadCombo();	
+    }
+    catch(err)
+    {
+    //Handle errors here
+     }
+
+    try
+     {
+
+   jQuery('input[type=radio].star').rating();
+
+      }
+    catch(err)
+    {
+    //Handle errors here
+     }
+
+
+
+   try
+     {
+
+   dynamicforms_watermark();
+       }
+    catch(err)
+    {
+    //Handle errors here
+     }
+
+
+
+   }
+    </script>
+    <script language="javascript" type="text/javascript">
+        jQuery(document).ready(function () {
+
+            dynamicforms_watermark();
+
+        }
+);
+
+        function dynamicforms_watermark() {
+            swapValues = [];
+            jQuery(".dynamicforms_watermark").each(
+            function (i) {
+                swapValues[i] = jQuery(this).val();
+                jQuery(this).focus(function () {
+                    if (jQuery(this).val() == swapValues[i]) {
+                        jQuery(this).val("")
+                        jQuery(this).removeClass("dynamicforms_watermark");
+                        jQuery(this).addClass("dynamicforms_textbox")
+                    }
+                }
+                ).blur(function () {
+                    if (jQuery.trim(jQuery(this).val()) == "") {
+                        jQuery(this).val(swapValues[i])
+                        jQuery(this).addClass("dynamicforms_watermark")
+                    }
+                }
+                 )
+            }
+      )
+
+        }
+
+
+
+        function dynamicforms_checkall(id, pID) {
+            jQuery("#" + pID + " :checkbox").attr('checked', jQuery('#' + id).is(':checked'));
+        }
+    </script>
+    <script type="text/javascript">
+
+
+
+        function showWait(myfile) {
+            if ($get(myFile).value.length > 0) {
+                $get('UpdateProgress1').style.display = 'block';
+            }
+        }
+    </script>
+    <script language="javascript" type="text/javascript">
+
+        jQuery.fn.highlight = function (selector, className, eventStart, eventEnd) {
+
+            // variables
+            var className = className || 'highlight';
+            if (eventStart == undefined && eventEnd == undefined) {
+                var eventStart = 'mouseover';
+                var eventEnd = 'mouseout';
+            }
+            else if (eventStart == eventEnd || eventStart != undefined && eventEnd == undefined) {
+                var toggle = true;
+            }
+
+            // code
+            this.each
+				(
+				function () {
+
+				    var tagName = this.tagName.toLowerCase();
+
+				    if (tagName == 'form') {
+
+				        selector = selector || 'li';
+				        var elements = jQuery("textarea, select, multi-select, :text, :image, :password, :radio, :checkbox, :file", this);
+
+				        elements.bind
+							(
+							'focus',
+							function () {
+							    var parents = jQuery(this).parents(selector)
+							    var parent = jQuery(parents.get(0))
+							    parent.addClass(className);
+							}
+							);
+
+				        elements.bind
+							(
+							'blur',
+							function () {
+							    var parents = jQuery(this).parents(selector)
+							    var parent = jQuery(parents.get(0))
+							    parent.removeClass(className);
+							}
+							);
+
+				    }
+
+				    else {
+
+
+				        if (tagName.match(/^(table|tbody)$/) != null) {
+				            selector = selector || 'tr';
+				        }
+				        else if (tagName.match(/^(ul|ol)$/) != null) {
+				            selector = selector || 'li';
+				        }
+				        else {
+				            selector = '*';
+				        }
+
+				        var elements = jQuery(selector, this);
+
+				        if (toggle) {
+				            elements.bind
+								(
+								eventStart,
+								function () {
+								    if (jQuery(this).hasClass(className)) {
+								        jQuery(this).removeClass(className);
+								    }
+								    else {
+								        jQuery(this).addClass(className);
+								    }
+								}
+								);
+
+				        }
+
+				        else {
+				            elements.bind
+								(
+								eventStart,
+								function () {
+								    jQuery(this).addClass(className);
+								}
+								);
+
+				            elements.bind
+								(
+								eventEnd,
+								function () {
+								    jQuery(this).removeClass(className);
+								}
+								);
+				        }
+
+				    }
+				}
+				);
+
+        }
+
+
+        function save_rate(myratingid, myhiddenratingid) {
+            var state = $find(myratingid).get_Rating();
+            document.getElementById(myhiddenratingid).value = state;
+
+        }
+
+
+        function checkEnter(event, buttonId) {
+
+            NS4 = (document.layers) ? true : false;
+
+            var code = 0;
+
+            if (NS4)
+
+                code = event.which;
+
+            else
+
+                code = event.keyCode;
+
+            if (code == 13) {
+
+                ForceClick(buttonId);
+
+                return (false);
+
+            }
+
+        }
+
+
+
+        function ForceClick(buttonId) {
+
+            button = document.getElementById(buttonId);
+
+            if (button)
+
+                button.click();
+
+        }
+
+
+
+        function clearfields(stralert) {
+
+            var answer = confirm(stralert)
+            if (answer)
+
+                document.forms[0].reset();
+            else
+                stralert == '';
+        }
+
+
+
+        function hidehtml(pass) {
+
+            var divs = document.getElementsByTagName('div');
+
+            for (i = 0; i < divs.length; i++) {
+                if (divs[i].id.match(pass)) {//if they are 'see' divs 
+
+                    if (document.getElementById) // DOM3 = IE5, NS6 
+                        divs[i].style.display = 'none'; // show/hide 
+
+                    else
+                        if (document.layers) // Netscape 4 
+                            document.layers[divs[i]].display = 'hidden';
+                        else // IE 4 
+                            document.all.hideShow.divs[i].visibility = 'hidden';
+
+                }
+            }
+        }
+
+
+        function showhtml(pass) {
+
+            var divs = document.getElementsByTagName('div');
+            for (i = 0; i < divs.length; i++) {
+                if (divs[i].id.match(pass)) {
+                    if (document.getElementById)
+
+                        divs[i].style.display = ''; // show/hide 
+
+                    else
+                        if (document.layers) // Netscape 4 
+                            document.layers[divs[i]].display = 'visible';
+                        else // IE 4 
+                            document.all.hideShow.divs[i].visibility = 'visible';
+                }
+            }
+        } 
+
+    </script>
+   <script language="javascript" type="text/javascript">
+        function dropItems(idOfDraggedItem, targetId, x, y) { javascript: __doPostBack('MoveDFField' + idOfDraggedItem + '$$$$$' + targetId + '$$$$$', ''); }
+        function dropItemsToClone(idOfDraggedItem, targetId, x, y) { javascript: __doPostBack('CloneField' + idOfDraggedItem + '$$$$$' + targetId + '$$$$$', ''); }
+        function dropItemsToRecycle(idOfDraggedItem, targetId, x, y) { javascript: __doPostBack('RecycleField' + idOfDraggedItem + '$$$$$' + targetId + '$$$$$', ''); }
+    </script>
+    <link id="DynamicForms_StyleSheet" runat="server" href="/Portals/39/DynamicForms_Module_16809.css" type="text/css" rel="stylesheet" />
+    
+    <div id="dnn_ctr16809_DynamicForms_pnlRegistration" class="DynamicForms_MainPanel">
+		
+        
+        <div id="dnn_ctr16809_DynamicForms_pnlAJAXFields">
+			
+            <div id="dnn_ctr16809_DynamicForms_ValidationSummary1" class="DynamicForms_Summary" style="display:none;">
+
+			</div>
+            <div id="dnn_ctr16809_DynamicForms_lblHeader" class="Normal">
+				
+			</div>
+            <div class="dnnFormItem">
+                <span id="dnn_ctr16809_DynamicForms_lblAlreadyExists" class="NormalRed"></span>
+            </div>
+            <table id="dnn_ctr16809_DynamicForms_tblQuestions" class="DynamicForms_Maintable" border="0">
+				<tr id="dnn_ctr16809_DynamicForms_a9647553-ce76-433d-b801-53b66f7a1b07" valign="Top">
+					<td id="dnn_ctr16809_DynamicForms_Cell_a9647553-ce76-433d-b801-53b66f7a1b07" valign="Top" colspan="5"><div><a class="footer-contact-button ndcustomcolorclass webfont" href="/ContactUs">Contact Us</a></div><input name="dnn$ctr16809$DynamicForms$Form_a9647553-ce76-433d-b801-53b66f7a1b07" type="hidden" id="dnn_ctr16809_DynamicForms_Form_a9647553-ce76-433d-b801-53b66f7a1b07" value="a9647553-ce76-433d-b801-53b66f7a1b07" /></td>
+				</tr>
+			</table>
+			
+            
+            <div id='SaveForm_16809' class="DynamicForms_SaveFormDiv">
+                <p align="Left">
+                    
+                    <span id="dnn_ctr16809_DynamicForms_lblValBottom" style="color:Red;"></span>
+                    
+                    <a id="dnn_ctr16809_DynamicForms_lnkSave" class="dnnPrimaryAction dynamicforms_link" href="javascript:__doPostBack(&#39;dnn$ctr16809$DynamicForms$lnkSave&#39;,&#39;&#39;)">Send &raquo;</a>&nbsp;&nbsp;
+                    &nbsp;
+                    
+                    &nbsp;&nbsp;
+                    &nbsp;
+                    
+                    &nbsp;
+                </p>
+            </div>
+        
+		</div>
+        
+        <div id="dnn_ctr16809_DynamicForms_pnlHidden">
+			
+        
+		</div>
+        <div id="dnn_ctr16809_DynamicForms_lblFooter" class="Normal">
+			
+		</div>
+        
+    
+	</div>
+    
+    <div id="dnn_ctr16809_DynamicForms_pnlHiddenAJAX">
+		
+    <input type="hidden" name="dnn$ctr16809$DynamicForms$DataSprings_Onload2" id="dnn_ctr16809_DynamicForms_DataSprings_Onload2" />
+	</div>
+    <table id="dnn_ctr16809_DynamicForms_tblTest" cellspacing="1" cellpadding="1" border="0">
+		<tr>
+			<td>
+                
+            </td>
+		</tr>
+	</table>
+	
+    <a name="dfbottompage"></a>
+    <style type="text/css">
+        #dhtmltooltip
+        {
+            position: absolute;
+            left: -500px;
+            width: 450px;
+            border: 1px solid black;
+            padding: 2px;
+            background-color: lightblue;
+            visibility: hidden;
+            z-index: 300; /*Remove below line to remove shadow. Below line should always appear last within this CSS*/
+            filter: progid:DXImageTransform.Microsoft.Shadow(color=black,direction=135);
+        }
+        
+        #dhtmlpointer
+        {
+            position: absolute;
+            left: -300px;
+            z-index: 201;
+            visibility: hidden;
+        }
+        
+        .highlight
+        {
+            background-color: #e2e2e2;
+            background-image: url(../images/delete.gif);
+        }
+
+      .df_newfield
+        {
+          
+	   padding: 4pt;
+	   
+
+        }
+
+    </style>
+</div>
+</div><!-- End_Module_16809 --></div>
+
+</div>
+
+
+</div></div>
+				</div>
+				<script type="text/javascript">
+					$('input[id*="m-name"]').attr("placeholder","Name*"),$('input[id*="m-email"]').attr("placeholder","Email*"),$('textarea[id*="m-summary"]').attr("placeholder","Message*"),$("select.mobile-c").children("option").length<=1&&$("select.mobile-c").parent("td").css("display","none");
+				</script>
+
+                <div id="FooterPane2Container">
+                    <div id="dnn_FooterPane2" class="DNNEmptyPane"></div>
+                    <div id="bottomnav">
+                        <div class="wrapper">
+                        <h2>Quick Links</h2>
+                        <div id="dnnMenu">
+    <ul class="topLevel">
+	    
+	<li class="item first selected">
+		
+			<a id="menuItem14993" href="https://www.johnkrugerautomotive.com/">Home</a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem5161" href="https://www.johnkrugerautomotive.com/Auto-Repairs">Auto Repairs</a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem16140" href="https://www.johnkrugerautomotive.com/Auto-Repairs/Specialty-Subaru-Services">Subaru Services</a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem5165" href="https://www.johnkrugerautomotive.com/Location">Location</a>
+		
+	</li>
+
+	<li class="item">
+		
+			<a id="menuItem5166" href="https://www.johnkrugerautomotive.com/About-Us">About Us</a>
+		
+	</li>
+
+	<li class="item last">
+		
+			<a id="menuItem5167" href="https://www.johnkrugerautomotive.com/Contact-Us">Contact Us</a>
+		
+	</li>
+
+    </ul>
+</div>
+
+
+
+
+                        <ul class="extra-links">
+                            <li></li>
+                            <li></li>
+                            <li></li>
+                        </ul>
+
+                        </div>
+                   </div>
+                </div>
+                <div id="FooterPane3Container">
+                    <div id="dnn_FooterPane3" class="DNNEmptyPane"></div>
+                    <div class="wrapper">
+                   		<h2>Tire Brands</h2>
+                   		<div id="menuBrands"><div id="dnnMenu">
+    <ul class="topLevel">
+	    
+    </ul>
+</div>
+
+
+</div> <!-- Change the ## to the Tire Brands Tab ID -->
+               		 </div>
+                </div>
+				<script type="text/javascript">
+					var limit=10;
+					$("#BottomFooter #menuBrands ul li").each(function(){
+						if($(this).index()>limit){
+							$(this).css("display","none")
+						}
+					});
+					if($("#BottomFooter #menuBrands ul li").length > limit){
+						$("#BottomFooter #menuBrands ul").append('<li><a href="http://www.johnkrugerautomotive.com/shop-for-tires/tire-brands.aspx">View More Brands »</a></li>');
+					}
+                </script>
+                <div id="FooterPane4Container">
+                	<h2>Stay Connected</h2>
+                	<div id="dnn_FooterPane4"><div class="DnnModule DnnModule-Locations_Widget DnnModule-5906"><a name="5906"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr5906_ContentPane"><!-- Start_Module_5906 --><div id="dnn_ctr5906_ModuleContent" class="DNNModuleContent ModLocationsWidgetC">
+	
+<div id="LocationWidget" class="loc-widget">
+    <h2>Contact Us</h2>
+<div class="wrapper">
+    <div id="locWidget1">
+        <div class="locwidget-email"><strong>Email:</strong> <a href="/cdn-cgi/l/email-protection#0a"></a></div>
+        <div class="locwidget-phone"><strong>Phone:</strong> (801) 483-3040</div>
+        <div class="locwidget-fax"><strong>Fax:</strong> (801) 883-9710</div>
+        <div class="locwidget-addr"><strong>Address:</strong> 301 W 1600 South<br/>Salt Lake City, UT 84115</div>
+    </div>
+</div>
+
+
+
+</div>
+</div><!-- End_Module_5906 --></div>
+
+</div>
+
+
+</div><div class="DnnModule DnnModule-DNN_HTML DnnModule-5907"><a name="5907"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr5907_ContentPane"><!-- Start_Module_5907 --><div id="dnn_ctr5907_ModuleContent" class="DNNModuleContent ModDNNHTMLC">
+	<div id="dnn_ctr5907_HtmlModule_lblContent" class="Normal">
+	<div id="socialfont">
+<a class="fa fa-facebook" target="_blank" href="https://www.facebook.com/krugerauto"></a>
+<a class="fa fa-twitter" target="_blank" href="https://twitter.com/JohnKrugerAuto"></a>
+<a class="fa fa-google" target="_blank" href="https://search.google.com/local/writereview?placeid=ChIJ7Tf9myv1UocRXn1ASJMk_UI"></a>
+</div>
+</div>
+
+</div><!-- End_Module_5907 --></div>
+
+</div>
+
+
+</div></div>
+                    <div id="poweredbynd">
+                        <div id="login">
+                            <a class="ndlogo" href="http://www.netdriven.com/" target="_blank">.</a>
+                            <span>Powered by Net Driven<br><a id="dnn_dnnLOGIN_loginLink" title="Login" class="SkinObject" rel="nofollow" onclick="this.disabled=true;" href="https://www.johnkrugerautomotive.com/Login?returnurl=%2f">Login</a>
+</span>
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+            <div id="dnn_SEOPane" class="DNNEmptyPane"></div>
+
+
+        </div>
+    </div>
+
+</div>
+
+
+<div id="dnn_ResponsivePane" style="display:none;"><div class="DnnModule DnnModule-Locations_Widget DnnModule-16808"><a name="16808"></a>
+
+
+<div class="c_DNN6 c_DNN6_Header">
+	<div id="dnn_ctr16808_ContentPane"><!-- Start_Module_16808 --><div id="dnn_ctr16808_ModuleContent" class="DNNModuleContent ModLocationsWidgetC">
+	
+<div id="LocationWidget" class="loc-widget">
+    
+<div id="locWidget1" class="locwidgetlisting">
+    <div class="locwidget-name"><a href="https://www.johnkrugerautomotive.com/Location/Mode/1/301-W-1600-South-Salt-Lake-City-UT-84115/details"><strong>Kruger Auto Repair</strong></a></div>
+    <div class="locwidget-addr">301 W 1600 South, </div>
+    <div class="locwidget-csz">Salt Lake City, UT 84115</div>
+    <div class="locwidget-phone">Phone: <a href='tel:(801) 483-3040'>(801) 483-3040</a></div>
+    <div class="locwidget-fax">Fax: (801) 883-9710</div>
+    <div style="display: none" class='locwidget-zip'>84115</div>
+    <div style="display:none" class='locwidget-latlong'>40.7346,-111.9002</div>
+</div>
+
+
+
+</div>
+</div><!-- End_Module_16808 --></div>
+
+</div>
+
+
+</div></div>
+
+
+<!-- Logged In Information -->
+
+<input type="hidden" class="install-name" value="net05"/>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    if($(".install-name").attr("value").indexOf("com") > -1){
+		$('.tire-cart').removeAttr('style');
+	}
+</script>
+<!--[if IE]>
+  
+<![endif]-->
+<!--[if lt IE 9]>
+	<script src="//css3-mediaqueries-js.googlecode.com/svn/trunk/css3-mediaqueries.js"></script>
+<![endif]-->
+
+<div id="NDMobileButtons"></div>
+
+
+
+
+<script>
+    $(document).ready(function() {
+        $('#servicebtn').on('click', function(e) {
+            e.preventDefault();
+            if (!$(".serviceselect-body").hasClass("collapsed")) {
+                $(".serviceselect-body").animate({
+                height: 350
+                }, 200);
+                $(".serviceselect-body").addClass("collapsed");
+            } else {
+                $(".serviceselect-body").animate({
+                height: 0
+                }, 200);
+                $(".serviceselect-body").removeClass("collapsed");
+            }
+        })
+    })
+</script>
+
+        <input name="ScrollTop" type="hidden" id="ScrollTop" />
+        <input name="__dnnVariable" type="hidden" id="__dnnVariable" autocomplete="off" value="`{`__scdoff`:`1`,`dnn_ctr16809_DynamicForms_myDNNMenu_json`:`{nodes:[]}`}" />
+        
+    
+<script type="text/javascript">
+//<![CDATA[
+var Page_ValidationSummaries =  new Array(document.getElementById("dnn_ctr16809_DynamicForms_ValidationSummary1"));
+//]]>
+</script>
+
+<script type="text/javascript">
+//<![CDATA[
+var dnn_ctr16809_DynamicForms_ValidationSummary1 = document.all ? document.all["dnn_ctr16809_DynamicForms_ValidationSummary1"] : document.getElementById("dnn_ctr16809_DynamicForms_ValidationSummary1");
+dnn_ctr16809_DynamicForms_ValidationSummary1.validationGroup = "DynamicForms_16809";
+//]]>
+</script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+hidehtml('SaveForm_16809');//]]>
+</script>
+<script language="javascript" type="text/javascript"> function ExecuteDragDrop() { } </script>
+<script type="text/javascript">
+//<![CDATA[
+
+(function(id) {
+    var e = document.getElementById(id);
+    if (e) {
+        e.dispose = function() {
+            Array.remove(Page_ValidationSummaries, document.getElementById(id));
+        }
+        e = null;
+    }
+})('dnn_ctr16809_DynamicForms_ValidationSummary1');
+//]]>
+</script>
+<script type="text/javascript">dnn.setVar('dnn_ctr16809_DynamicForms_myDNNMenu_p', '{postback:\'__doPostBack(\\\'dnn$ctr16809$DynamicForms$myDNNMenu\\\',\\\'[NODEID]~|~Click\\\')\',callback:\'dnn.xmlhttp.doCallBack(\\\'myDNNMenu dnn_ctr16809_DynamicForms_myDNNMenu\\\',\\\'[NODEXML]\\\',this.callBackSuccess,mNode,this.callBackFail,this.callBackStatus,null,null,0);\',easeDir:\'0\'}');dnn.controls.initMenu($get('dnn_ctr16809_DynamicForms_myDNNMenu'));</script></form>
+    <!--CDF(Javascript|/js/dnncore.js?cdv=1050|DnnBodyProvider|100)--><!--CDF(Javascript|/js/dnn.modalpopup.js?cdv=1050|DnnBodyProvider|50)--><!--CDF(Css|/Resources/Shared/stylesheets/dnndefault/7.0.0/default.css?cdv=1050|DnnPageHeaderProvider|5)--><!--CDF(Css|/Portals/39/Skins/responsive/skin.css?cdv=1050|DnnPageHeaderProvider|15)--><!--CDF(Css|/Portals/39/Skins/responsive/skin.css?cdv=1050|DnnPageHeaderProvider|20)--><!--CDF(Css|/DesktopModules/PortalToolkit/module.css?cdv=1050|DnnPageHeaderProvider|10)--><!--CDF(Css|/DesktopModules/PortalToolkit/module.css?cdv=1050|DnnPageHeaderProvider|10)--><!--CDF(Css|/DesktopModules/LFLocations/module.css?cdv=1050|DnnPageHeaderProvider|10)--><!--CDF(Css|/DesktopModules/LFLocations/module.css?cdv=1050|DnnPageHeaderProvider|10)--><!--CDF(Css|/DesktopModules/CouponClient/module.css?cdv=1050|DnnPageHeaderProvider|10)--><!--CDF(Css|/DesktopModules/CouponClient/module.css?cdv=1050|DnnPageHeaderProvider|10)--><!--CDF(Css|/DesktopModules/LFLocations/module.css?cdv=1050|DnnPageHeaderProvider|10)--><!--CDF(Css|/DesktopModules/LFLocations/module.css?cdv=1050|DnnPageHeaderProvider|10)--><!--CDF(Javascript|/js/dnn.js?cdv=1050|DnnBodyProvider|12)--><!--CDF(Javascript|/js/dnn.dom.positioning.js?cdv=1050|DnnBodyProvider|100)--><!--CDF(Javascript|/js/dnn.xmlhttp.js?cdv=1050|DnnBodyProvider|25)--><!--CDF(Javascript|/js/dnn.xmlhttp.jsxmlhttprequest.js?cdv=1050|DnnBodyProvider|30)--><!--CDF(Javascript|/js/dnn.controls.js?cdv=1050|DnnBodyProvider|45)--><!--CDF(Javascript|/js/dnn.controls.js?cdv=1050|DnnBodyProvider|45)--><!--CDF(Javascript|/js/dnn.controls.dnnmenu.js?cdv=1050|DnnBodyProvider|100)--><!--CDF(Javascript|/Resources/Shared/Scripts/jquery/jquery.hoverIntent.min.js?cdv=1050|DnnBodyProvider|55)--><!--CDF(Javascript|/Resources/Shared/Scripts/jquery/jquery.hoverIntent.min.js?cdv=1050|DnnBodyProvider|55)--><!--CDF(Javascript|/Resources/Shared/Scripts/dnn.jquery.js?cdv=1050|DnnBodyProvider|100)--><!--CDF(Javascript|/Resources/libraries/jQuery-UI/01_13_02/jquery-ui.min.js?cdv=1050|DnnPageHeaderProvider|10)--><!--CDF(Javascript|/Resources/libraries/jQuery-Migrate/03_04_00/jquery-migrate.js?cdv=1050|DnnPageHeaderProvider|6)--><!--CDF(Javascript|/Resources/libraries/jQuery/03_05_01/jquery.js?cdv=1050|DnnPageHeaderProvider|5)--><!--CDF(Javascript|/js/dnn.xml.js|DnnBodyProvider|15)--><!--CDF(Javascript|/js/dnn.xml.jsparser.js|DnnBodyProvider|20)--><!--CDF(Javascript|/js/dnn.xmlhttp.js|DnnBodyProvider|25)--><!--CDF(Javascript|/js/dnn.xmlhttp.jsxmlhttprequest.js|DnnBodyProvider|30)-->
+    
+
+	
+
+	<script type="text/javascript">
+        var ndinfo = new Object();
+        ndinfo.server = "IGNPWEB04B";
+        ndinfo.dnnInstall = "net05";
+        ndinfo.portalGUID = "d273eb41-4a3c-4d59-bf13-32b006c2da56";
+        ndinfo.portalID = "39";
+        ndinfo.activeTabID = "14993";
+        ndinfo.HTTPAlias = "www.johnkrugerautomotive.com";
+        /*FORAREPLACETOOL*/
+        $(document).ready(function () {
+        if (window.location.pathname.toLowerCase().startsWith('/login')) {
+         return;
+        }
+            var $loginLink = $('#login a#dnn_dnnLOGIN_loginLink');
+
+            if ($loginLink.length > 0) {
+                var title = $loginLink.attr('title');
+                var text = $loginLink.text().trim();
+                var existingHref = $loginLink.attr('href');
+
+                var $btn = $('<button>', {
+                    type: 'button',
+                    id: 'dnn_dnnLOGIN_loginLink',
+                    title: title,
+                    'class': $loginLink.attr('class') || 'SkinObject',
+                    rel: 'nofollow'
+                }).text(text).attr('style',
+                    'background:none !important;' +
+                    'border:none !important;' +
+                    'padding:0 !important;' +
+                    'margin:0 !important;' +
+                    'cursor:pointer !important;' +
+                    'color:#fff !important;' +
+                    'text-decoration:underline !important;' +
+                    'font-size:inherit !important;' +
+                    'font-family:inherit !important;' +
+                    'display:inline !important;' +
+                    'appearance:none !important;'
+                );
+
+                if (title === 'Logout') {                   
+                    $btn.on('click', function () {
+                        window.location.href = existingHref;
+                    });
+                } else {                    
+                    $btn.on('click', function () {
+                        var returnUrl = window.location.pathname + window.location.search;
+                        var encodedUrl = encodeURIComponent(returnUrl);
+                        window.location.href = '/Login?returnurl=' + encodedUrl;
+                    });
+                }
+
+                $loginLink.replaceWith($btn);
+                
+                if (title === 'Logout' && $('#site-vars').length > 0) {
+                    var $adminLoginLink = $('<a>', {
+                        title: 'Login',
+                        'class': 'SkinObject',
+                        rel: 'nofollow'
+                    }).text('Login').attr('style',
+                        'color:#fff !important;' +
+                        'text-decoration:underline !important;' +
+                        'font-size:inherit !important;' +
+                        'font-family:inherit !important;' +
+                        'cursor:default !important;' +
+                        'pointer-events:none !important;'
+                    );
+                    $($('#login span')[0]).append(' ').append($adminLoginLink);
+                }
+            }
+        });
+    </script>
+
+    
+
+    <!--<script type="text/javascript" src="//r.nd-cdn.us/checkin2.js"></script>-->
+    
+    <script type="text/javascript">!function () { var t = function () { var t = document.createElement("script"); t.src = "https://ws.audioeye.com/ae.js", t.type = "text/javascript", t.setAttribute("async", ""), document.getElementsByTagName("body")[0].appendChild(t) }; "complete" !== document.readyState ? window.addEventListener ? window.addEventListener("load", t) : window.attachEvent && window.attachEvent("onload", t) : t() }()</script>
+    
+<div id="footer-legal">
+      
+        <span id="legal-copyright">Copyright &copy; 2007-2026</span>
+        &nbsp;&nbsp;
+        <span id="legal-nav">
+            <a href="/terms">Terms of Use</a>
+            <span>|</span>
+            <a href="/privacy">Privacy</a>
+            <span>|</span>
+           
+           <span class="lv_cm_footer">
+                    <a  id="lv_cm_btn" onclick='document.getElementById("__tealiumGDPRcpPrefs").style.display="block";'>
+                Your Privacy Choices
+                <img src="https://consent.trustarc.com/get?name=privacy_choices_icon.png" style="display: inline-block; margin-left: 5px; position: relative; top: -1px; width: 28.06px; height: 13.92px; background-size: 28.06px 13.92px; background-repeat: no-repeat;">
+              </a>
+            </span>
+            <span>|</span>
+            <a href="/accessibility">Accessibility</a>
+            <span>|</span>
+            <a href="/sitemap.aspx">Sitemap</a>
+        </span>
+    </div>
+</body>
+</html>

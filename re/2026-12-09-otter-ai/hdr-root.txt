@@ -1,0 +1,17 @@
+HTTP/2 200 
+date: Wed, 09 Dec 2026 23:33:59 GMT
+content-type: text/html; charset=utf-8
+set-cookie: _cfuvid=SugsaOwnx_hokuZr01RASjNHpLQ.esG09vO39jAQWWU-1796859239.9622526-1.0.1.1-ctB.lGTdzHVrvSg3.R7V1WXC7wIEmbjDMsrm_vbw6mQ; HttpOnly; SameSite=None; Secure; Path=/; Domain=otter.ai
+cf-ray: a677d169ce19ad2d-SEA
+cf-cache-status: HIT
+age: 125152
+last-modified: Tue, 08 Dec 2026 12:50:18 GMT
+link: <https://cdn.prod.website-files.com>; rel=preconnect; crossorigin, <https://cdn.prod.website-files.com/618e9316785b3582a5178502/css/otterai-website.shared.66309a071.min.css>; rel=preload; as=style; crossorigin; integrity="sha384-ZjCaBxylksuwxutQ3iEQNbMYE+mS6+OSOuFUbuQ8HzeHqT48gPhGuGdLDCMEZLb/", <https://cdn.cookielaw.org>; rel=preconnect; crossorigin, <https://geolocation.onetrust.com>; rel=preconnect, <https://cdn.amplitude.com>; rel=preconnect, <https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css>; rel=preload; as=style
+vary: accept-encoding
+x-content-type-options: nosniff
+surrogate-control: max-age=2147483647
+surrogate-key: home.otter.ai 618e9316785b3582a5178502 pageId:654929480c8d6e2becfa1921 sp:1c1a0e21a78e1e92e1b00377edbccd2b
+x-lambda-id: 1d0f4d45-466a-4aac-be3c-baa7ff860e6b
+x-wf-region: us-east-1
+alt-svc: h3=":443"; ma=86400
+

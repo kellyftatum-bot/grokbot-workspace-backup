@@ -1,0 +1,60 @@
+# Blame It on Cody — Story Bible
+Audience: teens (upper MG/YA crossover). Tone: funny, offbeat, adventurous. ~20 chapters, ~2,500 words each, ~50k total. First person, Alex narrating, past tense.
+
+## Characters
+- Alex (NO last name, per Kelly). 13, 8th grade at Granite Ridge Middle School. Restless, funny, builder/inventor, on robotics team (the Gearheads). Lives with Mom.
+- Cody: Alex's alter ego, a fuzzy olive-green monster about Alex's height when he stands up, though he prefers to slouch. Shaggy brown hair, big googly eyes that point slightly different directions, huge pink lips, green feet with no toes. Loud and loyal, can't whisper (his whisper is louder than his talking voice), loves cheese puffs and chews pencil erasers. Showed up the first day of first grade, when the teacher said "criss-cross applesauce" and Cody said "Why?"
+- Pocket: a mini-Cody who rides in Cody's belly pocket. Only ever says "No." (Later: he's Cody's alter ego, the careful one.)
+- Mom: loving, tired, says "I don't want to hear the name Cody." Thinks Cody is an excuse.
+- Ms. Tran: robotics coach. One more incident and Alex is off the team before the state qualifier.
+- Ms. Babcock: detention monitor who knits something enormous and unidentifiable.
+- Mr. Delgado: the retiring vice principal, kind and rumpled. This is his last week.
+- Dr. Lyle Pruett: the incoming VP. Gray suit, ironed, soft-spoken. Seems to see Cody (Ch1 hook).
+- Dez Ramirez and her monster Mabel (purple, six legs, nervous, apologizes to furniture) arrive in Ch3.
+
+## World rules
+- Only people whose own alter ego is awake can see alter egos.
+- Adults mostly have their monsters asleep or locked away.
+
+## Running jokes
+- Cody's whisper. Pocket's "No." Alex insisting "for the record, it was Cody." Ms. Babcock's mystery knitting.
+
+## Ch1 events
+- The volcano incident: Alex's bike-pump-pressurized volcano for the science fair. Cody added a sleeve of mint candies and two liters of diet soda, then swung a meter stick at the foam, hit the sprinkler head and broke its glass bulb. The science wing flooded and got evacuated.
+- Other names from Ch1: Mr. Okafor (science teacher, always says "Mm. Interesting."), Brayden Pulsipher (classmate, once brought a jar of mayonnaise as his project), Mrs. Pell (1st grade teacher), Gary (the Gearheads' six-wheeled stacking robot; Alex wired the drive and wrote half the code), "Doorknob Kid" (in detention).
+- The state qualifier is four weeks out, and Alex and Cody made a "thirty days, no incidents" deal.
+- Mr. Delgado's speech: "people aren't going to keep seeing him. They're just going to keep seeing you." Cody ate the "D" off his retirement cake.
+- Cody climbs into Alex's backpack, which should be impossible. Things just show up in Cody's hands.
+- Cody's hand feels warm and slightly damp, like a dish towel fresh out of the dryer. Wet Cody looks like a sad houseplant.
+- Ch1 hook: Pruett (not named yet) measures Delgado's office and has a box of empty mason jars. He looks right at Cody and says "You must be Alex. I've heard so much about you." Cody hides, and Pocket says nothing for the first time ever.
+- Cody: "Sometimes stuff goes in and doesn't stick. It's like there's a door in here and I keep forgetting to close it."
+
+---
+
+## Canon established while drafting (Chapters 2–20)
+
+### Timeline
+- Ch1 (Fri): volcano detention; qualifier "four weeks" out. Ch2 weekend/Mon: Gary loose, cake on Pruett. Ch3 Tue: Dez arrives. Ch4 Wed–Thu: gray boxes, cards. Ch5 Thu night: office break-in. Ch6 Fri: assembly, Cody jarred.
+- Ch7: the polite week. Ch8 Thu night/Fri: Pocket speaks (23 days left). Ch9 Fri: Wendell, counterweight idea. Ch10–16 Fri night → Sat dawn: the mine. Ch17 Sat: 47th Harvest Festival (third Saturday in October). Ch18 Sat: Rumpus returned. Ch19 Sat night/Mon: Mom, the Partnership Agreement, Doris. Ch20: qualifier in Provo, last Saturday in October.
+
+### People & places
+- Mom: front desk, Ruby Hollow Medical Clinic. Old rule "I don't want to hear the name Cody in this house" → new rule: no "it was Cody" as an excuse, but she wants to hear about him. Her childhood friend was Biscuit.
+- Gearheads (Room 114, old wood shop): Priya Venkataraman (captain; Drizzle, sarcastic storm cloud), Femi & Tolu Okonkwo (twins), Hazel Kimball (programmer, headphones, deadpan), Marcus Bell (drive team; "faster motor"; cheese puffs in a parts bin), Wendell Pfister / Doorknob Kid (Mortimer, sock-eating green-gold cat-sized dragon; lives up Corbin Canyon with grandpa). Ms. Tran: TRAN SHOP hoodie; padlock 1-2-3-4; field-test switch taped "DO NOT PRESS. YES, YOU. —T."
+- Gary: STACK ATTACK; 6 blocks → 7 with counterweight/bungee → double-grab claw (Cody's "Why only one?") → 14 in the final vs. Moab Mechanics' Precision.
+- Staff: Ms. Dunphy (English), Coach Hadley (gym), Principal Larsen, Mr. Okafor (science), Mr. Lionel Delgado (retired; returns to fill in).
+- Students' monsters: Brayden Pulsipher — Chip (potato sports commentator in headset); Kaylee Foster — Honk; Jun Nakamura — Hum (bumblebee); Rocco Diaz — Scribble (ink squiggle that draws).
+- Dez (Desirée), from Phoenix, patch jacket; Mabel (purple, six-legged, cat-sized, apologizes to furniture). Friend Lucia Moreno's Pip (yellow bird) returned to Phoenix.
+- Cody: Alex's height but about three times as wide; tennis-ball green; whisper louder than his voice; smells like popcorn and damp tennis balls.
+- Pocket: hamster-sized green librarian-voiced "pilot light"; only "No" until Ch8; Ch19 tries "Maybe"; Ch20 final "Yes... But don't get used to it." Keeps office in a pencil cup; tiny glasses.
+- Dr. Lyle Pruett: born ~1974; 8th grader at Granite Ridge in 1987; his father H. Pruett (district superintendent) jarred Rumpus June 14, 1987. Rumpus: minivan-sized rust-orange barrel-shaped monster, curly horns, cymbal ears, bass-drum belly; woken by Pruett drumming "ba-dum-ba-dum-dum-DUM." Pruett resigns, lives on Bench Road, now returns Dimmers to grown-up kids with Ms. Babcock.
+- Ms. Babcock: Pruett's classmate, sat behind him and knitted; monster Doris (lavender, plum-spotted, very long neck, giraffe-ish). The knitting was a rope (begun when the board hired Stillwater) and becomes a striped giraffe scarf. Tan hatchback, "I'D RATHER BE PURLING."
+
+### Monster rules
+- Only people whose own monster is awake (even a spot of it) can see monsters. Some animals can too.
+- 30-day rule: when the kid stops missing the monster, the string thins and it never wakes; Rumpus survived 39 years because Pruett never stopped missing him.
+- Dimmers = monsters nobody came back for; names make them sway and slow; they can regain color when their grown-up kid finds them (first: Patty, Boise, 1991).
+- The Hush (under Corbin Mine, gate code 1987): rules NO NOISE / NO RUNNING / NO NAMES. Shelves by city/year; the Deep (Pruett's timber room, LOG notebook); the Still (round lake room for Priority specimens). Cody's whisper in the round room cracked every seal and broke the Hush.
+- Waking Cody: "Criss-cross applesauce." → "...why?"
+
+### The Partnership Agreement (Ch19)
+Ten rules; key ones: Cody has ideas, Alex decides; "Ready?"/"Go."; nobody says "it was Cody" or "it was Alex" — "it was us," then fix it.

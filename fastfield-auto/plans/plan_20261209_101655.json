@@ -1,0 +1,37 @@
+{
+ "mode": "write",
+ "pdfs": 4,
+ "counts": {
+  "attachment_only": 1,
+  "match": 1,
+  "no_match": 2
+ },
+ "writes": [
+  {
+   "tab": "St. George Equipment",
+   "sheetId": 1610182319,
+   "cell": "J53",
+   "row": 53,
+   "value": "Moved 2026-12-08: out of St. George yard, Branch Transfer (Machine Movement)",
+   "previous": "",
+   "check_cell": "D53",
+   "expect_serial": "KBCZ131CJTGB28777"
+  }
+ ],
+ "tell_kelly": [
+  {
+   "pdf": "Sandy,kx040-5r3a,12516,na.pdf",
+   "moved_date": "2026-12-08",
+   "yard": "Sandy",
+   "direction": "in",
+   "department": "Rental",
+   "model": "kx040-5r3a",
+   "serial": "12516",
+   "submitted_by": "tj@bec1.com",
+   "attachments": "k7875 na",
+   "flag": "Moved 2026-12-08: into Sandy yard, Rental (Machine Movement)",
+   "status": "no_match"
+  }
+ ],
+ "quiet_customer_unit_no_match": 1
+}

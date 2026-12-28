@@ -1,0 +1,87 @@
+13 Sandy BB1248 1170542K || Sandy:Sandy r758 [On Hand|AP-BB3096|1170542K|q1|Single-Line Item] PART(AP-BB3096) ## 
+18 St George BH92 C5185 || St.:St. G r221 [On Hand|BH92|C5185|q|Single-Line Item] SALESORDER ## 
+21 Sandy R02P 07PA0589 || Sandy:Sandy r762 [On Hand|R07P Breaker|07pa0589|q1|Single-Line Item] PART(R07P Breaker) ## 
+25 Sandy V5291 22210704 || Sandy:Sandy r742 [On Hand|V5291|22210704|q1|Unit]  ## 
+28 Sandy V5008 246487 || Sandy:Sandy r729 [On Hand|V5008|246487|q1|Unit] SALESORDER ## 
+35 Sandy 77765 2.50717E+16 || Sandy:Sandy r769 [On Hand|77765||q1|Single-Line Item] NOSERIAL,ALSO_ON_SOLD_SHEET ## 
+37 Sandy V5291 22603916 || Sandy:Sandy r744 [On Hand|V5291|22603916|q1|Unit]  ## 
+38 Sandy BX2814A 22606529 || Sandy:Sandy r551 [On Hand|BX2814A|22606529|q1|Single-Line Item] SALESORDER ## 
+40 Sandy F2535D 22102737 || Sandy:Sandy r570 [On Hand|F2535D|22102737|q1|Single-Line Item]  ## 
+42 Sandy V5291 22210710 || Sandy:Sandy r743 [On Hand|V5291|22210710|q1|Unit]  ## 
+56 Sandy AP-SSP1596 1192854K || Sandy:Sandy r483 [On Hand|AP-SSP1596|1192854K|q1|Unit]  ## 
+57 Sandy AP-SSP1596 1192656K || Sandy:Sandy r482 [On Hand|AP-SSP1596|1192656K|q1|Unit]  ## 
+62 Sandy 900338 1185669 || Sandy:Sandy r362 [On Hand|Erskine|1185669|q1|Unit] PART(Erskine) ## 
+63 Sandy 900338 1185670 || Sandy:Sandy r361 [On Hand|Erskine|1185670|q1|Unit] PART(Erskine) ## 
+66 Sandy 300168 1175229 || Sandy:Sandy r487 [On Hand|Erskine|1175229|q1|Single-Line Item] PART(Erskine) ## 
+75 Sandy RTA1258 2461665 || St.:St. G r204 [On Hand|RTA1258|2461665|q|Single-Line Item] STORE ## 
+77 Sandy 900338 1187494 || Sandy:Sandy r365 [On Hand|Erskine|1187494|q1|Unit] PART(Erskine) ## 
+78 Sandy 900338 1187508 || Sandy:Sandy r366 [On Hand|Erskine|1187508|q1|Unit] PART(Erskine) ## 
+79 Sandy 900338 1187493 || Sandy:Sandy r367 [On Hand|Erskine|1187493|q1|Unit] PART(Erskine) ## 
+80 Sandy 900338 1187507 || Sandy:Sandy r364 [On Hand|Erskine|1187507|q1|Unit] PART(Erskine) ## 
+81 Sandy 900338 1187495 || Sandy:Sandy r363 [On Hand|Erskine|1187495|q1|Unit] PART(Erskine) ## 
+84 Sandy RTA1250 2451794 || Sandy:Sandy r381 [On Hand|RTA1250|2451794|q1|Unit]  ## 
+85 Sandy RTA1250 2451938 || Sandy:Sandy r380 [On Hand|RTA1250|2451938|q1|Unit]  ## 
+86 Sandy BB2584 2444006 || Sandy:Sandy r519 [On Hand|BB2584|2444006|q1|Unit]  ## 
+90 Sandy APHD80LC 2381036 || Sandy:Sandy r431 [On Hand|AP-HD80LC|2381036|q1|Unit] ALSO_ON_SOLD_SHEET ## 
+99 Sandy APHD80LC 2166288 || St.:St. G r227 [|AP-HD80LC|2166288|q|Part] STORE ## 
+101 Sandy PFL6448 2186592 || Sandy:Sandy r464 [On Hand|PFL6448|2186592|q1|Unit]  ## 
+102 Sandy PFL6448 2095071 || Sandy:Sandy r462 [Sold|PFL6448|2095071|q1|Part] STATUS(Sold),SALESORDER ## 
+103 Sandy PFL6448 2095072 || Sandy:Sandy r463 [On Hand|PFL6448|2095072|q1|Unit] ALSO_ON_SOLD_SHEET ## 
+104 Sandy RCR1260 2373880 || Sandy:Sandy r387 [On Hand|RCR1260|2373880|q1|Single-Line Item]  ## 
+110 St George K7876 K7876-1002 || St.:St. G r80 [On Hand|K7876|K7876-1002|q|Unit]  ## 
+121 Sandy LR1672 2455307 || Sandy:Sandy r675 [On Hand|LR1672|2455307|q1|Single-Line Item] ALSO_ON_SOLD_SHEET ## 
+135 Sandy K7254 K7254-104 || Sandy:Sandy r252 [On Hand|K7254|K7254-104|q1|Unit]  ## 
+141 Sandy PD15 2012102 || Sandy:Sandy r403 [|PD15|2012102|q1|Part]  ## 
+142 Sandy PD15 2011747 || St.:St. G r214 [On Hand|PD15|2011747|q|Single-Line Item] STORE ## 
+143 Springville AP-PFL4648 1201579K || St.:St. G r285 [Unclear - Date in Status Column|AP-PFL4648|1201579K|q|Single-Line Item] STORE,STATUS(Unclear - Date in Status Column) ## 
+145 Sandy HK01-3 32079 || St.:St. G r20 [On Hand|HK01-3|HK01-3-32079|q1|Unit] NOSERIAL,STORE ## 
+146 Sandy HK01-3 32077 || St.:St. G r21 [On Hand|HK01-3|HK01-3-32077|q1|Unit] NOSERIAL,STORE ## 
+150 Sandy AP-PFL4648 1194161K || Springville:Sprin r190 [On Hand|AP-PFL4648 48"|1194161K|q1|Unit] PART(AP-PFL4648 48"),STORE ## 
+151 Sandy AP-PFL4648 1194160K || Springville:Sprin r189 [On Hand|AP-PFL4648 48"|1194160K|q1|Unit] PART(AP-PFL4648 48"),STORE ## 
+152 Sandy AP-PFL4648 1194159K || Springville:Sprin r188 [On Hand|AP-PFL4648 48"|1194159K|q1|Unit] PART(AP-PFL4648 48"),STORE ## 
+153 Sandy FSP700 2067628 || Sandy:Sandy r406 [On Hand|FSP700|2067628|q1|Single-Line Item]  ## 
+160 Sandy PD10 2252788 || Sandy:Sandy r400 [|PD10|2252788|q1|Part]  ## 
+161 Sandy PD10 2252787 || Sandy:Sandy r401 [On Hand|PD10|2252787|q1|Unit]  ## 
+162 Sandy RB1660 2295553 || Sandy:Sandy r415 [On Hand|RB1660|2295553|q1|Single-Line Item]  ## 
+167 Sandy ST01-2 31778 || Sandy:Sandy r5 [On Hand|ST01-2|31778|q1|Unit]  ## 
+168 Sandy ST01-2 31777 || Sandy:Sandy r4 [On Hand|ST01-2|31777|q1|Unit]  ## 
+171 Sandy K7252 K7252-107 || Sandy:Sandy r243 [On Hand|K7252|K7252-107|q1|Unit]  ## 
+172 Sandy K7252 K7252-106 || Sandy:Sandy r242 [On Hand|K7252|K7252-106|q1|Unit]  ## 
+173 Sandy K7252 K7252-105 || Sandy:Sandy r241 [On Hand|K7252|K7252-105|q1|Unit]  ## 
+175 Sandy K7252 K7252-103 || Sandy:Sandy r240 [On Hand|K7252|K7252-103|q1|Unit]  ## 
+177 Sandy FSP500 2446969 || Sandy:Sandy r407 [|FSP500|2446969|q1|Part]  ## 
+178 Sandy RB1672 2338112 || St.:St. G r205 [On Hand|RB1672|2338112|q|Single-Line Item] STORE ## 
+179 Sandy PFL2042 2451099 || Sandy:Sandy r467 [On Hand|PFL2042|2451099|q1|Unit]  ## 
+180 Sandy PFL2042 2451100 || Sandy:Sandy r466 [On Hand|PFL2042|2451100|q1|Unit] ALSO_ON_SOLD_SHEET ## 
+183 Sandy ST01-2 31570 || Sandy:Sandy r7 [On Hand|ST01-2|31570|q1|Unit]  ## 
+185 Sandy ST01-2 31901 || Sandy:Sandy r6 [On Hand|ST01-2|31901|q1|Unit]  ## 
+186 Sandy ST01-2 31900 || St.:St. G r4 [On Hand|ST01-2|ST01-2-31900|q|Unit] NOSERIAL,STORE,ALSO_ON_SOLD_SHEET ## 
+187 Sandy FSP500 2447024 || Sandy:Sandy r410 [On Hand|FSP500|2447024|q1|Unit]  ## 
+188 Sandy FSP500 2447023 || Sandy:Sandy r409 [On Hand|FSP500|2447023|q1|Unit]  ## 
+189 Sandy FSP500 2447022 || Sandy:Sandy r408 [On Hand|FSP500|2447022|q1|Unit]  ## 
+191 Sandy BB1254 2505379 || St.:St. G r180 [On Hand|BB1254|2505379|q|Single-Line Item] STORE ## 
+193 Sandy BS30 2435086 || Sandy:Sandy r378 [On Hand|BS30|2435086|q1|Unit]  ## 
+199 Springville BS20 2479384 || St.:St. G r168 [Unclear - Date in Status Column|BS20|2479384|q|Single-Line Item] STORE,STATUS(Unclear - Date in Status Column) ## 
+200 Sandy BB1248 2378412 || Sandy:Sandy r514 [On Hand|BB1248|2378412|q1|Unit]  ## 
+202 Sandy RB0560 2450045 || St.:St. G r189 [On Hand|RB0560|2450045|q|Single-Line Item] STORE ## 
+203 Sandy AP-CPF1236 1220971K || St.:St. G r158 [On Hand|AP-CPF-1236|1220971K|q1|Single-Line Item] STORE,SALESORDER,ALSO_ON_SOLD_SHEET ## 
+205 Sandy RB0560 2457324 || St.:St. G r192 [On Hand|RB0560|2457324|q|Single-Line Item] STORE ## 
+217 Sandy PFL1242 2449974 || St.:St. G r260 [On Hand|PFL1242|2449974|q|Single-Line Item] STORE ## 
+218 Sandy PFL1242 2449973 || St.:St. G r259 [On Hand|PFL1242|2449973|q|Single-Line Item] STORE ## 
+219 Sandy PFL1242 2449972 || St.:St. G r256 [On Hand|PFL1242|2449972|q|Single-Line Item] STORE ## 
+222 Sandy WB10 2103667 || Sandy:Sandy r756 [On Hand|WB10|2103667|q1|Unit]  ## 
+223 Sandy WB10 2103666 || Sandy:Sandy r757 [On Hand|WB10|2103666|q1|Unit]  ## 
+227 Sandy RB1672 2475033 || Sandy:Sandy r421 [On Hand|RB0560|2475033|q1|Unit] PART(RB0560) ## 
+233 Sandy 85219 85219 || Sandy:Sandy r774 [On Hand|85219||q1|Single-Line Item] NOSERIAL ## 
+236 Sandy QH16 2019140 || Sandy:Sandy r399 [On Hand|QH16|2019140|q1|Unit]  ## 
+237 Sandy QH16 2019141 || Sandy:Sandy r398 [On Hand|QH16|2019141|q1|Unit]  ## 
+238 Sandy QH16 2019142 || Sandy:Sandy r397 [|QH16|2019142|q1|Part]  ## 
+261 Sandy QH05 2363989 || St.:St. G r173 [On Hand|QH05|2363989|q|Single-Line Item] STORE ## 
+262 Sandy QH05 2363996 || Sandy:Sandy r391 [On Hand|QH05|2363996|q1|Unit]  ## 
+263 Sandy QH05 2364000 || Sandy:Sandy r395 [On Hand|QH05|2364000|q1|Unit]  ## 
+264 Sandy QH05 2363998 || Sandy:Sandy r393 [On Hand|QH05|2363998|q1|Unit]  ## 
+265 Sandy QH05 2363997 || Sandy:Sandy r392 [On Hand|QH05|2363997|q1|Unit]  ## 
+266 Sandy QH05 2363999 || Sandy:Sandy r394 [On Hand|QH05|2363999|q1|Unit]  ## 
+267 Sandy QH05 2363995 || Sandy:Sandy r390 [On Hand|QH05|2363995|q1|Unit]  ## 
+268 Sandy QH05 2363991 || St.:St. G r171 [On Hand|QH05|2363991|q|Single-Line Item] STORE ## 
+269 Sandy QH05 2363992 || St.:St. G r172 [On Hand|QH05|2363992|q|Single-Line Item] STORE ## 

@@ -1,0 +1,16 @@
+CHANGED: BEC Wholegoods cell values, on_order/ files
+  Sold Sheet                         rows 2080 -> 2081 | rows added 1, removed 0 (by content; an edited row counts as 1 removed + 1 added)
+  Attachment WG transfer request     rows 23 -> 24 | rows added 1, removed 0 (by content; an edited row counts as 1 removed + 1 added)
+  Sandy Equipment                    rows 258 -> 259 | rows added 258, removed 257 (by content; an edited row counts as 1 removed + 1 added)
+  Sandy Loose Attachments            rows 807 -> 806 | rows added 7, removed 8 (by content; an edited row counts as 1 removed + 1 added)
+Totals (each unit counted once):
+  Machines    Sandy        on hand 188 (+1)         on order 133 (no change)
+  Machines    Springville  on hand 92 (no change)   on order 64 (no change)
+  Machines    St. George   on hand 78 (-1)          on order 96 (-1)
+  Attachments Sandy        on hand 681 (-8)         on order 199 (no change)
+  Attachments Springville  on hand 124 (no change)  on order 75 (no change)
+  Attachments St. George   on hand 197 (no change)  on order 161 (-1)
+  Tracker rows: equipment 358 (no change); attachments 1008 (-4); on_order 1229 (+1); used 20 (no change); sold_still_listed 71 (+6); issues 718 (+59)
+UPLOAD FILE: /workspace/inventory/BEC_Inventory_Tracker.xlsx
+UPLOAD SIZE: 799,562 bytes (781 KB)
+UPLOAD TO:   OneDrive (work) itemId D001249C130CA5D9!sbb3e93dc97cc484c8d22a85f957db07b  /Grok Bot/BEC_Inventory_Tracker.xlsx  - check the OneDrive copy for edits first (--check-onedrive), then --mark-uploaded

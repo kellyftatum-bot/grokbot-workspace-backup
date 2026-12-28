@@ -1,0 +1,25 @@
+Equipment identical
+On Order DIFF 1217 vs 1192 rows
+Compatibility DIFF 127 vs 126 rows
+Compat Detail DIFF 2668 vs 2655 rows
+Compat Map DIFF 420 vs 399 rows
+Used identical
+Sold - Still Listed identical
+Issues DIFF 422 vs 410 rows
+Equipment Master identical
+Attachments minus vendor cols identical: True ['Description', 'Vendor', 'Vendor Basis']
+on-hand units by vendor Counter({'Not determined': 287, 'Kubota': 257, 'Kubota / Werk-Brau': 200, 'Kubota / Werk-Brau / Land Pride': 137, 'Werk-Brau': 25, 'Land Pride': 21, 'Kubota / Land Pride': 11}) 938
+BM total formula =SUM(S3:S532)
+BM computed totals (Y) [567, 252, 101, 50, 173, 188] OH 841 OO 490 | all rows [887, 313, 246, 120, 289, 188] | non-Y rows 74
+331 ['Attachments by vendor x location (units)', None, None, None, None, None, None, None, None]
+332 ["Loose attachments counted on hand + counted attachment lines on order, each unit counted ONCE, grouped by every vendor that offers the part. A -WB / -08 suffix only means the same part is also sold by Werk-Brau / Land Pride (K7876 = K7876-WB), so 'Kubota / Werk-Brau' = the part is on both lists. Vendors come from Kelly's Attach - Equip (Kubota band), Scott's KUBOTA / LAND PRIDE / WERK BRAU lists and -WB / -08 rows, vendor notes on our sheets, and the order file each line came from. 'Not determined' = on none of those. Row-level reasons: Attachments tab 'Vendor Basis'.", None, None, None, None, None, None, None, None]
+333 ['Vendor(s) offering the part', 'Sandy on hand', 'Sandy on order', 'Springville on hand', 'Springville on order', 'St. George on hand', 'St. George on order', 'Total on hand', 'Total on order']
+334 ['Kubota', 155, 228, 33, 29, 69, 183, 257, 440]
+335 ['Werk-Brau', 23, 4, 2, 5, 0, 0, 25, 9]
+336 ['Land Pride', 14, 2, 0, 0, 7, 4, 21, 6]
+337 ['Kubota / Werk-Brau', 125, 22, 50, 23, 25, 0, 200, 45]
+338 ['Kubota / Land Pride', 5, 4, 0, 1, 6, 1, 11, 6]
+339 ['Kubota / Werk-Brau / Land Pride', 75, 11, 30, 14, 32, 0, 137, 25]
+340 ['Not determined', 231, 0, 4, 0, 52, 0, 287, 0]
+341 ['TOTAL', 628, 271, 119, 72, 191, 188, 938, 531]
+319 Counter({'Attachment vendor not determined': 152, 'Listed part # not in our data': 78, 'Scott model not in our data': 40, "Model added (not in Scott's master)": 25, "Kelly's tabs disagree on fit": 6, 'Machine with no attachments listed': 5, 'Listed pairing contradicts our compatibility data': 5, "Scott part not on Kelly's list (kept)": 4, 'Part # letter variant unclear': 4})

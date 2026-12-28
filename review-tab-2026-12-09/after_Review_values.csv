@@ -1,0 +1,187 @@
+#,Issue Type,Tab,Row,Branch,Model / Part,Serial / ID,Detail
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+9,Unit listed on another store's tab,St. George Equipment,81,Sandy,SVL75-3HCC,KBCZ053CES1H45246,Row is on the St. George Equipment tab but Branch says Sandy (Location 'Overflow')
+10,Unit listed on another store's tab,St. George Equipment,155,Sandy,MX5400HST,KBUL3BHRPR8F35014,Row is on the St. George Equipment tab but Branch says Sandy (Location 'Front Lot')
+19,Possible duplicate serial (one character different),St. George Equipment,62,St. George,SSV75P,KBCZ141CCSGF43877,"Serials differ by one character: KBCZ141CCSGF43877 [St. George Equipment row 62 (St. George, Yard, SSV75P, On Hand)] vs KBCZ141CCSGF43807 [St. George Equipment row 64 (St. George, Yard, SSV75PHRC, On Hand)] - possibly the same unit"
+20,Possible duplicate serial (one character different),St. George Equipment,64,St. George,SSV75PHRC,KBCZ141CCSGF43807,"Serials differ by one character: KBCZ141CCSGF43877 [St. George Equipment row 62 (St. George, Yard, SSV75P, On Hand)] vs KBCZ141CCSGF43807 [St. George Equipment row 64 (St. George, Yard, SSV75PHRC, On Hand)] - possibly the same unit"
+21,Unit also on Sold Sheet,Sandy Equipment,9,Sandy,KX018-4R1,KBCZ053CVS1L48918,Status here: On Hand. Sold Sheet row(s) 2136: SVL75-3HFCC | KBCZ053CVS1L48918 | Springville | FRONT BLDG | SEAVER | DEALER TRANSFER
+22,Unit also on Sold Sheet,Sandy Equipment,142,Sandy,RTVX2C-PKLH-1,A5KC2HDBKSG014617,"Status here: On Hand. Sold Sheet row(s) 469: RTVX2C-SKLH-1 | A5KC2HDBKSG014617 | Sandy | Front Display  | SALT CITY PROPERTY MANAGEMENT  | 77700-11811 , 77700-11812, K7731-99610, 77700-V5059, K7591-99640, V5291-SN: 22500827, V5289-SN:22501982, V"
+23,Unit also on Sold Sheet,St. George Equipment,14,St. George,KX040,12147,Status here: On Hand. Sold Sheet row(s) 2020: KX040-5R3A | 12147 | St. George | Yard | SEVER | DEALER RENTAL FLEET
+25,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,18,Sandy,K7769,K7769-1000,Status here: On Hand (QTY 1). Sold Sheet row(s) 624: K7769-1000
+26,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,83,Sandy,K7130,K7130-1001,Status here: On Hand (QTY 1). Sold Sheet row(s) 632: K7130-1001 | Springville Transfer
+27,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,107,Sandy,K7976,K7976-2000,"Status here: On Hand (QTY 1). Sold Sheet row(s) 1510: U27-4R2 | KBCGH12CEPZM45691 | Yard | CHRIS | JOSE DICENZO | K7976-2000, K7130-1000, "
+28,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,108,Sandy,K7976,K7976-2001,"Status here: On Hand (QTY 1). Sold Sheet row(s) 1659: U27-4R1 | KBCGH12CETZA47653 | Sandy  | Front Lot | K7130-1000 , K7976-2001"
+29,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,152,Sandy,K7910,K7910-1102,Status here: On Hand (QTY 1). Sold Sheet row(s) 2020: KX040-5R3A | 12147 | St. George | Yard | SEVER | DEALER RENTAL FLEET
+31,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,204,Sandy,K7873,K7873-2000,Status here: On Hand (QTY ). Sold Sheet row(s) 2122: K7873-2000 | 1 | VICTOR | LEMON GROVE - 18049 | SOLD
+32,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,257,Sandy,K7255,K7255-100,Status here: On Hand (QTY 1). Sold Sheet row(s) 46: KX040-4R3A | KBCDZ15CAR3C53087 | Springville | 215 | Key in bag | K7255-100 | 5/3/2024 | 12/3/2024
+33,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,270,Sandy,K7917,K7917-4000,"Status here: On Hand (QTY 1). Sold Sheet row(s) 1661: KX057-5R3AP | KBCDZ37CCS3D22551 | Springville | HILL | DEALER TRANSFER TO AG | Transfer to Springville | K7915A-1015, K7919-2006,K7937B-3004, K7917-4000 | Cory delivered on way to Christmas Party"
+34,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,272,Sandy,K7918,K7918-2000,Status here: On Hand (QTY 1). Sold Sheet row(s) 509: K7918-2000 | 1  | DIP POOLS
+35,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,306,Sandy,K7937,K7937-2000,"Status here: On Hand (QTY 1). Sold Sheet row(s) 490: KX057-5R3A | KBCDZ37CVS3C22483 | Sandy | Front Lot  | CR PETERSON | 7/09/2025   K7915-2001 , K7937-2000"
+36,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,466,Sandy,PFL6448,2095072,"Status here: On Hand (QTY 1). Sold Sheet row(s) 775: 2095072 | 1  | SOLD AGRIPOWER SOLAR, LLC"
+37,Attachment on Sold Sheet but listed on hand,Sandy Loose Attachments,493,Sandy,AP-EA20,1217461K,Status here: On Hand (QTY ). Sold Sheet row(s) 2061: AP-EA20 | 1217461K | 1 | KENNY | Dan Farmer
+39,Attachment on Sold Sheet but listed on hand,Springville Loose Attachments,99,Springville,K7875,K7875-6007,"Status here: Unclear - See Original Status (QTY ). Sold Sheet row(s) 2029, 2130: 26.9 | KX040-5R3A | KBCDZ18CKS3C12289 | Springville | HILL"
+40,Attachment on Sold Sheet but listed on hand,Springville Loose Attachments,152,Springville,K7919,K7919-110,Status here: On Hand (QTY ). Sold Sheet row(s) 2085: U55-5R3A | KBCDZ57CAS3E15391 | St. George | Yard | Kaden  | KEYSTONE | SOLD | K9715-136 / K7937-1005 / K7919-110
+41,Attachment on Sold Sheet but listed on hand,Springville Loose Attachments,229,Springville,ERSKIN,SN# 1176016,Status here: On Hand (QTY ). Sold Sheet row(s) 590: 901121 | 8' Snowpush Utility SN:1176016 | Sold to Haven Landscape - Rus
+42,Attachment on Sold Sheet but listed on hand,St. George Loose Attachments,143,St. George,K7441,K7441-100,Status here: On Hand (QTY ). Sold Sheet row(s) 774: K7441-100 | 1  | sold to JL concrete by dave a.
+46,Same attachment ID listed more than once,Sandy Loose Attachments,157,Sandy,K7870,K7870-6002,"Listed at: Sandy Loose Attachments row 157 (Sandy, K7870, K7870-6002, On Hand); Springville Loose Attachments row 67 (Springville, K7870, K7870-6002, On Hand)"
+50,Same attachment ID listed more than once,Springville Loose Attachments,42,Springville,K7130,K7130-108,"Listed at: Springville Loose Attachments row 42 (Springville, K7130, K7130-108, On Hand); St. George Loose Attachments row 40 (St. George, K7130, K7130-108, Needs Review / Missing)"
+51,Same attachment ID listed more than once,Springville Loose Attachments,67,Springville,K7870,K7870-6002,"Listed at: Sandy Loose Attachments row 157 (Sandy, K7870, K7870-6002, On Hand); Springville Loose Attachments row 67 (Springville, K7870, K7870-6002, On Hand)"
+52,Same attachment ID listed more than once,Springville Loose Attachments,176,Springville,K7426,K7426-2000,"Listed at: Springville Loose Attachments row 176 (Springville, K7426, K7426-2000, On Hand); St. George Loose Attachments row 141 (St. George, K7428A, K7426-2000, On Hand)"
+63,Same attachment ID listed more than once,St. George Loose Attachments,40,St. George,K7130,K7130-108,"Listed at: Springville Loose Attachments row 42 (Springville, K7130, K7130-108, On Hand); St. George Loose Attachments row 40 (St. George, K7130, K7130-108, Needs Review / Missing)"
+64,Same attachment ID listed more than once,St. George Loose Attachments,72,St. George,K7875A,K7875A-2493752,"Listed at: St. George Loose Attachments row 72 (St. George, K7875A, K7875A-2493752, On Hand); St. George Loose Attachments row 78 (St. George, K7875A, K7875A-2493752, On Hand)"
+65,Same attachment ID listed more than once,St. George Loose Attachments,78,St. George,K7875A,K7875A-2493752,"Listed at: St. George Loose Attachments row 72 (St. George, K7875A, K7875A-2493752, On Hand); St. George Loose Attachments row 78 (St. George, K7875A, K7875A-2493752, On Hand)"
+66,Same attachment ID listed more than once,St. George Loose Attachments,141,St. George,K7428A,K7426-2000,"Listed at: Springville Loose Attachments row 176 (Springville, K7426, K7426-2000, On Hand); St. George Loose Attachments row 141 (St. George, K7428A, K7426-2000, On Hand)"
+67,Status unclear,Springville Equipment,68,Springville,SSV75PHRC,KBCZ141CCSGJ44375,Status 'SHIPPED' has no clear On Hand / Pending / Sold meaning
+68,Status unclear,Springville Equipment,83,Springville,SVL75-3HFCC,KBCZ053CKS1L48798,Status 'SHIPPED' has no clear On Hand / Pending / Sold meaning
+70,Status unclear,Springville Loose Attachments,99,Springville,K7875,K7875-6007,Status 'springville' with Salesman/Customer ''
+71,Status unclear,St. George Equipment,50,St. George,SCL1000,21782,Status blank but Salesman/Customer says 'Kenny SOLD'
+72,Status unclear,St. George Loose Attachments,66,St. George,K7872A,K7872A-2494074,Status '2026-06-24' with Salesman/Customer 'David RS Restoration'
+73,Status unclear,St. George Loose Attachments,137,St. George,K7429,K74293A-2522431,Status '2026-07-28' with Salesman/Customer ''
+74,Status unclear,St. George Loose Attachments,138,St. George,K7429,K7429A-2522422,Status '2026-07-28' with Salesman/Customer ''
+75,Status unclear,St. George Loose Attachments,157,St. George,AP-CPF1242,,Status '(blank)' with Salesman/Customer 'KENNY SOLD Ramirez Brother'
+76,Status unclear,St. George Loose Attachments,175,St. George,QH16,,Status '(blank)' with Salesman/Customer 'Cory Sold: Floyd Walch'
+77,Status unclear,St. George Loose Attachments,178,St. George,BB1248,,Status '(blank)' with Salesman/Customer 'Cory Sold to: Fred and Kathy Sorensen'
+78,Status unclear,St. George Loose Attachments,179,St. George,BB1248,,Status '(blank)' with Salesman/Customer 'Sold to: Greg McCallon'
+79,Status unclear,St. George Loose Attachments,203,St. George,RCR1272,,Status 'Trans from Sandy' with Salesman/Customer ''
+80,Status unclear,St. George Loose Attachments,260,St. George,AP-HD68LC,,Status 'REC 9/4/2025' with Salesman/Customer 'INTERMOUNTAIN HEALTHCARE'
+81,Transfer note on unit,Sandy Equipment,182,Sandy,RTVX2C-SKLH-1,A5KC2HDBJTG023983,Transfer wording found: 'STG TRANSFER' - confirm which store has it
+82,Transfer note on unit,Sandy Equipment,205,Sandy,B2601HSD,95127,Transfer wording found: 'dealer transfer in' - confirm which store has it
+83,Transfer note on unit,Springville Equipment,85,Springville,SVL75-3HFCC,KBCZ053CLS1M50920,Transfer wording found: 'RANDY DEALER TRANSFER AP-HD74LC 2495552' - confirm which store has it
+84,Transfer note on unit,St. George Equipment,59,St. George,SSV75PHRC,45383,Transfer wording found: 'SEAVER DEALER TRANSFER AP-HD80LC-216688' - confirm which store has it
+85,Transfer note on unit,St. George Equipment,60,St. George,SSV75PHRC,45396,Transfer wording found: 'SEAVER DEALER TRANSFER AP-HD74LC-2398588' - confirm which store has it
+86,Transfer note on unit,St. George Equipment,63,St. George,SSV75PHRC,KBCZ141CCSGF43894,Transfer wording found: 'SEAVER DEALER TRANSFER AP-HD74LC-2398598' - confirm which store has it
+87,Transfer note on unit,St. George Equipment,64,St. George,SSV75PHRC,KBCZ141CCSGF43807,Transfer wording found: 'SEAVER DEALER TRANSFER AP-HD74LC-2398597' - confirm which store has it
+88,Transfer note on unit,St. George Equipment,80,St. George,SVL75,52460,Transfer wording found: 'Transfer AP-HD74LC-2495558' - confirm which store has it
+90,Transfer note on unit,St. George Equipment,81,Sandy,SVL75-3HCC,KBCZ053CES1H45246,Transfer wording found: 'stg transfer DCU6770-866226066480116' - confirm which store has it
+91,Transfer note on unit,St. George Equipment,142,St. George,L4802HST,KBULMCHRTTGB16224,"Transfer wording found: 'TRANSFER TO STG- NOLAND LEAVITT LA766: B0119, L2291: A3156' - confirm which store has it"
+93,Hold / do-not-sell note,Sandy Equipment,22,Sandy,KX040-5R3A,KBCDZ18CTT3A16206,DO NOT SELL was written in the Salesman column; Salesman cleared and Status set to Hold - do not sell (Status Group On Hand) on 2026-12-02
+94,Hold / do-not-sell note,Sandy Equipment,58,Sandy,KX080-5R3A,KBCDZ85CCT3B13806,Row text says DO NOT SELL / DONT SELL
+95,Unit missing serial number,St. George Equipment,47,St. George,SCL1000,,Machine Model present but Serial Number blank
+96,Branch blank in source,St. George Equipment,37,St. George,R630/R640,\,Branch was blank; set to St. George because the unit is on the St. George tab
+97,Branch blank in source,St. George Equipment,47,St. George,SCL1000,,Branch was blank; set to St. George because the unit is on the St. George tab
+98,Branch blank in source,St. George Equipment,105,St. George,BX2680V-1,KBUC1CHRVS6AH9563,Branch was blank; set to St. George because the unit is on the St. George tab
+100,Spot entered in Branch column,St. George Equipment,103,St. George,BX23S,c3606,Branch column held 'Yard' (a lot spot); moved to Location and Branch set to St. George (tab store)
+101,Spot entered in Branch column,St. George Equipment,104,St. George,BX23S,C3671,Branch column held 'Yard' (a lot spot); moved to Location and Branch set to St. George (tab store)
+102,Row without model or serial,Sandy Equipment,16,,,,Kept: row has some data (A=FALSE; B=FALSE; C=FALSE; P=TRUE; Q=TRUE; R=FALSE; S=FALSE; T=FALSE; U=FALSE; V=FALSE; W=FALSE; X=FALSE; Y=FALSE; Z=FALSE; AA=FALSE; AB=FALSE; AC=FALSE; AD=FALSE; AE=FALSE; AF=FALSE; AG=FALSE; AH=FALSE)
+103,Row without model or serial,Sandy Equipment,61,,,,Kept: row has some data (A=FALSE; B=FALSE; C=FALSE; N=2026-08-04)
+104,Row without model or serial,Sandy Equipment,207,,,,Kept: row has some data (A=FALSE; B=FALSE; C=FALSE)
+105,Row without model or serial,Sandy Equipment,240,,,,Kept: row has some data (A=FALSE; B=FALSE; C=FALSE; P=FALSE; Q=FALSE; R=FALSE; S=FALSE; T=FALSE; U=FALSE; V=FALSE; W=FALSE; X=FALSE; Y=FALSE; Z=FALSE; AA=FALSE; AB=FALSE; AC=FALSE; AD=FALSE; AE=FALSE; AF=FALSE; AG=FALSE; AH=FALSE)
+106,Row without model or serial,St. George Equipment,12,,,,Kept: row has some data (Q=FALSE)
+107,Row without model or serial,St. George Equipment,94,,,,Kept: row has some data (L=Xfer to SPV; N=2025-07-08; P=TRUE)
+108,Row without model or serial,St. George Equipment,107,,,,Kept: row has some data (A=TRUE; B=TRUE; Q=FALSE)
+110,Row without model or serial,St. George Equipment,164,,,,Kept: row has some data (Q=FALSE)
+111,Row without model or serial,St. George Equipment,165,,,,Kept: row has some data (Q=FALSE)
+112,Row without model or serial,St. George Equipment,166,,,,Kept: row has some data (Q=FALSE)
+113,Row without part number or serial,Sandy Loose Attachments,43,Sandy,,,Kept: B=FALSE; C=FALSE; D=FALSE
+114,Row without part number or serial,Sandy Loose Attachments,46,Sandy,,,Kept: B=FALSE; C=FALSE; D=FALSE
+115,Row without part number or serial,Sandy Loose Attachments,57,Sandy,,,Kept: B=FALSE; C=FALSE; D=FALSE
+116,Row without part number or serial,Sandy Loose Attachments,232,Sandy,,,Kept: B=FALSE; C=FALSE; D=FALSE
+117,Row without part number or serial,Sandy Loose Attachments,234,Sandy,,,Kept: B=FALSE; C=FALSE; D=FALSE
+118,Row without part number or serial,Sandy Loose Attachments,237,Sandy,,,Kept: B=FALSE; C=FALSE; D=FALSE
+119,Row without part number or serial,Sandy Loose Attachments,290,Sandy,,,Kept: B=FALSE; C=FALSE; D=FALSE
+120,Row without part number or serial,Sandy Loose Attachments,296,Sandy,,,Kept: B=FALSE; C=FALSE; D=FALSE
+121,Row without part number or serial,Sandy Loose Attachments,341,Sandy,,,Kept: B=FALSE; C=FALSE; D=FALSE
+122,Row without part number or serial,Sandy Loose Attachments,354,Sandy,,,Kept: B=FALSE; C=FALSE; D=FALSE
+123,Row without part number or serial,Sandy Loose Attachments,437,Sandy,,,Kept: B=FALSE; C=FALSE; D=FALSE
+124,Non-date value in date column,Springville Equipment,5,Springville,U17-5,KBCAZ26CCT3G12636,Out Date holds 'FALSE' (kept as entered)
+125,Non-date value in date column,Springville Equipment,6,Springville,U17-5,KBCAZ26CPT3G12624,Out Date holds 'FALSE' (kept as entered)
+126,Non-date value in date column,Springville Equipment,8,Springville,KX018-4R1,KBCGF15CJTZD48870,Out Date holds 'FALSE' (kept as entered)
+127,Non-date value in date column,Springville Equipment,9,Springville,KX018-4R1,KBCGF15CVTZD48869,Out Date holds 'FALSE' (kept as entered)
+129,Non-date value in date column,Springville Equipment,11,Springville,U27-4R2,KBCGH12CAPZG45047,Out Date holds 'FALSE' (kept as entered)
+130,Non-date value in date column,Springville Equipment,13,Springville,KX030-4R2,KBCGN12CTTZF42155,Out Date holds 'FALSE' (kept as entered)
+131,Non-date value in date column,Springville Equipment,15,Springville,KX033-4R3A,KBCCZ48CET3G24575,Out Date holds 'FALSE' (kept as entered)
+132,Non-date value in date column,Springville Equipment,17,Springville,U35-4R3A,KBCCZ78CHT3F29577,Out Date holds 'FALSE' (kept as entered)
+133,Non-date value in date column,Springville Equipment,18,Springville,U35-4R3A,KBCCZ78CTT3H29914,Out Date holds 'FALSE' (kept as entered)
+134,Non-date value in date column,Springville Equipment,20,Springville,KX040-5R3A,KBCDZ18CPS3J14813,Out Date holds 'FALSE' (kept as entered)
+135,Non-date value in date column,Springville Equipment,21,Springville,KX040-5R3A,KBCDZ18CHR3A15990,Out Date holds 'FALSE' (kept as entered)
+136,Non-date value in date column,Springville Equipment,22,Springville,KX040-5R3A,KBCDZ18CCT3A15935,Out Date holds 'FALSE' (kept as entered)
+137,Non-date value in date column,Springville Equipment,23,Springville,KX040-5R3T,KBCDZ18CPS3M15758,Out Date holds 'FALSE' (kept as entered)
+138,Non-date value in date column,Springville Equipment,24,Springville,KX040-5R3A,KBCDZ18CTT3C16891,Out Date holds 'FALSE' (kept as entered)
+139,Non-date value in date column,Springville Equipment,25,Springville,KX040-5R3A,KBCDZ18CTT3B16712,Out Date holds 'FALSE' (kept as entered)
+140,Non-date value in date column,Springville Equipment,26,Springville,KX040-5R3A,KBCDZ18CLT3B16607,Out Date holds 'FALSE' (kept as entered)
+141,Non-date value in date column,Springville Equipment,27,Springville,KX040-5R3A,KBCDZ18CET3B16528,Out Date holds 'FALSE' (kept as entered)
+142,Non-date value in date column,Springville Equipment,28,Springville,KX040-5R3A,KBCDZ18CCT3B16577,Out Date holds 'FALSE' (kept as entered)
+143,Non-date value in date column,Springville Equipment,29,Springville,KX040-5R3A,KBCDZ18CTT3B16628,Out Date holds 'FALSE' (kept as entered)
+144,Non-date value in date column,Springville Equipment,30,Springville,KX040-5R3A,KBCDZ18CKT3B16681,Out Date holds 'FALSE' (kept as entered)
+145,Non-date value in date column,Springville Equipment,31,Springville,KX040-5R3A,KBCDZ18CCT3B16661,Out Date holds 'FALSE' (kept as entered)
+146,Non-date value in date column,Springville Equipment,32,Springville,KX040-5R3A,KBCDZ18CTT3C17099,Out Date holds 'FALSE' (kept as entered)
+147,Non-date value in date column,Springville Equipment,33,Springville,KX040-5R3A,KBCDZ18CET3D17300,Out Date holds 'FALSE' (kept as entered)
+148,Non-date value in date column,Springville Equipment,34,Springville,KX040-5R1A,KBCDZ18CAT3B16704,Out Date holds 'FALSE' (kept as entered)
+149,Non-date value in date column,Springville Equipment,35,Springville,KX040-5R1A,KBCDZ18CJT3D17191,Out Date holds 'FALSE' (kept as entered)
+150,Non-date value in date column,Springville Equipment,36,Springville,KX040-5R1A,KBCDZ18CKT3G18834,Out Date holds 'FALSE' (kept as entered)
+151,Non-date value in date column,Springville Equipment,40,Springville,U55-5R3A,KBCDZ57CPT3D16144,Out Date holds 'FALSE' (kept as entered)
+152,Non-date value in date column,Springville Equipment,41,Springville,U55-5R3A,KBCDZ57CCT3D16147,Out Date holds 'FALSE' (kept as entered)
+153,Non-date value in date column,Springville Equipment,42,Springville,U55-5R3A,KBCDZ57CHT3C16118,Out Date holds 'FALSE' (kept as entered)
+154,Non-date value in date column,Springville Equipment,45,Springville,KX057-5R3A,KBCDZ37CPT3F25906,Out Date holds 'FALSE' (kept as entered)
+155,Non-date value in date column,Springville Equipment,46,Springville,KX057-5R3A,KBCDZ37CET3F25948,Out Date holds 'FALSE' (kept as entered)
+156,Non-date value in date column,Springville Equipment,47,Springville,KX057-5R3A,KBCDZ37CCT3F26056,Out Date holds 'FALSE' (kept as entered)
+157,Non-date value in date column,Springville Equipment,49,Springville,KX080-5R3A,KBCDZ85CKT3C13957,Out Date holds 'FALSE' (kept as entered)
+158,Non-date value in date column,Springville Equipment,50,Springville,KX080-5R3A,KBCDZ85CCT3B13764,Out Date holds 'FALSE' (kept as entered)
+159,Non-date value in date column,Springville Equipment,52,Springville,R640R43,KBC5Z63CVTZC13048,Out Date holds 'FALSE' (kept as entered)
+160,Non-date value in date column,Springville Equipment,53,Springville,R640R43,KBC5Z63CCTZD13092,Out Date holds 'FALSE' (kept as entered)
+161,Non-date value in date column,Springville Equipment,55,Springville,SCL1000,KBXLCA1UATLH24091,Out Date holds 'FALSE' (kept as entered)
+162,Non-date value in date column,Springville Equipment,56,Springville,SCL1000,KBXLCA1UATLJ24376,Out Date holds 'FALSE' (kept as entered)
+163,Non-date value in date column,Springville Equipment,57,Springville,SCL1000,KBXLCA1UETLK24515,Out Date holds 'FALSE' (kept as entered)
+164,Non-date value in date column,Springville Equipment,58,Springville,SCL1000,KBXLCA1UPTLK24521,Out Date holds 'FALSE' (kept as entered)
+165,Non-date value in date column,Springville Equipment,59,Springville,SCL1000,KBXLCA1UHTLK24514,Out Date holds 'FALSE' (kept as entered)
+166,Non-date value in date column,Springville Equipment,60,Springville,SCL1000,KBXLCA1UHTLK24528,Out Date holds 'FALSE' (kept as entered)
+167,Non-date value in date column,Springville Equipment,61,Springville,SCL1000,KBXLCA1UCTLH24095,Out Date holds 'FALSE' (kept as entered)
+168,Non-date value in date column,St. George Equipment,53,St. George,SSV65PHRC,KBCZ131CJTGB28777,Out Date holds 'Nov 18th' (kept as entered)
+169,Non-date value in date column,St. George Equipment,94,St. George,,,Out Date holds 'TRUE' (kept as entered)
+171,Non-checkbox mark in inventory column,Springville Loose Attachments,79,Springville,K7872,,Inventory 2026-10-05 column has '' (not counted as checked)
+172,Non-checkbox mark in inventory column,St. George Equipment,35,St. George,KX080-5R3A,KBCDZ85CCT3B13828,Inventory 2026-09-29 column has 'x' instead of a checkbox (not counted as checked)
+173,Non-checkbox mark in inventory column,St. George Equipment,38,St. George,R640R43,KBC5Z63CPTZE13115,Inventory 2026-07-15 column has 'x' instead of a checkbox (not counted as checked)
+174,Non-checkbox mark in inventory column,St. George Equipment,39,St. George,R640R43,KBC5Z63CVTZC13017,Inventory 2026-07-15 column has 'x' instead of a checkbox (not counted as checked)
+175,Non-checkbox mark in inventory column,St. George Equipment,54,St. George,SSV65PHRC,KBCZ131CTTGB28807,Inventory 2026-07-15 column has 'x' instead of a checkbox (not counted as checked)
+176,Non-checkbox mark in inventory column,St. George Equipment,88,St. George,SVL97-3HFTCC,KBCZ065CJT1B20843,Inventory 2026-09-29 column has 'x' instead of a checkbox (not counted as checked)
+177,Non-checkbox mark in inventory column,St. George Equipment,97,St. George,RTVX2C-PDLHS-1,A5KC2HDBTTG025065,Inventory 2026-08-14 column has 'x' instead of a checkbox (not counted as checked)
+178,Non-checkbox mark in inventory column,St. George Equipment,115,St. George,LX2620HSD,KBUBFAHRCT1H21878,Inventory 2026-08-14 column has 'x' instead of a checkbox (not counted as checked)
+179,Non-checkbox mark in inventory column,St. George Equipment,145,St. George,L4470PRMC,KBULSBHCVT8D10426,Inventory 2026-08-14 column has 'x' instead of a checkbox (not counted as checked)
+180,Non-checkbox mark in inventory column,St. George Equipment,157,St. George,M5-111,74432,Inventory 2026-10-26 column has 'x' instead of a checkbox (not counted as checked)
+181,Non-checkbox mark in inventory column,St. George Equipment,158,St. George,M7040HSD12,KBUMFCDCJT8BA6920,Inventory 2026-08-14 column has 'x' instead of a checkbox (not counted as checked)
+182,Non-checkbox mark in inventory column,St. George Loose Attachments,12,St. George,BT1952,,Inventory 2026-07-15 column has 'x' (not counted as checked)
+183,Non-checkbox mark in inventory column,St. George Loose Attachments,68,St. George,K7873,K7873A-24231,Inventory 2026-08-27 column has 'x' (not counted as checked)
+184,Non-checkbox mark in inventory column,St. George Loose Attachments,154,St. George,AP-CL142LC,,Inventory 2026-08-27 column has 'X' (not counted as checked)
+185,Non-checkbox mark in inventory column,St. George Loose Attachments,155,St. George,AP-CL136LC,,Inventory 2026-08-27 column has 'X' (not counted as checked)
+186,Non-checkbox mark in inventory column,St. George Loose Attachments,160,St. George,C6720,,Inventory 2026-08-27 column has 'X' (not counted as checked)
+187,Non-checkbox mark in inventory column,St. George Loose Attachments,198,St. George,sA10,,Inventory 2026-08-27 column has 'x' (not counted as checked)
+188,Non-checkbox mark in inventory column,St. George Loose Attachments,207,St. George,RB2684,,Inventory 2026-08-27 column has 'x' (not counted as checked)
+189,Non-checkbox mark in inventory column,St. George Loose Attachments,208,St. George,RB2684,,Inventory 2026-08-27 column has 'x' (not counted as checked)
+190,Non-checkbox mark in inventory column,St. George Loose Attachments,224,St. George,BH4988,,Inventory 2026-08-27 column has 'x' (not counted as checked)
+191,Non-checkbox mark in inventory column,St. George Loose Attachments,259,St. George,AP-68LC,,Inventory 2026-08-27 column has 'x' (not counted as checked)
+192,Non-checkbox mark in inventory column,St. George Loose Attachments,260,St. George,AP-HD68LC,,Inventory 2026-08-27 column has 'x' (not counted as checked)
+193,Non-checkbox mark in inventory column,St. George Loose Attachments,304,St. George,AP-SRB1572,,Inventory 2026-08-27 column has 'x' (not counted as checked)
+194,Non-checkbox mark in inventory column,St. George Loose Attachments,305,St. George,AP-SRB1572,,Inventory 2026-08-27 column has 'x' (not counted as checked)
+195,Unlabeled column in source,Sandy Equipment,,Sandy,,,"Column L had no header (2 cells used: L45 blank space, L203 'R-4, LA435 Loader sn F3393, B2372 60"" BU'); carried into KEY to match the other store tabs"
+196,Out Date column,Sandy Equipment,,Sandy,,,Column O 'Date out' carried into Out Date (only O203 = 2026-08-20 used)
+197,Unlabeled column in source,Sandy Equipment,,Sandy,,,"Columns Q-AH were unlabeled checkboxes, all unchecked except Q16; non-blank values kept in 'Other Data (unlabeled columns)'"
+198,Notes in Salesman / Customer columns,Sandy Equipment,,Sandy,,,"Several Sandy rows have condition notes (e.g. 'NEEDS THUMB, COUPLER') in the Salesman or Purchasing Customer columns; left in place as entered. On 2026-12-02 the Salesman entries DO NOT SELL, parts missing and STG were cleared (Sandy Equipment rows 22, 25 and 182; St. George Equipment row 156; St. George Loose Attachments row 72); Sandy Equipment row 22 is now Status Hold - do not sell (row numbers as of 2026-12-02)"
+199,Year assumed for inventory headers,Sandy Equipment / Sandy Loose Attachments,,Sandy,,,Headers like 'Inventoried 11/16' have no year; read as 2026
+200,Inventory header dated after today,Sandy Equipment / Sandy Loose Attachments,,Sandy,,,Sandy Equipment column C 'Inventoried 12/4' and Sandy Loose Attachments column D 'Inventoried 12/3' are dated after 2026-12-02; read as 2026-12-04 and 2026-12-03 as written - confirm the dates
+201,Empty rows not carried over,Sandy Loose Attachments,,,,,"5 completely empty source rows (no values, no checkboxes) left out: rows 241, 378-379, 386, 497"
+202,Unlabeled column in source,Springville Equipment,,Springville,,,"Column H had no header and holds the lot spot (HILL, NORTH LOT, ALLEY...); carried into Location. Column G 'Location' holds the store; carried into Branch"
+203,Unlabeled column in source,Springville Loose Attachments,,Springville,,,"Columns L, S, Z on rows 192 and 204 repeat the machine-group name; kept in 'Other Data (unlabeled columns)'"
+204,Serial kept in Customer column,Springville Loose Attachments,,Springville,,,Many rows have an 'SN:1000SP'-style stock number in the Customer and Sale Order Number column; left in Customer / Sales Order as entered
+205,Empty rows not carried over,Springville Loose Attachments,,,,,"19 completely empty source rows (no values, no checkboxes) left out: rows 218-236"
+206,Unlabeled column in source,St. George Equipment,,St. George,,,Column H had no header and holds the lot spot (Yard...); carried into Location. Column G 'Location' holds the store; carried into Branch
+207,Empty rows not carried over,St. George Equipment,,,,,"18 completely empty source rows (no values, no checkboxes) left out: rows 3, 5, 10, 14, 31, 34, 100, 102, 109, 125, 127-128, 145, 165, 175, 177, 179-180"
+208,Header was a number,St. George Equipment,,St. George,,,"Column L header read '2522422' instead of a name; the column holds mounted attachments, carried into Wholegood Attachments"
+209,Inventory columns were dates,St. George Equipment,,St. George,,,"Columns A-D headers were dates 2026-09-29, 2026-07-15, 2026-08-14, 2026-10-26 (out of order); combined into Inventory Check History + Last Inventory Check"
+210,Unlabeled column in source,St. George Loose Attachments,,St. George,,,Column N (unlabeled) holds dates on rows 231-249 and M250 repeats a machine-group name; kept in 'Other Data (unlabeled columns)'
+211,Dates in Sale Status column,St. George Loose Attachments,,St. George,,,The Sale Status column holds dates (and 'REC 9/4/2025') on many rows; status shown as 'Unclear - Date in Status Column' and the date kept in Original Status Text
+212,Description and serial in mixed positions,St. George Loose Attachments,,St. George,,,"On some St. George attachment rows (e.g. rows 280-287) a description sits where the serial usually is, or a serial sits in the description line; values kept exactly as entered - check against the Source Row"
+213,Empty rows not carried over,St. George Loose Attachments,,,,,"743 completely empty source rows (no values, no checkboxes) left out: rows 6, 8, 11, 14, 16, 18, 42, 44, 47, 53, 56, 59, 61, 86, 104, 116, 120, 122, 140, 157, 167, 223, 336-1056"
+214,Value not on dropdown list,Sandy Equipment,231,Sandy,L6060HSTC-1,KBUL5FHCJR8B55669,Machine Model 'L6060HSTC-1' is not on the Dropdown Lists tab; add it to the list or pick a listed value

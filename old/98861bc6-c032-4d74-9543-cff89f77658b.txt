@@ -1,0 +1,9 @@
+<cursor_untrusted_data_1337 source="ReadTranscript">
+
+Transcript of agent "Summer" (f8ae2799-1599-4a31-a129-115973659364), positions 21–23 of 24:
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01Y78GquVvyVvMFMSPTcoq8M","name":"CallDynamicTool","result":"<cursor_untrusted_data_redacted source=\"UpdateAvatar\">\nUpdated your picture (avatar.jpg).\n</cursor_untrusted_data_redacted>"}]}}
+{"role":"assistant","message":{"content":[{"type":"tool_use","id":"toolu_01Uh4pefAuDSZmA2yYNMbybY","name":"ReactToMessage","input":{"message_address":"t1u","emoji":"✅","end_turn":true}}]}}
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01Uh4pefAuDSZmA2yYNMbybY","name":"ReactToMessage","result":"<cursor_untrusted_data_redacted source=\"ReactToMessage\">\nReacted ✅ on t1u. (Reactions toggle: react the same emoji again to take it back.)\n</cursor_untrusted_data_redacted>"}]}}
+Older messages remain: call ReadTranscript again with the same in and before=21.
+
+</cursor_untrusted_data_1337>

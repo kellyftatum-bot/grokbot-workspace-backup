@@ -1,0 +1,82 @@
+sitemap 200 urls 83 with lastmod 2026-12-21 78
+non-200 sitemap urls []
+pages without x-robots-tag noindex, nofollow: 0 []
+'neutral' pages []
+pages with meta robots noindex 0
+404 check /tools/nope-xyz/ 404
+404 check /categories/nope/ 404
+404 check /nope/ 404
+home mentions: ['60 tools'] ['Data as of Dec 21, 2026']
+tools page mentions: []
+footer data as of: ['Data as of Dec 21, 2026']
+county-prices stats: 50 of 55 entries
+newest rows checked: ['Newest rows checked Dec 21, 2026']
+  county-prices has Allegany County, NY True
+  county-prices has Humboldt County, CA True
+  county-prices has St. Clair False
+  county-prices has Jefferson County, NY False
+  county-prices has Allegan County, MI False
+  county-prices has Otsego False
+  ctx PDCMS Pro (upgrade) : n a new tab) Not primary-verified Allegany County, NY NYSDA PDCMS Pro (upgrade) Case management $33,360 total ($13,680 annual + $19,680 one-time upgrade) Term not stated Not stated Oct 28, 2026 Resolution No. 425-26 (numbered 432-26 in packet), adopted 14-0 (1 absent) by roll call on Oct 28, 2026; Oct 28 Board Meeting Minutes and Board Packet (opens in a new tab) ; Additional record (opens in a new tab) Verified (primary record) Humboldt County, CA Journal Technologies eDefender (license, maintenance, hosting, storage) Case management $83,811 in FY26/27 rising to $101,873 in FY30/31 ($463,110 sum over 5 fiscal years: $83,811 / $88,002 / $92,402 / $97,022 / $101,873) Caveat: AB109 realignment funding approval by the Community Corrections Partnership E
+  ctx Humboldt : ional record (opens in a new tab) Verified (primary record) Humboldt County, CA Journal Technologies eDefender (license, maintenance, hosting, storage) Case management $83,811 in FY26/27 rising to $101,873 in FY30/31 ($463,110 sum over 5 fiscal years: $83,811 / $88,002 / $92,402 / $97,022 / $101,873) Caveat: AB109 realignment funding approval by the Community Corrections Partnership Executive Committee, not a Board of Supervisors contract award. 5 fiscal years (FY2026/27 through FY2030/31); current contract includes 1.05% annual CPI increase 38 users Apr 15, 2026 Humboldt County Community Corrections Partnership Executive Committee minutes (Apr 15, 2026, unanimous approval) and Public Defender funding memo/invoice (opens in a new tab) ; Additional re
+  humboldt caveat present: True
+saruman-legal-ai 200 noindex, nofollow sitemap: True
+     OK  Not published (access by request and short call; no self-service sign-up)
+     OK  Ohio only at launch
+     source: https://app.sarumanlegal.com/public-defender-ai (opens in a new tab) ; https://app.sarumanlegal.com/ (opens in a new tab)
+first-chair 200 noindex, nofollow sitemap: True
+     OK  Solo Practitioner $149/mo
+     OK  Law Practice $299/mo
+     OK  $39.98/mo or $350/yr per case
+     OK  CAVEAT: Terms Section 4 and FAQ state user inputs may not be covered by attorney-client privilege
+     source: https://firstchairdefense.com/ (Pricing section; /pricing returns 404) (opens in a new tab)
+acquittify 200 noindex, nofollow sitemap: True
+     OK  Explore $0
+     OK  Standard $19.99/mo
+     OK  Pro $199/mo
+     OK  Enterprise custom
+     source: https://acquittify.io/#pricing (opens in a new tab)
+sonix 200 noindex, nofollow sitemap: True
+     OK  ($250/yr)
+     OK  ($500/yr)
+     OK  ($800/yr)
+     OK  (+$250/yr)
+     OK  2 months free
+     OK absent  $275/yr
+     OK absent  $550/yr
+     OK absent  $880/yr
+     source: https://sonix.ai/pricing (opens in a new tab)
+evidence-copilot 200 noindex, nofollow sitemap: True
+     OK  (60 media hrs)
+     OK  (200 hrs)
+     OK  (100 hrs)
+     OK absent  (15 media hrs)
+     source: https://evidencecopilot.com/pricing (opens in a new tab) ; https://evidencecopilot.com/security (opens in a new tab)
+brady 200 noindex, nofollow sitemap: True
+     OK  up to 15 videos / 20 hrs, 15 Ask Wilson credits, 150 doc pages/mo
+     OK  up to 30 videos / 40 hrs, 30 Ask Wilson credits, 400 doc pages/mo
+     source: https://bradyai.app/ (opens in a new tab) ; https://bradyai.app/security (opens in a new tab)
+casemark 200 noindex, nofollow sitemap: True
+     OK  deposition bundle $69 (up to 3 hrs) or $99 (up to 7 hrs)
+     OK  transcription $5 + $5/hr
+     OK  translation $5 + $0.10/page
+     OK absent  Para plans
+     source: https://casemark.com/pricing (opens in a new tab) ; https://casemark.com/security (opens in a new tab)
+conseal 200 noindex, nofollow sitemap: True
+     OK  after 14-day free trial
+     OK absent  7-day
+     source: https://conseal.ai/pricing (opens in a new tab) ; https://conseal.ai/privacy (opens in a new tab)
+casesuite-ai-casecam 200 noindex, nofollow sitemap: True
+     OK  Practice $629/mo
+     OK absent  older plan names
+     source: https://casesuite.ai/pricing (opens in a new tab) ; https://casesuite.ai/ (opens in a new tab)
+deliberately-ai 200 noindex, nofollow sitemap: True
+     OK  Pricing page and security page both list SOC 2 (report via Vanta Trust Center). CJIS not stated
+     OK absent  Security page links a Vanta trust center
+     source: https://www.deliberately.ai/pricing (opens in a new tab) ; https://www.deliberately.ai/practice-areas/criminal-law (opens in a new tab) ; https://www.deliberately.ai/main/security (opens in a new tab)
+otter-ai 200 noindex, nofollow sitemap: True
+     OK  Pro $16.99/user/mo
+     OK absent  Head Start
+     OK absent  40% off
+     source: https://otter.ai/pricing (opens in a new tab)
+csv 200 data rows 55 verified 50 {'Allegany County, NY': True, 'PDCMS Pro (upgrade)': True, 'Humboldt': True, 'AB109': True, 'St. Clair': False, 'Jefferson County, NY': False, 'Allegan County, MI': False, 'Otsego': False} noindex, nofollow

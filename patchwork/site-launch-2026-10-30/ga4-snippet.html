@@ -1,0 +1,21 @@
+<!-- GA4: paste directly after <head>. Replace BOTH G-4GRJ9JPRH0 with the Measurement ID. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GRJ9JPRH0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4GRJ9JPRH0');
+
+  // Event tracking (delegated, survives SPA re-renders)
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('mailto:') === 0) gtag('event', 'click_email', { link_url: h, link_text: (a.textContent||'').trim().slice(0,80) });
+    if (h.indexOf('tel:') === 0)    gtag('event', 'click_call',  { link_url: h, link_text: (a.textContent||'').trim().slice(0,80) });
+  }, true);
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f && f.tagName === 'FORM') gtag('event', 'generate_lead', { form_id: f.id || 'contact', page_location: location.href });
+  }, true);
+</script>

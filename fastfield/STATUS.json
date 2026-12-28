@@ -1,0 +1,55 @@
+{
+  "inventory": {
+    "threads_done": 213,
+    "threads_total": 213,
+    "threads_remaining": 0,
+    "emails_total": 3360,
+    "emails_inventoried": 3360,
+    "emails_remaining": 0
+  },
+  "attachments_inventoried": 3355,
+  "skipped_msgs_no_attachment": [
+    {
+      "id": "19c24618bd4432f2",
+      "subject": "Re: Fastfield",
+      "from": "KELLY FERGUSON <kelly@bec1.com>",
+      "date": "2026-02-03T16:41:57Z",
+      "reason": "no attachments"
+    },
+    {
+      "id": "1a1cba4f20354ee6",
+      "subject": "Your trial ends tomorrow. Here's what happens next.",
+      "from": "FastField <support@fastfieldforms.com>",
+      "date": "2026-11-11T17:25:45Z",
+      "reason": "no attachments"
+    },
+    {
+      "id": "1a1a23120c91b215",
+      "subject": "A submission is never the end",
+      "from": "FastField <support@fastfieldforms.com>",
+      "date": "2026-11-03T16:14:49Z",
+      "reason": "no attachments"
+    },
+    {
+      "id": "1a1d0dd26a9c2f1a",
+      "subject": "You've built the process. Don't lose it.",
+      "from": "FastField <support@fastfieldforms.com>",
+      "date": "2026-11-12T17:45:15Z",
+      "reason": "no attachments"
+    },
+    {
+      "id": "1a1e5bda98d65cb6",
+      "subject": "Webinar: Turn on real-time crew and asset visibility",
+      "from": "FastField <support@fastfieldforms.com>",
+      "date": "2026-11-16T19:02:53Z",
+      "reason": "no attachments"
+    }
+  ],
+  "skipped_images": 0,
+  "uploaded_count": 3336,
+  "skipped_already_in_drive_count": 19,
+  "failures_count": 0,
+  "queue_remaining": 0,
+  "queue_already_downloaded": 0,
+  "notes": "In progress. Same BEC FastField folder. Do not modify emails or overwrite Drive files."
+}

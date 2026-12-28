@@ -1,0 +1,36 @@
+W = '/workspace/tiktok/work_oct8_14'
+SPEC = dict(
+    name='oct13_chicken_molt',
+    render=f'{W}/heygen/oct13_chicken_molt_raw.mp4',
+    words=f'{W}/heygen/oct13_chicken_molt_words.json',
+    face_y=620, tail=0.6,
+    hook=(["The 4 stages of", "a chicken molt"], '🐔', (141, 85, 36, 255)),
+    inserts={'Head, neck': 0.4, 'So here\'s your': 0.9, 'Keep them on': 0.4, 'And stage four': 0.5},
+    segs=[
+        dict(at=0, kind='B', src='ck', ss=0.25, speed=1.0, crop=(1.0, 0.5, 0.5)),
+        dict(at='Stage two', kind='A', zoom=1.0),
+        dict(at='Stage three', kind='A', zoom=1.10),
+        dict(at="It's called molting", kind='B', src='ck', ss=8.6, speed=0.95, crop=(0.90, 0.5, 0.45)),
+        dict(at='hens drop their', kind='A', zoom=1.0),
+        dict(at='It usually goes', kind='A', zoom=1.10),
+        dict(at='Head, neck', kind='B', src='ckphoto', kb=((0.44, 0.63, 0.42), (0.47, 0.50, 0.46))),
+        dict(at='It takes a', kind='A', zoom=1.0),
+        dict(at='Older or fancy', kind='A', zoom=1.10),
+        dict(at='The University of', kind='B', src='ck', ss=27.0, speed=1.0, crop=(1.0, 0.5, 0.5), mirror=True),
+        dict(at='These girls are', kind='B', src='ck', ss=44.6, speed=0.9, crop=(0.80, 0.5, 0.35)),
+        dict(at="So here's your", kind='A', zoom=1.10),
+        dict(at='Keep them on', kind='B', src='ck', ss=11.2, speed=1.0, crop=(0.90, 0.45, 0.55)),
+        dict(at='Keep stress low', kind='B', src='ckphoto', kb=((0.80, 0.30, 0.62), (0.84, 0.28, 0.54))),
+        dict(at='And stage four', kind='A', zoom=1.0),
+        dict(at='Are your hens', kind='A', zoom=1.10),
+    ],
+    pops=[
+        dict(at='feathers. Everywhere.', lines=["STAGE 2:", "feathers everywhere"], color=(20, 20, 20, 230), dur=3.6),
+        dict(at='Stage three', lines=["STAGE 3:", "sad rotisserie chicken"], color=(20, 20, 20, 230), dur=3.6),
+        dict(at='Kansas State', lines=["Molt: 1–2 months", "older/fancy: 3–5"], emoji='🗓️', color=(141, 85, 36, 255), dur=3.8),
+        dict(at='stage four', lines=["STAGE 4:", "more eggs, better shells"], emoji='🥚', color=(46, 125, 50, 255), dur=3.4),
+    ],
+)
+
+# Oct 8 finish: padding spread over safe gaps (B-roll interiors / A-B boundaries) so no pause >~1 s (word-index keys)
+SPEC['inserts'] = {2: 0.272, 5: 0.13, 28: 0.234, 31: 0.145, 54: 0.145, 56: 0.063, 58: 0.093, 62: 0.175, 84: 0.145, 100: 0.16, 105: 0.16, 118: 0.16, 123: 0.108, 125: 0.167, 132: 0.153, 135: 0.197, 140: 0.1}

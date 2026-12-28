@@ -1,0 +1,444 @@
+att qty 938
+multi-vendor bases 51
+K7130 Sandy: ours=17 scott_OH={'Werk-Brau': [1], 'Kubota': [1]}
+     K7130 | K7130-2000 |  |  | U27 Coupler | q 1
+     K7130 | K7130-2001 |  |  | U27 Coupler | q 1
+     K7130 | K7130-2002 |  |  | U27 Coupler | q 1
+     K7130 | K7130-2003 |  |  | U27 Coupler | q 1
+     K7130 | K7130-2004 |  |  | U27 Coupler | q 1
+     K7130 | K7130-2005 |  |  | U27 Coupler | q 1
+     K7130 | K7130-2006 |  |  | U27 Coupler | q 1
+     K7130 | K7130-2007 |  |  | U27 Coupler | q 1
+     K7130 | K7130-???? |  |  | U27 Coupler | q 1
+     K7130 | K7130-???? |  |  | U27 Coupler | q 1
+     K7130 | K7130-???? |  |  | U27 Coupler | q 1
+     K7130 | K7130-???? |  |  | U27 Coupler | q 1
+     K7130 | K7130-???? |  |  | U27 Coupler | q 1
+     K7130 | K7130-???? |  |  | U27 Coupler | q 1
+     K7130 | K7130-???? |  |  | U27 Coupler | q 1
+     K7130 | K7130-???? |  |  | U27 Coupler | q 1
+     K7130 | K7130-???? |  |  | U27 Coupler | q 1
+K7130 St. George: ours=1 scott_OH={'Werk-Brau': [None], 'Kubota': [1]}
+     K7130 | K7130-108 |  |  | U27 Coupler | q 1
+K7131 Sandy: ours=21 scott_OH={'Werk-Brau': [None], 'Kubota': [None]}
+     K7131 | K7131-2000 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-2001 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-2002 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-2003 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-2004 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-3000 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-3001 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-3002 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-3003 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4000 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4001 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4002 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4003 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4004 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4005 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4006 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4007 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4008 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4009 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4010 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+     K7131 | K7131-4011 |  | ORDER 172446 12-29-25 | Thumb Kit U25 | q 1
+K7252 Sandy: ours=6 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [6]}
+     K7252 | K7252-102 |  | Start next batch at K7252-2000 | 12'' Trenching Bucket | q 1
+     K7252 | K7252-103 |  | Start next batch at K7252-2000 | 12'' Trenching Bucket | q 1
+     K7252 | K7252-105 |  | Start next batch at K7252-2000 | 12'' Trenching Bucket | q 1
+     K7252 | K7252-106 |  | Start next batch at K7252-2000 | 12'' Trenching Bucket | q 1
+     K7252 | K7252-107 |  | Start next batch at K7252-2000 | 12'' Trenching Bucket | q 1
+     K7252 | K7252-101 |  | Start next batch at K7252-2000 | 12'' Trenching Bucket | q 1
+K7252 St. George: ours=1 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7252 | None |  |  | 12'' Trenching U48 | q 1
+K7253 Springville: ours=2 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [2]}
+     K7253 | K7253-???? |  |  | 18'' Bucket U48 | q 1
+     K7253 | K7253-???? |  |  | 18'' Bucket U48 | q 1
+K7254 Sandy: ours=6 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [6]}
+     K7254 | K7254-100 |  |  | 24'' Trenching Bucket | q 1
+     K7254 | K7254-101 |  |  | 24'' Trenching Bucket | q 1
+     K7254 | K7254-102 |  |  | 24'' Trenching Bucket | q 1
+     K7254 | K7254-103 |  |  | 24'' Trenching Bucket | q 1
+     K7254 | K7254-104 |  |  | 24'' Trenching Bucket | q 1
+     K7254 | K7254-1000 |  |  | 24'' Trenching Bucket | q 1
+K7254 Springville: ours=2 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [2]}
+     K7254 | K7254-???? |  |  | 24'' Bucket U48 | q 1
+     K7254 | K7254-???? |  |  | 24'' Bucket U48 | q 1
+K7262 Springville: ours=5 scott_OH={'Werk-Brau': [2], 'Kubota': [5]}
+     K7262 | K7262-103920-51-3 |  |  | Thumb Kit U48 | q 1
+     K7262 | K7262-103920-51-4 |  |  | Thumb Kit U48 | q 1
+     K7262 | K7262-23458 |  |  | Thumb Kit U48 | q 1
+     K7262 | K7262-23459 |  |  | Thumb Kit U48 | q 1
+     K7262 | K7262-??? |  |  | Thumb Kit U48 | q 1
+K7402 Sandy: ours=5 scott_OH={'Werk-Brau': [8], 'Kubota': [9]}
+     K7402 | K7402-3004 |  |  | Quick Attach Coupler KX080 | q 1
+     K7402 | K7402-4000 |  |  | Quick Attach Coupler KX080 | q 1
+     K7402 | K7402-4003 |  |  | Quick Attach Coupler KX080 | q 1
+     K7402 | K7402-4004 |  |  | Quick Attach Coupler KX080 | q 1
+     K7402 | K7402-4006 |  |  | Quick Attach Coupler KX080 | q 1
+K7402 Springville: ours=2 scott_OH={'Werk-Brau': [2], 'Kubota': [5]}
+     K7402 | None |  |  | K7402 - 23467 | q 1
+     K7402 | None |  |  | K7402 - 23468 | q 1
+K7402 St. George: ours=2 scott_OH={'Werk-Brau': [2], 'Kubota': [2]}
+     K7402 | K7402-1000STG |  |  | Quick Attach Coupler KX080 | q 1
+     K7402 | K7402-1001STG |  |  | Quick Attach Coupler KX080 | q 1
+K7405 Sandy: ours=5 scott_OH={'Werk-Brau': [8], 'Kubota': [7, None]}
+     K7405 | K7405-3001 |  |  | Hydraulic Thumb | q 1
+     K7405 | K7405-4002 |  |  | Hydraulic Thumb | q 1
+     K7405 | K7405-4003 |  |  | Hydraulic Thumb | q 1
+     K7405 | K7405-5000 |  |  | Hydraulic Thumb | q 1
+     K7405 | K7405-5002 |  |  | Hydraulic Thumb | q 1
+K7405 Springville: ours=2 scott_OH={'Werk-Brau': [None], 'Kubota': [5, None]}
+     K7405 | None |  |  | K7405 - ???? | q 1
+     K7405 | None |  |  | K7405 - ???? | q 1
+K7405 St. George: ours=2 scott_OH={'Werk-Brau': [2], 'Kubota': [None, 2]}
+     K7405B | K7405-1000STG |  |  | Hydraulic Thumb | q 1
+     K7405B | K7405-1001STG |  |  | Hydraulic Thumb | q 1
+K7426 Sandy: ours=6 scott_OH={'Werk-Brau': [9], 'Land Pride': [None], 'Kubota': [8]}
+     K7426 | K7426-4000 |  | START NEXT ORDER AT 5000 | 18'' | q 1
+     K7426 | K7426-4001 |  | START NEXT ORDER AT 5000 | 18'' | q 1
+     K7426 | K7426-4003 |  | START NEXT ORDER AT 5000 | 18'' | q 1
+     K7426 | K7426-5001 |  | START NEXT ORDER AT 5000 | 18'' | q 1
+     K7426 | K7426-5002 |  | START NEXT ORDER AT 5000 | 18'' | q 1
+     K7426 | K7426-5003 |  | START NEXT ORDER AT 5000 | 18'' | q 1
+K7426 Springville: ours=3 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [3]}
+     K7426 | K7426-23339 |  |  |  | q 1
+     K7426 | K7426-23338 |  |  |  | q 1
+     K7426 | K7426-2000 |  |  |  | q 1
+K7426 St. George: ours=3 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7426A | K7425-2522262 |  | date: 05/13/2026 | 18'' Trenching Bucket KX080 | q 1
+     K7426A | K7426-2522261 |  | date: 05/13/2026 | 18'' Trenching Bucket KX080 | q 1
+     K7426A | K7425-WC-155 |  | date: 05/13/2026 | 18'' Trenching Bucket KX080 | q 1
+K7428 St. George: ours=1 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7428A | 2522371 |  |  | 30" Trenching Bucket | q 1
+K7429 Sandy: ours=11 scott_OH={'Werk-Brau': [15], 'Land Pride': [None], 'Kubota': [14]}
+     K7429 | K7429-3000 | Start next batch at K7429-6000 |  | 36'' trenching Bucket KX080 | q 1
+     K7429 | K7429-3001 |  |  | 36'' trenching Bucket KX080 | q 1
+     K7429 | K7429-4000 |  |  | 36'' trenching Bucket KX080 | q 1
+     K7429 | K7429-4001 |  |  | 36'' trenching Bucket KX080 | q 1
+     K7429 | K7429-4002 |  |  | 36'' trenching Bucket KX080 | q 1
+     K7429 | K7429-4003 |  |  | 36'' trenching Bucket KX080 | q 1
+     K7429 | K7429-4004 |  |  | 36'' trenching Bucket KX080 | q 1
+     K7429 | K7429-5000 |  |  | 36'' trenching Bucket KX080 | q 1
+     K7429 | K7429-5001 |  |  | 36'' trenching Bucket KX080 | q 1
+     K7429 | K7429-5002 |  |  | 36'' trenching Bucket KX080 | q 1
+     K7429 | K7429-5003 |  |  | 36'' trenching Bucket KX080 | q 1
+K7429 St. George: ours=2 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [1]}
+     K7429 | K74293A-2522431 |  |  | 36'' trenching Bucket KX080 | q 1
+     K7429 | K7429A-2522422 |  |  | 36'' trenching Bucket KX080 | q 1
+K7768 Sandy: ours=4 scott_OH={'Werk-Brau': [None], 'Kubota': [None]}
+     K7768 | k7768-2000 |  | SN START 2000 | 12'' Pin on Bucket | q 1
+     K7768 | K7768-2001 |  | SN START 2000 | 12'' Pin on Bucket | q 1
+     K7768 | k7768-2002 |  | SN START 2000 | 12'' Pin on Bucket | q 1
+     K7768 | K7768-2003 |  | SN START 2000 | 12'' Pin on Bucket | q 1
+K7768 Springville: ours=1 scott_OH={'Werk-Brau': [1], 'Kubota': [2]}
+     K7768 | K7768-23440 |  |  | 12'' Pin on bucket | q 1
+K7870 Sandy: ours=25 scott_OH={'Werk-Brau': [15], 'Kubota': [None]}
+     K7870 | K7870-6000 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6001 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6002 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6003 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6004 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6005 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6006 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6007 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6008 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6009 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6010 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6011 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6012 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6013 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6014 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-6015 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-7000 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-7001 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-7002 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-7003 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-7004 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-7005 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-7006 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-7007 |  |  | Quick Attach Coupler | q 1
+     K7870 | K7870-7008 |  |  | Quick Attach Coupler | q 1
+K7870 St. George: ours=4 scott_OH={'Werk-Brau': [7], 'Kubota': [4]}
+     K7870 | 2000STG |  |  | Quick Attach Coupler KX033, KX | q 1
+     K7870 | 2001STG |  |  | Quick Attach Coupler KX033, KX | q 1
+     K7870 | 2002STG |  |  | Quick Attach Coupler KX033, KX | q 1
+     K7870 | 2003STG |  |  | Quick Attach Coupler KX033, KX | q 1
+K7872 Sandy: ours=15 scott_OH={'Werk-Brau': [10], 'Land Pride': [None], 'Kubota': [18]}
+     K7872 | K7872-5003 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-5004 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-5005 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-5006 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-5008 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-5009 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-5010 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-5011 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-5012 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-5014 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-5015 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-2494325 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-2494327 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-2494328 |  |  | 12" Trenching Bucket | q 1
+     K7872 | K7872-2494326 |  |  | 12" Trenching Bucket | q 1
+K7872 Springville: ours=4 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7872 | K7872A-2494800 |  |  | 12" trenching bucket KX033, KX | q 1
+     K7872 | K7872A-2494799 |  |  | 12" trenching bucket KX033, KX | q 1
+     K7872 | K7872A-2494801 |  |  | 12" trenching bucket KX033, KX | q 1
+     K7872 | K7872A-4009 |  |  | 12" trenching bucket KX033, KX | q 1
+K7872 St. George: ours=6 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [3]}
+     K7872A | 2494281 |  |  | 12" Trenching Bu KX033, KX040, | q 1
+     K7872A | 2494282 |  |  | 12" Trenching Bu KX033, KX040, | q 1
+     K7872A | 2494284 |  |  | 12" Trenching Bu KX033, KX040, | q 1
+     K7872A | 2494283 |  |  | 12" Trenching Bu KX033, KX040, | q 1
+     K7872A | K7872A-2494075 |  |  | 12" Trenching Bu KX033, KX040, | q 1
+     K7872A | K7872A-2494073 |  |  | 12" Trenching Bu KX033, KX040, | q 1
+K7873 Sandy: ours=2 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [2]}
+     K7873 | K7873-2000 |  |  | 16'' Trenching Bucket | q 1
+     K7873 | K7873-2001 |  |  | 16'' Trenching Bucket | q 1
+K7873 St. George: ours=1 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [1]}
+     K7873 | K7873A-24231 |  |  | 16'' Trenching Bucket | q 1
+K7874 Sandy: ours=4 scott_OH={'Werk-Brau': [1], 'Land Pride': [None], 'Kubota': [None, None]}
+     K7874 | K7874-4000 |  | ORDER 172446 12-29-25 | 18'' Trenching Bucket | q 1
+     K7874 | K7874-4001 |  | ORDER 172446 12-29-25 | 18'' Trenching Bucket | q 1
+     K7874 | K7874-4002 |  | ORDER 172446 12-29-25 | 18'' Trenching Bucket | q 1
+     K7874 | K7874-4003 |  | ORDER 172446 12-29-25 | 18'' Trenching Bucket | q 1
+K7875 Sandy: ours=19 scott_OH={'Werk-Brau': [41], 'Land Pride': [None], 'Kubota': [25, None]}
+     K7875 | K7875-5007 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5008 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5009 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5010 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5011 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5012 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5013 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5014 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5015 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5016 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5019 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5020 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5021 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-5026 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-6002 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-2493619 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-2493618 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-2493578 |  |  | 24" Trenching Bucket | q 1
+     K7875 | K7875-2493579 |  |  | 24" Trenching Bucket | q 1
+K7875 Springville: ours=2 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [2, None]}
+     K7875 | K7875-6000 |  |  | 24" bucket for KX033, KX040, U | q 1
+     K7875 | K7875-6004 |  |  | 24" bucket for KX033, KX040, U | q 1
+K7875 St. George: ours=6 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [2, None]}
+     K7875A | K7875A-2493752 |  |  | 24" Bucket for KX033, KX040, U | q 1
+     K7875A | K7875A-2493690 |  |  | 24" Bucket for KX033, KX040, U | q 1
+     K7875A | K7875A-2493691 |  |  | 24" Bucket for KX033, KX040, U | q 1
+     K7875A | K7855A-2493605 |  |  | 24" Bucket for KX033, KX040, U | q 1
+     K7875A | K7875A-2493604 |  |  | 24" Bucket for KX033, KX040, U | q 1
+     K7875A | K7875A-2493753 |  |  | 24" Bucket for KX033, KX040, U | q 1
+K7876 St. George: ours=2 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [1]}
+     K7876 | K7876-1002 |  |  | 30'' KX040 | q 1
+     K7876 | K7876-1003 |  |  | 30'' KX040 | q 1
+K7877 Springville: ours=1 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7877 | K7877-4002 |  |  | 36" GRADING BUCKET | q 1
+K7877 St. George: ours=2 scott_OH={'Werk-Brau': [3], 'Land Pride': [None], 'Kubota': [3]}
+     K7877 | K7877-1004STG |  |  | 36" Grading Bucket | q 1
+     K7877 | K7877-1003STG |  |  | 36" Grading Bucket | q 1
+K7910 Sandy: ours=22 scott_OH={'Werk-Brau': [23], 'Kubota': [3, None]}
+     K7910 | K7910-7016 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-7017 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-8000 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-8001 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-8002 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-8003 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-8004 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-8005 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-8006 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-8007 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-8008 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-8009 |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-???? |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-???? |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-???? |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-???? |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-???? |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-???? |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-???? |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-???? |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-???? |  | SN STARTING AT 8000 | Thumb Kit | q 1
+     K7910 | K7910-???? |  | SN STARTING AT 8000 | Thumb Kit | q 1
+K7910 Springville: ours=2 scott_OH={'Werk-Brau': [6], 'Kubota': [16, None]}
+     K7910 | K7910-23455 |  |  | THUMB KIT | q 1
+     K7910 | K7910-23456 |  |  | THUMB KIT | q 1
+K7910 St. George: ours=5 scott_OH={'Werk-Brau': [7], 'Kubota': [None, 5]}
+     K7910 | 1000stg |  |  |  | q 1
+     K7910 | 1102 |  |  |  | q 1
+     K7910 | 1013 |  |  |  | q 1
+     K7910 | 1014 |  |  |  | q 1
+     K7910 | 1002 |  |  |  | q 1
+K7915 Sandy: ours=4 scott_OH={'Werk-Brau': [21, None], 'Kubota': [6]}
+     K7915 | K7915-1017 |  |  | Quick Attach Coupler U48, U55, | q 1
+     K7915 | K7915-3002 |  |  | Quick Attach Coupler U48, U55, | q 1
+     K7915 | K7915-3006 |  |  | Quick Attach Coupler U48, U55, | q 1
+     K7915 | K7915-3007 |  |  | Quick Attach Coupler U48, U55, | q 1
+K7915 Springville: ours=11 scott_OH={'Werk-Brau': [None, None], 'Kubota': [10]}
+     K7915 | K7915-136 |  |  | Quick Attach coupler  U55, KX0 | q 1
+     K7915 | K7915-???? | no pins |  | Quick Attach coupler  U55, KX0 | q 1
+     K7915 | K7915-???? |  |  | Quick Attach coupler  U55, KX0 | q 1
+     K7915 | K7915-???? |  |  | Quick Attach coupler  U55, KX0 | q 1
+     K7915 | K7915-???? |  |  | Quick Attach coupler  U55, KX0 | q 1
+     K7915 | K7915-???? |  |  | Quick Attach coupler  U55, KX0 | q 1
+     K7915 | K7915-???? |  |  | Quick Attach coupler  U55, KX0 | q 1
+     K7915 | K7915-???? |  |  | Quick Attach coupler  U55, KX0 | q 1
+     K7915 | K7915-???? |  |  | Quick Attach coupler  U55, KX0 | q 1
+     K7915 | K7915-???? |  |  | Quick Attach coupler  U55, KX0 | q 1
+     K7915 | K7915-???? |  |  | Quick Attach coupler  U55, KX0 | q 1
+K7915 St. George: ours=5 scott_OH={'Werk-Brau': [3, None], 'Kubota': [5]}
+     K7915 | K7915-2003 |  | See 57 inventory | Quick Attach Coupler U48, U55, | q 1
+     K7915 | K7915-2004 |  | See 57 inventory | Quick Attach Coupler U48, U55, | q 1
+     K7915 | K7915-1000STG |  | See 57 inventory | Quick Attach Coupler U48, U55, | q 1
+     K7915 | K7915-1001STG |  | See 57 inventory | Quick Attach Coupler U48, U55, | q 1
+     K7915 | K7915-1002STG |  | See 57 inventory | Quick Attach Coupler U48, U55, | q 1
+K7917 Springville: ours=4 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [9]}
+     K7917 | K7917-23317 |  |  |  | q 1
+     K7917 | K7917-23318 |  |  |  | q 1
+     K7917 | K7917-23319 |  |  |  | q 1
+     K7917 | K7917-23320 |  |  |  | q 1
+K7917 St. George: ours=5 scott_OH={'Werk-Brau': [1], 'Land Pride': [None], 'Kubota': [None]}
+     K7917A | None |  |  | 4358 15787 | q 1
+     K7917A | 2522127 |  |  | 4358 15787 | q 1
+     K7917A | 2522128 |  |  | 4358 15787 | q 1
+     K7917A | 2522130 |  |  | 4358 15787 | q 1
+     K7917A | 2522129 |  |  | 4358 15787 | q 1
+K7918 Sandy: ours=3 scott_OH={'Werk-Brau': [3, 4], 'Land Pride': [None], 'Kubota': [None, None]}
+     K7918 | K7918-2001 |  |  | 18" Trenching Bucket U55, KX05 | q 1
+     K7918 | K7918-2002 |  |  | 18" Trenching Bucket U55, KX05 | q 1
+     K7918 | K7918-2003 |  |  | 18" Trenching Bucket U55, KX05 | q 1
+K7919 Sandy: ours=10 scott_OH={'Werk-Brau': [27], 'Land Pride': [None], 'Kubota': [11, None]}
+     K7919 | K7919-5001 | Order start 6000 | ORDER 172446 12-29-25 | 24'' KX057, U55 | q 1
+     K7919 | K7919-5002 |  | ORDER 172446 12-29-25 | 24'' KX057, U55 | q 1
+     K7919 | K7919-5003 |  | ORDER 172446 12-29-25 | 24'' KX057, U55 | q 1
+     K7919 | K7919-5004 |  | ORDER 172446 12-29-25 | 24'' KX057, U55 | q 1
+     K7919 | K7919-5005 |  | ORDER 172446 12-29-25 | 24'' KX057, U55 | q 1
+     K7919 | K7919-5006 |  | ORDER 172446 12-29-25 | 24'' KX057, U55 | q 1
+     K7919 | K7919-5007 |  | ORDER 172446 12-29-25 | 24'' KX057, U55 | q 1
+     K7919 | K7919-5008 |  | ORDER 172446 12-29-25 | 24'' KX057, U55 | q 1
+     K7919 | K7919-5009 |  | ORDER 172446 12-29-25 | 24'' KX057, U55 | q 1
+     K7919 | K7919-6002 | trade with -5002 | ORDER 172446 12-29-25 | 24'' KX057, U55 | q 1
+K7919 Springville: ours=9 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [11, None]}
+     K7919 | K7919-23326 |  |  | 24" BUCKET | q 1
+     K7919 | K7919-23327 |  |  | 24" BUCKET | q 1
+     K7919 | K7919-23328 |  |  | 24" BUCKET | q 1
+     K7919 | K7919-23329 |  |  | 24" BUCKET | q 1
+     K7919 | K7919-23331 |  |  | 24" BUCKET | q 1
+     K7919 | K7919-23332 |  |  | 24" BUCKET | q 1
+     K7919 | K7919-3000 |  |  | 24" BUCKET | q 1
+     K7919 | K7919-110 |  |  | 24" BUCKET | q 1
+     K7919 | K7919-23330 |  |  | 24" BUCKET | q 1
+K7919 St. George: ours=2 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None, None]}
+     K7919A | 2522195 |  |  | 24" Trenching Bucket | q 1
+     K7919A | 2522196 |  |  | 24" Trenching Bucket | q 1
+K7920 St. George: ours=2 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7920A | 2520824 |  |  | 30" Trenching Bucket | q 1
+     K7920A | 2520823 |  |  | 30" Trenching Bucket | q 1
+K7921 St. George: ours=2 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7921A | 2522215 |  |  |  | q 1
+     K7921A | 2522220 |  |  |  | q 1
+K7924 Sandy: ours=2 scott_OH={'Werk-Brau': [1], 'Land Pride': [None], 'Kubota': [None]}
+     K7924 | K7924-1000 |  | WB order 172605 po# winter order 2026#3 | 48'' grading Bucket w K7878 cu | q 1
+     K7924 | K7924-1001 |  | WB order 172605 po# winter order 2026#3 | 48'' grading Bucket w K7878 cu | q 1
+K7924 Springville: ours=1 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7924 | K7924-1003 |  |  | 48'' grading Bucket w k7878 cu | q 1
+K7937 Sandy: ours=7 scott_OH={'Werk-Brau': [13, 2], 'Kubota': [9]}
+     K7937 | K7937-1009 |  | ORDER 172446 12-29-25 | Curved Thumb Kit U55, KX057, K | q 1
+     K7937 | K7937-1010 |  | ORDER 172446 12-29-25 | Curved Thumb Kit U55, KX057, K | q 1
+     K7937 | K7937-4003 |  | ORDER 172446 12-29-25 | Curved Thumb Kit U55, KX057, K | q 1
+     K7937 | K7937-4004 |  | ORDER 172446 12-29-25 | Curved Thumb Kit U55, KX057, K | q 1
+     K7937 | K7937-4005 |  | ORDER 172446 12-29-25 | Curved Thumb Kit U55, KX057, K | q 1
+     K7937 | K7937-4006 |  | ORDER 172446 12-29-25 | Curved Thumb Kit U55, KX057, K | q 1
+     K7937 | K7937-4007 |  | ORDER 172446 12-29-25 | Curved Thumb Kit U55, KX057, K | q 1
+K7937 Springville: ours=10 scott_OH={'Werk-Brau': [1, None], 'Kubota': [10]}
+     K7937 | K7937B-23309 |  |  | curved Thumb U55, KX057, KX161 | q 1
+     K7937 | K7937B-23310 |  |  | curved Thumb U55, KX057, KX161 | q 1
+     K7937 | K7937B-23311 |  |  | curved Thumb U55, KX057, KX161 | q 1
+     K7937 | K7937B-23312 |  |  | curved Thumb U55, KX057, KX161 | q 1
+     K7937 | K7937B-23313 |  |  | curved Thumb U55, KX057, KX161 | q 1
+     K7937 | K7937B-23314 |  |  | curved Thumb U55, KX057, KX161 | q 1
+     K7937 | K7937B-23315 |  |  | curved Thumb U55, KX057, KX161 | q 1
+     K7937 | K7937B-1005 |  |  | curved Thumb U55, KX057, KX161 | q 1
+     K7937 | K7937B-???? |  |  | curved Thumb U55, KX057, KX161 | q 1
+     K7937 | K7426-23339 |  |  | curved Thumb U55, KX057, KX161 | q 1
+K7937 St. George: ours=3 scott_OH={'Werk-Brau': [2, None], 'Kubota': [3]}
+     K7937B | K7937-1000STG |  |  | Curved Thumb Kit U55, KX057, K | q 1
+     K7937B | K7937-1001STG |  |  | Curved Thumb Kit U55, KX057, K | q 1
+     K7937B | K7937-1002STG |  |  | Curved Thumb Kit U55, KX057, K | q 1
+K7966 Sandy: ours=2 scott_OH={'Werk-Brau': [17], 'Kubota': [1]}
+     K7966 | k7966-3000 |  | WG SN K7966 - 3000 & K7966 - 3001 | KX41, KX18, U17 Quick Attach C | q 1
+     K7966 | K7966-3001 |  | WG SN K7966 - 3000 & K7966 - 3001 | KX41, KX18, U17 Quick Attach C | q 1
+K7966 Springville: ours=8 scott_OH={'Werk-Brau': [6], 'Kubota': [9]}
+     K7966 | K7966-2011 |  |  | KX41, KX18, U17 quick attach c | q 1
+     K7966 | K7966-2013 |  |  | KX41, KX18, U17 quick attach c | q 1
+     K7966 | K7966-23341 |  |  | KX41, KX18, U17 quick attach c | q 1
+     K7966 | K7966-23342 |  |  | KX41, KX18, U17 quick attach c | q 1
+     K7966 | K7966-23343 |  |  | KX41, KX18, U17 quick attach c | q 1
+     K7966 | K7966-23344 |  |  | KX41, KX18, U17 quick attach c | q 1
+     K7966 | K7966-23345 |  |  | KX41, KX18, U17 quick attach c | q 1
+     K7966 | K7966-23346 |  |  | KX41, KX18, U17 quick attach c | q 1
+K7966 St. George: ours=3 scott_OH={'Werk-Brau': [3], 'Kubota': [4]}
+     K7966 | K7966-1000STG | date: 06/25/2026 |  | KX41, KX18, U17 Quick Attach C | q 1
+     K7966 | K7966-1001STG | date: 06/25/2026 |  | KX41, KX18, U17 Quick Attach C | q 1
+     K7966 | K7966-1002STG | date: 06/25/2026 |  | KX41, KX18, U17 Quick Attach C | q 1
+K7967 Sandy: ours=1 scott_OH={'Werk-Brau': [3], 'Land Pride': [None], 'Kubota': [1]}
+     K7967 | K7967-2026107 |  |  | 9'' Trenching Bucket | q 1
+K7967 Springville: ours=1 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [1]}
+     K7967 | K7967-23290 | TRANSFERED TO SANDY |  | 9'' trenching KX18, U27 | q 1
+K7968 Sandy: ours=1 scott_OH={'Werk-Brau': [12], 'Land Pride': [None], 'Kubota': [None]}
+     K7968 | 19764 |  |  | 12'' Trenching  Bucket | q 1
+K7968 Springville: ours=7 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [9]}
+     K7968 | K7968-23300 |  |  | 12'' Bucket | q 1
+     K7968 | K7968-23303 |  |  | 12'' Bucket | q 1
+     K7968 | K7968-23304 |  |  | 12'' Bucket | q 1
+     K7968 | K7968-23305 |  |  | 12'' Bucket | q 1
+     K7968 | K7968-23306 |  |  | 12'' Bucket | q 1
+     K7968 | K7968-23307 |  |  | 12'' Bucket | q 1
+     K7968 | K7968-23308 |  |  | 12'' Bucket | q 1
+K7969 Springville: ours=3 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [4]}
+     K7969 | K7969-3000 |  |  | 16" trenching KX018 , U17 | q 1
+     K7969 | K7969-23292 |  |  | 16" trenching KX018 , U17 | q 1
+     K7969 | K7969-23291 |  |  | 16" trenching KX018 , U17 | q 1
+K7970 Springville: ours=2 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [2]}
+     K7970 | K7970-3000 |  |  | 18'' Bucket | q 1
+     K7970 | K7970-3003 |  |  | 18'' Bucket | q 1
+K7970 St. George: ours=4 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [4]}
+     K7970 | K7970-2004 |  |  | 18'' Trenching Bucket | q 1
+     K7970 | K7970-2005 |  |  | 18'' Trenching Bucket | q 1
+     K7970 | K7970-2006 |  |  | 18'' Trenching Bucket | q 1
+     K7970 | K7970-2007 |  |  | 18'' Trenching Bucket | q 1
+K7975 Sandy: ours=3 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7975 | K7975-1000 |  |  | 9'' | q 1
+     K7975 | K7975-1001 |  |  | 9'' | q 1
+     K7975 | K7975-1002 |  |  | 9'' | q 1
+K7976 Sandy: ours=2 scott_OH={'Werk-Brau': [1], 'Land Pride': [None], 'Kubota': [None]}
+     K7976 | K7976-2002 |  | ORDER 172446 12-29-25 | 12" | q 1
+     K7976 | K7976-2003 |  | ORDER 172446 12-29-25 | 12" | q 1
+K7977 Sandy: ours=6 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7977 | K7977-1000 |  |  | K7977 | q 1
+     K7977 | K7977-1001 |  |  | K7977 | q 1
+     K7977 | K7977-1002 |  |  | K7977 | q 1
+     K7977 | K7977-1003 |  |  | K7977 | q 1
+     K7977 | K7977-1004 |  |  | K7977 | q 1
+     K7977 | K7977-1005 |  |  | K7977 | q 1
+K7978 Sandy: ours=11 scott_OH={'Werk-Brau': [1], 'Land Pride': [None], 'Kubota': [1]}
+     K7978 | K7978-1001 | SN STARTING AT 2000 (4) | ORDER 172446 12-29-25 | 18'' Trenching U27 | q 1
+     K7978 | K7978-2001 |  | ORDER 172446 12-29-25 | 18'' Trenching U27 | q 1
+     K7978 | K7978-2000 |  | ORDER 172446 12-29-25 | 18'' Trenching U27 | q 1
+     K7978 | K7978-2002 |  | ORDER 172446 12-29-25 | 18'' Trenching U27 | q 1
+     K7978 | K7978-2003 |  | ORDER 172446 12-29-25 | 18'' Trenching U27 | q 1
+     K7978 | K7978-3000 |  | ORDER 172446 12-29-25 | 18'' Trenching U27 | q 1
+     K7978 | K7978-3001 |  | ORDER 172446 12-29-25 | 18'' Trenching U27 | q 1
+     K7978 | K7978-3002 |  | ORDER 172446 12-29-25 | 18'' Trenching U27 | q 1
+     K7978 | K7978-3003 |  | ORDER 172446 12-29-25 | 18'' Trenching U27 | q 1
+     K7978 | K7978-3004 |  | ORDER 172446 12-29-25 | 18'' Trenching U27 | q 1
+     K7978 | K7978-3005 |  | ORDER 172446 12-29-25 | 18'' Trenching U27 | q 1
+K7979 Sandy: ours=3 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7979 | K7979-2000 |  |  | 24" Bucket | q 1
+     K7979 | K7979-2001 |  |  | 24" Bucket | q 1
+     K7979 | K7979-2002 |  |  | 24" Bucket | q 1
+K7979 St. George: ours=1 scott_OH={'Werk-Brau': [None], 'Land Pride': [None], 'Kubota': [None]}
+     K7979 | None |  |  | 24'' Grading Bucket. | q 1

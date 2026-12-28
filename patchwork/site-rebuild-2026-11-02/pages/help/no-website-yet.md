@@ -1,0 +1,2 @@
+# /help/no-website-yet — Do I need a website if I'm on Google and Facebook?
+People look you up before they call. A Google listing and a Facebook page help, but you don't control how they look, and they can disappear or change. A simple site gives you one place with your hours, your work, and a button that calls you. Start with one page: who you are, what you do, where you work, how to reach you. That's enough. [Start my site]

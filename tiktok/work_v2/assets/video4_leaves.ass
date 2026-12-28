@@ -1,0 +1,98 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins Black,147,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,8,4,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.28,0:00:00.92,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Okay.
+Dialogue: 0,0:00:00.92,0:00:01.52,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Put the rake
+Dialogue: 0,0:00:01.52,0:00:02.02,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}down.
+Dialogue: 0,0:00:02.02,0:00:02.52,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}We need to talk
+Dialogue: 0,0:00:02.52,0:00:02.95,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}about your
+Dialogue: 0,0:00:02.95,0:00:03.27,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}leaves,
+Dialogue: 0,0:00:03.27,0:00:04.25,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}because I am so
+Dialogue: 0,0:00:04.25,0:00:05.23,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}annoyed.
+Dialogue: 0,0:00:05.23,0:00:05.63,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Like,
+Dialogue: 0,0:00:05.63,0:00:06.84,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}deeply {\c&H0000E6FF&}annoyed{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:06.84,0:00:07.69,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}On {\c&H0000E6FF&}nature's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.69,0:00:08.62,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}behalf.
+Dialogue: 0,0:00:08.62,0:00:09.54,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Here's the thing.
+Dialogue: 0,0:00:09.54,0:00:10.28,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Yard {\c&H0000E6FF&}waste{\c&H00FFFFFF&},
+Dialogue: 0,0:00:10.28,0:00:11.24,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}like {\c&H0000E6FF&}leaves{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.24,0:00:11.71,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}and {\c&H0000E6FF&}grass{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.71,0:00:12.48,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}clippings,
+Dialogue: 0,0:00:12.48,0:00:13.17,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}takes{\c&H00FFFFFF&} up a big
+Dialogue: 0,0:00:13.17,0:00:14.19,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}chunk{\c&H00FFFFFF&} of space in
+Dialogue: 0,0:00:14.19,0:00:15.03,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}landfills.
+Dialogue: 0,0:00:15.03,0:00:15.81,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And {\c&H0000E6FF&}buried{\c&H00FFFFFF&} in a
+Dialogue: 0,0:00:15.81,0:00:16.29,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}landfill,
+Dialogue: 0,0:00:16.29,0:00:16.87,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}without
+Dialogue: 0,0:00:16.87,0:00:17.43,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}oxygen,
+Dialogue: 0,0:00:17.43,0:00:18.43,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}those {\c&H0000E6FF&}leaves{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.43,0:00:19.06,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}break{\c&H00FFFFFF&} down and
+Dialogue: 0,0:00:19.06,0:00:19.53,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}give off
+Dialogue: 0,0:00:19.53,0:00:20.02,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}methane,
+Dialogue: 0,0:00:20.02,0:00:21.11,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}which is a {\c&H0000E6FF&}potent{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.11,0:00:22.37,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}greenhouse{\c&H00FFFFFF&} gas.
+Dialogue: 0,0:00:22.37,0:00:23.03,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}And here's the
+Dialogue: 0,0:00:23.03,0:00:23.98,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}part that really
+Dialogue: 0,0:00:23.98,0:00:24.85,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}gets me.
+Dialogue: 0,0:00:24.85,0:00:25.53,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}That pile of
+Dialogue: 0,0:00:25.53,0:00:26.27,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}leaves?
+Dialogue: 0,0:00:26.27,0:00:27.04,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}It's {\c&H0000E6FF&}somebody's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.04,0:00:27.71,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}house.
+Dialogue: 0,0:00:27.71,0:00:28.51,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Lots of {\c&H0000E6FF&}insects{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.51,0:00:29.28,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}spend the {\c&H0000E6FF&}winter{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.28,0:00:30.11,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}in leaf {\c&H0000E6FF&}litter{\c&H00FFFFFF&},
+Dialogue: 0,0:00:30.11,0:00:31.01,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}including{\c&H00FFFFFF&} some
+Dialogue: 0,0:00:31.01,0:00:31.72,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}butterfly{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:31.72,0:00:32.12,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}moth
+Dialogue: 0,0:00:32.12,0:00:32.98,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}caterpillars,
+Dialogue: 0,0:00:32.98,0:00:33.68,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}and baby
+Dialogue: 0,0:00:33.68,0:00:34.96,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}fireflies.
+Dialogue: 0,0:00:34.96,0:00:35.63,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}You bag the
+Dialogue: 0,0:00:35.63,0:00:36.47,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}leaves?
+Dialogue: 0,0:00:36.47,0:00:37.18,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}You bag the
+Dialogue: 0,0:00:37.18,0:00:37.76,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}bugs.
+Dialogue: 0,0:00:37.76,0:00:38.72,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Rude.
+Dialogue: 0,0:00:38.72,0:00:39.08,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Plus,
+Dialogue: 0,0:00:39.08,0:00:39.84,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}leaves{\c&H00FFFFFF&} break
+Dialogue: 0,0:00:39.84,0:00:40.68,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}down into free
+Dialogue: 0,0:00:40.68,0:00:42.13,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}food for your soil.
+Dialogue: 0,0:00:42.13,0:00:42.87,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}So here's your
+Dialogue: 0,0:00:42.87,0:00:43.60,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}one job.
+Dialogue: 0,0:00:43.60,0:00:44.38,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Leave.
+Dialogue: 0,0:00:44.38,0:00:44.98,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}The.
+Dialogue: 0,0:00:44.98,0:00:45.71,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Leaves.
+Dialogue: 0,0:00:45.71,0:00:46.33,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Rake them into
+Dialogue: 0,0:00:46.33,0:00:46.95,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}your {\c&H0000E6FF&}garden{\c&H00FFFFFF&}
+Dialogue: 0,0:00:46.95,0:00:47.26,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}beds,
+Dialogue: 0,0:00:47.26,0:00:48.03,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}or {\c&H0000E6FF&}under{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:48.03,0:00:48.32,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}trees,
+Dialogue: 0,0:00:48.32,0:00:48.88,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}instead{\c&H00FFFFFF&} of
+Dialogue: 0,0:00:48.88,0:00:49.70,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}bagging{\c&H00FFFFFF&} them.
+Dialogue: 0,0:00:49.70,0:00:50.38,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Or mow over
+Dialogue: 0,0:00:50.38,0:00:50.71,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}them,
+Dialogue: 0,0:00:50.71,0:00:51.39,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}and let them
+Dialogue: 0,0:00:51.39,0:00:52.36,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}mulch{\c&H00FFFFFF&} the lawn.
+Dialogue: 0,0:00:52.36,0:00:53.00,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}That's it.
+Dialogue: 0,0:00:53.00,0:00:53.63,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}That's the {\c&H0000E6FF&}whole{\c&H00FFFFFF&}
+Dialogue: 0,0:00:53.63,0:00:54.01,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}job.
+Dialogue: 0,0:00:54.01,0:00:54.71,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Less work for
+Dialogue: 0,0:00:54.71,0:00:55.18,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}you.
+Dialogue: 0,0:00:55.18,0:00:55.97,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}A cozy {\c&H0000E6FF&}winter{\c&H00FFFFFF&} for
+Dialogue: 0,0:00:55.97,0:00:56.83,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}the bugs.
+Dialogue: 0,0:00:56.83,0:00:57.71,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Honestly?
+Dialogue: 0,0:00:57.71,0:00:58.90,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}Fair {\c&H0000E6FF&}trade{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:58.90,0:00:59.40,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}{\c&H0000E6FF&}Follow{\c&H00FFFFFF&} me,
+Dialogue: 0,0:00:59.40,0:01:00.13,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}because I'm not
+Dialogue: 0,0:01:00.13,0:01:00.63,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}done being mad
+Dialogue: 0,0:01:00.63,0:01:01.37,Cap,,0,0,0,,{\an5\pos(520,1250)\fscx110\fscy110\t(0,80,\fscx100\fscy100)}about this.

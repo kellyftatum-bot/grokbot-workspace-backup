@@ -1,0 +1,821 @@
+{
+  "scout_date": "2026-11-06",
+  "timezone": "America/Denver (UTC-7)",
+  "compared_to": "2026-10-30 Contractor Zone dump in /workspace/cz1030/",
+  "sources": {
+    "advertisements": "GET https://contractorzone.udot.utah.gov/advertisements/projects?section=advertisements",
+    "unofficial_bid_results": "GET https://contractorzone.udot.utah.gov/advertisements/projects?section=unofficial-bid-results",
+    "bid_tabulation_abstracts": "GET https://contractorzone.udot.utah.gov/advertisements/projects?section=bid-tabulation-abstracts",
+    "alt_delivery": "GET https://contractorzone.udot.utah.gov/advertisements/alt_delivery/projects",
+    "project_preview_api": "GET https://contractorzone.udot.utah.gov/control-center/public/project-preview (now returns Google Sites hub URL only)",
+    "plan_holders": "GET /advertisements/plan_holders/list/{uuid}",
+    "overview": "GET /advertisements/ad_projects/project_overview/{uuid}",
+    "details": "GET /advertisements/ad_projects/project_details/{uuid}",
+    "unofficial_pdf": "GET /project-files/download/{uuid}/unofficial-bid-results",
+    "abstract_pdf": "GET /project-files/download/{uuid}/abstract"
+  },
+  "raw_data_dir": "/workspace/cz1106/",
+  "new_or_updated_leads": [
+    {
+      "change_type": "NEW_ADVERTISEMENT",
+      "category_suggestion": "Rentals",
+      "project_name": "SR-30; Various Locations",
+      "project_number": "S-0030(90)76",
+      "project_pin": 21887,
+      "record_uuid": "bdb3d67b-ece2-425b-a058-033ae1786e9b",
+      "location": "Box Elder County / Region 1",
+      "region": "Region 1",
+      "key_dates": {
+        "advertised": "Saturday, October 31, 2026",
+        "bid_opening": "Tuesday, November 17, 2026"
+      },
+      "why_equipment_relevant": "UDOT preservation (low volume) at various SR-30 locations in Box Elder; engineer estimate band Greater than $4M but less than or equal $6M; P+T. Paving/preservation work typically drives compact equipment, rollers, and short-fuse rentals.",
+      "work_category": "Preservation Low Volume",
+      "engineer_estimate_band": "Greater than $4M but less than or equal $6M",
+      "prequal_mandatory": true,
+      "contacts": [
+        {
+          "company": "UDOT",
+          "role": "Project Manager",
+          "status": "Owner-UDOT contact",
+          "person": "PORT, LINCOLN",
+          "phone": "8016201600 (region office; individual direct line not public)",
+          "email": "not public",
+          "address": "UDOT Region 1",
+          "source_url": "https://contractorzone.udot.utah.gov/project/bdb3d67b-ece2-425b-a058-033ae1786e9b"
+        },
+        {
+          "company": "UDOT",
+          "role": "Resident Engineer",
+          "status": "Owner-UDOT contact",
+          "person": "MERRILL, GREG",
+          "phone": "8016201600 (region office; individual direct line not public)",
+          "email": "not public",
+          "address": "UDOT Region 1",
+          "source_url": "https://contractorzone.udot.utah.gov/project/bdb3d67b-ece2-425b-a058-033ae1786e9b"
+        },
+        {
+          "company": "KILGORE COMPANIES, LLC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "4357574942",
+          "email": "not public",
+          "address": "7057 W 2100 S, Salt Lake City, Utah, 84128",
+          "source_url": "https://contractorzone.udot.utah.gov/project/bdb3d67b-ece2-425b-a058-033ae1786e9b"
+        },
+        {
+          "company": "GENEVA ROCK PRODUCTS, INC.",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "8013954454",
+          "email": "not public",
+          "address": "4393 Riverboat Rd, Suite 400, Taylorsville, Utah, 84123",
+          "source_url": "https://contractorzone.udot.utah.gov/project/bdb3d67b-ece2-425b-a058-033ae1786e9b"
+        },
+        {
+          "company": "STAPP CONSTRUCTION, INC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "3853102029",
+          "email": "not public",
+          "address": "840 700 W, North Salt Lake, Utah, 84054",
+          "source_url": "https://contractorzone.udot.utah.gov/project/bdb3d67b-ece2-425b-a058-033ae1786e9b"
+        },
+        {
+          "company": "STAKER & PARSON COS DBA JACK B. PARSON C",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "4352301361",
+          "email": "not public",
+          "address": "2350 S 1900 W, Ogden, Utah, 84401",
+          "source_url": "https://contractorzone.udot.utah.gov/project/bdb3d67b-ece2-425b-a058-033ae1786e9b"
+        },
+        {
+          "company": "GRANITE CONSTRUCTION COMPANY",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "8015266080",
+          "email": "not public",
+          "address": "1000 N Warm Springs Road, Salt Lake City, Utah, 84116",
+          "source_url": "https://contractorzone.udot.utah.gov/project/bdb3d67b-ece2-425b-a058-033ae1786e9b"
+        },
+        {
+          "company": "AAA BARRICADE COMPANY, LLC.,",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "8014277337",
+          "email": "not public",
+          "address": "PO BOX 96, LEHI, Utah, 84043",
+          "source_url": "https://contractorzone.udot.utah.gov/project/bdb3d67b-ece2-425b-a058-033ae1786e9b"
+        },
+        {
+          "company": "B T GALLEGOS CONSTRUCTION COMPANY INC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "8016443478",
+          "email": "not public",
+          "address": "2985 S Hwy 89, PO BOX 598, BRIGHAM CITY, Utah, 84302",
+          "source_url": "https://contractorzone.udot.utah.gov/project/bdb3d67b-ece2-425b-a058-033ae1786e9b"
+        }
+      ],
+      "source_url": "https://contractorzone.udot.utah.gov/project/bdb3d67b-ece2-425b-a058-033ae1786e9b",
+      "notes": "First appeared on Contractor Zone advertisements after Oct 30 scout (advertised Oct 31, 2026). Plan holders as of Nov 6, 2026 pull. Individual emails not listed on CZ plan-holder or details APIs."
+    },
+    {
+      "change_type": "NEW_ADVERTISEMENT_WAS_PREVIEW",
+      "category_suggestion": "Sales",
+      "project_name": "I-15; South Cedar Interchange & Widening",
+      "project_number": "F-I15-2(94)56",
+      "project_pin": 21678,
+      "record_uuid": "7d4e8e4f-0854-4012-9c90-53f4e2ee1dba",
+      "location": "Iron County / Region 4",
+      "region": "Region 4",
+      "key_dates": {
+        "advertised": "Saturday, October 31, 2026",
+        "bid_opening": "Tuesday, November 24, 2026"
+      },
+      "why_equipment_relevant": "Large interchange conversion/widening (Exit 57 SPUI, NB I-15 widening, frontage roads, pedestrian bridge). Engineer estimate band Greater than $60M but less than or equal $80M. Multi-season civil job \u2014 CapEx / fleet sales opportunity for primes and major earthwork/concrete/paving subs.",
+      "work_category": "Upgrade Existing Interchange",
+      "engineer_estimate_band": "Greater than $60M but less than or equal $80M",
+      "prequal_mandatory": true,
+      "contacts": [
+        {
+          "company": "UDOT",
+          "role": "Project Manager",
+          "status": "Owner-UDOT contact",
+          "person": "SQUIRE, DEVIN",
+          "phone": "4358934799 (region office; individual direct line not public)",
+          "email": "not public",
+          "address": "UDOT Region 4",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "UDOT",
+          "role": "Resident Engineer",
+          "status": "Owner-UDOT contact",
+          "person": "WOOD, TYRELL R",
+          "phone": "4358934799 (region office; individual direct line not public)",
+          "email": "not public",
+          "address": "UDOT Region 4",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "SUNCORE CONSTRUCTION AND MATERIALS INC.",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "7752251959",
+          "email": "not public",
+          "address": "3468 N 1150 W, Spanish Fork, Utah, 84660",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "TRIPLE 'B' CONCRETE INC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "4356280635",
+          "email": "not public",
+          "address": "2010 E WASHIINGTON DAM RD, Washington, Utah, 84780",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "WADSWORTH BROTHERS CONSTRUCTION COMPANY, INC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "8015761453",
+          "email": "not public",
+          "address": "1350 Draper Pkwy, Draper, Utah, 84020",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "W. W. CLYDE & CO",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "4354660018",
+          "email": "not public",
+          "address": "869 N 1500 W, Orem, Utah, 84057",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "ALLIANT ENGINEERING, INC.",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "6123844681",
+          "email": "not public",
+          "address": "3300 N Triumph Boulevard, Suite 100, Lehi, Utah, 84043",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "GENEVA PIPE AND PRECAST COMPANY",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "4356736790",
+          "email": "not public",
+          "address": "1465 400 N, Orem, Utah, 84057",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "CACHE VALLEY ELECTRIC COMPANY",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "8016948737",
+          "email": "not public",
+          "address": "1338 Gustin Road, Salt Lake City, Utah, 84104",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "RENEGADE UNDERGROUND, LLC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "8018351118",
+          "email": "not public",
+          "address": "134 W 13490 S, Draper, Utah, 84020",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "PHAZE CONCRETE, INC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "4356569500",
+          "email": "not public",
+          "address": "91 E Canyon Commercial Ave, Cedar City, Utah, 84721",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "INTERSTATE ROCK PRODUCTS, INC.",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "4353752112",
+          "email": "not public",
+          "address": "42 South 850 West, Hurricane, Utah, 84737",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "RALPH L. WADSWORTH CONSTRUCTION COMPANY LLC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "8015531661",
+          "email": "not public",
+          "address": "166 East 14000 South, Suite 200, Draper, Utah, 84020",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "EXPRESS ENVIRONMENTAL SERVICES, LLC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "4358330150",
+          "email": "not public",
+          "address": "3269 Hidden Peak Road, Erda, Utah, 84074",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "TAYLOR MADE FENCING LLC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "4356684835",
+          "email": "not public",
+          "address": "1600 S QUARTERHORSE DR, WASHINGTON, Utah, 84780",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "AMERICAN CIVIL CONSTRUCTORS WEST COAST LLC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "7077468028",
+          "email": "not public",
+          "address": "2990 Bay Vista Court Suite D, Benicia, California, 94510",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "FERGUSON WATERWORKS",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "4357678179",
+          "email": "not public",
+          "address": "1087 E Commerce Dr, St. George, Utah, 84790",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "PRECISION STUD WELDING AND INSTALLATION INC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "9493915200",
+          "email": "not public",
+          "address": "27068 La Paz Rd., Suite 530, Aliso Viejo, California, 92656",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "AMERICOM TECHNOLOGY, LLC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "8017127578",
+          "email": "not public",
+          "address": "5305 W 2400 S, West Valley City, Utah, 84120",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "SPECIALIZED COMMUNICATION SERVICES LLC",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "6023165238",
+          "email": "not public",
+          "address": "1743 E Washington Dam Rd, Washington, Utah, 84780",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        },
+        {
+          "company": "JP EXCAVATING, INC.",
+          "role": "Contractor / supplier (plan holder list)",
+          "status": "Plan holder",
+          "person": "not public",
+          "phone": "4356561133",
+          "email": "not public",
+          "address": "4102 South 1440 East Circle, St. George, Utah, 84790",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba"
+        }
+      ],
+      "source_url": "https://contractorzone.udot.utah.gov/project/7d4e8e4f-0854-4012-9c90-53f4e2ee1dba",
+      "preview_url": "https://sites.google.com/utah.gov/pin21678projectpreview/home",
+      "notes": "Previously only on Project Preview (PIN 21678). Now actively advertised as of Oct 31, 2026 with bid opening Nov 24, 2026. 19 plan holders on Nov 6 pull. P+T; electronic certified payroll required."
+    },
+    {
+      "change_type": "NEW_UNOFFICIAL_BID_RESULTS",
+      "category_suggestion": "Rentals",
+      "project_name": "SR-56 over UPRR Bridge Deck Preservation",
+      "project_number": "S-0056(24)9",
+      "project_pin": 20778,
+      "record_uuid": "058253e2-4753-43d2-abd6-7bd8ca8dcf97",
+      "location": "Iron County / Region 4",
+      "region": "Region 4",
+      "key_dates": {
+        "bid_opening": "November 05, 2026 2:00 PM MT",
+        "advertised": "from prior ads list (was open as of Oct 30)"
+      },
+      "why_equipment_relevant": "Bridge deck preservation over UPRR; small dollar job (engineer estimate P+T $304,800). Peak short-duration work for apparent low \u2014 rental-oriented.",
+      "unofficial_results": {
+        "label": "UNOFFICIAL",
+        "engineers_estimate_P_T": 304800.0,
+        "apparent_low_bidder": "COLDWATER GROUP, INC.",
+        "apparent_low_P_T": 163467.5,
+        "other_bidders_P_T": [
+          {
+            "company": "GERBER CONSTRUCTION, INC.",
+            "P_T": 195460.0
+          },
+          {
+            "company": "WHITAKER CONSTRUCTION COMPANY INC.",
+            "P_T": 231240.0
+          },
+          {
+            "company": "THE TRUESDELL CORPORATION",
+            "P_T": 254218.0
+          },
+          {
+            "company": "STAPP CONSTRUCTION, INC",
+            "P_T": 296596.0
+          }
+        ],
+        "report_generated": "11/05/2026 2:21 PM MT",
+        "source_file": "cz1106/r_058253e2-4753-43d2-abd6-7bd8ca8dcf97.pdf"
+      },
+      "contacts": [
+        {
+          "company": "COLDWATER GROUP, INC.",
+          "role": "Bidder",
+          "status": "Apparent low bidder",
+          "person": "not public",
+          "phone": "not public",
+          "email": "not public",
+          "address": "not public",
+          "source_url": "https://contractorzone.udot.utah.gov/project/058253e2-4753-43d2-abd6-7bd8ca8dcf97"
+        }
+      ],
+      "source_url": "https://contractorzone.udot.utah.gov/project/058253e2-4753-43d2-abd6-7bd8ca8dcf97",
+      "notes": "Moved from open advertisements (Oct 30) to unofficial-bid-results. Bid tabulation abstract file not yet present on CZ. Award not confirmed."
+    },
+    {
+      "change_type": "NEW_UNOFFICIAL_BID_RESULTS",
+      "category_suggestion": "Rentals",
+      "project_name": "SR-87 Box Culvert Replacement",
+      "project_number": "S-0087(16)38",
+      "project_pin": 20615,
+      "record_uuid": "7a959323-c4ce-41be-9ffb-e128e5496eac",
+      "location": "Duchesne County / Region 3",
+      "region": "Region 3",
+      "key_dates": {
+        "bid_opening": "November 05, 2026 2:00 PM MT"
+      },
+      "why_equipment_relevant": "Box culvert replacement \u2014 excavators, compaction, temporary traffic control. Engineer estimate P+T $1,127,061.60. Short civil package; rental demand for apparent low.",
+      "unofficial_results": {
+        "label": "UNOFFICIAL",
+        "engineers_estimate_P_T": 1127061.6,
+        "apparent_low_bidder": "PRONGHORN CONSTRUCTION INC",
+        "apparent_low_P_T": 782619.0,
+        "other_bidders_P_T": [
+          {
+            "company": "NEWMAN CONSTRUCTION INC",
+            "P_T": 869869.0
+          },
+          {
+            "company": "SKYVIEW EXCAVATION AND GRADING, INC.",
+            "P_T": 884631.0
+          },
+          {
+            "company": "B H, INC. DBA BHI",
+            "P_T": 885009.9
+          },
+          {
+            "company": "STAPP CONSTRUCTION, INC",
+            "P_T": 888747.8
+          },
+          {
+            "company": "ACME CONSTRUCTION INC",
+            "P_T": 1152315.05
+          },
+          {
+            "company": "BECK CONSTRUCTION & EXCAVATION INC",
+            "P_T": 1274224.5
+          },
+          {
+            "company": "STAKER & PARSON COS DBA BURDICK MATERIALS",
+            "P_T": 1657634.0
+          },
+          {
+            "company": "WARDELL BROTHERS CONSTRUCTION INC",
+            "P_T": 1704501.1
+          },
+          {
+            "company": "VANCON, INC",
+            "P_T": 1787720.0
+          }
+        ],
+        "report_generated": "11/05/2026 2:19 PM MT",
+        "source_file": "cz1106/r_7a959323-c4ce-41be-9ffb-e128e5496eac.pdf"
+      },
+      "contacts": [
+        {
+          "company": "PRONGHORN CONSTRUCTION INC",
+          "role": "Bidder",
+          "status": "Apparent low bidder",
+          "person": "not public",
+          "phone": "not public",
+          "email": "not public",
+          "address": "not public",
+          "source_url": "https://contractorzone.udot.utah.gov/project/7a959323-c4ce-41be-9ffb-e128e5496eac"
+        }
+      ],
+      "source_url": "https://contractorzone.udot.utah.gov/project/7a959323-c4ce-41be-9ffb-e128e5496eac",
+      "notes": "NEW unofficial results since Oct 30. Abstract file not present. Award not confirmed."
+    },
+    {
+      "change_type": "NEW_UNOFFICIAL_BID_RESULTS",
+      "category_suggestion": "Rentals",
+      "project_name": "BFP: US-89 over Clear Creek, 0D 764",
+      "project_number": "F-0089(618)190",
+      "project_pin": 21974,
+      "record_uuid": "e2e796da-22c9-4a09-83ce-07a974393825",
+      "location": "Sevier County / Region 4",
+      "region": "Region 4",
+      "key_dates": {
+        "bid_opening": "November 03, 2026 2:00 PM MT"
+      },
+      "why_equipment_relevant": "Bridge rehabilitation/replacement over Clear Creek. Engineer estimate P+T $3,143,213.55. Bridge/civil package for apparent low \u2014 excavators, cranes, compact equipment.",
+      "unofficial_results": {
+        "label": "UNOFFICIAL (also Abstract of Bids posted)",
+        "engineers_estimate_P_T": 3143213.55,
+        "engineers_estimate_P": 2899863.55,
+        "apparent_low_bidder": "PRONGHORN CONSTRUCTION INC",
+        "apparent_low_P": 2946073.56,
+        "apparent_low_P_T": 3173723.56,
+        "other_bidders_P_T": [
+          {
+            "company": "W. W. CLYDE & CO",
+            "P_T": 3273849.6
+          },
+          {
+            "company": "WADSWORTH BROTHERS CONSTRUCTION COMPANY, INC",
+            "P_T": 3280839.11
+          },
+          {
+            "company": "HARWARD & REES",
+            "P_T": 3677702.6
+          },
+          {
+            "company": "MC CONTRACTORS INC",
+            "P_T": 3910660.26
+          },
+          {
+            "company": "STAPP CONSTRUCTION, INC",
+            "P_T": 3938025.7
+          },
+          {
+            "company": "PHAZE CONCRETE, INC",
+            "P_T": 4277552.09
+          }
+        ],
+        "report_generated_unofficial": "11/03/2026 2:34 PM MT",
+        "source_file_unofficial": "cz1106/r_e2e796da-22c9-4a09-83ce-07a974393825.pdf",
+        "source_file_abstract": "cz1106/abs_e2e796da-22c9-4a09-83ce-07a974393825.pdf"
+      },
+      "contacts": [
+        {
+          "company": "PRONGHORN CONSTRUCTION INC",
+          "role": "Bidder",
+          "status": "Apparent low bidder",
+          "person": "not public",
+          "phone": "not public",
+          "email": "not public",
+          "address": "not public",
+          "source_url": "https://contractorzone.udot.utah.gov/project/e2e796da-22c9-4a09-83ce-07a974393825"
+        }
+      ],
+      "source_url": "https://contractorzone.udot.utah.gov/project/e2e796da-22c9-4a09-83ce-07a974393825",
+      "notes": "NEW since Oct 30. Abstract of Bids also present; note on abstract: award consideration includes base plus time. Award not confirmed."
+    },
+    {
+      "change_type": "NEW_UNOFFICIAL_BID_RESULTS",
+      "category_suggestion": "Rentals",
+      "project_name": "BFP: Taylorsville City Bridge Replacement 035218F",
+      "project_number": "F-LC35(338)",
+      "project_pin": 21297,
+      "record_uuid": "8a6580bc-1db4-4493-a802-86a3f55927ed",
+      "location": "Salt Lake County / Region 2",
+      "region": "Region 2",
+      "key_dates": {
+        "bid_opening": "November 03, 2026 2:00 PM MT"
+      },
+      "why_equipment_relevant": "Local bridge replacement in Taylorsville. Engineer estimate P+T $974,456.46. Bridge/demo/earthwork package \u2014 rental-oriented for apparent low.",
+      "unofficial_results": {
+        "label": "UNOFFICIAL",
+        "engineers_estimate_P_T": 974456.46,
+        "apparent_low_bidder": "WHITAKER CONSTRUCTION COMPANY INC.",
+        "apparent_low_P_T": 849075.2,
+        "other_bidders_P_T": [
+          {
+            "company": "NEWMAN CONSTRUCTION INC",
+            "P_T": 859859.0
+          },
+          {
+            "company": "ACME CONSTRUCTION INC",
+            "P_T": 940879.05
+          },
+          {
+            "company": "STAPP CONSTRUCTION, INC",
+            "P_T": 1020299.45
+          },
+          {
+            "company": "GERBER CONSTRUCTION, INC.",
+            "P_T": 1060311.0
+          },
+          {
+            "company": "MC CONTRACTORS INC",
+            "P_T": 1071326.18
+          },
+          {
+            "company": "COLDWATER GROUP, INC.",
+            "P_T": 1117401.05
+          },
+          {
+            "company": "BECK CONSTRUCTION & EXCAVATION INC",
+            "P_T": 1196681.0
+          },
+          {
+            "company": "J. LYNE ROBERTS & SONS INC.",
+            "P_T": 1228303.8
+          },
+          {
+            "company": "VANCON, INC",
+            "P_T": 1479000.0
+          }
+        ],
+        "report_generated": "11/03/2026 2:32 PM MT",
+        "source_file": "cz1106/r_8a6580bc-1db4-4493-a802-86a3f55927ed.pdf"
+      },
+      "contacts": [
+        {
+          "company": "WHITAKER CONSTRUCTION COMPANY INC.",
+          "role": "Bidder",
+          "status": "Apparent low bidder",
+          "person": "not public",
+          "phone": "not public",
+          "email": "not public",
+          "address": "not public",
+          "source_url": "https://contractorzone.udot.utah.gov/project/8a6580bc-1db4-4493-a802-86a3f55927ed"
+        }
+      ],
+      "source_url": "https://contractorzone.udot.utah.gov/project/8a6580bc-1db4-4493-a802-86a3f55927ed",
+      "notes": "NEW unofficial results since Oct 30. Abstract file not present. Award not confirmed. Header does NOT show funding-approval withhold."
+    },
+    {
+      "change_type": "NEW_UNOFFICIAL_BID_RESULTS_NAMES_WITHHELD",
+      "category_suggestion": "Rentals",
+      "project_name": "BFP: 2200 W Bridge Replacement (035085F)",
+      "project_number": "F-2085(1)6",
+      "project_pin": 21732,
+      "record_uuid": "4eeb5e6a-9ce6-45a2-beb2-1ba8f878926b",
+      "location": "Salt Lake County / Region 2",
+      "region": "Region 2",
+      "key_dates": {
+        "bid_opening": "November 03, 2026 2:00 PM MT"
+      },
+      "why_equipment_relevant": "Bridge replacement on 2200 W (Salt Lake). Bids opened; tied to local/PM funding approval before names publish. Equipment relevance once apparent low is public.",
+      "unofficial_results": {
+        "label": "UNOFFICIAL \u2014 bidder names and usable totals NOT PUBLIC",
+        "header_on_pdf": "NEED PM AND LOCAL GOVERNMENT FUNDING APPROVAL",
+        "bidders_shown_as": "redacted hex codes (10 entries)",
+        "report_generated": "11/03/2026 2:27 PM MT",
+        "source_file": "cz1106/r_4eeb5e6a-9ce6-45a2-beb2-1ba8f878926b.pdf",
+        "abstract_file_present": false
+      },
+      "contacts": [],
+      "source_url": "https://contractorzone.udot.utah.gov/project/4eeb5e6a-9ce6-45a2-beb2-1ba8f878926b",
+      "notes": "NEW since Oct 30 that results file exists, but contractor names/amounts remain withheld (same pattern as Ephraim/Brush Wellman on Oct 30 unofficial sheet). Do not invent bidders."
+    },
+    {
+      "change_type": "UPDATED_BIDDER_NAMES_NOW_PUBLIC",
+      "category_suggestion": "Rentals",
+      "project_name": "Ephraim Rd Safety & Economic Development Phase 2",
+      "project_number": "F-0089(631)262",
+      "project_pin": 22453,
+      "record_uuid": "46718c66-ae54-42a1-bca9-4b569090b9a7",
+      "location": "Sanpete County / Region 4",
+      "region": "Region 4",
+      "key_dates": {
+        "bid_opening": "October 27, 2026 2:00 PM MT",
+        "abstract_report_generated": "11/05/2026 1:42 PM MT"
+      },
+      "why_equipment_relevant": "Intersection modification / roadway safety & economic development Phase 2. Apparent low now identifiable \u2014 earthwork, utilities, paving package.",
+      "unofficial_results": {
+        "label": "Abstract of Bids (names previously withheld on unofficial sheet as of Oct 30)",
+        "engineers_estimate_P": 1765464.3,
+        "apparent_low_bidder": "SUNCORE CONSTRUCTION AND MATERIALS INC.",
+        "apparent_low_P": 1297906.0,
+        "apparent_low_A_plus_B_award_consideration": 1453336.0,
+        "note": "Award consideration = A (base price) + B (time). Suncore A+B $1,453,336.00 vs engineer A+B $1,906,764.30.",
+        "other_bidders_P_in_abstract_order": [
+          {
+            "company": "BENNETT PAVING & CONSTRUCTION, INC.",
+            "P": 1341277.3,
+            "A_plus_B": 1491997.3
+          },
+          {
+            "company": "MC CONTRACTORS INC",
+            "P": 1354969.66,
+            "A_plus_B": 1499409.66
+          },
+          {
+            "company": "PRONGHORN CONSTRUCTION INC",
+            "P": 1400107.06,
+            "A_plus_B": 1517857.06
+          },
+          {
+            "company": "CONDIE CONSTRUCTION CO., LLC",
+            "P": 1429885.27,
+            "A_plus_B": 1563335.27
+          },
+          {
+            "company": "NEWMAN CONSTRUCTION INC",
+            "P": 1495882.75,
+            "A_plus_B": 1605782.75
+          },
+          {
+            "company": "B H, INC. DBA BHI",
+            "P": 1548152.2,
+            "A_plus_B": 1689452.2
+          },
+          {
+            "company": "STAKER & PARSON COS DBA HALES SAND & G",
+            "P": 1570282.55,
+            "A_plus_B": 1695882.55
+          },
+          {
+            "company": "LANDMARK EXCAVATING INC",
+            "P": 1579492.26,
+            "A_plus_B": 1720792.26
+          },
+          {
+            "company": "SKYVIEW EXCAVATION AND GRADING, INC.",
+            "P": 1620035.25,
+            "A_plus_B": 1792735.25
+          },
+          {
+            "company": "TNT GENERAL CONTRACTORS LLC",
+            "P": 1983843.57
+          },
+          {
+            "company": "STAPP CONSTRUCTION, INC",
+            "P": 2047440.66
+          },
+          {
+            "company": "ALLRED CONSTRUCTION LLC",
+            "P": 2157046.0,
+            "A_plus_B": 2329746.0
+          },
+          {
+            "company": "BECK CONSTRUCTION & EXCAVATION INC",
+            "P": 2456823.98,
+            "A_plus_B": 2613823.98
+          }
+        ],
+        "source_file_abstract": "cz1106/abs_46718c66-ae54-42a1-bca9-4b569090b9a7.pdf",
+        "unofficial_pdf_still_redacted": true
+      },
+      "contacts": [
+        {
+          "company": "SUNCORE CONSTRUCTION AND MATERIALS INC.",
+          "role": "Bidder",
+          "status": "Apparent low bidder",
+          "person": "not public",
+          "phone": "not public",
+          "email": "not public",
+          "address": "not public",
+          "source_url": "https://contractorzone.udot.utah.gov/project/46718c66-ae54-42a1-bca9-4b569090b9a7"
+        }
+      ],
+      "source_url": "https://contractorzone.udot.utah.gov/project/46718c66-ae54-42a1-bca9-4b569090b9a7",
+      "notes": "MATERIAL UPDATE vs Oct 30: Oct 30 unofficial PDF showed only hex codes under NEED PM AND LOCAL GOVERNMENT FUNDING APPROVAL. Bid tabulation abstract posted (report generated Nov 5, 2026) now lists company names and amounts. Award still not confirmed (abstract note: award consideration includes base plus time)."
+    }
+  ],
+  "checked_nothing_material_new": [
+    {
+      "project": "Brush Wellman Road/Utah SR-174 Improvements, PH I",
+      "pin": 21957,
+      "uuid": "1b6a8026-16a2-4710-b040-0739a852fda0",
+      "note": "Unofficial PDF still shows redacted hex bidder codes under NEED PM AND LOCAL GOVERNMENT FUNDING APPROVAL; abstract file still not present. No material change vs Oct 30."
+    },
+    {
+      "project": "SR-154; Bangerter Aqueduct Relocation CM/GC S-0154(111)17",
+      "pin": 23776,
+      "uuid": "5a0f7715-9f23-4210-a0a7-2c7cc9a50dbb",
+      "note": "Alt-delivery still RFP; due_date null; notes still \"CMGC Solicitation has been posted.\"; last CZ update 2026-10-26. Bonfire 259781 page blocked by Cloudflare from this host \u2014 no independent Bonfire confirmation of change. No material CZ change vs Oct 30."
+    },
+    {
+      "project": "I-80; Surplus Canal to I-15",
+      "pin": 20839,
+      "uuid": "8bc47ea5-e716-4a32-a1ad-4a590694446c",
+      "note": "Still advertised; bid opening still Nov 10, 2026. 16 plan holders on Nov 6 (was 11 on Oct 23 dump). No bid-date move or results. Not re-reported as a lead."
+    },
+    {
+      "project": "Hanksville Safe Routes to School FY26",
+      "pin": 22677,
+      "uuid": "8907ab80-11ae-46a1-a108-03b0d851647c",
+      "note": "Still advertised; bid opening still Nov 10, 2026. 7 plan holders. No material milestone."
+    },
+    {
+      "project": "UTN: Moab Cyn Pathway, Extension to Raptor St Prk",
+      "pin": 21904,
+      "uuid": "6d4a29d8-2302-4e0c-8950-e0ad1e0894d4",
+      "note": "Still advertised; bid opening still Nov 10, 2026. 29 plan holders (was 20 on Oct 23). No bid-date move/results."
+    },
+    {
+      "project": "I-15; 7200 S to 5300 S",
+      "pin": 21663,
+      "uuid": "2eb51dff-606c-474e-bbd9-945187a002c7",
+      "note": "Still advertised; bid opening still Nov 17, 2026 (as reported Oct 30). Plan holders 19 (added AAA BARRICADE vs Oct 30 list of 18). No material milestone beyond one added plan holder."
+    },
+    {
+      "project": "Alt-delivery list (FrontRunner 2X, SR-153, Santaquin-Payson, Farmington-SLC, etc.)",
+      "note": "Identical 12 projects vs Oct 30 alt.json; no phase/due_date changes detected."
+    },
+    {
+      "project": "Prior Oct 29 unofficial cluster (SR-73 Holbrook, SR-10 TSJ, I-70 Staker/Hales, SR-224 Stacy and Witbeck)",
+      "note": "Still on unofficial-bid-results; no new award confirmation found on CZ this run."
+    }
+  ],
+  "counts": {
+    "new_or_updated_leads": 8,
+    "open_advertisements_now": 6,
+    "unofficial_results_listed": 51
+  },
+  "caveats": [
+    "All bid amounts from unofficial results or Abstract of Bids are UNCONFIRMED awards unless UDOT posts an official award.",
+    "Plan holder \u2260 bidder. Plan-holder lists change daily.",
+    "Person-level phone/email for contractors and UDOT PM/RE individual lines are not public on these CZ endpoints; region office numbers are listed where present on project details.",
+    "Never invent contacts or amounts; fields marked not public were missing from CZ.",
+    "Bonfire opportunity page for SR-154 returned Cloudflare challenge from this host.",
+    "www.udot.utah.gov root redirected; no separate award bulletin scraped this run beyond CZ."
+  ]
+}

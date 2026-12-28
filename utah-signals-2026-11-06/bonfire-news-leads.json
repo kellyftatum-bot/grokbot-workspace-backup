@@ -1,0 +1,266 @@
+{
+  "scout_date": "2026-11-06",
+  "timezone": "America/Denver",
+  "scope": "Bonfire/U3P + local/trade news + city/county notices since ~Oct 26/30",
+  "bonfire_note": "utah.bonfirehub.com open-opportunities portal is JS-rendered; direct scrape failed (spinner/HTML shell only). Leads below verified via Utah Public Notice, orem.gov, GovTribe aggregators citing Bonfire, and official bid packets.",
+  "leads": [
+    {
+      "category": "Rentals",
+      "project": "City of Orem \u2014 2027 Phase III Water Replacement Project",
+      "location": "Orem, UT \u2014 Location 1: Business Park Drive and connecting offshoot roads; Location 2: 680 South (1200 West to end) and 1020 West (680 South to 600 South)",
+      "key_dates": "Docs available Oct 22, 2026; mandatory pre-bid Nov 4, 2026 3:00 PM (Ponderosa Conference Room, 56 N State St); bids due Nov 19, 2026 3:00 PM MT via Bonfire or sealed to City Engineer",
+      "why_equipment": "Large waterline replacement (~3,560 LF of 12-in, ~6,300 LF of 8-in, ~600 LF of 6-in C900; 56 new services; 33 new hydrants) plus roadway/utility restoration \u2014 trench excavation, compaction, loaders, compact excavators.",
+      "contacts": [
+        {
+          "company": "City of Orem Engineering Division",
+          "role": "Owner / Project Manager",
+          "status": "Owner-UDOT contact",
+          "person": "Tacoma Parkinson",
+          "phone": "801-229-7314",
+          "email": "gtparkinson@orem.gov",
+          "address": "56 North State Street, Orem, UT 84057"
+        },
+        {
+          "company": "City of Orem Engineering Division",
+          "role": "City Engineer (bid receipt)",
+          "status": "Owner-UDOT contact",
+          "person": "Taggart Bowen",
+          "phone": "not public",
+          "email": "not public",
+          "address": "56 North State Street, Orem, UT 84057"
+        }
+      ],
+      "source_url": "https://orem.gov/bid-advertisement-2027-phase-iii-water-replacement-project/",
+      "notes": "Also on U3P/Bonfire (search City of Orem). Free docs on Bonfire; $20 for hard-copy plans. Strong Kubota rental fit. Beehive Bid Report (Nov 2) flagged ~10k LF waterline."
+    },
+    {
+      "category": "Rentals",
+      "project": "West Haven City \u2014 1800 S / 2100 S Utility and Sidewalk Improvements",
+      "location": "West Haven, UT (work per plans; City Hall receipt at 4150 S 3900 W)",
+      "key_dates": "Advertised ~Oct 27\u201328, 2026; questions due Nov 4, 2026 5:00 PM; bids due Nov 10, 2026 2:00 PM local; public opening at bid deadline; no pre-bid conference",
+      "why_equipment": "Buried flood irrigation system, two 5'x16' box culverts, curb/gutter/sidewalk, associated storm drain \u2014 excavation, grading, compactors, excavators.",
+      "contacts": [
+        {
+          "company": "Gardner Engineering",
+          "role": "Issuing Office / Project Engineer",
+          "status": "Confirmed",
+          "person": "Jeff Holley (also Ryan Christensen named)",
+          "phone": "801-476-0202",
+          "email": "jeff@gecivil.com",
+          "address": "1580 W 2100 S, West Haven, UT 84401"
+        },
+        {
+          "company": "West Haven City",
+          "role": "City contact (ADA/notice)",
+          "status": "Owner-UDOT contact",
+          "person": "Emily Green",
+          "phone": "801-731-4519",
+          "email": "emilyg@westhavenut.gov",
+          "address": "4150 S 3900 W, West Haven, UT 84401"
+        }
+      ],
+      "source_url": "https://www.utah.gov/pmn/sitemap/notice/1118577.html",
+      "notes": "PDF bidding docs by email request to jeff@gecivil.com on/after Oct 28, 2026. ConstructConnect listed ~$1.5M estimate (aggregator \u2014 treat as unverified vs city notice)."
+    },
+    {
+      "category": "Rentals",
+      "project": "Clinton City \u2014 2026 Water Line Replacement Project",
+      "location": "Clinton, UT (bids at Public Works Shop, 1711 W 1740 N)",
+      "key_dates": "Docs on QuestCDN #10294560 from Oct 16, 2026; pre-bid Nov 3, 2026 1:00 PM (suggested, not mandatory); bids due Nov 17, 2026 11:00 AM local; hand-deliver only to Public Works Shop",
+      "why_equipment": "~4,000 ft of 8\u201312 in PVC water line, PRV vault, temporary asphalt patching (base + additive schedules) \u2014 trenchers/excavators, compaction, asphalt equipment demand.",
+      "contacts": [
+        {
+          "company": "Clinton City Corporation",
+          "role": "Owner contact (public notice)",
+          "status": "Owner-UDOT contact",
+          "person": "Lisa Titensor",
+          "phone": "not public",
+          "email": "ltitensor@clintoncity.com",
+          "address": "1711 W 1740 N, Clinton, UT 84015"
+        }
+      ],
+      "source_url": "https://www.utah.gov/pmn/sitemap/notice/1116747.html",
+      "notes": "Partially EPA-funded; DBE/MBE/WBE encouraged. Schedule A substantial completion Apr 15, 2027; Schedules B/C by Jun 1, 2027. Quest Number 10294560."
+    },
+    {
+      "category": "Rentals",
+      "project": "Lehi City \u2014 Willow Park Utility Extension (RFB Lehi 2026-10)",
+      "location": "Willow Park roadway, ~2998 West 300 North, Lehi, UT 84043 (Utah County)",
+      "key_dates": "Posted ~Nov 3, 2026 on Bonfire; questions due Nov 12, 2026; RFB text bids due Nov 16, 2026 5:00 PM MST (portal metadata also shows Nov 17 \u2014 confirm on Bonfire); work may start no sooner than Dec 9, 2026; complete by Apr 1, 2027",
+      "why_equipment": "~850 LF 8-in water, ~395 LF 8-in sewer, dewatering, asphalt remove/replace \u2014 compact excavators, trenchers, compaction, skid steers.",
+      "contacts": [
+        {
+          "company": "Lehi City Water Department",
+          "role": "Project questions",
+          "status": "Owner-UDOT contact",
+          "person": "Greg Allred, Water Department Manager",
+          "phone": "385-201-2425",
+          "email": "gallred@lehi-ut.gov",
+          "address": "not public"
+        },
+        {
+          "company": "Lehi City",
+          "role": "Submittal/contract questions",
+          "status": "Owner-UDOT contact",
+          "person": "Ben Maxfield, Management Analyst",
+          "phone": "385-201-2526",
+          "email": "bmaxfield@lehi-ut.gov",
+          "address": "not public"
+        }
+      ],
+      "source_url": "https://govtribe.com/opportunity/state-local-contract-opportunity/lehi-city-willow-park-utility-extension-rfb-lehi202610",
+      "notes": "Submit via utah.bonfirehub.com. No bid bond; P&P bonds 100% if awarded. Due-date discrepancy Nov 16 vs Nov 17 \u2014 verify official Bonfire closing time before calling."
+    },
+    {
+      "category": "Rentals",
+      "project": "Salt Lake City \u2014 Public Way Concrete Replacement 2027 (Job RDW26075)",
+      "location": "Salt Lake City public way (citywide locations per contract docs)",
+      "key_dates": "Notice posted Oct 27, 2026; pre-bid Nov 10, 2026 10:00 AM via Microsoft Teams (highly encouraged); bids due Nov 18, 2026 2:00 PM local via Bonfire / mail / hand delivery to City Engineer; public opening ~2:05 PM via Teams",
+      "why_equipment": "Concrete flatwork, curb/gutter, drive approaches, asphaltic tie-ins; some mud jacking/grinding/scarifying; possible tree/stump removal \u2014 compact equipment, skid steers, saws, small excavators.",
+      "contacts": [
+        {
+          "company": "Salt Lake City Engineer\u2019s Office",
+          "role": "Engineering contact",
+          "status": "Owner-UDOT contact",
+          "person": "Felafoai (Fel) Fano",
+          "phone": "801-535-6210",
+          "email": "felafoai.fano@slc.gov",
+          "address": "349 South 200 East, Suite 600, Salt Lake City, UT 84111"
+        }
+      ],
+      "source_url": "https://www.utah.gov/pmn/sitemap/notice/1118575.html",
+      "notes": "Docs free on Bonfire U3P. Value-based procurement (work-environment factors). Publication dates Nov 1, 8, 15, 2026."
+    },
+    {
+      "category": "Rentals",
+      "project": "SLC CRA \u2014 Peacock Blocks Demolition (841\u2013865 W. 400 South)",
+      "location": "841\u2013865 W. 400 South, Salt Lake City, UT",
+      "key_dates": "Mandatory pre-bid Oct 19, 2026 2:00 PM on site; questions due Oct 27, 2026 5:00 PM; bids due Nov 4, 2026 5:00 PM; public opening Nov 4, 2026 5:30 PM; anticipated award notification Nov 6, 2026",
+      "why_equipment": "Demo six-plex + three SFR + outbuildings to natural grade; remove foundations/utilities; structural backfill/compaction; loaders, excavators, dump trucks, compactors.",
+      "contacts": [
+        {
+          "company": "Salt Lake City Community Reinvestment Agency",
+          "role": "Project Manager",
+          "status": "Owner-UDOT contact",
+          "person": "Taylee Foulger",
+          "phone": "not public",
+          "email": "Taylee.foulger@slc.gov",
+          "address": "841\u2013865 W. 400 South, Salt Lake City, UT"
+        }
+      ],
+      "source_url": "https://govtribe.com/opportunity/state-local-contract-opportunity/peacock-blocks-demolition-slccrapeacockblocksdemolition",
+      "notes": "Official IFB packet confirms award anticipated Nov 6, 2026. As of this scout, winning bidder/amount not found in public sources \u2014 call CRA for results. Hazmat abatement already done (excluded). Portal posting closed after Nov 4/5."
+    },
+    {
+      "category": "Rentals",
+      "project": "Draper City \u2014 South Mountain Golf Course Repairs and Improvements (CIP 26-09)",
+      "location": "South Mountain Golf Course, Draper, UT",
+      "key_dates": "Posted ~Oct 9, 2026; mandatory pre-bid Oct 15, 2026; questions due Nov 4, 2026; bids due Nov 5, 2026 9:00 PM MT (CLOSED); 90 calendar days after NTP; golf course stays open",
+      "why_equipment": "Storm-drain repairs, access road to basin, excavation/embankment, drainage structures/pipe, concrete paths, untreated base, erosion control \u2014 excavators, compactors, loaders.",
+      "contacts": [
+        {
+          "company": "Draper City",
+          "role": "Contact",
+          "status": "Owner-UDOT contact",
+          "person": "Eric Lundell",
+          "phone": "801-576-6365",
+          "email": "eric.lundell@draperutah.gov",
+          "address": "not public"
+        }
+      ],
+      "source_url": "https://bidscopeai.com/opportunities/99c49f91-c58d-42c1-b89f-4140769e4a34",
+      "notes": "Bid closed yesterday (Nov 5). Award/apparent low not public in this scout \u2014 check Draper / U3P for results. Distinct from Brigham City Eagle Mountain Golf Course Drainage."
+    },
+    {
+      "category": "Sales",
+      "project": "Iron County School District \u2014 New South Elementary School CM/GC (DF-1026CMGC-112)",
+      "location": "Cedar City, UT (Iron County) \u2014 new ~82,613 sf elementary per Naylor Wentworth Lund Architects site/floor plans",
+      "key_dates": "Posted ~Oct 15, 2026; proposals due Nov 16, 2026 4:00 PM (some aggregators show Nov 17 portal close \u2014 confirm Bonfire); questions due Nov 13, 2026; anticipated award announcement by Nov 24, 2026; construction start ~Apr 2027; occupancy target Aug 2029",
+      "why_equipment": "New school on greenfield/replacement site with $35M fixed limit of construction cost \u2014 mass grading, utilities, site prep, paving create fleet CapEx/long-term rental demand once CM/GC selected.",
+      "contacts": [
+        {
+          "company": "Iron County School District",
+          "role": "Owner (Facilities / CM/GC solicitation)",
+          "status": "Owner-UDOT contact",
+          "person": "not public",
+          "phone": "not public",
+          "email": "not public",
+          "address": "Cedar City, UT"
+        },
+        {
+          "company": "Naylor Wentworth Lund Architects",
+          "role": "Architect of record (named in RFP)",
+          "status": "Likely",
+          "person": "not public",
+          "phone": "not public",
+          "email": "not public",
+          "address": "not public"
+        }
+      ],
+      "source_url": "https://govtribe.com/opportunity/state-local-contract-opportunity/new-south-elementary-construction-df1026cmgc112",
+      "notes": "Bonfire/U3P solicitation. Proposers must be DFCM-prequalified. Fixed Limit of Construction Costs $35,000,000. Watch for CM/GC award then site/earthwork subcontractors."
+    },
+    {
+      "category": "Sales",
+      "project": "American Academy of Innovation \u2014 APEX Center Building CM/GC (RA27-125)",
+      "location": "5410 W. South Jordan Parkway, South Jordan, UT 84009",
+      "key_dates": "Posted ~Oct 13\u201314, 2026; mandatory pre-proposal Nov 2, 2026 11:00 AM MST; questions due Nov 4, 2026 4:00 PM MST; proposals due Nov 11, 2026 4:00 PM MST to aaiapex@aaiutah.org",
+      "why_equipment": "New ~5,000 sf APEX building (site work/pad for foundations) \u2014 modest but real compact-equipment demand for site prep under CM/GC.",
+      "contacts": [
+        {
+          "company": "American Academy of Innovation",
+          "role": "Owner / proposal receipt",
+          "status": "Owner-UDOT contact",
+          "person": "not public",
+          "phone": "not public",
+          "email": "aaiapex@aaiutah.org",
+          "address": "5410 W. South Jordan Parkway, South Jordan, UT 84009"
+        },
+        {
+          "company": "Place Collaborative",
+          "role": "Architect (named in RFP summary)",
+          "status": "Likely",
+          "person": "not public",
+          "phone": "not public",
+          "email": "not public",
+          "address": "not public"
+        }
+      ],
+      "source_url": "https://proposalworkspace.com/state-opportunities/utah-american-academy-of-innovation-apex-center-building-construction-2502d721-71ab-459a-ae60-4d6ed9f0543d",
+      "notes": "Courtesy posted on U3P/Bonfire; award not posted on Division of Purchasing site. Anticipated budget ~$1.9M including preconstruction; commissioning Aug 2027. Smaller Sales watch vs Iron County elementary."
+    },
+    {
+      "category": "Rentals",
+      "project": "Salt Palace Convention Center (SPCC) Renovation \u2014 Bid Package #00 Preconstruction Assistance (UPDATE for known Salt Palace watch)",
+      "location": "100 S. West Temple / Salt Palace, Salt Lake City, UT",
+      "key_dates": "Courtesy notices published ~early Nov 2026; questions deadline cited Nov 4, 2026 3:00 PM MT in some aggregators; proposals due Nov 13, 2026 3:00 PM MT (Beehive) / Nov 17 cited on ConstructConnect for related BP00 \u2014 confirm via Building Connected / HJJV",
+      "why_equipment": "Precon trade partners include deep foundations among scopes \u2014 eventual earthwork/foundation equipment demand as reconstruction advances; BP01 demo award still not public.",
+      "contacts": [
+        {
+          "company": "Hunt Jacobsen Joint Venture (HJJV) / AECOM Hunt + Jacobsen Construction",
+          "role": "CM/GC joint venture (County announced Apr 3, 2026)",
+          "status": "Confirmed",
+          "person": "Jacquie White (aggregator contact for NDA/Building Connected)",
+          "phone": "not public",
+          "email": "jacquie.white@aecom.com",
+          "address": "Salt Palace / Salt Lake County SECC District"
+        }
+      ],
+      "source_url": "https://www.saltlakecounty.gov/newsroom/salt-lake-county-announces-next-phase-of-salt-palace-convention-center-reconstruction-supported-by-completion-of-full-project-team/",
+      "notes": "MATERIAL UPDATE to already-watched Salt Palace: BP00 precon packages circulating (steel, curtain wall, elevators, MEP, deep foundations). BP01 Demolition & Enabling Works proposals were due Oct 29 \u2014 no public award found as of Nov 6. Verify exact BP00 due date on Building Connected before outreach. County newsroom Apr 3, 2026 named Jacobsen + AECOM Hunt JV."
+    }
+  ],
+  "checked_nothing_new": [
+    "SR-154 Bangerter Aqueduct Relocation CM/GC (Bonfire 259781) \u2014 still proposals Nov 24, 2026 11:00 AM MT; one-on-ones Nov 10 / RFCs Nov 13 on schedule; no proposer-list change found",
+    "Brigham City Eagle Mountain Golf Course Drainage \u2014 bid opening TODAY Nov 6, 2026 10:00 AM; engineer's estimate $1,314,853; plan holders list last updated Oct 26 (22 named holders); NO bid results/award posted yet on jonescivil.com or public notice as of this scout",
+    "Salt Palace BP01 Demolition & Enabling Works \u2014 closed Oct 29; no public award/GC announcement found Oct 30\u2013Nov 6",
+    "Meta Eagle Mountain / Creekstone Delta / Stratos Hansel Valley / The Point Draper / Inland Port-Crossroads / Hill AFB F-35 Depot (Mortenson) / QTS SLC1 / Valar Beehive \u2014 no material new award or bid milestone found in Oct 30\u2013Nov 6 news skim",
+    "Sandy 2027 Utility SOQ 25-73 \u2014 still due Nov 18; no material update",
+    "Dugway paving IDIQ W911S6-27-B-A001 \u2014 still due Nov 18; no material update",
+    "Iron County data-center zoning/CUP \u2014 policy/entitlement only; no construction bid (skipped per brief)",
+    "Jordan Park & 900 South River Park Improvements (PRK21070) \u2014 bids closed Nov 4; light paths/landscaping/ADA \u2014 low Kubota heavy-equipment fit; not elevated as new lead",
+    "SLCo Midvale Campus Renovation FAC133816-1 Stage 2 CONST \u2014 invitation-only GC selection due Nov 19; building reno (site-work subcontract carved out) \u2014 not open public earthwork bid",
+    "DFCM Camp Williams ERCIP Microgrid (~$22.7M, Stage I due Nov 17) \u2014 power generation/storage/electrical; weak earthwork/Kubota fit; noted but not listed as equipment lead",
+    "KSL / Building Salt Lake / Utah CD Mag / Utah News Dispatch / ENR Mountain States \u2014 Oct 30\u2013Nov 6 skim: no new Utah megaproject awards beyond Salt Palace team already known; geothermal/opinion pieces only"
+  ]
+}

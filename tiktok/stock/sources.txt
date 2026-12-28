@@ -1,0 +1,62 @@
+Real stock footage for the TikTok eco/backyard videos (replaces the AI-generated chicken clip 8a1268...mp4).
+License for all files: Pexels License (https://www.pexels.com/license/) - free to use, commercial OK, no attribution required,
+may be modified; do not resell unaltered or imply endorsement. (Not literally CC0, but equivalent for our use.)
+Downloaded Oct 8, 2026 via https://www.pexels.com/download/video/<id>/ (redirects to the direct file URL below).
+None of the files has an audio track.
+
+pexels_33520923.mp4  engine key stk_henchicks
+  Page: https://www.pexels.com/video/chickens-and-chicks-feeding-in-green-field-33520923/  (by Papy Nounn)
+  File: https://videos.pexels.com/video-files/33520923/14255695_3840_2160_60fps.mp4
+  3840x2160 60p, HLG/BT.2020 (tone-mapped in engine), 62.5 s. Hen + chicks foraging on grass, ground level.
+pexels_38055060.mp4  engine key stk_flock
+  Page: https://www.pexels.com/video/chickens-roaming-in-sunny-outdoor-pen-38055060/  (by Zulfugar Karimov)
+  File: https://videos.pexels.com/video-files/38055060/16154592_3840_2160_30fps.mp4
+  3840x2160 29.97p, 13.0 s. Mixed flock (white/brown hens, roosters) in a shaded dirt yard, locked-off camera.
+pexels_34393376.mp4  engine key stk_perched
+  Page: https://www.pexels.com/video/chickens-perched-in-a-garden-setting-34393376/  (by Papy Nounn)
+  File: https://videos.pexels.com/video-files/34393376/14570096_3840_2160_30fps.mp4
+  3840x2160 30p, 13.6 s. Two speckled chickens perched on a garden shrub, soft evening light.
+pexels_36177847.mp4  engine key stk_rooster
+  Page: https://www.pexels.com/video/colorful-hens-in-a-lush-chicken-coop-yard-36177847/  (by Papy Nounn)
+  File: https://videos.pexels.com/video-files/36177847/15342061_3840_2160_24fps.mp4
+  3840x2160 24p, 27.1 s. Rooster standing in a green coop yard (hens in nest boxes behind).
+pexels_35457748.mp4  engine key stk_henclose
+  Page: https://www.pexels.com/video/rustic-farm-chicken-pecking-in-countryside-35457748/  (by Papy Nounn)
+  File: https://videos.pexels.com/video-files/35457748/15021841_2160_3840_24fps.mp4
+  2160x3840 (vertical) 24p, 6.9 s. Speckled hen close-up pecking on a ledge.
+
+Engine: /workspace/tiktok/work_oct8_14/py/engine.py  STOCK dict + Build.prep_stock (9:16 crop, 6% overscan handheld drift, global grain).
+
+--- Added Oct 8 ~10:00 AM MT for the oct09-14 rebuilds (downloaded, NOT yet reviewed frame-by-frame / not yet in engine STOCK dict) ---
+pexels_32864188.mp4  Page: https://www.pexels.com/video/chickens-grazing-in-a-sunlit-field-32864188/
+  File: https://videos.pexels.com/video-files/32864188/14007563_4096_2160_24fps.mp4  (4096x2160 24p; flock in sunlit field)
+pexels_35634797.mp4  Page: https://www.pexels.com/video/close-up-of-a-free-range-chicken-outdoors-35634797/  (by Papy Nounn)
+  File: https://videos.pexels.com/video-files/35634797/15102061_3840_2160_60fps.mp4  (3840x2160 60p; chicken close-up)
+pexels_36177854.mp4  Page: https://www.pexels.com/video/vibrant-hen-with-unique-feathers-in-sunlight-36177854/  (by Papy Nounn)
+  File: https://videos.pexels.com/video-files/36177854/15342032_2160_3840_24fps.mp4  (vertical 2160x3840 24p; hen feather close-up)
+pexels_34785912.mp4  Page: https://www.pexels.com/video/close-up-of-hen-in-a-rural-setting-34785912/  (by Papy Nounn)
+  File: https://videos.pexels.com/video-files/34785912/14748118_2160_3840_24fps.mp4  (vertical 2160x3840 24p; hen close-up)
+pexels_36147138.mp4  Page: https://www.pexels.com/video/close-up-of-colorful-hen-in-a-chicken-coop-36147138/  (by Papy Nounn)
+  File: https://videos.pexels.com/video-files/36147138/15329333_3840_2160_24fps.mp4  (3840x2160 24p; hen in coop)
+pexels_35280500.mp4  Page: https://www.pexels.com/video/chickens-feeding-outdoors-on-a-wire-grid-35280500/
+  File: https://videos.pexels.com/video-files/35280500/14946168_3840_2160_24fps.mp4  (3840x2160 24p; 3 chickens pecking on wire grid)
+pexels_35589652.mp4  Page: https://www.pexels.com/video/chickens-feeding-in-a-rustic-farmyard-35589652/  (by Papy Nounn)
+  File: https://videos.pexels.com/video-files/35589652/15082169_3840_2160_24fps.mp4  (3840x2160 24p; chickens pecking in farmyard)
+(pexels 1114845 was only 1280x720 -> deleted, too low-res for a 9:16 crop.)
+
+--- Ambience audio (replaces the AI chicken clip's audio as the bed under chicken B-roll) ---
+License: Pixabay Content License (https://pixabay.com/service/license-summary/) - free, no attribution required.
+audio/pixabay_chicken_chatter_33515.mp3  Page: https://pixabay.com/sound-effects/nature-chicken-chatter-33515/  (freesound_community)
+  File: https://cdn.pixabay.com/download/audio/2022/03/10/audio_b77a69c43a.mp3?filename=freesound_community-chicken-chatter-33515.mp3  (18.8 s)
+audio/pixabay_chicken_talk_30453.mp3     Page: https://pixabay.com/sound-effects/nature-chicken-talk-30453/  (freesound_community)
+  File: https://cdn.pixabay.com/download/audio/2022/03/10/audio_a86511e9da.mp3?filename=freesound_community-chicken-talk-30453.mp3  (36.1 s)
+audio/amb_real_bed.wav = chatter + talk concatenated, 48 kHz stereo, loudnorm -23 LUFS (54.9 s). Engine AMB_SRC; usable spans AMB_OK.
+
+--- Oct 8 ~11:15 AM MT: vetting + usage (engine STOCK keys; swap a key's path to drop in Kelly's own clips) ---
+Vetted frame-by-frame and added to STOCK: stk_yardflock=32864188, stk_roosterhead=35634797 (HLG), stk_feathers=36177854 (use 0-8.2 s only; scene cut ~8.4 s),
+  stk_henface=34785912, stk_gridpeck=35280500, stk_farmyard=35589652.  REJECTED: 36147138 (pink finger-like shapes) - not used.
+Usage (src @ ss in seconds):
+  oct09: yardflock@2, gridpeck@0.2, roosterhead@1, henface@2, farmyard@1, feathers@0.5
+  oct12: henchicks@30, perched@7(mirror), flock@7(mirror), rooster@15, yardflock@12(mirror), gridpeck@2.6(mirror), henclose@3.5, farmyard@12.9
+  oct13: henchicks@52, feathers@4.2, henchicks@37(mirror), farmyard@8(mirror), henface@10, rooster@20, yardflock@16
+  oct14: yardflock@5.5, henchicks@8, henface@12, rooster@0.3(mirror), roosterhead@3.6(mirror), flock@10.1, henclose@0.2

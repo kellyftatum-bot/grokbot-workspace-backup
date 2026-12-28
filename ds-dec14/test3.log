@@ -1,0 +1,25 @@
+
+> test
+> tsx --test tests/*.test.ts
+
+✔ unknown tool and county slugs return 404 and known slugs return 200 (5348.68755ms)
+✔ /api/health and /county-prices.csv return 200 without a trailing-slash redirect (36.549087ms)
+✔ canonical host redirects to apex https and keeps the path (1.364188ms)
+✔ calculator matches published contract math (0.685213ms)
+✔ county price csv keeps source urls, verification, and the public-record note (0.841874ms)
+✔ indexable descriptions are unique and self-canonical paths are apex-relative (1.478535ms)
+✔ Nov 9 contract file is merged without dropping older primary rows (1.450469ms)
+✔ canonical metadata, sitemap, and robots use the apex https origin (1.955485ms)
+✔ published source has no grok.me or non-apex site origin (1.882103ms)
+✔ missing pages stay out of the sitemap and do not get a canonical (1.112478ms)
+✔ dynamic routes reject unknown params and the not-found page stays out of the index (0.702251ms)
+✔ site copy avoids the banned descriptor (1.414275ms)
+✔ Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Briefpoint notes, list-vs-net, lastmod (0.757981ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5602.029461

@@ -1,0 +1,11 @@
+What's New
+
+[10-26 13:22 assistant] Hi Kelly! I'm setting a few things up, so hold on just a moment.
+
+[10-26 13:22 assistant] All set. I'm pulling the latest Grok Bot release notes and the newest "What's new in Grok Bot" post on X for you now.
+
+[10-26 13:23 assistant] Grok Bot 0.75.5 adds a Vault, email forwarding, and fewer approval cards. It came out Oct 23 and also covers 0.75.3 and 0.75.4. Read the full entry. Bots can save your logins, cards, and contact info to a Vault in Settings, then use them to sign in or check out for you. Bots can forward an email from their own inbox and keep its formatting, images, and attachments. You'll see approval cards less often when you asked for the action yourself, and a bot won't retry something you denied until you send another message. Emails and Slack messages you ask a bot to send go out once they pass the safety check. Sends started by routines still wait as drafts. Connecting X now connects X Money too. Routines can run up to 300 times an hour in total, up from 100. For Halloween, you can give a bot a pumpkin-shaped avatar. Fixes include fewer stalled safety checks, a clear answer when you ask about your X followers, and Slack bots now replying to thread replies that were also sent to the channel.
+
+[10-26 13:23 assistant] The newest What's new in Grok Bot video from @mattyp went up Oct 20 at 8:23 AM MDT. Its chapters cover new chat cards, speed, draft edits, email aliases, X DMs, tagging a bot with @, connectors, voice calls, notifications, invites and the Android Assistant, plus access lists, unread counts, routines, and sign-in.
+
+[10-26 13:23 assistant] I've also set up a daily check for around 9 AM Mountain Time that only messages you when there's a new release or a new video. It's off for now. Want me to turn it on?

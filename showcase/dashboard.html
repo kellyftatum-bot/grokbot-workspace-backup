@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Stripe → n8n → GoHighLevel demo</title>
+<style>body{font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;margin:0;padding:24px}h1{margin:0 0 4px;font-size:22px}.sub{color:#94a3b8;margin-bottom:20px}
+.flow{display:flex;gap:10px;align-items:center;margin-bottom:20px;flex-wrap:wrap}.step{background:#1e293b;border:1px solid #334155;border-radius:10px;padding:10px 14px}.arrow{color:#64748b}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:16px}.card h2{font-size:15px;margin:0 0 10px;color:#a5b4fc}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px;border-bottom:1px solid #334155;text-align:left;vertical-align:top}.ok{color:#4ade80}.bad{color:#f87171}
+.pipe{display:flex;gap:8px}.col{flex:1;background:#0f172a;border-radius:8px;padding:8px;min-height:80px}.col b{font-size:12px;color:#94a3b8}.op{background:#312e81;border-radius:6px;padding:6px;margin-top:6px;font-size:12px}.paid .op{background:#166534}
+.tag{display:inline-block;background:#334155;border-radius:4px;padding:1px 6px;margin:1px;font-size:11px}code{font-size:11px;color:#cbd5e1}</style></head><body>
+<h1>Stripe → n8n → GoHighLevel demo</h1><div class="sub">Snapshot of the prototype dashboard (static, read-only). A Stripe test payment triggers an n8n workflow that verifies the Stripe signature, upserts the GoHighLevel contact, and moves the deal to “Paid”. GoHighLevel here is a sandbox mock that implements the real LeadConnector v2 API endpoints; all customers and payments are test data.</div>
+<div class="flow"><div class="step">💳 Stripe <code>checkout.session.completed</code></div><span class="arrow">→</span><div class="step">🔐 n8n verifies signature</div><span class="arrow">→</span><div class="step">👤 GHL contact upsert</div><span class="arrow">→</span><div class="step">📈 Opportunity → <b>Paid</b></div><span class="arrow">→</span><div class="step">🏷️ Tag + note</div></div>
+<div class="grid"><div class="card"><h2>1. Stripe events &amp; n8n executions</h2><table id="pay"></table></div>
+<div class="card"><h2>2. GHL contacts</h2><table id="ct"></table></div>
+<div class="card" style="grid-column:1/3"><h2>3. GHL pipeline: <span id="pn"></span></h2><div class="pipe" id="pipe"></div></div>
+<div class="card" style="grid-column:1/3"><h2>4. API calls received by GHL (newest first)</h2><table id="req"></table></div></div>
+<script>
+async function load(){const s=await (await fetch('state.json')).json();const e=x=>String(x??'').replace(/[<>&]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;'}[c]));
+pay.innerHTML='<tr><th>Event</th><th>Customer</th><th>Amount</th><th>n8n</th></tr>'+s.payments.map(p=>`<tr><td><code>${e(p.eventId)}</code><br>${e(p.type)}</td><td>${e(p.email)}</td><td>${e(p.amount)}</td><td class="${p.httpStatus==200?'ok':'bad'}">HTTP ${e(p.httpStatus)} · exec #${e(p.n8n?.executionId)}<br>${e(p.n8n?.result||p.n8n?.message||'')}</td></tr>`).join('');
+ct.innerHTML='<tr><th>Name</th><th>Email</th><th>Tags</th></tr>'+s.contacts.map(c=>`<tr><td>${e(c.firstName)} ${e(c.lastName)}<br><code>${e(c.id)}</code></td><td>${e(c.email)}</td><td>${(c.tags||[]).map(t=>`<span class=tag>${e(t)}</span>`).join('')}</td></tr>`).join('');
+pn.textContent=s.pipeline.name;pipe.innerHTML=s.pipeline.stages.map(st=>`<div class="col ${st.id=='stg_paid'?'paid':''}"><b>${e(st.name)}</b>${s.opportunities.filter(o=>o.pipelineStageId==st.id).map(o=>`<div class=op>${e(o.name)}<br>$${e(o.monetaryValue)} · ${e(o.status)}<br><code>${e(o.history.map(h=>h.event).join(' → '))}</code></div>`).join('')}</div>`).join('');
+req.innerHTML='<tr><th>Time</th><th>Call</th><th>Version</th></tr>'+s.requests.slice(0,12).map(r=>`<tr><td>${e(r.at.slice(11,19))}</td><td><code>${e(r.method)} ${e(r.path)}</code></td><td>${e(r.version)}</td></tr>`).join('');}
+load();</script></body></html>

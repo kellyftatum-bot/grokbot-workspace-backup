@@ -1,0 +1,1047 @@
+{
+ "eobs/2026-05-04_269F21778800.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "05/04/2026",
+    "nums": [
+     "229.00",
+     "139.91",
+     "139.91",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "99395",
+    "desc": "PERIODIC COMPREHENSIVE PREVENTIVE MEDICINE REEVALUATION AND MANAGEMENT",
+    "rem": "PXN"
+   },
+   {
+    "n": "2",
+    "date": "05/04/2026",
+    "nums": [
+     "154.00",
+     "96.00",
+     "71.00",
+     "0.00",
+     "25.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "9921325",
+    "desc": "OFFICE O/P EST LOW",
+    "rem": "PXN"
+   }
+  ],
+  "rem": {
+   "PXN": "The charge exceeds the allowed amount for this service/procedure."
+  },
+  "tot": [
+   "383.00",
+   "235.91",
+   "210.91",
+   "0.00",
+   "25.00",
+   "0.00",
+   "0.00"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 25.00 25.00 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $25.00",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:              0.00      0.00                    N/A       N/A                                    $25.00",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-05-04_269F28499400.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "05/04/2026",
+    "nums": [
+     "159.60",
+     "15.50",
+     "15.50",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "84146",
+    "desc": "ASSAY OF PROLACTIN",
+    "rem": "PXN"
+   }
+  ],
+  "rem": {
+   "PXN": "The charge exceeds the allowed amount for this service/procedure."
+  },
+  "tot": [
+   "159.60",
+   "15.50",
+   "15.50",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 25.00 25.00 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $0.00",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:              0.00      0.00                    N/A       N/A                                     $0.00",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-05-04_269F46639200.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "05/04/2026",
+    "nums": [
+     "37.00",
+     "7.39",
+     "7.39",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "80053",
+    "desc": "COMPREHENSIVE METABOLIC PANEL. THIS PANEL MUST INCLUDE THE FOLLOWING:",
+    "rem": "PXN"
+   },
+   {
+    "n": "2",
+    "date": "05/04/2026",
+    "nums": [
+     "18.00",
+     "5.44",
+     "5.44",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "85025",
+    "desc": "BLOOD COUNT; COMPLETE (CBC), AUTOMATED (HGB, HCT, RBC, WBC AND PLATELE",
+    "rem": "PXN"
+   }
+  ],
+  "rem": {
+   "PXN": "The charge exceeds the allowed amount for this service/procedure."
+  },
+  "tot": [
+   "55.00",
+   "12.83",
+   "12.83",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 25.00 25.00 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $0.00",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:              0.00      0.00                    N/A       N/A                                       $0.00",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-05-04_269I26518200.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "05/04/2026",
+    "nums": [
+     "10.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "36415",
+    "desc": "COLLECTION OF VENOUS BLOOD BY VENIPUNCTURE",
+    "rem": "e27"
+   }
+  ],
+  "rem": {},
+  "tot": [
+   "10.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 216.05 216.05 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $0.00",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:            0.00      0.00                    N/A       N/A                                       $0.00",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-06-18_269H10008900.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "06/18/2026",
+    "nums": [
+     "116.24",
+     "66.86",
+     "66.86",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "7706626",
+    "desc": "DIAGNOSTIC MAMMOGRAPHY, INCLUDING COMPUTER-AIDED DETECTION (CAD) WHEN",
+    "rem": "PXN"
+   },
+   {
+    "n": "2",
+    "date": "06/18/2026",
+    "nums": [
+     "69.00",
+     "40.57",
+     "40.57",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "G027926",
+    "desc": "TOMOSYNTHESIS, MAMMO SCREEN",
+    "rem": "PXN"
+   },
+   {
+    "n": "3",
+    "date": "06/18/2026",
+    "nums": [
+     "98.63",
+     "46.28",
+     "46.28",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "7664226",
+    "desc": "ULTRASOUND BREAST LIMITED",
+    "rem": "PXN"
+   }
+  ],
+  "rem": {
+   "PXN": "The charge exceeds the allowed amount for this service/procedure."
+  },
+  "tot": [
+   "283.87",
+   "153.71",
+   "153.71",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 102.43 102.43 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $0.00",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:              0.00      0.00                    N/A       N/A                                     $0.00",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-06-18_269H28523300.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "06/18/2026",
+    "nums": [
+     "919.39",
+     "339.00",
+     "339.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "0401",
+    "desc": "OTHER IMAGING SERVICES - DIAGNOSTIC MAMMOGRAPHY",
+    "rem": "PSS"
+   },
+   {
+    "n": "2",
+    "date": "06/18/2026",
+    "nums": [
+     "165.35",
+     "104.61",
+     "104.61",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "0401",
+    "desc": "OTHER IMAGING SERVICES - DIAGNOSTIC MAMMOGRAPHY",
+    "rem": "PXN"
+   },
+   {
+    "n": "3",
+    "date": "06/18/2026",
+    "nums": [
+     "1566.95",
+     "173.41",
+     "173.41",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "0402",
+    "desc": "OTHER IMAGING SERVICES - ULTRASOUND",
+    "rem": "PXN"
+   }
+  ],
+  "rem": {
+   "PSS": "The charge exceeds the allowable amount for this service/procedure.",
+   "PXN": "The charge exceeds the allowed amount for this service/procedure."
+  },
+  "tot": [
+   "2651.69",
+   "617.02",
+   "617.02",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 102.43 102.43 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $0.00",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:           0.00      0.00                    N/A       N/A                                      $0.00",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-06-26_269H77439000.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "06/26/2026",
+    "nums": [
+     "439.00",
+     "215.27",
+     "170.27",
+     "0.00",
+     "45.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "99205GC",
+    "desc": "OFFICE O/P NEW HI",
+    "rem": "PXN"
+   }
+  ],
+  "rem": {
+   "PXN": "The charge exceeds the allowed amount for this service/procedure."
+  },
+  "tot": [
+   "439.00",
+   "215.27",
+   "170.27",
+   "0.00",
+   "45.00",
+   "0.00",
+   "0.00"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 216.05 216.05 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $45.00",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:              0.00      0.00                    N/A       N/A                                  $45.00",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-06-26_269I37604000.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "06/26/2026",
+    "nums": [
+     "324.43",
+     "59.22",
+     "59.22",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "0460",
+    "desc": "PULMONARY FUNCTION",
+    "rem": "PXN"
+   },
+   {
+    "n": "2",
+    "date": "06/26/2026",
+    "nums": [
+     "405.02",
+     "120.53",
+     "120.53",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "0460",
+    "desc": "PULMONARY FUNCTION",
+    "rem": "PXN"
+   },
+   {
+    "n": "3",
+    "date": "06/26/2026",
+    "nums": [
+     "484.57",
+     "205.46",
+     "205.46",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "0510",
+    "desc": "CLINIC",
+    "rem": "PDC"
+   }
+  ],
+  "rem": {
+   "PDC": "The charges exceed the maximum allowable rate for this service.",
+   "PXN": "The charge exceeds the allowed amount for this service/procedure."
+  },
+  "tot": [
+   "1214.02",
+   "385.21",
+   "385.21",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 216.05 216.05 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $0.00",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:              0.00      0.00                    N/A       N/A                                    $0.00",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-06-30_269H56353501.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "06/30/2026",
+    "nums": [
+     "11.66",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "85025",
+    "desc": "BLOOD COUNT; COMPLETE (CBC), AUTOMATED (HGB, HCT, RBC, WBC AND PLATELE",
+    "rem": "Y9Q"
+   },
+   {
+    "n": "2",
+    "date": "06/30/2026",
+    "nums": [
+     "52.70",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "52.70"
+    ],
+    "code": "80050",
+    "desc": "GENERAL HEALTH PANEL",
+    "rem": "ZAY"
+   },
+   {
+    "n": "3",
+    "date": "06/30/2026",
+    "nums": [
+     "14.57",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "14.57"
+    ],
+    "code": "83036",
+    "desc": "GLYCATED HEMOGLOBIN TEST",
+    "rem": "ZCH"
+   },
+   {
+    "n": "4",
+    "date": "06/30/2026",
+    "nums": [
+     "41.91",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "41.91"
+    ],
+    "code": "82670",
+    "desc": "ASSAY OF TOTAL ESTRADIOL",
+    "rem": "ZAY"
+   },
+   {
+    "n": "5",
+    "date": "06/30/2026",
+    "nums": [
+     "27.87",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "27.87"
+    ],
+    "code": "83001",
+    "desc": "GONADOTROPIN (FSH)",
+    "rem": "ZAY"
+   },
+   {
+    "n": "6",
+    "date": "06/30/2026",
+    "nums": [
+     "27.78",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "27.78"
+    ],
+    "code": "83002",
+    "desc": "GONADOTROPIN (LH)",
+    "rem": "ZAY"
+   },
+   {
+    "n": "7",
+    "date": "06/30/2026",
+    "nums": [
+     "31.29",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "31.29"
+    ],
+    "code": "84144",
+    "desc": "ASSAY OF PROGESTERONE",
+    "rem": "ZCH"
+   }
+  ],
+  "rem": {
+   "Y31": "This transaction is a correction of a previously processed claim.",
+   "Y9Q": "This procedure is considered incidental or a part of the primary procedure.",
+   "ZAY": "When performed by a nonparticipating provider, this service is not covered by your plan. See your member materials.",
+   "ZCH": "Preventive care rendered by a nonparticipating provider is not covered. See your member materials."
+  },
+  "tot": [
+   "207.78",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "196.12"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 275.10 275.10 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $196.12",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:          0.00      0.00               N/A       N/A                                         $196.12",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-07-11_269I10443601.pdf": {
+  "patient": "JASON FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "07/11/2026",
+    "nums": [
+     "7.43",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "82040",
+    "desc": "ALBUMIN; SERUM, PLASMA OR WHOLE BLOOD",
+    "rem": "Y9Q"
+   },
+   {
+    "n": "2",
+    "date": "07/11/2026",
+    "nums": [
+     "65.20",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "65.20"
+    ],
+    "code": "84270",
+    "desc": "ASSAY OF SEX HORMONE GLOBUL",
+    "rem": "ZAY"
+   },
+   {
+    "n": "3",
+    "date": "07/11/2026",
+    "nums": [
+     "38.72",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "38.72"
+    ],
+    "code": "84403",
+    "desc": "ASSAY OF TOTAL TESTOSTERONE",
+    "rem": "ZAY"
+   },
+   {
+    "n": "4",
+    "date": "07/11/2026",
+    "nums": [
+     "11.66",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "85025",
+    "desc": "BLOOD COUNT; COMPLETE (CBC), AUTOMATED (HGB, HCT, RBC, WBC AND PLATELE",
+    "rem": "Y9Q"
+   },
+   {
+    "n": "5",
+    "date": "07/11/2026",
+    "nums": [
+     "52.70",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "52.70"
+    ],
+    "code": "80050",
+    "desc": "GENERAL HEALTH PANEL",
+    "rem": "ZAY"
+   },
+   {
+    "n": "6",
+    "date": "07/11/2026",
+    "nums": [
+     "20.09",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "20.09"
+    ],
+    "code": "80061",
+    "desc": "LIPID PANEL",
+    "rem": "ZCH"
+   },
+   {
+    "n": "7",
+    "date": "07/11/2026",
+    "nums": [
+     "25.20",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "84443",
+    "desc": "ASSAY THYROID STIM HORMONE",
+    "rem": "Y9Q"
+   },
+   {
+    "n": "8",
+    "date": "07/11/2026",
+    "nums": [
+     "17.15",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "17.15"
+    ],
+    "code": "83525",
+    "desc": "ASSAY OF INSULIN",
+    "rem": "ZCH"
+   },
+   {
+    "n": "9",
+    "date": "07/11/2026",
+    "nums": [
+     "25.41",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "25.41"
+    ],
+    "code": "84481",
+    "desc": "FREE ASSAY (FT-3)",
+    "rem": "ZCH"
+   },
+   {
+    "n": "10",
+    "date": "07/11/2026",
+    "nums": [
+     "41.91",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "41.91"
+    ],
+    "code": "82670",
+    "desc": "ASSAY OF TOTAL ESTRADIOL",
+    "rem": "ZAY"
+   },
+   {
+    "n": "11",
+    "date": "07/11/2026",
+    "nums": [
+     "27.59",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "27.59"
+    ],
+    "code": "84153",
+    "desc": "ASSAY OF PSA, TOTAL",
+    "rem": "ZCH"
+   },
+   {
+    "n": "12",
+    "date": "07/11/2026",
+    "nums": [
+     "14.57",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "14.57"
+    ],
+    "code": "83036",
+    "desc": "GLYCATED HEMOGLOBIN TEST",
+    "rem": "ZCH"
+   },
+   {
+    "n": "13",
+    "date": "07/11/2026",
+    "nums": [
+     "44.40",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "44.40"
+    ],
+    "code": "82306",
+    "desc": "VITAMIN D; 25 HYDROXY, INCLUDES FRACTION(S), IF PERFORMED",
+    "rem": "ZAY"
+   },
+   {
+    "n": "14",
+    "date": "07/11/2026",
+    "nums": [
+     "22.62",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "22.62"
+    ],
+    "code": "82607",
+    "desc": "VITAMIN B-12",
+    "rem": "ZCH"
+   }
+  ],
+  "rem": {
+   "Y31": "This transaction is a correction of a previously processed claim.",
+   "Y9Q": "This procedure is considered incidental or a part of the primary procedure.",
+   "ZAY": "When performed by a nonparticipating provider, this service is not covered by your plan. See your member materials.",
+   "ZCH": "Preventive care rendered by a nonparticipating provider is not covered. See your member materials."
+  },
+  "tot": [
+   "414.65",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "370.36"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 0.00 314.95 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $370.36",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:         0.00      0.00             N/A       N/A                                           $370.36",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-07-13_269I11385101.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "07/13/2026",
+    "nums": [
+     "29.07",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "29.07"
+    ],
+    "code": "84146",
+    "desc": "ASSAY OF PROLACTIN",
+    "rem": "ZAY"
+   }
+  ],
+  "rem": {
+   "Y31": "This transaction is a correction of a previously processed claim.",
+   "ZAY": "When performed by a nonparticipating provider, this service is not covered by your plan. See your member materials."
+  },
+  "tot": [
+   "29.07",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "29.07"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 275.10 275.10 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $29.07",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:           0.00      0.00                    N/A       N/A                                       $29.07",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-07-13_269K03843600.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "07/13/2026",
+    "nums": [
+     "418.63",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "418.63"
+    ],
+    "code": "99214GT",
+    "desc": "OFFICE O/P EST MOD",
+    "rem": "ZCB"
+   }
+  ],
+  "rem": {
+   "ZCB": "Mental Health services rendered by a nonpanel provider are not covered. See your member materials."
+  },
+  "tot": [
+   "418.63",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "418.63"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 275.10 275.10 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $418.63",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:              0.00      0.00                    N/A       N/A                                     $418.63",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-10-02_269L63325600.pdf": {
+  "patient": "ALEXANDER FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "10/02/2026",
+    "nums": [
+     "239.00",
+     "137.01",
+     "112.01",
+     "0.00",
+     "25.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "99214",
+    "desc": "OFFICE O/P EST MOD",
+    "rem": "PXN"
+   },
+   {
+    "n": "2",
+    "date": "10/02/2026",
+    "nums": [
+     "11.00",
+     "6.84",
+     "6.84",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "96127",
+    "desc": "BRIEF EMOTIONAL/BEHAV ASSMT",
+    "rem": "PXN"
+   },
+   {
+    "n": "3",
+    "date": "10/02/2026",
+    "nums": [
+     "11.00",
+     "6.84",
+     "6.84",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00"
+    ],
+    "code": "9612759",
+    "desc": "BRIEF EMOTIONAL/BEHAV ASSMT",
+    "rem": "PXN"
+   }
+  ],
+  "rem": {
+   "PXN": "The charge exceeds the allowed amount for this service/procedure."
+  },
+  "tot": [
+   "261.00",
+   "150.69",
+   "125.69",
+   "0.00",
+   "25.00",
+   "0.00",
+   "0.00"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 40.25 385.20 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $25.00",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:              0.00      0.00                    N/A       N/A                                      $25.00",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ },
+ "eobs/2026-10-06_269M12092300.pdf": {
+  "patient": "KELLY FERGUSON",
+  "lines": [
+   {
+    "n": "1",
+    "date": "10/06/2026",
+    "nums": [
+     "418.63",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "0.00",
+     "418.63"
+    ],
+    "code": "99214GT",
+    "desc": "OFFICE O/P EST MOD",
+    "rem": "ZCB"
+   }
+  ],
+  "rem": {
+   "ZCB": "Mental Health services rendered by a nonpanel provider are not covered. See your member materials."
+  },
+  "tot": [
+   "418.63",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "0.00",
+   "418.63"
+  ],
+  "acc": [
+   "MEDICAL DEDUCTIBLE: 0.00 0.00 0.00 0.00",
+   "MEDICAL OUT-OF-POCKET MAXIMUM: 344.95 385.20 0.00 0.00",
+   "MENTAL HEALTH DEDUCTIBLE: 0.00 0.00 N/A N/A TOTAL MEMBER RESPONSIBILITY",
+   "MENTAL HEALTH OUT-OF-POCKET MAX: 0.00 0.00 N/A N/A $418.63",
+   "OWE MENTAL HEALTH OUT-OF-POCKET MAX:              0.00      0.00                    N/A       N/A                                     $418.63",
+   "OUT-OF-POCKET MAXIMUM to influence the appeal outcome."
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{
+  // PREPARED, NOT DEPLOYED. workers.dev only; no routes/custom domains needed (CORS allows https://patchworkhelp.com).
+  "name": "patchwork-form",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "send_email": [{ "name": "SEND", "destination_address": "admin.patchwork@agentmail.to" }]
+}

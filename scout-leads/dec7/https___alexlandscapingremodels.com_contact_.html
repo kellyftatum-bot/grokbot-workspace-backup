@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://assets.cdn.filesafe.space/PjadHaThpf3mANmpY7cN/media/6a85e44e949d6f49c35e6edf.png"
+    />
+    <title>
+      Alex Landscaping and Remodeling | Landscaping and Remodeling in West
+      Jordan, UT
+    </title>
+    <meta
+      name="description"
+      content="Landscaping and remodeling in West Jordan and the towns around it. Licensed, insured, and owner-run for 20+ years. Call for a price before we start."
+    />
+
+    <!-- ══ FONTS ══════════════════════════════════════════════════════════════
+     Swap the family names here AND in --display / --serif / --body below.
+     Pick one of these tested pairings, don't invent a new one:
+       1  PREMIUM NEUTRAL (default)  Archivo · Instrument Serif · Inter
+       2  BOLD TRADES               Oswald · Playfair Display · Inter
+       3  HIGH CONTRAST             Bebas Neue · Cormorant Garamond · Work Sans
+       4  HEAVY INDUSTRIAL          Anton · EB Garamond · Source Sans 3
+       5  MODERN WARM               Manrope · Fraunces · Manrope
+       6  UTILITY / CONDENSED       Barlow Condensed · Libre Baskerville · Barlow
+     ═══════════════════════════════════════════════════════════════════════ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Petrona:ital,wght@0,400;1,400&family=Karla:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <meta
+      property="og:title"
+      content="Alex Landscaping and Remodeling | Landscaping and Remodeling in West Jordan, UT"
+    />
+    <meta
+      property="og:description"
+      content="Landscaping and remodeling in West Jordan and the towns around it. Licensed, insured, and owner-run for 20+ years. Call for a price before we start."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://vibe.filesafe.space/meta/1787847379735543176/og_image.png"
+    />
+    <meta property="og:url" content="https://alexlandscapingremodels.com/" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Alex Landscaping and Remodeling | Landscaping and Remodeling in West Jordan, UT"
+    />
+    <meta
+      name="twitter:description"
+      content="Landscaping and remodeling in West Jordan and the towns around it. Licensed, insured, and owner-run for 20+ years. Call for a price before we start."
+    />
+    <meta
+      name="twitter:image"
+      content="https://vibe.filesafe.space/meta/1787847379735543176/og_image.png"
+    />
+
+    <link rel="canonical" href="https://alexlandscapingremodels.com/" />
+    <script type="module" crossorigin src="/assets/index-CfIBkiFd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-OsWlFP3z.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Load the chat widget after a short delay.
+      setTimeout(function () {
+        var s = document.createElement("script");
+        s.src = "https://widgets.leadconnectorhq.com/loader.js";
+        s.setAttribute(
+          "data-resources-url",
+          "https://widgets.leadconnectorhq.com/chat-widget/loader.js",
+        );
+        s.setAttribute("data-widget-id", "6a8516147eb38cd3acdedf74");
+        document.body.appendChild(s);
+      }, 5000);
+
+      // On mobile only, lift the whole chat widget (button + greeting bubble
+      // together) so it sits just above the sticky "Get a Free Quote" call bar
+      // at the bottom. We change the `bottom` value (NOT transform) on every
+      // fixed element inside the widget, so the button and bubble keep their
+      // original spacing and there is no "slide up" animation on load.
+      (function () {
+        var SHIFT = 58; // px to lift the widget above the sticky call bar
+
+        function isMobile() {
+          return window.matchMedia("(max-width: 760px)").matches;
+        }
+
+        function shiftEl(el) {
+          if (el.dataset.vbShifted) return;
+          if (getComputedStyle(el).position !== "fixed") return;
+          var currentBottom = parseFloat(getComputedStyle(el).bottom) || 0;
+          // !important inline beats the widget's own stylesheet so the new
+          // position sticks; using `bottom` (not transform) means no animation.
+          el.style.setProperty(
+            "bottom",
+            currentBottom + SHIFT + "px",
+            "important",
+          );
+          el.style.setProperty("transition", "none", "important");
+          el.dataset.vbShifted = "1";
+        }
+
+        function shiftWidget() {
+          if (!isMobile()) return;
+          var host =
+            document.querySelector("chat-widget") ||
+            document.querySelector('[id*="chat-widget"]');
+          if (!host) return;
+
+          shiftEl(host);
+          if (host.shadowRoot) {
+            host.shadowRoot.querySelectorAll("*").forEach(shiftEl);
+          }
+        }
+
+        // Catch the widget the moment it is added to the page.
+        var mo = new MutationObserver(shiftWidget);
+        mo.observe(document.body, { childList: true, subtree: true });
+
+        // Fallback: the greeting bubble mounts a little later, so keep
+        // checking briefly, then stop.
+        var interval = setInterval(shiftWidget, 200);
+        setTimeout(function () {
+          clearInterval(interval);
+          mo.disconnect();
+        }, 25000);
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "run": "2026-11-19-18-15",
+  "account": "user-Gmail--work",
+  "query": "from:noreply@fastfieldforms.com in:inbox has:attachment",
+  "result": "nothing_new",
+  "inboxMatches": 0,
+  "latestFiled": {
+    "id": "1a1f649ac2852e6e",
+    "subject": "Machine Movement",
+    "date": "2026-11-20T00:09:45Z",
+    "labels": ["CATEGORY_PERSONAL", "Label_1566026761478409666"]
+  }
+}

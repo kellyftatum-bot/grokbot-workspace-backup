@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How legal search works · Passim AI</title>
+<meta name="description" content="What published studies found about keyword search and AI retrieval on legal text, why word matching holds up on case law, and how Passim AI searches.">
+<meta name="theme-color" content="#13264F">
+<meta property="og:title" content="How legal search works · Passim AI">
+<meta property="og:description" content="What published studies found about keyword search and AI retrieval on legal text, why word matching holds up on case law, and how Passim AI searches.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://passimai.com/og.png">
+<meta property="og:url" content="https://passimai.com/search-methodology">
+<link rel="canonical" href="https://passimai.com/search-methodology">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="static/fonts/fonts.css">
+<style>
+  :root { --ink: #13264F; --ink-2: #24407A; --text: #4B4742; --muted: #7A7167; --rule: #E4DED4; --rule-strong: #CDC5B8; --tint: #F5F2EC; --tint-deep: #EBE5DB; --lit: #D9812F; --lex: #3D5A99; --den: #D9812F; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #FFFFFF; }
+  a { color: var(--ink); text-decoration: none; }
+  a:hover { color: var(--ink-2); }
+  .site { font-family: "Public Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink); background: #FFFFFF; font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; min-height: 100vh; display: flex; flex-direction: column; }
+  .serif { font-family: "Newsreader", Georgia, "Times New Roman", serif; }
+  .wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 48px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 28px; background: var(--ink); color: #FFFFFF; border-radius: 6px; font-weight: 500; font-size: 16px; white-space: nowrap; }
+  .btn:hover { background: var(--ink-2); color: #FFFFFF; }
+
+  .nav { height: 84px; display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; }
+  .navr { display: flex; align-items: center; gap: 30px; font-size: 15px; font-weight: 500; }
+  .navr .btn { height: 44px; padding: 0 20px; font-size: 15px; }
+
+  .pagehead { max-width: 44em; padding-block: 56px 0; }
+  h1 { margin: 0; font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: 60px; line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance; max-width: 13em; }
+  .lede { margin: 26px 0 0; font-size: 21px; line-height: 1.5; color: var(--text); max-width: 35em; }
+  .jump { list-style: none; margin: 40px 0 0; padding: 22px 0 0; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; gap: 10px 30px; font-size: 15px; font-weight: 500; }
+  .jump a { border-bottom: 1px solid var(--rule-strong); padding-bottom: 1px; }
+  .jump a:hover { border-bottom-color: var(--ink); }
+  .head { padding-bottom: 92px; }
+
+  .sec { padding-block: 96px 104px; scroll-margin-top: 8px; }
+  .sec.tint { background: var(--tint); }
+  .shead { max-width: 46em; margin-bottom: 40px; }
+  h2 { margin: 0; font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: 40px; line-height: 1.1; letter-spacing: -0.012em; color: var(--ink); text-wrap: balance; }
+  .shead .lede { font-size: 17px; margin-top: 16px; max-width: 34em; }
+  h3 { margin: 0 0 10px; font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: 25px; line-height: 1.22; letter-spacing: -0.006em; color: var(--ink); text-wrap: balance; }
+  .prose p { margin: 0 0 16px; font-size: 16.5px; line-height: 1.62; color: var(--text); max-width: 38em; }
+  .prose p:last-child { margin-bottom: 0; }
+  .prose a, .items a, .notes a { text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 3px; }
+  .prose a:hover, .items a:hover, .notes a:hover { text-decoration-color: var(--ink); }
+  .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px 72px; align-items: start; }
+  .items { list-style: none; margin: 0; padding: 0; }
+  .items > li { padding: 26px 0 28px; border-top: 1px solid var(--rule); }
+  .items > li:first-child { border-top: 0; padding-top: 6px; }
+  .items p { margin: 0; font-size: 16.5px; line-height: 1.62; color: var(--text); max-width: 38em; }
+  .items b { color: var(--ink); font-weight: 600; }
+  .plain { list-style: none; margin: 18px 0 0; padding: 0; }
+  .plain li { padding: 12px 0 13px; border-top: 1px solid var(--rule); font-size: 16px; line-height: 1.55; color: var(--text); max-width: 38em; }
+  .plain li:first-child { border-top: 0; padding-top: 0; }
+  .plain b { color: var(--ink); font-weight: 600; }
+  .tint .plain li, .tint .items > li { border-top-color: #DDD5C9; }
+  ol.steps { margin: 0; padding: 0 0 0 1.3em; }
+  ol.steps li { padding: 10px 0 12px; font-size: 16.5px; line-height: 1.62; color: var(--text); max-width: 36em; }
+  ol.steps li::marker { color: var(--ink); font-weight: 600; }
+  ol.steps b { color: var(--ink); font-weight: 600; }
+
+  /* the lexical example */
+  .example { margin: 28px 0 0; border: 1px solid var(--rule); border-radius: 12px; background: #FFFFFF; overflow: hidden; }
+  .tint .example { border-color: #DDD5C9; }
+  .example .row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 16px; padding: 16px 20px; border-top: 1px solid var(--rule); font-size: 15.5px; line-height: 1.55; color: var(--text); }
+  .example .row:first-child { border-top: 0; }
+  .example .k { color: var(--muted); font-size: 14px; padding-top: 2px; }
+  .example mark { background: #FBE6D3; color: var(--ink); padding: 0 3px; border-radius: 3px; font-weight: 500; }
+  .example .q { font-family: "Newsreader", Georgia, serif; font-size: 21px; color: var(--ink); }
+
+  /* the pipeline diagram */
+  .diagram { margin: 36px 0 0; }
+  .diagram svg { width: 100%; height: auto; display: block; }
+  .diagram text { font-family: "Public Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  .diagram .name { font-family: "Newsreader", Georgia, serif; }
+  .diagram .cap { margin: 14px 0 0; font-size: 14px; color: var(--muted); max-width: 44em; }
+
+  /* charts */
+  .chart { margin: 36px 0 0; padding: 0; }
+  .chart + .chart { margin-top: 44px; }
+  .chart figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin-bottom: 14px; }
+  .chart figcaption b { font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: 23px; color: var(--ink); letter-spacing: -0.005em; }
+  .chart figcaption span { font-size: 14px; color: var(--muted); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px; color: var(--text); margin-bottom: 18px; }
+  .legend span { display: inline-flex; align-items: center; gap: 8px; }
+  .sw { width: 14px; height: 14px; border-radius: 3px; display: inline-block; flex: none; }
+  .sw.lex { background: var(--lex); }
+  .sw.den { background: var(--den); }
+  .sw.den.tr { background: repeating-linear-gradient(135deg, var(--den) 0 3px, #FFFFFF 3px 5px); }
+  .bars { list-style: none; margin: 0; padding: 0; }
+  .bars > li { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 18px; padding: 14px 0 16px; border-top: 1px solid var(--rule); align-items: center; }
+  .bars > li:first-child { border-top: 0; padding-top: 0; }
+  .tint .bars > li { border-top-color: #DDD5C9; }
+  .rowlab { font-size: 15px; line-height: 1.4; color: var(--ink); font-weight: 500; }
+  .rowlab small { display: block; font-weight: 400; font-size: 13px; color: var(--muted); margin-top: 2px; }
+  .pair { display: grid; gap: 4px; }
+  .bar { position: relative; height: 16px; display: flex; align-items: center; }
+  .bar::before { content: ""; display: block; height: 14px; width: calc(var(--v) * 1%); max-width: calc(100% - 60px); border-radius: 0 4px 4px 0; background: var(--lex); }
+  .bar.den::before { background: var(--den); }
+  .bar.den.tr::before { background: repeating-linear-gradient(135deg, var(--den) 0 3px, #FFFFFF 3px 5px); outline: 1px solid var(--den); outline-offset: -1px; }
+  .bar span { margin-left: 8px; font-size: 13.5px; color: var(--text); white-space: nowrap; }
+  .bar span i { font-style: normal; color: var(--muted); }
+  .bar:hover::before { filter: brightness(0.92); }
+  .chart details { margin-top: 16px; font-size: 14px; }
+  .chart summary { cursor: pointer; color: var(--muted); font-weight: 500; }
+  .chart summary:hover { color: var(--ink); }
+  .chart table { border-collapse: collapse; margin-top: 10px; width: 100%; max-width: 760px; }
+  .chart th, .chart td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); font-size: 14px; color: var(--text); vertical-align: top; }
+  .chart th { color: var(--ink); font-weight: 600; }
+  .chart td.n { text-align: right; padding-right: 18px; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .chart th.n { text-align: right; padding-right: 18px; }
+  .chart .src { margin: 12px 0 0; font-size: 13.5px; color: var(--muted); }
+  .chart .src a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 3px; }
+  .chart .src a:hover { color: var(--ink); }
+
+  .quote { margin: 28px 0 0; padding: 0 0 0 20px; border-left: 2px solid var(--lit); font-family: "Newsreader", Georgia, serif; font-size: 21px; line-height: 1.4; color: var(--ink); max-width: 30em; }
+  .quote small { display: block; margin-top: 8px; font-family: "Public Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 14px; color: var(--muted); }
+
+  .notes { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 72px; }
+  .notes li { break-inside: avoid; padding: 10px 0 12px; border-top: 1px solid var(--rule); font-size: 15px; line-height: 1.5; color: var(--text); }
+  .notes li:first-child { border-top: 0; padding-top: 0; }
+  .notes b { color: var(--ink); font-weight: 600; }
+
+  .footer { margin-top: auto; border-top: 1px solid var(--rule); padding: 34px 0 40px; }
+  .footrow { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .footrow .links { display: flex; gap: 22px; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+  .footrow .links a { color: var(--ink); }
+  .footrow svg { display: block; }
+
+  @media (max-width: 900px) {
+    .two { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+    .notes { columns: 1; }
+  }
+  @media (max-width: 720px) {
+    .wrap { padding: 0 24px; }
+    .nav { height: 68px; }
+    .navr { gap: 12px; font-size: 14px; }
+    .navr a { white-space: nowrap; }
+    .navr .btn { height: 38px; padding: 0 12px; font-size: 14px; }
+    h1 { font-size: 40px; }
+    h2 { font-size: 31px; }
+    .pagehead { padding-top: 36px; }
+    .head { padding-bottom: 56px; }
+    .lede { font-size: 18.5px; }
+    .jump { gap: 8px 20px; font-size: 14.5px; }
+    .sec { padding-block: 60px 68px; }
+    .shead { margin-bottom: 24px; }
+    .bars > li { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .bar::before { max-width: calc(100% - 64px); }
+    .example .row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+    .footer { padding: 22px 0 28px; }
+  }
+  @media (max-width: 960px) {
+    .nav { height: auto; flex-wrap: wrap; row-gap: 12px; padding-top: 16px; padding-bottom: 12px; }
+    .navr { flex: 1 1 100%; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+  }
+  @media (max-width: 480px) { .navr .navabout { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .bar:hover::before { filter: none; } }
+    .chart details { overflow-x: auto; }
+  </style>
+<link rel="stylesheet" href="static/nav.css">
+<script defer src="/static/campaign-links.js"></script>
+<script defer src="/static/analytics.js"></script>
+<script defer src="static/nav.js"></script>
+<script defer src="static/signup-ref.js"></script>
+</head>
+<body>
+<div class="site">
+<header class="wrap nav">
+  <a class="brand" href="index.html" aria-label="Passim"><svg width="136.2" height="34.0" style="display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422.624 105.476" role="img" aria-label="Passim">
+<g transform="translate(0.000 0.000) scale(1.05476) translate(-26.500 -0.000)"><line x1="30.0" y1="3.5" x2="30.0" y2="96.5" stroke="#13264F" stroke-width="7.0" stroke-linecap="round"/><circle cx="40.26" cy="13.35" r="2.40" fill="#13264F"/><circle cx="52.26" cy="5.14" r="2.79" fill="#13264F"/><circle cx="66.76" cy="4.12" r="3.18" fill="#13264F"/><circle cx="79.80" cy="10.56" r="3.57" fill="#13264F"/><circle cx="87.80" cy="22.69" r="3.96" fill="#13264F"/><circle cx="88.59" cy="37.21" r="4.34" fill="#13264F"/><circle cx="81.94" cy="50.13" r="4.73" fill="#13264F"/><circle cx="69.68" cy="57.94" r="5.12" fill="#13264F"/><circle cx="55.15" cy="58.49" r="5.51" fill="#13264F"/><circle cx="42.33" cy="51.63" r="6.70" fill="#D9812F"/></g><path d="M44.86 -24.19Q44.86 -34.79 41.35 -39.75Q37.84 -44.71 30.58 -44.71Q28.06 -44.71 25.78 -44.14Q23.5 -43.58 21.42 -42.36Q19.34 -41.14 17.38 -39.11L16.78 -40.28Q20.12 -43.83 22.89 -46.17Q25.66 -48.5 28.04 -49.85Q30.41 -51.19 32.57 -51.75Q34.73 -52.3 36.85 -52.3Q43.29 -52.3 47.84 -49.35Q52.39 -46.4 54.8 -41.05Q57.2 -35.69 57.2 -28.35Q57.2 -19.01 53.66 -12.41Q50.12 -5.82 43.9 -2.36Q37.67 1.1 29.58 1.1Q26.65 1.1 23.64 0.68Q20.62 0.26 17.77 -0.63Q14.91 -1.52 12.39 -2.91H20.11V19.19L27.69 20.74V22.15H1.79V20.74L8.37 19.19V-41.63Q7.72 -42.12 6.84 -42.74Q5.97 -43.37 4.67 -44.32Q3.38 -45.27 1.53 -46.67V-47.72L19.68 -52.74H20.11V-44.05V-11.98Q20.11 -8.92 21.54 -6.56Q22.96 -4.2 25.46 -2.88Q27.96 -1.55 31.1 -1.55Q35.47 -1.55 38.55 -4.04Q41.63 -6.53 43.24 -11.56Q44.86 -16.6 44.86 -24.19ZM95.13 -33.03 95.48 -30.79Q89.26 -28.79 85.41 -26.95Q81.55 -25.12 79.52 -23.25Q77.49 -21.38 76.74 -19.29Q75.99 -17.2 75.99 -14.65Q75.99 -10.42 78.22 -8.36Q80.44 -6.29 83.74 -6.29Q86.27 -6.29 88.14 -7.29Q90.01 -8.28 91.07 -10.25Q92.13 -12.21 92.13 -15.13V-38.32Q92.13 -43.12 89.72 -45.65Q87.31 -48.18 82.38 -48.18Q79.99 -48.18 77.7 -47.86Q75.41 -47.54 74.05 -46.94L76.53 -49.24Q76.31 -46.9 75.97 -44.83Q75.62 -42.77 75.15 -41.23Q74.68 -39.7 74.04 -38.89Q73.34 -38 71.93 -37.47Q70.51 -36.94 68.93 -36.94Q66.88 -36.94 65.75 -37.71Q64.63 -38.48 64.63 -40.02Q64.63 -42.17 66.72 -44.33Q68.81 -46.5 72.19 -48.3Q75.56 -50.11 79.57 -51.21Q83.58 -52.3 87.41 -52.3Q93.4 -52.3 97.01 -50.56Q100.61 -48.82 102.24 -45.66Q103.87 -42.51 103.87 -38.24V-9.44Q103.87 -7.91 104.36 -6.97Q104.84 -6.03 105.74 -5.61Q106.63 -5.18 107.78 -5.18Q109.34 -5.18 110.88 -5.66Q112.41 -6.14 114.05 -7.21V-5.51Q110.3 -1.35 107.29 -0.12Q104.27 1.1 100.86 1.1Q97.63 1.1 95.74 -0.26Q93.85 -1.62 93.02 -4.28Q92.19 -6.94 92.04 -10.82L92.35 -10.67Q91.45 -7.1 89.53 -4.46Q87.61 -1.82 84.89 -0.37Q82.17 1.07 78.86 1.07Q72.33 1.07 68.26 -2.32Q64.2 -5.7 64.2 -11.94Q64.2 -15.18 65.31 -17.69Q66.42 -20.2 69.61 -22.48Q72.81 -24.76 78.95 -27.27Q85.1 -29.78 95.13 -33.03ZM136.47 -52.3Q140.12 -52.3 143 -51.61Q145.88 -50.91 148.9 -49.52L150.61 -35.74H149.05L142.06 -49.37L146.16 -44.91Q143.44 -47.67 141.1 -48.79Q138.75 -49.92 135.63 -49.92Q131.27 -49.92 128.92 -48.05Q126.57 -46.18 126.57 -42.57Q126.57 -40.6 127.4 -38.94Q128.22 -37.28 130.79 -35.66Q133.36 -34.03 138.68 -32.09Q142.63 -30.67 145.27 -28.94Q147.91 -27.2 149.45 -25.17Q150.98 -23.14 151.63 -20.77Q152.27 -18.39 152.27 -15.64Q152.27 -10.7 149.55 -6.92Q146.83 -3.14 142.27 -1.02Q137.71 1.1 132.07 1.1Q127.9 1.1 124.69 0.35Q121.48 -0.4 118.75 -1.83L115.94 -17.67H117.72L126.39 -1.47L123.72 -4.19Q125.05 -3.24 126.52 -2.62Q127.99 -1.99 129.57 -1.67Q131.14 -1.35 132.72 -1.35Q136.97 -1.35 140.22 -3.72Q143.46 -6.09 143.46 -10.9Q143.46 -12.74 142.86 -14.27Q142.25 -15.81 140.84 -17.17Q139.43 -18.53 137.02 -19.81Q134.6 -21.09 130.93 -22.36Q126.06 -24.09 123.19 -26.28Q120.32 -28.48 119.08 -31.27Q117.85 -34.06 117.85 -37.52Q117.85 -42.19 120.38 -45.49Q122.91 -48.79 127.13 -50.54Q131.36 -52.3 136.47 -52.3ZM179.22 -52.3Q182.87 -52.3 185.75 -51.61Q188.63 -50.91 191.65 -49.52L193.36 -35.74H191.8L184.81 -49.37L188.91 -44.91Q186.19 -47.67 183.85 -48.79Q181.5 -49.92 178.38 -49.92Q174.02 -49.92 171.67 -48.05Q169.32 -46.18 169.32 -42.57Q169.32 -40.6 170.15 -38.94Q170.97 -37.28 173.54 -35.66Q176.11 -34.03 181.43 -32.09Q185.38 -30.67 188.02 -28.94Q190.66 -27.2 192.2 -25.17Q193.73 -23.14 194.38 -20.77Q195.02 -18.39 195.02 -15.64Q195.02 -10.7 192.3 -6.92Q189.58 -3.14 185.02 -1.02Q180.46 1.1 174.82 1.1Q170.65 1.1 167.44 0.35Q164.23 -0.4 161.5 -1.83L158.69 -17.67H160.47L169.14 -1.47L166.47 -4.19Q167.8 -3.24 169.27 -2.62Q170.74 -1.99 172.32 -1.67Q173.89 -1.35 175.47 -1.35Q179.72 -1.35 182.97 -3.72Q186.21 -6.09 186.21 -10.9Q186.21 -12.74 185.61 -14.27Q185 -15.81 183.59 -17.17Q182.18 -18.53 179.77 -19.81Q177.35 -21.09 173.68 -22.36Q168.81 -24.09 165.94 -26.28Q163.07 -28.48 161.83 -31.27Q160.6 -34.06 160.6 -37.52Q160.6 -42.19 163.13 -45.49Q165.66 -48.79 169.88 -50.54Q174.11 -52.3 179.22 -52.3ZM212.59 -59.3Q209.16 -59.3 207.17 -61.58Q205.18 -63.87 205.18 -66.76Q205.18 -69.62 207.17 -71.68Q209.16 -73.74 212.59 -73.74Q216.03 -73.74 217.93 -71.68Q219.82 -69.62 219.82 -66.76Q219.82 -63.87 217.93 -61.58Q216.03 -59.3 212.59 -59.3ZM219.19 -52.74V-42.76V-2.93L225.66 -1.41V0H200.87V-1.41L207.45 -2.96V-41.62Q206.9 -42.04 205.87 -42.78Q204.85 -43.53 203.5 -44.52Q202.16 -45.52 200.61 -46.67V-47.72L218.76 -52.74ZM247.81 -42.37V-2.93L254.18 -1.41V0H229.49V-1.41L236.07 -2.96V-41.62Q235.26 -42.25 233.76 -43.4Q232.27 -44.55 229.23 -46.67V-47.72L247.38 -52.74H247.81ZM278.49 -37.12V-2.93L284.86 -1.41V0H260.34V-1.41L266.75 -2.93V-35.35Q266.75 -38.26 265.78 -40.14Q264.81 -42.02 262.81 -42.95Q260.8 -43.89 257.65 -43.89Q254.52 -43.89 251.56 -43.03Q248.59 -42.18 246.37 -41.08L245.89 -42.35Q249.6 -45.52 252.3 -47.46Q254.99 -49.41 257.1 -50.44Q259.21 -51.48 261.16 -51.84Q263.11 -52.2 265.34 -52.2Q269.88 -52.2 272.79 -50.57Q275.69 -48.94 277.09 -45.61Q278.49 -42.27 278.49 -37.12ZM309.17 -37.12V-2.96L315.74 -1.41V0H291.02V-1.41L297.43 -2.93V-35.35Q297.43 -38.26 296.46 -40.14Q295.49 -42.02 293.49 -42.95Q291.48 -43.89 288.33 -43.89Q285.2 -43.89 282.24 -43.03Q279.27 -42.18 277.05 -41.08L276.57 -42.35Q280.28 -45.52 282.98 -47.46Q285.67 -49.41 287.78 -50.44Q289.89 -51.48 291.84 -51.84Q293.79 -52.2 296.02 -52.2Q302.83 -52.2 306 -48.53Q309.17 -44.86 309.17 -37.12Z" fill="#13264F" transform="translate(106.884 83.326)"/>
+</svg></a>
+  <nav class="navr">
+    <details class="navmenu">
+      <summary>Research</summary>
+      <div class="navpanel">
+        <a href="library.html">Library</a>
+        <a href="citator.html">Citator</a>
+        <a href="data.html">Court and agency data</a>
+        <a href="removal-defense.html">For removal defense</a>
+        <a href="business-immigration.html">For business immigration</a>
+        <a href="federal-litigation.html">For federal litigation</a>
+        <a href="criminal-immigration.html">For criminal-immigration work</a>
+      </div>
+    </details>
+    <details class="navmenu">
+      <summary>Free Resources</summary>
+      <div class="navpanel">
+        <a href="whats-new.html">What’s New</a>
+        <a href="/litigation/">Litigation</a>
+        <a href="/mandamus/">Mandamus</a>
+        <a href="/immigration-judges/">Immigration Judges</a>
+      </div>
+    </details>
+    <a href="pricing.html">Pricing</a>
+    <a class="navabout" href="about.html">About</a>
+    <a class="navcontact" href="contact.html">Contact</a>
+      <a class="btn" href="connect.html">Get started</a>
+  </nav>
+</header>
+
+<main>
+<section class="wrap head">
+  <div class="pagehead">
+    <h1>Two ways to find a case</h1>
+    <p class="lede">AI research tools look up authority in one of two ways: by matching the words you typed, or by matching what they mean. The two behave differently on legal text, and the difference has been measured. This page explains both, shows what the published studies found, and ends with how Passim AI searches.</p>
+  </div>
+  <ul class="jump" aria-label="On this page">
+    <li><a href="#lexical">Word matching</a></li>
+    <li><a href="#rag">RAG and embeddings</a></li>
+    <li><a href="#research">What the research shows</a></li>
+    <li><a href="#why">Why words win on case law</a></li>
+    <li><a href="#passim">How Passim searches</a></li>
+    <li><a href="#sources">Sources</a></li>
+  </ul>
+</section>
+
+<section class="sec tint" id="lexical">
+  <div class="wrap">
+    <div class="shead">
+      <h2>Word matching, done carefully</h2>
+      <p class="lede">Lexical search is keyword search with a scoring formula behind it. It’s older than the web and it still runs most of the search you use.</p>
+    </div>
+    <div class="two">
+      <div class="prose">
+        <p>A lexical index records, for every word in the library, which documents contain it and how often. A query is scored by the words it shares with each document. The formula most engines use, BM25, adds two refinements that matter in law. A word that appears in few documents counts for more than a word that appears everywhere, so <em>recklessness</em> outweighs <em>violence</em>. And a passage that uses a word several times in a short span scores higher than a long opinion that mentions it once in a factual recital.</p>
+        <p>That is the whole mechanism. There’s no model of what the words mean, which is both the limitation and the reason it’s trustworthy: a result matched because it contains the words, and the engine can show you which ones.</p>
+        <div class="example" aria-label="How a lexical query is scored">
+          <div class="row"><div class="k">Query</div><div class="q">recklessness crime of violence</div></div>
+          <div class="row"><div class="k">What’s matched</div><div>Decisions containing <mark>recklessness</mark>, <mark>crime</mark>, and <mark>violence</mark>. The word <em>of</em> is ignored.</div></div>
+          <div class="row"><div class="k">What’s weighed</div><div><mark>recklessness</mark> appears in far fewer decisions than <mark>violence</mark>, so it carries more weight. A decision that discusses recklessness at length in a crime-of-violence analysis rises. A decision that mentions violence once in the facts sinks.</div></div>
+          <div class="row"><div class="k">What’s missed</div><div>A decision that reaches the same question using <em>reckless mens rea</em> and <em>violent felony</em> shares one word with the query and scores poorly, even though <a href="https://www.supremecourt.gov/opinions/20pdf/19-5410_8nj9.pdf">Borden v. United States</a> is exactly that decision.</div></div>
+        </div>
+      </div>
+      <div>
+        <h3>What it does well</h3>
+        <ul class="plain">
+          <li><b>Exact strings match exactly.</b> Citations, docket numbers, statutory subsections, party names, and terms of art are found by their characters. Nothing has to understand them.</li>
+          <li><b>You can see why.</b> The matched words can be highlighted in the result. In a profession that verifies everything, that’s a feature.</li>
+          <li><b>New decisions are searchable the moment they’re indexed.</b> No model has to process them first, and the index doesn’t go stale when a model changes.</li>
+          <li><b>Long documents are searched by passage.</b> A forty-page opinion is scored paragraph by paragraph, so the one paragraph that matters is enough to find it.</li>
+        </ul>
+        <h3 style="margin-top:34px">Where it fails</h3>
+        <ul class="plain">
+          <li><b>Different words, same idea.</b> A question about being “deported for drunk driving” shares no words with <a href="https://www.law.cornell.edu/uscode/text/8/1227">8 U.S.C. § 1227(a)(2)</a>, which answers it in terms of convictions, moral turpitude, and aggravated felonies.</li>
+          <li><b>Stems and spellings.</b> <em>Parole</em> and <em>parol</em> share a stem. <em>Protección</em> loses its accent in some tokenizers. Scanned decisions carry OCR errors that break words.</li>
+          <li><b>No sense of the question.</b> A fact pattern that calls for a rule the asker can’t name yet gives the engine nothing to match.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="rag">
+  <div class="wrap">
+    <div class="shead">
+      <h2>RAG, and what people mean by it</h2>
+      <p class="lede">Retrieval-augmented generation is a design, not a search method. The search step inside it can be lexical or it can use embeddings, and the vocabulary around it has gotten loose.</p>
+    </div>
+    <div class="prose">
+      <p>In a RAG system the language model looks things up before it answers, and the answer is built from what came back, with citations to it. That is a sound design for legal work: the model is reading current authority instead of reciting what it remembers from training. The part that varies is the retriever. It can be a lexical index like the one above, or an embedding index, or both. When a legal AI product says it uses RAG or semantic search, it almost always means the embedding kind, and that is what this page compares against word matching.</p>
+    </div>
+    <div class="diagram" role="img" aria-label="A RAG pipeline: a question goes to a retriever, which can be a lexical index or an embedding index; the passages it returns go to the language model, which writes an answer with citations.">
+      <svg viewBox="0 0 1100 230" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#13264F"/></marker>
+        </defs>
+        <g fill="none" stroke="#13264F" stroke-width="1.5">
+          <rect x="8" y="40" width="190" height="78" rx="10"/>
+          <rect x="268" y="18" width="250" height="122" rx="10"/>
+          <rect x="588" y="40" width="190" height="78" rx="10"/>
+          <rect x="848" y="40" width="244" height="78" rx="10"/>
+        </g>
+        <g stroke="#13264F" stroke-width="1.5" marker-end="url(#arr)">
+          <line x1="200" y1="79" x2="264" y2="79"/>
+          <line x1="520" y1="79" x2="584" y2="79"/>
+          <line x1="780" y1="79" x2="844" y2="79"/>
+        </g>
+        <g fill="#13264F" font-size="22" class="name" text-anchor="middle">
+          <text x="103" y="87">Your question</text>
+          <text x="393" y="66">Retriever</text>
+          <text x="683" y="87">Passages</text>
+          <text x="970" y="87">Answer with citations</text>
+        </g>
+        <g fill="#7A7167" font-size="14" text-anchor="middle">
+          <text x="393" y="94">a lexical index, an embedding index,</text>
+          <text x="393" y="114">or both merged</text>
+        </g>
+        <g fill="#4B4742" font-size="14" text-anchor="middle">
+          <text x="103" y="160">written by you or</text>
+          <text x="103" y="180">by your AI assistant</text>
+          <text x="683" y="160">the model reads these,</text>
+          <text x="683" y="180">not its memory</text>
+          <text x="970" y="160">each cite links to</text>
+          <text x="970" y="180">the passage it came from</text>
+        </g>
+        <circle cx="393" cy="206" r="6" fill="#D9812F"/>
+        <text x="408" y="211" fill="#4B4742" font-size="14">This page is about the choice inside this box.</text>
+      </svg>
+    </div>
+    <div class="two" style="margin-top:56px">
+      <div class="prose">
+        <h3>How embeddings match</h3>
+        <p>An embedding model converts a passage into a long list of numbers that places it in a space where passages with similar meaning sit near each other. Your question is converted the same way, and the search returns the nearest passages. Nothing is matched word for word, which is the point: “drunk driving” and “operating a vehicle while intoxicated” land close together, and a question in plain English can find a statute written in none of the same words.</p>
+        <p>The model learned what “similar” means from the text it was trained on. For general-purpose embedding models, that text is the open web. The studies below turn on that fact.</p>
+      </div>
+      <div>
+        <h3>What it costs</h3>
+        <ul class="plain">
+          <li><b>The model decides what counts as similar.</b> To a web-trained model, asylum and withholding sit close together, and so do inadmissible and deportable. Those are the distinctions legal research turns on.</li>
+          <li><b>One vector per chunk.</b> Text is cut into chunks and each gets a single vector. Compress a long opinion into a few hundred numbers and the paragraph that matters is averaged away.</li>
+          <li><b>Strings blur.</b> A citation or a section number isn’t a meaning. Models place <em>27 I&amp;N Dec. 316</em> near other citations, not near the one decision it names.</li>
+          <li><b>Nothing to show.</b> A nearest-neighbor score can’t be explained by pointing at words in the text.</li>
+          <li><b>Rebuilds.</b> Changing the embedding model means re-encoding the whole library.</li>
+          <li><b>Hallucination remains.</b> Retrieval narrows what the model sees. It doesn’t make the model read correctly. A 2025 study of the leading commercial legal RAG tools found they hallucinated on 17 to 33 percent of queries (<a href="https://arxiv.org/abs/2405.20362">Magesh et al.</a>).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint" id="research">
+  <div class="wrap">
+    <div class="shead">
+      <h2>What the research shows</h2>
+      <p class="lede">Head-to-head comparisons on legal collections go back to the COLIEE shared task in 2021 and now cover U.S. case law, European and Asian statutes, bar exam questions, and end-to-end legal RAG. The pattern is consistent enough to state plainly. Every number below is read from the paper’s own results table; the papers are listed under <a href="#sources">Sources</a>.</p>
+    </div>
+
+    <div class="two">
+      <div class="prose">
+        <h3>On case law, word matching holds its own</h3>
+        <p>When no one has trained the embedding model on legal text, BM25 matches or beats it on every case-law benchmark published. The gap is widest on the hardest set, CLERC, built from 1.84 million U.S. opinions: BM25 found 48 percent of the cited cases within its first thousand results, the best general embedding model 42, and the late-interaction model ColBERT 18. In 2021 a team entered an untouched BM25 system in the COLIEE case-retrieval competition and <a href="https://arxiv.org/abs/2105.05686">placed second</a> against every neural entry. By <a href="https://dl.acm.org/doi/10.1145/3769126.3785016">2025</a>, every team in that competition started from BM25 and added neural steps on top.</p>
+        <p>The one qualifier is important: this holds for embedding models as they come off the shelf. What happens when they’re trained on legal pairs is a separate result, below.</p>
+      </div>
+      <figure class="chart">
+        <figcaption><b>Case law, models as they ship</b><span>Recall, percent. Higher is better.</span></figcaption>
+        <div class="legend"><span><i class="sw lex"></i>Word matching (BM25)</span><span><i class="sw den"></i>Embeddings, general model</span></div>
+        <ol class="bars">
+          <li><div class="rowlab">CLERC<small>1.84M U.S. opinions · recall at 1,000</small></div><div class="pair"><div class="bar lex" style="--v:48.3" title="BM25: 48.3"><span>48.3</span></div><div class="bar den" style="--v:42.4" title="BGE, best general embedding: 42.4"><span>42.4</span></div></div></li>
+          <li><div class="rowlab">COLIEE<small>Canadian Federal Court · recall at 10</small></div><div class="pair"><div class="bar lex" style="--v:38.1" title="BM25: 38.1"><span>38.1</span></div><div class="bar den" style="--v:32.7" title="E5-large: 32.7"><span>32.7</span></div></div></li>
+          <li><div class="rowlab">CLERC, short window<small>same corpus · recall at 10</small></div><div class="pair"><div class="bar lex" style="--v:11.8" title="BM25: 11.8"><span>11.8</span></div><div class="bar den" style="--v:6.8" title="E5-large: 6.8"><span>6.8</span></div></div></li>
+          <li><div class="rowlab">LeCaRDv2<small>Chinese criminal cases · recall averaged over cutoffs</small></div><div class="pair"><div class="bar lex" style="--v:58.7" title="BM25: 58.7"><span>58.7</span></div><div class="bar den" style="--v:50.0" title="bge-m3: 50.0"><span>50.0</span></div></div></li>
+          <li><div class="rowlab">COLIEE 2021<small>paragraph level · recall at 100 · DPR trained on COLIEE</small></div><div class="pair"><div class="bar lex" style="--v:53.0" title="BM25: 53.0"><span>53.0</span></div><div class="bar den" style="--v:47.8" title="DPR trained on COLIEE paragraphs: 47.8"><span>47.8</span></div></div></li>
+        </ol>
+        <details><summary>Table</summary>
+          <table><thead><tr><th>Benchmark</th><th>Metric</th><th class="n">BM25</th><th class="n">Embeddings</th><th>Embedding model</th></tr></thead>
+          <tbody>
+            <tr><td>CLERC</td><td>Recall@1000</td><td class="n">48.3</td><td class="n">42.4</td><td>BGE En v1.5</td></tr>
+            <tr><td>COLIEE (Zheng et al.)</td><td>Recall@10</td><td class="n">38.1</td><td class="n">32.7</td><td>E5-large-v2</td></tr>
+            <tr><td>CLERC (Zheng et al.)</td><td>Recall@10</td><td class="n">11.8</td><td class="n">6.8</td><td>E5-large-v2</td></tr>
+            <tr><td>LeCaRDv2</td><td>Average recall</td><td class="n">58.7</td><td class="n">50.0</td><td>bge-m3</td></tr>
+            <tr><td>COLIEE 2021 (DoSSIER)</td><td>Recall@100, paragraphs</td><td class="n">53.0</td><td class="n">47.8</td><td>DPR trained on COLIEE; 11.7 at whole-document level</td></tr>
+          </tbody></table>
+        </details>
+        <p class="src">Sources: <a href="https://arxiv.org/abs/2406.17186">Hou et al. 2025</a>, <a href="https://arxiv.org/abs/2505.03970">Zheng et al. 2025</a>, <a href="https://arxiv.org/abs/2606.17220">LeCaRDv2 study 2026</a>, <a href="https://arxiv.org/abs/2108.03937">Althammer et al. 2021</a>.</p>
+      </figure>
+    </div>
+
+    <div class="two" style="margin-top:88px">
+      <div class="prose">
+        <h3>On statutes asked in plain language, trained embeddings win</h3>
+        <p>Flip the setting and the result flips. When the questions come from the public and the answers are statutes, the words rarely match, and an embedding model trained on question-and-statute pairs pulls far ahead. On BSARD, 1,100 questions from Belgian citizens against 22,600 articles of Belgian law, the trained model found 75 percent of the right articles in its first hundred results to BM25's 51. A 2026 Korean study of fire-safety regulations shows the same gap, and so does a U.S. benchmark of housing-law questions across fifty states.</p>
+        <p>Trained is the operative word. The same BSARD paper tried the embedding model before training it and it found 4 percent.</p>
+      </div>
+      <figure class="chart">
+        <figcaption><b>Statutes, plain-language questions</b><span>Recall, percent. Higher is better.</span></figcaption>
+        <div class="legend"><span><i class="sw lex"></i>Word matching (BM25)</span><span><i class="sw den"></i>Embeddings, trained on the domain</span></div>
+        <ol class="bars">
+          <li><div class="rowlab">BSARD<small>Belgian statutes, citizen questions · recall at 100</small></div><div class="pair"><div class="bar lex" style="--v:51.3" title="BM25: 51.3"><span>51.3</span></div><div class="bar den" style="--v:74.8" title="Trained CamemBERT bi-encoder: 74.8"><span>74.8</span></div></div></li>
+          <li><div class="rowlab">Korean fire-safety law<small>agency Q&amp;A portal · recall at 10</small></div><div class="pair"><div class="bar lex" style="--v:23.4" title="BM25: 23.4"><span>23.4</span></div><div class="bar den" style="--v:53.8" title="BGE-M3: 53.8"><span>53.8</span></div></div></li>
+          <li><div class="rowlab">Housing Statute QA<small>50 U.S. jurisdictions · recall at 10, strict scoring</small></div><div class="pair"><div class="bar lex" style="--v:18.3" title="BM25: 18.3"><span>18.3</span></div><div class="bar den" style="--v:24.4" title="E5-large: 24.4"><span>24.4</span></div></div></li>
+          <li><div class="rowlab">BSARD, untrained model<small>same test, CamemBERT before training · recall at 100</small></div><div class="pair"><div class="bar lex" style="--v:51.3" title="BM25: 51.3"><span>51.3</span></div><div class="bar den" style="--v:4.2" title="CamemBERT without training: 4.2"><span>4.2</span></div></div></li>
+        </ol>
+        <details><summary>Table</summary>
+          <table><thead><tr><th>Benchmark</th><th>Metric</th><th class="n">BM25</th><th class="n">Embeddings</th><th>Embedding model</th></tr></thead>
+          <tbody>
+            <tr><td>BSARD</td><td>Recall@100</td><td class="n">51.3</td><td class="n">74.8</td><td>Two-tower CamemBERT, trained on BSARD</td></tr>
+            <tr><td>Korean fire-safety statutes</td><td>Recall@10</td><td class="n">23.4</td><td class="n">53.8</td><td>BGE-M3</td></tr>
+            <tr><td>Housing Statute QA</td><td>Recall@10, lower bound</td><td class="n">18.3</td><td class="n">24.4</td><td>E5-large-v2</td></tr>
+            <tr><td>BSARD, untrained</td><td>Recall@100</td><td class="n">51.3</td><td class="n">4.2</td><td>CamemBERT, no training</td></tr>
+          </tbody></table>
+        </details>
+        <p class="src">Sources: <a href="https://aclanthology.org/2022.acl-long.468/">Louis and Spanakis 2022</a>, <a href="https://arxiv.org/abs/2604.06173">Chae et al. 2026</a>, <a href="https://arxiv.org/abs/2505.03970">Zheng et al. 2025</a>.</p>
+      </figure>
+    </div>
+
+    <div class="two" style="margin-top:88px">
+      <div class="prose">
+        <h3>Training on legal pairs flips the case-law result too</h3>
+        <p>The CLERC authors took the embedding model that lost to BM25 and trained it on their own corpus of judges citing cases. Recall at a thousand went from 42 to 69, well past BM25. A separate 2025 study measured the effect on answers rather than on retrieval: with the same generator and the same legal corpus, a general embedding retriever produced answers as accurate as BM25, and a legally trained one was eight points better.</p>
+        <p>So the honest summary isn’t that embeddings fail on case law. It’s that embeddings earn their place only after someone trains them on the right pairs, and that general models, the ones most products ship with, don’t get there on their own.</p>
+      </div>
+      <figure class="chart">
+        <figcaption><b>Same corpus, three retrievers</b><span>CLERC, recall at 1,000, percent.</span></figcaption>
+        <div class="legend"><span><i class="sw lex"></i>Word matching (BM25)</span><span><i class="sw den"></i>Embeddings, general model</span><span><i class="sw den tr"></i>Embeddings, trained on CLERC</span></div>
+        <ol class="bars">
+          <li><div class="rowlab">BM25<small>no training</small></div><div class="pair"><div class="bar lex" style="--v:48.3" title="BM25: 48.3"><span>48.3</span></div></div></li>
+          <li><div class="rowlab">General embedding<small>BGE En v1.5, as shipped</small></div><div class="pair"><div class="bar den" style="--v:42.4" title="BGE: 42.4"><span>42.4</span></div></div></li>
+          <li><div class="rowlab">Legal-trained embedding<small>LegalBERT DPR, trained on CLERC</small></div><div class="pair"><div class="bar den tr" style="--v:68.5" title="Fine-tuned LegalBERT DPR: 68.5"><span>68.5</span></div></div></li>
+        </ol>
+        <details><summary>Table</summary>
+          <table><thead><tr><th>Retriever</th><th class="n">Recall@1000</th><th class="n">nDCG@10</th></tr></thead>
+          <tbody>
+            <tr><td>BM25</td><td class="n">48.3</td><td class="n">5.40</td></tr>
+            <tr><td>BGE En v1.5, general</td><td class="n">42.4</td><td class="n">3.43</td></tr>
+            <tr><td>LegalBERT DPR, trained on CLERC</td><td class="n">68.5</td><td class="n">14.67</td></tr>
+          </tbody></table>
+        </details>
+        <p class="src">Sources: <a href="https://arxiv.org/abs/2406.17186">Hou et al. 2025</a>; answer accuracy from <a href="https://arxiv.org/abs/2504.01840">LRAGE 2025</a> (BM25 55.6, general DPR 55.1, legal-trained DPR 63.7 percent).</p>
+      </figure>
+    </div>
+
+    <div class="two" style="margin-top:88px">
+      <div class="prose">
+        <h3>The hardest questions defeat both, and rewriting the question helps most</h3>
+        <p>A 2025 Stanford benchmark built from bar exam fact patterns asked retrievers to find the passage a question turns on. BM25 found it in 5 percent of cases within ten results; the best general embedding model found it in 7. The authors' diagnosis was that these questions require reasoning before searching: you have to know what rule is at issue before any retriever can find it. When they had a language model restate each question in legal terms first, both retrievers improved, and the lexical one improved most.</p>
+        <p>A second 2025 study made the same point on a dataset of four million judicial citations. BM25 alone found the cited passage within ten results 28 percent of the time. An embedding model trained on the dataset managed 51. BM25 with the query rewritten by a trained language model reached 62.</p>
+        <blockquote class="quote">“These findings suggest that retrievers must themselves be reasoners too.”<small>Zheng et al., A Reasoning-Focused Legal Retrieval Benchmark, 2025</small></blockquote>
+      </div>
+      <figure class="chart">
+        <figcaption><b>What rewriting the question does</b><span>Recall at 10, percent.</span></figcaption>
+        <div class="legend"><span><i class="sw lex"></i>Word matching (BM25)</span><span><i class="sw den"></i>Embeddings</span></div>
+        <ol class="bars">
+          <li><div class="rowlab">Bar Exam QA<small>fact patterns · as asked</small></div><div class="pair"><div class="bar lex" style="--v:5.0" title="BM25: 5.0"><span>5.0</span></div><div class="bar den" style="--v:7.0" title="E5-large: 7.0"><span>7.0</span></div></div></li>
+          <li><div class="rowlab">Bar Exam QA<small>question restated in legal terms by an LLM</small></div><div class="pair"><div class="bar lex" style="--v:11.3" title="BM25 with structured-reasoning expansion: about 11.3"><span>11.3</span></div><div class="bar den" style="--v:15.9" title="E5-large with structured-reasoning expansion: about 15.9"><span>15.9</span></div></div></li>
+          <li><div class="rowlab">LePaRD<small>4M judicial citations · as asked · DPR trained on LePaRD</small></div><div class="pair"><div class="bar lex" style="--v:28.2" title="BM25: 28.2"><span>28.2</span></div><div class="bar den" style="--v:51.0" title="DPR trained on LePaRD: 51.0"><span>51.0</span></div></div></li>
+          <li><div class="rowlab">LePaRD<small>query rewritten by a trained LLM</small></div><div class="pair"><div class="bar lex" style="--v:62.2" title="BM25 with GuRE rewriting: 62.2"><span>62.2</span></div><div class="bar den" style="--v:60.2" title="ModernBERT with GuRE rewriting: 60.2"><span>60.2</span></div></div></li>
+        </ol>
+        <details><summary>Table</summary>
+          <table><thead><tr><th>Benchmark</th><th>Query</th><th class="n">BM25</th><th class="n">Embeddings</th><th>Embedding model</th></tr></thead>
+          <tbody>
+            <tr><td>Bar Exam QA</td><td>As asked</td><td class="n">5.0</td><td class="n">7.0</td><td>E5-large-v2</td></tr>
+            <tr><td>Bar Exam QA</td><td>Structured-reasoning expansion</td><td class="n">11.3</td><td class="n">15.9</td><td>E5-large-v2 (baseline plus the paper’s reported gains of 6.28 and 8.86)</td></tr>
+            <tr><td>LePaRD, 10K pool</td><td>As asked</td><td class="n">28.2</td><td class="n">51.0</td><td>DPR fine-tuned on LePaRD</td></tr>
+            <tr><td>LePaRD, 10K pool</td><td>GuRE rewriting</td><td class="n">62.2</td><td class="n">60.2</td><td>ModernBERT, untrained, with rewriting</td></tr>
+          </tbody></table>
+        </details>
+        <p class="src">Sources: <a href="https://arxiv.org/abs/2505.03970">Zheng et al. 2025</a>, <a href="https://aclanthology.org/2025.nllp-1.31.pdf">Kim et al. 2025</a>, <a href="https://aclanthology.org/2024.acl-long.532/">Mahari et al. 2024</a>.</p>
+      </figure>
+    </div>
+
+    <div class="two" style="margin-top:88px">
+      <div class="prose">
+        <h3>Mixing both isn’t free</h3>
+        <p>The natural compromise is a hybrid: run both, merge the lists. The studies that tried it got mixed results. The 2021 COLIEE team whose merged system beat BM25 on their development data lost to plain BM25 on the test data. A 2025 study of legal contracts and privacy policies added BM25 to an embedding pipeline, watched passage-level precision fall, and removed it. The Korean statute study found that rank fusion with BM25 lowered recall for both embedding models it tested. Where hybrids do help, in the COLIEE pipelines, they work by widening the pool of candidates rather than by blending scores.</p>
+      </div>
+      <div class="prose">
+        <h3>Retrieval doesn’t cure hallucination</h3>
+        <p>None of this changes what happens after retrieval. The Stanford study of commercial legal research tools tested products that retrieve before they answer and found hallucination rates between 17 and 33 percent, lower than a general chatbot’s but far from the zero some vendors claimed. The retriever decides what the model gets to read. Whether it reads correctly, and whether it cites what it read, is a separate problem that no index solves.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="shead">
+      <h2>Why words win on case law</h2>
+      <p class="lede">The results above aren’t an accident of the benchmarks. They follow from how courts write and how lawyers search.</p>
+    </div>
+    <div class="two">
+      <ul class="items">
+        <li><h3>The words are the law</h3><p>A statute is a fixed string, and a court applying it quotes it. A standard adopted in one decision is repeated in the hundreds that follow it, in the same words, because changing the words would change the standard. “Particular social group,” “crime involving moral turpitude,” “exceptional and extremely unusual hardship,” “one central reason”: these phrases are the shared vocabulary of the question and the opinion. Matching them exactly is what you want, and an engine that treats them as approximate meanings loses information.</p></li>
+        <li><h3>Citations and names are strings, not meanings</h3><p>A large share of legal research is finding a specific thing: a reporter citation, a case name, a docket number, a subsection. These have no meaning to embed. They match or they don’t, and lexical search matches them.</p></li>
+        <li><h3>Opinions are long, and the relevant part is a paragraph</h3><p>The controlling paragraph of a forty-page opinion is a small fraction of its text. Lexical search scores each passage on its own and lets the best passage carry the document. Embedding search has to compress each chunk into one vector, and the authors of the largest U.S. benchmark attribute their models' weak results to exactly that: long documents and long queries that a single vector can’t hold.</p></li>
+      </ul>
+      <ul class="items">
+        <li><h3>General models learned the web, not the Board</h3><p>An embedding model knows what “similar” means from its training text. Web text treats asylum and withholding as near-synonyms, and inadmissibility and deportability as the same idea. Legal research lives in those distinctions. Models trained on legal pairs recover, as the CLERC result shows, but that training needs a large labeled corpus and a full rebuild whenever the model changes.</p></li>
+        <li><h3>The person or agent asking already speaks the vocabulary</h3><p>The vocabulary gap is real, and the studies show where it bites: plain-language questions against statutes. But the gap is on the query side, and the query side now has a language model on it. An AI assistant restates “deported for drunk driving” as a question about convictions and removability before it searches. That’s the rewriting result above, and it’s why a lexical index behind a capable assistant performed like a trained embedding model, at a fraction of the cost and with its explanations intact.</p></li>
+        <li><h3>You can check the match</h3><p>When the result is a cited authority in a brief, the question “why did this come up” has to have an answer. A lexical hit answers it by pointing at the words. That transparency is worth more in law than in most fields, and it’s the thing embedding search gives up first.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint" id="passim">
+  <div class="wrap">
+    <div class="shead">
+      <h2>How Passim AI searches</h2>
+      <p class="lede">Passim is the library and the index. The assistant you already use does the reading and the reasoning.</p>
+    </div>
+    <div class="two">
+      <ol class="steps">
+        <li><b>Your assistant writes the search.</b> It turns your question into the terms decisions use. If a search comes back with weak matches, Passim says so in the result, and the assistant tries different words.</li>
+        <li><b>Passim searches by words.</b> Every collection, from precedent and unpublished decisions to statutes, regulations, and agency guidance, is a lexical index. Decisions are searched three ways at once: the whole decision, each passage, and the rule statements Passim has drawn from them, so a decision can be found by the paragraph that matters even when its caption gives nothing away.</li>
+        <li><b>Authority counts.</b> Supreme Court, Attorney General, and Board precedents are weighted so a landmark isn’t buried under the hundreds of later decisions that apply it. A decision that has been overruled or vacated keeps its place in the results but can’t be promoted as controlling.</li>
+        <li><b>Citations resolve exactly, and history is a separate check.</b> A citation lookup is an exact match, and a decision’s later treatment comes from ImmCite, Passim’s citator, as its own step rather than as a search score.</li>
+      </ol>
+      <div class="prose">
+        <h3>Why no embeddings, for now</h3>
+        <p>We tested them. On a fixed set of searches where our lexical ranking had missed the right decision, a general embedding model recovered 2 of 43 and a legal embedding model 7 of 43. Reaching deeper into the lexical results recovered 8. That matches what the research says about case law, and it’s why Passim’s index is lexical today. If an embedding model trained on immigration decisions changes that, we’ll measure it the same way before it ships.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sources">
+  <div class="wrap">
+    <div class="shead">
+      <h2>Sources</h2>
+      <p class="lede">Every figure on this page is taken from the results table of the paper it’s attributed to. Benchmarks differ in corpus, query style, and metric, so compare rows within a chart, not across charts.</p>
+    </div>
+    <ul class="notes">
+      <li><b>Rosa et al. 2021.</b> <a href="https://arxiv.org/abs/2105.05686">Yes, BM25 is a Strong Baseline for Legal Case Retrieval.</a> COLIEE 2021.</li>
+      <li><b>Althammer, Askari et al. 2021.</b> <a href="https://arxiv.org/abs/2108.03937">DoSSIER at COLIEE 2021: dense retrieval and summarization-based re-ranking for case law retrieval.</a></li>
+      <li><b>Louis and Spanakis 2022.</b> <a href="https://aclanthology.org/2022.acl-long.468/">A Statutory Article Retrieval Dataset in French.</a> ACL 2022.</li>
+      <li><b>Mahari et al. 2024.</b> <a href="https://aclanthology.org/2024.acl-long.532/">LePaRD: A Large-Scale Dataset of Judicial Citations to Precedent.</a> ACL 2024.</li>
+      <li><b>Hou et al. 2025.</b> <a href="https://arxiv.org/abs/2406.17186">CLERC: A Dataset for U.S. Legal Case Retrieval and Retrieval-Augmented Analysis Generation.</a> NAACL Findings 2025.</li>
+      <li><b>Zheng et al. 2025.</b> <a href="https://arxiv.org/abs/2505.03970">A Reasoning-Focused Legal Retrieval Benchmark.</a> CS&amp;Law 2025.</li>
+      <li><b>Kim et al. 2025.</b> <a href="https://aclanthology.org/2025.nllp-1.31.pdf">GuRE: Generative Query Rewriter for Legal Passage Retrieval.</a> NLLP 2025.</li>
+      <li><b>LRAGE 2025.</b> <a href="https://arxiv.org/abs/2504.01840">Legal Retrieval Augmented Generation Evaluation Tool.</a></li>
+      <li><b>Reuter et al. 2025.</b> <a href="https://arxiv.org/abs/2510.06999">Towards Reliable Retrieval in RAG Systems for Large Legal Datasets.</a></li>
+      <li><b>Pipitone and Houir Alami 2024.</b> <a href="https://arxiv.org/abs/2408.10343">LegalBench-RAG: A Benchmark for Retrieval-Augmented Generation in the Legal Domain.</a></li>
+      <li><b>Chae et al. 2026.</b> <a href="https://arxiv.org/abs/2604.06173">Beyond Case Law: Evaluating Structure-Aware Retrieval and Safety in Statute-Centric Legal QA.</a></li>
+      <li><b>LeCaRDv2 study 2026.</b> <a href="https://arxiv.org/abs/2606.17220">When Rules Learn: A Self-Evolving Agent for Legal Case Retrieval.</a></li>
+      <li><b>COLIEE 2025 overview.</b> <a href="https://dl.acm.org/doi/10.1145/3769126.3785016">An Overview of the COLIEE 2025 Competition.</a></li>
+      <li><b>Magesh et al. 2025.</b> <a href="https://arxiv.org/abs/2405.20362">Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools.</a> Journal of Empirical Legal Studies.</li>
+      <li><b>Blair and Maron 1985.</b> An Evaluation of Retrieval Effectiveness for a Full-Text Document-Retrieval System. Communications of the ACM. The original warning about keyword search: searchers believed they had found 75 percent of the relevant documents and had found 20. Summarized in <a href="https://jolt.richmond.edu/jolt-archive/v17i3/article11.pdf">Richmond Journal of Law and Technology</a>.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="wrap footrow">
+      <div><a href="index.html" aria-label="Passim"><svg width="160.3" height="40.0" style="display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422.624 105.476" role="img" aria-label="Passim">
+<g transform="translate(0.000 0.000) scale(1.05476) translate(-26.500 -0.000)"><line x1="30.0" y1="3.5" x2="30.0" y2="96.5" stroke="#13264F" stroke-width="7.0" stroke-linecap="round"/><circle cx="40.26" cy="13.35" r="2.40" fill="#13264F"/><circle cx="52.26" cy="5.14" r="2.79" fill="#13264F"/><circle cx="66.76" cy="4.12" r="3.18" fill="#13264F"/><circle cx="79.80" cy="10.56" r="3.57" fill="#13264F"/><circle cx="87.80" cy="22.69" r="3.96" fill="#13264F"/><circle cx="88.59" cy="37.21" r="4.34" fill="#13264F"/><circle cx="81.94" cy="50.13" r="4.73" fill="#13264F"/><circle cx="69.68" cy="57.94" r="5.12" fill="#13264F"/><circle cx="55.15" cy="58.49" r="5.51" fill="#13264F"/><circle cx="42.33" cy="51.63" r="6.70" fill="#D9812F"/></g><path d="M44.86 -24.19Q44.86 -34.79 41.35 -39.75Q37.84 -44.71 30.58 -44.71Q28.06 -44.71 25.78 -44.14Q23.5 -43.58 21.42 -42.36Q19.34 -41.14 17.38 -39.11L16.78 -40.28Q20.12 -43.83 22.89 -46.17Q25.66 -48.5 28.04 -49.85Q30.41 -51.19 32.57 -51.75Q34.73 -52.3 36.85 -52.3Q43.29 -52.3 47.84 -49.35Q52.39 -46.4 54.8 -41.05Q57.2 -35.69 57.2 -28.35Q57.2 -19.01 53.66 -12.41Q50.12 -5.82 43.9 -2.36Q37.67 1.1 29.58 1.1Q26.65 1.1 23.64 0.68Q20.62 0.26 17.77 -0.63Q14.91 -1.52 12.39 -2.91H20.11V19.19L27.69 20.74V22.15H1.79V20.74L8.37 19.19V-41.63Q7.72 -42.12 6.84 -42.74Q5.97 -43.37 4.67 -44.32Q3.38 -45.27 1.53 -46.67V-47.72L19.68 -52.74H20.11V-44.05V-11.98Q20.11 -8.92 21.54 -6.56Q22.96 -4.2 25.46 -2.88Q27.96 -1.55 31.1 -1.55Q35.47 -1.55 38.55 -4.04Q41.63 -6.53 43.24 -11.56Q44.86 -16.6 44.86 -24.19ZM95.13 -33.03 95.48 -30.79Q89.26 -28.79 85.41 -26.95Q81.55 -25.12 79.52 -23.25Q77.49 -21.38 76.74 -19.29Q75.99 -17.2 75.99 -14.65Q75.99 -10.42 78.22 -8.36Q80.44 -6.29 83.74 -6.29Q86.27 -6.29 88.14 -7.29Q90.01 -8.28 91.07 -10.25Q92.13 -12.21 92.13 -15.13V-38.32Q92.13 -43.12 89.72 -45.65Q87.31 -48.18 82.38 -48.18Q79.99 -48.18 77.7 -47.86Q75.41 -47.54 74.05 -46.94L76.53 -49.24Q76.31 -46.9 75.97 -44.83Q75.62 -42.77 75.15 -41.23Q74.68 -39.7 74.04 -38.89Q73.34 -38 71.93 -37.47Q70.51 -36.94 68.93 -36.94Q66.88 -36.94 65.75 -37.71Q64.63 -38.48 64.63 -40.02Q64.63 -42.17 66.72 -44.33Q68.81 -46.5 72.19 -48.3Q75.56 -50.11 79.57 -51.21Q83.58 -52.3 87.41 -52.3Q93.4 -52.3 97.01 -50.56Q100.61 -48.82 102.24 -45.66Q103.87 -42.51 103.87 -38.24V-9.44Q103.87 -7.91 104.36 -6.97Q104.84 -6.03 105.74 -5.61Q106.63 -5.18 107.78 -5.18Q109.34 -5.18 110.88 -5.66Q112.41 -6.14 114.05 -7.21V-5.51Q110.3 -1.35 107.29 -0.12Q104.27 1.1 100.86 1.1Q97.63 1.1 95.74 -0.26Q93.85 -1.62 93.02 -4.28Q92.19 -6.94 92.04 -10.82L92.35 -10.67Q91.45 -7.1 89.53 -4.46Q87.61 -1.82 84.89 -0.37Q82.17 1.07 78.86 1.07Q72.33 1.07 68.26 -2.32Q64.2 -5.7 64.2 -11.94Q64.2 -15.18 65.31 -17.69Q66.42 -20.2 69.61 -22.48Q72.81 -24.76 78.95 -27.27Q85.1 -29.78 95.13 -33.03ZM136.47 -52.3Q140.12 -52.3 143 -51.61Q145.88 -50.91 148.9 -49.52L150.61 -35.74H149.05L142.06 -49.37L146.16 -44.91Q143.44 -47.67 141.1 -48.79Q138.75 -49.92 135.63 -49.92Q131.27 -49.92 128.92 -48.05Q126.57 -46.18 126.57 -42.57Q126.57 -40.6 127.4 -38.94Q128.22 -37.28 130.79 -35.66Q133.36 -34.03 138.68 -32.09Q142.63 -30.67 145.27 -28.94Q147.91 -27.2 149.45 -25.17Q150.98 -23.14 151.63 -20.77Q152.27 -18.39 152.27 -15.64Q152.27 -10.7 149.55 -6.92Q146.83 -3.14 142.27 -1.02Q137.71 1.1 132.07 1.1Q127.9 1.1 124.69 0.35Q121.48 -0.4 118.75 -1.83L115.94 -17.67H117.72L126.39 -1.47L123.72 -4.19Q125.05 -3.24 126.52 -2.62Q127.99 -1.99 129.57 -1.67Q131.14 -1.35 132.72 -1.35Q136.97 -1.35 140.22 -3.72Q143.46 -6.09 143.46 -10.9Q143.46 -12.74 142.86 -14.27Q142.25 -15.81 140.84 -17.17Q139.43 -18.53 137.02 -19.81Q134.6 -21.09 130.93 -22.36Q126.06 -24.09 123.19 -26.28Q120.32 -28.48 119.08 -31.27Q117.85 -34.06 117.85 -37.52Q117.85 -42.19 120.38 -45.49Q122.91 -48.79 127.13 -50.54Q131.36 -52.3 136.47 -52.3ZM179.22 -52.3Q182.87 -52.3 185.75 -51.61Q188.63 -50.91 191.65 -49.52L193.36 -35.74H191.8L184.81 -49.37L188.91 -44.91Q186.19 -47.67 183.85 -48.79Q181.5 -49.92 178.38 -49.92Q174.02 -49.92 171.67 -48.05Q169.32 -46.18 169.32 -42.57Q169.32 -40.6 170.15 -38.94Q170.97 -37.28 173.54 -35.66Q176.11 -34.03 181.43 -32.09Q185.38 -30.67 188.02 -28.94Q190.66 -27.2 192.2 -25.17Q193.73 -23.14 194.38 -20.77Q195.02 -18.39 195.02 -15.64Q195.02 -10.7 192.3 -6.92Q189.58 -3.14 185.02 -1.02Q180.46 1.1 174.82 1.1Q170.65 1.1 167.44 0.35Q164.23 -0.4 161.5 -1.83L158.69 -17.67H160.47L169.14 -1.47L166.47 -4.19Q167.8 -3.24 169.27 -2.62Q170.74 -1.99 172.32 -1.67Q173.89 -1.35 175.47 -1.35Q179.72 -1.35 182.97 -3.72Q186.21 -6.09 186.21 -10.9Q186.21 -12.74 185.61 -14.27Q185 -15.81 183.59 -17.17Q182.18 -18.53 179.77 -19.81Q177.35 -21.09 173.68 -22.36Q168.81 -24.09 165.94 -26.28Q163.07 -28.48 161.83 -31.27Q160.6 -34.06 160.6 -37.52Q160.6 -42.19 163.13 -45.49Q165.66 -48.79 169.88 -50.54Q174.11 -52.3 179.22 -52.3ZM212.59 -59.3Q209.16 -59.3 207.17 -61.58Q205.18 -63.87 205.18 -66.76Q205.18 -69.62 207.17 -71.68Q209.16 -73.74 212.59 -73.74Q216.03 -73.74 217.93 -71.68Q219.82 -69.62 219.82 -66.76Q219.82 -63.87 217.93 -61.58Q216.03 -59.3 212.59 -59.3ZM219.19 -52.74V-42.76V-2.93L225.66 -1.41V0H200.87V-1.41L207.45 -2.96V-41.62Q206.9 -42.04 205.87 -42.78Q204.85 -43.53 203.5 -44.52Q202.16 -45.52 200.61 -46.67V-47.72L218.76 -52.74ZM247.81 -42.37V-2.93L254.18 -1.41V0H229.49V-1.41L236.07 -2.96V-41.62Q235.26 -42.25 233.76 -43.4Q232.27 -44.55 229.23 -46.67V-47.72L247.38 -52.74H247.81ZM278.49 -37.12V-2.93L284.86 -1.41V0H260.34V-1.41L266.75 -2.93V-35.35Q266.75 -38.26 265.78 -40.14Q264.81 -42.02 262.81 -42.95Q260.8 -43.89 257.65 -43.89Q254.52 -43.89 251.56 -43.03Q248.59 -42.18 246.37 -41.08L245.89 -42.35Q249.6 -45.52 252.3 -47.46Q254.99 -49.41 257.1 -50.44Q259.21 -51.48 261.16 -51.84Q263.11 -52.2 265.34 -52.2Q269.88 -52.2 272.79 -50.57Q275.69 -48.94 277.09 -45.61Q278.49 -42.27 278.49 -37.12ZM309.17 -37.12V-2.96L315.74 -1.41V0H291.02V-1.41L297.43 -2.93V-35.35Q297.43 -38.26 296.46 -40.14Q295.49 -42.02 293.49 -42.95Q291.48 -43.89 288.33 -43.89Q285.2 -43.89 282.24 -43.03Q279.27 -42.18 277.05 -41.08L276.57 -42.35Q280.28 -45.52 282.98 -47.46Q285.67 -49.41 287.78 -50.44Q289.89 -51.48 291.84 -51.84Q293.79 -52.2 296.02 -52.2Q302.83 -52.2 306 -48.53Q309.17 -44.86 309.17 -37.12Z" fill="#13264F" transform="translate(106.884 83.326)"/>
+</svg></a></div>
+      <div class="links"><span>A research aid, not legal advice.</span><a href="about.html">About</a><a href="contact.html">Contact</a><a href="whats-new.html">What’s New</a><a href="/litigation/">Litigation</a><a href="/mandamus/">Mandamus</a><a href="/immigration-judges/">Immigration Judges</a><a href="firms.html">Firms</a><a href="data-licensing.html">Data licensing</a><a href="https://account.passimai.com/billing">Account &amp; billing</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="security.html">Security</a><a href="search-methodology.html">How legal search works</a><span>&copy; 2026 Passim AI LLC</span></div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

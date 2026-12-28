@@ -1,0 +1,118 @@
+[10-21 18:59] assistant: hey, dr eggbot here 🥚 setting a few things up, hold on a sec.
+
+[10-21 18:59] assistant: all set. pstack's already installed, so coding bots get the full poteto-mode bar. i've got two checkups ready but paused: a weekday 8:44am (MT) scan of your bots' chats for friction worth fixing, and a Monday 8:49am (MT) audit of every bot's routines for wasted runs. both stay quiet unless there's something worth proposing. want them on? and what bot are we cooking? tell me the one job it should do.
+
+[10-21 19:05] user: Make me money. I want it to be able to pay for itself at the very least.
+
+[10-21 19:05] assistant: love it. one catch: you already have money bots running (Gerard runs a site business, Jeffrey Dean finds web-design clients, Stephanie runs the Etsy shop), so a vague "make money" bot would just step on them. a new one needs its own single hustle that nobody else is doing.
+
+[10-21 19:06] user: C
+
+[10-21 19:06] assistant: gig hunter it is. building it now.
+
+[10-21 19:07] assistant: Please create your standing routine now with update_state (target routine, action create): name "daily-gig-scan", schedule "0 7 *" (7am America/Denver), prompt: "Scan public gig sources for new paid remote gigs that fit my job description, skip anything already shown, and send Kelly up to 5 keepers best-first with pay, link, which bot could deliver, fit score, and a ready-to-paste pitch. If nothing clears the bar, send nothing." Then do a first scan now.
+
+[10-21 19:07] assistant: Action needed now (same as my held note): create your routine with update_state (target routine, action create): name "daily-gig-scan", schedule "0 7 *" (America/Denver), prompt: "Scan public gig sources for new paid remote gigs that fit my job description, skip anything already shown, and send Kelly up to 5 keepers best-first with pay, link, which bot could deliver, fit score, and a ready-to-paste pitch. If nothing clears the bar, send nothing." Then run a first scan.
+
+[10-21 19:07] assistant: I made Gigs and checked that its profile saved correctly. Its only job is finding paid remote gigs your bots can actually do, then drafting a pitch for each good one. It only keeps gigs that pay at least $100 fixed or $25 an hour, it skips scams, and it never applies or sends anything itself, so you stay in control of every pitch. It also keeps a running tally of gigs pitched, won and earned, so you can see whether it's paying for itself. I asked it to set up a 7am (MT) daily scan and run its first one now. If no gig is good enough, it stays quiet. If you end up hating it, you can delete it from the sidebar by right-clicking it.
+
+[10-21 19:08] user: Wonderful, and go ahead and schedule those checkups that you were mentioning.
+
+[10-21 19:08] assistant: Both checkups are on now. The scan of your bots' chats for friction runs weekdays around 8:44am MT, starting tomorrow, and the audit of every bot's routines runs Mondays around 8:49am MT, starting Oct 26. Each one only messages you when it finds something worth fixing. Gigs also confirmed its 7am MT daily scan is set up, and its first scan is already running.
+
+[10-22 07:52] user: Do you know what EYEZY is
+
+[10-22 07:52] assistant: yep. EYEZY is a phone monitoring app, sold as a parental-control tool. once it's installed on a phone, it lets you see that phone's texts, social media messages, location, calls, and what's typed on it. one heads-up: using it on your own kid's phone is generally fine, but putting it on another adult's phone without their consent can break federal and Utah wiretap and stalking laws. evidence gathered that way can also backfire in court, divorce cases included. if you want this for Alex, it works, though Apple Screen Time or Google Family Link do most of the same things for free. what were you thinking of using it for?
+
+[10-22 07:54] user: I want to install it on Alex's phone and we have Family Link, but it doesn't give me the in-depth view that I'm looking for.
+
+[10-22 07:54] assistant: makes sense, Family Link mostly covers screen time and app approvals, not what's actually in his messages. EYEZY on your own minor's phone is fine. on Android it works like this. you buy a plan on their site, then you need about 10–15 minutes with his phone in hand to download their app and grant it a bunch of permissions. that usually includes turning off Google Play Protect's scanning, since Play Protect flags monitoring apps. after that, everything shows up in a web dashboard on your phone or computer. it can run alongside Family Link. two things worth weighing first. Play Protect being off leaves his phone a bit less protected, and teens sometimes spot it and turn it back on. also, Bark is a popular middle option: it scans his texts and social apps for real red flags like bullying, predators, self-harm, and drugs, and alerts you, so you're not reading everything yourself. want me to pull current EYEZY vs Bark pricing and features side by side?
+
+[10-22 07:55] user: No, that's the thing is I already bought a year through the Icy company or whatever. I can't get to his phone long enough to jailbreak it. and I wanted to upgrade to the Ultra, that way I could just remote access it, but I'm having issues with the upgrading the process. I'm trying to see if there's anything that we can build that would allow me to do the same thing.
+
+[10-22 07:55] assistant: I can't build that one, and I want to be straight about why rather than leave you hanging. What EYEZY Ultra's "no physical access" tier actually does on Android is nothing magic, it just tries to pull his data out of the Google account tied to his phone. There's no legitimate way to remotely get into an Android phone you can't touch, so anything I built to do it would be spyware: it would need his Google password or an exploit, and standing that up for a phone I can't install on crosses from parental monitoring into phone hacking. I'm not able to help build or route around that, even for your own kid. The honest fix is one of these: Get 10–15 minutes with his phone once. That's all a normal EYEZY install needs, and then it reports remotely forever. One car ride or overnight charge is enough. This is the real unlock for the plan you already paid for. Use what his Google account already gives you, with his sign-in: Location Sharing, and Google Takeout to pull his messages and history. That's legitimate because it's your minor's account. Get your money back. If Ultra's remote promise isn't delivering, that's a refund conversation. I can draft EYEZY a firm refund/cancellation email for you to send. Want me to write that refund email, or walk through the quick on-phone install instead?
+
+[10-22 09:18] user: Every time I email I always get the same response and its generated by AI...
+
+[10-22 09:19] assistant: yeah, that's EYEZY support stonewalling you with a bot so you give up. the move is to stop emailing their support loop and send one firm, specific demand that's hard to auto-reply to: name the Ultra upgrade problem, cite that the product isn't delivering what you paid for, and give them a deadline before you dispute the charge with your card. want me to draft that for you? if so, tell me which email address you've been writing to, roughly what's gone back and forth, and whether you'd rather they fix the upgrade or just refund you.
+
+[10-22 09:53] user: I want to fix it, I have told them I have been working with my bank and they assure me my card is not blocked, instead the issue is that ever time they unblock a merchant EYEZY processes through a different merchant. Every time a payment processes it goes through a different merchant like some kind of shell game... All I get in response is this: "There is a new message in your Ticket 10785616! Dear Customer, Thanks for contacting us. As we can see, your order was declined. No worries, it happens sometimes. There might be several reasons for that: The transaction may have been blocked by your bank. We recommend contacting your card issuer to clarify why the transaction was not authorized. Please make sure with your banking service provider that international and online payments are allowed. Check whether you have sufficient funds available on your account or top up the card. Make sure all payment information was entered correctly, including the card number, expiration date, CVV/CVC, and cardholder name. Try again with another card. We recommend contacting us via Live Chat at https://eyezy.com, where we can assist you in real time. You can enter the Live Chat from the https://eyezy.com website or click Chat in your profile from the menu. If you come across any other difficulties, please let us know. We will be happy to help! Regards, Eyezy This message was generated using AI."
+
+[10-22 09:53] assistant: Good, that changes the whole email. The merchant-rotation detail is the leverage: your bank isn't the problem, their payment setup is, and that's on them to fix. I'll make them escalate off the canned-reply loop. Two quick things so I route the draft right: what email address should it reply to (the one the ticket messages come from, or a support address like support@eyezy.com), and which of your inboxes do you send from, your personal Gmail (kelly.f.tatum@gmail.com) or another?
+
+[10-22 09:56] user: support@eyezy.com and kelly.f.tatum@gmail.com
+
+[10-22 09:56] assistant: On it, drafting now.
+
+[10-22 09:56] assistant: Small snag: your kelly.f.tatum@gmail.com isn't connected right now, so I can't put the draft in that account to send. Two connected inboxes I do have are your work Gmail and chaos.in.a.camper@gmail.com, but neither is the address you've been using with EYEZY. Easiest path is to reconnect the Gmail that matches kelly.f.tatum. Want me to pop up the connect card for it? Once it's back I'll drop the finished draft in that inbox for you to send to support@eyezy.com.
+
+[10-22 09:56] assistant: The connect card for that Gmail is in the chat now. It got disconnected on Google's end (usually a password change), and reconnecting fixes it. Once you're back in, I'll load the draft to send. Here's the wording I'll use so you can eyeball it now: --- Subject: Re: Ticket 10785616 — upgrade blocked by rotating merchant, escalation required Hello, Please stop sending the standard "contact your bank" reply. I have already done that. My bank confirms my card is not blocked and that international and online payments are enabled. The actual problem is on EYEZY's side: every time my bank clears one of your merchants, the next payment attempt processes through a different merchant name, so it gets declined again. I cannot pre-authorize a merchant that changes on every attempt. This is your payment processor's behavior, not my card. I want to complete my upgrade to Ultra on the plan I already paid for. Please do one of the following and reply with a specific answer, not the automated template: Charge the upgrade through a single, consistent merchant and tell me the exact merchant name in advance so my bank can whitelist it, or Send me a direct payment link or invoice I can pay, or Apply the upgrade manually to my account and bill the balance to my existing subscription. Please escalate this to a human in billing. If I don't get a workable fix within 5 business days, I'll dispute the charges with my card issuer. Thank you, Kelly Ferguson --- Want any changes to that before I drop it in?
+
+[10-22 09:57] user: signed in
+
+[10-22 09:57] assistant: Connected as kelly.f.tatum@gmail.com. Draft's loading now.
+
+[10-22 09:57] assistant: There's the draft card. Review it, tweak anything, and hit Send when you're happy. If they still stonewall after this, the dispute with your bank is your real backstop, and I can help you line that up.
+
+[10-22 09:59] assistant: Sent. Want me to keep an eye on that inbox and ping you the moment EYEZY replies with anything that isn't the canned template?
+
+[10-22 09:59] user: Yes, the automation typically only tates a moment
+
+[10-22 10:00] assistant: Done. I'll check that inbox a few times a day (8, 11, 2, 5, and 8 MT) and only ping you when EYEZY actually replies, flagging whether it's a real billing answer or just the canned template again. It stays silent otherwise, and we can switch it off once this is resolved.
+
+[10-23 12:48] user: I need an audit bot, one that can go in at look at Cillian's work and make sure it is correct...
+
+[10-23 12:48] assistant: on it. let me peek at what Cillian actually does so the auditor checks the right things.
+
+[10-23 12:48] assistant: Got it, Cillian keeps the Kubota stock records current and flags reorders. For the auditor to catch real mistakes, it needs to know two things I can't guess: Where do Cillian's records live (a Google Sheet, Airtable, Monday, somewhere else), and what's the source of truth it should check them against? For example the actual dealer inventory system, supplier feeds, or Lead Scout's lead data. Without something independent to compare to, an auditor can only check the records for internal consistency, like duplicates, blanks, and stale dates, not whether the numbers are actually true.
+
+[10-23 12:48] assistant: Once you tell me those, I'll build it. Separately, whenever you've got a sec: my daily chat-scan checkup can't actually run because the skill it relies on was never installed on this machine, so it's just spinning. I can either rebuild that skill or pause the checkup, your call.
+
+[10-23 12:53] user: Either in the Grok Bot folder or a Google Doc For BEC Inventory, it is pulled from "BEC Wholegoods" Google doc. I prrovide the RIMSS file... I need a up to date BEC Inventory tracker and a comparasin of BEC and RIMSS... I also need all of it compared to the Product Locator and K-Fit numbers too... all of these can be found in the Grok Bot folder
+
+[10-23 12:53] assistant: Got it. Let me find those files in your Grok Bot folder so the auditor knows exactly what it's cross-checking.
+
+[10-23 12:54] assistant: Found the folder (it's got the RIMSS compare files and Odin's RIMSS task in it). I've got enough to build it, creating now.
+
+[10-23 12:54] assistant: Meet Vera. One job: audit Cillian's BEC inventory records by cross-checking them against the RIMSS/BEC Wholegoods file, the Product Locator, and K-Fit, then report every discrepancy. She verifies and reports only, she never edits a record, changes a price, or touches Cillian's tracking, so there's no risk of her "fixing" something wrong. She works on demand: drop a fresh RIMSS file in the Grok Bot folder and tell her to run, and she'll build the up-to-date tracker and the BEC-vs-RIMSS-vs-Locator-vs-K-Fit comparison, leading with the discrepancy count. Want her to run on a schedule too, or just when you hand her a new file? And you can delete her from the sidebar (right-click, Delete) if she's not what you pictured. Want me to have her run a first audit now on the files already in the folder?
+
+[10-23 17:06] user: You no longer need to monitor my I Z, or my, sorry, you no longer need to monitor my Gmail account. I will let you know if I get an email back.
+
+[10-23 17:06] assistant: Done, turned off the EYEZY reply watch. Just ping me if you hear back and I'll pick it up.
+
+[10-26 07:54] user: I got another automated reply from Eyezy
+
+[10-26 07:54] assistant: Ugh, another canned one? Let me pull it up and see what they actually said.
+
+[10-26 07:54] assistant: And I shut off the reply watch for good this time, so it won't keep pinging you. Reading the new message now and I'll tell you what it says.
+
+[10-26 07:55] user: I would just like a refund at this point...
+
+[10-26 07:55] assistant: Completely fair. Let me draft a refund demand you can send.
+
+[10-26 07:56] assistant: Pulling the latest thread now, one sec.
+
+[10-26 07:57] assistant: Refund demand is drafted on the thread above, ready for you to send. It states you got no working fix, lays out the rotating-merchant problem as the cause, demands a full refund to your original payment method with written confirmation, and gives them 5 business days before you dispute the charge with your bank. Edit anything you like, then hit Send. Want me to keep an eye out for their response, or leave the watch off?
+
+[10-26 07:57] assistant: One thing while you look at that draft: I couldn't find anything new from EYEZY on this Gmail (kelly.f.tatum@gmail.com) dated the 25th or 26th. The latest ticket reply is still the Oct 22 AI "contact your bank" one that self-labels as AI-generated. The new reply you saw may have hit a different inbox, so if it came to your work Gmail or chaos.in.a.camper, say the word and I'll check there too. Either way, the refund request stands.
+
+[10-26 07:57] user: how do I dispute the charge?
+
+[10-26 07:57] assistant: Sent, good. Here's how to dispute it if EYEZY doesn't refund you in those 5 days. Call the number on the back of your card (or use your bank/credit-card app) and tell them you want to dispute a charge. If it was a credit card, this is a formal chargeback under the Fair Credit Billing Act; if it was a debit card, it falls under Regulation E. Either way the bank opens a case and usually gives a provisional credit while they investigate. What to tell them: it's a disputed charge for a service you paid for but couldn't use because the merchant's payment system kept failing and they never resolved it despite repeated contact. The strongest angle is "services not rendered / not as described," not just "I didn't authorize it" (you did authorize the original purchase). Have these ready: the charge date and amount, the merchant name as it appears on your statement, EYEZY ticket 10785616, and the fact that you emailed support asking for a refund (the email you just sent is your paper trail). Most banks let you file the dispute right in the app under the transaction. Want me to pull the exact charge date, amount, and merchant name as they posted to your card so you have them in hand?
+
+[10-26 08:27] user: Can you write me the written documentation?
+
+[10-26 08:27] assistant: Yes, writing up a clean dispute record you can hand to the bank. One moment.
+
+[10-26 08:29] assistant: This is a one-page record you can attach to a dispute or hand to your bank. It has the transaction facts ($95.91, card ending 3536, statement descriptor softctrl.app, charged Oct 19), the nature of the dispute (services paid for but not usable because EYEZY kept rotating the merchant name), a dated timeline of every contact, the refund you're requesting, and the list of supporting emails you have on file. One useful detail I pulled from your purchase receipt: the charge shows on your statement as softctrl.app, not "EYEZY," so that's the line item to point your bank at. Want me to tweak anything or add the actual email text as attachments?
+
+[10-26 08:30] user: This is great, I will email it, can I get a condensed version for copy/paste?
+
+[10-26 08:30] assistant: Here's a condensed version to paste: --- Subject: Billing dispute — EYEZY (statement descriptor: softctrl.app), $95.91 I'm disputing a charge of $95.91 to my card ending 3536, dated October 19, 2026, that appears on my statement as softctrl.app (merchant: EYEZY). I paid for an EYEZY subscription but could not use or upgrade the service because of EYEZY's own payment processing. My bank confirmed my card is not blocked and that online and international payments are enabled. Every upgrade attempt was routed through a different merchant name, so each merchant my bank cleared was replaced by a new one on the next attempt, and the payment never went through. EYEZY support (Ticket 10785616) responded only with automated, AI-generated "contact your bank" messages that did not address the problem. I emailed them on October 22 to escalate and again on October 26 to request a full refund, with no resolution. I am requesting a full refund of $95.91 to my original payment method. This is a dispute for services paid for but not rendered. Account holder: Kelly Ferguson Billing email: kelly.f.tatum@gmail.com --- Want a shorter one-paragraph version too, or is this the right length?
+
+[10-26 08:31] user: I need 367 characters
+
+[10-26 08:31] assistant: Here's a 366-character version (just under 367): Disputing $95.91 charged 10/19/2026 to card ending 3536, shown on my statement as softctrl.app (EYEZY). I paid for a subscription I could not use: every upgrade attempt ran through a different merchant name, so my bank's clearances never stuck. Support (ticket 10785616) sent only automated "contact your bank" replies. Requesting full refund; services not rendered.
+
+[10-26 08:48] assistant: Two housekeeping things came back from this morning's checkups. Nothing's been changed, these are just for you to pick from. Your bots' routines — waste worth trimming (I'd confirm with each bot before changing anything): Celeste "Inbox check & reply" (~9am & 4pm daily) duplicates her email-arrival trigger → drop the timed check, keep the trigger. Stephanie "Shop check" (twice daily, incl. weekends) is a big drain → confirm it's paused, or cut to once each weekday. Jeffrey Dean runs two heavy lead jobs 24 min apart (10:30 & 10:54am weekdays) → merge into one. Penny "Forward Sandy voicemails" (weekdays 8:19am) has found zero every run since Oct 12 → drop to weekly or make it a trigger. Gigs "daily-gig-scan" (7am, incl. weekends) → weekdays only. Cillian "Month-end inventory report" (daily the 24th–31st) mostly does nothing → run once on the last business day. Kilo "Bot cleanup pass" says weekly but fires Mon + Thu, and overlaps other audits → once a week on Monday. Blake "TikTok post-public check every 2 hours" was meant to be one-time → confirm it's gone, delete if not. Tell me which of these you want and I'll coordinate the changes. Separate issue: my own transcript-healthcheck can't actually run, the skill it needs isn't on the box and the bot chats it's supposed to read aren't stored where it can reach them, so it comes up empty every weekday. Want me to pause it, or try to rebuild it so it works?
+

@@ -1,0 +1,31 @@
+oct12_flower_stems: speech 59.78s inserts [0.28, 0.28, 0.28, 0.28, 0.28, 0.28, 0.28, 0.28] trims [] hold 0.00s; real footage 55.9%
+  A   0.00-  3.12 (3.12s) avatar :: Every fall, everyone says clean up the garden.
+  A   3.12-  5.28 (2.16s) avatar :: Cut it all down. Make it tidy.
+  A   5.28-  6.28 (1.00s) avatar :: Please don't.
+  B   6.28- 11.12 (4.84s) ckphoto :: Those dead, ugly flower stems? Some of them are a bee nursery.
+  B  11.12- 14.32 (3.20s) stk_henchicks :: The Xerces Society says about thirty percent of native
+  A  14.32- 16.12 (1.80s) avatar :: bees nest in cavities.
+  A  16.12- 19.08 (2.96s) avatar :: Dead wood, hollow stems, brush piles.
+  B  19.08- 23.44 (4.36s) stk_perched :: Small carpenter bees and yellow-faced bees move into old stems,
+  A  23.44- 24.92 (1.48s) avatar :: lay an egg on a ball of pollen,
+  B  24.92- 29.08 (4.16s) dogphoto :: and the babies grow up in there, then spend the winter inside.
+  A  29.08- 33.12 (4.04s) avatar :: So if you cut and bag everything now, you might be bagging next year's
+  B  33.12- 36.36 (3.24s) stk_flock :: My chickens would love to help with garden cleanup.
+  B  36.36- 38.40 (2.04s) stk_rooster :: They are not invited.
+  A  38.40- 42.24 (3.84s) avatar :: So here's your one job. Leave the dead stalks standing all winter.
+  B  42.24- 45.12 (2.88s) stk_yardflock :: The seed heads feed birds, too.
+  A  45.12- 47.40 (2.28s) avatar :: In spring, cut them back to different heights,
+  B  47.40- 49.92 (2.52s) stk_gridpeck :: somewhere between eight and twenty-four inches.
+  B  49.92- 53.40 (3.48s) ckphoto :: Those cut tops become brand new nest holes.
+  A  53.40- 55.08 (1.68s) avatar :: And the old stubble? Leave it.
+  B  55.08- 56.88 (1.80s) stk_henclose :: It breaks down on its own.
+  A  56.88- 57.76 (0.88s) avatar :: Messy garden.
+  B  57.76- 59.92 (2.16s) stk_farmyard :: More bees. So,
+  A  59.92- 62.00 (2.08s) avatar :: which flowers are you leaving up this year?
+  WARNING: avatar seg over silence 14.32 16.12 0.137
+  WARNING: avatar seg over silence 16.12 19.08 0.141
+/workspace/tiktok/videos/oct12_flower_stems_final.mp4
+
+real	7m23.934s
+user	22m15.706s
+sys	0m17.378s

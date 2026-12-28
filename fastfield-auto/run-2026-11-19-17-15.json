@@ -1,0 +1,26 @@
+{
+  "run": "2026-11-19-17-15",
+  "account": "user-Gmail--work",
+  "query": "from:noreply@fastfieldforms.com in:inbox has:attachment",
+  "result": "filed",
+  "messages": [
+    {
+      "id": "1a1f649ac2852e6e",
+      "subject": "Machine Movement",
+      "date": "2026-11-20T00:09:45Z",
+      "attachments": [
+        {
+          "filename": "Springville,L3560D,55435,$subform_1$.pdf",
+          "sizeBytes": 589031,
+          "driveId": "11BHSk0j3HSrZzGOQ6UrxMQJdP0NwJYBo",
+          "action": "uploaded",
+          "note": "No exact same-name file in folder; similar existing file Springville,L3560D,55435,.$subform_1$.pdf is 677229 bytes and was left untouched."
+        }
+      ],
+      "labelsAfter": [
+        "CATEGORY_PERSONAL",
+        "Label_1566026761478409666"
+      ]
+    }
+  ]
+}

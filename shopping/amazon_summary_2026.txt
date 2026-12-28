@@ -1,0 +1,220 @@
+Amazon 2026 YTD item categorization
+================================================================
+  Rows: 901   shopping lines: 827   excluded: 74
+  Orders: 492   charged (excl. cancelled-not-charged): 479
+  Shopping total (net of refunds): $19611.97
+  Refunds / returns (netted out): $1797.79  across 24 orders
+  Gross merchandise (shopping + later refunded): $21409.76
+
+YTD by category (net of refunds)
+----------------------------------------------------------------
+  groceries                           $373.69    1.9%  (21 lines)
+  household/cleaning                 $2937.11   15.0%  (124 lines)
+  personal care & health             $1223.28    6.2%  (59 lines)
+  clothes                            $2276.57   11.6%  (158 lines)
+  kids/Alex                           $780.68    4.0%  (26 lines)
+  pets                               $1712.60    8.7%  (65 lines)
+  chickens/farm                      $1513.27    7.7%  (54 lines)
+  electronics                        $2835.24   14.5%  (57 lines)
+  gifts/seasonal & holiday decor     $1518.48    7.7%  (38 lines)
+  impulse/fun                        $1559.94    8.0%  (49 lines)
+  subscriptions/digital               $274.78    1.4%  (35 lines)
+  other                              $2606.33   13.3%  (141 lines)
+
+Refunds by category
+----------------------------------------------------------------
+  groceries                            $16.77  (2 lines)
+  household/cleaning                  $837.43  (31 lines)
+  personal care & health               $79.19  (4 lines)
+  clothes                             $172.94  (6 lines)
+  electronics                         $127.41  (6 lines)
+  impulse/fun                          $52.63  (2 lines)
+  subscriptions/digital                $12.88  (1 lines)
+  other                               $498.54  (9 lines)
+
+Excluded from shopping (not in category totals)
+----------------------------------------------------------------
+  refund                             $1797.79  (61 lines)
+  cancelled_not_charged                 $0.00  (13 lines)
+
+Monthly shopping totals (net)
+----------------------------------------------------------------
+  2026-01  $762.98
+  2026-02  $1643.70
+  2026-03  $3291.10
+  2026-04  $1722.69
+  2026-05  $1430.34
+  2026-06  $1073.43
+  2026-07  $2905.94
+  2026-08  $1235.35
+  2026-09  $1138.52
+  2026-10  $2054.31
+  2026-11  $2353.61
+
+Top 15 most-repeated shopping items (by number of line purchases)
+----------------------------------------------------------------
+   1.  10x    $137.41  Amazon Music Unlimited (subscription)
+   2.   8x     $17.12  Wish List By Name,Mens Waffle Knit Polo Shirts Shirt Textured Long Sleeve Shirts
+   3.   7x     $58.73  AMC+ Ad Free (subscription)
+   4.   7x     $57.96  Audible Standard (Audiobook)
+   5.   4x    $178.72  Purina ONE Small Bites Beef and Rice Formula Small High Protein Dry Dog Food Natural With Added Vitamins, Minerals and Nutrients - 31.1 lb. Bag
+   6.   3x    $153.61  Purina Start and Grow | Non-Medicated Chick Feed Crumbles | Nutritionally Complete - 25 Pound (25 lb.) Bag
+   7.   3x    $134.70  Diamond Naturals Skin & Coat Real Salmon and Potato Recipe Dry Dog Food with Quality Protein, Omega Fatty Acids, Probiotics and Essential Nutrients to Promote Healthy Skin and Coat 30lb
+   8.   3x     $41.20  Wonka Spree Original Hard Candy, Resealable Bag, 12 Ounce Bag
+   9.   3x      $9.98  Grocery Subscription
+  10.   3x      $6.42  Mens Quarter Zip Up Pullover Lightweight Mock Neck Sweatshirt | Half Zip,Lightweight,Mock Neck,Long Sleeve Pullover,Casual,Soft fabric,Loose Fit, Collared, Casual Travel Golf,Fall Winter
+  11.   3x      $3.21  Christmas Pajamas For Men Satin Long Sleeve Shirts And Pant 2 Piece Sets | Smooth Silky Skin-Friendly Fabric,Fall & Winter Outfits,Cozy Warm Christmas Holiday Loungewear,Trendy Casual,Daily Wear
+  12.   3x      $3.21  Flannel Shirt for Men Plaid Fleece Jacket Long Sleeve Button Down Shirts | Casual lightweight,Regular Fit,Button Down Collared,Soft,Warm Thermal,Outdoor,2026 Fall Winter Outfits with Pockets
+  13.   2x    $188.41  autobrush Electric Toothbrush, U-Shaped, Whole Mouth Clean, ADA Accepted | sonic clean in 30 seconds, removes up to 5.1x more plaque, simple routines for busy hands or those needing extra help
+  14.   2x    $128.35  MIULEE 100% Blackout Linen Curtains for Bedroom 52x84 Inches Natural Beige
+  15.   2x    $100.04  Under Armour Men's Charged Surge 4, (002) Black/Black/Black, 9, US
+
+Reconciliation vs Finance-posted Amazon gross
+----------------------------------------------------------------
+  Finance-posted Amazon gross: $17141.28
+  Scraped charged order totals (all charged orders, incl. tax & later-refunded): $21409.76
+  Scraped shopping allocated (net of refunds, incl. tax/shipping allocation): $19611.97
+  Scraped refunds allocated: $1797.79
+  Gap (scraped charged order totals − Finance gross): $4268.48
+
+OTHER (included in shopping) unique names:
+
+    1    $204.14  KING BIRD Silver Oxford RV Cover, Fits 33-37FT 5th Wheel, 99% UV Block | Tear Proof Waterproof Windproof Camper Cover with 2 Pcs Extra Straps, 6 Gutter Covers & 4 Tire Covers
+    1    $204.14  Furrion Vision S Wireless RV Backup Camera System with 4.3-Inch Monitor, 1 Rear Sharkfin, Infrared Night Vision, Wide-Angle View, Hi-Res, IP65 Waterproof, Motion Detection, Microphone - FOS43TASF
+    1    $140.47  Camco Eaz-Lift 5th Wheel King Pin Tripod Stabilizer - Features Adjustable Height & 5,000 lb Certified Load Capacity - Heavy Duty RV Stabilizer - Folds for Easy RV Storage and Organization (48855)
+    1    $121.39  USA-Made Trailer Jack Blocks |Up to 18,000 lbs.| Heavy Duty RV Leveling & Stabilizing Pads for Camper, Travel Trailer,5th Wheel Support | Reliable & Durable Stabilizer, Jack, Foot Stand |RV Blocks (4)
+    1    $107.44  Linskip Console Safe Storage for 2021-2024 Bronco Sport & 2020-2026 Escape | 3-Digit Combination Lock & Heavy-Duty Metal Construction & Quick Installation & for Bronco Sport Interior Accessories
+    1     $39.21  CircleRoad Camper Wheel Chock Stabilizer 2 Sets, Upgraded Side Grain Heavy Duty X-Shaped Stabilizer Wheel Chock RV Travel Trailer Accessories Anti-Move Anti Rust Coating Tire Chalks
+    1     $32.18  Renator RV Water Pressure Regulator for RV Camper. Brass Lead-free Adjustable Water Pressure Regulator with Gauge for Camper Travel Trailer, Reducer Valve W Filter. M11-0660R.
+    1     $31.15  2 Pack Car Seat Towel Covers, Sweat-Proof Microfiber Seat Protectors for Gym, Running, Beach & Workout, Breathable Quick-Dry, Machine Washable, Ink-Style Sea Turtle Print, Universal Fit
+    1     $30.57  Happy Campers RV Toilet Treatment - Powerful Odor Control, Long-Lasting RV Tank Treatment - Prevents Clogs, Buildup, Sensor Failure - Keeps Holding Tank Clean & Healthy, Odor Free (18 Treatments)
+    1     $25.56  RVGUARD Inline RV Water Filter, Reduces Odors, Bad Taste, Rust, Chlorine, Ideal for RV and Marine use, 4 Pack
+    1     $25.40  RUNROLE RV Step Covers 4 Pack Embossed Camper Stair Rugs Non Slip Carpet for Mobile Home - 24x7.5 Inches, Paws Patterns
+    1     $24.70  KOOLGATOR Evaporative Cooling Neck Wrap – Reusable Neck Cooler with Long Lasting Relief During Hot Weather Activities, Sports, & Outdoor Work, Water Drops, 3 Pack
+    1     $24.37  (Gas Only)Ryvclim Engine&Cabin Air Filter Combo Fits Escape 20-22 1.5L 2.0L | Fits Maverick 2022-2024 2.0L/Bronco Sport 2021-2025 1.5L/ 2.0L
+    1     $22.55  Lingchievo Metal Zip Tie Gun with 100 PCS 11.8inch(300mm) Stainless Steel Zip Ties,Heavy Duty Zip Tie Tool for Fastening and Cutting Cable Ties,Chain Link Fence Parts for Fence Exhaust Pipe Outdoor
+    1     $21.76  X-TKER Under-Seat Organizer for 2022-2026 Ford Maverick Manual Seat
+    1     $21.48  CMNGJ Fingerprint Cabinet Lock, Adjustable Smart Child Safety Lock, One-Touch Unlock for Drawers, Cabinets, White (Fingerprint Lock with Adjustable Iron Chain)
+    1     $21.48  Dilzekui Magnifying Glasses for Close Work 1.5-5X,Magnetic Buckle Magnifier
+    1     $21.48  Trasylph 5 Gallon Bucket Seat, 360-Degree Swivel Bucket Seat Cushion with Waterproof Cover, Bucket Seat Lid for Fishing, Gardening, Hunting and Camping(Color:Black)
+    1     $21.48  DeeKom Portable Personal Waist Fan& Neck Fan, 14000RPM Brushless Motor, 40H Runtime Rechargeable, 6-Speed Quiet Operation, Clip-On Personal Body Cooling for Camping/Worksites/Outdoor
+    1     $21.48  55dB Ear Plugs for Sleeping Noise Cancelling, Noise Reduction Earplugs for Sleep, Snoring, Reusable Noise Cancelling Ear Plugs for Concerts, Work, Airplane, Silicone Sleep Earplugs with 8 Tips Black
+    1     $21.48  Elegondrar Outdoor Patriotic Garden Gnomes, 2pcs 4th of July Gnome Decor Indoor, Red White Blue Decorations, Gnomes Gifts for Women Mom Grandma
+    1     $21.44  Tanning Drops to Drink - Sunless Tanning Drops To Drink - Bronze Tanning for Face and Body, Promotes Healthy Skin, Suitable for All Skin Types 50ml
+    1     $21.44  Budget Planner and Monthly Bill Organizer - Finance Planner, 12-Month Journey to Financial Freedom | Bill Payment Tracker Monthly Organizer, Money Saving & Expense Tracker | Undated Budgeting Journal
+    1     $21.38  kifasyo Mom Mama Bag Mother Gifts Momlife Tote for Hospital Beach Travel
+    1     $20.42  SUNGBOON EDITOR Silk Peptide EGF Intensive Gold Overnight Mask, Hydrating Mask for Glass Skin,31 Multi Peptide(Copper Peptides)+24K Gold&Collagen, Korean Skincare, 4ea | Valentines Day Gifts for Woman
+    1     $19.68  Surblue Hanging Travel Organizer Portable Hanging Luggage Organizer Multiple Compartments Collapsible Compression Closet Packing Cubes,Purple,M
+    1     $19.33  Mama Won't Mind
+    1     $19.33  Small Pet Select Chick Grit (for Your Babies)
+    1     $19.33  GPI - 2 Gallon Zip Bags, 13" x 15" Large Reclosable Lock Zip Bags, Clear Plastic Zipper Storage Bags with Zip Top Lock for Freezer, Clothing, Food, Documents & Supplies - 100 Count
+    1     $19.22  TOPPERFUN 20Pcs Motorcycle Tire Chains, 19.65in Nylon Snow Zip Ties | Reusable Black Anti-Skid Tire Traction Straps, Quick-Install Emergency Winter Wheel Grips for Bicycles, Scooters, E-Bikes
+    1     $19.16  Taffy Candy 10 Flavors – Bulk Bag, Individually Wrapped, Fruit Chews, Gluten and Peanut Free, 2 lb (290 Pieces)
+    1     $19.15  Dixigear First Responder On Call Trauma Bag W/Reflectors - Red
+    1     $19.12  TongTuo Sleep Mask for Men, Eye Mask for Side Sleepers, Hypoallergenic | Soft, Quiet Adjustable Strap, Breathable, Lightweight, Travel, Nap
+    1     $18.42  Extended Car Windshield Cover for Ice and Snow with Grill Protection | 110x92” Universal Windshield Snow Cover for Winter Frost Hail Guard,Fits most cars, SUVs, and trucks
+    1     $18.26  BunnyLulu Original Keychain with Gift Tin – 5.8" Handmade Plush Bag Charm for Women & Girls – Soft Accessory & Collectible (Snugglylulu)
+    1     $18.26  Valentines Day Decorations Wooden Sign, Valentines Wood Book Stack with 4 XOXO Signs & Red Truck & Pink Heart, Farmhouse Valentines Table Decor Centerpiece for Home Office Mantel Shelf Tiered Tray
+    1     $18.25  AKEROCK St Patricks Day Decorations, St Patricks Day Decor - Wooden Book Stack & Green Truck & 3 Shamrock Decor for Table, Tiered Tray, Office Desk, Mantel, Saint Patricks Day Decorations for Home
+    1     $18.15  How to Draw Anything in 3D: Learn to Draw Fun Things in Three Dimensions with Step-by-Step Lessons and Guides
+    1     $18.12  NLT Large Print Premium Value Thinline Bible, Filament Enabled (LeatherLike, Lavender Song)
+    1     $17.90  Bounprem Footbag Set of 3, Hand-Made Knitted Footbags, Multicolor, Sand Fill, for Kids and Beginners, Ages 6 and Up (Random Color+3PCS)
+    1     $17.18  POSPICE Car Seat Gap Filler Organizer Compatible with Ford Bronco Sport Accessories Seat Gap Plug Blocker with Storage Slot Non-Slip Car Cup Holder Coaster 2 Pack Black
+    1     $17.18  Fridge Ninja Fridge Deodorizer, Activated Charcoal Odor Absorber, 2 Pack
+    1     $17.18  Aodomis 7.1 in Desktop Turtle Sandbox with Lid -17Pcs MINI Desk Zen Garden Kit with Varied Molds, Tools & Sand, Mini Zen Garden for Desk, Stress Relief Desk Toys Gifts for Office for Adults (Turtle)
+    1     $17.18  1112 Pcs 2 Clothes Garment Tag Attacher Price Hangtag Gun Applicator 1000 2" Plastic Fastener Barb 100 Clothing Paper Size Name Labeler Steel Needle for Store Garage Yard Sale(Purple, Green)
+    1     $17.14  A Rebellious Teenagers Guide To Starting A Landscaping & Lawn Care Business.: Learn How To Harness Your Energy And Make Money.
+    1     $17.00  50 Cal Short Antenna for All-Year Ford F-150 F-250 F-350 Super Duty,2021-2023 Ford Bronco(Not Bronco Sport),1994-2018 Ram Non-Classic Trucks,2019-2026 Ram 1500 Classic,Matte Black Truck Radio Antenna
+    1     $16.64  PATIKIL Identity Theft Protection Roller Stamp, 4Pcs 0.7/1.7" Confidential Roller Stamp Privacy ID Police Stamp Roller for Security ID Address with 8Pcs Refills, Purple
+    1     $16.43  GPI - 10" x 13" Zip Bags, 100 Count, Clear Plastic Reclosable Zipper Poly Baggies, with Resealable Zip Top Lock. for Freezer, Apparel, Clothing, Food, Home & Office Supplies.
+    1     $16.11  DEXSUR 30 Pcs Advanced Dissection Kit Biology Lab Anatomy Dissecting Set for Medical Students and Veterinary with Stainless Steel Scalpel Knife Handle Blades
+    1     $16.11  Lined Journal Notebook -365 Pages A5 Thick Journals for Writing Ruled Notebook, Pink Hardcover Leather Journals for Women Men, Daily Journal Notebook for Work, Note Taking ( 5.75'' X 8.38'' Purple)
+    2     $15.94  FANSPRO 2 Pack Heavy-Duty 14 x 2.125 Electric Bike Inner Tubes with Angled Schrader Valve & 2 Tire Levers, Reinforced Butyl Puncture-Resistant Replacement for Electric Scooters, E-Bike, Bicycle Tires
+    1     $15.58  Happy Little Camper Flushable Multi-Use Wipes for Outdoors & Travel — Septic & Sewer Safe, Biodegradable Flushable Wet Wipes for Camping, Hiking, RV & Adventure - 3 x 50 Count Packs (150 Count Total)
+    1     $15.46  Olnverath Fishing Bucket Organizer for 5 Gallon Bucket,Outdoor Ice-Fishing Tackle Bag with Bait Buckets Cover,Adjustable Buckle,Multi-Pockets for Fishing Gear & Accessories Storage
+    1     $15.03  Glove Box Dividers Organizer For 2021-2025 Bronco Sport & 2020-2026 Escape | Upgrade ABS Storage Divider, Car Glove Box Space Classification Organizer(Not For Bronco Model )
+    1     $15.03  Bible Cover for Women Bible Case, Large Bible Bag, Bible Study Supplies Bible Journaling Kit Book Carrying Case with Bible Highlighters Tabs, Valentines Day Christian Gifts for Women (Black)
+    1     $15.03  Bible Cover Bible Case for Men Canvas Carrying Cases Book Protector Case Bible Bag with Durable Handle Study Supplies Accessories Christian Gifts (Brown+Black, Large)
+    1     $15.03  Gamma Ray Computer Blue Light Blocking Gaming Glasses w/Amber Tint and Anti Glare UV Digital Eyestrain
+    1     $15.03  Collapsible Laundry Baskets, Foldable Clothes Hamper with Reinforced Handles, Sturdy Pop Up Hampers for Laundry, Tear Proof & Easy to Carry Laundry Hamper for Home, Apartment, Dorm, Travel Grey
+    1     $15.03  9 Pack Led Safety Light, Safety Light, High Visibility Strobe Running Lights Used for Bicycle, Walking Etc. Clip-On Running Lights Clip to Clothes Strap to Wrist, Bike Or Anywhere(Red/Blue/Green)
+    1     $15.03  COCHIE 4th of July Decorations Set, Red White Blue Decor, Wooden Patriotic Memorial Day Tiered Tray Decor, Labor Day Decorations, Fourth of July Decoration for Home Office Table (Flag Retro)
+    2     $15.02  Jyphorixal 180 PCS #8 Self-Tapping Screws Assortment Kit with Driver,410 Stainless Steel Pan Head Self Drilling Screws in 6 Sizes(1/2", 5/8", 3/4", 1", 1-1/4", 1-1/2") (Pan Head #8 kit Silver)
+    1     $15.02  Mosser Lee ML1111 White Sand Soil Cover, 5 lb.
+    1     $15.02  4Pack Remote Control Tether, 6.5 Ft Remote Control Leash, Retractable Safety Lock with Adjustable Lock Strap for TV Remotes, Game Controllers, and Tablets - Perfect for Showrooms
+    1     $14.99  Donald Trump Talking Pop Up Fathers Day Card with Lights & Sound - Plays Trump's Real Voice - Funny Patriotic 3D Oval Office Card - Novelty Father Gifts for Dad from Son, Daughter, or Mom
+    1     $14.81  Cinnamon Hard Candy Discs 2 lb – Hot and Spicy Flavor, Individually Wrapped, Bulk, Resealable Bag
+    1     $14.80  Hopkins Towing Solutions 08526 Never Fade Two Way Graduated Level, Black
+    1     $14.73  Premium Gift Bible NLT, Filament Enabled (LeatherLike, Star Cross Taupe, Red Letter)
+    1     $13.96  Plus Paper Clinch Compact Staple-Free Stapler, Neon Green
+    1     $13.96  4th of July Decorations Table Sign Wood Patriotic Decorations Double-Sided Printed 4 Pcs, Independence Day Table Decorations Memorial Day Americana Tiered Tray Decor Rustic Farmhouse Block Sign Veterans Day for Party Home Desk
+    1     $13.62  Orelex Weed Puller Tool, Garden Tools, Weed Remover Tool, Garden Weed Tool, Stainless Steel, Anti-Detachment, Portable Gardening Hand Tools for Vegetable Gardening Backyard Farm Planting & Weeding
+    1     $13.31  SAKURA Pigma Micron Fineliner Pens - Archival Black Ink Pens - Pens for Writing, Drawing, or Journaling - Assorted Point Sizes - 6 Pack
+    1     $12.88  Ufmarine Extra Large Binder Clips 2 inch, (40 Pcs) Big Paper Clips for Office Supplies
+    1     $12.88  Utopia Kitchen Soda Can Organizer and Dispenser for Refrigerator/Pantry - Durable Can Storage Organizer Fridge & Kitchen Organization - (Clear, Set of 2)
+    1     $12.88  GEEORY St. Patrick's Day Pillow Covers 18 x 18 Inch Set of 4, Green Shamrock Heart Lucky Charm Buffalo Plaid Mason Jar Farmhouse Throw Pillowcases for Home Sofa Couch Cushion Decoration G439-18
+    1     $12.88  Huquary 3 Pcs St Patricks Day Table Sign St. Patrick's Day Table Decorations Farmhouse Wooden Shamrock Blocks Signs Lucky Print Irish Tiered Tray Decor for Home Desk(Trendy)
+    1     $12.70  Money Skills for Teens: A Beginner’s Guide to Budgeting, Saving, and Investing. Everything a Teenager Should Know About Personal Finance (Life Skills for Tweens & Teens)
+    1     $12.34  Lansinoh Stay Dry Disposable Nursing Pads, 100 Count
+    1     $12.28  ECOSHIRE Car Seat Organizer - Large Capacity Passenger Seat Storage Travel Bag, Portable, Foldable and Collapsible Miscellaneous Car Hanging Bags, Reusable Shopping Tote with Drawstrings
+    1     $11.81  Kaxich Foldable Reusable Grocery Shopping Tote Bags, 6 Pack Eco-friendly Travel Recycle Shopping Bags Folding to fits in Pocket, Waterproof and Machine Washable
+    1     $10.98  Everything You Need to Know Before You're 16 (But Won’t Get Taught in School): 100+ Essential Life Skills for Self-Confidence, Happiness, and Success (Life Skills for Tweens & Teens)
+    1     $10.75  KBM Feeders Black Soldier Fly Larvae 1000 Count
+    1     $10.73  Plug Lockout Device for Cords Electrical, 2 Pack with Keys for 2 & 3 Prong | Locking Safety Locks, Prevent Plug from Being Unplugged, Fits Electrical Shutdown Service, Home, Office, Construction Site
+    1     $10.73  Home Security Door Reinforcement Lock, Upgraded Front Door Locks for Kids Safety Withstand 800 lbs, Child Proof Door Lock, Extra Door Lock from Inside Prevent Unauthorized Entry (2 Pack, Black)
+    1     $10.73  Omenex Balaclava Half Face Mask Adjustable Fastener Windproof for Ski | Warm,soft,good stretch breathable thermal fleece balaclavas winter snowboard motocycle bike ninja
+    1     $10.73  Momcozy Nipple Cream for Breastfeeding, Lanolin-Free, Safe & Soothing Balm
+    1     $10.73  Metal Zip Ties (100PCS 11.8 Inch), 304 Stainless Steel, Heavy Duty Self-locking Cable Ties, for Exhaust Wrap, Chain Link Fence Parts, Heat Resistant Fencing Tie. for Pipe, Auto repair.
+    1     $10.73  WORKPRO Mini Bolt Cutter 8-inch, Spring Loaded Small Heavy Duty Wire Cable Cutter, Snips Clippers with Soft Anti-Slip Handle
+    1     $10.73  F Around Find Out Street Sign Desk Decoration Fuck Around And Find Out Home Security Sign Office Desk Ornaments, 3D Printed Warning Sign for Living Room Car Truck Garage (Basic)
+    1     $10.73  SnapFind Smart QR Code Labels – AI Auto-Labeling, No Typing! Storage Bins & Moving Containers – iOS and Android – 48 White Stickers (2.5" x 2.5")
+    1     $10.73  ROWMATE Graphene V-Line Mask Chin Up Mask V Shaped Face Mask Chin strap for sleeping,Jawline Shaper,Lilac,Medium
+    1     $10.73  Mr. Pen- Mechanical Switch Calculator, 12 Digits, Large LCD Display, Purple Calculator Big Buttons
+    1     $10.73  4th of July Pillow Covers 18x18 Inch,Set of 4 Patriotic Red White Blue Summer Outdoor Throw Pillow Covers,Independence Memorial Day USA Flag Linen Fourth of July Cushion Case for Sofa Couch Decor
+    1     $10.73  Artoid Mode Green Lucky Shamrock St. Patrick's Day Table Runner, Seasonal Spring Holiday Kitchen Dining Table Decoration for Indoor Outdoor Home Party Decor 13 x 72 Inch
+    1     $10.22  31.5×21.6 Inch Car Ceiling Cargo Net,Car Ceiling Storage Net | Double-Layer,with Zipper,Fit 3–4 Roof Handle Vehicles,Compatible with Jeep Ford Chevy,Fit Camping,Road Trip,Cars,SUVs
+    1     $10.20  AmeriCan Goods Silver Nitrate Wooden Caustic Sticks Applicator 10/PS
+    1     $10.16  Migraine Cap, All Around Gel Covered Headache Cap, Reusable Cold Cap
+    1     $10.15  The Wonderful Things You Will Be
+    1      $9.96  Hyland's PRID Drawing Salve, Topical Skin Irritation Relief, For Splinters, Thorns, Ingrown Hairs, Itch Relief for Bug Bites, Boils, Minor Cuts and Scrapes, 18 Grams
+    1      $9.66  Your Choice Windproof Neck Warmer Gaiter for Men & Women | Cold Weather Half Face Mask for Motorcycling, Skiing, Snowboarding
+    1      $9.66  Tavaleu Sun Beach Hats for Women Wide Brim Straw Hats Foldable Summer Hat
+    1      $9.66  Funny English Classroom Decor Banner, Gifts for Middle School English Teacher Classrooms Must Haves Posters Wall Art Hanging Decor for Playroom Kids Room High School 22x28 Inch
+    1      $9.66  ASURION 2 Year Portable Electronic Accident Protection Plan ($80 - $89.99)
+    1      $9.66  Heveboik Camping Journal and RV Travel Log Book - A5 Outdoor Camp & Adventure Journal for 25 Camping, Hiking Journal, Family Travel Books Camper Essentials Camping, 5.8" x 8.5", Teal Floral
+    1      $9.32  Hoover Pet Carpet and Room Refresher, 32 oz, Carpet Powder, Pet Odor Remover, Mountain Breeze Scent, Vacuum Cleaner Safe, For Use on Carpets, Rugs, Couches & More, For Home Use
+    1      $9.12  Thboxes 2 Pack To Do List Notepad, A5 Undated Daily Planner Task Checklist
+    1      $8.95  PROOF: Blame it on Cody!!!: The Great Bike Escape
+    1      $8.62  ZONGOOL 12PCS Rug Tape Non Slip Rug Pad Grippers Double Sided Carpet Tape
+    1      $8.59  Rwykg Whale Tail Wooden Key Holder Hooks Organizer Hanger, Rack Wall Mounted, Wall Wood Decor for Entryway Front Door Kitchen Hallway, Coastal Room & Ocean Decor
+    1      $8.59  Riseuvo Valve Stem Removal Tool - 40Pcs Valve Cores, 4-Way Valve Tool, Valve Core Remover Tool, Tire Repair Schrader Valve Tool
+    1      $8.59  Lawn Care Client Log Book: Lawn Mowing and Landscape Appointment Planner Organizer to Record Customer Information | Perfect for Lawn Care Business
+    1      $8.59  90 Pack Classroom Incentive Chart, 2 Colorful Designs with 2640 Star Stickers for Classroom Teaching or Family Using
+    1      $8.57  Jiudungs Linen Watercolor Red White and Blue American Flag Stars Table Runner 72 Inches Long 4th of July Memorial Day Veterans Day Patriotic Decoration and Supplies for Home
+    1      $8.56  There Are Moms Way Worse Than You: Irrefutable Proof That You Are Indeed a Fantastic Parent
+    1      $8.38  Cooplay 3pcs Shocking Adult Prank Prop Joke to Friends Electric Shock Pen Shape Trick Gag Gadget Funny for Fool's Day Halloween
+    1      $8.37  V-Opitos Wood-Cased #2 HB Pencils, 50 Pack Bulk Yellow Pencils with Erasers, Pre-Sharpened, School Classroom Teacher Supplies for Writing, Drawing and Sketching
+    1      $8.22  PROOF: Blame it on Cody!!!!: The Puberty Monster?
+    1      $8.18  New Fashion Kingdom Car Registration and Insurance Holder, Premium PU Leather Vehicle Glove Box Car Organizer Men Women Wallet Accessories Case for ID, Driver's License - Purple
+    1      $7.51  LimonLaviu Plastic Bags - 100 Pack (11.5'x 6.5" x 21') with Handles for Small Business, Restaurants, Grocery & Trash
+    1      $6.99  Cityhermit 11Pcs Funny Adult Ballpoint Pen Set, Premium Days of The Week Swear Cuss Word Pens for Office Gifts, Novelty Pens for Corworkers
+    1      $6.44  VIRFIN Key Holder for Wall with 2 Self-Adhesive Tapes, No Damage Key Holder Rack for Wall with 3 Key Hooks for Entryway, Door, Bathroom, Kitchen(Black)
+    1      $6.40  Doimeri 6 Pack Putty Knife, 1” 1.5” 2” 3” 4” 5” Spackle Knives, Premium Stainless Steel Paint Scraper, Perfect Tools for Repairing Drywall, Removing Wallpaper, Applying Mud Plaster
+    1      $6.28  FITULABO Zippered Security Bank Deposit Bag, PU Leather Cash and Coin Utility Pouch Bank Envelopes with Zipper (White)
+    1      $6.27  Sooez 120 Pack Pencil Top Erasers, Cap Pencil Eraser Toppers, Studying Supplies for Teachers Classroom Must Haves Pencil Erasers, 7 Colors
+    1      $6.21  2026 Planner, Hardcover Leather Weekly and Monthly Planner, January 2026 - December 2026, Spiral Yearly Agenda Organizer Book 2026 with Tabs, Daily Calendar Planners for School Work Home, A5 (5.75" x 8.38"), Green
+    1      $5.90  Oh, Baby, the Places You'll Go! (Dr. Seuss Nursery Collection)
+    1      $5.51  Varhomax Glass Desk Whiteboard with Storage, Desktop Organizer to-do List Memo Notepad Dry Erase White Board for Home Office and School Supplies (Purple)
+    1      $5.45  Mr. Pen- Aesthetic Correction Tape, 0.2" x 197", 12 pcs, Pastel Colors, Cute Correction Tape
+    1      $5.36  Accordion File Organizer, 7 Pockets Expanding File Folder with Labels, A4/Letter Size Portable Folders for Documents, Paper Organizer for School Office Supplies, Purple
+    1      $5.36  GOWALL Black Carbon Business Card Holder with Magnetic Closure, Slim Metal PU Business Card Case for Men Women, 3.7 x 2.3 inches RFID Blocking Credit Cards Holder for Pocket or Bag Storage
+    1      $5.34  Sunburst Systems 7035 Priced Garage Sale Stickers, 1,000 Count Pre-Printed Labels, Pink
+    1      $5.23  XKDOUS 2 Pack Money and Rent Receipt Book, 2-Part Carbonless, 2-3/4" x 6-1/2" Receipt Book for Small Business, 50 Sets per Book
+    1      $4.73  I Love You to the Moon and Back
+    1      $4.29  Income & Expense Log Book: Simple Bookkeeping Log for Small Business & Home Finance
+    1      $4.28  Guided Reading Strips/Colored Overlay/Highlight Strips/Highlighter/Bookmark/Assorted Colors Help with Dyslexia for Children and Teacher Supply Assistant (8 Pack)
+    1      $3.53  CNC Bike Tire Liners,Mountain Bike Puncture Proof Tire Liner（Width 38mm）,Bicycle Inner Tube Flat Protector-Self Adhesive Compatible with 16/20/24/26/27.5/29 x 1.95-2.125 Tires.
+    1      $3.17  Restaurantware-8 Ounce Condiment Squeeze Bottle, 1 With Lid Plastic Squeeze Bottle - Precison Dispensing Tip, Flexible, Clear Plastic Squeeze Bottle For Sauces, For Sauces, Spreads, Or Condiments,
+    1      $1.45  Avery Multi-Use Removable Labels, 1" x 3", White, Non-Printable, 72 Blank Labels Total (6728)
+    1      $0.00  Ashley Productions Paw Magnetic Whiteboard Eraser, Black, Model: ASH10017
+    1      $0.00  ONLYU 280XXL 281XXL Compatible for Canon Ink 280 and 281 Cartridges PGI-280XXL CLI-281XXL for Canon TR8620a Ink Cartridges for Pixma TR8620 TR8620a TS6320 TR7520 TS6120 TS6220 TS8220 TS9520 (5 Packs)

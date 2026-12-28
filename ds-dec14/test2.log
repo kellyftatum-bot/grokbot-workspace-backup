@@ -1,0 +1,79 @@
+
+> test
+> tsx --test tests/*.test.ts
+
+✔ unknown tool and county slugs return 404 and known slugs return 200 (5324.659808ms)
+✔ /api/health and /county-prices.csv return 200 without a trailing-slash redirect (40.451444ms)
+✔ canonical host redirects to apex https and keeps the path (1.488077ms)
+✔ calculator matches published contract math (0.685898ms)
+✔ county price csv keeps source urls, verification, and the public-record note (0.844944ms)
+✔ indexable descriptions are unique and self-canonical paths are apex-relative (1.536705ms)
+✖ Nov 9 contract file is merged without dropping older primary rows (2.18163ms)
+✔ canonical metadata, sitemap, and robots use the apex https origin (1.864633ms)
+✔ published source has no grok.me or non-apex site origin (1.952698ms)
+✔ missing pages stay out of the sitemap and do not get a canonical (1.124443ms)
+✔ dynamic routes reject unknown params and the not-found page stays out of the index (0.860734ms)
+✔ site copy avoids the banned descriptor (1.425833ms)
+✖ Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Briefpoint notes, list-vs-net, lastmod (0.638735ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 11
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5544.848502
+
+✖ failing tests:
+
+test at tests/site.test.ts:123:1
+✖ Nov 9 contract file is merged without dropping older primary rows (2.18163ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      'Cumberland County, PA',
+      'Cumberland County, PA',
+      'McLean County, IL',
+      'Blair County, PA',
+  +   'Schoharie County, NY'
+    ]
+  
+      at TestContext.<anonymous> (/workspace/ds-dec14/repo/tests/site.test.ts:129:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'Cumberland County, PA', 'Cumberland County, PA', 'McLean County, IL', 'Blair County, PA', 'Schoharie County, NY' ],
+    expected: [ 'Cumberland County, PA', 'Cumberland County, PA', 'McLean County, IL', 'Blair County, PA' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/site.test.ts:433:1
+✖ Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Briefpoint notes, list-vs-net, lastmod (0.638735ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + '2026-12-14'
+  - '2026-12-07'
+             ^
+  
+      at TestContext.<anonymous> (/workspace/ds-dec14/repo/tests/site.test.ts:450:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '2026-12-14',
+    expected: '2026-12-07',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

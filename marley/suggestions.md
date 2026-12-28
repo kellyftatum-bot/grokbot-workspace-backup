@@ -1,0 +1,51 @@
+# Marley suggestions (open unless marked done)
+- [ ] Kaden: new Grok clip where he actually points his fingers
+- [ ] Randy: square Grok clip, centered, Kubota logo fully in frame
+- [ ] "Meet the Team" 4-up reel (Kenny, Victor, Kaden, Randy, Jessica, Jordan, Skip, Dave, Chris)
+- [ ] Jessica: Grok clip slightly zoomed so the polo logo reads clearly
+- [ ] Make the heading font size auto-fit to name length (for long names)
+- [ ] Headshot: retake from arm's length+ against a plain wall for true head-and-shoulders framing
+- [ ] Matching natural headshots for every rep for a consistent team page
+- [ ] Kubota headshot: swap the AI chest patch for the real Bonneville/Kubota patch (need a photo of it)
+- [ ] Use this same Kubota-wall style for all rep headshots on the team page
+- [ ] Jessica headshot: shirt logo on hold (needs a close-up photo of the real patch, the official Kubota logo, or a plain shirt)
+- [ ] Portrait clips (Randy, Jordan): sample the clip's own background color for the side fill so no strips show
+- [ ] Kubota tee photo: retake selfie facing camera straight-on to fix head tilt vs. body
+- [ ] Kubota tee photo: turn it into a merch/apparel promo post for the Bonneville store
+- [ ] Skip: government-buyer version naming the contracts Bonneville is on (need Kelly to confirm which, e.g. state contract or Sourcewell)
+- [ ] Upscale all Grok clips before building for sharper faces (free, Real-ESRGAN)
+- [ ] Grok clips: ask Grok for square framing so every ad fills the panel edge to edge
+- [ ] Territory map graphic showing which rep covers each area (UT County, SLC North/East, etc.)
+- [ ] Chris: regenerate Grok clip with a smoother move into the point (arms flap up ~3.5 s)
+- [ ] Southern UT spotlight post for Chris (St. George area customers)
+- [ ] Service ads: swap the Sales/Rentals/Service icon row for service-specific icons (repairs, maintenance, parts)
+- [ ] "Meet the Service Team" reel once all service techs are done
+- [ ] John & Abbey: add the service desk phone number to their contact lines (none given)
+- [ ] Service tips mini-series (e.g. seasonal maintenance reminders) featuring the Service team
+- [ ] Website-ready still headshots pulled from each finished ad (best frame) for the team page
+- [ ] Cory: Parts-focused version with an "Order Parts" button for parts promos
+- [ ] Parts counter promo post (e.g. "Genuine Kubota Parts" in stock) featuring Cory
+- [ ] Andy: regenerate Grok clip as square (shirt/arms hit the clip edges, so side fill shows a hard edge)
+- [ ] Parts & Service duo post with Cory and Andy
+- [ ] Wendell: add the parts counter phone number to his contact line (none given)
+- [ ] Full staff directory reel / team page grouped by Sales, Service, Parts
+- [ ] Ryley: speed up the clip slightly so his point lands ~4 s like the others (he points late, ~6 s)
+- [ ] "Ask the Parts Team" FAQ carousel (common parts questions) with Wendell and Ryley
+- [ ] Mark: confirm phone (435.218.7283 is same as Cory); crop clip to square (only 32 px lost) to remove faint side strips
+- [ ] Bonneville location/branch post (Sandy, SLC, Southern UT) showing which staff work where
+- [ ] Monika: regenerate clip as square, or crop square (64 px) to remove faint side edges
+- [ ] Office/admin team intro post (Jessica, Monika) for the "who to call for billing/accounts" question
+- [ ] Kelly ad: regenerate from the Kubota tee photo (real wordmark) instead of the AI-patch polo
+- [ ] Combine all 21 staff ads into one "Meet Bonneville" website hero reel
+- [ ] Adam: regenerate Grok clip in a Kubota/Bonneville shirt to match the team (he is in a yellow button-up)
+- [ ] One-page printable staff contact sheet (all 21, with role + email) for the front counter
+- [ ] Seaver: regenerate Grok clip as square (tall clip, edges show against blurred side fill)
+- [ ] Financing promo post with Seaver (only with Kelly-approved rates/terms, no guessed offers)
+- [ ] TJ: regenerate a smoother clip without the hand jumping toward the camera at 3–4 s (square, higher-res if possible)
+- [ ] Leadership post: TJ, Jason, Cory, Andy as the Parts & Service leaders
+- [ ] Kara: re-animate from the plain-wall photo (/workspace/woman-enhance/plain-wall.jpg) so the couch/room doesn't show
+- [ ] Office team post: Monika, Adam, Seaver, Kara, Kelly
+- [ ] Laura: regenerate as a square clip (pad Plain Wall Photo 2 to square first) to remove side strips
+- [ ] Parts team post: Laura, Wendell, Ryley, Mark
+- [ ] Reviews: shoot food out of the box, on a plate, window daylight
+- [ ] Dessert review: 2-photo carousel with a layers/drizzle close-up, tag the shop

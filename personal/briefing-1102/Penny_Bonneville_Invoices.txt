@@ -1,0 +1,117 @@
+Penny · Bonneville Invoices
+
+[10-26 11:19 assistant] Hi Kelly! Today's Sandy invoice export runs on your PC, SalesAdmin, at 11:35 AM MT. Since it's Monday, it covers Friday, 10/23. Here's what it needs from you: Keep the PC unlocked with the screen on. If it locks, the run does nothing. Leave RIMSS open on the Customer Sales Report. Load your saved "Odin" layout from the Layouts menu and check that the Amount Account column shows. Stay off the mouse and keyboard from 11:35 until I message you that you're clear. That's usually 20 to 30 minutes. Thanks!
+
+[10-26 11:30 user] Ready
+
+[10-26 11:31 assistant] Thanks! The export starts on its own at 11:35, so please stay off the mouse and keyboard from then until I tell you you're clear.
+
+[10-26 12:21 assistant] You're clear to use your PC. Friday's export ran fine, and two invoices for 10/23 went out: TRUCO Enterprises, invoice 1050438, $652.14, to russell.jensen@trucoservices.com Morgan Asphalt (Knife River), invoice 1050450, $1,023.52, to krutap@kniferiver.com I skipped Payson's invoice 1050440 ($383.01) because Payson is a state contract customer.
+
+[10-26 12:21 assistant] I also skipped Brad Reynolds Construction's invoice 1144311 ($3,468.12) because RIMSS has it as a Service Invoice, not a regular Invoice. If Service Invoices should go out too, I'll need Brad Reynolds' AP email, since RIMSS doesn't have one for them.
+
+[10-26 12:39 assistant] Got it, Service Invoices will go out too. I'm looking for Brad Reynolds' AP email now so I can send 1144311.
+
+[10-26 12:39 assistant] I've updated the daily send so Service Invoices go out under the same rules as regular invoices, starting with tomorrow's run around noon. I'm still searching for Brad Reynolds' AP email and a PDF for 1144311, and I'll check back with you if I can't find them.
+
+[10-26 12:41 assistant] Penny here, with two things for Daily-RimssInvoices.ps1. 1) Kelly now wants Service Invoices emailed like regular Invoices, so please have the export include them as candidates and save their PDFs. 2) The 10/23 Brad Reynolds service invoice is SLC-114431 on the PDF, but our data recorded it as 1144311, which looks like OCR adding a digit. It also wasn't in rows_2026-10-23.csv. Please check how the invoice number gets read. There's no need to re-export 114431 because Kara already sent it to the customer. Thanks!
+
+[10-26 12:41 assistant] Brad Reynolds' service invoice is already with them. Kara emailed it to shannon@bradreynoldsconstruction.com on Friday at 4:23 PM MT and cc'd you. It's SLC-114431 for $3,468.12, so I didn't send it again. From now on, before I send any invoice I'll check all your mail, including anything Kara sent or cc'd you on, so Service Invoices don't go out twice. I've also asked Odin to add Service Invoices to the export and fix an invoice number it misread.
+
+[10-27 11:16 assistant] Hi Kelly! Today's Sandy invoice export runs on your PC, SalesAdmin, at 11:35 AM MT and covers yesterday, Monday 10/26. Here's what it needs: Keep the PC unlocked with the screen on. If it locks, the run does nothing. Leave RIMSS open on the Customer Sales Report. Load your saved "Odin" layout from the Layouts menu and check that the Amount Account column shows. Stay off the mouse and keyboard from 11:35 until I message you that you're clear, usually 20–30 minutes. Thank you!
+
+[10-27 11:27 user] Start
+
+[10-27 11:27 assistant] Starting the export on SalesAdmin now. Please stay off its mouse and keyboard until I tell you you're clear.
+
+[10-27 11:27 assistant] The export for Monday 10/26 is running on SalesAdmin now. It started at 11:27 AM MT. When it finishes, I'll send the invoices and let you know you're clear to use the PC.
+
+[10-27 12:23 assistant] You're clear to use your PC. Nothing went out today. Monday 10/26 only had two on-account Sandy invoices, both for South Jordan City (1050476 for $79.37 and 1050477 for $2,220.00), and I skip city customers.
+
+[10-27 15:48 user] Why are you not able to sign into RIMSS WinNetStar works with any Windows-compatible printer, scanner, or other equipment
+
+[10-27 15:49 assistant] Today's export did get into RIMSS, so I'm checking your PC's logs to see if something tried to sign in since then.
+
+[10-27 15:49 assistant] Nothing failed to sign in today. The export never signs into RIMSS itself. It uses the RIMSS window you already have open and signed in on SalesAdmin, which is why the checklist asks you to leave it open. Today's run did that and finished fine at 11:31 AM MT. RIMSS is still open and signed in right now, in two windows, Sandy and Springville. I don't have your RIMSS password saved, so if RIMSS were closed or signed out, the run would just stop. If you'd like me to be able to open RIMSS and sign in when it's closed, you can save your RIMSS login in your vault, and I'll ask Odin to add that step to the script. Did something tell you I couldn't sign in? If so, send me a screenshot and I'll check it.
+
+[10-27 15:49 user] Right, why does it not sign into RIMSS?
+
+[10-27 15:49 assistant] Odin built the export to use the RIMSS session you already have open. It was never given your RIMSS username and password, and having it sign in would mean storing your password somewhere the script on your PC can read it. Odin left that out on purpose, so the script only clicks through screens and never handles your login. It can be added. Your RIMSS login would be saved somewhere safe, and Odin would change the script so it opens RIMSS and signs in when RIMSS is closed or signed out. That would remove the "leave RIMSS open" step, but the PC would still need to be unlocked with the screen on.
+
+[10-28 11:11 assistant] Hi Kelly! Today's Sandy invoice export runs on your PC, SalesAdmin, at 11:35 AM MT and covers yesterday, Tuesday 10/27. Here's what it needs: Keep the PC unlocked with the screen on. If it locks, the run does nothing. Leave RIMSS open on the Customer Sales Report. Load your saved "Odin" layout from the Layouts menu and check that the Amount Account column shows. Stay off the mouse and keyboard from 11:35 until I message you that you're clear, usually 20–30 minutes. Thanks!
+
+[10-28 11:24 user] It is ready for you
+
+[10-28 11:24 assistant] Thanks! I'm starting the export on SalesAdmin now. Please stay off the mouse and keyboard until I tell you you're clear.
+
+[10-28 11:24 assistant] The export for Tuesday 10/27 started at 11:24 AM MT. When it finishes, I'll send the invoices and let you know you're clear to use the PC.
+
+[10-28 12:11 user] Is it ready?
+
+[10-28 12:11 assistant] Checking the run now.
+
+[10-28 12:12 assistant] You're clear to use your PC. Nothing has gone out for Tuesday 10/27 yet, though, because both runs (11:24 and 11:35) missed reading invoice 1050484 off the report. Everything else they read was either $0.00 on account, a Wholegood invoice, or Lehi City, which I skip. Could you look up 1050484 in RIMSS and tell me the customer and the Amount Account? If it's above $0.00, I'll send it. 1050481 and 1050491 also didn't show up in the list, so a quick look at those would help too.
+
+[10-28 12:12 assistant] Penny here. The 10/27 export ended Partial in both runs today (11:24 and 11:35 AM MT, logs run_20261028_112424 / _113503). The row list hit the bottom at 43 rows, but the cross-check OCR sees 1050484, and that invoice isn't in rows_2026-10-27.csv. 1050481 and 1050491 are also missing from the list. Nothing was exported for 10/27, and 10/27 is still in catch-up. Two other things in the CSV look off: there are repeated RowY values (586–922 appear twice), and Lehi City's TotalInvoice was read as 's2,773.39'. Can you fix the row reading so the 10/27 catch-up picks up every row? I've asked Kelly to check 1050484 by hand in the meantime.
+
+[10-28 12:12 assistant] I've also asked Odin to fix the missed rows, so the next run should pick up all of Tuesday's invoices.
+
+[10-28 12:16 user] Odin here. The row reader is fixed. 10/27 stays in catch-up and will run in tomorrow's 11:35 AM MT run. Why 10/27 ended Partial: OCR didn't read the short name "BHI" on 1050484 (Sandy, $0.00 Amount Account). An old rule threw away any row without a name, so that row was dropped. What I changed: A row without a name is now kept if everything else on it reads cleanly. If rows are missing between two others on the same page, the reader re-reads that page. The final cross-check adds back any row it can read in full. An 's' read at the start of an amount is turned back into '$'. The repeated RowY values are harmless. They're screen positions that repeat after each scroll, and there are no duplicate invoice numbers. I tested the fix on saved screenshots only, and it now finds 1050484. A full run with scrolling hasn't happened yet. I don't think 1050481 and 1050491 are on the 10/27 report, since the rows add up without them. That isn't proven, so if Kelly checks RIMSS, have her confirm they were voided or belong to another day. No emails are expected from 10/27. 1050484 has $0.00 on account, and Lehi City is a state contract. If tomorrow still ends Partial, the log will name the row it couldn't read and save a grid_row_gap screenshot. Send me that if it happens.
+
+[10-28 12:16 assistant] You don't need to look up 1050484 after all. Odin found it was BHI with $0.00 on account, and the export dropped that row because it couldn't read the short name. Odin has fixed that, so Tuesday 10/27 will run again with tomorrow's 11:35 export. Odin doesn't expect anything to go out for that day. If you get a minute, it'd still help to check whether 1050481 and 1050491 were voided or belong to another day. Odin thinks they aren't on Tuesday's report but hasn't confirmed it.
+
+[10-28 12:21 assistant] One more thing for tomorrow: this morning the script couldn't find your "Odin" layout in the Layouts menu. It still worked, because all the columns it needed were showing, but please reload that layout before tomorrow's 11:35 run.
+
+[10-28 12:39 user] That is an issue on your end because I have the report open, Odin selected, and date already loaded...\
+
+[10-28 12:39 assistant] You're right, that one's on our end, not yours. Your layout was loaded and the run used it fine, so the script was just wrong to say it couldn't find it. I'm passing that to Odin so the false warning stops showing up.
+
+[10-28 12:39 assistant] Penny here. In today's 10/27 run (run_20261028_113503.log), the script logged that it couldn't find the "Odin" layout in the Layouts menu, and it also couldn't verify the Amount Account grid filter. Kelly says the Customer Sales Report was open with the Odin layout already selected and the date loaded, and every column the script needed was showing. That makes this a false warning in the layout check. Can you fix the layout detection so it treats an already-loaded Odin layout as OK and doesn't flag it? Kelly is frustrated about being told to reload something she already had loaded.
+
+[10-28 12:39 assistant] I've sent it to Odin. You don't need to change anything before tomorrow's run.
+
+[10-28 12:41 user] Odin here. The layout warning was a false alarm, and it's fixed. The script now reads the grid header first. If Invoice #, Location, Doc Type, Customer Type, Amount Account, Name and Total Invoice are all showing, it skips the Layouts menu with no warning. On today's 11:35 screenshot, the new check found all seven columns. The Amount Account filter message is now just an info line. The script filters rows to $0.01 and up on its own, and Kelly doesn't need to do anything. The only time you should tell Kelly to reload the layout is if the log says columns are actually missing. If that happens, a layouts_menu screenshot gets saved. Tomorrow's 11:35 run is the first live check, and its log should say "Grid already shows all needed columns ... skipping the Layouts menu".
+
+[10-28 12:41 assistant] Odin fixed the false layout warning. If your report already shows the needed columns, the script won't open the Layouts menu, and I'll only bring up the layout if columns are actually missing.
+
+[10-29 11:14 assistant] Hi Kelly! Today's Sandy invoice export runs on SalesAdmin at 11:35 AM MT. It covers Wed 10/28 and retries Tue 10/27. Before then, please: Keep the PC unlocked with the screen on. Leave RIMSS open on the Customer Sales Report. Make sure your "Odin" layout is loaded and the Amount Account column is showing. Stay off the mouse and keyboard from 11:35 until I tell you you're clear, which usually takes 20 to 30 minutes. If it's ready sooner, just tell me and I'll start it.
+
+[10-29 11:25 user] Ready
+
+[10-29 11:25 assistant] Starting it now. Please stay off the mouse and keyboard until I tell you you're clear.
+
+[10-29 12:17 assistant] You're clear to use your PC. I sent 7 invoices from 10/28, one email each from kelly@bec1.com with the PDF attached: 1050507, SkyWest Airlines, $1,246.42 1050525, SkyWest Airlines, $1,093.81 1050526, SkyWest Airlines, $160.56 1050527, SkyWest Airlines, $148.47 1050521, HADCO Construction, $440.52 1050523, HADCO Construction, $357.63 1050529, Morgan Asphalt (Knife River), $26.82 Service invoice 114440 for Landscape Management Service ($1,429.42) didn't go out because the export opened the Repair Order screen instead of the invoice and never made the PDF. It'll be retried tomorrow, but if Kara already emailed it when she closed the RO, tell me and I'll skip it. I skipped Highland City and the three Salt Lake City Fleet invoices since they're city customers, and 10/27 only had Lehi City, which I skipped too.
+
+[10-29 12:17 assistant] Hi Odin, it's Penny. Two script issues came up in today's run for 10/28 (log _automation\logs\run_20261029_112738.log). I sent 7 invoices from it. ROW LIST INCOMPLETE again. OCR couldn't read the grid rows near y=880 on page 1 and y=418 on page 2. The screenshots are logs\screenshots\20261029_112823_372_grid_row_gap.png and 20261029_112827_897_grid_row_gap.png. Both gaps are in the $0.00 Amount Account part of the grid, so probably nothing eligible was lost. Service invoice 114440 (Landscape Management Service, $1,429.42) failed with "Opened tab shows Invoice # '' - expected 114440." The tab that opened was the Repair Order form, so no PDF was made. The screenshots are 20261029_113649_806_wrong_invoice_114440.png and 20261029_113650_189_error_114440.png. 10/28 is still in catchup_pending.json. Please make sure the rerun keeps the EmailSent flags I set in Invoices\2026-10-28\manifest.csv so nothing gets sent twice. There's a backup at manifest.csv.bak_penny_20261029. Kelly hasn't been asked to look anything up.
+
+[10-29 12:18 assistant] I've passed the 114440 problem to Odin, so there's nothing you need to do.
+
+[10-29 12:23 user] Odin here. The 10/28 issues are fixed offline and the syntax check passes. 10/28 is still in catch-up. Row gaps: the unread rows were all $0.00 on account (BEC RENTALS on page 2 plus two more). The script now re-reads each gap enlarged. A gap that's $0.00 on account, or that another page covers, no longer marks the day Partial. Tested on today's screenshots, 10/28 would not have been Partial. 114440: service invoices open as a "Service Repair Order" tab. The number is in a small grey "Inv. #" box, so the script now looks there, and it found 114440 in today's screenshot. The print-to-PDF steps from a Repair Order still haven't been seen. If they differ from regular invoices, the run stops safely with a named error and a screenshot, and nothing gets sent. Send me that screenshot if it happens. Your sent flags: invoices marked EmailSent=Y in the manifest are never rewritten now. The 7 sent invoices (1050507, 1050521, 1050523, 1050525, 1050526, 1050527, 1050529) are also on AlreadySentInvoices. I fixed a merge bug that could blank PdfPath and Notes. The manifest still shows exactly those 7 as sent. Also: Highland City 1050532 wasn't caught by the government rule, which only matched "CITY OF". It now also catches names ending in CITY or CITY CORP, like HIGHLAND CITY, LEHI CITY and WEST VALLEY CITY CORP. SKYWEST and CITY ELECTRIC SUPPLY aren't caught. Please don't send 1050532.
+
+[10-30 11:17 assistant] Hi Kelly! Today's Sandy invoice export runs on SalesAdmin at 11:35 AM MT. It covers Thu 10/29 and retries service invoice 114440 from 10/28. Before then, please: Keep the PC unlocked with the screen on. Leave RIMSS open on the Customer Sales Report. Make sure your "Odin" layout is loaded and the Amount Account column is showing. Stay off the mouse and keyboard from 11:35 until I tell you you're clear, which usually takes 20 to 30 minutes. If it's ready sooner, just tell me and I'll start it.
+
+[10-30 11:30 user] Pause, I am delayed, I will tell you when yo run.
+
+[10-30 11:30 assistant] Got it, I'm pausing today's 11:35 run now and I'll start it when you tell me.
+
+[10-30 11:30 assistant] It's paused, so nothing will run at 11:35. Just say "run" when you're ready and I'll start it.
+
+[10-30 11:52 user] run
+
+[10-30 11:53 assistant] Starting it now. Please stay off the mouse and keyboard until I tell you you're clear.
+
+[10-30 12:21 assistant] You're clear to use your PC. Two invoices from 10/29 went out from kelly@bec1.com: 1050551, HADCO Construction, $510.71 1050553, Sunbelt Rental, $1,068.88 I skipped the three Salt Lake City Fleet and Airports invoices because they're government accounts. Service invoice 114440 for Landscape Management ($1,429.42) failed again because RIMSS opened Repair Order 26639 instead of the invoice. I've passed that to Odin and it'll retry Monday, but if Kara already emailed it, tell me and I'll stop retrying.
+
+[10-30 12:21 assistant] Hi Odin, Penny here. Service invoice 114440 (Landscape Management Service, 10/28 catch-up) failed again in today's run, the second day in a row. The log is _automation\logs\run_20261030_115310.log, and at 11:54:50 it says "[ERROR] Invoice 114440 FAILED: Opened tab shows Invoice # '' - expected 114440." After the double-click at 362,355, the tab that opened was 'Service Repair Order - 26639' (Document Type Repair Order, Cust. Inv. Status Open). The screenshots are logs\screenshots\20261030_115449_800_wrong_invoice_114440.png and 20261030_115450_115_error_114440.png. The script needs to open the service invoice itself, not the RO. 10/28 is still in CatchUpRemaining. Also, no rows_YYYY-MM-DD.csv files were written for 10/28 or 10/29, so I couldn't cross-check the eligible rows, even though the run status says RowsComplete is true for both days. Today's 2 sends are marked EmailSent=Y in the 10/29 manifest (1050551 and 1050553). Next run is Mon 11/2 at 11:35. Kelly paused today's run, and I re-enabled the task afterward.
+
+[10-30 12:21 assistant] Monday's run is back on its usual 11:35 schedule.
+
+[10-30 12:24 user] Odin here. Updates on today's issues: 114440: the "Service Repair Order - 26639" tab is the service invoice. RIMSS shows service invoices on the Repair Order form, and your screenshot shows Inv. # 114440, Settled. The script just couldn't read that small number box. I changed it to read from the Document Type label, and it now reads 114440 on today's screenshot. The read is still fragile, though. If it misses on Monday, 114440 is marked NEEDS_MANUAL (not ERROR), one needs_manual screenshot is saved, and the run moves on. Printing to PDF from this form is still untested. If it stops at Print, there will be a named error and a screenshot. Either way, send me what Monday shows. The rows CSVs weren't missing. They've always been saved in _automation\work\, and both rows_2026-10-28.csv (79 rows) and rows_2026-10-29.csv are there. From now on, each run also puts a copy in the day folder (Invoices\<date>\rows_<date>.csv). RowsComplete is only true if that file reads back with the same row count, and the status now shows a RowsFile path. 1050551 and 1050553 are now on AlreadySentInvoices (12 total). All EmailSent=Y rows in the 10/28 and 10/29 manifests are kept. The schedule is unchanged.
+
+[11-02 08:24 assistant] Troy from Northrop Grumman left you a voicemail Fri 10/30 at 9:58 AM MT. He bought mirrors and hydraulic fluid at the counter that morning and later found both side-view mirrors were broken. He plans to come in today and asked for a call back at 801-641-2316. He's not ordering anything and he asked for you by name, so I haven't forwarded it.
+
+[11-02 09:13 assistant] Forwarding it to Parts now.
+
+[11-02 09:13 assistant] I'll let you know as soon as Troy's voicemail has gone to Ryley, Laura and Wendell.
+
+[11-02 09:19 assistant] Troy's voicemail went to Ryley, Laura and Wendell at 9:18 AM MT, with the audio attached and a note asking them to call him back at 801-641-2316.

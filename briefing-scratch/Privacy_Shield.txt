@@ -1,0 +1,10 @@
+[10-23 18:16] assistant: Hi Kelly! I'm getting a few things set up, so give me just a moment.
+
+[10-23 18:16] assistant: All set, and your Gmail is already connected. I've got two routines ready but paused: a daily 9 AM (Mountain time) push that files the next batch of opt-outs from the tracker, and a re-scan on the 1st and 15th that catches records that come back. Want me to turn them on? Also, which Gmail should I use for the opt-out verification emails: your personal one (kelly.f.tatum@gmail.com) or another?
+
+[10-23 21:00] user: Personal
+
+[10-23 21:00] assistant: Got it, I'll use your personal Gmail (kelly.f.tatum@gmail.com) for the opt-out verification emails. I'm checking the tracker now to see where things stand.
+
+[10-23 21:00] assistant: There's no tracker yet, so I'm starting fresh. Who should I remove? I have you, Alex, and your number ending 9371. Tell me anyone else in the household, any other phone numbers, and your current home address (plus a previous one if you moved recently, since brokers often list old addresses). Also, the two routines are still paused. Want me to turn them on once the tracker is built?
+

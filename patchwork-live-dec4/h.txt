@@ -1,0 +1,20 @@
+HTTP/2 200 
+date: Fri, 04 Dec 2026 21:45:36 GMT
+content-type: text/html; charset=utf-8
+content-length: 10912
+cf-ray: a64dffbf9be8c0d6-IAD
+cf-cache-status: DYNAMIC
+age: 0
+cache-control: no-store
+server: cloudflare
+strict-transport-security: max-age=63072000
+vary: accept-encoding
+content-security-policy: script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'
+x-robots-tag: noindex, nofollow
+x-pw-rewrite: applied:8
+x-vercel-cache: MISS
+x-vercel-id: cle1::iad1::k5sbs-1796420735983-41d8d1cc18c9
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=TUYnf%2B9x%2FEf7d8vP2GCoaViGWVNp2TfU7NJnZzPPcbvHdlqyrTdGB4ymoR1e6lyreK0LVJ7df%2BPEjo36tTLkZNtuXCf%2BPII%2Fxdm37YmuZ06bg1d4eEph0u%2FulHV8XnUf5eZ1m544F06uoFKfOOwOeCElMe30nSF%2F7OubhEQoxH2KviMbzCr82fN2PoD2wwq8pmZdRQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+alt-svc: h3=":443"; ma=86400
+

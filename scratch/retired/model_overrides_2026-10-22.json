@@ -1,0 +1,5 @@
+{"note": "Serial-level model corrections confirmed by Kelly. Keyed by store + serial so they survive re-syncs; applied even if the Wholegoods sheet still shows the old model.",
+ "entries": [
+  {"location": "St. George", "serial": "KBUB6AHRPT1A68643", "model": "B2601HSD-1", "family": "B2601", "wgid": "23761",
+   "sheet_model": "B2301HSD-1", "confirmed": "Kelly 10/22/2026 1:03 PM MT: this unit is a B2601 (RIMSS WGID 23761 shows B2601HSD-1)"}
+ ]}

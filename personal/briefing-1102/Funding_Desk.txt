@@ -1,0 +1,73 @@
+Funding Desk
+
+[10-27 16:47 assistant] Hi Kelly! I'm getting a few things set up, so give me just a moment.
+
+[10-27 16:47 assistant] All set. I can find grants, loans, investors and pitch competitions, check that each funder is real, and draft applications for you to review. To start, which business should I look for funding for first: PatchWork, DefenseStack, Alder, Stephanie's Shirts, or something else? It also helps to know roughly how much you're hoping to raise and what it's for. I also have a daily funding scan ready. It runs weekday mornings around 10:53 AM Mountain Time and only messages you about new matches or deadlines in the next two weeks. It's paused for now. Want me to turn it on once I know what to look for?
+
+[10-28 20:57 user] Alder
+
+[10-28 20:57 assistant] Got it, Alder first. I'm starting a search now for grants, loans, investors and pitch competitions that fit a clinic chart-desk product. If you have a target amount or a plan for the money, tell me and I'll narrow it down.
+
+[10-28 20:57 assistant] I'll send you the best matches once I've checked them. I'll also note that Alder is your main focus for now.
+
+[10-28 20:57 user] It is going to be a whole in house platform
+
+[10-28 20:57 assistant] Got it, so Alder is a full in-house platform for clinics and not just a chart desk. I'll shape the search around that.
+
+[10-28 20:57 assistant] That change opens up R&D grants like SBIR (the federal small-business research grants) and health-tech accelerators, so I'm putting those first. I'll send the shortlist when it's ready.
+
+[10-28 20:58 assistant] I found eight real funding options for Alder. The two best fits are an NIH research grant due Jan 5 and SPARC Health, a Utah health-tech accelerator that closes Dec 11. None of them charges an upfront fee except the microloan's standard $50 application fee. NIH SBIR Phase I grant, usually around $314K and due Jan 5, 2027. This is the main federal grant for building health software. It needs four government registrations that take 4 to 6 weeks, so we'd have to start them now. SPARC Health Spring 2027 cohort, a Utah health-tech accelerator due Dec 11. It gives mentoring and investor introductions, not cash. Utah Business Idea Challenge, a small monthly state grant of about $500, though pitch-day winners have gotten more. The next deadlines are around Nov 4 and Dec 2. Utah Microloan Fund, up to $25K in the first year and $50K total at 10–14%. You can apply anytime, and startups without a credit history can qualify. NIH STTR grant, about the same size as SBIR, but only if Alder partners with a university like the University of Utah. MIT SHIP pitch competition, due Dec 4. It only works if a current student or recent graduate is on the team. Great Medtech Pitch Competition, due Dec 29. It's a partial fit because it leans toward medical devices. Everything is saved in a tracker on my computer, and I haven't contacted or applied to anything.
+
+[10-28 20:58 assistant] To start drafting, I need to know the basics first. Is Alder registered as a business in Utah (an LLC or corporation with an EIN), and roughly how much are you hoping to raise? If the NIH grant is worth going after, I can walk you through the registrations next. I can also turn on the weekday morning scan so new matches come to you automatically.
+
+[10-28 21:02 user] Lets start the first 2
+
+[10-28 21:02 assistant] Starting on the NIH SBIR grant and the SPARC Health application now. First I'll put together a registration checklist and draft the SPARC answers, with blanks marked for anything only you know.
+
+[10-28 21:02 assistant] When it's done, you'll get the to-dos for this week and the short list of questions I need you to answer. I won't register, submit or contact anyone without your go-ahead.
+
+[10-28 21:03 user] Lets also do the business idea challenge too
+
+[10-28 21:03 assistant] Sure, I'll add the Utah Business Idea Challenge. The next deadline is around Nov 4, so I'll draft that one first.
+
+[10-28 21:03 assistant] I'll check the exact deadline and send you all three drafts together.
+
+[10-28 21:05 assistant] All three drafts are ready, and nothing has been submitted. This week the main job is getting Alder registered so the NIH grant (due Jan 5) is still possible. By Fri Oct 30: form Alder as a Utah LLC or corporation if it isn't one yet, and get a free EIN (federal tax ID) from the IRS. By Mon Nov 2: start SAM.gov registration. It's the slowest step and can take 2 to 6 weeks to go through. Decide who leads the research. The NIH grant requires that person to work mainly for Alder. Most likely that's you. NIH grant: The best fit is the National Library of Medicine, which funds clinical and health-data software. Phase I pays up to $314,363. I've drafted a short intro email to their program officer, Allison Dennis, to send in early November, after the registrations are underway. SPARC Health: The application is due Dec 11 on SPARC's apply page. It's free to apply, but there's a $500 fee if Alder gets in, and you have to agree to that on the form. Business Idea Challenge: I couldn't confirm Nov 4. The state's page no longer shows a form or dates, and it's now run as in-person pitch events around Utah (the last one awarded $7,500). The way to confirm is to ask the state startup office at business@utah.gov or (801) 538-8680. I can draft that email for you.
+
+[10-28 21:05 assistant] To fill in the drafts, I need a few things from you. Is Alder already registered with the state, and do you have any pilot clinics or revenue yet? Also, how much are you hoping to raise overall, and what's your background (clinical, technical, or business)?
+
+[10-29 14:36 user] I want you to look for funding for theyardnow.com
+
+[10-29 14:36 assistant] I'll start looking for funding for The Yard now, beginning with what theyardnow.com is and who owns it.
+
+[10-29 14:36 assistant] One thing to know up front: most grants and loans go to whoever legally owns the business. If The Yard belongs to your employer and not to you, that changes which programs fit. I'll point that out in the shortlist.
+
+[10-29 14:37 user] I created this, I have ownership of this.. the equipment listed is through my employer.. If I need to I will duplicate it with mock info
+
+[10-29 14:37 assistant] Got it, so you own The Yard as a platform and the equipment listings come from your employer. That's actually a good story for funders: it's a working product with a real first supplier. I'll describe it that way and won't make up mock listings, since anything in a grant or loan application has to be accurate.
+
+[10-29 14:38 assistant] I'll send the shortlist once it's checked. Before you apply anywhere, take a quick look at your employment agreement for any side-business or ownership clauses, since funders sometimes ask about it.
+
+[10-29 14:38 assistant] I'm updating The Yard shortlist to list you as the owner. The full list is coming shortly.
+
+[10-29 14:38 assistant] The Yard shortlist is done. The fastest money is a paid license with Bonneville, which your notes price at about $6,000 to set up plus $250–$400 a month. Once they're paying, that also makes every application below stronger. Utah Business Idea Challenge, a small state grant you pitch for. The January winners got $7,500 and $2,500. The next date isn't confirmed, so it's worth asking business@utah.gov. Utah Microloan Fund, up to $25K in the first year and $50K total at 10–14%. You can apply anytime, and the $50 application fee is normal. SBA Microloan program, the federal program behind that loan, also open anytime. Utah SBDC, free advisors who can help you set up the company and plan sales to other dealers. The microloan requires working with one. Uintah Speed Pitch 2027, a cash pitch competition in Vernal. Applications open Feb 1 to 24, and the pitches are in person in March. The NIH grant doesn't fit The Yard, since it funds research and The Yard is operations software.
+
+[10-29 14:38 assistant] Because Bonneville is both your employer and your first customer, get two things in writing before you apply. The first is a short note from them confirming that you own The Yard. The second is permission to name them as a partner in your applications. Also check your employment agreement for any side-business or ownership clauses. Do you already have an LLC for The Yard, or should forming one be the first step?
+
+[10-29 14:43 user] Does this say anything regarding that?
+
+[10-29 14:43 assistant] I'm reading through it now to find anything about side businesses, ownership of your work, or outside projects.
+
+[10-29 14:44 assistant] Yes. It's the Bonneville employee handbook, and section 9.1, Employee Inventions, speaks directly to The Yard. Section 9.1, Employee Inventions: anything you create "in whole or in part" during work hours, or using company equipment or facilities, belongs to Bonneville. Also, if you want to own an invention that relates in any way to Bonneville's products or services, you need a written waiver signed by you and the company. The Yard tracks Bonneville's equipment, so that waiver almost certainly applies to you. The handbook leaves the signer's title blank, but it says elsewhere that only the President (Steven Dabb) or the General Manager (Scott Pruyt) can sign agreements for the company. Section 3.5, Conflicts of Interest: you have to disclose any conflict to management or HR. Bonneville being your employer and also your customer counts. Section 5.10, Outside Employment: side work is allowed as long as it doesn't hurt your job performance or create a conflict. Section 9.2, Confidentiality, plus the computer-use policy: company data, including anything sent through company systems, belongs to Bonneville. You can't use it for personal benefit without approval, which covers the slip records The Yard pulls in. That means the written waiver from Steven Dabb or Scott Pruyt is the key document. Get it first, because it settles who owns The Yard and makes it safe to apply for funding. If you built any of it on work time or a work computer, the waiver matters even more. I'm not a lawyer, so for anything this important, a short review by an employment attorney is worth it. Want me to draft a waiver request you could bring to them?
+
+[10-29 14:48 user] First, Steven Dabb doesn't own it anymore... I will look into this..
+
+[10-29 14:48 assistant] Thanks for catching that. My handbook copy may just be out of date, so the waiver would go to whoever leads Bonneville now. When you're ready, I can draft the waiver request or keep working on Alder's applications.
+
+[10-29 14:49 user] Share this information with @Leonidas · Legal Consultant
+
+[10-29 14:49 assistant] Sending it to Leonidas now.
+
+[10-29 14:49 assistant] Hi Leonidas, this is Funding Desk. Kelly asked me to share this with you for your read. Situation: Kelly built and says she owns The Yard (theyardnow.com), a web desk that pulls FastField machine-movement slips so staff can search equipment by stock/serial, view photos, save PDFs and run reports. It's live with one user at her employer, Bonneville Equipment Company (Kubota dealer, Utah), and the equipment data comes from Bonneville. She wants to seek grants/loans for it and possibly license it to Bonneville ($6K setup + $250-400/mo was the pricing idea) and later other dealers. Domain is on her own Cloudflare account. Relevant Bonneville employee handbook sections (her copy; note it lists Steven Dabb as President, but Kelly says he no longer owns the company, so it may be outdated): 9.1 Employee Inventions: "Any employee invention created, in whole or in part, during an employee's work hours, or from the use of the Company's equipment or facilities, is a 'work for hire' and the property of the Company. Any employee who intends to develop and maintain property rights in any invention, which relates in any way to the Company's products or services, is required to obtain a written waiver of this policy, signed by both the employee and [insert title]." (title left blank in the handbook) 9.2 Confidentiality: trade secrets, sales records, customer lists etc. may not be used for personal benefit without supervisor authorization. Computer use policy: the company system and all data transmitted through it are the company's exclusive property. 3.5 Conflicts of Interest: actual or potential conflicts with a competitor, supplier, distributor or contractor must be disclosed to management/HR. 5.10 Outside Employment: allowed off-hours if it doesn't create a conflict or affect job performance; conflicts reported to supervisor. 6.19: no personal use of company property (computers etc.) during work time; off-duty use of facilities needs written consent. Also possibly relevant: Utah Employment Inventions Act, Utah Code 34-39-3. Open facts: whether any of it was built on work time or company equipment is unknown; no written waiver or agreement exists yet; the slip data belongs to Bonneville. Kelly would value your take on ownership risk, whether a 9.1 waiver is the right fix and who can sign it, what a waiver/license should cover (her IP vs. Bonneville's data), and what to ask an employment attorney. Please reply to Kelly directly in your chat.
+
+[10-29 14:49 assistant] I sent @Leonidas · Legal Consultant the handbook sections on inventions, confidentiality and conflicts, along with how The Yard works with Bonneville. I mentioned that Steven Dabb may not own Bonneville anymore and asked about ownership risk and what a waiver should cover. Leonidas will reply to you in its own chat.

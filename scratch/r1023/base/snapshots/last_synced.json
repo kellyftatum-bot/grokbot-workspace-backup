@@ -1,0 +1,45 @@
+{
+ "synced_at": "2026-10-22T15:58:07",
+ "values_hash": "a9f1276e1b23f30e97ee7ee2ba8ddad92c98e5593d10a7546f77eb3f33a4d8ea",
+ "on_order_hash": "5c72bb5febc8f97dc9af64966e523d860dbab55aa364387d3c4cc52056574bb6",
+ "totals": {
+  "machines": {
+   "Sandy": {
+    "on_hand": 187,
+    "on_order": 133
+   },
+   "Springville": {
+    "on_hand": 92,
+    "on_order": 64
+   },
+   "St. George": {
+    "on_hand": 79,
+    "on_order": 97
+   }
+  },
+  "attachments": {
+   "Sandy": {
+    "on_hand": 689,
+    "on_order": 199
+   },
+   "Springville": {
+    "on_hand": 124,
+    "on_order": 75
+   },
+   "St. George": {
+    "on_hand": 197,
+    "on_order": 162
+   }
+  },
+  "rows": {
+   "equipment": 358,
+   "attachments": 1012,
+   "on_order": 1228,
+   "used": 20,
+   "sold_still_listed": 65,
+   "issues": 659
+  }
+ },
+ "snapshot": "/workspace/inventory/snapshots/onhand_last_synced.xlsx",
+ "tracker": "/workspace/inventory/BEC_Inventory_Tracker.xlsx"
+}

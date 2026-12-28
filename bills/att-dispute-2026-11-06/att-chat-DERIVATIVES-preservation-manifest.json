@@ -1,0 +1,157 @@
+{
+  "created_local": "2026-11-06T16:57:09.121956-07:00",
+  "original": {
+    "path": "/workspace/bills/att-dispute-2026-11-06/att-chat-recording.mp4",
+    "sha256": "0437854f0690ed0203e427a70e821de96cfa1f19eb1abff10c631f562b411002",
+    "bytes": 91997723,
+    "duration_seconds": 86.4,
+    "preservation": "Original untouched. Derivatives only; no transcription or visual analysis performed."
+  },
+  "transformation": "Split with 2-second overlap (42\u201344 seconds), original 1920x1032 resolution, 15 fps H.264 CRF24 fast preset maxrate4Mbps bufsize8Mbps, AAC96kbps, faststart. Lossy viewing copies, not original evidence.",
+  "derivatives": [
+    {
+      "label": "DERIVATIVE\u2014not original evidence",
+      "path": "/workspace/bills/att-dispute-2026-11-06/att-chat-DERIVATIVE-part-1.mp4",
+      "source_start_seconds": 0,
+      "source_end_seconds": 44,
+      "bytes": 2109463,
+      "sha256": "7239a764a57930a074fe46df67927e0467afe17cc1761542517f68f8323149c7",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1032,
+            "r_frame_rate": "15/1"
+          },
+          {
+            "codec_name": "aac",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "44.000000",
+          "size": "2109463"
+        }
+      },
+      "full_decode_validation": "passed",
+      "transformation_command": [
+        "ffmpeg",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-n",
+        "-ss",
+        "0",
+        "-i",
+        "/workspace/bills/att-dispute-2026-11-06/att-chat-recording.mp4",
+        "-t",
+        "44",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-vf",
+        "fps=15",
+        "-c:v",
+        "libx264",
+        "-threads",
+        "2",
+        "-preset",
+        "fast",
+        "-crf",
+        "24",
+        "-maxrate",
+        "4000k",
+        "-bufsize",
+        "8000k",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "96k",
+        "-movflags",
+        "+faststart",
+        "-metadata",
+        "comment=DERIVATIVE viewing copy; original evidence preserved separately",
+        "/workspace/bills/att-dispute-2026-11-06/att-chat-DERIVATIVE-part-1.mp4"
+      ]
+    },
+    {
+      "label": "DERIVATIVE\u2014not original evidence",
+      "path": "/workspace/bills/att-dispute-2026-11-06/att-chat-DERIVATIVE-part-2.mp4",
+      "source_start_seconds": 42,
+      "source_end_seconds": 86.4,
+      "bytes": 1879835,
+      "sha256": "ec0e9ed43fd99bd7dedafe94caa0df0d290953fb63aca073b1267bcaae242014",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1032,
+            "r_frame_rate": "15/1"
+          },
+          {
+            "codec_name": "aac",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "44.400000",
+          "size": "1879835"
+        }
+      },
+      "full_decode_validation": "passed",
+      "transformation_command": [
+        "ffmpeg",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-n",
+        "-ss",
+        "42",
+        "-i",
+        "/workspace/bills/att-dispute-2026-11-06/att-chat-recording.mp4",
+        "-t",
+        "44.4",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-vf",
+        "fps=15",
+        "-c:v",
+        "libx264",
+        "-threads",
+        "2",
+        "-preset",
+        "fast",
+        "-crf",
+        "24",
+        "-maxrate",
+        "4000k",
+        "-bufsize",
+        "8000k",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "96k",
+        "-movflags",
+        "+faststart",
+        "-metadata",
+        "comment=DERIVATIVE viewing copy; original evidence preserved separately",
+        "/workspace/bills/att-dispute-2026-11-06/att-chat-DERIVATIVE-part-2.mp4"
+      ]
+    }
+  ]
+}

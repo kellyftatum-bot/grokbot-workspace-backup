@@ -1,0 +1,43 @@
+{
+ "note": "Kelly 10/22/2026 1:32 PM: RIMSS is the source of truth (model, serial spelling, location) for any serial it covers. Exceptions/answers below. 1:42 PM: don't move anything - RIMSS location is logged as info only.",
+ "drop_duplicate_equipment": [
+  {
+   "serial": "KBCZ053CVS1L48918",
+   "keep_location": "Sandy",
+   "why": "One unit, an SVL75-3HFCC (per RIMSS); Kelly 10/22 1:42 PM: keep it at the tracker's Sandy row, drop the Springville duplicate"
+  }
+ ],
+ "keep_model": {
+  "KBUC1AHRLS6CH5946": {
+   "model": "BX1880V-1",
+   "why": "RIMSS model 'K2C3109110' is not a machine model; unit is a BX1880"
+  }
+ },
+ "multi_record_ok": [
+  "K7426-5001",
+  "K7426-5002",
+  "K7426-5003"
+ ],
+ "keep_both_rows": {
+  "1187506": {
+   "model": "900338",
+   "why": "Units exist at both Sandy and Springville"
+  }
+ },
+ "model_alias": {
+  "1190662K": {
+   "model": "AP-PFL4648",
+   "why": "RIMSS model APPFL4548, but RIMSS description is AP-PFL4648 48in pallet fork"
+  }
+ },
+ "mounted_not_loose": [
+  {
+   "location": "Sandy",
+   "part": "AP-HD80LC",
+   "serial": "2381049",
+   "machine_serial": "KBCZ065CTT1G24899",
+   "machine": "SVL97-3HTCC",
+   "why": "Kelly 10/22 3:56 PM: bucket is on the Sandy SVL97 KBCZ065CTT1G24899; do not count it loose at Sandy"
+  }
+ ]
+}

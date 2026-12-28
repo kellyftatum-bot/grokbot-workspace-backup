@@ -1,0 +1,265 @@
+1,Inventoried 11/16,inventoried 11/20,Inventoried 12/4,Machine Model,Serial Number,Branch,Location,Salesman,Purchasing Customer,Status,Wholegood Attachments,,Notes,Intake Date,Date out,PDI,,,,,,,,,,,,,,,,,,,
+2,,,,K008,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3,True,True,False,K008-5,KBCAZ05CJT3A11884,Sandy,Front Lot,,,,K7769-C0172,,,,,,,,,,,,,,,,,,,,,,,,
+4,,,,U10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+5,,,,U17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+6,,,,KX018,,,,,,,"K7976, K7977, K7978, K7979",,,,,,,,,,,,,,,,,,,,,,,,
+7,True,True,False,KX018-4R1,KBCGF15CATZE48892,Sandy,Lobby,,,,"K7966A-2011, K7968A-19764",,,2026-08-20 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+8,True,True,False,KX018-4R1,KBCGF15CATZD48873,Sandy,Front Lot,,,,K7966-????,,,,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+9,True,True,False,KX018-4R1,KBCZ053CVS1L48918,Sandy,Front Lot,,,,K7966-2013,,,2026-09-22 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+10,True,True,False,KX018-4R1,KBCGF15CCTZG48919,Sandy,Front Lot,,,,,,,2026-09-22 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+11,,,,U27,,,,,,,"K7976, K7977, K7978, K7979",,,,,,,,,,,,,,,,,,,,,,,,
+12,True,True,False,U27-4R2,KBCGH12CPTZH48164,Sandy,Overflow,,,,DCU6770-866226066371901,,,2026-11-05 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+13,,,,KX030,,,,,,,"K7870, K7910, K7875",,,,,,,,,,,,,,,,,,,,,,,,
+14,True,True,False,KX030-4R1,KBCGN12CKTZB42051,Sandy ,Front Lot,,,,"K7870-5003 , K7910-7001 , ",,,2026-04-20 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+15,,,,KX033,,,,,,,"K7870, K7910, K7875",,,,,,,,,,,,,,,,,,,,,,,,
+16,False,False,False,,,,,,,,,,,,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+17,,,,U35,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+18,False,True,False,U35-4R3A,KBCCZ78CJT3J30013,Sandy,Overflow,,,,DCU6770-866226065928347,,,2026-11-19 00:00:00,,,,,,,,,,,,,,,,,,,,,
+19,,,,KX040,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+20,True,True,False,KX040-5R3A,KBCDZ18CPT3A16238,Sandy,Front Lot,,,,"DCU6770-866226063152288, K7910-7005 , K7870-5013, K7875-5005",,,2026-05-04 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+21,True,True,False,KX040-5R3A,KBCDZ18CCT3B16277,Sandy,Overflow,,,,"DCU6770-866226063100972, K7870-????, K7910-????",,,2026-05-04 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+22,True,True,False,KX040-5R3A,KBCDZ18CTT3A16206,Sandy,Overflow,DO NOT SELL,MISSING DCU (ON ORDER),,,,,2026-05-04 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+23,True,True,False,KX040-5R3A,KBCDZ18CLT3B16445,Sandy,Front Lot,,,,"DCU6770-866226062855675 , K7870-5014 , K7910-7004",,,2026-05-11 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+24,True,True,False,KX040-5R3A,KBCDZ18CTT3B16404,Sandy,Front lot ,,"NEEDS THUMB, COUPLER",,DCU6770-866226063088615,,,2026-05-11 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+25,True,True,False,KX040-5R3T,KBCDZ18CES3L15414,Sandy,Front Lot,parts missing,hydro line cap missing on boom. leaking oil,,DCU6770-866226066403449,,,2026-05-22 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+26,True,True,False,KX040-5R3T,KBCDZ18CHT3A16007,Sandy,Front lot ,,"NEEDS THUMB, COUPLER",,DCU6770-866226066487285,,,2026-05-22 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+27,True,True,False,KX040-5R3T,KBCDZ18CTT3A15895,Sandy,Front Lot,,"NEEDS THUMB, COUPLER",,DCU6770-866226066630710,,,2026-05-27 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+28,True,True,False,KX040-5R3A,KBCDZ18CCT3B16439,Sandy,Front Lot,,"NEEDS THUMB, COUPLER",,DCU6770-866226064421724,,,2026-06-05 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+29,True,True,False,KX040-5R3A,KBCDZ18CKT3C16845,Sandy,Overflow,,"NEEDS THUMB, COUPLER",,DCU6770-866266064387743,,,2026-06-09 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+30,True,True,False,KX040-5R1A,KBCDZ18CKT3B16695,Sandy,Overflow,,,,DCU6770-866226066496930,,,2026-09-23 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+31,True,True,False,KX040-5R1A,KBCDZ18CHT3F18502,Sandy,Overflow,,,,"DCU6770-866226066279674 , K7870-6009 , K7910-9006, K7875-2493578",,,2026-09-24 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+32,True,True,False,KX040-5R1A,KBCDZ18CVT3D17355,Sandy,Front Lot,,,,"DCU6770-866226066569512, K7875-5015, K7870-????, K7910-????",,,2026-09-28 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+33,True,True,False,KX040-5R1A,KBCDZ18CVT3D17467,Sandy,Overflow,,,,"K7910-9007, K7870-7009, DCU6770-866226066265913",,,2026-09-28 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+34,True,True,False,KX040-5R1A,KBCDZ18CLT3D17469,Sandy,Overflow,,,,"DCU6770-866226066726450, K7870-6015, K7910-8001, K7875-5010",,,2026-09-30 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+35,True,True,False,KX040-5R1A,KBCDZ18CKT3D17500,Sandy,Overflow,,,,"K7870-6000, K7910-9009, K7875-2493579",,,2026-09-30 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+36,True,True,False,KX040-5R1A,KBCDZ18CKT3G18820,Sandy,Overflow,,,,"DCU6770-866226066715487, K7479, K6748",,,2026-10-22 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+37,,,,U48 ,,,,,,,"K7915, K7262, K7254",,,,,,,,,,,,,,,,,,,,,,,,
+38,True,True,False,U48-5R3A,KBCDZ47CHT3A12719,Sandy,Front Lot,,,,,,,2026-04-15 00:00:00,,,,,,,,,,,,,,,,,,,,,
+39,True,True,False,U48-5R3A,KBCDZ47CLT3A12704,Sandy,Front Lot,,"NEEDS THUMB, COUPLER",,DCU6770-866226066705538,,,2026-06-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+40,True,True,False,U48-5R3A,KBCDZ47CHT3F12749,Sandy,Overflow,,,,DCU6770-866226066326566,,,,,False,,,,,,,,,,,,,,,,,,,
+41,,,,U55,,,,,,,"K7915, K7905 K7919",,,,,,,,,,,,,,,,,,,,,,,,
+42,True,True,False,U55-5,KBCDZ57CCT3C16095,Sandy,Front Lot,,,,"DCU6770-866226066544481, K7915-3005, K7937-????, K7919-6000",,,2026-08-20 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+43,True,True,False,U55-5,KBCDZ57CKT3D16131,Sandy,Overflow,,,,"DCU6770-866226065944047, K7915-3002, K7937-????, K7919-6002",,,2026-08-26 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+44,True,True,False,U55-5,KBCDZ57CCT3D16125,Sandy,Overflow,,,,"DCU6770-866226065964011,K7915-3003 , K7937-4003, K7919-5001",,,2026-08-26 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+45,,,,KX057,,,,,,,"K7915, K7937B, K7919", ,,,,,,,,,,,,,,,,,,,,,,,
+46,True,True,False,KX057-5R3A,KBCDZ37CKT3C25283,Sandy,Front Lot,,,,DCU6770-866226064375086,,,2026-06-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+47,True,True,False,KX057-5R3A,KBCDZ37CKT3C25400,Sandy,Overflow,,,,DCU6770-866226064373990,,,2026-06-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+48,True,True,False,KX057-5R3A,KBCDZ37CPT3C25489,Sandy,Front Lot ,,,,DCU6770-866226064373784,,,2026-06-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+49,,,,KX080,,,,,,,"K7402, K7405, K7429",,,,,,,,,,,,,,,,,,,,,,,,
+50,True,True,False,KX080-5,KBCDZ85CET3B13741,Sandy,Overflow,,,,DCU6770-866226064879434,,,2026-05-15 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+51,True,True,False,KX080-5,KBCDZ85CTT3B13757,Sandy,Front Display,,,,"DCU6770-866226066480595 , K7405-4004 , K7402-5003, K7427-3001",,,2026-05-18 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+52,True,True,False,KX080-5,KBCDZ85CCT3B13756,Sandy,Front Lot,,,,DCU6770-866226066465950,,,2026-05-29 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+53,True,True,False,KX080-5,KBCDZ85CLT3C13917,Sandy,Overflow,,,,DCU6770-866226066310842,,,2026-05-29 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+54,True,True,False,KX080-5R3A,KBCDZ85CPT3C13861,Sandy,Overflow,,"BOOM CYL, OIL PIPE & BANJO BOLT",,DCU6770-866226064355880,,"K7405-5001, K7402-????",2026-06-26 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+55,True,True,False,KX080-5R3A,KBCDZ85CKT3C13862,Sandy,Front lot,,,,"DCU6770-866226064385580, k7405-4006 , K7402-4001",,,2026-06-26 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+56,True,True,False,KX080-5R3A,KBCDZ85CTT3B13807,Sandy,Overflow,,,,"DCU6770-866226064357977 , K7402-4005 , ",,"K7405-4005, K7402-????",2026-06-30 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+57,True,True,False,KX080-5R3A,KBCDZ85CCT3B13806,Sandy,Front lot ,,,,"NO DCU DONT SELL K7405-5003, k7402-4005, K7429-4005",,,2026-06-30 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+58,True,True,False,KX080-5R3A,KBCDZ85CJT3D14126,Sandy,Overflow,,,,DCU6770-866226066649249,,,2026-10-22 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+59,,,,R630/R640,,,,,,,"K7164, K7175, K7176",,,,,,,,,,,,,,,,,,,,,,,,
+60,False,False,False,,,,,,,,,,,2026-08-04 00:00:00,,,,,,,,,,,,,,,,,,,,,
+61,,,,SCL1000,,,,,,,"AP-CL136L, AP-CL142",,,,,,,,,,,,,,,,,,,,,,,,
+62,True,True,False,SCL1000,KBXLCA1UKTLJ24338,Sandy,Front Lot,,NEEDS MUFFLER RO#27640,,,,,2026-09-28 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+63,True,True,False,SCL1000,KBXLCA1UTTLJ24336,Sandy,Lobby,,,,,,,2026-09-28 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+64,True,True,False,SCL1000,KBXLCA1UATLJ24328,Sandy,Overflow,,,,,,,2026-09-28 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+65,True,True,False,SCL1000,KBXLCA1UKTLJ24341,Sandy,Overflow,,,,,,,2026-09-28 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+66,True,True,False,SCL1000,KBXLCA1UCTLJ24343,Sandy,Overflow,,,,,,,2026-09-28 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+67,True,True,False,SCL1000,KBXLCA1UTTLG24063,Sandy,Overflow,,,,,,,2026-10-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+68,True,True,False,SCL1000,KBXLCA1UTTLJ24367,Sandy,Overflow,,,,,,,2026-10-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+69,True,True,False,SCL1000,KBXLCA1UCTLH24248,Sandy,Overflow,,,,,,,2026-10-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+70,True,True,False,SCL1000,KBXLCA1UCTLJ24285,Sandy,Overflow,,,,,,,2026-10-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+71,True,True,False,SCL1000,KBXLCA1UCTLH24251,Sandy,Overflow,,,,,,,2026-10-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+72,True,True,False,SCL1000,KBXLCA1UKTLH24232,Sandy,Overflow,,,,,,,2026-10-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+73,True,True,False,SCL1000,KBXLCA1UCTLH24260,Sandy,Overflow,,,,,,,2026-10-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+74,True,True,False,SCL1000,KBXLCA1UCTLH24122,Sandy,Overflow,,,,,,,2026-10-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+75,True,True,False,SCL1000,KBXLCA1UJTLH24233,Sandy,Overflow,,,,,,,2026-10-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+76,True,True,False,SCL1000,KBXLCA1UPTLJ24368,Sandy,Front Lot,,,,,,,2026-10-01 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+77,True,True,False,SCL1000,KBXLCA1UATLK24509,Sandy,Front Lot,,,,,,,2026-10-23 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+78,True,True,False,SCL1000,KBXLCA1UTTLK24520,Sandy,Overflow,,,,,,,2026-10-23 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+79,,,,SSV65,,,,,,,AP-HD68LC,,,,,,,,,,,,,,,,,,,,,,,,
+80,,,,SSV75,,,,,,,AP-HD74LC,,,,,,,,,,,,,,,,,,,,,,,,
+81,True,True,False,SSV75P,KBCZ141CHRGJ42164,Sandy,Front Lot,,Age discount,,AP-HD74LC-2458547,,,2024-10-12 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+82,True,True,False,SSV75P,KBCZ141CHSGJ44406,Sandy,Front Lot,,,,AP-HD74LC-2441584,,,2025-10-13 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+83,True,True,False,SSV75P,KBCZ141CJSGK44725,Sandy,Overflow,,,,AP-HD74LC-2503160,,,2025-12-18 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+84,,,,SVL65,,,,,,,AP-HD68LC,,,,,,,,,,,,,,,,,,,,,,,,
+85,True,True,False,SVL65-2sHCC,KBCZ022CATLA50895,Sandy,Front Lot,,,,DCU6770-866226066512900,,,2026-06-08 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+86,True,True,False,SVL65-2sHCC,KBCZ022CCTLD51530,Sandy,Front Lot,,,,DCU6770-866226066505516,,,2026-06-08 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+87,True,True,False,SVL65-2sHCC,KBCZ022CCTLC51287,Sandy,Front Lot,,,,DCU6770-866226066462627,,,2026-06-08 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+88,True,True,False,SVL65-2sHCC,KBCZ022CCTLC51301,Sandy,Overflow,,,,DCU6770-866226066399274,,,2026-06-08 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+89,True,True,False,SVL65-2sHCC,KBCZ022CVTLC51274,Sandy,front Lot,,,,DCU6770-866226066504436,,,2026-06-10 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+90,True,True,False,SVL65-2s,KBCZ022CTSLK50422,Sandy,Overflow,,,,DCU6770-866226066336524,,,2026-07-21 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+91,True,True,False,SVL65-2SHFCC,KBCZ022CCTLK52378,Sandy,Front Lot,,,,"DCU6770-866226064450582, S6641",,,,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+92,,,,SVL75,,,,,,,AP-HD74LC,,,,,,,,,,,,,,,,,,,,,,,,
+93,True,True,False,SVL75-3HCC,KBCZ053CAT1A51685,Sandy ,Front Lot,KENNY ,IRON HORSE ,Doc sent to Customer,"DCU6770-866226066486840, AP-HD74LC-2398594, AP-PFL4648-1190664K",,,2026-05-20 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+94,True,True,False,SVL75-3HCC,KBCZ053CAT1A51718,Sandy ,Front Lot,KENNY ,AARROW LANDSCAPE,Waiting Cust Docs ,"DCU6770-866226066283502, AP-HD74LC-2503176",,,2026-05-20 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+95,True,True,False,SVL75-3,KBCZ053CKS1D40803,Sandy ,Front Lot,,,,"DCU6770-866226064904703, S6973, S6855 , AP-HD74LC - 2442221",,,2026-05-22 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+96,True,True,False,SVL75-3HCC,KBCZ053CPT1D54734,Sandy ,Front Lot,KENNY,IRON HORSE,Doc sent to Customer,"DCU6770-866226066578307, AP-HD74LC-2503177",,,2026-06-22 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+97,True,True,False,SVL75-3HCC,KBCZ053CLS1M50111,Sandy ,Overflow,KENNY,AARROW LANDSCAPE,Doc sent to Customer,AP-HD74LC-2458552,,,,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+98,True,True,False,SVL75-3HWCC,KBCZ053CLT1G58137,Sandy ,Overflow,RANDY,PINE MOUNTAIN DIRT WORKS,Final Signature,"S6763, DCU6770-866226066342837 , AP-HD74LC-2380393",,,2026-11-03 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+99,True,True,False,SVL75-3HFWVRCC,KBCZ053CVT1H59112,Sandy ,Overflow,,,,DCU6770-866226066371547,,,2026-11-05 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+100,True,True,False,SVL75-3HFWVRCC,KBCZ053CAT1H59113,Sandy ,Overflow,,,,DCU6770-866226066481619,,,2026-11-05 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+101,True,True,False,SVL75-3HFWVRCC,KBCZ053CCT1J60318,Sandy ,Overflow,,,,"DCU6770-866226066637764 , AP-HD74LC 2503178",,,2026-11-05 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+102,True,True,False,SVL75-3HWCC,KBCZ053CHT1H58417,Sandy ,Overflow,,,,"DCU6770-866226066453857, S6763",,,2026-11-05 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+103,True,True,False,SVL75-3HWCC,KBCZ053CKT1F56362,Sandy ,Overflow,,,,"DCU6770-866226066342712, S6763",,,2026-11-05 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+104,True,True,False,SVL75-3HCC,KBCZ053CHS1M50854,Sandy ,Overflow,KENNY,IRON HORSE,Doc sent to Customer,"DCU6770-866226066724844 , AP-HD74LC -2503159",,,2026-11-05 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+105,True,True,False,SVL75-3HCC,KBCZ053CPT1G58033,Sandy ,Overflow,,,,DCU6770-866226068470065,,,2026-11-06 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+106,True,True,False,SVL75-3HCC,KBCZ053CTT1G57544,Sandy ,Overflow,,,,DCU6770-866226068444359,,,2026-11-06 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+107,True,True,False,SVL75-3HCC,KBCZ053CAS1K48268,Sandy ,Overflow,,,,DCU6770-8662260652949510,,,2026-11-10 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+108,True,True,False,SVL75-3HFWVRCC,KBCZ053CPT1J60587,Sandy ,Overflow,,,,DCU6770-866226066278650,,,2026-11-10 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+109,True,True,False,SVL75-3HCC,KBCZ053CKS1M50912,Sandy ,Overflow,,,,DCU6770-866226066726583,,,2026-11-10 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+110,True,True,False,SVL75-3HCC,KBCZ053CCS1M50422,Sandy ,Overflow,,,,DCU6770-866226066725239,,,2026-11-10 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+111,True,True,False,SVL75-3HCC,KBCZ053CTS1M50907,Sandy ,Overflow,,,,DCU6770-866226066386917,,,2026-11-16 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+112,True,True,False,SVL75-3HCC,KBCZ053CHS1K48256,Sandy ,Overflow,,,,,,,2026-11-16 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+113,True,True,False,SVL75-3HCC,KBCZ053CTS1M50664,Sandy ,Overflow,,,,DCU6770-866226066361803,,,2026-11-18 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+114,True,True,False,SVL75-3HCC,KBCZ053CVS1M50476,Sandy ,Overflow,,,,DCU6770-866226066434394,,,2026-11-18 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+115,True,True,False,SVL75-3HFCC,KBCZ053CKT1H58313,Sandy ,Overflow,RANDY,STEPHEN BASS,Doc sent to Customer,DCU6770-866226066388517,,,2026-11-18 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+116,,,,SVL97,,,,,,,"AP-HD80LC, DCU6700, S6780",,,,,,,,,,,,,,,,,,,,,,,,
+117,True,True,False,SVL97-3HFTCC,KBCZ065CCT1B20853,Sandy,Overflow,RANDY,Alarm Control Systems - CASH SALE,Waiting items to complete sale ,"DCU6770-866226066289533,",,,2026-06-15 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+118,True,True,False,SVL97-3HFCC,KBCZ065CLT1D22586,Sandy,repair area,,,,"DCU6770-866226064420072 , AP-HD80LC	2396939",,,2026-06-23 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+119,True,True,False,SVL97-3HCC,KBCZ065CPT1C21801,Sandy,Front Lot,,,,"DCU6770-866226065965109, AP-HD80LC-2397992",,,2026-06-30 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+120,True,True,False,SVL97-3HCC,KBCZ065CPT1G24919,Sandy,Front Lot,,,,"DCU6770-866226066253299, AP-HD80LC-2397984",,,2026-08-26 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+121,True,True,False,SVL97-3HCC,KBCZ065CPT1G24810,Sandy,Overflow,,,,"DCU6770-866226067011845, AP-HD80LC-2381589",,,2026-09-04 00:00:00,,True,,,,,,,,,,,,,,,,,,,
+122,True,True,False,SVL97-3HCC,KBCZ065CHT1C21808,Sandy,Front lot,,,,"DCU6770-866226066499603, AP-HD80LC-2381590",,,2026-09-04 00:00:00,,True,,,,,,,,,,,,,,,,,,,
+123,True,True,False,SVL97-3HTCC,KBCZ065CTT1G24899,Sandy,Front lot,,,,"DCU6770-866226066279229, S6973, AP-HD80LC-2381049",,,2026-10-22 00:00:00,,True,,,,,,,,,,,,,,,,,,,
+124,True,True,False,SVL97-3HTCC,KBCZ065CLT1H25189,Sandy,Overflow,,,,DCU6770-866226066433610 AP-HD80LC 2397982,,,2026-10-29 00:00:00,,True,False,,,,,,,,,,,,,,,,,,
+125,True,True,False,SVL97-3HTCC,KBCZ065CCT1H25178,Sandy,Front Lot,,,,"DCU6770-866226066308051, AP-HD80LC-2381592 ",,,2026-10-29 00:00:00,,True,,,,,,,,,,,,,,,,,,,
+126,,,,SVL110,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+127,True,True,False,SVL110-3HFCC,KBCZ071CCT1E10609,Sandy,Front Display,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+128,True,True,False,SVL110-3HFDCC,KBCZ071CVT1H11303,Sandy,Overflow,,,,"DCU6770-866226066248273, AP-HD80LC 2381591",,,2026-10-29 00:00:00,,True,,,,,,,,,,,,,,,,,,,
+129,True,True,False,SVL110-3HFDCC,KBCZ071CCT1G11208,Sandy,Overflow,,,,"DCU6770-866226066338470 , AP-HD74LC 2380382",,,2026-10-29 00:00:00,,True,,,,,,,,,,,,,,,,,,,
+130,,,,RTV-520,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+131,True,True,False,RTV520-H,A5KA1DGATTG032555,Sandy,Overflow,,,,,,,2026-10-22 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+132,True,True,False,RTV520-H,A5KA1DGAKTG032557,Sandy,Overflow,VICTOR,DAVE WINBURN - 17712,Sold Not delivered,,,,2026-11-03 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+133,,,,RTV-850,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+134,True,True,False,RTV-XG850-SLAS23,A5KH1RGNCPG050735,Sandy,Front Display,,Age discount,,,,,2023-07-03 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+135,,,,RTVX2L,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+136,True,True,False,RTVX2L-SKLH-1,A5KN2GDBCTG011417,Sandy,Overflow,,,,,,,2026-08-05 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+137,,,,RTVX2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+138,True,True,False,RTVX2-SKLH-1,A5KP1HDBJTG026189,Sandy,Overflow,,,,,,,2026-09-03 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+139,True,True,False,RTVX2-SKLH-1,A5KP1HDBLTG026182,Sandy,Overflow,,,,,,,2026-09-03 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+140,True,True,False,RTVX2-SKLH-1,A5KP1HDBHTG025812,Sandy,Overflow,,,,,,,2026-09-03 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+141,,,,RTVX2C,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+142,True,True,False,RTVX2C-PKLH-1,A5KC2HDBKSG014617,Sandy,Front Display,,,,Vblade - 77765,,,,,True,,,,,,,,,,,,,,,,,,,
+143,True,True,False,RTVX2C-PKLH-1,A5KC2HDBETG021224,Sandy,Overflow,,,,,,,2026-05-01 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+144,True,True,False,RTVX2C-PKLH-1,A5KC2HDBETG020915,Sandy,Overflow,,,,,,,2026-05-01 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+145,True,True,False,RTVX2C-SKLH-1,A5KC2HDBETG022731,Sandy,Overflow,,,,,,,2026-06-01 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+146,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG022844,Sandy,Front lot ,VICTOR,SUNPRO - 18196,Final Signature,V5008 - SN: 246487,,,2026-06-10 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+147,True,True,False,RTVX2C-SKLH-1,A5KC2HDBVTG022917,Sandy,Overflow,,,,,,,2026-06-10 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+148,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG022916,Sandy,Done line,,,,,,,2026-06-10 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+149,True,True,False,RTVX2C-SKLH-1,A5KC2HDBPTG021292,Sandy,Overflow,,,,,,,2026-06-15 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+150,True,True,False,RTVX2C-SKLH-1,A5KC2HDBLTG021639,Sandy,Overflow,,,,,,,2026-06-15 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+151,True,True,False,RTVX2C-SKLH-1,A5KC2HDBLTG021978,Sandy,Overflow,,,,,,,2026-06-15 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+152,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG021290,Sandy,Overflow,,,,,,,2026-06-15 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+153,True,True,False,RTVX2C-SKLH-1,A5KC2HDBVTG021900,Sandy,Overflow,,,,,,,2026-06-15 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+154,True,True,False,RTVX2C-SKLH-1,A5KC2HDBHTG023120,Sandy,Overflow,,,,,,,2026-06-23 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+155,True,True,False,RTVX2C-SKLH-1,A5KC2HDBVTG023338,Sandy,Overflow,,,,,,,2026-06-23 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+156,True,True,False,RTVX2C-SKLH-1,A5KC2HDBATG023955,Sandy,Overflow,,,,,,,2026-07-24 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+157,True,True,False,RTVX2C-SKLH-1,A5KC2HDBJTG024003,Sandy,Overflow,,,,,,,2026-07-24 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+158,True,True,False,RTVX2C-SKLH-1,A5KC2HDBVTG024005,Sandy,front lot,,,,,,,2026-07-24 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+159,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG024004,Sandy,Overflow,,,,,,,2026-07-24 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+160,True,True,False,RTVX2C-SKLH-1,A5KC2HDBVTG024053,Sandy,Overflow,,,,,,,2026-07-24 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+161,True,True,False,RTVX2C-SKLH-1,A5KC2HDBETG024009,Sandy,Overflow,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+162,True,True,False,RTVX2C-SKLH-1,A5KC2HDBPTG023995,Sandy,Front Lot,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+163,True,True,False,RTVX2C-SKLH-1,A5KC2HDBVTG023856,Sandy,Overflow,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+164,True,True,False,RTVX2C-SKLH-1,A5KC2HDBLTG023956,Sandy,lobby,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+165,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG024021,Sandy,Front Lot,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+166,True,True,False,RTVX2C-SKLH-1,A5KC2HDBJTG023840,Sandy,Overflow,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+167,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG023855,Sandy,Overflow,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+168,True,True,False,RTVX2C-SKLH-1,A5KC2HDBJTG024020,Sandy,Front lot,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+169,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG023833,Sandy,Overflow,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+170,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG023864,Sandy,Front lot,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+171,True,True,False,RTVX2C-SKLH-1,A5KC2HDBLTG023861,Sandy,Overflow,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+172,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG023900,Sandy,Front lot ,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+173,True,True,False,RTVX2C-SKLH-1,A5KC2HDBATG023812,Sandy,Overflow,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+174,True,True,False,RTVX2C-SKLH-1,A5KC2HDBVTG023842,Sandy,Overflow,,,,,,,2026-07-27 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+175,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG024049,Sandy,Overflow,,,,,,,2026-07-28 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+176,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG024027,Sandy,Overflow,,,,,,,2026-07-28 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+177,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG023847,Sandy,Overflow,,,,,,,2026-07-28 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+178,True,True,False,RTVX2C-SKLH-1,A5KC2HDBPTG023849,Sandy,Overflow,,,,,,,2026-07-28 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+179,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG023850,Sandy,Overflow,,,,,,,2026-07-28 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+180,True,True,False,RTVX2C-SKLH-1,A5KC2HDBHTG024283,Sandy,Overflow,,,,,,,2026-08-04 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+181,True,True,False,RTVX2C-SKLH-1,A5KC2HDBCTG024276,Sandy,Overflow,,,,,,,2026-08-04 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+182,True,True,False,RTVX2C-SKLH-1,A5KC2HDBJTG023983,Sandy,Overflow,STG,TRANSFER,,,,,,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+183,True,True,False,RTVX2C-SKLH-1,A5KC2HDBHTG027197,Sandy,Overflow,,,,,,,2026-11-30 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+184,True,True,False,RTVX2C-SKLH-1,A5KC2HDBETG027203,Sandy,Overflow,,,,,,,2026-12-01 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+185,,,,RTVX4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+186,True,True,False,RTVX4-SKLH-1,A5KD2HDBVTG019231,Sandy,Done line,JORDAN,OKLAND CONST,,,,,2026-03-17 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+187,True,True,False,RTVX4-SKLH-1,A5KD2HDBJSG014364,Sandy,Overflow,JORDAN,OKLAND CONST,,,,,2025-11-21 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+188,True,True,False,RTVX4-SKLH-1,A5KD2HDBVTG024655,Sandy,Overflow,JORDAN,OKLAND CONST,,,,,2026-11-16 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+189,True,True,False,RTVX4-SKLH-1,A5KD2HDBLTG024836,Sandy,Overflow,JORDAN,OKLAND CONST,,,,,2026-11-16 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+190,True,True,False,RTVX4-SKLH-1,A5KD2HDBCTG024839,Sandy,Overflow,JORDAN,OKLAND CONST,,,,,2026-11-16 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+191,,,,BX1880V-1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+192,True,True,False,BX1880V-1,KBUC1AHRLS6CH5946,Sandy,Front Lot,,,,LA344-I4397,,,,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+193,,,,BX23S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+194,True,True,False,BX23SLSB-R-1,KBUC1DHRCTGHD2215,Sandy,Front Lot,,,,,,,2026-10-07 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+195,True,True,False,BX23SLSB-R-1,KBUC1DHRLTGHD2770,Sandy,Front Lot,,,,,,,2026-10-12 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+196,,,,BX2380,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+197,True,True,False,BX2380RV-1,KBUC1BHRPTGD78572,Sandy,Crate,,,,,,,2026-05-06 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+198,,,,BX2680,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+199,True,True,False,BX2680V-1,KBUC1CHRJT6CJ1658,Sandy,Front Lot,VICTOR,NATHAN WRIGHT - 18118,Waiting items to complete sale ,,,,2026-08-04 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+200,,,,B2301,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+201,True,True,False,B2301,KBUB6AHRAT1G69073,Sandy,Front Lot,,,,"LA435-F3454, B2371-F0696",,,2026-04-14 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+202,,,,B2601,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+203,True,True,False,B2601HSD,95127.0,Sandy,Crate,,dealer transfer in,,,"R-4, LA435 Loader sn F3393, B2372 60"" BU",Crate,2026-07-15 00:00:00,2026-08-20 00:00:00,,,,,,,,,,,,,,,,,,,,
+204,,,,LX2610,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+205,False,False,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+206,,,,LX2620,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+207,True,True,False,LX2620HSDC,KBUBFAHCET1B19663,Sandy,Front Lot,,,,B2372-E9302,,,2026-05-13 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+208,True,True,False,LX2620HSDC,KBUBFAHCHT1D20493,Sandy,crate,,,,,,,2026-06-22 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+209,True,True,False,LX2620HSDC,KBUBFAHCJT1D20423,Sandy,Crate,,,,,,,2026-07-22 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+210,True,True,False,LX2620HSD,KBUBFAHCLT1D20427,Sandy,Crate,,,,,,,,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+211,,,,LX3520,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+212,True,True,False,LX3520HSDC,KBUBDAHCLT1B13137,Sandy,Front Lot,,,,"LA545-B1001, B2372-E7892",,,2026-04-14 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+213,True,True,False,LX3520HSDC,KBUBDAHCLT1B13140,Sandy,Crate,,,,,,,2026-04-14 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+214,,,,LX4020,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+215,True,True,False,LX4020HSDC,KBUBDBHCTS1K12211,Sandy,Crate,,,,,,,2026-07-13 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+216,,,,L2502,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+217,True,True,False,L2502HST,KBULMDHRLSGJ28997,Sandy,Front Lot ,,Age discount,,"LA526-G1836, L2248-C2482",,,2025-09-17 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+218,,,,L3302,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+219,True,True,False,L3302HST,KBULVAHRPTGHF0468,Sandy,Overflow,,,,"L2248-F3330, LA526-H0760",,,2026-10-22 00:00:00,,,,,,,,,,,,,,,,,,,,,
+220,True,True,False,L3302HST,KBULVAHRTTGHF0467,Sandy,Crate,,,,,,,2026-10-22 00:00:00,,,,,,,,,,,,,,,,,,,,,
+221,,,,L3560,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+222,,,,L3902,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+223,False,True,False,L3902HST,KBULVBHRTTGKF1607,Sandy,Crate,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+224,False,True,False,L3902HST,KBULVBHRTTGKF1557,Sandy,Crate,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+225,,,,L4270,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+226,,,,L4802,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+227,True,True,False,L4802HST,KBULMCHRATGJ17279,Sandy,Front Lot,,,,"LA766-B1464, L2296-F9384",,,2026-10-20 00:00:00,,,,,,,,,,,,,,,,,,,,,
+228,,,,L6060,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+229,True,True,True,L6060HSTC-1,KBUL5FHCJR8B55669,Sandy,Overflow,,,,"LA1055-C4266, L2296-F1631",,,,,,,,,,,,,,,,,,,,,,,,
+230,,,,L6070,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+231,True,True,False,L6070PRMC-CWP,KBULSDHCPT8D10769,Sandy,Lobby,,,,"LA1056-A0087, L2235-K8735",,,2026-05-27 00:00:00,,,,,,,,,,,,,,,,,,,,,
+232,True,True,False,L6070PRMC-CWP,KBULSDHCPT8D10755,Sandy,Front Lot,,,,"LA1056-A0257, L2235A-K8735",,,2026-05-27 00:00:00,,,,,,,,,,,,,,,,,,,,,
+233,True,True,False,L6070PRMC-CWP,KBULSDHCPS8M10186,Sandy,Crate,,,,,,,2026-05-28 00:00:00,,,,,,,,,,,,,,,,,,,,,
+234,True,True,False,L6070PRMC-CWP,KBULSDHCTT8D10771,Sandy,Overflow,,,,"LA1056-A0131, L2290-A3227",,,2026-05-28 00:00:00,,,,,,,,,,,,,,,,,,,,,
+235,,,,M7060,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+236,True,True,False,M7060HDC12,KBUMFCDCJT8DA7345,Sandy,Front Lot,,,,"LA1154A-F3336, M7996, M1815",,,,,,,,,,,,,,,,,,,,,,,,
+237,,,,MX4900,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+238,False,False,False,,,,,,,,,,,,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+239,,,,MX5400,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+240,True,True,False,MX5400HSTC,KBUL3BHCTT8C39850,Sandy,Front Lot,,,,"LA1065A-G3656, L2236-H4763",,,2026-04-23 00:00:00,,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+241,True,True,False,MX5400HSTC,KBUL3BHCAT8C39985,Sandy,Crate,,,,,,,2026-06-19 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+242,True,True,False,MX5400HSTC,KBUL3BHCPT8D40307,Sandy,Overflow,,,,"L2236-H4236, LA1065-G4858",,,2026-06-19 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+243,,,,MX6000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+244,True,True,False,MX6000HSTC,KBUL3CHCKS8B29193,Sandy,Front lot,,Age discount,,"LA1065A-G1496, L2236-G9965",,,2025-04-10 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+245,True,True,False,MX6000HSTC,KBUL3CHCJS8K30992,Sandy,Front Lot,,,,"L2236-H4237,  LA1065-G4958",,,2026-06-19 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+246,True,True,False,MX6000HST,KBUL3CHRHT8E32411,Sandy,Front Lot,,,,"L2163-H1214, LA1065-G1530, L2236-H1214",,,2026-07-13 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+247,True,True,False,MX6000HSTC,KBUL3CHCPT8C32145,Sandy,Done Line,,Post Malone,,"LA1065-G5007, L2236-H4764",,,2026-08-11 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+248,True,True,False,MX6000HSTC,KBUL3CHCTT8C32144,Sandy,Front Lot,,,,"LA1065A-G4972, MX2132, L2296-F9743, MX2140, MX6801",,,2026-08-20 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+249,,,,M4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+250,True,True,False,M4,KBUM3CDCCS8G18537,Sandy,Front Display,,,,,,,2026-07-27 00:00:00,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+251,,,,M5,,,,,,,,,,,,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+252,,,,M7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+253,,,,F2510,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+254,True,True,False,F2510,KBGKDCF0JT6B10260,Sandy,Crate,,,,,,,2026-04-24 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+255,True,True,False,F2510,KBGKDCF0CT6B10261,Sandy,Crate,,,,,,,2026-04-24 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+256,,,,F3710,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+257,True,True,False,F3710,KBGKDCD0PS6K20088,Sandy,Crate,,,,,,,2026-06-30 00:00:00,,False,,,,,,,,,,,,,,,,,,,
+258,,,,M62,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+259,,,,WHF14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+260,,,,L47,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+261,,,,Z781KWTI-60,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+262,True,True,False,Z781KWTI-60,KBGHGDC0ETGE27535,Sandy,front lot,,,,,,,2026-06-09 00:00:00,,,,,,,,,,,,,,,,,,,,,
+263,,,,ZD1211-3-60,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+264,True,True,False,ZD1211-3-60,KBGGDCA0LRGL69401,Sandy,repair,,,,,,,2026-07-08 00:00:00,,,,,,,,,,,,,,,,,,,,,
+265,,,,Z452KWI,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

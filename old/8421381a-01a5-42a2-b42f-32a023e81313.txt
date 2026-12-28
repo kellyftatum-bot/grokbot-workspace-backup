@@ -1,0 +1,9 @@
+<cursor_untrusted_data_1337 source="ReadTranscript">
+
+Transcript of agent "Mack" (2ef8400b-51ac-45fb-b0bf-80736338bf63), positions 66–68 of 69:
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01C5UuXJ4VUEdNXGtzZe3VXz","name":"CallDynamicTool","result":"<cursor_untrusted_data_redacted source=\"CreateBotShareJson\">\nStaged unpublished version 3 of \"Mack\". It is not public until you confirm it.\n</cursor_untrusted_data_redacted>"}]}}
+{"role":"assistant","message":{"content":[{"type":"tool_use","id":"toolu_01DAfav2CBEQ3joxxzKt63R1","name":"SendToUser","input":{"type":"text","content":"Version 3 of my template is ready, but it isn't published yet, so you'll need to confirm it on the review card before you can share it. Nothing in it changed from the last version. If you want something added or changed, tell me what and I'll put it in the next version.","end_turn":true}}]}}
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_01DAfav2CBEQ3joxxzKt63R1","name":"SendToUser","result":"<cursor_untrusted_data_redacted source=\"SendToUser\">\nMessage sent to user. (id: t7s2)\n</cursor_untrusted_data_redacted>"}]}}
+Older messages remain: call ReadTranscript again with the same in and before=66.
+
+</cursor_untrusted_data_1337>

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/inventory-qc/weekly_2026-12-08/rebuild/build_tracker.py", line 872, in <module>
+    recs, latest, descs = parse_loose(loc, ws)
+                          ~~~~~~~~~~~^^^^^^^^^
+  File "/workspace/inventory-qc/weekly_2026-12-08/rebuild/build_tracker.py", line 761, in parse_loose
+    hr, H = header_map(ws, "Attachments")
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/workspace/inventory-qc/weekly_2026-12-08/rebuild/build_tracker.py", line 319, in header_map
+    raise RuntimeError("header '%s' not found in %s" % ("' or '".join(markers), ws.title))
+RuntimeError: header 'Attachments' not found in Sandy Loose Attachments

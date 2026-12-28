@@ -1,0 +1,294 @@
+#1 p1 PDF Sandy AFS SSV75PHRC ser=KBCZ141CVSGJ44336 stk=44336A
+    Sold Sheet  r2126: SSV75PHRC | KBCZ141CVSGJ44336 | Springville | NORTH LOT | SEAVER | DEALER TRANSFER (hit c2: 'KBCZ141CVSGJ44336')
+#2 p1 PDF Sandy Sales Order KX040-4R1A ser=KBCDZ15CHR3G55016 stk=55016
+    Sold Sheet  r1663: KX040-4R1A | KBCDZ15CHR3G55016 | Springville | NORTH LOT | LMS | SHIPPED | Key in bag | 2024-10-08 00:00:00 (hit c2: 'KBCDZ15CHR3G55016')
+#3 p1 PDF Springville AFS SSV75HRC ser=KBCZ141CHPJK33693 stk=33693
+    Sold Sheet  r2127: SSV75HRC | KBCZ141CHPJK33693 | Springville | NORTH LOT | SEAVER | DEALER TRANSFER | Key in bag (hit c2: 'KBCZ141CHPJK33693')
+#4 p1 PDF Sandy AFS L6060HSTC ser=KBUL5FHCJR8B55669 stk=55669
+    Sandy Equipment r251: status='On Hand' model='L6060HSTC-1' owned='' ser='KBUL5FHCJR8B55669' branch='Sandy' loc='Overflow' att='LA1055-C4266, L2296-F1631' sales='' cust='' notes='' type='Unit'
+#5 p1 PDF Sandy AFS SSV75P ser=KBCZ141CHRGJ42164 stk=42164
+    Sandy Equipment r88: status='On Hand' model='SSV75P' owned='' ser='KBCZ141CHRGJ42164' branch='Sandy' loc='Front Lot' att='AP-HD74LC-2458547' sales='' cust='Age discount' notes='' type='Unit'
+#6 p1 PDF Sandy AFS MX6000HSTC ser=KBUL3CHCKS8B29193 stk=29193
+    Sandy Equipment r266: status='On Hand' model='MX6000HSTC' owned='' ser='KBUL3CHCKS8B29193' branch='Sandy' loc='Front Lot' att='LA1065A-G1492, L2236-G9965' sales='' cust='Age discount' notes='' type='Unit'
+#7 p1 PDF Springville AFS SVL75-2HC ser=KBCZ052CEN1H70184 stk=70184
+    Used Equipment r3: status='SVL75-2HC' model='70184.0' owned='2022.0' ser='37000.0' branch='35500.0' loc='*NOT LISTED' att='FRONT DOOR REPAIRS?' sales='' cust='' notes='' type=''
+#8 p1 PDF St George AFS S770 ser=AT5A12751 stk=12751
+    Used Equipment r4: status='S770' model='12751.0' owned='2018.0' ser='34000.0' branch='32100.0' loc='' att='ST. GEORGE' sales='' cust='' notes='' type=''
+#9 p1 PDF St George Sales Order U27-4R1 ser=KBCGH12CKPZA44408 stk=44408
+    Sold Sheet  r1065: KBCGH12CKPZA44408 | Springville | Dealer transfer | K7130 | Key in bag | Dealer transfer to Las Vegas | 2023-05-01 00:00:00 (hit c1: 'KBCGH12CKPZA44408')
+#10 p1 PDF Sandy AFS F3710 ser=KBGKDCD0PS6K20088 stk=20088
+    Sandy Equipment r279: status='On Hand' model='F3710' owned='' ser='KBGKDCD0PS6K20088' branch='Sandy' loc='Crate' att='' sales='' cust='' notes='' type='Unit'
+#11 p1 PDF Sandy Sales Order L3902HST ser=KBULM8HRTTGD29328 stk=29328
+    St. George Equipment r137: status='Pending - Waiting on Attachments' model='L3902HST-1' owned='' ser='29328' branch='St. George' loc='Yard' att='LA526-G8464 L2248, BH77-G0447' sales='Cory' cust='Allan Staker' notes='Need BH4988 Subframe-on order' type='Incomplete Row'
+#12 p1 PDF Sandy AFS L3302 HST ser=KBULMAHRAPJKC7810 stk=C7810
+    Used Equipment r5: status='L3302HST' model='C7810' owned='2024.0' ser='24500.0' branch='22400.0' loc='' att='' sales='' cust='' notes='' type=''
+#13 p1 PDF Sandy AFS BB1248 ser=1170542K stk=1170542K
+    Sandy Equipment r131: status='On Hand' model='SVL110-3HFCC' owned='' ser='KBCZ071CCT1E10609' branch='Sandy' loc='Front Display' att='BB3069 - 1170542K' sales='' cust='' notes='' type='Unit'
+    Sandy Loose Attachments r758: status='On Hand' part='AP-BB3096' desc='' ser='1170542K' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '1170542K')
+#14 p1 PDF Sandy AFS RTVX4-SKLH-1 ser=A5KD2HDBJSG014364 stk=14364
+    Sandy Equipment r191: status='On Hand' model='RTVX4-SKLH-1' owned='' ser='A5KD2HDBJSG014364' branch='Sandy' loc='Overflow' att='' sales='Jordan' cust='OKLAND CONST' notes='' type='Unit'
+#15 p1 PDF Sandy Sales Order L2502HST ser=KBULMDHRLSGJ28997 stk=28997
+    Sandy Equipment r237: status='On Hand' model='L2502HST' owned='' ser='KBULMDHRLSGJ28997' branch='Sandy' loc='Front Lot' att='LA526-G1836, L2248-C2482' sales='' cust='Age discount' notes='' type='Unit'
+#16 p1 PDF Sandy AFS RTVXG850SLAS23 ser=A5KH1RGNCPG050735 stk=50735
+    Sandy Equipment r137: status='On Hand' model='RTV-XG850-SLAS23' owned='' ser='A5KH1RGNCPG050735' branch='Sandy' loc='Front Display' att='' sales='' cust='Age discount' notes='' type='Unit'
+#17 p1 PDF Sandy AFS RTVXG850RLA24 ser=A5KH1RGNERG054737 stk=54737
+    Sandy Equipment r138: status='On Hand' model='RTV-XG850RLA23' owned='' ser='A5KH1RGNERG054737' branch='Sandy' loc='Front Display' att='' sales='' cust='' notes='' type=''
+    Sold Sheet  r1941: RTV-XG850 | A5KH1RGNERG054737 | St. George | Yard | Skip | Transfered to sandy | Picked up by TJ (hit c2: 'A5KH1RGNERG054737')
+#18 p1 PDF St George Sales Order BH92 ser=C5185 stk=C5185
+    St. George Loose Attachments r221: status='On Hand' part='BH92' desc='' ser='C5185' qty='' branch='St. George' sales='' cust='' notes='BH4982, BT300A' type='Single-Line Item' (hit c5: 'C5185')
+#19 p1 PDF Sandy AFS BX1880V-1 ser=KBUC1AHRLS6CH5946 stk=H5946
+    Sandy Equipment r212: status='On Hand' model='BX1880V-1' owned='' ser='KBUC1AHRLS6CH5946' branch='Sandy' loc='Front Lot' att='LA344-I4397, BX2414 BOCE INSTALLED ' sales='' cust='' notes='' type='Unit'
+#21 p1 PDF Sandy AFS R02P ser=07PA0589 stk=07PA0589
+    Sandy Loose Attachments r762: status='On Hand' part='R07P Breaker' desc='' ser='07pa0589' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '07pa0589')
+#22 p1 PDF Sandy AFS Z452KWTI-60 ser=KBGHGCN0HSGC11219 stk=11219
+    Sandy Equipment r288: status='On Hand' model='Z452KWI-60' owned='' ser='KBGHGCN0HSGC11219' branch='Sandy' loc='Done Line' att='RCK60P-400Z- 61321' sales='' cust='' notes='' type=''
+    Sold Sheet  r6: Z452KWTI-60 | 11219 | Sandy | Crate | Transfered To Springville | Tranfered to STG (hit c2: '11219')
+#23 p1 PDF Sandy AFS LA1065A ser=G1492 stk=G1492
+    Sandy Equipment r266: status='On Hand' model='MX6000HSTC' owned='' ser='KBUL3CHCKS8B29193' branch='Sandy' loc='Front Lot' att='LA1065A-G1492, L2236-G9965' sales='' cust='Age discount' notes='' type='Unit'
+#24 p1 PDF Sandy AFS LA1055 ser=C4266 stk=C4266
+    Sandy Equipment r251: status='On Hand' model='L6060HSTC-1' owned='' ser='KBUL5FHCJR8B55669' branch='Sandy' loc='Overflow' att='LA1055-C4266, L2296-F1631' sales='' cust='' notes='' type='Unit'
+#25 p1 PDF Sandy AFS V5291 ser=22210704 stk=22210704
+    Sandy Loose Attachments r742: status='On Hand' part='V5291' desc='72" V Blade' ser='22210704' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '22210704')
+#26 p1 PDF Sandy Sales Order LA526 ser=G1836 stk=G1836
+    Sandy Equipment r237: status='On Hand' model='L2502HST' owned='' ser='KBULMDHRLSGJ28997' branch='Sandy' loc='Front Lot' att='LA526-G1836, L2248-C2482' sales='' cust='Age discount' notes='' type='Unit'
+#27 p1 PDF Sandy Sales Order LA526 ser=G8464 stk=G8464
+    St. George Equipment r137: status='Pending - Waiting on Attachments' model='L3902HST-1' owned='' ser='29328' branch='St. George' loc='Yard' att='LA526-G8464 L2248, BH77-G0447' sales='Cory' cust='Allan Staker' notes='Need BH4988 Subframe-on order' type='Incomplete Row'
+#28 p1 PDF Sandy Sales Order V5008 ser=246487 stk=246487
+    Sandy Equipment r150: status='Pending - Final Signature' model='RTVX2C-SKLH-1' owned='' ser='A5KC2HDBCTG022844' branch='Sandy' loc='Done Line' att='V5008 - SN: 246487' sales='VICTOR' cust='SUNPRO - 18196' notes='' type='Unit'
+    Sandy Loose Attachments r729: status='On Hand' part='V5008' desc='' ser='246487' qty='1.0' branch='Sandy' sales='VICTOR' cust='SUNPRO - 18196' notes='' type='Unit' (hit c5: '246487')
+#29 p1 PDF Sandy AFS RCK72R-F36 ser=14474 stk=14474
+    Sold Sheet  r1949: Rck72r-F36 | mower deck: 14474 | 1.0 | John M. (hit c2: 'mower deck: 14474')
+#34 p1 PDF Sandy Sales Order LA344S ser=I4397 stk=I4397
+    Sandy Equipment r212: status='On Hand' model='BX1880V-1' owned='' ser='KBUC1AHRLS6CH5946' branch='Sandy' loc='Front Lot' att='LA344-I4397, BX2414 BOCE INSTALLED ' sales='' cust='' notes='' type='Unit'
+#35 p1 PDF Sandy AFS 77765 ser=2.50717E+16 stk=77765
+    Sandy Loose Attachments r769: status='On Hand' part='77765' desc='BLADE ASSEMBLY' ser='' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Single-Line Item' (hit c3: '77765')
+    Sold Sheet  r499: RTVX2C-SKLH-1 | A5KC2HDBTSG018552 | Sandy | Overflow | JORDAN SCHOOL DIS. | SP-225: 251202302515, 77765 | 2025-12-01 00:00:00 (hit c7: 'SP-225: 251202302515, 77765')
+    Sold Sheet  r500: RTVX2C-SKLH-1 | A5KC2HDBHSG018496 | Sandy | Overflow | JORDAN SCHOOL DIS.  | SP-225: 251202302575, 77765 | 2025-12-01 00:00:00 (hit c7: 'SP-225: 251202302575, 77765')
+    Sold Sheet  r1444: RTVX2C-SKLH-1 | A5KC2HDBKSG018201 | Sandy | Overflow | Primary Children's Medical Center | SP225: 251202302588, V5003, 77765 (hit c7: 'SP225: 251202302588, V5003, 77765')
+    Sold Sheet  r1537: RTVX2C-SKLH-1 | A5KC2HDBCSG018380 | Sandy | Overflow | JORDAN SCHOOL DIS. | 77765 SnowEx Blade,  (hit c7: '77765 SnowEx Blade, ')
+#37 p1 PDF Sandy AFS V5291 ser=22603916 stk=22603916
+    Sandy Loose Attachments r744: status='On Hand' part='V5291' desc='72" V Blade' ser='22603916' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '22603916')
+#38 p1 PDF Sandy Sales Order BX2814A ser=22606529 stk=22606529
+    Sandy Equipment r113: status='On Hand' model='SVL75-3HCC' owned='' ser='KBCZ053CAS1K48268' branch='Sandy' loc='Overflow' att='DCU6770-8662260652949510' sales='' cust='' notes='' type='Unit'
+    Sandy Loose Attachments r551: status='On Hand' part='BX2814A' desc='' ser='22606529' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '22606529')
+#40 p1 PDF Sandy AFS F2535D ser=22102737 stk=22102737
+    Sandy Loose Attachments r570: status='On Hand' part='F2535D' desc='blower' ser='22102737' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '22102737')
+#41 p1 PDF Sandy AFS V5291 ser=22210711 stk=22210711
+    Sold Sheet  r1820: RTVX2-SKLH-1 | 18555.0 | Sandy | Overflow | SKIP | Salt Lake City Corp  SLC-16804 | Delivered | V5289- 22503079, V5291- 22210711 (hit c8: 'V5289- 22503079, V5291- 22210711')
+#42 p1 PDF Sandy AFS V5291 ser=22210710 stk=22210710
+    Sandy Loose Attachments r743: status='On Hand' part='V5291' desc='72" V Blade' ser='22210710' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '22210710')
+#55 p2 PDF Sandy AFS K7262 ser=K7262-103 stk=K7262-103
+    Sandy Loose Attachments r233: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-3' qty='' branch='Springville' sales='' cust='' notes='' type='Unit' (hit c5: 'K7262-103920-51-3')
+    Sandy Loose Attachments r234: status='Branch Transfer ' part='K7262' desc='Thumb Kit U48' ser='K7262-103920-51-4' qty='' branch='Springville' sales='' cust='' notes='' type='Unit' (hit c5: 'K7262-103920-51-4')
+    Sold Sheet  r2030: False | False | False | 6.4 | U48-5R1A | KBCDZ47CKP3C11444 | Springville | HILL | SEAVER | DEALER RENTAL FLEET (hit c13: 'K7915, K7262-103920-51-2, K7254')
+    Springville Loose Attachments r86: status='False' part='True' desc='True' ser='' qty='K7262-103920-51-3' branch='1.0' sales='' cust='' notes='' type='' (hit c6: 'K7262-103920-51-3')
+    Springville Loose Attachments r87: status='False' part='True' desc='True' ser='' qty='K7262-103920-51-4' branch='1.0' sales='' cust='' notes='' type='' (hit c6: 'K7262-103920-51-4')
+#56 p2 PDF Sandy AFS AP-SSP1596 ser=1192854K stk=1192854K
+    Sandy Loose Attachments r483: status='On Hand' part='AP-SSP1596' desc='Snow Pusher' ser='1192854K' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '1192854K')
+#57 p2 PDF Sandy AFS AP-SSP1596 ser=1192656K stk=1192656K
+    Sandy Loose Attachments r482: status='On Hand' part='AP-SSP1596' desc='Snow Pusher' ser='1192656K' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '1192656K')
+#59 p2 PDF Sandy AFS K7921 ser=K7921-202694 stk=K7921-202694
+    Sold Sheet  r1858: K7921 | K7921-202694 | 1.0 | RANDY | CEDAR RIDGE HOMES (hit c2: 'K7921-202694')
+#62 p2 PDF Sandy AFS 900338 ser=1185669 stk=1185669
+    Sandy Loose Attachments r362: status='On Hand' part='Erskine' desc='4ft scl plow blade' ser='1185669' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '1185669')
+#63 p2 PDF Sandy AFS 900338 ser=1185670 stk=1185670
+    Sandy Loose Attachments r361: status='On Hand' part='Erskine' desc='4ft scl plow blade' ser='1185670' qty='1.0' branch='Sandy' sales='' cust='transfer to SPR for show' notes='' type='Unit' (hit c5: '1185670')
+#65 p2 PDF Sandy AFS 300168 ser=1176016 stk=1176016
+    Sold Sheet  r590: 901121.0 | 8' Snowpush Utility SN:1176016 | Sold to Haven Landscape - Rus (hit c2: '8' Snowpush Utility SN:1176016')
+    Sold Sheet  r2179: ERSKIN | SN# 1176016 | Springville | TENT | Sold | SNOW BOX - Fits SSV65 / SSV75 / SVL65 /  | Kaden (hit c2: 'SN# 1176016')
+    Springville Loose Attachments r187: status='False' part='True' desc='False' ser='' qty='SN# 1176016' branch='' sales='' cust='' notes='' type='' (hit c6: 'SN# 1176016')
+#66 p2 PDF Sandy AFS 300168 ser=1175229 stk=75229
+    Sandy Loose Attachments r487: status='On Hand' part='Erskine' desc='8' Snowpush Utility' ser='1175229' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '1175229')
+#67 p2 PDF Sandy AFS RTR1242 ser=2266870 stk=2266870
+    Sold Sheet  r1707: RTR1242 | 2266870.0 | 1.0 | DAVE | DARRYL GREEN | SOLD (hit c2: '2266870.0')
+#70 p2 PDF Sandy AFS AP-HD80HC ser=AP-HD80HC-1002 stk=AP-HD80HC-1002
+    Sold Sheet  r495: SVL97-3HCC | KBCZ065CHS1E12935 | Sandy | Front Lot | BRAD REYNOLDS (SOLD) | Sold Not delivered | DCU6770-4677200066, AP-HD80HC-1002 | AP-HD80HC- 2258783 | 2025-08-04 00:00:00 (hit c7: 'DCU6770-4677200066, AP-HD80HC-1002')
+#75 p2 PDF Sandy AFS RTA1258 ser=2461665 stk=2461665
+    St. George Loose Attachments r204: status='On Hand' part='RTA1258' desc='' ser='2461665' qty='' branch='St. George' sales='' cust='Trans from Sandy 6/3/2026' notes='' type='Single-Line Item' (hit c5: '2461665')
+#77 p2 PDF Sandy AFS 900338 ser=1187494 stk=1187494
+    Sandy Loose Attachments r365: status='On Hand' part='Erskine' desc='4ft scl plow blade' ser='1187494' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '1187494')
+#78 p2 PDF Sandy AFS 900338 ser=1187508 stk=1187508
+    Sandy Loose Attachments r366: status='On Hand' part='Erskine' desc='4ft scl plow blade' ser='1187508' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '1187508')
+#79 p2 PDF Sandy AFS 900338 ser=1187493 stk=1187493
+    Sandy Loose Attachments r367: status='On Hand' part='Erskine' desc='4ft scl plow blade' ser='1187493' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '1187493')
+#80 p2 PDF Sandy AFS 900338 ser=1187507 stk=1187507
+    Sandy Equipment r69: status='On Hand' model='SCL1000' owned='' ser='KBXLCA1UTTLJ24336' branch='Sandy' loc='Lobby' att='Erskin 4 foot Snow blade SN# 1187507' sales='' cust='' notes='' type='Unit'
+    Sandy Loose Attachments r364: status='On Hand' part='Erskine' desc='4ft scl plow blade' ser='1187507' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '1187507')
+#81 p2 PDF Sandy AFS 900338 ser=1187495 stk=1187495
+    Sandy Loose Attachments r363: status='On Hand' part='Erskine' desc='4ft scl plow blade' ser='1187495' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '1187495')
+#84 p2 PDF Sandy AFS RTA1250 ser=2451794 stk=2451794
+    Sandy Loose Attachments r381: status='On Hand' part='RTA1250' desc='' ser='2451794' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2451794')
+#85 p2 PDF Sandy AFS RTA1250 ser=2451938 stk=2451938
+    Sandy Loose Attachments r380: status='On Hand' part='RTA1250' desc='' ser='2451938' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2451938')
+#86 p2 PDF Sandy AFS BB2584 ser=2444006 stk=2444006
+    Sandy Loose Attachments r519: status='On Hand' part='BB2584' desc='BAR BOX SCRAPER' ser='2444006' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2444006')
+#88 p2 PDF Sandy AFS APHD80LC ser=2381049 stk=2381049
+    Sandy Equipment r127: status='On Hand' model='SVL97-3HTCC' owned='' ser='KBCZ065CTT1G24899' branch='Sandy' loc='Front Lot' att='DCU6770-866226066279229, S6973, AP-HD80LC-2381049' sales='' cust='' notes='' type='Unit'
+#89 p2 PDF Sandy AFS APHD80LC ser=2381051 stk=2381051
+    Sold Sheet  r503: SVL97-3HCC | KBCZ065CHS1G14156 | Sandy | Overflow | 0.0 | AP-HD80HC-1003 | AP-HD80LC - 2381051 | 2025-10-14 00:00:00 (hit c9: 'AP-HD80LC - 2381051')
+    St. George Equipment r90: status='On Hand' model='SVL97-3HFTCC' owned='' ser='KBCZ065CJT1B20843' branch='St. George' loc='Yard' att='AP-HD80LC-2381051' sales='' cust='' notes='' type='Unit'
+#90 p2 PDF Sandy AFS APHD80LC ser=2381036 stk=2381036
+    Sandy Loose Attachments r431: status='On Hand' part='AP-HD80LC' desc='80" Heavy Duty LOW PROFILE Bucket' ser='2381036' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2381036')
+    Sold Sheet  r1846: SVL97-3 | KBCZ065CVS1D11616 | Sandy | Overflow | AUSTIN | LANNY SMITH | AP-HD80LC-2381036 (hit c8: 'AP-HD80LC-2381036')
+#91 p2 PDF Sandy Sales Order AP-HD84LC ser=1140456K stk=1140456K
+    Sold Sheet  r2051: AP-HD84LC | 1140456K | 1.0 | Dave | Dry Creek Structures (hit c2: '1140456K')
+#92 p2 PDF Sandy Sales Order AP-HD84LC ser=1140457K stk=1140457K
+    Sold Sheet  r2050: AP-HD84LC | 1140457K | 1.0 | Dave | Dry Creek Structures (hit c2: '1140457K')
+#93 p2 PDF Sandy Sales Order AP-HD80LC ser=2397935 stk=2397935
+    Sold Sheet  r2123: SVL97-2 | KBCZ064CJR1C84278 | Springville | NORTH LOT | Rental UNit - Tj  | DCU6700, S6780, AP-HD80LC (2397935) | Key in bag (hit c8: 'DCU6700, S6780, AP-HD80LC (2397935)')
+#94 p2 PDF Sandy AFS AP-HD80LC ser=2397936 stk=2397936
+    Springville Equipment r100: status='On Hand' model='SVL97-3HFCC' owned='' ser='KBCZ065CES1M19012' branch='Springville' loc='Showroom' att='AP-HD80LC (2397936)' sales='' cust='' notes='' type='Unit'
+#98 p3 PDF Sandy AFS APHD80LC ser=2166294 stk=2166294
+    Sold Sheet  r1674: SVL97-3HCC | KBCZ065CCS1F13595 | Springville | SHOP | CF OLSEN (CASH SALE) | AP-HD80LC-2166294 (hit c7: 'AP-HD80LC-2166294')
+    St. George Equipment r85: status='On Hand' model='SVL97-3HTCC' owned='' ser='KBCZ065CET1H25289' branch='St. George' loc='Yard' att='AP-HD80LC-2166294' sales='' cust='' notes='' type='Unit'
+#99 p3 PDF Sandy AFS APHD80LC ser=2166288 stk=2166288
+    St. George Equipment r86: status='Pending - Docs Sent to Customer' model='SVL97-3HTCC' owned='' ser='KBCZ065CHT1H25209' branch='St. George' loc='Yard' att='AP-HD80Cl-2166288' sales='Chris' cust='Sold to:' notes='' type='Unit'
+    St. George Loose Attachments r227: status='' part='AP-HD80LC' desc='80" Bucket' ser='2166288' qty='' branch='St. George' sales='' cust='' notes='' type='Part' (hit c5: '2166288')
+#101 p3 PDF Sandy AFS PFL6448 ser=2186592 stk=2186592
+    Sandy Loose Attachments r464: status='On Hand' part='PFL6448' desc='' ser='2186592' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2186592')
+#102 p3 PDF Sandy Sales Order PFL6448 ser=2095071 stk=2095071
+    Sandy Loose Attachments r462: status='Sold' part='PFL6448' desc='' ser='2095071' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Part' (hit c5: '2095071')
+#103 p3 PDF Sandy AFS PFL6448 ser=2095072 stk=2095072
+    Sandy Loose Attachments r463: status='On Hand' part='PFL6448' desc='' ser='2095072' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2095072')
+    Sold Sheet  r775: 2095072.0 | 1.0 | SOLD AGRIPOWER SOLAR, LLC (hit c1: '2095072.0')
+#104 p3 PDF Sandy AFS RCR1260 ser=2373880 stk=2373880
+    Sandy Loose Attachments r387: status='On Hand' part='RCR1260' desc='' ser='2373880' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '2373880')
+#105 p3 PDF Sandy AFS K7426 ser=K7426-2001 stk=K7426-2001
+    Sold Sheet  r1351: True | True | KX080-5R3A | KBCDZ85CJS3G12819 | overflow  | RANDY | SCOTT PERKES - (SOLD) | Sold Not delivered | DCU6770-4677185879 , K7426-2001, K7405-2 (hit c9: 'DCU6770-4677185879 , K7426-2001, K7405-2000')
+#110 p3 PDF St George AFS K7876 ser=K7876-1002 stk=K7876-1002
+    St. George Loose Attachments r80: status='On Hand' part='K7876' desc='30'' KX040' ser='K7876-1002' qty='' branch='St. George' sales='' cust='' notes='' type='Unit' (hit c5: 'K7876-1002')
+#112 p3 PDF Sandy AFS AP-HD74LC ser=2380382 stk=2380382A
+    Sandy Equipment r133: status='On Hand' model='SVL110-3HFDCC' owned='' ser='KBCZ071CCT1G11208' branch='Sandy' loc='Overflow' att='DCU6770-866226066338470 , AP-HD74LC 2380382' sales='' cust='' notes='' type='Unit'
+#113 p3 PDF Sandy Sales Order APHD74LC ser=2380393 stk=2380393
+    Sold Sheet  r2173: SVL75-3HWCC | KBCZ053CLT1G58137 | Sandy | Overflow | PINE MOUNTAIN DIRT WORKS | Sold | S6763, DCU6770-866226066342837 , AP-HD74 | Randy (hit c7: 'S6763, DCU6770-866226066342837 , AP-HD74LC-2380393')
+#114 p3 PDF Sandy AFS AP-HD74LC ser=2442229 stk=2442229
+    Sold Sheet  r1506: False | 2.0 | SVL75-3HFCC | KBCZ053CLS1G44088 | SOLD | DAVE | HOMETOWN EXCAVATION  | ap-hd74lc 2442229 (hit c9: 'ap-hd74lc 2442229')
+#115 p3 PDF Sandy AFS AP-HD74LC ser=2458542 stk=2458542
+    Sold Sheet  r2135: SVL75-3HWCC | KBCZ053CLS1G43944 | Springville | NORTH LOT | JORDAN | PCL UTAH | Final Signature | DCU6770-4677186340 AP-HD74LC (2458542) (hit c8: 'DCU6770-4677186340 AP-HD74LC (2458542)')
+#116 p3 PDF Sandy Sales Order AP-HD68LC ser=2460094 stk=2460094
+    Sold Sheet  r2004: SSV65PHRC | KBCZ131CJTGB28794 | Springville | ALLEY | KENNY | LMS Landscaping (RTO) | sold Not Delivered | AP-HD68LC - 2460094 (hit c8: 'AP-HD68LC - 2460094')
+#121 p3 PDF Sandy AFS LR1672 ser=2455307 stk=2455307
+    Sandy Loose Attachments r675: status='On Hand' part='LR1672' desc='' ser='2455307' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '2455307')
+    Sold Sheet  r908: LR1672 | 2455307.0 | WAYFIND RANCH (hit c2: '2455307.0')
+#125 p3 PDF Sandy AFS K7968 ser=K7968-1001 stk=K7968-1001
+    Sold Sheet  r653: K7968 | K7968-1001 | Committed in Inventory (hit c2: 'K7968-1001')
+#135 p3 PDF Sandy AFS K7254 ser=K7254-104 stk=K7254-104
+    Sandy Loose Attachments r252: status='On Hand' part='K7254' desc='24'' Trenching Bucket' ser='K7254-104' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: 'K7254-104')
+#141 p3 PDF Sandy AFS PD15 ser=2012102 stk=2012102
+    Sandy Loose Attachments r403: status='' part='PD15' desc='' ser='2012102' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Part' (hit c5: '2012102')
+#142 p3 PDF Sandy AFS PD15 ser=2011747 stk=2011747
+    St. George Loose Attachments r214: status='On Hand' part='PD15' desc='' ser='2011747' qty='' branch='St. George' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '2011747')
+#143 p3 PDF Springville AFS AP-PFL4648 ser=1201579K stk=1201579K
+    St. George Loose Attachments r285: status='Unclear - Date in Status Column' part='AP-PFL4648' desc='' ser='1201579K' qty='' branch='St. George' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '1201579K')
+#145 p4 PDF Sandy AFS HK01-3 ser=32079 stk=32079
+    St. George Loose Attachments r20: status='On Hand' part='HK01-3' desc='Amulet Thumb Kit' ser='HK01-3-32079' qty='1.0' branch='St. George' sales='' cust='' notes='' type='Unit' (hit c5: 'HK01-3-32079')
+#146 p4 PDF Sandy AFS HK01-3 ser=32077 stk=32077
+    St. George Loose Attachments r21: status='On Hand' part='HK01-3' desc='Amulet Thumb Kit' ser='HK01-3-32077' qty='1.0' branch='St. George' sales='' cust='' notes='' type='Unit' (hit c5: 'HK01-3-32077')
+#150 p4 PDF Sandy AFS AP-PFL4648 ser=1194161K stk=1194161K
+    Springville Loose Attachments r182: status='False' part='True' desc='True' ser='' qty='1194161K' branch='1.0' sales='' cust='' notes='' type='' (hit c6: '1194161K')
+#151 p4 PDF Sandy AFS AP-PFL4648 ser=1194160K stk=1194160K
+    Springville Loose Attachments r181: status='False' part='True' desc='True' ser='' qty='1194160K' branch='1.0' sales='' cust='' notes='' type='' (hit c6: '1194160K')
+#152 p4 PDF Sandy AFS AP-PFL4648 ser=1194159K stk=1194159K
+    Springville Loose Attachments r180: status='False' part='True' desc='True' ser='' qty='1194159K' branch='1.0' sales='' cust='' notes='' type='' (hit c6: '1194159K')
+#153 p4 PDF Sandy AFS FSP700 ser=2067628 stk=2067628
+    Sandy Loose Attachments r406: status='On Hand' part='FSP700' desc='' ser='2067628' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '2067628')
+#156 p4 PDF Sandy AFS HK01-3 ser=32071 stk=32071
+    Sold Sheet  r1574: True | True | U17-5 | KBCAZ26CLS3K11370 | Front Lot | DAVID | FRDM | DCU6770-866226062964196 , K7966-2008, HK (hit c9: 'DCU6770-866226062964196 , K7966-2008, HK01-3-32071')
+#160 p4 PDF Sandy AFS PD10 ser=2252788 stk=2252788
+    Sandy Loose Attachments r400: status='' part='PD10' desc='' ser='2252788' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Part' (hit c5: '2252788')
+#161 p4 PDF Sandy AFS PD10 ser=2252787 stk=2252787
+    Sandy Loose Attachments r401: status='On Hand' part='PD10' desc='' ser='2252787' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2252787')
+#162 p4 PDF Sandy AFS RB1660 ser=2295553 stk=2295553
+    Sandy Loose Attachments r415: status='On Hand' part='RB1660' desc='' ser='2295553' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '2295553')
+#167 p4 PDF Sandy AFS ST01-2 ser=31778 stk=31778
+    Sandy Loose Attachments r5: status='On Hand' part='ST01-2' desc='Amulet Thumb Kit' ser='31778' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '31778')
+#168 p4 PDF Sandy AFS ST01-2 ser=31777 stk=31777
+    Sandy Loose Attachments r4: status='On Hand' part='ST01-2' desc='Amulet Thumb Kit' ser='31777' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '31777')
+#171 p4 PDF Sandy AFS K7252 ser=K7252-107 stk=K7252-107
+    Sandy Loose Attachments r243: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-107' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: 'K7252-107')
+#172 p4 PDF Sandy AFS K7252 ser=K7252-106 stk=K7252-106
+    Sandy Loose Attachments r242: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-106' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: 'K7252-106')
+#173 p4 PDF Sandy AFS K7252 ser=K7252-105 stk=K7252-105
+    Sandy Loose Attachments r241: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-105' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: 'K7252-105')
+#175 p4 PDF Sandy AFS K7252 ser=K7252-103 stk=K7252-103
+    Sandy Loose Attachments r240: status='On Hand' part='K7252' desc='12'' Trenching Bucket' ser='K7252-103' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: 'K7252-103')
+#177 p4 PDF Sandy AFS FSP500 ser=2446969 stk=2446969
+    Sandy Loose Attachments r407: status='' part='FSP500' desc='' ser='2446969' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Part' (hit c5: '2446969')
+#178 p4 PDF Sandy AFS RB1672 ser=2338112 stk=2338112
+    St. George Loose Attachments r205: status='On Hand' part='RB1672' desc='' ser='2338112' qty='' branch='St. George' sales='' cust='Trans from Sandy 6/3/2026' notes='' type='Single-Line Item' (hit c5: '2338112')
+#179 p4 PDF Sandy AFS PFL2042 ser=2451099 stk=2451099
+    Sandy Loose Attachments r467: status='On Hand' part='PFL2042' desc='' ser='2451099' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2451099')
+#180 p4 PDF Sandy AFS PFL2042 ser=2451100 stk=2451100
+    Sandy Loose Attachments r466: status='On Hand' part='PFL2042' desc='' ser='2451100' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2451100')
+    Sold Sheet  r1975: LX2620HSD | KBUBFAHRCS1M19051 | Sandy | Front Lot | VICTOR | JERRY HANSON - 17550 | Sold Not delivered | LA535 -E4142, BB1248-2394518, PFL2042-24 (hit c8: 'LA535 -E4142, BB1248-2394518, PFL2042-2451100')
+#182 p4 PDF Sandy AFS K7872A ser=2520926 stk=2520926
+    Sold Sheet  r1922: K7976-2520926 | 1.0 | Dave | Jasper plumbing (hit c1: 'K7976-2520926')
+#183 p4 PDF Sandy AFS ST01-2 ser=31570 stk=31570
+    Sandy Loose Attachments r7: status='On Hand' part='ST01-2' desc='Amulet Thumb Kit' ser='31570' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '31570')
+#185 p4 PDF Sandy AFS ST01-2 ser=31901 stk=31901
+    Sandy Loose Attachments r6: status='On Hand' part='ST01-2' desc='Amulet Thumb Kit' ser='31901' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '31901')
+#186 p4 PDF Sandy AFS ST01-2 ser=31900 stk=31900-STG
+    Sold Sheet  r1639: KUBOTA | SCL1000 | 10020.0 | 2021.0 | 31900.0 | 31900.0 | SOLD - VICTOR (hit c5: '31900.0')
+    Sold Sheet  r1639: KUBOTA | SCL1000 | 10020.0 | 2021.0 | 31900.0 | 31900.0 | SOLD - VICTOR (hit c6: '31900.0')
+    St. George Loose Attachments r4: status='On Hand' part='ST01-2' desc='Amulet Thumb Kit' ser='ST01-2-31900' qty='' branch='St. George' sales='' cust='' notes='' type='Unit' (hit c5: 'ST01-2-31900')
+#187 p4 PDF Sandy AFS FSP500 ser=2447024 stk=2447024
+    Sandy Loose Attachments r410: status='On Hand' part='FSP500' desc='' ser='2447024' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2447024')
+#188 p4 PDF Sandy AFS FSP500 ser=2447023 stk=2447023
+    Sandy Loose Attachments r409: status='On Hand' part='FSP500' desc='' ser='2447023' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2447023')
+#189 p4 PDF Sandy AFS FSP500 ser=2447022 stk=2447022
+    Sandy Loose Attachments r408: status='On Hand' part='FSP500' desc='' ser='2447022' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2447022')
+#191 p4 PDF Sandy AFS BB1254 ser=2505379 stk=2505379
+    St. George Loose Attachments r180: status='On Hand' part='BB1254' desc='' ser='2505379' qty='' branch='St. George' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '2505379')
+#193 p5 PDF Sandy AFS BS30 ser=2435086 stk=2435086
+    Sandy Loose Attachments r378: status='On Hand' part='BS30' desc='36" Bale Spears' ser='2435086' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2435086')
+#199 p5 PDF Springville AFS BS20 ser=2479384 stk=2479384
+    St. George Loose Attachments r168: status='Unclear - Date in Status Column' part='BS20' desc='' ser='2479384' qty='' branch='St. George' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '2479384')
+#200 p5 PDF Sandy AFS BB1248 ser=2378412 stk=2378412
+    Sandy Loose Attachments r514: status='On Hand' part='BB1248' desc='48" Box Scraper' ser='2378412' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2378412')
+#202 p5 PDF Sandy AFS RB0560 ser=2450045 stk=2450045
+    St. George Loose Attachments r189: status='On Hand' part='RB0560' desc='' ser='2450045' qty='' branch='St. George' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '2450045')
+#203 p5 PDF Sandy Sales Order AP-CPF1236 ser=1220971K stk=1220971K
+    Sold Sheet  r2097: CPFL 1236 | PALLETT FORKS  | 2026-10-28 00:00:00 | 30641.0 | CHRIS  | COMPLETE POOLS  | 1220971K | TRANSFERED FROM SANDY TO STG 10-29-26 (hit c7: '1220971K')
+    St. George Loose Attachments r158: status='On Hand' part='AP-CPF-1236' desc='' ser='1220971K' qty='1.0' branch='St. George' sales='' cust='Transfer to STG for SO- 3' notes='' type='Single-Line Item' (hit c5: '1220971K')
+#205 p5 PDF Sandy AFS RB0560 ser=2457324 stk=2457324
+    St. George Loose Attachments r192: status='On Hand' part='RB0560' desc='' ser='2457324' qty='' branch='St. George' sales='' cust='Trans from Sandy 6/3/2026' notes='' type='Single-Line Item' (hit c5: '2457324')
+#217 p5 PDF Sandy AFS PFL1242 ser=2449974 stk=2449974
+    St. George Loose Attachments r260: status='On Hand' part='PFL1242' desc='' ser='2449974' qty='' branch='St. George' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '2449974')
+#218 p5 PDF Sandy AFS PFL1242 ser=2449973 stk=2449973
+    St. George Loose Attachments r259: status='On Hand' part='PFL1242' desc='' ser='2449973' qty='' branch='St. George' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '2449973')
+#219 p5 PDF Sandy AFS PFL1242 ser=2449972 stk=2449972
+    St. George Loose Attachments r256: status='On Hand' part='PFL1242' desc='' ser='2449972' qty='' branch='St. George' sales='' cust='' notes='' type='Single-Line Item' (hit c5: '2449972')
+#222 p5 PDF Sandy AFS WB10 ser=2103667 stk=2103667
+    Sandy Loose Attachments r756: status='On Hand' part='WB10' desc='Weight Bucket' ser='2103667' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2103667')
+#223 p5 PDF Sandy AFS WB10 ser=2103666 stk=2103666
+    Sandy Loose Attachments r757: status='On Hand' part='WB10' desc='Weight Bucket' ser='2103666' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2103666')
+#227 p5 PDF Sandy AFS RB1672 ser=2475033 stk=2475033
+    Sandy Loose Attachments r421: status='On Hand' part='RB0560' desc='' ser='2475033' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2475033')
+#233 p5 PDF Sandy AFS 85219 ser=85219 stk=85219
+    Sandy Loose Attachments r774: status='On Hand' part='85219' desc='POLY CUTTING EDGE 6'' ser='' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Single-Line Item' (hit c3: '85219')
+#236 p5 PDF Sandy AFS QH16 ser=2019140 stk=2019140
+    Sandy Loose Attachments r399: status='On Hand' part='QH16' desc='' ser='2019140' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2019140')
+#237 p5 PDF Sandy AFS QH16 ser=2019141 stk=2019141
+    Sandy Loose Attachments r398: status='On Hand' part='QH16' desc='' ser='2019141' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2019141')
+#238 p5 PDF Sandy AFS QH16 ser=2019142 stk=2019142
+    Sandy Loose Attachments r397: status='' part='QH16' desc='' ser='2019142' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Part' (hit c5: '2019142')
+#261 p6 PDF Sandy AFS QH05 ser=2363989 stk=2363989
+    St. George Loose Attachments r173: status='On Hand' part='QH05' desc='' ser='2363989' qty='' branch='St. George' sales='' cust='transferred from sandy' notes='' type='Single-Line Item' (hit c5: '2363989')
+#262 p6 PDF Sandy AFS QH05 ser=2363996 stk=2363996
+    Sandy Loose Attachments r391: status='On Hand' part='QH05' desc='Quick Hitch' ser='2363996' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2363996')
+#263 p6 PDF Sandy AFS QH05 ser=2364000 stk=2364000
+    Sandy Loose Attachments r395: status='On Hand' part='QH05' desc='Quick Hitch' ser='2364000' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2364000')
+#264 p6 PDF Sandy AFS QH05 ser=2363998 stk=2363998
+    Sandy Loose Attachments r393: status='On Hand' part='QH05' desc='Quick Hitch' ser='2363998' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2363998')
+#265 p6 PDF Sandy AFS QH05 ser=2363997 stk=2363997
+    Sandy Loose Attachments r392: status='On Hand' part='QH05' desc='Quick Hitch' ser='2363997' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2363997')
+#266 p6 PDF Sandy AFS QH05 ser=2363999 stk=2363999
+    Sandy Loose Attachments r394: status='On Hand' part='QH05' desc='Quick Hitch' ser='2363999' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2363999')
+#267 p6 PDF Sandy AFS QH05 ser=2363995 stk=2363995
+    Sandy Loose Attachments r390: status='On Hand' part='QH05' desc='Quick Hitch' ser='2363995' qty='1.0' branch='Sandy' sales='' cust='' notes='' type='Unit' (hit c5: '2363995')
+#268 p6 PDF Sandy AFS QH05 ser=2363991 stk=2363991
+    St. George Loose Attachments r171: status='On Hand' part='QH05' desc='' ser='2363991' qty='' branch='St. George' sales='' cust='BX Quick Hitch' notes='' type='Single-Line Item' (hit c5: '2363991')
+#269 p6 PDF Sandy AFS QH05 ser=2363992 stk=2363992
+    St. George Loose Attachments r172: status='On Hand' part='QH05' desc='' ser='2363992' qty='' branch='St. George' sales='' cust='BX Quick Hitch' notes='' type='Single-Line Item' (hit c5: '2363992')
+#280 p6 PDF Sandy AFS RTVX2-SKLH-1 ser=A5KP1HDBKTG026174 stk=26174
+    St. George Equipment r98: status='On Hand' model='RTVX2-SKLH-1' owned='' ser='A5KP1HDBKTG026174' branch='St. George' loc='Yard' att='' sales='' cust='' notes='' type=''

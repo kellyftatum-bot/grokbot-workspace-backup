@@ -1,0 +1,1917 @@
+{
+  "moves": [
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 385,
+      "type": "Part",
+      "part": "RTA1250",
+      "desc": "2089730",
+      "serial": "2089730"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 388,
+      "type": "Single-Line Item",
+      "part": "RTA1258",
+      "desc": "2461657",
+      "serial": "2461657"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 389,
+      "type": "Part",
+      "part": "RTA1242",
+      "desc": "2543684",
+      "serial": "2543684"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 393,
+      "type": "Single-Line Item",
+      "part": "RCR1260",
+      "desc": "2373880",
+      "serial": "2373880"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 403,
+      "type": "Part",
+      "part": "QH16",
+      "desc": "2019142",
+      "serial": "2019142"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 406,
+      "type": "Part",
+      "part": "PD10",
+      "desc": "2252788",
+      "serial": "2252788"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 409,
+      "type": "Part",
+      "part": "PD15",
+      "desc": "2012102",
+      "serial": "2012102"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 412,
+      "type": "Single-Line Item",
+      "part": "FSP700",
+      "desc": "2067628",
+      "serial": "2067628"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 413,
+      "type": "Part",
+      "part": "FSP500",
+      "desc": "2446969",
+      "serial": "2446969"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 421,
+      "type": "Single-Line Item",
+      "part": "RB1660",
+      "desc": "2295553",
+      "serial": "2295553"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 465,
+      "type": "Single-Line Item",
+      "part": "done line",
+      "desc": "1210525K",
+      "serial": "1210525K"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 466,
+      "type": "Part",
+      "part": "PFL6448",
+      "desc": "2095071",
+      "serial": "2095071"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 489,
+      "type": "Part",
+      "part": "AP-CTR1036",
+      "desc": "1217086K",
+      "serial": "1217086K"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 521,
+      "type": "Single-Line Item",
+      "part": "BB1260",
+      "desc": "2394522",
+      "serial": "2394522"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 525,
+      "type": "Part",
+      "part": "BH92",
+      "desc": "C6231",
+      "serial": "C6231"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 555,
+      "type": "Single-Line Item",
+      "part": "BX2814A",
+      "desc": "22606529",
+      "serial": "22606529"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 615,
+      "type": "Single-Line Item",
+      "part": "L2236",
+      "desc": "H1241",
+      "serial": "H1241"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 616,
+      "type": "Part",
+      "part": "L2248",
+      "desc": "G6015",
+      "serial": "G6015"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 621,
+      "type": "Single-Line Item",
+      "part": "L2271",
+      "desc": "B0017",
+      "serial": "B0017"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 622,
+      "type": "Part",
+      "part": "L2290",
+      "desc": "A1585",
+      "serial": "A1585"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 624,
+      "type": "Part",
+      "part": "L2291",
+      "desc": "A4775",
+      "serial": "A4775"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 654,
+      "type": "Single-Line Item",
+      "part": "LA344",
+      "desc": "J4598",
+      "serial": "J4598"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 655,
+      "type": "Single-Line Item",
+      "part": "LA435",
+      "desc": "F4475",
+      "serial": "F4475"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 656,
+      "type": "Part",
+      "part": "LA526",
+      "desc": "H0689",
+      "serial": "H0689"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 659,
+      "type": "Part",
+      "part": "LA535",
+      "desc": "F2692",
+      "serial": "F2692"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 664,
+      "type": "Part",
+      "part": "LA545",
+      "desc": "B1526",
+      "serial": "B1526"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 672,
+      "type": "Single-Line Item",
+      "part": "LR1672",
+      "desc": "2455307",
+      "serial": "2455307"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 725,
+      "type": "Part",
+      "part": "V5008",
+      "desc": "246488",
+      "serial": "246488"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 727,
+      "type": "Single-Line Item",
+      "part": "V5060",
+      "desc": "246340",
+      "serial": "246340"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 755,
+      "type": "Single-Line Item",
+      "part": "AP-BB3096",
+      "desc": "1170542K",
+      "serial": "1170542K"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 757,
+      "type": "Single-Line Item",
+      "part": "AP-BR3501",
+      "desc": "1218901K",
+      "serial": "1218901K"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 758,
+      "type": "Single-Line Item",
+      "part": "AP-BR3504",
+      "desc": "1218922K",
+      "serial": "1218922K"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 759,
+      "type": "Single-Line Item",
+      "part": "R07P Breaker",
+      "desc": "07pa0589",
+      "serial": "07pa0589"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 51,
+      "type": "Single-Line Item",
+      "part": "K7910",
+      "desc": "1000stg",
+      "serial": "1000stg"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 52,
+      "type": "Single-Line Item",
+      "part": "K7910",
+      "desc": "1102",
+      "serial": "1102"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 53,
+      "type": "Single-Line Item",
+      "part": "K7910",
+      "desc": "1013",
+      "serial": "1013"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 54,
+      "type": "Single-Line Item",
+      "part": "K7910",
+      "desc": "1014",
+      "serial": "1014"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 55,
+      "type": "Single-Line Item",
+      "part": "K7910",
+      "desc": "1002",
+      "serial": "1002"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 57,
+      "type": "Single-Line Item",
+      "part": "K7870",
+      "desc": "2000STG",
+      "serial": "2000STG"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 58,
+      "type": "Single-Line Item",
+      "part": "K7870",
+      "desc": "2001STG",
+      "serial": "2001STG"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 59,
+      "type": "Single-Line Item",
+      "part": "K7870",
+      "desc": "2002STG",
+      "serial": "2002STG"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 60,
+      "type": "Single-Line Item",
+      "part": "K7870",
+      "desc": "2003STG",
+      "serial": "2003STG"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 62,
+      "type": "Single-Line Item",
+      "part": "K7872A",
+      "desc": "2494281",
+      "serial": "2494281"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 63,
+      "type": "Single-Line Item",
+      "part": "K7872A",
+      "desc": "2494282",
+      "serial": "2494282"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 64,
+      "type": "Single-Line Item",
+      "part": "K7872A",
+      "desc": "2494284",
+      "serial": "2494284"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 65,
+      "type": "Part",
+      "part": "K7872A",
+      "desc": "2494283",
+      "serial": "2494283"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 107,
+      "type": "Single-Line Item",
+      "part": "K7917A",
+      "desc": "2522127",
+      "serial": "2522127"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 108,
+      "type": "Single-Line Item",
+      "part": "K7917A",
+      "desc": "2522128",
+      "serial": "2522128"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 109,
+      "type": "Single-Line Item",
+      "part": "K7917A",
+      "desc": "2522130",
+      "serial": "2522130"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 110,
+      "type": "Single-Line Item",
+      "part": "K7917A",
+      "desc": "2522129",
+      "serial": "2522129"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 113,
+      "type": "Single-Line Item",
+      "part": "K7919A",
+      "desc": "2522195",
+      "serial": "2522195"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 114,
+      "type": "Part",
+      "part": "K7919A",
+      "desc": "2522196",
+      "serial": "2522196"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 116,
+      "type": "Single-Line Item",
+      "part": "K7920A",
+      "desc": "2520824",
+      "serial": "2520824"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 117,
+      "type": "Part",
+      "part": "K7920A",
+      "desc": "2520823",
+      "serial": "2520823"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 119,
+      "type": "Single-Line Item",
+      "part": "K7921A",
+      "desc": "2522215",
+      "serial": "2522215"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 120,
+      "type": "Single-Line Item",
+      "part": "K7921A",
+      "desc": "2522220",
+      "serial": "2522220"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 142,
+      "type": "Part",
+      "part": "K7428A",
+      "desc": "2522371",
+      "serial": "2522371"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 159,
+      "type": "Single-Line Item",
+      "part": "AP-CPF1242",
+      "desc": "1189587K",
+      "serial": "1189587K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 160,
+      "type": "Single-Line Item",
+      "part": "AP-CPF1242",
+      "desc": "1189588K",
+      "serial": "1189588K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 161,
+      "type": "Single-Line Item",
+      "part": "AP-CPF-1236",
+      "desc": "1220971K",
+      "serial": "1220971K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 168,
+      "type": "Single-Line Item",
+      "part": "LA1065A",
+      "desc": "G1496",
+      "serial": "G1496"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 171,
+      "type": "Single-Line Item",
+      "part": "BS20",
+      "desc": "2479384",
+      "serial": "2479384"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 172,
+      "type": "Single-Line Item",
+      "part": "BS30",
+      "desc": "2487368",
+      "serial": "2487368"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 173,
+      "type": "Single-Line Item",
+      "part": "BS30",
+      "desc": "2435178",
+      "serial": "2435178"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 174,
+      "type": "Single-Line Item",
+      "part": "QH05",
+      "desc": "2363991",
+      "serial": "2363991"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 175,
+      "type": "Single-Line Item",
+      "part": "QH05",
+      "desc": "2363992",
+      "serial": "2363992"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 176,
+      "type": "Single-Line Item",
+      "part": "QH05",
+      "desc": "2363989",
+      "serial": "2363989"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 177,
+      "type": "Single-Line Item",
+      "part": "QH16",
+      "desc": "2019143",
+      "serial": "2019143"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 179,
+      "type": "Single-Line Item",
+      "part": "BB1248",
+      "desc": "2478347",
+      "serial": "2478347"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 180,
+      "type": "Single-Line Item",
+      "part": "BB1248",
+      "desc": "2478346",
+      "serial": "2478346"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 181,
+      "type": "Single-Line Item",
+      "part": "BB1248",
+      "desc": "2378486",
+      "serial": "2378486"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 182,
+      "type": "Single-Line Item",
+      "part": "BB1254",
+      "desc": "2505378",
+      "serial": "2505378"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 183,
+      "type": "Single-Line Item",
+      "part": "BB1254",
+      "desc": "2505379",
+      "serial": "2505379"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 184,
+      "type": "Single-Line Item",
+      "part": "BB1260",
+      "desc": "2394519",
+      "serial": "2394519"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 185,
+      "type": "Single-Line Item",
+      "part": "BB1260",
+      "desc": "2456061",
+      "serial": "2456061"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 186,
+      "type": "Single-Line Item",
+      "part": "BB1260",
+      "desc": "2456062",
+      "serial": "2456062"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 187,
+      "type": "Single-Line Item",
+      "part": "BB1260",
+      "desc": "2032134",
+      "serial": "2032134"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 188,
+      "type": "Single-Line Item",
+      "part": "BB1266",
+      "desc": "2489261",
+      "serial": "2489261"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 189,
+      "type": "Single-Line Item",
+      "part": "BB1266",
+      "desc": "2489262",
+      "serial": "2489262"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 190,
+      "type": "Single-Line Item",
+      "part": "RB0548",
+      "desc": "2553014",
+      "serial": "2553014"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 191,
+      "type": "Single-Line Item",
+      "part": "RB0548",
+      "desc": "2553013",
+      "serial": "2553013"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 192,
+      "type": "Single-Line Item",
+      "part": "RB0560",
+      "desc": "2450045",
+      "serial": "2450045"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 193,
+      "type": "Single-Line Item",
+      "part": "RB0560",
+      "desc": "2514491",
+      "serial": "2514491"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 194,
+      "type": "Single-Line Item",
+      "part": "RB0560",
+      "desc": "2514492",
+      "serial": "2514492"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 195,
+      "type": "Single-Line Item",
+      "part": "RB0560",
+      "desc": "2457324",
+      "serial": "2457324"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 196,
+      "type": "Single-Line Item",
+      "part": "BB2572",
+      "desc": "2487292",
+      "serial": "2487292"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 197,
+      "type": "Single-Line Item",
+      "part": "GS0548",
+      "desc": "2531934",
+      "serial": "2531934"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 198,
+      "type": "Single-Line Item",
+      "part": "GS0548",
+      "desc": "2531935",
+      "serial": "2531935"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 199,
+      "type": "Single-Line Item",
+      "part": "STB1596",
+      "desc": "2516676",
+      "serial": "2516676"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 200,
+      "type": "Single-Line Item",
+      "part": "sA10",
+      "desc": "2497299",
+      "serial": "2497299"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 201,
+      "type": "Single-Line Item",
+      "part": "SA10",
+      "desc": "2438595",
+      "serial": "2438595"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 202,
+      "type": "Part",
+      "part": "RCR1248",
+      "desc": "2379185",
+      "serial": "2379185"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 204,
+      "type": "Single-Line Item",
+      "part": "RCR1260",
+      "desc": "2373843",
+      "serial": "2373843"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 205,
+      "type": "Single-Line Item",
+      "part": "RCR1272",
+      "desc": "2224368",
+      "serial": "2224368"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 206,
+      "type": "Single-Line Item",
+      "part": "RGR1274",
+      "desc": "2553927",
+      "serial": "2553927"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 207,
+      "type": "Single-Line Item",
+      "part": "RTA1258",
+      "desc": "2461665",
+      "serial": "2461665"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 208,
+      "type": "Single-Line Item",
+      "part": "RB1672",
+      "desc": "2338112",
+      "serial": "2338112"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 209,
+      "type": "Single-Line Item",
+      "part": "RB2684",
+      "desc": "2552464",
+      "serial": "2552464"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 210,
+      "type": "Single-Line Item",
+      "part": "RB2684",
+      "desc": "2552463",
+      "serial": "2552463"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 214,
+      "type": "Single-Line Item",
+      "part": "PD10-09",
+      "desc": "2514327",
+      "serial": "2514327"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 215,
+      "type": "Single-Line Item",
+      "part": "PD10-09",
+      "desc": "2514328",
+      "serial": "2514328"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 216,
+      "type": "Single-Line Item",
+      "part": "PD15",
+      "desc": "2489898",
+      "serial": "2489898"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 217,
+      "type": "Single-Line Item",
+      "part": "PD15",
+      "desc": "2489899",
+      "serial": "2489899"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 218,
+      "type": "Single-Line Item",
+      "part": "PD15",
+      "desc": "2011747",
+      "serial": "2011747"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 219,
+      "type": "Single-Line Item",
+      "part": "HD25",
+      "desc": "2505177",
+      "serial": "2505177"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 220,
+      "type": "Single-Line Item",
+      "part": "BH70",
+      "desc": "B5709",
+      "serial": "B5709"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 221,
+      "type": "Single-Line Item",
+      "part": "BH77",
+      "desc": "G0473",
+      "serial": "G0473"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 222,
+      "type": "Single-Line Item",
+      "part": "BH77",
+      "desc": "F8991",
+      "serial": "F8991"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 223,
+      "type": "Single-Line Item",
+      "part": "BH77",
+      "desc": "G0447",
+      "serial": "G0447"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 224,
+      "type": "Single-Line Item",
+      "part": "BH92",
+      "desc": "C6077",
+      "serial": "C6077"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 225,
+      "type": "Single-Line Item",
+      "part": "BH92",
+      "desc": "C5185",
+      "serial": "C5185"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 229,
+      "type": "Single-Line Item",
+      "part": "AP-HD80LC",
+      "desc": "2382276",
+      "serial": "2382276"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 230,
+      "type": "Single-Line Item",
+      "part": "AP-HD80LC",
+      "desc": "2382273",
+      "serial": "2382273"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 231,
+      "type": "Single-Line Item",
+      "part": "AP-HD80LC",
+      "desc": "2382271",
+      "serial": "2382271"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 232,
+      "type": "Single-Line Item",
+      "part": "AP-HD80LC",
+      "desc": "2382275",
+      "serial": "2382275"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 233,
+      "type": "Single-Line Item",
+      "part": "AP-HD80LC",
+      "desc": "2382274",
+      "serial": "2382274"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 234,
+      "type": "Single-Line Item",
+      "part": "AP-HD80LC",
+      "desc": "2382272",
+      "serial": "2382272"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 236,
+      "type": "Part",
+      "part": "AP-HD80LC",
+      "desc": "23811039",
+      "serial": "23811039"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 237,
+      "type": "Part",
+      "part": "AP-HD80LC",
+      "desc": "2381038",
+      "serial": "2381038"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 239,
+      "type": "Single-Line Item",
+      "part": "AP-HD80LC",
+      "desc": "2381051",
+      "serial": "2381051"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 240,
+      "type": "Single-Line Item",
+      "part": "AP-HD80LC",
+      "desc": "2381039",
+      "serial": "2381039"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 241,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2396788",
+      "serial": "2396788"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 242,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2396790",
+      "serial": "2396790"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 243,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2396651",
+      "serial": "2396651"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 244,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2495541",
+      "serial": "2495541"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 245,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2396787",
+      "serial": "2396787"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 246,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2396789",
+      "serial": "2396789"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 247,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2396652",
+      "serial": "2396652"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 248,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2495542",
+      "serial": "2495542"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 249,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2396934",
+      "serial": "2396934"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 250,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2396933",
+      "serial": "2396933"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 251,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2398588",
+      "serial": "2398588"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 252,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2398595",
+      "serial": "2398595"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 253,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2398596",
+      "serial": "2398596"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 254,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2441834",
+      "serial": "2441834"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 255,
+      "type": "Single-Line Item",
+      "part": "AP-HD74LC",
+      "desc": "2441833",
+      "serial": "2441833"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 256,
+      "type": "Part",
+      "part": "AP-HD74LC",
+      "desc": "2441832",
+      "serial": "2441832"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 259,
+      "type": "Part",
+      "part": "AP-HD74LLC",
+      "desc": "2380371",
+      "serial": "2380371"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 261,
+      "type": "Single-Line Item",
+      "part": "AP-68LC",
+      "desc": "2529951",
+      "serial": "2529951"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 262,
+      "type": "Single-Line Item",
+      "part": "AP-68LC",
+      "desc": "2529952",
+      "serial": "2529952"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 263,
+      "type": "Single-Line Item",
+      "part": "AP-HD68LC",
+      "desc": "2381597",
+      "serial": "2381597"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 264,
+      "type": "Part",
+      "part": "AP-HD68LC",
+      "desc": "2397470",
+      "serial": "2397470"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 266,
+      "type": "Single-Line Item",
+      "part": "AP-HD68LC",
+      "desc": "2460092",
+      "serial": "2460092"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 267,
+      "type": "Single-Line Item",
+      "part": "AP-HD68LC",
+      "desc": "2460091",
+      "serial": "2460091"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 271,
+      "type": "Single-Line Item",
+      "part": "PFL1242",
+      "desc": "2515434",
+      "serial": "2515434"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 272,
+      "type": "Single-Line Item",
+      "part": "PFL1242",
+      "desc": "2515433",
+      "serial": "2515433"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 273,
+      "type": "Single-Line Item",
+      "part": "PFL1242",
+      "desc": "2515435",
+      "serial": "2515435"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 274,
+      "type": "Single-Line Item",
+      "part": "PFL1242",
+      "desc": "2474616",
+      "serial": "2474616"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 275,
+      "type": "Single-Line Item",
+      "part": "PFL1242",
+      "desc": "2449972",
+      "serial": "2449972"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 276,
+      "type": "Single-Line Item",
+      "part": "PFL1242",
+      "desc": "2474617",
+      "serial": "2474617"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 277,
+      "type": "Single-Line Item",
+      "part": "PFL1242",
+      "desc": "2474618",
+      "serial": "2474618"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 278,
+      "type": "Single-Line Item",
+      "part": "PFL1242",
+      "desc": "2449973",
+      "serial": "2449973"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 279,
+      "type": "Single-Line Item",
+      "part": "PFL1242",
+      "desc": "2449974",
+      "serial": "2449974"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 280,
+      "type": "Single-Line Item",
+      "part": "PFL2042",
+      "desc": "2455268",
+      "serial": "2455268"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 281,
+      "type": "Single-Line Item",
+      "part": "PFL2042",
+      "desc": "2455269",
+      "serial": "2455269"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 282,
+      "type": "Single-Line Item",
+      "part": "PFL3048",
+      "desc": "2450076",
+      "serial": "2450076"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 283,
+      "type": "Single-Line Item",
+      "part": "PFL3048",
+      "desc": "2450077",
+      "serial": "2450077"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 284,
+      "type": "Single-Line Item",
+      "part": "PFL3048",
+      "desc": "2450078",
+      "serial": "2450078"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 285,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1190638K",
+      "serial": "1190638K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 286,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1190640K",
+      "serial": "1190640K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 287,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1190656K",
+      "serial": "1190656K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 288,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1190657K",
+      "serial": "1190657K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 289,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1190658K",
+      "serial": "1190658K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 290,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1190639K",
+      "serial": "1190639K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 291,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1189547K",
+      "serial": "1189547K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 292,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1189546K",
+      "serial": "1189546K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 293,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201700K",
+      "serial": "1201700K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 294,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201701K",
+      "serial": "1201701K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 295,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201702K",
+      "serial": "1201702K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 296,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201697K",
+      "serial": "1201697K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 297,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201698K",
+      "serial": "1201698K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 298,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201699K",
+      "serial": "1201699K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 299,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201688K",
+      "serial": "1201688K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 300,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201689K",
+      "serial": "1201689K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 301,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201690K",
+      "serial": "1201690K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 302,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201577K",
+      "serial": "1201577K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 303,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201578K",
+      "serial": "1201578K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 304,
+      "type": "Single-Line Item",
+      "part": "AP-PFL4648",
+      "desc": "1201579K",
+      "serial": "1201579K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 305,
+      "type": "Single-Line Item",
+      "part": "AP-SC6072",
+      "desc": "1208409K",
+      "serial": "1208409K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 307,
+      "type": "Single-Line Item",
+      "part": "AP-SRB1572",
+      "desc": "1140541K",
+      "serial": "1140541K"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 308,
+      "type": "Single-Line Item",
+      "part": "AP-SRB1572",
+      "desc": "1140542K",
+      "serial": "1140542K"
+    }
+  ],
+  "clears": [
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 386,
+      "type": "Unit",
+      "part": "RTA1250",
+      "desc": "2089730",
+      "serial_existing": "2451938"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 387,
+      "type": "Unit",
+      "part": "RTA1250",
+      "desc": "2089730",
+      "serial_existing": "2451794"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 390,
+      "type": "Unit",
+      "part": "RTA1242",
+      "desc": "2543684",
+      "serial_existing": "2543681"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 404,
+      "type": "Unit",
+      "part": "QH16",
+      "desc": "2019142",
+      "serial_existing": "2019141"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 405,
+      "type": "Unit",
+      "part": "QH16",
+      "desc": "2019142",
+      "serial_existing": "2019140"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 407,
+      "type": "Unit",
+      "part": "PD10",
+      "desc": "2252788",
+      "serial_existing": "2252787"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 410,
+      "type": "Unit",
+      "part": "PD15",
+      "desc": "2012102",
+      "serial_existing": "2012101"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 414,
+      "type": "Unit",
+      "part": "FSP500",
+      "desc": "2446969",
+      "serial_existing": "2447022"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 415,
+      "type": "Unit",
+      "part": "FSP500",
+      "desc": "2446969",
+      "serial_existing": "2447023"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 416,
+      "type": "Unit",
+      "part": "FSP500",
+      "desc": "2446969",
+      "serial_existing": "2447024"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 467,
+      "type": "Unit",
+      "part": "PFL6448",
+      "desc": "2095071",
+      "serial_existing": "2095072"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 468,
+      "type": "Unit",
+      "part": "PFL6448",
+      "desc": "2095071",
+      "serial_existing": "2186592"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 490,
+      "type": "Unit",
+      "part": "AP-CTR1036",
+      "desc": "1217086K",
+      "serial_existing": "1217081K"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 491,
+      "type": "Unit",
+      "part": "AP-CTR1036",
+      "desc": "1217086K",
+      "serial_existing": "1217078K"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 526,
+      "type": "Unit",
+      "part": "BH92",
+      "desc": "C6231",
+      "serial_existing": "C6240"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 617,
+      "type": "Unit",
+      "part": "L2248",
+      "desc": "G6015",
+      "serial_existing": "H0562"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 618,
+      "type": "Unit",
+      "part": "L2248",
+      "desc": "G6015",
+      "serial_existing": "H0557"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 619,
+      "type": "Unit",
+      "part": "L2248",
+      "desc": "G6015",
+      "serial_existing": "H1475"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 620,
+      "type": "Unit",
+      "part": "L2248",
+      "desc": "G6015",
+      "serial_existing": "H1474"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 623,
+      "type": "Unit",
+      "part": "L2290",
+      "desc": "A1585",
+      "serial_existing": "A1584"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 625,
+      "type": "Unit",
+      "part": "L2291",
+      "desc": "A4775",
+      "serial_existing": "A4776"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 626,
+      "type": "Unit",
+      "part": "L2291",
+      "desc": "A4775",
+      "serial_existing": "A4453"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 627,
+      "type": "Unit",
+      "part": "L2291",
+      "desc": "A4775",
+      "serial_existing": "A4454"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 628,
+      "type": "Unit",
+      "part": "L2291",
+      "desc": "A4775",
+      "serial_existing": "A4455"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 629,
+      "type": "Unit",
+      "part": "L2291",
+      "desc": "A4775",
+      "serial_existing": "A4456"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 630,
+      "type": "Unit",
+      "part": "L2291",
+      "desc": "A4775",
+      "serial_existing": "A4946"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 657,
+      "type": "Unit",
+      "part": "LA526",
+      "desc": "H0689",
+      "serial_existing": "H3340"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 658,
+      "type": "Unit",
+      "part": "LA526",
+      "desc": "H0689",
+      "serial_existing": "H3377"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 660,
+      "type": "Unit",
+      "part": "LA535",
+      "desc": "F2692",
+      "serial_existing": "F2976"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 661,
+      "type": "Unit",
+      "part": "LA535",
+      "desc": "F2692",
+      "serial_existing": "F2638"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 662,
+      "type": "Unit",
+      "part": "LA535",
+      "desc": "F2692",
+      "serial_existing": "F3373"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 663,
+      "type": "Unit",
+      "part": "LA535",
+      "desc": "F2692",
+      "serial_existing": "F3378"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 665,
+      "type": "Unit",
+      "part": "LA545",
+      "desc": "B1526",
+      "serial_existing": "B1561"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 726,
+      "type": "Unit",
+      "part": "V5008",
+      "desc": "246488",
+      "serial_existing": "246487"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 66,
+      "type": "Unit",
+      "part": "K7872A",
+      "desc": "2494283",
+      "serial_existing": "K7872A-2494075"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 67,
+      "type": "Unit",
+      "part": "K7872A",
+      "desc": "2494283",
+      "serial_existing": "K7872A-2494073"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 68,
+      "type": "Unit",
+      "part": "K7872A",
+      "desc": "2494283",
+      "serial_existing": "K7872A-2494074"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 115,
+      "type": "Unit",
+      "part": "K7919A",
+      "desc": "2522196",
+      "serial_existing": "K7920A 30\" Trenching Bucket"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 118,
+      "type": "Unit",
+      "part": "K7920A",
+      "desc": "2520823",
+      "serial_existing": "K7921A 36\" Trenching Bucket"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 143,
+      "type": "Unit",
+      "part": "K7428A",
+      "desc": "2522371",
+      "serial_existing": "K7426-2000"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 203,
+      "type": "Unit",
+      "part": "RCR1248",
+      "desc": "2379185",
+      "serial_existing": "2379186"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 260,
+      "type": "Unit",
+      "part": "AP-HD74LLC",
+      "desc": "2380371",
+      "serial_existing": "68\" Heavy Duty Large Capacity Bucket"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 265,
+      "type": "Unit",
+      "part": "AP-HD68LC",
+      "desc": "2397470",
+      "serial_existing": "2394502"
+    }
+  ],
+  "splits": [
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 492,
+      "type": "Single-Line Item",
+      "part": "Erskine",
+      "desc": "8' Snowpush Utility SN:1175229",
+      "serial": "1175229",
+      "newdesc": "8' Snowpush Utility"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 574,
+      "type": "Single-Line Item",
+      "part": "F2535D",
+      "desc": "blower: 22102737",
+      "serial": "22102737",
+      "newdesc": "blower"
+    },
+    {
+      "tab": "Sandy Loose Attachments",
+      "row": 762,
+      "type": "Single-Line Item",
+      "part": "32200",
+      "desc": "Spreader 250709301472",
+      "serial": "250709301472",
+      "newdesc": "Spreader"
+    },
+    {
+      "tab": "Springville Loose Attachments",
+      "row": 210,
+      "type": "Single-Line Item",
+      "part": "BT2416",
+      "desc": "16\" BUCKET SN:B3082",
+      "serial": "B3082",
+      "newdesc": "16\" BUCKET"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 12,
+      "type": "Single-Line Item",
+      "part": "BT1952",
+      "desc": "16\" Backhoe Bucket sn: 1001",
+      "serial": "1001",
+      "newdesc": "16\" Backhoe Bucket"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 169,
+      "type": "Single-Line Item",
+      "part": "AMXR6896",
+      "desc": "WGID#-22997 TIRES",
+      "serial": "22997",
+      "newdesc": "TIRES"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 170,
+      "type": "Single-Line Item",
+      "part": "AMXR6897",
+      "desc": "WGID#-22998 TIRES",
+      "serial": "22998",
+      "newdesc": "TIRES"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 178,
+      "type": "Single-Line Item",
+      "part": "QH20",
+      "desc": "2430054 Cat II QA",
+      "serial": "2430054",
+      "newdesc": "Cat II QA"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 235,
+      "type": "Part",
+      "part": "AP-HD80LC",
+      "desc": "80\" Bucket sn 2166288",
+      "serial": "2166288",
+      "newdesc": "80\" Bucket"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 306,
+      "type": "Single-Line Item",
+      "part": "AP-SRB1574",
+      "desc": "1139758K Rock Bucket",
+      "serial": "1139758K",
+      "newdesc": "Rock Bucket"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 310,
+      "type": "Single-Line Item",
+      "part": "SB60",
+      "desc": "60\" SNOW BLOWER SN:40949",
+      "serial": "40949",
+      "newdesc": "60\" SNOW BLOWER"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 311,
+      "type": "Single-Line Item",
+      "part": "AP-TH35",
+      "desc": "Tilt Hitch sn 1213172K",
+      "serial": "1213172K",
+      "newdesc": "Tilt Hitch"
+    },
+    {
+      "tab": "St. George Loose Attachments",
+      "row": 313,
+      "type": "Single-Line Item",
+      "part": "B2372",
+      "desc": "WGID 24151",
+      "serial": "24151",
+      "newdesc": ""
+    }
+  ]
+}

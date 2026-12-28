@@ -1,0 +1,984 @@
+action,branch,vendor,type,model,order,qty,row_before,row_after,status_before,status_after,est_before,est_after,detail
+updated,Sandy,Kubota,Machine,B2301HSD-1,1001108763,1.0,4,4,Order Received,Order Received,,2027-04-05,Est: '' -> '2027-04-05'
+added,Sandy,Kubota,Machine,B2301HSD-1,1001558638,1,,5,,Order Received,,,"new line from Kubota file row 1005, line 000011"
+updated,Sandy,Kubota,Machine,B2601HSD-1,1001262585,1.0,5,6,Order Received,Order Received,,2027-03-08,Est: '' -> '2027-03-08'
+unchanged,Sandy,Kubota,Machine,BX2190V,1001479979,1.0,6,7,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2190V,1001479980,1.0,7,8,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2190V,1001479981,1.0,8,9,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2190V,1001479982,1.0,9,10,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2390SLB-R,1001479996,1.0,10,11,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2390SLB-R,1001479997,1.0,11,12,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2390SLB-R,1001479998,1.0,12,13,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2390SLB-R,1001479999,1.0,13,14,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2390V,1001479983,1.0,14,15,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2390V,1001479984,1.0,15,16,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2390V,1001479985,1.0,16,17,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2390V,1001479986,1.0,17,18,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2680V-1,1001479987,1.0,18,19,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2680V-1,1001479988,1.0,19,20,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2680V-1,1001479989,1.0,20,21,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2680V-1,1001479990,1.0,21,22,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2690SLB-R,1001480000,1.0,22,23,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2690SLB-R,1001480001,1.0,23,24,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2690SLB-R,1001480002,1.0,24,25,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2690SLB-R,1001480003,1.0,25,26,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2690V,1001479992,1.0,26,27,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2690V,1001479993,1.0,27,28,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2690V,1001479994,1.0,28,29,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,BX2690V,1001479995,1.0,29,30,Order Received,Order Received,,,
+updated,Sandy,Kubota,Machine,K008-5,1001327717,1.0,30,31,Order Received,Order Received,,2027-01-18,Est: '' -> '2027-01-18'
+added,Sandy,Kubota,Machine,KX018-5R1,1001550963,1,,32,,Order Received,,,"new line from Kubota file row 980, line 000011"
+added,Sandy,Kubota,Machine,KX018-5R1,1001550964,1,,33,,Order Received,,,"new line from Kubota file row 982, line 000011"
+added,Sandy,Kubota,Machine,KX018-5R1,1001550965,1,,34,,Order Received,,,"new line from Kubota file row 984, line 000011"
+updated,Sandy,Kubota,Machine,KX030-4R2,1000851310,1.0,31,35,Order Received,Order Received,,2027-02-01,Est: '' -> '2027-02-01'
+updated,Sandy,Kubota,Machine,KX040-5R1A,1001358811,1.0,32,36,Order Received,Order Received,,2027-01-18,Est: '' -> '2027-01-18'
+updated,Sandy,Kubota,Machine,KX040-5R3A,1001327719,1.0,33,37,Pending Shipment,Invoiced,2026-12-02,2026-12-23,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-02' -> '2026-12-23'; shipment date 2026-12-22
+updated,Sandy,Kubota,Machine,KX057-5R3AP,1001358809,1.0,34,38,Order Received,Order Received,2027-01-22,2027-02-15,Est: '2027-01-22' -> '2027-02-15'
+updated,Sandy,Kubota,Machine,KX057-5R3AP,1001358810,1.0,35,39,Order Received,Order Received,2027-01-29,2027-03-08,Est: '2027-01-29' -> '2027-03-08'
+added,Sandy,Kubota,Machine,L2502HST-1,1001558650,1,,40,,Order Received,,,"new line from Kubota file row 1025, line 000011"
+unchanged,Sandy,Kubota,Machine,L3302HST-1,1001262587,1.0,36,41,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,L3770DLXC,1000757740,1.0,37,42,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Machine,L3770DLXC,1000757742,1.0,38,43,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Machine,L3902HST-1,1001262589,1.0,39,44,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+updated,Sandy,Kubota,Machine,L3970PRMC,1000989005,1.0,40,45,Order Received,Order Received,2027-02-08,2027-01-06,Est: '2027-02-08' -> '2027-01-06'
+unchanged,Sandy,Kubota,Machine,L4470PRMC-CWP,1001108766,1.0,41,46,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Machine,L4802HST,1001262591,1.0,42,47,Order Received,Order Received,,,
+added,Sandy,Kubota,Machine,L4802HST,1001558648,1,,48,,Order Received,,,"new line from Kubota file row 1020, line 000011"
+updated,Sandy,Kubota,Machine,L5070PRMC,1001358887,1.0,43,49,Order Received,Order Received,2027-03-08,2027-01-06,Est: '2027-03-08' -> '2027-01-06'
+unchanged,Sandy,Kubota,Machine,L6070PRMC-CWP,1000757729,1.0,44,50,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,L6070PRMC-CWP,1000757730,1.0,45,51,Order Received,Order Received,,,
+added,Sandy,Kubota,Machine,LX2620HSD,1001558642,1,,52,,Order Received,,,"new line from Kubota file row 1010, line 000011"
+added,Sandy,Kubota,Machine,LX2620HSD,1001558643,1,,53,,Order Received,,,"new line from Kubota file row 1015, line 000011"
+unchanged,Sandy,Kubota,Machine,LX3520HSD,1001510564,1.0,46,54,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,LX4020HSD,1001346738,1.0,47,55,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Machine,M5-111HDC12-1,1001510561,1.0,48,56,Order Received,Order Received,,,
+updated,Sandy,Kubota,Machine,M62,1001394481,1.0,49,57,Order Received,Production Started,2026-12-04,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-04' -> ''
+updated,Sandy,Kubota,Machine,MX4900HST,1001358888,1.0,50,58,Order Received,Order Received,2027-04-05,2027-01-08,Est: '2027-04-05' -> '2027-01-08'
+updated,Sandy,Kubota,Machine,MX4900HSTC,1001358889,1.0,51,59,Order Received,Order Received,2027-03-08,2027-01-18,Est: '2027-03-08' -> '2027-01-18'
+updated,Sandy,Kubota,Machine,MX5400HST,1001510562,1.0,52,60,Order Received,Order Received,2027-03-08,,Est: '2027-03-08' -> ''
+unchanged,Sandy,Kubota,Machine,R640R43,1000849557,1.0,53,61,Order Received,Order Received,,,
+updated,Sandy,Kubota,Machine,RTV520-H,1001346733,1.0,54,62,Order Received,Order Received,2027-01-27,2027-01-29,Est: '2027-01-27' -> '2027-01-29'
+added,Sandy,Kubota,Machine,RTV520-H,1001558651,1,,63,,Order Received,,,"new line from Kubota file row 1028, line 000011"
+added,Sandy,Kubota,Machine,RTV520-H,1001558652,1,,64,,Order Received,,,"new line from Kubota file row 1029, line 000011"
+unchanged,Sandy,Kubota,Machine,RTVX2-SKLH-1,1001358890,1.0,55,65,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,RTVX2-SKLH-1,1001358891,1.0,56,66,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,RTVX2-SKLH-1,1001358892,1.0,57,67,Order Received,Order Received,,,
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262100,1.0,58,68,Pending Shipment,Invoiced,2026-11-25,2026-12-18,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-11-25' -> '2026-12-18'; shipment date 2026-12-15
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262101,1.0,59,69,Pending Shipment,Invoiced,2026-11-25,2026-12-18,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-11-25' -> '2026-12-18'; shipment date 2026-12-22
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262102,1.0,60,70,Pending Shipment,Invoiced,2026-11-25,2026-12-18,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-11-25' -> '2026-12-18'; shipment date 2026-12-11
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262103,1.0,61,71,Pending Shipment,Invoiced,2026-11-25,2026-12-18,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-11-25' -> '2026-12-18'; shipment date 2026-12-14
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262104,1.0,62,72,Pending Shipment,Invoiced,2026-11-30,2026-12-21,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-11-30' -> '2026-12-21'; shipment date 2026-12-14
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262105,1.0,63,73,Pending Shipment,Invoiced,2026-11-30,2026-12-21,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-11-30' -> '2026-12-21'; shipment date 2026-12-16
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262106,1.0,64,74,Pending Shipment,Invoiced,2026-12-02,2026-12-23,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-02' -> '2026-12-23'; shipment date 2026-12-22
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262107,1.0,65,75,Pending Shipment,Invoiced,2026-12-02,2026-12-23,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-02' -> '2026-12-23'; shipment date 2026-12-22
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262108,1.0,66,76,Pending Shipment,Invoiced,2026-12-02,2026-12-23,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-02' -> '2026-12-23'; shipment date 2026-12-21
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262109,1.0,67,77,Pending Shipment,Invoiced,2026-12-04,2026-12-29,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-04' -> '2026-12-29'; shipment date 2026-12-21
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262110,1.0,68,78,Pending Shipment,Invoiced,2026-12-04,2026-12-29,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-04' -> '2026-12-29'; shipment date 2026-12-21
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262112,1.0,69,79,Pending Shipment,Invoiced,2026-12-07,2026-12-30,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-07' -> '2026-12-30'; shipment date 2026-12-18
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262114,1.0,70,80,Pending Shipment,Invoiced,2026-12-07,2026-12-30,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-07' -> '2026-12-30'; shipment date 2026-12-18
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262115,1.0,71,81,Pending Shipment,Invoiced,2026-12-07,2026-12-30,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-07' -> '2026-12-30'; shipment date 2026-12-18
+updated,Sandy,Kubota,Machine,RTVX2C-SKLH-1,1001262116,1.0,72,82,Pending Shipment,Invoiced,2026-12-07,2026-12-30,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-07' -> '2026-12-30'; shipment date 2026-12-18
+unchanged,Sandy,Kubota,Machine,RTVX2L-SKLH-1,1001346728,1.0,73,83,Order Received,Order Received,2027-01-15 00:00:00,2027-01-15 00:00:00,
+unchanged,Sandy,Kubota,Machine,RTVX2L-SKLH-1,1001346729,1.0,74,84,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,Sandy,Kubota,Machine,RTVX2L-SKLH-1,1001346730,1.0,75,85,Order Received,Order Received,2027-01-29 00:00:00,2027-01-29 00:00:00,
+updated,Sandy,Kubota,Machine,RTVX2L-SKLH-1,1001346731,1.0,76,86,Order Received,Order Received,,2027-02-05,Est: '' -> '2027-02-05'
+not in new file - left unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1000806375,1.0,77,87,Order Received,Order Received,,,Order/model not on the 2026-12-23 list; row kept as is
+not in new file - left unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1000806376,1.0,78,88,Order Received,Order Received,,,Order/model not on the 2026-12-23 list; row kept as is
+not in new file - left unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1000806378,1.0,79,89,Order Received,Order Received,,,Order/model not on the 2026-12-23 list; row kept as is
+not in new file - left unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1000806379,1.0,80,90,Order Received,Order Received,,,Order/model not on the 2026-12-23 list; row kept as is
+not in new file - left unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1000806380,1.0,81,91,Order Received,Order Received,,,Order/model not on the 2026-12-23 list; row kept as is
+not in new file - left unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1000806381,1.0,82,92,Order Received,Order Received,,,Order/model not on the 2026-12-23 list; row kept as is
+not in new file - left unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1000806382,1.0,83,93,Order Received,Order Received,,,Order/model not on the 2026-12-23 list; row kept as is
+not in new file - left unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1000806384,1.0,84,94,Order Received,Order Received,,,Order/model not on the 2026-12-23 list; row kept as is
+not in new file - left unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1000806385,1.0,85,95,Order Received,Order Received,,,Order/model not on the 2026-12-23 list; row kept as is
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001520544,1.0,86,96,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001520545,1.0,87,97,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001520546,1.0,88,98,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001520547,1.0,89,99,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001520548,1.0,90,100,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001520549,1.0,91,101,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001520550,1.0,92,102,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001520568,1.0,93,103,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001520570,1.0,94,104,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001520571,1.0,95,105,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001520572,1.0,96,106,Order Received,Order Received,,,
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001521382,1.0,97,107,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001521383,1.0,98,108,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001521384,1.0,99,109,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001521385,1.0,100,110,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001521386,1.0,101,111,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001521387,1.0,102,112,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001521388,1.0,103,113,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001521389,1.0,104,114,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,Sandy,Kubota,Machine,RTVX4-SKLH-1,1001521390,1.0,105,115,Pending Shipment,Invoiced,2026-12-04,2026-12-04,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+unchanged,Sandy,Kubota,Machine,SSV65-2SPHRC,1001416788,1.0,106,116,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,SSV65-2SPHRC,1001416789,1.0,107,117,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,SSV75-2SPHFRVC,1001416797,1.0,108,118,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,SSV75-2SPHFRVC,1001416798,1.0,109,119,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,SSV75-2SPHRC,1001416791,1.0,110,120,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,SSV75-2SPHRC,1001416792,1.0,111,121,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,SSV75-2SPHRC,1001416793,1.0,112,122,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,SSV75-2SPHRC,1001416796,1.0,113,123,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,SVL110-3HFCC,1000698620,1.0,114,124,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,Sandy,Kubota,Machine,SVL110-3HFCC,1000698621,1.0,115,125,Order Received,Order Received,2027-01-29 00:00:00,2027-01-29 00:00:00,
+unchanged,Sandy,Kubota,Machine,SVL110-3HFCC,1000698622,1.0,116,126,Order Received,Order Received,2027-03-05 00:00:00,2027-03-05 00:00:00,
+unchanged,Sandy,Kubota,Machine,SVL110-3HFCC,1000698623,1.0,117,127,Order Received,Order Received,2027-01-15 00:00:00,2027-01-15 00:00:00,
+unchanged,Sandy,Kubota,Machine,SVL110-3HFCC,1000698624,1.0,118,128,Order Received,Order Received,,,
+updated,Sandy,Kubota,Machine,SVL65-2SHCC,1001327720,1.0,119,129,Order Received,Order Received,2026-12-21,2026-12-17,Est: '2026-12-21' -> '2026-12-17'
+updated,Sandy,Kubota,Machine,SVL75-3HWCC,1001358805,1.0,120,130,Order Received,Pending Shipment,2026-12-07,2026-12-07,Status: 'Order Received' -> 'Pending Shipment'
+updated,Sandy,Kubota,Machine,SVL75-3HWCC,1001358807,1.0,121,131,Order Received,Pending Shipment,2026-12-07,2026-12-07,Status: 'Order Received' -> 'Pending Shipment'
+unchanged,Sandy,Kubota,Machine,SVL85-3HCC,1001416800,1.0,122,132,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,SVL85-3HCC,1001416802,1.0,123,133,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,SVL85-3HFTRCC,1001416804,1.0,124,134,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Machine,SVL85-3HFTRCC,1001416805,1.0,125,135,Order Received,Order Received,,,
+updated,Sandy,Kubota,Machine,U17-5,1001346734,1.0,126,136,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+updated,Sandy,Kubota,Machine,U17-5,1001346736,1.0,127,137,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+unchanged,Sandy,Kubota,Machine,U17-5,1001510565,1.0,128,138,Order Received,Order Received,,,
+updated,Sandy,Kubota,Machine,U27-4R1,1001358804,1.0,129,139,Pending Shipment,Invoiced,2026-12-03,2026-12-28,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-03' -> '2026-12-28'; shipment date 2026-12-21
+updated,Sandy,Kubota,Implement,BH77,1001136702,1.0,130,140,Order Received,Order Received,2026-12-07,2026-12-22,Est: '2026-12-07' -> '2026-12-22'
+updated,Sandy,Kubota,Implement,BT1400V,1001394481,1.0,131,141,Order Received,Production Started,2026-12-10,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-10' -> ''
+unchanged,Sandy,Kubota,Implement,BX2830,1001472005,1.0,132,142,Order Received,Order Received,2027-01-05 00:00:00,2027-01-05 00:00:00,
+unchanged,Sandy,Kubota,Implement,LA1056,1000757729,1.0,133,143,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA1056,1000757730,1.0,134,144,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA1065A,1001358888,1.0,135,145,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Implement,LA1065A,1001358889,1.0,136,146,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+updated,Sandy,Kubota,Implement,LA1065A,1001510562,1.0,137,147,Order Received,Order Received,,2027-02-05,Est: '' -> '2027-02-05'
+unchanged,Sandy,Kubota,Implement,LA1854,1001510561,1.0,138,148,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA344S,1001479987,1.0,139,149,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA344S,1001479988,1.0,140,150,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA344S,1001479989,1.0,141,151,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA344S,1001479990,1.0,142,152,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA355,1001479979,1.0,143,153,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA355,1001479980,1.0,144,154,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA355,1001479981,1.0,145,155,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA355,1001479982,1.0,146,156,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA405,1001479983,1.0,147,157,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA405,1001479984,1.0,148,158,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA405,1001479985,1.0,149,159,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA405,1001479986,1.0,150,160,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA405,1001479992,1.0,151,161,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA405,1001479993,1.0,152,162,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA405,1001479994,1.0,153,163,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA405,1001479995,1.0,154,164,Order Received,Order Received,,,
+updated,Sandy,Kubota,Implement,LA435,1001108763,1.0,155,165,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+updated,Sandy,Kubota,Implement,LA435,1001262585,1.0,156,166,Order Received,Order Received,2027-01-08,2026-12-21,Est: '2027-01-08' -> '2026-12-21'
+added,Sandy,Kubota,Implement,LA435,1001558638,1,,167,,Order Received,,,"new line from Kubota file row 1001, line 000015"
+added,Sandy,Kubota,Implement,LA535,1001558642,1,,168,,Order Received,,,"new line from Kubota file row 1008, line 000015"
+added,Sandy,Kubota,Implement,LA535,1001558643,1,,169,,Order Received,,,"new line from Kubota file row 1013, line 000015"
+updated,Sandy,Kubota,Implement,LA545,1001346738,1.0,157,170,Order Received,Order Received,,2027-01-06,Est: '' -> '2027-01-06'
+unchanged,Sandy,Kubota,Implement,LA545,1001510564,1.0,158,171,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Implement,LA627,1001262587,1.0,159,172,Order Received,Order Received,,,
+updated,Sandy,Kubota,Implement,LA627,1001262589,1.0,160,173,Order Received,Order Received,,2027-01-19,Est: '' -> '2027-01-19'
+added,Sandy,Kubota,Implement,LA627,1001558650,1,,174,,Order Received,,,"new line from Kubota file row 1023, line 000015"
+unchanged,Sandy,Kubota,Implement,LA766,1001262591,1.0,161,175,Order Received,Order Received,,,
+added,Sandy,Kubota,Implement,LA766,1001558648,1,,176,,Order Received,,,"new line from Kubota file row 1018, line 000015"
+unchanged,Sandy,Kubota,Implement,LA806,1000757740,1.0,162,177,Order Received,Order Received,2027-01-27 00:00:00,2027-01-27 00:00:00,
+unchanged,Sandy,Kubota,Implement,LA806,1000757742,1.0,163,178,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Implement,LA806,1000989005,1.0,164,179,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Implement,LA806,1001108766,1.0,165,180,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Implement,LM1056,1001358887,1.0,166,181,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+updated,Sandy,Kubota,Implement,TL1800V,1001394481,1.0,167,182,Order Received,Production Started,2026-12-11,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-11' -> ''
+updated,Sandy,Kubota,Implement,V5004,1001520613,1.0,168,183,Order Received,Invoiced,,2026-12-09,Status: 'Order Received' -> 'Invoiced'; Est: '' -> '2026-12-09'; shipment date 2026-12-10
+updated,Sandy,Kubota,Attachment,B1671,1001262585,1.0,169,184,Order Received,Order Received,2026-12-07,2026-12-21,Est: '2026-12-07' -> '2026-12-21'
+unchanged,Sandy,Kubota,Attachment,B1673,1001108763,1.0,170,185,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+updated,Sandy,Kubota,Attachment,B1673,1001262585,1.0,171,186,Order Received,Order Received,2026-12-07,2026-12-21,Est: '2026-12-07' -> '2026-12-21'
+added,Sandy,Kubota,Attachment,B1673,1001558638,1,,187,,Order Received,,,"new line from Kubota file row 1002, line 000016"
+unchanged,Sandy,Kubota,Attachment,B2371,1001108763,1.0,172,188,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,B2371,1001510564,1.0,173,189,Order Received,Order Received,,,
+added,Sandy,Kubota,Attachment,B2371,1001558638,1,,190,,Order Received,,,"new line from Kubota file row 1004, line 000018"
+updated,Sandy,Kubota,Attachment,B2372,1001262585,1.0,174,191,Order Received,Order Received,2026-12-07,2026-12-21,Est: '2026-12-07' -> '2026-12-21'
+unchanged,Sandy,Kubota,Attachment,B2372,1001346738,1.0,175,192,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+added,Sandy,Kubota,Attachment,B2372,1001558642,1,,193,,Order Received,,,"new line from Kubota file row 1009, line 000016"
+added,Sandy,Kubota,Attachment,B2372,1001558643,1,,194,,Order Received,,,"new line from Kubota file row 1014, line 000016"
+unchanged,Sandy,Kubota,Attachment,B2373,1001108763,1.0,176,195,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,B2373,1001510564,1.0,177,196,Order Received,Order Received,,,
+added,Sandy,Kubota,Attachment,B2373,1001558638,1,,197,,Order Received,,,"new line from Kubota file row 1003, line 000017"
+updated,Sandy,Kubota,Attachment,BH1976,1001136702,1.0,178,198,Order Received,Order Received,2026-12-07,2026-12-22,Est: '2026-12-07' -> '2026-12-22'
+unchanged,Sandy,Kubota,Attachment,BT2931A,1001479996,1.0,179,199,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BT2931A,1001479997,1.0,180,200,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BT2931A,1001479998,1.0,181,201,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BT2931A,1001479999,1.0,182,202,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BT2931A,1001480000,1.0,183,203,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BT2931A,1001480001,1.0,184,204,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BT2931A,1001480002,1.0,185,205,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BT2931A,1001480003,1.0,186,206,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479979,1.0,187,207,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479980,1.0,188,208,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479981,1.0,189,209,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479982,1.0,190,210,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479983,1.0,191,211,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479984,1.0,192,212,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479985,1.0,193,213,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479986,1.0,194,214,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479987,1.0,195,215,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479988,1.0,196,216,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479989,1.0,197,217,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479990,1.0,198,218,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479992,1.0,199,219,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479993,1.0,200,220,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479994,1.0,201,221,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479995,1.0,202,222,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479996,1.0,203,223,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479997,1.0,204,224,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479998,1.0,205,225,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001479999,1.0,206,226,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001480000,1.0,207,227,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001480001,1.0,208,228,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001480002,1.0,209,229,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2414,1001480003,1.0,210,230,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2423,1001479979,1.0,211,231,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2423,1001479980,1.0,212,232,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2423,1001479981,1.0,213,233,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2423,1001479982,1.0,214,234,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2424,1001479983,1.0,215,235,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2424,1001479984,1.0,216,236,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2424,1001479985,1.0,217,237,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2424,1001479986,1.0,218,238,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2424,1001479992,1.0,219,239,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2424,1001479993,1.0,220,240,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2424,1001479994,1.0,221,241,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2424,1001479995,1.0,222,242,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,BX2810,1001472006,1.0,223,243,Order Received,Order Received,,,
+updated,Sandy,Kubota,Attachment,K6125,1000806586,1.0,224,244,Order Received,Order Received,2026-12-07,2026-12-22,Est: '2026-12-07' -> '2026-12-22'
+updated,Sandy,Kubota,Attachment,K6126,1000806586,1.0,225,245,Order Received,Order Received,2026-12-07,2026-12-22,Est: '2026-12-07' -> '2026-12-22'
+updated,Sandy,Kubota,Attachment,K6131,1000806586,1.0,226,246,Order Received,Order Received,2026-12-07,2026-12-22,Est: '2026-12-07' -> '2026-12-22'
+updated,Sandy,Kubota,Attachment,K6141,1000806586,1.0,227,247,Order Received,Order Received,2026-12-07,2026-12-22,Est: '2026-12-07' -> '2026-12-22'
+updated,Sandy,Kubota,Attachment,K6142,1000806586,1.0,228,248,Order Received,Order Received,2026-12-07,2026-12-22,Est: '2026-12-07' -> '2026-12-22'
+updated,Sandy,Kubota,Attachment,K6163H,1000806586,1.0,229,249,Order Received,Order Received,2026-12-07,2026-12-22,Est: '2026-12-07' -> '2026-12-22'
+updated,Sandy,Kubota,Attachment,K6165H,1000806586,1.0,230,250,Order Received,Order Received,2026-12-07,2026-12-22,Est: '2026-12-07' -> '2026-12-22'
+updated,Sandy,Kubota,Attachment,K6707,1001327717,1.0,231,251,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+unchanged,Sandy,Kubota,Attachment,K6748,1001358809,1.0,232,252,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,Sandy,Kubota,Attachment,K6748,1001358810,1.0,233,253,Order Received,Order Received,2027-01-29 00:00:00,2027-01-29 00:00:00,
+unchanged,Sandy,Kubota,Attachment,K7164,1000849557,1.0,234,254,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,K7175,1000849557,1.0,235,255,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,K7176,1000849557,1.0,236,256,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,K7176,1001379764,2.0,237,257,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,K7283,1001358809,1.0,238,258,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,Sandy,Kubota,Attachment,K7283,1001358810,1.0,239,259,Order Received,Order Received,2027-01-29 00:00:00,2027-01-29 00:00:00,
+updated,Sandy,Kubota,Attachment,K7404,1000806586,1.0,240,260,Order Received,Order Received,2026-12-07,2026-12-22,Est: '2026-12-07' -> '2026-12-22'
+unchanged,Sandy,Kubota,Attachment,K7420,1001379764,1.0,241,261,Order Received,Order Received,,,
+updated,Sandy,Kubota,Attachment,K7479,1001327719,1.0,242,262,Pending Shipment,Invoiced,2026-12-02,2026-12-23,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-02' -> '2026-12-23'; shipment date 2026-12-22
+unchanged,Sandy,Kubota,Attachment,K7479,1001358809,1.0,243,263,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,Sandy,Kubota,Attachment,K7479,1001358810,1.0,244,264,Order Received,Order Received,2027-01-29 00:00:00,2027-01-29 00:00:00,
+added,Sandy,Kubota,Attachment,K7479,1001541753,1,,265,,Order Received,,2026-12-22,"new line from Kubota file row 978, line 000010"
+updated,Sandy,Kubota,Attachment,K7543A,1001394481,1.0,245,266,Order Received,Production Started,2026-12-04,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-04' -> ''
+updated,Sandy,Kubota,Attachment,K7546,1001394481,1.0,246,267,Order Received,Production Started,2026-12-22,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-22' -> ''
+updated,Sandy,Kubota,Attachment,K7759,1001327717,1.0,247,268,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+updated,Sandy,Kubota,Attachment,K7768,1001327717,1.0,248,269,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+unchanged,Sandy,Kubota,Attachment,L2130,1001262587,1.0,249,270,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,L2130,1001262589,1.0,250,271,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L2130,1001262591,1.0,251,272,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,L2236,1001358888,1.0,252,273,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L2236,1001358889,1.0,253,274,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L2236,1001510562,1.0,254,275,Order Received,Order Received,2027-02-05 00:00:00,2027-02-05 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L2248,1001262587,1.0,255,276,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,L2248,1001262589,1.0,256,277,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+added,Sandy,Kubota,Attachment,L2248,1001558650,1,,278,,Order Received,,,"new line from Kubota file row 1024, line 000016"
+unchanged,Sandy,Kubota,Attachment,L2291,1000989005,1.0,257,279,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L2291,1001108766,1.0,258,280,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L2291,1001262591,1.0,259,281,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,L2291,1001358887,1.0,260,282,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+added,Sandy,Kubota,Attachment,L2291,1001558648,1,,283,,Order Received,,,"new line from Kubota file row 1019, line 000016"
+unchanged,Sandy,Kubota,Attachment,L4605,1000757740,1.0,261,284,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4605,1000757742,1.0,262,285,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4606,1000757740,1.0,263,286,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4606,1000757742,1.0,264,287,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4607,1000757740,1.0,265,288,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4607,1000757742,1.0,266,289,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4608,1000757729,1.0,267,290,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,L4608,1000757730,1.0,268,291,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,L4610,1000757740,1.0,269,292,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4610,1000757742,1.0,270,293,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4611,1000757740,1.0,271,294,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4611,1000757742,1.0,272,295,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4632,1000757740,1.0,273,296,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4632,1000757742,1.0,274,297,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4633,1000757740,1.0,275,298,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L4633,1000757742,1.0,276,299,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L6034,1001358887,1.0,277,300,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L6035,1000757729,1.0,278,301,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,L6035,1000757730,1.0,279,302,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,L6035,1000757740,1.0,280,303,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L6035,1000757742,1.0,281,304,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L6035,1000989005,1.0,282,305,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L6035,1001108766,1.0,283,306,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L6832,1000757729,1.0,284,307,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,L6832,1000757730,1.0,285,308,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,L6839,1000757740,1.0,286,309,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L6839,1000757742,1.0,287,310,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L8308,1000757740,1.0,288,311,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L8308,1000757740,1.0,289,312,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L8308,1000757742,1.0,290,313,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,L8308,1000757742,1.0,291,314,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+updated,Sandy,Kubota,Attachment,L9467,1001394481,2.0,292,315,Order Received,Production Started,2026-12-04,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-04' -> ''
+unchanged,Sandy,Kubota,Attachment,M1816,1001510561,1.0,293,316,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,M6902,1001510561,1.0,294,317,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,M6909,1001510561,1.0,295,318,Order Received,Order Received,,,
+updated,Sandy,Kubota,Attachment,M7677,1001394481,1.0,296,319,Order Received,Production Started,2026-12-04,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-04' -> ''
+unchanged,Sandy,Kubota,Attachment,M9129,1001510561,1.0,297,320,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,MX2131,1001358888,1.0,298,321,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,MX2131,1001510562,1.0,299,322,Order Received,Order Received,2027-02-05 00:00:00,2027-02-05 00:00:00,
+unchanged,Sandy,Kubota,Attachment,MX2132,1001358889,1.0,300,323,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,MX6801,1001358889,1.0,301,324,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,S6641,1001327720,1.0,302,325,Order Received,Order Received,2027-01-19 00:00:00,2027-01-19 00:00:00,
+updated,Sandy,Kubota,Attachment,S6825,1001327720,1.0,303,326,Order Received,Order Received,2026-12-07,2026-12-17,Est: '2026-12-07' -> '2026-12-17'
+updated,Sandy,Kubota,Attachment,S6973,1001358805,1.0,304,327,Order Received,Pending Shipment,2026-12-07,2026-12-07,Status: 'Order Received' -> 'Pending Shipment'
+updated,Sandy,Kubota,Attachment,S6973,1001358807,1.0,305,328,Order Received,Pending Shipment,2026-12-07,2026-12-07,Status: 'Order Received' -> 'Pending Shipment'
+unchanged,Sandy,Kubota,Attachment,S6973,1001416800,1.0,306,329,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,S6973,1001416802,1.0,307,330,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,S6973,1001416804,1.0,308,331,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,S6973,1001416805,1.0,309,332,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,S6992,1001416788,1.0,310,333,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,S6992,1001416789,1.0,311,334,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,S6992,1001416791,1.0,312,335,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,S6992,1001416792,1.0,313,336,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,S6992,1001416793,1.0,314,337,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,S6992,1001416796,1.0,315,338,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,S6992,1001416797,1.0,316,339,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,S6992,1001416798,1.0,317,340,Order Received,Order Received,,,
+updated,Sandy,Kubota,Attachment,TL1464,1001394481,1.0,318,341,Order Received,Production Started,2026-12-04,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-04' -> ''
+unchanged,Sandy,Kubota,Attachment,TL1748,1000989005,1.0,319,342,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,TL1748,1001108766,1.0,320,343,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Attachment,TL1748,1001262591,1.0,321,344,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,TL1756,1001262587,1.0,322,345,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Attachment,TL1756,1001262589,1.0,323,346,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+updated,Sandy,Kubota,Attachment,TL3421A,1001394481,1.0,324,347,Order Received,Production Started,2026-12-04,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-04' -> ''
+unchanged,Sandy,Kubota,Attachment,ZG1341,1001358888,1.0,325,348,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Attachment,ZG1341,1001358889,1.0,326,349,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Tire,ABR8750,1001346738,2.0,327,350,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Tire,ABR8750,1001510564,2.0,328,351,Order Received,Order Received,,,
+added,Sandy,Kubota,Tire,ABR8750,1001558642,2,,352,,Order Received,,,"new line from Kubota file row 1012, line 000013"
+added,Sandy,Kubota,Tire,ABR8750,1001558643,2,,353,,Order Received,,,"new line from Kubota file row 1017, line 000013"
+unchanged,Sandy,Kubota,Tire,ABR8763A,1001108763,2.0,329,354,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+updated,Sandy,Kubota,Tire,ABR8763A,1001262585,2.0,330,355,Order Received,Order Received,2026-12-07,2026-12-21,Est: '2026-12-07' -> '2026-12-21'
+unchanged,Sandy,Kubota,Tire,ABR8763A,1001346738,2.0,331,356,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Tire,ABR8763A,1001510564,2.0,332,357,Order Received,Order Received,,,
+added,Sandy,Kubota,Tire,ABR8763A,1001558638,2,,358,,Order Received,,,"new line from Kubota file row 1006, line 000012"
+added,Sandy,Kubota,Tire,ABR8763A,1001558642,2,,359,,Order Received,,,"new line from Kubota file row 1011, line 000012"
+added,Sandy,Kubota,Tire,ABR8763A,1001558643,2,,360,,Order Received,,,"new line from Kubota file row 1016, line 000012"
+unchanged,Sandy,Kubota,Tire,ABR8764A,1001108763,2.0,333,361,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+updated,Sandy,Kubota,Tire,ABR8764A,1001262585,2.0,334,362,Order Received,Order Received,2026-12-07,2026-12-21,Est: '2026-12-07' -> '2026-12-21'
+added,Sandy,Kubota,Tire,ABR8764A,1001558638,2,,363,,Order Received,,,"new line from Kubota file row 1007, line 000013"
+unchanged,Sandy,Kubota,Tire,ABXR8678,1001479987,2.0,335,364,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678,1001479988,2.0,336,365,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678,1001479989,2.0,337,366,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678,1001479990,2.0,338,367,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479979,2.0,339,368,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479980,2.0,340,369,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479981,2.0,341,370,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479982,2.0,342,371,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479983,2.0,343,372,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479984,2.0,344,373,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479985,2.0,345,374,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479986,2.0,346,375,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479992,2.0,347,376,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479993,2.0,348,377,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479994,2.0,349,378,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8678A,1001479995,2.0,350,379,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479979,2.0,351,380,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479980,2.0,352,381,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479981,2.0,353,382,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479982,2.0,354,383,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479983,2.0,355,384,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479984,2.0,356,385,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479985,2.0,357,386,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479986,2.0,358,387,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479987,2.0,359,388,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479988,2.0,360,389,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479989,2.0,361,390,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479990,2.0,362,391,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479992,2.0,363,392,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479993,2.0,364,393,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479994,2.0,365,394,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ABXR8718,1001479995,2.0,366,395,Order Received,Order Received,,,
+updated,Sandy,Kubota,Tire,ALR6852,1001394481,2.0,367,396,Order Received,Production Started,2026-12-17,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-17' -> ''
+updated,Sandy,Kubota,Tire,ALR6853,1001394481,2.0,368,397,Order Received,Production Started,2026-12-17,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-17' -> ''
+unchanged,Sandy,Kubota,Tire,ALR6887,1001108766,2.0,369,398,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Tire,ALR6887,1001262591,2.0,370,399,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ALR6887,1001358887,2.0,371,400,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+added,Sandy,Kubota,Tire,ALR6887,1001558648,2,,401,,Order Received,,,"new line from Kubota file row 1022, line 000013"
+unchanged,Sandy,Kubota,Tire,ALR8809A,1001262587,2.0,372,402,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,ALR8809A,1001262589,2.0,373,403,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+added,Sandy,Kubota,Tire,ALR8809A,1001558650,2,,404,,Order Received,,,"new line from Kubota file row 1027, line 000013"
+unchanged,Sandy,Kubota,Tire,ALR8855A,1000757740,2.0,374,405,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,Sandy,Kubota,Tire,ALR8855A,1000757742,2.0,375,406,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Tire,ALR8855A,1000989005,2.0,376,407,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+updated,Sandy,Kubota,Tire,ALR8869B,1000757740,2.0,377,408,Order Received,Order Received,,2027-03-29,Est: '' -> '2027-03-29'
+unchanged,Sandy,Kubota,Tire,ALR8869B,1000757742,2.0,378,409,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Tire,ALR8869B,1000989005,2.0,379,410,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Tire,ALR8869B,1001108766,2.0,380,411,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,Sandy,Kubota,Tire,ALR8869B,1001262591,2.0,381,412,Order Received,Order Received,,,
+added,Sandy,Kubota,Tire,ALR8869B,1001558648,2,,413,,Order Received,,,"new line from Kubota file row 1021, line 000012"
+unchanged,Sandy,Kubota,Tire,AMR8557A,1001510561,2.0,382,414,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,AMR8977B,1001262587,2.0,383,415,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,AMR8977B,1001262589,2.0,384,416,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+added,Sandy,Kubota,Tire,AMR8977B,1001558650,2,,417,,Order Received,,,"new line from Kubota file row 1026, line 000012"
+unchanged,Sandy,Kubota,Tire,AMR9258B,1001510561,2.0,385,418,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,AMXR6896,1000757729,2.0,386,419,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,AMXR6896,1000757730,2.0,387,420,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,AMXR6896,1001358887,2.0,388,421,Order Received,Order Received,2027-01-27 00:00:00,2027-01-27 00:00:00,
+unchanged,Sandy,Kubota,Tire,AMXR6896,1001358888,2.0,389,422,Order Received,Order Received,2027-01-27 00:00:00,2027-01-27 00:00:00,
+unchanged,Sandy,Kubota,Tire,AMXR6896,1001358889,2.0,390,423,Order Received,Order Received,2027-01-27 00:00:00,2027-01-27 00:00:00,
+unchanged,Sandy,Kubota,Tire,AMXR6896,1001510562,2.0,391,424,Order Received,Order Received,2027-02-05 00:00:00,2027-02-05 00:00:00,
+unchanged,Sandy,Kubota,Tire,AMXR6897,1000757729,2.0,392,425,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Tire,AMXR6897,1000757730,2.0,393,426,Order Received,Order Received,,,
+updated,Sandy,Kubota,Tire,AMXR6897,1001358888,2.0,394,427,Order Received,Order Received,2027-01-27,2027-01-08,Est: '2027-01-27' -> '2027-01-08'
+unchanged,Sandy,Kubota,Tire,AMXR6897,1001358889,2.0,395,428,Order Received,Order Received,2027-01-27 00:00:00,2027-01-27 00:00:00,
+unchanged,Sandy,Kubota,Tire,AMXR6897,1001510562,2.0,396,429,Order Received,Order Received,2027-02-05 00:00:00,2027-02-05 00:00:00,
+unchanged,Sandy,Kubota,Other,DCU6770,1000698620,1.0,397,430,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,Sandy,Kubota,Other,DCU6770,1000698621,1.0,398,431,Order Received,Order Received,2027-01-29 00:00:00,2027-01-29 00:00:00,
+unchanged,Sandy,Kubota,Other,DCU6770,1000698622,1.0,399,432,Order Received,Order Received,2027-02-05 00:00:00,2027-02-05 00:00:00,
+unchanged,Sandy,Kubota,Other,DCU6770,1000698623,1.0,400,433,Order Received,Order Received,2027-01-15 00:00:00,2027-01-15 00:00:00,
+unchanged,Sandy,Kubota,Other,DCU6770,1000698624,1.0,401,434,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1000849557,1.0,402,435,Order Received,Order Received,,,
+updated,Sandy,Kubota,Other,DCU6770,1001327717,1.0,403,436,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+updated,Sandy,Kubota,Other,DCU6770,1001327719,1.0,404,437,Pending Shipment,Invoiced,2026-12-02,2026-12-23,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-02' -> '2026-12-23'; shipment date 2026-12-22
+updated,Sandy,Kubota,Other,DCU6770,1001327720,1.0,405,438,Order Received,Order Received,2026-12-07,2026-12-17,Est: '2026-12-07' -> '2026-12-17'
+updated,Sandy,Kubota,Other,DCU6770,1001346734,1.0,406,439,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+updated,Sandy,Kubota,Other,DCU6770,1001346736,1.0,407,440,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+updated,Sandy,Kubota,Other,DCU6770,1001358804,1.0,408,441,Pending Shipment,Invoiced,2026-12-03,2026-12-28,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-03' -> '2026-12-28'; shipment date 2026-12-21
+updated,Sandy,Kubota,Other,DCU6770,1001358805,1.0,409,442,Order Received,Pending Shipment,2026-12-07,2026-12-07,Status: 'Order Received' -> 'Pending Shipment'
+updated,Sandy,Kubota,Other,DCU6770,1001358807,1.0,410,443,Order Received,Pending Shipment,2026-12-07,2026-12-07,Status: 'Order Received' -> 'Pending Shipment'
+unchanged,Sandy,Kubota,Other,DCU6770,1001358809,1.0,411,444,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,Sandy,Kubota,Other,DCU6770,1001358810,1.0,412,445,Order Received,Order Received,2027-01-29 00:00:00,2027-01-29 00:00:00,
+updated,Sandy,Kubota,Other,DCU6770,1001358811,1.0,413,446,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+unchanged,Sandy,Kubota,Other,DCU6770,1001416788,1.0,414,447,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001416789,1.0,415,448,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001416791,1.0,416,449,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001416792,1.0,417,450,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001416793,1.0,418,451,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001416796,1.0,419,452,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001416797,1.0,420,453,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001416798,1.0,421,454,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001416800,1.0,422,455,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001416802,1.0,423,456,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001416804,1.0,424,457,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001416805,1.0,425,458,Order Received,Order Received,,,
+unchanged,Sandy,Kubota,Other,DCU6770,1001510565,1.0,426,459,Order Received,Order Received,,,
+added,Sandy,Kubota,Other,DCU6770,1001550963,1,,460,,Order Received,,,"new line from Kubota file row 981, line 000012"
+added,Sandy,Kubota,Other,DCU6770,1001550964,1,,461,,Order Received,,,"new line from Kubota file row 983, line 000012"
+added,Sandy,Kubota,Other,DCU6770,1001550965,1,,462,,Order Received,,,"new line from Kubota file row 985, line 000012"
+updated,Sandy,Kubota,Other,FCM-59,1001394481,1.0,427,463,Order Received,Production Started,2026-12-04,,Status: 'Order Received' -> 'Production Started'; Est: '2026-12-04' -> ''
+unchanged,Sandy,Kubota,Other,K7275,1001500635,1.0,428,464,Order Received,Order Received,2027-01-13 00:00:00,2027-01-13 00:00:00,
+unchanged,Sandy,Kubota,Other,S6610,1001522591,1.0,429,465,Order Received,Order Received,,,
+not in new file - left unchanged,Sandy,Land Pride,Attachment,AP-CL148HC,SO 03313623-00,1.0,430,466,On hand at vendor (ONH),On hand at vendor (ONH),2026-11-30 00:00:00,2026-11-30 00:00:00,Order/model not on the 2026-12-23 list; row kept as is
+not in new file - left unchanged,Sandy,Land Pride,Attachment,AP-CL148HC,SO 03313679-00,1.0,431,467,On hand at vendor (ONH),On hand at vendor (ONH),2026-11-30 00:00:00,2026-11-30 00:00:00,Order/model not on the 2026-12-23 list; row kept as is
+not in new file - left unchanged,Sandy,Land Pride,Attachment,AP-CL148HC,SO 03313743-00,1.0,432,468,On hand at vendor (ONH),On hand at vendor (ONH),2026-11-30 00:00:00,2026-11-30 00:00:00,Order/model not on the 2026-12-23 list; row kept as is
+updated,Sandy,Land Pride,Attachment,AP-CPF1242,SO 03321595-01,3.0,433,469,On hand at vendor (ONH),On hand at vendor (ONH),2026-11-02,2026-12-17,Est: '2026-11-02' -> '2026-12-17'
+added,Sandy,Land Pride,Attachment,AP-PFL4648,SO 03415839-00,3,,470,,On hand at vendor (ONH),,2026-12-14,"new line from Land Pride file row 3, line 1.00"
+added,Sandy,Land Pride,Attachment,AP-PFL4648,SO 03415839-00,3,,471,,On hand at vendor (ONH),,2026-12-14,"new line from Land Pride file row 4, line 2.00"
+added,Sandy,Land Pride,Attachment,AP-PFL4648,SO 03415839-00,3,,472,,On hand at vendor (ONH),,2026-12-14,"new line from Land Pride file row 5, line 3.00"
+added,Sandy,Land Pride,Attachment,BB1248,SO 03416870-00,2,,473,,On hand at vendor (ONH),,2026-12-16,"new line from Land Pride file row 8, line 1.00"
+added,Sandy,Land Pride,Attachment,BB1248,SO 03416879-00,2,,474,,On hand at vendor (ONH),,2026-12-16,"new line from Land Pride file row 10, line 1.00"
+added,Sandy,Land Pride,Attachment,BB1248,SO 03416879-00,2,,475,,On hand at vendor (ONH),,2026-12-16,"new line from Land Pride file row 11, line 2.00"
+added,Sandy,Land Pride,Attachment,BB1260,SO 03415804-00,2,,476,,On hand at vendor (ONH),,2026-12-15,"new line from Land Pride file row 12, line 1.00"
+added,Sandy,Land Pride,Attachment,BB1260,SO 03415804-00,2,,477,,On hand at vendor (ONH),,2026-12-15,"new line from Land Pride file row 13, line 2.00"
+added,Sandy,Land Pride,Attachment,BB1260,SO 03415842-00,2,,478,,On hand at vendor (ONH),,2026-12-15,"new line from Land Pride file row 16, line 1.00"
+added,Sandy,Land Pride,Attachment,BB1560,SO 03415783-00,2,,479,,Planned (PLN),,2027-05-11,"new line from Land Pride file row 17, line 1.00"
+added,Sandy,Land Pride,Attachment,BB1560,SO 03415783-00,2,,480,,Planned (PLN),,2027-05-11,"new line from Land Pride file row 18, line 2.00"
+added,Sandy,Land Pride,Attachment,BB1560,SO 03415840-00,2,,481,,Planned (PLN),,2027-05-11,"new line from Land Pride file row 20, line 1.00"
+added,Sandy,Land Pride,Attachment,BB1572,SO 03415783-00,2,,482,,Planned (PLN),,2027-05-11,"new line from Land Pride file row 21, line 3.00"
+added,Sandy,Land Pride,Attachment,BB1572,SO 03415783-00,2,,483,,Planned (PLN),,2027-05-11,"new line from Land Pride file row 22, line 4.00"
+added,Sandy,Land Pride,Attachment,BB1572,SO 03415840-00,2,,484,,Planned (PLN),,2027-05-11,"new line from Land Pride file row 24, line 2.00"
+added,Sandy,Land Pride,Attachment,BB2584,SO 03415840-00,1,,485,,Planned (PLN),,2027-04-13,"new line from Land Pride file row 27, line 3.00"
+added,Sandy,Land Pride,Attachment,PD15,SO 03415845-00,2,,486,,Planned (PLN),,2027-02-25,"new line from Land Pride file row 28, line 1.00"
+added,Sandy,Land Pride,Attachment,PFL1242,SO 03415781-00,3,,487,,On hand at vendor (ONH),,2026-12-14,"new line from Land Pride file row 29, line 3.00"
+added,Sandy,Land Pride,Attachment,PFL1242,SO 03415781-00,3,,488,,On hand at vendor (ONH),,2026-12-14,"new line from Land Pride file row 30, line 4.00"
+added,Sandy,Land Pride,Attachment,PFL1242,SO 03415781-00,3,,489,,On hand at vendor (ONH),,2026-12-14,"new line from Land Pride file row 31, line 5.00"
+added,Sandy,Land Pride,Attachment,PFL1242,SO 03415824-00,3,,490,,On hand at vendor (ONH),,2026-12-14,"new line from Land Pride file row 33, line 2.00"
+added,Sandy,Land Pride,Attachment,PFL2042,SO 03415781-00,3,,491,,Planned (PLN),,2027-01-25,"new line from Land Pride file row 34, line 1.00"
+added,Sandy,Land Pride,Attachment,PFL2042,SO 03415781-00,3,,492,,Planned (PLN),,2027-01-25,"new line from Land Pride file row 35, line 2.00"
+added,Sandy,Land Pride,Attachment,PFL2042,SO 03415824-00,3,,493,,Planned (PLN),,2027-01-25,"new line from Land Pride file row 37, line 1.00"
+added,Sandy,Land Pride,Attachment,QH05,SO 03415844-00,6,,494,,Planned (PLN),,2027-05-11,"new line from Land Pride file row 38, line 3.00"
+added,Sandy,Land Pride,Attachment,QH16,SO 03415844-00,6,,495,,On hand at vendor (ONH),,2027-01-05,"new line from Land Pride file row 39, line 4.00"
+added,Sandy,Land Pride,Attachment,RB1672,SO 03415845-00,2,,496,,Planned (PLN),,2027-04-13,"new line from Land Pride file row 41, line 2.00"
+updated,Sandy,Land Pride,Attachment,RCM5715,SO 03392149-00,1.0,434,497,Released (RLS),On hand at vendor (ONH),2026-12-16,2027-01-05,Status: 'Released (RLS)' -> 'On hand at vendor (ONH)'; Est: '2026-12-16' -> '2027-01-05'
+added,Sandy,Land Pride,Attachment,RCR1242,SO 03415843-00,2,,498,,Planned (PLN),,2027-03-24,"new line from Land Pride file row 43, line 1.00"
+added,Sandy,Land Pride,Attachment,RCR1248,SO 03415802-00,2,,499,,On hand at vendor (ONH),,2027-01-05,"new line from Land Pride file row 44, line 3.00"
+added,Sandy,Land Pride,Attachment,RCR1248,SO 03415802-00,2,,500,,On hand at vendor (ONH),,2027-01-05,"new line from Land Pride file row 45, line 4.00"
+added,Sandy,Land Pride,Attachment,RCR1260,SO 03415802-00,6,,501,,On hand at vendor (ONH),,2027-01-05,"new line from Land Pride file row 46, line 5.00"
+added,Sandy,Land Pride,Attachment,RCR1260,SO 03415843-00,2,,502,,On hand at vendor (ONH),,2027-01-05,"new line from Land Pride file row 47, line 2.00"
+added,Sandy,Land Pride,Attachment,RCR1260,SO 03415843-00,2,,503,,On hand at vendor (ONH),,2027-01-05,"new line from Land Pride file row 48, line 3.00"
+added,Sandy,Land Pride,Attachment,RCR1272,SO 03415805-00,2,,504,,Planned (PLN),,2027-02-03,"new line from Land Pride file row 49, line 1.00"
+added,Sandy,Land Pride,Attachment,RCR1272,SO 03415843-00,2,,505,,Planned (PLN),,2027-02-10,"new line from Land Pride file row 51, line 4.00"
+werk brau - not changed,Sandy,Werk Brau,Attachment,05MDCG245290AN,192416,1.0,435,506,Open,Open,2026-12-08 00:00:00,2026-12-08 00:00:00,
+werk brau - not changed,Sandy,Werk Brau,Attachment,05MDCG245290AN,192915,1.0,436,507,Open,Open,2026-12-14 00:00:00,2026-12-14 00:00:00,Received 2026-12-16
+werk brau - not changed,Sandy,Werk Brau,Attachment,05MDCG245290AN,192917,1.0,437,508,Open,Open,2026-12-14 00:00:00,2026-12-14 00:00:00,Received 2026-12-16
+werk brau - not changed,Sandy,Werk Brau,Attachment,05MHD165290ANU23N,192916,3.0,438,509,Open,Open,2026-12-14 00:00:00,2026-12-14 00:00:00,Received 2026-12-16
+werk brau - not changed,Sandy,Werk Brau,Attachment,05MHD95290ANU22N,192916,3.0,439,510,Open,Open,2026-12-14 00:00:00,2026-12-14 00:00:00,Received 2026-12-16
+werk brau - not changed,Sandy,Werk Brau,Attachment,15MHD425306OND71N,192925,1.0,440,511,Open,Open,2026-12-14 00:00:00,2026-12-14 00:00:00,Received 2026-12-16
+werk brau - not changed,Sandy,Werk Brau,Attachment,BR19-KB0014,193089,1.0,441,512,Open,Open,2026-12-14 00:00:00,2026-12-14 00:00:00,
+werk brau - not changed,Sandy,Werk Brau,Attachment,HD085-60-5270,193089,1.0,442,513,Open,Open,2026-12-14 00:00:00,2026-12-14 00:00:00,
+werk brau - not changed,Sandy,Werk Brau,Attachment,K6136-WB,192119,1.0,443,514,Open,Open,2026-12-22 00:00:00,2026-12-22 00:00:00,
+werk brau - not changed,Sandy,Werk Brau,Attachment,K6167-WB,192119,1.0,444,515,Open,Open,2026-12-22 00:00:00,2026-12-22 00:00:00,
+werk brau - not changed,Sandy,Werk Brau,Attachment,K7419-WB,193089,1.0,445,516,Open,Open,2026-12-14 00:00:00,2026-12-14 00:00:00,
+werk brau - not changed,Sandy,Werk Brau,Attachment,K7436-WB,193089,1.0,446,517,Open,Open,2026-12-14 00:00:00,2026-12-14 00:00:00,
+werk brau - not changed,Sandy,Werk Brau,Attachment,WBR04AD1565290AN,192915,1.0,447,518,Open,Open,2026-12-14 00:00:00,2026-12-14 00:00:00,Received 2026-12-16
+added,Springville,Kubota,Machine,KX018-5R1,1001550977,1,,520,,Order Received,,,"new line from Kubota file row 986, line 000011"
+added,Springville,Kubota,Machine,KX018-5R1,1001550978,1,,521,,Order Received,,,"new line from Kubota file row 988, line 000011"
+updated,Springville,Kubota,Machine,KX030-4R1,1001358845,1.0,449,522,Order Received,Order Received,,2027-01-18,Est: '' -> '2027-01-18'
+updated,Springville,Kubota,Machine,KX033-4R1A,1000851141,1.0,450,523,Pending Shipment,Invoiced,2026-11-30,2026-12-21,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-11-30' -> '2026-12-21'; shipment date 2026-12-17
+updated,Springville,Kubota,Machine,KX033-4R3A,1001327764,1.0,451,524,Pending Shipment,Invoiced,2026-12-03,2026-12-28,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-03' -> '2026-12-28'; shipment date 2026-12-15
+updated,Springville,Kubota,Machine,KX040-5R3A,1001327765,1.0,452,525,Pending Shipment,Invoiced,2026-12-02,2026-12-23,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-02' -> '2026-12-23'; shipment date 2026-12-15
+updated,Springville,Kubota,Machine,KX057-5R3AP,1001327767,1.0,453,526,Order Received,Order Received,2027-01-22,2027-02-15,Est: '2027-01-22' -> '2027-02-15'
+updated,Springville,Kubota,Machine,KX057-5R3AP,1001358847,1.0,454,527,Order Received,Order Received,,2027-03-08,Est: '' -> '2027-03-08'
+unchanged,Springville,Kubota,Machine,R640R43,1000849600,1.0,455,528,Order Received,Order Received,,,
+updated,Springville,Kubota,Machine,SCL1000,1001358842,1.0,456,529,Order Received,Invoiced,2026-12-04,2027-01-05,Status: 'Order Received' -> 'Invoiced'; Est: '2026-12-04' -> '2027-01-05'; shipment date 2026-12-16
+updated,Springville,Kubota,Machine,SCL1000,1001358843,1.0,457,530,Order Received,Order Received,2026-12-04,,Est: '2026-12-04' -> ''
+updated,Springville,Kubota,Machine,SCL1000,1001358844,1.0,458,531,Order Received,Order Received,2026-12-04,,Est: '2026-12-04' -> ''
+unchanged,Springville,Kubota,Machine,SSV65-2SPHRC,1001416733,1.0,459,532,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Machine,SSV65-2SPHRC,1001416734,1.0,460,533,Order Received,Order Received,,,
+updated,Springville,Kubota,Machine,SSV65PHRC,1000988788,1.0,461,534,Pending Shipment,Invoiced,2026-11-25,2026-12-18,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-11-25' -> '2026-12-18'; shipment date 2026-12-15
+unchanged,Springville,Kubota,Machine,SSV75-2SPHFRVC,1001416738,1.0,462,535,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Machine,SSV75-2SPHRC,1001416736,1.0,463,536,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Machine,SSV75-2SPHRC,1001416737,1.0,464,537,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Machine,SVL110-3HFCC,1000698639,1.0,465,538,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Machine,SVL110-3HFCC,1000698640,1.0,466,539,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Machine,SVL110-3HFCC,1000698641,1.0,467,540,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Machine,SVL110-3HFCC,1000698643,1.0,468,541,Order Received,Order Received,,,
+updated,Springville,Kubota,Machine,SVL65-2SHCC,1001261224,1.0,469,542,Order Received,Order Received,2026-12-21,2026-12-17,Est: '2026-12-21' -> '2026-12-17'
+updated,Springville,Kubota,Machine,SVL65-2SHCC,1001261225,1.0,470,543,Order Received,Order Received,2026-12-21,2026-12-17,Est: '2026-12-21' -> '2026-12-17'
+updated,Springville,Kubota,Machine,SVL65-2SHCC,1001327786,1.0,471,544,Order Received,Order Received,2026-12-21,2026-12-17,Est: '2026-12-21' -> '2026-12-17'
+updated,Springville,Kubota,Machine,SVL65-2SHCC,1001327789,1.0,472,545,Order Received,Order Received,2026-12-21,2026-12-17,Est: '2026-12-21' -> '2026-12-17'
+unchanged,Springville,Kubota,Machine,SVL85-3HCC,1001416739,1.0,473,546,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Machine,SVL85-3HCC,1001416740,1.0,474,547,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Machine,SVL85-3HFTRCC,1001416741,1.0,475,548,Order Received,Order Received,,,
+updated,Springville,Kubota,Machine,U17-5,1001327771,1.0,476,549,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+updated,Springville,Kubota,Machine,U27-4R2,1000988787,1.0,477,550,Order Received,Order Received,,2027-02-10,Est: '' -> '2027-02-10'
+updated,Springville,Kubota,Attachment,AP-CL136LC,1001358842,1.0,478,551,Order Received,Invoiced,2026-12-17,2027-01-05,Status: 'Order Received' -> 'Invoiced'; Est: '2026-12-17' -> '2027-01-05'; shipment date 2026-12-16
+updated,Springville,Kubota,Attachment,AP-CL136LC,1001358843,1.0,479,552,Order Received,Order Received,2026-12-17,,Est: '2026-12-17' -> ''
+updated,Springville,Kubota,Attachment,AP-CL136LC,1001358844,1.0,480,553,Order Received,Order Received,2026-12-17,,Est: '2026-12-17' -> ''
+updated,Springville,Kubota,Attachment,K6704A,1001358845,1.0,481,554,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+unchanged,Springville,Kubota,Attachment,K6748,1001327767,1.0,482,555,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,Springville,Kubota,Attachment,K7164,1000849600,1.0,483,556,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Attachment,K7175,1000849600,1.0,484,557,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Attachment,K7176,1000849600,1.0,485,558,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Attachment,K7283,1001327767,1.0,486,559,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+updated,Springville,Kubota,Attachment,K7479,1001327764,1.0,487,560,Pending Shipment,Invoiced,2026-12-03,2026-12-28,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-03' -> '2026-12-28'; shipment date 2026-12-15
+unchanged,Springville,Kubota,Attachment,K7479,1001327767,1.0,488,561,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,Springville,Kubota,Attachment,S6641,1001261224,1.0,489,562,Order Received,Order Received,2027-01-19 00:00:00,2027-01-19 00:00:00,
+unchanged,Springville,Kubota,Attachment,S6641,1001261225,1.0,490,563,Order Received,Order Received,2027-01-19 00:00:00,2027-01-19 00:00:00,
+unchanged,Springville,Kubota,Attachment,S6641,1001327786,1.0,491,564,Order Received,Order Received,2027-01-19 00:00:00,2027-01-19 00:00:00,
+unchanged,Springville,Kubota,Attachment,S6641,1001327789,1.0,492,565,Order Received,Order Received,2027-01-19 00:00:00,2027-01-19 00:00:00,
+updated,Springville,Kubota,Attachment,S6825,1001327786,1.0,493,566,Order Received,Order Received,2026-12-07,2026-12-17,Est: '2026-12-07' -> '2026-12-17'
+updated,Springville,Kubota,Attachment,S6825,1001327789,1.0,494,567,Order Received,Order Received,2026-12-07,2026-12-17,Est: '2026-12-07' -> '2026-12-17'
+unchanged,Springville,Kubota,Attachment,S6973,1001416739,1.0,495,568,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Attachment,S6973,1001416740,1.0,496,569,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Attachment,S6973,1001416741,1.0,497,570,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Attachment,S6992,1001416733,1.0,498,571,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Attachment,S6992,1001416734,1.0,499,572,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Attachment,S6992,1001416736,1.0,500,573,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Attachment,S6992,1001416737,1.0,501,574,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Attachment,S6992,1001416738,1.0,502,575,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1000698639,1.0,503,576,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1000698640,1.0,504,577,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1000698641,1.0,505,578,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1000698643,1.0,506,579,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1000849600,1.0,507,580,Order Received,Order Received,,,
+updated,Springville,Kubota,Other,DCU6770,1000851141,1.0,508,581,Pending Shipment,Invoiced,2026-11-30,2026-12-21,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-11-30' -> '2026-12-21'; shipment date 2026-12-17
+updated,Springville,Kubota,Other,DCU6770,1000988787,1.0,509,582,Order Received,Order Received,,2026-12-17,Est: '' -> '2026-12-17'
+updated,Springville,Kubota,Other,DCU6770,1000988788,1.0,510,583,Pending Shipment,Invoiced,2026-11-25,2026-12-18,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-11-25' -> '2026-12-18'; shipment date 2026-12-15
+updated,Springville,Kubota,Other,DCU6770,1001261224,1.0,511,584,Order Received,Order Received,2026-12-07,2026-12-17,Est: '2026-12-07' -> '2026-12-17'
+updated,Springville,Kubota,Other,DCU6770,1001261225,1.0,512,585,Order Received,Order Received,2026-12-07,2026-12-17,Est: '2026-12-07' -> '2026-12-17'
+updated,Springville,Kubota,Other,DCU6770,1001327764,1.0,513,586,Pending Shipment,Invoiced,2026-12-03,2026-12-28,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-03' -> '2026-12-28'; shipment date 2026-12-15
+updated,Springville,Kubota,Other,DCU6770,1001327765,1.0,514,587,Pending Shipment,Invoiced,2026-12-02,2026-12-23,Status: 'Pending Shipment' -> 'Invoiced'; Est: '2026-12-02' -> '2026-12-23'; shipment date 2026-12-15
+unchanged,Springville,Kubota,Other,DCU6770,1001327767,1.0,515,588,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+updated,Springville,Kubota,Other,DCU6770,1001327771,1.0,516,589,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+updated,Springville,Kubota,Other,DCU6770,1001327786,1.0,517,590,Order Received,Order Received,2026-12-07,2026-12-17,Est: '2026-12-07' -> '2026-12-17'
+updated,Springville,Kubota,Other,DCU6770,1001327789,1.0,518,591,Order Received,Order Received,2026-12-07,2026-12-17,Est: '2026-12-07' -> '2026-12-17'
+updated,Springville,Kubota,Other,DCU6770,1001358845,1.0,519,592,Order Received,Order Received,,2027-01-08,Est: '' -> '2027-01-08'
+unchanged,Springville,Kubota,Other,DCU6770,1001358847,1.0,520,593,Order Received,Order Received,2027-02-05 00:00:00,2027-02-05 00:00:00,
+unchanged,Springville,Kubota,Other,DCU6770,1001416733,1.0,521,594,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1001416734,1.0,522,595,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1001416736,1.0,523,596,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1001416737,1.0,524,597,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1001416738,1.0,525,598,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1001416739,1.0,526,599,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1001416740,1.0,527,600,Order Received,Order Received,,,
+unchanged,Springville,Kubota,Other,DCU6770,1001416741,1.0,528,601,Order Received,Order Received,,,
+added,Springville,Kubota,Other,DCU6770,1001550977,1,,602,,Order Received,,,"new line from Kubota file row 987, line 000012"
+added,Springville,Kubota,Other,DCU6770,1001550978,1,,603,,Order Received,,,"new line from Kubota file row 989, line 000012"
+updated,St. George,Kubota,Machine,B2301HSD-1,1001108247,1.0,530,605,Order Received,Credit Review,2027-01-18,,Status: 'Order Received' -> 'Credit Review'; Est: '2027-01-18' -> ''
+added,St. George,Kubota,Machine,B2301HSD-1,1001558680,1,,606,,Credit Review,,,"new line from Kubota file row 1033, line 000011"
+updated,St. George,Kubota,Machine,B2601HSD-1,1001261650,1.0,531,607,Order Received,Credit Review,,,Status: 'Order Received' -> 'Credit Review'
+updated,St. George,Kubota,Machine,B2601HSD-1,1001359372,1.0,532,608,Order Received,Credit Review,,,Status: 'Order Received' -> 'Credit Review'
+unchanged,St. George,Kubota,Machine,BX1880V-1,1000988745,1.0,533,609,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2190V,1001480049,1.0,534,610,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2190V,1001480050,1.0,535,611,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2380RV-1,1000855153,1.0,536,612,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2380RV-1,1000855154,1.0,537,613,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2390SLB-R,1001480057,1.0,538,614,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2390SLB-R,1001480058,1.0,539,615,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2390V,1001480051,1.0,540,616,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2390V,1001480052,1.0,541,617,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX23SLSB-R-1,1001108242,1.0,542,618,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX23SLSB-R-1,1001108244,1.0,543,619,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2680V-1,1001480053,1.0,544,620,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2680V-1,1001480054,1.0,545,621,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2690SLB-R,1001480059,1.0,546,622,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2690SLB-R,1001480060,1.0,547,623,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2690V,1001480055,1.0,548,624,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,BX2690V,1001480056,1.0,549,625,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,KX018-4R1,1001108436,1.0,550,626,Credit Review,Credit Review,,,
+added,St. George,Kubota,Machine,KX018-5R1,1001550993,1,,627,,Credit Review,,,"new line from Kubota file row 990, line 000011"
+unchanged,St. George,Kubota,Machine,KX030-4R2,1000851474,1.0,551,628,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Machine,KX040-5R3A,1001327838,1.0,552,629,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Machine,KX040-5R3A,1001358915,1.0,553,630,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Machine,KX040-5R3A,1001358916,1.0,554,631,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Machine,KX040-5R3A,1001358917,1.0,555,632,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Machine,KX040-5R3A,1001358918,1.0,556,633,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Machine,KX040-5R3A,1001358919,1.0,557,634,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Machine,KX040-5R3A,1001358920,1.0,558,635,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Machine,KX040-5R3A,1001358921,1.0,559,636,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Machine,KX040-5R3TP,1001358922,1.0,560,637,Pending Shipment,Pending Shipment,2026-12-03 00:00:00,2026-12-03 00:00:00,
+unchanged,St. George,Kubota,Machine,KX040-5R3TP,1001358923,1.0,561,638,Credit Review,Credit Review,,,
+updated,St. George,Kubota,Machine,KX057-5R3AP,1001358924,1.0,562,639,Order Received,Order Received,2027-01-15,2027-02-08,Est: '2027-01-15' -> '2027-02-08'
+updated,St. George,Kubota,Machine,KX057-5R3AP,1001358925,1.0,563,640,Order Received,Order Received,2027-01-22,2027-02-15,Est: '2027-01-22' -> '2027-02-15'
+updated,St. George,Kubota,Machine,L2502HST-1,1000856598,1.0,564,641,Order Received,Order Received,,2027-02-15,Est: '' -> '2027-02-15'
+updated,St. George,Kubota,Machine,L2502HST-1,1001108257,1.0,565,642,Order Received,Order Received,,2027-02-15,Est: '' -> '2027-02-15'
+unchanged,St. George,Kubota,Machine,L3302HST-1,1001261651,1.0,566,643,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,L3302HST-1,1001361698,1.0,567,644,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,L3302HST-1,1001361699,1.0,568,645,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,L3902HST-1,1001261653,1.0,569,646,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Machine,L47,1001108270,1.0,570,647,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,L4802HST,1001261654,1.0,571,648,Order Received,Order Received,,,
+updated,St. George,Kubota,Machine,LX2620HSD,1001261655,1.0,572,649,Order Received,Credit Review,2026-11-13,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-11-13' -> ''
+updated,St. George,Kubota,Machine,LX2620HSD,1001346879,1.0,573,650,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Machine,LX2620SUHSD,1001262645,1.0,574,651,Order Received,Credit Review,2026-11-13,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-11-13' -> ''
+updated,St. George,Kubota,Machine,LX2620SUHSD,1001262646,1.0,575,652,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Machine,LX3520HSD,1001510609,1.0,576,653,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,LX3520HSD,1001510610,1.0,577,654,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,LX3520HSDC,1001361697,1.0,578,655,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,LX4020HSD,1001510611,1.0,579,656,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,LX4020HSDC,1001108254,1.0,580,657,Order Received,Order Received,,,
+updated,St. George,Kubota,Machine,M5-111HDC12-1,1001359371,1.0,581,658,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Machine,MX4900HST,1001361695,1.0,582,659,Order Received,Order Received,2027-04-05,2027-01-08,Est: '2027-04-05' -> '2027-01-08'
+updated,St. George,Kubota,Machine,MX4900HST,1001361696,1.0,583,660,Order Received,Order Received,2027-04-05,2027-01-08,Est: '2027-04-05' -> '2027-01-08'
+updated,St. George,Kubota,Machine,MX4900HSTC,1001108263,1.0,584,661,Order Received,Order Received,2027-01-11,2026-12-08,Est: '2027-01-11' -> '2026-12-08'
+updated,St. George,Kubota,Machine,MX4900HSTC,1001184431,1.0,585,662,Order Received,Order Received,2027-03-08,2027-01-18,Est: '2027-03-08' -> '2027-01-18'
+updated,St. George,Kubota,Machine,MX5400HST,1001108267,1.0,586,663,Order Received,Order Received,2027-03-08,,Est: '2027-03-08' -> ''
+updated,St. George,Kubota,Machine,MX6000HST,1001045336,1.0,587,664,Order Received,Order Received,2027-01-15,,Est: '2027-01-15' -> ''
+unchanged,St. George,Kubota,Machine,R640R43,1000347030,1.0,588,665,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Machine,R640R43,1000347031,1.0,589,666,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Machine,RTVX2-SKLH-1,1001361700,1.0,590,667,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,RTVX2L-SKLH-1,1001346874,1.0,591,668,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,St. George,Kubota,Machine,RTVX2L-SKLH-1,1001346875,1.0,592,669,Order Received,Order Received,2027-01-29 00:00:00,2027-01-29 00:00:00,
+unchanged,St. George,Kubota,Machine,SCL1000,1001358910,1.0,593,670,Credit Review,Credit Review,,,
+updated,St. George,Kubota,Machine,SCL1000,1001358911,1.0,594,671,Order Received,Pending Shipment,2026-12-04,2026-12-10,Status: 'Order Received' -> 'Pending Shipment'; Est: '2026-12-04' -> '2026-12-10'
+updated,St. George,Kubota,Machine,SCL1000,1001358912,1.0,595,672,Order Received,Credit Review,2026-12-04,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-04' -> ''
+unchanged,St. George,Kubota,Machine,SSV65-2SPHRC,1001415541,1.0,596,673,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,SSV65-2SPHRC,1001415542,1.0,597,674,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,SSV75-2SPHFRVC,1001415546,1.0,598,675,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,SSV75-2SPHRC,1001415543,1.0,599,676,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,SSV75-2SPHRC,1001415544,1.0,600,677,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,SVL65-2SHCC,1001327841,1.0,601,678,Credit Review,Credit Review,,,
+updated,St. George,Kubota,Machine,SVL75-3HWCC,1001358913,1.0,602,679,Pending Shipment,Invoiced,2026-11-30,2026-11-30,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-09
+updated,St. George,Kubota,Machine,SVL75-3HWCC,1001358914,1.0,603,680,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Machine,SVL85-3HCC,1001415547,1.0,604,681,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,SVL85-3HCC,1001415548,1.0,605,682,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,SVL85-3HFTRCC,1001415549,1.0,606,683,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Machine,U17-5,1001346876,1.0,607,684,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Machine,U17-5,1001346877,1.0,608,685,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Machine,U17-5,1001510612,1.0,609,686,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Machine,U17-5,1001510613,1.0,610,687,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Machine,U27-4R1,1001108434,1.0,611,688,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Machine,U27-4R1,1001108506,1.0,612,689,Credit Review,Credit Review,,,
+updated,St. George,Kubota,Implement,BT1000BV,1001108270,1.0,613,690,Order Received,Order Received,2027-01-15,2027-01-06,Est: '2027-01-15' -> '2027-01-06'
+updated,St. George,Kubota,Implement,LA1065A,1001045336,1.0,614,691,Order Received,Order Received,,2027-01-15,Est: '' -> '2027-01-15'
+updated,St. George,Kubota,Implement,LA1065A,1001108263,1.0,615,692,Order Received,Order Received,2026-11-10,2026-12-08,Est: '2026-11-10' -> '2026-12-08'
+updated,St. George,Kubota,Implement,LA1065A,1001108267,1.0,616,693,Order Received,Order Received,2026-12-02,2026-12-15,Est: '2026-12-02' -> '2026-12-15'
+unchanged,St. George,Kubota,Implement,LA1065A,1001184431,1.0,617,694,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Implement,LA1065A,1001361695,1.0,618,695,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Implement,LA1065A,1001361696,1.0,619,696,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+updated,St. George,Kubota,Implement,LA1854,1001359371,1.0,620,697,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Implement,LA344S,1000855153,1.0,621,698,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA344S,1000855154,1.0,622,699,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA344S,1000988745,1.0,623,700,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA344S,1001480053,1.0,624,701,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA344S,1001480054,1.0,625,702,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA355,1001480049,1.0,626,703,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA355,1001480050,1.0,627,704,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA405,1001480051,1.0,628,705,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA405,1001480052,1.0,629,706,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA405,1001480055,1.0,630,707,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA405,1001480056,1.0,631,708,Order Received,Order Received,,,
+updated,St. George,Kubota,Implement,LA435,1001108247,1.0,632,709,Order Received,Credit Review,2027-01-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2027-01-07' -> ''
+updated,St. George,Kubota,Implement,LA435,1001261650,1.0,633,710,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Implement,LA435,1001359372,1.0,634,711,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+added,St. George,Kubota,Implement,LA435,1001558680,1,,712,,Credit Review,,,"new line from Kubota file row 1030, line 000015"
+updated,St. George,Kubota,Implement,LA535,1001261655,1.0,635,713,Order Received,Credit Review,2026-12-09,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-09' -> ''
+updated,St. George,Kubota,Implement,LA535,1001262645,1.0,636,714,Order Received,Credit Review,2026-12-09,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-09' -> ''
+updated,St. George,Kubota,Implement,LA535,1001262646,1.0,637,715,Order Received,Credit Review,2026-12-09,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-09' -> ''
+updated,St. George,Kubota,Implement,LA535,1001346879,1.0,638,716,Order Received,Credit Review,2027-01-15,,Status: 'Order Received' -> 'Credit Review'; Est: '2027-01-15' -> ''
+unchanged,St. George,Kubota,Implement,LA545,1001108254,1.0,639,717,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA545,1001361697,1.0,640,718,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA545,1001510609,1.0,641,719,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA545,1001510610,1.0,642,720,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA545,1001510611,1.0,643,721,Order Received,Order Received,,,
+updated,St. George,Kubota,Implement,LA627,1000856598,1.0,644,722,Order Received,Order Received,,2027-01-19,Est: '' -> '2027-01-19'
+updated,St. George,Kubota,Implement,LA627,1001108257,1.0,645,723,Order Received,Order Received,,2027-01-19,Est: '' -> '2027-01-19'
+unchanged,St. George,Kubota,Implement,LA627,1001261651,1.0,646,724,Order Received,Order Received,,,
+updated,St. George,Kubota,Implement,LA627,1001261653,1.0,647,725,Order Received,Order Received,,2027-01-19,Est: '' -> '2027-01-19'
+unchanged,St. George,Kubota,Implement,LA627,1001361698,1.0,648,726,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA627,1001361699,1.0,649,727,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Implement,LA766,1001261654,1.0,650,728,Order Received,Order Received,,,
+updated,St. George,Kubota,Implement,LX2963,1001473993,1.0,651,729,Pending Shipment,Invoiced,2026-12-07,2026-12-07,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,St. George,Kubota,Implement,TL1300V,1001108270,1.0,652,730,Order Received,Order Received,2027-02-11,2027-01-06,Est: '2027-02-11' -> '2027-01-06'
+unchanged,St. George,Kubota,Attachment,AP-CL136LC,1001358910,1.0,653,731,Credit Review,Credit Review,,,
+updated,St. George,Kubota,Attachment,AP-CL136LC,1001358911,1.0,654,732,Order Received,Pending Shipment,2026-12-17,2026-12-10,Status: 'Order Received' -> 'Pending Shipment'; Est: '2026-12-17' -> '2026-12-10'
+updated,St. George,Kubota,Attachment,AP-CL136LC,1001358912,1.0,655,733,Order Received,Credit Review,2026-12-17,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-17' -> ''
+updated,St. George,Kubota,Attachment,B1673,1001108247,1.0,656,734,Order Received,Credit Review,2027-01-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2027-01-07' -> ''
+updated,St. George,Kubota,Attachment,B1673,1001261650,1.0,657,735,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Attachment,B1673,1001359372,1.0,658,736,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+added,St. George,Kubota,Attachment,B1673,1001558680,1,,737,,Credit Review,,,"new line from Kubota file row 1031, line 000016"
+updated,St. George,Kubota,Attachment,B2371,1001108247,1.0,659,738,Order Received,Credit Review,2027-01-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2027-01-07' -> ''
+updated,St. George,Kubota,Attachment,B2371,1001262645,1.0,660,739,Order Received,Credit Review,2026-11-13,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-11-13' -> ''
+updated,St. George,Kubota,Attachment,B2371,1001262646,1.0,661,740,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Attachment,B2372,1001108254,1.0,662,741,Order Received,Order Received,,,
+updated,St. George,Kubota,Attachment,B2372,1001261650,1.0,663,742,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Attachment,B2372,1001261655,1.0,664,743,Order Received,Credit Review,2026-11-13,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-11-13' -> ''
+updated,St. George,Kubota,Attachment,B2372,1001346879,1.0,665,744,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Attachment,B2372,1001359372,1.0,666,745,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Attachment,B2372,1001361697,1.0,667,746,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,B2372,1001510609,1.0,668,747,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,B2372,1001510610,1.0,669,748,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,B2372,1001510611,1.0,670,749,Order Received,Order Received,,,
+added,St. George,Kubota,Attachment,B2372,1001558680,1,,750,,Credit Review,,,"new line from Kubota file row 1032, line 000017"
+updated,St. George,Kubota,Attachment,B2373,1001108247,1.0,671,751,Order Received,Credit Review,2027-01-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2027-01-07' -> ''
+updated,St. George,Kubota,Attachment,B2373,1001262645,1.0,672,752,Order Received,Credit Review,2026-11-13,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-11-13' -> ''
+updated,St. George,Kubota,Attachment,B2373,1001262646,1.0,673,753,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Attachment,BT2382,1001108270,1.0,674,754,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BT2931A,1001480057,1.0,675,755,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BT2931A,1001480058,1.0,676,756,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BT2931A,1001480059,1.0,677,757,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BT2931A,1001480060,1.0,678,758,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BT4550,1001108270,1.0,679,759,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,BT4554,1001108270,1.0,680,760,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,BT4598,1001108270,1.0,681,761,Order Received,Order Received,2027-01-07 00:00:00,2027-01-07 00:00:00,
+unchanged,St. George,Kubota,Attachment,BX2414,1000855153,1.0,682,762,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1000855154,1.0,683,763,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1000988745,1.0,684,764,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480049,1.0,685,765,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480050,1.0,686,766,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480051,1.0,687,767,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480052,1.0,688,768,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480053,1.0,689,769,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480054,1.0,690,770,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480055,1.0,691,771,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480056,1.0,692,772,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480057,1.0,693,773,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480058,1.0,694,774,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480059,1.0,695,775,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2414,1001480060,1.0,696,776,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2423,1001480049,1.0,697,777,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2423,1001480050,1.0,698,778,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2424,1001480051,1.0,699,779,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2424,1001480052,1.0,700,780,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2424,1001480055,1.0,701,781,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2424,1001480056,1.0,702,782,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2506,1001108242,1.0,703,783,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,BX2506,1001108244,1.0,704,784,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,K6704A,1001108436,1.0,705,785,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Attachment,K7164,1000347030,1.0,706,786,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Attachment,K7164,1000347031,1.0,707,787,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Attachment,K7175,1000347030,1.0,708,788,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Attachment,K7175,1000347031,1.0,709,789,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Attachment,K7176,1000347030,1.0,710,790,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Attachment,K7176,1000347031,1.0,711,791,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Attachment,K7283,1001358924,1.0,712,792,Order Received,Order Received,2027-01-15 00:00:00,2027-01-15 00:00:00,
+unchanged,St. George,Kubota,Attachment,K7283,1001358925,1.0,713,793,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,St. George,Kubota,Attachment,K7479,1001358915,1.0,714,794,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Attachment,K7479,1001358919,1.0,715,795,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Attachment,K7479,1001358922,1.0,716,796,Pending Shipment,Pending Shipment,2026-12-03 00:00:00,2026-12-03 00:00:00,
+unchanged,St. George,Kubota,Attachment,K7479,1001358923,1.0,717,797,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Attachment,K7479,1001358924,1.0,718,798,Order Received,Order Received,2027-01-15 00:00:00,2027-01-15 00:00:00,
+unchanged,St. George,Kubota,Attachment,K7479,1001358925,1.0,719,799,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,St. George,Kubota,Attachment,K9807,1001108270,1.0,720,800,Order Received,Order Received,2027-01-26 00:00:00,2027-01-26 00:00:00,
+unchanged,St. George,Kubota,Attachment,L2130,1001261651,1.0,721,801,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,L2130,1001261653,1.0,722,802,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,L2130,1001261654,1.0,723,803,Order Received,Order Received,,,
+updated,St. George,Kubota,Attachment,L2235A,1001108263,1.0,724,804,Order Received,Order Received,2026-11-10,2026-12-08,Est: '2026-11-10' -> '2026-12-08'
+updated,St. George,Kubota,Attachment,L2235A,1001108267,1.0,725,805,Order Received,Order Received,2026-12-02,2026-12-15,Est: '2026-12-02' -> '2026-12-15'
+unchanged,St. George,Kubota,Attachment,L2236,1001184431,1.0,726,806,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,L2236,1001361695,1.0,727,807,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Attachment,L2236,1001361696,1.0,728,808,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Attachment,L2248,1000856598,1.0,729,809,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Attachment,L2248,1001108257,1.0,730,810,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Attachment,L2248,1001261651,1.0,731,811,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,L2248,1001261653,1.0,732,812,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,L2248,1001361698,1.0,733,813,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,L2248,1001361699,1.0,734,814,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,L2280,1001361698,1.0,735,815,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,L2280,1001361699,1.0,736,816,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,L2291,1001261654,1.0,737,817,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,L2296,1001045336,1.0,738,818,Order Received,Order Received,2027-01-15 00:00:00,2027-01-15 00:00:00,
+unchanged,St. George,Kubota,Attachment,L9439,1001108270,1.0,739,819,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,L9467,1001108270,2.0,740,820,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+updated,St. George,Kubota,Attachment,LX2954,1001473993,1.0,741,821,Pending Shipment,Invoiced,2026-11-30,2026-11-30,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,St. George,Kubota,Attachment,LX6971,1001473993,1.0,742,822,Pending Shipment,Invoiced,2026-11-30,2026-11-30,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,St. George,Kubota,Attachment,LX6972,1001473993,1.0,743,823,Pending Shipment,Invoiced,2026-11-30,2026-11-30,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-08
+updated,St. George,Kubota,Attachment,M1816,1001359371,1.0,744,824,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Attachment,M6904,1001359371,1.0,745,825,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Attachment,M6909,1001359371,1.0,746,826,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Attachment,M9129,1001359371,1.0,747,827,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Attachment,MX2131,1001045336,1.0,748,828,Order Received,Order Received,2027-01-15 00:00:00,2027-01-15 00:00:00,
+updated,St. George,Kubota,Attachment,MX2131,1001108267,1.0,749,829,Order Received,Order Received,2026-12-02,2026-12-15,Est: '2026-12-02' -> '2026-12-15'
+unchanged,St. George,Kubota,Attachment,MX2131,1001361695,1.0,750,830,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Attachment,MX2131,1001361696,1.0,751,831,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+updated,St. George,Kubota,Attachment,MX2132,1001108263,1.0,752,832,Order Received,Order Received,2026-11-10,2026-12-08,Est: '2026-11-10' -> '2026-12-08'
+updated,St. George,Kubota,Attachment,MX6801,1001108263,1.0,753,833,Order Received,Order Received,2026-11-10,2026-12-08,Est: '2026-11-10' -> '2026-12-08'
+unchanged,St. George,Kubota,Attachment,MX6801,1001184431,1.0,754,834,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,S6641,1001327841,1.0,755,835,Credit Review,Credit Review,,,
+updated,St. George,Kubota,Attachment,S6763,1001358913,1.0,756,836,Pending Shipment,Invoiced,2026-11-30,2026-11-30,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-09
+updated,St. George,Kubota,Attachment,S6763,1001358914,1.0,757,837,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Attachment,S6825,1001327841,1.0,758,838,Credit Review,Credit Review,,,
+updated,St. George,Kubota,Attachment,S6973,1001358913,1.0,759,839,Pending Shipment,Invoiced,2026-11-30,2026-11-30,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-09
+updated,St. George,Kubota,Attachment,S6973,1001358914,1.0,760,840,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Attachment,S6973,1001415547,1.0,761,841,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,S6973,1001415548,1.0,762,842,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,S6973,1001415549,1.0,763,843,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,S6992,1001415541,1.0,764,844,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,S6992,1001415542,1.0,765,845,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,S6992,1001415543,1.0,766,846,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,S6992,1001415544,1.0,767,847,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,S6992,1001415546,1.0,768,848,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,TL1310,1001108270,1.0,769,849,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,TL1464,1001108270,1.0,770,850,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,TL1748,1001045336,1.0,771,851,Order Received,Order Received,2027-01-15 00:00:00,2027-01-15 00:00:00,
+updated,St. George,Kubota,Attachment,TL1748,1001108263,1.0,772,852,Order Received,Order Received,2026-11-10,2026-12-08,Est: '2026-11-10' -> '2026-12-08'
+updated,St. George,Kubota,Attachment,TL1748,1001108267,1.0,773,853,Order Received,Order Received,2026-12-02,2026-12-15,Est: '2026-12-02' -> '2026-12-15'
+unchanged,St. George,Kubota,Attachment,TL1748,1001261654,1.0,774,854,Order Received,Order Received,,,
+updated,St. George,Kubota,Attachment,TL1748A,1001108270,1.0,775,855,Order Received,Order Received,,2027-01-19,Est: '' -> '2027-01-19'
+unchanged,St. George,Kubota,Attachment,TL1756,1000856598,1.0,776,856,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Attachment,TL1756,1001108257,1.0,777,857,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Attachment,TL1756,1001261651,1.0,778,858,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,TL1756,1001261653,1.0,779,859,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,TL1756,1001361698,1.0,780,860,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,TL1756,1001361699,1.0,781,861,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Attachment,TL1765A,1001108270,1.0,782,862,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,ZG1341,1001045336,1.0,783,863,Order Received,Order Received,2027-01-15 00:00:00,2027-01-15 00:00:00,
+unchanged,St. George,Kubota,Attachment,ZG1341,1001184431,1.0,784,864,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Attachment,ZG1341,1001361695,1.0,785,865,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Attachment,ZG1341,1001361696,1.0,786,866,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Tire,ABR8750,1001108254,2.0,787,867,Order Received,Order Received,,,
+updated,St. George,Kubota,Tire,ABR8750,1001261655,2.0,788,868,Order Received,Credit Review,2026-11-13,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-11-13' -> ''
+updated,St. George,Kubota,Tire,ABR8750,1001262645,2.0,789,869,Order Received,Credit Review,2026-11-13,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-11-13' -> ''
+updated,St. George,Kubota,Tire,ABR8750,1001262646,2.0,790,870,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Tire,ABR8750,1001346879,2.0,791,871,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Tire,ABR8750,1001361697,2.0,792,872,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABR8750,1001510609,2.0,793,873,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABR8750,1001510610,2.0,794,874,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABR8750,1001510611,2.0,795,875,Order Received,Order Received,,,
+updated,St. George,Kubota,Tire,ABR8763A,1001108247,2.0,796,876,Order Received,Credit Review,2027-01-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2027-01-07' -> ''
+unchanged,St. George,Kubota,Tire,ABR8763A,1001108254,2.0,797,877,Order Received,Order Received,,,
+updated,St. George,Kubota,Tire,ABR8763A,1001261650,2.0,798,878,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Tire,ABR8763A,1001261655,2.0,799,879,Order Received,Credit Review,2026-11-13,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-11-13' -> ''
+updated,St. George,Kubota,Tire,ABR8763A,1001262645,2.0,800,880,Order Received,Credit Review,2026-11-13,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-11-13' -> ''
+updated,St. George,Kubota,Tire,ABR8763A,1001262646,2.0,801,881,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Tire,ABR8763A,1001346879,2.0,802,882,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Tire,ABR8763A,1001359372,2.0,803,883,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Tire,ABR8763A,1001361697,2.0,804,884,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABR8763A,1001510609,2.0,805,885,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABR8763A,1001510610,2.0,806,886,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABR8763A,1001510611,2.0,807,887,Order Received,Order Received,,,
+added,St. George,Kubota,Tire,ABR8763A,1001558680,2,,888,,Credit Review,,,"new line from Kubota file row 1034, line 000012"
+updated,St. George,Kubota,Tire,ABR8764A,1001108247,2.0,808,889,Order Received,Credit Review,2027-01-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2027-01-07' -> ''
+updated,St. George,Kubota,Tire,ABR8764A,1001261650,2.0,809,890,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+updated,St. George,Kubota,Tire,ABR8764A,1001359372,2.0,810,891,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+added,St. George,Kubota,Tire,ABR8764A,1001558680,2,,892,,Credit Review,,,"new line from Kubota file row 1035, line 000013"
+unchanged,St. George,Kubota,Tire,ABXR8674,1000988745,2.0,811,893,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8678,1001480053,2.0,812,894,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8678,1001480054,2.0,813,895,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8678,1001486374,10.0,814,896,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8678A,1001480049,2.0,815,897,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8678A,1001480050,2.0,816,898,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8678A,1001480051,2.0,817,899,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8678A,1001480052,2.0,818,900,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8678A,1001480055,2.0,819,901,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8678A,1001480056,2.0,820,902,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8718,1001480049,2.0,821,903,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8718,1001480050,2.0,822,904,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8718,1001480051,2.0,823,905,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8718,1001480052,2.0,824,906,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8718,1001480053,2.0,825,907,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8718,1001480054,2.0,826,908,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8718,1001480055,2.0,827,909,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8718,1001480056,2.0,828,910,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ABXR8782,1000988745,2.0,829,911,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ALR6887,1001261654,2.0,830,912,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ALR8809A,1000856598,2.0,831,913,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Tire,ALR8809A,1001108257,2.0,832,914,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Tire,ALR8809A,1001261651,2.0,833,915,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ALR8809A,1001261653,2.0,834,916,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Tire,ALR8809A,1001361698,2.0,835,917,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ALR8809A,1001361699,2.0,836,918,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ALR8869B,1001261654,2.0,837,919,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,ALR9192A,1001108270,2.0,838,920,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Tire,ALR9195A,1001108270,2.0,839,921,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+updated,St. George,Kubota,Tire,AMR8557A,1001359371,2.0,840,922,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Tire,AMR8977B,1000856598,2.0,841,923,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Tire,AMR8977B,1001108257,2.0,842,924,Order Received,Order Received,2027-01-08 00:00:00,2027-01-08 00:00:00,
+unchanged,St. George,Kubota,Tire,AMR8977B,1001261651,2.0,843,925,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,AMR8977B,1001261653,2.0,844,926,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+unchanged,St. George,Kubota,Tire,AMR8977B,1001361698,2.0,845,927,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Tire,AMR8977B,1001361699,2.0,846,928,Order Received,Order Received,,,
+updated,St. George,Kubota,Tire,AMR9258B,1001359371,2.0,847,929,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Tire,AMXR6896,1001045336,2.0,848,930,Order Received,Order Received,2027-01-27 00:00:00,2027-01-27 00:00:00,
+updated,St. George,Kubota,Tire,AMXR6896,1001108263,2.0,849,931,Order Received,Order Received,2026-11-10,2026-12-08,Est: '2026-11-10' -> '2026-12-08'
+updated,St. George,Kubota,Tire,AMXR6896,1001108267,2.0,850,932,Order Received,Order Received,2026-12-02,2026-12-30,Est: '2026-12-02' -> '2026-12-30'
+unchanged,St. George,Kubota,Tire,AMXR6896,1001184431,2.0,851,933,Order Received,Order Received,2027-01-27 00:00:00,2027-01-27 00:00:00,
+unchanged,St. George,Kubota,Tire,AMXR6896,1001361695,2.0,852,934,Order Received,Order Received,2027-01-27 00:00:00,2027-01-27 00:00:00,
+unchanged,St. George,Kubota,Tire,AMXR6896,1001361696,2.0,853,935,Order Received,Order Received,2027-01-27 00:00:00,2027-01-27 00:00:00,
+unchanged,St. George,Kubota,Tire,AMXR6897,1001045336,2.0,854,936,Order Received,Order Received,2027-01-27 00:00:00,2027-01-27 00:00:00,
+unchanged,St. George,Kubota,Tire,AMXR6897,1001108263,2.0,855,937,Order Received,Order Received,2026-12-30 00:00:00,2026-12-30 00:00:00,
+unchanged,St. George,Kubota,Tire,AMXR6897,1001108267,2.0,856,938,Order Received,Order Received,2026-12-30 00:00:00,2026-12-30 00:00:00,
+unchanged,St. George,Kubota,Tire,AMXR6897,1001184431,2.0,857,939,Order Received,Order Received,2027-01-27 00:00:00,2027-01-27 00:00:00,
+updated,St. George,Kubota,Tire,AMXR6897,1001361695,2.0,858,940,Order Received,Order Received,2027-01-27,2027-01-08,Est: '2027-01-27' -> '2027-01-08'
+updated,St. George,Kubota,Tire,AMXR6897,1001361696,2.0,859,941,Order Received,Order Received,2027-01-27,2027-01-08,Est: '2027-01-27' -> '2027-01-08'
+unchanged,St. George,Kubota,Other,DCU6770,1000347030,1.0,860,942,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Other,DCU6770,1000347031,1.0,861,943,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001108434,1.0,862,944,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001108436,1.0,863,945,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001108506,1.0,864,946,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001327838,1.0,865,947,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Other,DCU6770,1001327841,1.0,866,948,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001346876,1.0,867,949,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001346877,1.0,868,950,Credit Review,Credit Review,,,
+updated,St. George,Kubota,Other,DCU6770,1001358913,1.0,869,951,Pending Shipment,Invoiced,2026-11-30,2026-11-30,Status: 'Pending Shipment' -> 'Invoiced'; shipment date 2026-12-09
+updated,St. George,Kubota,Other,DCU6770,1001358914,1.0,870,952,Order Received,Credit Review,2026-12-07,,Status: 'Order Received' -> 'Credit Review'; Est: '2026-12-07' -> ''
+unchanged,St. George,Kubota,Other,DCU6770,1001358915,1.0,871,953,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Other,DCU6770,1001358916,1.0,872,954,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Other,DCU6770,1001358917,1.0,873,955,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Other,DCU6770,1001358918,1.0,874,956,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Other,DCU6770,1001358919,1.0,875,957,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Other,DCU6770,1001358920,1.0,876,958,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Other,DCU6770,1001358921,1.0,877,959,Pending Shipment,Pending Shipment,2026-12-02 00:00:00,2026-12-02 00:00:00,
+unchanged,St. George,Kubota,Other,DCU6770,1001358922,1.0,878,960,Pending Shipment,Pending Shipment,2026-12-03 00:00:00,2026-12-03 00:00:00,
+unchanged,St. George,Kubota,Other,DCU6770,1001358923,1.0,879,961,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001358924,1.0,880,962,Order Received,Order Received,2027-01-15 00:00:00,2027-01-15 00:00:00,
+unchanged,St. George,Kubota,Other,DCU6770,1001358925,1.0,881,963,Order Received,Order Received,2027-01-22 00:00:00,2027-01-22 00:00:00,
+unchanged,St. George,Kubota,Other,DCU6770,1001415541,1.0,882,964,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001415542,1.0,883,965,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001415543,1.0,884,966,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001415544,1.0,885,967,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001415546,1.0,886,968,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001415547,1.0,887,969,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001415548,1.0,888,970,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001415549,1.0,889,971,Order Received,Order Received,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001510612,1.0,890,972,Credit Review,Credit Review,,,
+unchanged,St. George,Kubota,Other,DCU6770,1001510613,1.0,891,973,Credit Review,Credit Review,,,
+added,St. George,Kubota,Other,DCU6770,1001550993,1,,974,,Credit Review,,,"new line from Kubota file row 991, line 000012"
+unchanged,St. George,Kubota,Other,FCL-45,1001108270,1.0,892,975,Order Received,Order Received,2027-01-06 00:00:00,2027-01-06 00:00:00,
+added,St. George,Land Pride,Attachment,AP-SRB1566,SO 03415816-00,2,,976,,Planned (PLN),,2027-03-30,"new line from Land Pride file row 6, line 1.00"
+added,St. George,Land Pride,Attachment,BB1248,SO 03415811-00,2,,977,,On hand at vendor (ONH),,2026-12-15,"new line from Land Pride file row 7, line 3.00"
+added,St. George,Land Pride,Attachment,BB1248,SO 03416874-00,2,,978,,On hand at vendor (ONH),,2026-12-16,"new line from Land Pride file row 9, line 1.00"
+added,St. George,Land Pride,Attachment,BB1260,SO 03415811-00,2,,979,,On hand at vendor (ONH),,2026-12-15,"new line from Land Pride file row 14, line 1.00"
+added,St. George,Land Pride,Attachment,BB1260,SO 03415811-00,2,,980,,On hand at vendor (ONH),,2026-12-15,"new line from Land Pride file row 15, line 2.00"
+added,St. George,Land Pride,Attachment,BB1560,SO 03415810-00,2,,981,,Planned (PLN),,2027-05-11,"new line from Land Pride file row 19, line 1.00"
+added,St. George,Land Pride,Attachment,BB1572,SO 03415810-00,2,,982,,Planned (PLN),,2027-05-11,"new line from Land Pride file row 23, line 2.00"
+added,St. George,Land Pride,Attachment,BB2572,SO 03415810-00,1,,983,,Planned (PLN),,2027-03-11,"new line from Land Pride file row 25, line 3.00"
+added,St. George,Land Pride,Attachment,BB2572,SO 03415810-00,1,,984,,Planned (PLN),,2027-03-11,"new line from Land Pride file row 26, line 4.00"
+added,St. George,Land Pride,Attachment,PFL1242,SO 03415808-00,3,,985,,On hand at vendor (ONH),,2026-12-14,"new line from Land Pride file row 32, line 2.00"
+added,St. George,Land Pride,Attachment,PFL2042,SO 03415808-00,3,,986,,Planned (PLN),,2027-01-25,"new line from Land Pride file row 36, line 1.00"
+updated,St. George,Land Pride,Attachment,RB1672,SO 03222807-03,2.0,893,987,Planned (PLN),Planned (PLN),2027-02-10,2027-03-11,Est: '2027-02-10' -> '2027-03-11'
+added,St. George,Land Pride,Attachment,RCR1272,SO 03415817-00,2,,988,,Planned (PLN),,2027-02-03,"new line from Land Pride file row 50, line 1.00"

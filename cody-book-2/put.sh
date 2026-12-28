@@ -1,0 +1,2 @@
+# usage: put.sh hash name  (landscape 1152x864 or portrait for cover)
+cd /workspace/cody-book-2/art; if [ "$2" = cover ]; then convert /cursor/stores/store-060cf528-6e27-4678-a554-231299c05d60/grok-bot/agents/b9cd18f2-7b53-47a5-a9e1-1efbc99ccdd2/assets/$1.jpg -resize 864x1152! -quality 92 ../cover-art.jpg; else convert /cursor/stores/store-060cf528-6e27-4678-a554-231299c05d60/grok-bot/agents/b9cd18f2-7b53-47a5-a9e1-1efbc99ccdd2/assets/$1.jpg -resize 1152x864! -quality 92 $2.jpg; fi

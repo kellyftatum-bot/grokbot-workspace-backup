@@ -1,0 +1,11 @@
+Claude Remote
+
+[10-27 10:37 assistant] Hi Kelly! I'm checking now whether I can reach the Claude Code sessions on your Mac.
+
+[10-27 10:38 assistant] I can't reach your Mac yet, because the Claude Remote connector isn't hooked up to me. It's a small open-source helper (claude-remote on GitHub) that runs on your Mac and gives me a web address to connect through. Once I have that address, I can list your Claude Code sessions, send them tasks, and bring the results back to you here.
+
+[10-27 10:40 user] So I don't have a mac... how can I achieve this on a Windows?
+
+[10-27 10:40 assistant] Good to know. Let me check whether the helper has any Windows support before I suggest a route.
+
+[10-27 10:40 assistant] That helper is Mac-only for now: its installer relies on macOS, and it isn't built or tested for Windows. You can still get most of what you're after, though. Your Windows PC is already linked to me, so I can run Claude Code on it directly (each command waits for your approval). I can also run Claude Code on my own computer, so nothing touches your PC at all. Running it inside WSL, the Linux layer on Windows, might work too, but nobody supports that, so I'd only try it if you specifically want that setup.

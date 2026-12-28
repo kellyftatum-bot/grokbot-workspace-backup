@@ -1,0 +1,64 @@
+{
+ "mode": "write",
+ "pdfs": 15,
+ "counts": {
+  "attachment_only": 2,
+  "match": 5,
+  "no_match": 8
+ },
+ "writes": [
+  {
+   "tab": "Sandy Equipment",
+   "sheetId": 1548844889,
+   "cell": "J220",
+   "row": 220,
+   "value": "Moved 2026-12-10: out of St. George yard, Machine Sale (Machine Movement)",
+   "previous": "",
+   "check_cell": "D220",
+   "expect_serial": "KBULMDHRLSGJ28997"
+  },
+  {
+   "tab": "Springville Equipment",
+   "sheetId": 91588162,
+   "cell": "J20",
+   "row": 20,
+   "value": "Moved 2026-12-04: out of Springville yard, Machine Sale (Machine Movement)",
+   "previous": "",
+   "check_cell": "D20",
+   "expect_serial": "KBCDZ18CPS3J14813"
+  },
+  {
+   "tab": "Sandy Equipment",
+   "sheetId": 1548844889,
+   "cell": "J148",
+   "row": 148,
+   "value": "Moved 2026-12-10: out of Sandy yard, New Machine delivery (Machine Movement)",
+   "previous": "",
+   "check_cell": "D148",
+   "expect_serial": "A5KC2HDBVTG022917"
+  },
+  {
+   "tab": "Sandy Equipment",
+   "sheetId": 1548844889,
+   "cell": "J143",
+   "row": 143,
+   "value": "Moved 2026-12-10: out of Sandy yard, New Machine delivery (Machine Movement)",
+   "previous": "",
+   "check_cell": "D143",
+   "expect_serial": "A5KC2HDBKSG014617"
+  },
+  {
+   "tab": "Sandy Equipment",
+   "sheetId": 1548844889,
+   "cell": "J210",
+   "row": 210,
+   "value": "Moved 2026-12-10: out of Sandy yard, Dealer Transfer (Machine Movement)",
+   "previous": "",
+   "check_cell": "D210",
+   "expect_serial": "KBUBFAHCET1B19663"
+  }
+ ],
+ "tell_kelly": [],
+ "quiet_customer_unit_no_match": 8,
+ "quiet_rental_fleet": 0
+}

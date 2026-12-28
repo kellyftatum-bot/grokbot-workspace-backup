@@ -1,0 +1,506 @@
+mounted_not_loose applied: []
+RIMSS model rule: 51 model changes, 36 serial spellings, 0 questions
+  model: ('Equipment', 'Sandy', 'KBCZ053CVS1L48918', 'KX018-4R1', 'SVL75-3HFCC', '23369')
+  model: ('Equipment', 'Sandy', 'KBCDZ18CVT3D17467', 'KX040-5R1A', 'KX040-5R3A', '24376')
+  model: ('Equipment', 'Sandy', 'KBCDZ18CLT3D17469', 'KX040-5R1A', 'KX040-5R3A', '24408')
+  model: ('Equipment', 'Sandy', 'KBCDZ18CKT3D17500', 'KX040-5R1A', 'KX040-5R3A', '24409')
+  model: ('Equipment', 'Sandy', 'KBCDZ18CKT3G18820', 'KX040-5R1A', 'KX040-5R3AP', '24532')
+  model: ('Equipment', 'Sandy', 'KBCDZ57CCT3C16095', 'U55-5', 'U55-5R3A', '24115')
+  model: ('Equipment', 'Sandy', 'KBCDZ57CKT3D16131', 'U55-5', 'U55-5R3A', '24170')
+  model: ('Equipment', 'Sandy', 'KBCDZ57CCT3D16125', 'U55-5', 'U55-5R3A', '24169')
+  model: ('Equipment', 'Sandy', 'KBCDZ85CET3B13741', 'KX080-5', 'KX080-5R3A', '23347')
+  model: ('Equipment', 'Sandy', 'KBCDZ85CTT3B13757', 'KX080-5', 'KX080-5R3A', '23357')
+  model: ('Equipment', 'Sandy', 'KBCDZ85CCT3B13756', 'KX080-5', 'KX080-5R3A', '23354')
+  model: ('Equipment', 'Sandy', 'KBCDZ85CLT3C13917', 'KX080-5', 'KX080-5R3A', '23355')
+  model: ('Equipment', 'Sandy', 'KBUB6AHRAT1G69073', 'B2301', 'B2301HSD-1', '24310')
+  model: ('Equipment', 'Sandy', 'KBUBFAHCLT1D20427', 'LX2620HSD', 'LX2620HSDC', '23947')
+  model: ('Equipment', 'Sandy', 'KBUL5FHCJR8B55669', 'L6060DHU-1', 'L6060HSTC', '21831')
+  model: ('Equipment', 'Sandy', 'KBUL3CHRHT8E32411', 'MX6000HST', 'MX6000HSTC', '23789')
+  model: ('Equipment', 'Sandy', 'KBUM3CDCCS8G18537', 'M4', 'M4D-071HDC12', '23981')
+  model: ('Equipment', 'St. George', 'KBCZ131CETGG29208', 'SSV65P', 'SSV65PHRC', '24374')
+  model: ('Equipment', 'St. George', 'KBUBDAHRCT1C13277', 'LX3520HSD', 'LX3520HSDC', '24082')
+  model: ('Equipment', 'St. George', 'KBULSFHCHT8B10397', 'L3770DLXT', 'L3770DLXC', '23592')
+  model: ('Equipment', 'St. George', 'KBULSFHCAT8C10786', 'L3770DLXT', 'L3770DLXC', '23417')
+  model: ('Equipment', 'St. George', 'KBULSDHCTT8B10604', 'L7060PRMC', 'L6070PRMC-CWP', '24298')
+  model: ('Equipment', 'St. George', 'KBULSDHCJT8A10331', 'L6070PRMCWP', 'L6070PRMC-CWP', '23427')
+  model: ('Equipment', 'St. George', 'KBUMFCDCJT8BA6920', 'M7040HSD12', 'M7060HDC12', '24389')
+  model: ('Attachments', 'Sandy', 'K7769-1000', 'K7969', 'K7769', '24092')
+  model: ('Attachments', 'Sandy', '2520937', 'K7976', 'K7976A', '23825')
+  model: ('Attachments', 'Sandy', '1185670', 'Erskine', '900338', '21717')
+  model: ('Attachments', 'Sandy', '1185669', 'Erskine', '900338', '21718')
+  model: ('Attachments', 'Sandy', '1187495', 'Erskine', '900338', '22161')
+  model: ('Attachments', 'Sandy', '1187507', 'Erskine', '900338', '22162')
+  model: ('Attachments', 'Sandy', '1187494', 'Erskine', '900338', '22166')
+  model: ('Attachments', 'Sandy', '1187508', 'Erskine', '900338', '22165')
+  model: ('Attachments', 'Sandy', '1187493', 'Erskine', '900338', '22164')
+  model: ('Attachments', 'Sandy', '1187506', 'Erskine', '900338', '22163')
+  model: ('Attachments', 'Sandy', '2475033', 'RB0560', 'RB1672', '22483')
+  model: ('Attachments', 'Sandy', '1210525K', 'done line', 'AP-PFL4648', '23901')
+  model: ('Attachments', 'Sandy', '1192656K', 'AP-SSP1596', 'AP-SSP1584', '21735')
+  model: ('Attachments', 'Sandy', '1192854K', 'AP-SSP1596', 'AP-SSP1584', '21736')
+  model: ('Attachments', 'Sandy', 'J4598', 'LA344', 'LA344S', '23999')
+  model: ('Attachments', 'Sandy', 'G4957', 'LA1065', 'LA1065A', '23676')
+  model: ('Attachments', 'Sandy', 'G5392', 'LA1065', 'LA1065A', '23788')
+  model: ('Attachments', 'Sandy', '1170542K', 'AP-BB3096', 'BB1248', '21732')
+  model: ('Attachments', 'Sandy', '07pa0589', 'R07P Breaker', 'R02P', '21712')
+  model: ('Attachments', 'Springville', '1176016', 'ERSKIN', '300168', '19713')
+  model: ('Attachments', 'Springville', '1187506', 'ERSKINE', '900338', '22163')
+  model: ('Attachments', 'St. George', 'K7405-1000STG', 'K7405B', 'K7405', '23235')
+  model: ('Attachments', 'St. George', 'K7405-1001STG', 'K7405B', 'K7405', '23236')
+  model: ('Attachments', 'St. George', '2514327', 'PD10-09', 'PD10', '23360')
+  model: ('Attachments', 'St. George', '2514328', 'PD10-09', 'PD10', '23361')
+  model: ('Attachments', 'St. George', '2529951', 'AP-68LC', 'AP-HD68LC', '24263')
+  model: ('Attachments', 'St. George', '2529952', 'AP-68LC', 'AP-HD68LC', '24264')
+  serial: ('Attachments', 'Sandy', 'k7768-2000', 'K7768-2000')
+  serial: ('Attachments', 'Sandy', 'k7768-2000', 'K7768-2000')
+  serial: ('Attachments', 'Sandy', 'k7768-2002', 'K7768-2002')
+  serial: ('Attachments', 'Sandy', 'k7768-2002', 'K7768-2002')
+  serial: ('Attachments', 'Sandy', 'K7130-1001', 'K7130 - 1001')
+  serial: ('Attachments', 'Sandy', 'K7130-1001', 'K7130 - 1001')
+  serial: ('Attachments', 'Sandy', 'K7978-2001', 'K7978 - 2001')
+  serial: ('Attachments', 'Sandy', 'K7978-2001', 'K7978 - 2001')
+  serial: ('Attachments', 'Sandy', 'K7978-2000', 'K7978 - 2000')
+  serial: ('Attachments', 'Sandy', 'K7978-2000', 'K7978 - 2000')
+  serial: ('Attachments', 'Sandy', 'K7978-2003', 'K7978 - 2003')
+  serial: ('Attachments', 'Sandy', 'K7978-2003', 'K7978 - 2003')
+  serial: ('Attachments', 'Sandy', 'K7910-9005', 'K7910B-9005')
+  serial: ('Attachments', 'Sandy', 'K7910-9005', 'K7910B-9005')
+  serial: ('Attachments', 'Sandy', 'K7910-9008', 'K7910B-9008')
+  serial: ('Attachments', 'Sandy', 'K7910-9008', 'K7910B-9008')
+  serial: ('Attachments', 'Sandy', 'K7875-5009', 'K7875-5009 - RENTAL')
+  serial: ('Attachments', 'Sandy', 'K7875-5009', 'K7875-5009 - RENTAL')
+  serial: ('Attachments', 'Sandy', 'K7875-5011', 'K7875-5011-RENTAL')
+  serial: ('Attachments', 'Sandy', 'K7875-5011', 'K7875-5011-RENTAL')
+  serial: ('Attachments', 'Sandy', 'K7875-5026', 'K7875A-5026')
+  serial: ('Attachments', 'Sandy', 'K7875-5026', 'K7875A-5026')
+  serial: ('Attachments', 'Sandy', 'K7429-3001', 'K7429 - 3001')
+  serial: ('Attachments', 'Sandy', 'K7429-3001', 'K7429 - 3001')
+  serial: ('Attachments', 'Sandy', '07pa0589', '07PA0589')
+  serial: ('Attachments', 'Sandy', '07pa0589', '07PA0589')
+  serial: ('Attachments', 'Springville', 'K7910-9002', 'K7910B-9002')
+  serial: ('Attachments', 'Springville', 'K7910-9002', 'K7910B-9002')
+  serial: ('Attachments', 'Springville', 'K7910-9000', 'K7910B-9000')
+  serial: ('Attachments', 'Springville', 'K7910-9000', 'K7910B-9000')
+  serial: ('Attachments', 'Springville', 'K7910-9001', 'K7910B-9001')
+  serial: ('Attachments', 'Springville', 'K7910-9001', 'K7910B-9001')
+  serial: ('Attachments', 'Springville', 'K7910-9003', 'K7910B-9003')
+  serial: ('Attachments', 'Springville', 'K7910-9003', 'K7910B-9003')
+  serial: ('Attachments', 'Springville', 'K7910-9004', 'K7910B-9004')
+  serial: ('Attachments', 'Springville', 'K7910-9004', 'K7910B-9004')
+  location: ('Equipment', 'Sandy', 'Springville', 'K008-5', 'KBCAZ05CJT3A11884')
+  location: ('Equipment', 'Sandy', 'Springville', 'KX018-4R1', 'KBCGF15CATZD48873')
+  location: ('Equipment', 'Sandy', 'Springville', 'SVL75-3HFCC', 'KBCZ053CVS1L48918')
+  location: ('Equipment', 'Sandy', 'Springville', 'U48-5R3A', 'KBCDZ47CHT3A12719')
+  location: ('Equipment', 'Sandy', 'Springville', 'L6060HSTC', 'KBUL5FHCJR8B55669')
+  location: ('Equipment', 'Springville', 'Sandy', 'U55-5R3A', 'KBCDZ57CHR3E14576')
+  location: ('Equipment', 'Springville', 'Sandy', 'SSV65P', 'KBCZ131CCTGF29126')
+  location: ('Equipment', 'Springville', 'Sandy', 'SSV75PHRC', 'KBCZ141CLSGH44148')
+  location: ('Equipment', 'Springville', 'Sandy', 'SSV75PHRC', 'KBCZ141CCSGJ44375')
+  location: ('Equipment', 'Springville', 'Sandy', 'SVL65-2HC', 'KBCZ021CKSLJ39891')
+  location: ('Equipment', 'Springville', 'St. George', 'SVL75-3HCC', 'KBCZ053CCT1D54665')
+  location: ('Equipment', 'St. George', 'Sandy', 'SVL65-2HC', 'KBCZ021CKSLJ39891')
+  location: ('Equipment', 'St. George', 'Sandy', 'RTVX2C-PDLHS-1', 'A5KC2HDBETG025080')
+  location: ('Equipment', 'St. George', 'Sandy', 'L4802HST', 'KBULMCHRTTGB16224')
+  location: ('Equipment', 'St. George', 'Springville', 'L6060HSTC', 'KBUL5FHCJR8B55669')
+  location: ('Equipment', 'St. George', 'Sandy', 'M7060HDC12', 'KBUMFCDCJT8BA6920')
+  location: ('Attachments', 'Sandy', 'St. George', 'LA535', 'F2638')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7970', 'K7970-3000')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7910', 'K7910B-9002')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7910', 'K7910B-9000')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7910', 'K7910B-9001')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7910', 'K7910B-9003')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7910', 'K7910B-9004')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7870', 'K7870-6002')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7870', 'K7870-6005')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7870', 'K7870-6006')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7870', 'K7870-6008')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7870', 'K7870-7000')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7870', 'K7870-7002')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7870', 'K7870-7005')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7870', 'K7870-7006')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7875', 'K7875-6000')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7875', 'K7875-6004')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7875', 'K7875-6003')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7875', 'K7875-6005')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7875', 'K7875-6006')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7875', 'K7875-6007')
+  location: ('Attachments', 'Springville', 'Sandy', 'K7924', 'K7924-1000')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD74LC', '2441592')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD74LC', '2396796')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD74LC', '2396795')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD74LC', '2442223')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD80LC', '2397934')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD80LC', '2381573')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD80LC', '2382269')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD80LC', '2381574')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD80LC', '2382270')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD80LC', '2381587')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD80LC', '2381588')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD68LC', '2529969')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-HD68LC', '2529970')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-PFL4648 48"', '1190665K')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-PFL4648 48"', '1190667K')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-PFL4648 48"', '1190666K')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-PFL4648 48"', '1190635K')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-PFL4648 48"', '1190636K')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-PFL4648 48"', '1190637K')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-PFL4648 48"', '1194159K')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-PFL4648 48"', '1194160K')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-PFL4648 48"', '1194161K')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-PFL4648 48"', '1190659K')
+  location: ('Attachments', 'Springville', 'Sandy', 'AP-PFL4648 48"', '1190660K')
+  location: ('Attachments', 'Springville', 'Sandy', '300168', '1176016')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7970', 'K7970-2005')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7970', 'K7970-2006')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7970', 'K7970-2007')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7872A', '2494281')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7872A', '2494282')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7872A', '2494284')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7872A', '2494283')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7874', 'K7874-4000')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7915', 'K7915-2003')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7915', 'K7915-2004')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7917A', '2522127')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7917A', '2522128')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7917A', '2522130')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7917A', '2522129')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7919A', '2522195')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7919A', '2522196')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7920A', '2520824')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7920A', '2520823')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7921A', '2522215')
+  location: ('Attachments', 'St. George', 'Sandy', 'K7921A', '2522220')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-CPF-1236', '1220971K')
+  location: ('Attachments', 'St. George', 'Springville', 'BS20', '2479384')
+  location: ('Attachments', 'St. George', 'Sandy', 'QH05', '2363991')
+  location: ('Attachments', 'St. George', 'Sandy', 'QH05', '2363992')
+  location: ('Attachments', 'St. George', 'Sandy', 'QH05', '2363989')
+  location: ('Attachments', 'St. George', 'Sandy', 'QH16', '2019143')
+  location: ('Attachments', 'St. George', 'Sandy', 'BB1254', '2505378')
+  location: ('Attachments', 'St. George', 'Sandy', 'BB1254', '2505379')
+  location: ('Attachments', 'St. George', 'Sandy', 'RB0548', '2553014')
+  location: ('Attachments', 'St. George', 'Sandy', 'RB0548', '2553013')
+  location: ('Attachments', 'St. George', 'Sandy', 'RB0560', '2450045')
+  location: ('Attachments', 'St. George', 'Sandy', 'RB0560', '2514491')
+  location: ('Attachments', 'St. George', 'Sandy', 'RB0560', '2514492')
+  location: ('Attachments', 'St. George', 'Sandy', 'RB0560', '2457324')
+  location: ('Attachments', 'St. George', 'Sandy', 'GS0548', '2531934')
+  location: ('Attachments', 'St. George', 'Sandy', 'sA10', '2497299')
+  location: ('Attachments', 'St. George', 'Sandy', 'SA10', '2438595')
+  location: ('Attachments', 'St. George', 'Sandy', 'RCR1248', '2379186')
+  location: ('Attachments', 'St. George', 'Sandy', 'RCR1272', '2224368')
+  location: ('Attachments', 'St. George', 'Sandy', 'RGR1274', '2553927')
+  location: ('Attachments', 'St. George', 'Sandy', 'RTA1258', '2461665')
+  location: ('Attachments', 'St. George', 'Sandy', 'RB1672', '2338112')
+  location: ('Attachments', 'St. George', 'Sandy', 'RB2684', '2552464')
+  location: ('Attachments', 'St. George', 'Sandy', 'RB2684', '2552463')
+  location: ('Attachments', 'St. George', 'Sandy', 'PD10', '2514327')
+  location: ('Attachments', 'St. George', 'Sandy', 'PD10', '2514328')
+  location: ('Attachments', 'St. George', 'Sandy', 'PD15', '2011747')
+  location: ('Attachments', 'St. George', 'Sandy', 'HD25', '2505177')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD80LC', '2382273')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD80LC', '2382271')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD80LC', '2382275')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD80LC', '2382274')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD80LC', '2382272')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD80LC', '2166288')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD80LC', '2381051')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2396788')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2396790')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2396651')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2495541')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2396787')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2396789')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2396652')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2495542')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2398588')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2398595')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2441834')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD74LC', '2441833')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD68LC', '2529951')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD68LC', '2529952')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD68LC', '2460092')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-HD68LC', '2460091')
+  location: ('Attachments', 'St. George', 'Sandy', 'PFL1242', '2515434')
+  location: ('Attachments', 'St. George', 'Sandy', 'PFL1242', '2515433')
+  location: ('Attachments', 'St. George', 'Sandy', 'PFL1242', '2515435')
+  location: ('Attachments', 'St. George', 'Springville', 'PFL1242', '2474616')
+  location: ('Attachments', 'St. George', 'Sandy', 'PFL1242', '2449972')
+  location: ('Attachments', 'St. George', 'Springville', 'PFL1242', '2474617')
+  location: ('Attachments', 'St. George', 'Springville', 'PFL1242', '2474618')
+  location: ('Attachments', 'St. George', 'Sandy', 'PFL1242', '2449973')
+  location: ('Attachments', 'St. George', 'Sandy', 'PFL1242', '2449974')
+  location: ('Attachments', 'St. George', 'Springville', 'PFL3048', '2450076')
+  location: ('Attachments', 'St. George', 'Springville', 'PFL3048', '2450077')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-PFL4648', '1190638K')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-PFL4648', '1190640K')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-PFL4648', '1190656K')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-PFL4648', '1190639K')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-PFL4648', '1189546K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201700K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201701K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201702K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201697K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201698K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201699K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201688K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201689K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201690K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201577K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201578K')
+  location: ('Attachments', 'St. George', 'Springville', 'AP-PFL4648', '1201579K')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-SRB1572', '1140541K')
+  location: ('Attachments', 'St. George', 'Sandy', 'AP-SRB1572', '1140542K')
+serial additions: [('AP-CSA10', '1158005K', 'added at St. George'), ('AP-EA20', '1217456K', 'added at Sandy'), ('AP-HD74LC', '2398594', 'added at Sandy'), ('AP-HD74LC', '2380395', 'added at Sandy'), ('AP-HD74LT', '2458564', 'added at Sandy'), ('AP-HD80LC', '2397927', 'added at Sandy'), ('AP-HD84LC', '1140456K', 'added at Sandy'), ('AP-HD84LC', '1140457K', 'added at Sandy'), ('AP-PFL4648', '1190654K', 'added at Sandy'), ('AP-PFL4648', '1190655K', 'added at Sandy'), ('AP-PFL4648', '1210526K', 'added at Sandy'), ('AP-SBL3574', '1159657K', 'added at Sandy'), ('AP-SC2560', '1217148K', 'added at Sandy'), ('BB2572', '2551482', 'added at Sandy'), ('GS1572', '2564135', 'added at Sandy'), ('RB0548', '2553013', 'already on a tab - not added'), ('RB0548', '2553014', 'already on a tab - not added'), ('RGR1274', '2553925', 'added at Sandy'), ('RGR1274', '2553927', 'already on a tab - not added')]
+count adjusted for RIMSS-moved serials: ["('AP-BB3096', 1, 0)", "('AP-SSP1584', None, '+2 (not on her count list)')", "('AP-SSP1596', 2, 0)", "('BB1248', 3, 4)", "('RB0560', 5, 4)", "('RB1672', 4, 5)"]
+per-part physical count: 67 of 67 parts set; changed [('AP-AB84', 0, 1), ('AP-CPF1236', 5, 6), ('AP-EA20', 1, 2), ('AP-HD68LC', 1, 4), ('AP-HD74LC', 11, 47), ('AP-HD74LLC', 0, 1), ('AP-HD74LT', 3, 1), ('AP-HD80LC', 7, 22), ('AP-PFL4648', 10, 9), ('AP-SRB1572', 1, 2), ('BB1248', 2, 3), ('BB2572', 1, 0), ('GS0548', 0, 1), ('K7429A', 0, 2), ('K7872A', 0, 6), ('K7875A', 0, 3), ('K7976A', 0, 1), ('PD10', 2, 4), ('PD15', 1, 0), ('PFL2042', 1, 2), ('PFL6448', 2, 3), ('QH05', 6, 4), ('RB1672', 3, 4), ('RCR1260', 1, 0), ('RTA1250', 3, 2), ('RTA1258', 0, 1), ('RTA1266', 0, 1), ('STB0554', 0, 1), ('STB1596', 0, 3)] SKIPPED [('BB1260', 2, {'St. George': 3}), ('BB1266', 1, {'St. George': 2}), ('K7426A', 2, {'St. George': 3}), ('K7917A', 4, {'St. George': 5})] SERIAL-ROW CONFLICTS [('BB2572', 1, 'Sandy', '2551482')]
+RIMSS WGID map: {'filled Attachments': 443, 'not applied: 0 matching rows': 79, 'filled Equipment': 259, 'filled Used': 2}
+model overrides: []
+Wrote before_tracker.xlsx (800,524 bytes; 945,671 before packing)
+at-a-glance variants (our part -> row) [('K7875A', 'K7875'), ('K7919A', 'K7919')]
+at-a-glance per location {'listed': {'Sandy': (336, 14), 'Springville': (100, 7), 'St. George': (134, 9)}, 'other': {'Sandy': (325, 194), 'Springville': (5, 20), 'St. George': (67, 178)}, 'mach_groups': {'Sandy': (105, 31), 'Springville': (100, 26), 'St. George': (64, 33)}, 'mach_other': {'Sandy': (93, 92), 'Springville': (0, 3), 'St. George': (34, 53)}, 'att_ok': True, 'mach_ok': True}
+on-order files [('kubota_on_order_2026-12-08.xlsx', 'Export', 1047, 'Est Delivery Date'), ('landpride_on_order_2026-12-08.csv', '(csv)', 6, 'PEG_DATE')]
+file-line status Counter({('Kubota order file', 'On order - no delivery date'): 844, ('Kubota order file', 'On order - has delivery date (today or later)'): 60, ('Kubota order file', 'Delivery date passed - not counted'): 50, ('Kubota order file', 'Retail (customer) order - not counted'): 48, ('Kubota order file', 'Cancelled - not counted'): 45, ('LandPride order file', 'Delivery date passed - not counted'): 4, ('LandPride order file', 'On order - has delivery date (today or later)'): 2})
+sold-still-listed 81 Counter({('Loose attachment', 'Sandy'): 28, ('Loose attachment', 'St. George'): 24, ('Loose attachment', 'Springville'): 13, ('Machine', 'St. George'): 9, ('Machine', 'Sandy'): 5, ('Machine', 'Springville'): 2})
+equipment 396 | attachments 1002 | on_order 1092 | used 18 | compat compact 126 | compat rows 2908 | compat map 399 | issues 678
+physical-count overrides: {'no single matching row': 19, 'tab has a newer complete count': 221}
+   Sandy AP-AB84 1221593K -> no single matching row (0) - not applied
+   Sandy AP-BB3096 1170542K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-CPF1236 1220968K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-CPF1236 1220969K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-CPF1236 1220970K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-CPF1236 1220971K -> no single matching row (0) - not applied
+   Sandy AP-CPF1236 1220972K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-CPF1236 1220973K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-CPF1242 1220851K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-CPF1242 1220852K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-CTR1036 1217078K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-CTR1036 1217081K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-CTR1036 1217086K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-EA35 1204173K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD68LC 2529957 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD68LC 2529958 -> no single matching row (0) - not applied
+   Sandy AP-HD74LC 2380382 -> no single matching row (0) - not applied
+   Sandy AP-HD74LC 2380393 -> no single matching row (0) - not applied
+   Sandy AP-HD74LC 2503156 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD74LC 2503157 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD74LC 2503158 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD74LC 2503159 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD74LC 2503166 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD74LC 2503167 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD74LC 2503171 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD74LC 2503174 -> no single matching row (0) - not applied
+   Sandy AP-HD74LC 2503175 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD74LC 2503178 -> no single matching row (0) - not applied
+   Sandy AP-HD74LC 2503185 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD74LC 2503186 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD80LC 2381049 -> no single matching row (0) - not applied
+   Sandy AP-HD80LC 2381591 -> no single matching row (0) - not applied
+   Sandy AP-HD80LC 2381592 -> no single matching row (0) - not applied
+   Sandy AP-HD80LC 2397979 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD80LC 2397980 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD80LC 2397981 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD80LC 2397982 -> no single matching row (0) - not applied
+   Sandy AP-HD80LC 2397985 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-HD80LC 2397986 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-PFL4648 1190622K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-PFL4648 1190623K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-PFL4648 1190624K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-PFL4648 1190625K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-PFL4648 1190626K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-PFL4648 1190627K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-PFL4648 1190653K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-PFL4648 1190662K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-PFL4648 1190663K -> no single matching row (0) - not applied
+   Sandy AP-PFL4648 1190664K -> no single matching row (0) - not applied
+   Sandy AP-PFL4648 1210525K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-SBL2574 1180082K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-SBL2574 1180091K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-SBL2574 1180093K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-SBL3074 1171476K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-SBL3084 1197594K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-SBL3584 1197881K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-SRB1572 1140543K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-SRB1572 1140544K -> no single matching row (0) - not applied
+   Sandy AP-SSP1596 1192656K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy AP-SSP1596 1192854K -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy BB1248 2378411 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy BB1248 2378412 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy BB1260 2394522 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy BB2584 2444006 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy BS30 2435086 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy FSP500 2446969 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy FSP500 2447022 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy FSP500 2447023 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy FSP500 2447024 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy FSP700 2067628 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy K7872A 2494325 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy K7872A 2494326 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy K7872A 2494327 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy K7872A 2494328 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy K7875A 2493578 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy K7875A 2493579 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy K7875A 2493618 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy K7875A 2493619 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy PD10 2252787 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy PD10 2252788 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy PD15 2012102 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy PFL1242 2514790 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy PFL1242 2514791 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy PFL2042 2451098 -> no single matching row (0) - not applied
+   Sandy PFL2042 2451099 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy PFL6448 2095071 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy PFL6448 2186592 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy QH05 2363995 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy QH05 2363996 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy QH05 2363997 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy QH05 2363998 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy QH05 2363999 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy QH05 2364000 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy RB0560 2475033 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy RB1660 2295553 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy RB1672 2489473 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy RB1672 2489474 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy RB1672 2514786 -> no single matching row (0) - not applied
+   Sandy RCR1260 2373880 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy RTA1242 2543681 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy RTA1242 2543684 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy RTA1250 2451794 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy RTA1250 2451938 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy STB0554 2457042 -> no single matching row (0) - not applied
+   Sandy STB1596 2539709 -> no single matching row (0) - not applied
+   Sandy STB1596 2539894 -> no single matching row (0) - not applied
+   Sandy WB10 2103666 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Sandy WB10 2103667 -> tab has a newer complete count (11/18/2026) - sheet wins
+   Springville AP-HD68LC 2529969 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD68LC 2529970 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD74LC 2396795 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD74LC 2396796 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD74LC 2441592 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD74LC 2495557 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD80HC 2404715 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD80LC 2381573 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD80LC 2381574 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD80LC 2381587 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD80LC 2381588 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD80LC 2382269 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD80LC 2382270 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-HD80LC 2397934 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-PFL4648 1190635K -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-PFL4648 1190636K -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-PFL4648 1190637K -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-PFL4648 1190659K -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-PFL4648 1190660K -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-PFL4648 1190665K -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-PFL4648 1190666K -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville AP-PFL4648 1190667K -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville K7872A 2494799 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville K7872A 2494801 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD68LC 2460091 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD68LC 2460092 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD68LC 2529951 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD68LC 2529952 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2396651 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2396652 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2396787 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2396788 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2396789 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2396790 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2398588 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2398595 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2441833 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2441834 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2495541 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD74LC 2495542 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD80LC 2382271 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD80LC 2382272 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD80LC 2382273 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD80LC 2382274 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-HD80LC 2382275 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1190638K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1190639K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1190640K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1190656K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1190657K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201577K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201578K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201579K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201688K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201689K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201690K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201697K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201698K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201699K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201700K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201701K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-PFL4648 1201702K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-SRB1572 1140541K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George AP-SRB1572 1140542K -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George BB1248 2478347 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George BB1254 2505378 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George BB1254 2505379 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George BB1260 2456062 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George BB1266 2489261 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George BS20 2479384 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George BS30 2435178 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George BS30 2487368 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George GS0548 2531934 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George HD25 2505177 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7426A 2522261 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7426A 2522262 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7428A 2522371 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7429A 2522422 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7429A 2522431 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7872A 2494073 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7872A 2494075 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7872A 2494281 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7872A 2494282 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7872A 2494283 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7875A 2493604 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7875A 2493605 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7875A 2493690 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7875A 2493691 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7875A 2493753 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7917A 2522127 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7917A 2522128 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7917A 2522129 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7917A 2522130 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7919A 2522195 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7919A 2522196 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7920A 2520823 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7920A 2520824 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7921A 2522215 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George K7921A 2522220 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PD10 2514327 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PD10 2514328 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PD15 2489899 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PFL1242 2449972 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PFL1242 2449973 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PFL1242 2449974 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PFL1242 2474616 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PFL1242 2474617 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PFL1242 2474618 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PFL1242 2515433 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PFL1242 2515434 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PFL1242 2515435 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PFL3048 2450076 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George PFL3048 2450077 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George RB0560 2450045 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George RB0560 2457324 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George RB0560 2514491 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George RB0560 2514492 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George RB1672 2338112 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George RB2684 2552463 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George RB2684 2552464 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George RCR1248 2379186 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George RCR1272 2224368 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George RTA1258 2461665 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George SA10 2438595 -> tab has a newer complete count (11/11/2026) - sheet wins
+   St. George SA10 2497299 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville K7968 K7968-23300 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville K7968 K7968-23303 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville K7968 K7968-23304 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville K7968 K7968-23305 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville K7968 K7968-23306 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville K7968 K7968-23307 -> tab has a newer complete count (11/11/2026) - sheet wins
+   Springville K7968 K7968-23308 -> tab has a newer complete count (11/11/2026) - sheet wins

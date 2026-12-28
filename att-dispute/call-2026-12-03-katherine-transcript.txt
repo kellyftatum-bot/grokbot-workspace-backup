@@ -1,0 +1,114 @@
+Call transcript — Kelly Ferguson and AT&T Office of the President
+================================================================
+Date of call: Thursday, December 3, 2026
+Recording metadata: creation_time 2026-12-03T22:50:22Z (3:50 PM America/Denver),
+  Samsung/Android, mono AAC, 48 kHz, 6 minutes 23.61 seconds.
+Participants:
+  - Kelly Ferguson (account holder, account ending 9297)
+  - Katie Yurco, AT&T Office of the President (email name Katherine Yurco;
+    g06300@president.att-mail.com; 877-981-3661 ext. 8911)
+Case / inquiry number stated on the call: 5657537 (known written form: 0005657537)
+Source audio: 72bc2bf6f0e4a63fce4d0894afd4223707aa02446c38192da4c3ed843027f21c.m4a
+Transcription: faster-whisper 1.2.1, model "medium", compute_type int8, English.
+  A second pass was run on cleaned/isolated clips for uncertain phrases.
+Quality: Generally good. On this recording the far-end (Katie / IVR) is louder
+  than Kelly. Speaker labels use conversation context plus that loudness pattern.
+  Uncertain or corrected phrases are marked in brackets. This is not a
+  professional court transcript.
+
+SENSITIVE: An account passcode was spoken on this call and appears below.
+  Treat this file as confidential. Do not forward it casually. The recap email
+  does not include the passcode.
+
+Uncertain or second-pass notes
+------------------------------
+- The recording starts mid-IVR prompt. The first word "4-digit" is likely the
+  end of a standard "enter the 4-digit extension" prompt.
+- She introduced herself as "Katie." The surname was low-confidence in ASR
+  (Yurco / Yurko / Yerko). Spelling used here is the known Yurco.
+- "I'd have your case" is what the model heard (fairly high confidence). The
+  following sentence makes the meaning clear: she has been assigned the case.
+- "Oh, it's totally fine" (consent to AT&T recording the call): "totally" was
+  lower confidence, but the reply clearly grants consent.
+- Account passcode: heard as 0-2-2-5 on two isolated passes. The leading 0 was
+  weaker than the last three digits. Whisper first aligned the digits to later
+  silence; the actual quieter speech is just after "Yep" and just after
+  "one more time." Marked uncertain.
+- "It just rained a couple of times": ASR consistently heard "rained" (high
+  confidence). In context this is almost certainly "rang." Left as heard, with
+  a note.
+- "baseline 800 number" was consistent and high-confidence on both passes.
+  Possibly "basically an 800 number," but not changed.
+- "It is up here" in the first pass was improved on a second pass to
+  "It is, let me just scroll up here, it is …" That wording is used below.
+- Case number digits 5-6-5-7-5-3-7 were spoken and match 5657537 / 0005657537.
+- "9 a.m. to 5:30 p.m. Eastern": "5:30" is slightly lower confidence on "30"
+  but is consistent with her known hours and a second-pass "5 30 p.m."
+- Closing "Bye bye / Bye" turns overlap; labels are best-effort.
+
+Timestamp convention: [MM:SS] is the start of the line (rounded).
+
+------------------------------------------------------------------------------
+
+[00:00] IVR: [recording starts mid-prompt] 4-digit extension of the person you wish to reach.
+[00:04] IVR: One moment while I get an agent to help you.
+
+[00:24] Katie: Hello, you've reached Katie Yurco with the AT&T Office of the President. May I have your name and case number, please?
+[00:30] Kelly: My name is Kelly Ferguson. I'm returning your call.
+[00:34] Katie: Hi, Kelly. How are you?
+[00:35] Kelly: I'm doing good. How are you?
+[00:37] Katie: Good. I apologize. I got a little bit held up on a previous call.
+[00:42] Kelly: Oh, no worries.
+[00:44] Katie: Okay. Give me one moment while I pull up your file.
+[00:47] Kelly: Take your time.
+[00:49] Katie: Are you having a good day so far?
+[00:51] Kelly: I'm having a busy day. It sounds like you are, too.
+[00:55] Katie: Yes, ma'am. It never stops, especially right around the holidays.
+[01:00] Kelly: Oh, yeah. I'm sure.
+[01:04] Katie: Okay. And this call is being recorded. Is that okay with you?
+[01:07] Kelly: Oh, it's totally fine.
+[01:09] Katie: Perfect. Okay. So I was just giving you a call to let you know that I'd have your case.
+[01:15] Katie: I have been assigned your case and I will be working on it going forward.
+[01:20] Katie: And you were the account holder of this wireless account that's in question, right?
+[01:25] Kelly: Correct.
+[01:26] Katie: Okay. Perfect. And then can you just do me a favor and verify the passcode on that account, please?
+[01:35] Katie: The four-digit?
+[01:36] Katie: Yep.
+[01:36] Kelly: [four-digit account passcode; heard as 0-2-2-5, first digit less certain]
+[01:38] Katie: Let me just double check. One moment. One moment. Let me just reload your account here.
+[02:15] Kelly: No worries.
+[02:55] Katie: Here we go. Now we're getting somewhere.
+[03:10] Katie: Okay. Can you repeat that passcode one more time?
+[03:13] Kelly: [same four-digit passcode; heard again as 0-2-2-5, first digit less certain]
+[03:15] Katie: Yes, ma'am. Thank you. I do have you verified.
+[03:18] Katie: So would you prefer to communicate case updates going forward through email or over the phone?
+[03:24] Kelly: Through email, preferably.
+[03:26] Katie: Okay. Yeah. It seemed like because even after I received that email, I tried calling you back and it's still, I don't know what it was. It just rained [likely: rang] a couple of times and then it just disconnected. It was strange.
+[03:36] Kelly: Yeah. Now every time I've tried to call you, I get a warning from T-Mobile saying that this is a scam number.
+[03:42] Katie: It might be just because it has an extension and it's like a baseline 800 number.
+[03:50] Katie: Yeah, you're the first person that's happened to. You must have a pretty good spam block.
+[03:56] Katie: Okay. So I did receive your case and was there anything additional that has happened between the time you submitted this case and now that you would like me to be aware of?
+[04:07] Kelly: I got a collections bill from you guys for like $667.
+[04:12] Katie: Okay. Okay. Let me just add that. You said $667.
+[04:22] Kelly: Let me see. It is November 26th. I'm sorry. $678.74.
+[04:33] Katie: $678.74. Okay. Okay. I'm just going ahead and adding that in there so we can address that.
+[04:53] Katie: Okay. All right. I've got that added to your case file, but I just wanted to let you know that I am working on the case.
+[04:59] Katie: I only just started doing my investigations on your case and just some expectations.
+[05:06] Katie: I will be following up with you every 48 hours until we have a resolution and until this case is closed.
+[05:12] Katie: And then you said your preferred contact preferences email. So I'm going to go ahead and set that.
+[05:18] Katie: And if you do have any questions while I'm working on things or anything else that you would like to add, please feel free to call me or email me and I will get back to you about any questions or concerns that you have.
+[05:31] Kelly: Perfect. I appreciate that.
+[05:33] Katie: Absolutely. And do you have your, did I give you your case number?
+[05:37] Katie: And I did give you my phone number and my contact hours of 9 a.m. to 5:30 p.m. Eastern.
+[05:45] Katie: Do you have your case number?
+[05:47] Kelly: No. What is that?
+[05:48] Katie: It is, let me just scroll up here, it is five, six, five, seven, five, three, seven.
+[06:01] Kelly: Perfect. I appreciate that.
+[06:03] Katie: You're very welcome.
+[06:04] Katie: Do you have any other questions for me as of right now, Kelly?
+[06:07] Kelly: No, ma'am.
+[06:09] Katie: All right. Perfect. Well, I will be doing my investigations on this case and I will get back to you within 48 hours.
+[06:17] Kelly: Okay. I appreciate it. Thank you.
+[06:19] Katie: You're very welcome. Have a great night.
+[06:21] Kelly: You too. Bye bye.
+[06:22] Katie: Bye.

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<style>@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow%20Condensed/BarlowCondensed-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:block;}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow%20Condensed/BarlowCondensed-Medium.ttf') format('truetype');font-weight:500;font-style:normal;font-display:block;}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow%20Condensed/BarlowCondensed-SemiBold.ttf') format('truetype');font-weight:600;font-style:normal;font-display:block;}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow%20Condensed/BarlowCondensed-Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:block;}
+@font-face{font-family:'Source Sans 3';src:url('file:///usr/share/fonts/truetype/sand-box/google/Source%20Sans%203/SourceSans3-VariableFont_wght.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block;}
+@font-face{font-family:'Fraunces';src:url('file:///usr/share/fonts/truetype/sand-box/google/Fraunces/Fraunces-VariableFont_SOFT%2CWONK%2Copsz%2Cwght.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block;}
+@font-face{font-family:'Fraunces';src:url('file:///usr/share/fonts/truetype/sand-box/google/Fraunces/Fraunces-Italic-VariableFont_SOFT%2CWONK%2Copsz%2Cwght.ttf') format('truetype');font-weight:100 900;font-style:italic;font-display:block;}
+@font-face{font-family:'Karla';src:url('file:///usr/share/fonts/truetype/sand-box/google/Karla/Karla-VariableFont_wght.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block;}
+@font-face{font-family:'Syne';src:url('file:///usr/share/fonts/truetype/sand-box/google/Syne/Syne-VariableFont_wght.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block;}
+@font-face{font-family:'Geist';src:url('file:///usr/share/fonts/truetype/sand-box/google/Geist/Geist-VariableFont_wght.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block;}
+@font-face{font-family:'Big Shoulders Display';src:url('file:///usr/share/fonts/truetype/sand-box/custom/Big%20Shoulders%20Display/BigShouldersDisplay%5Bwght%5D.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block;}
+@font-face{font-family:'Barlow';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow/Barlow-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:block;}
+@font-face{font-family:'Barlow';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow/Barlow-Medium.ttf') format('truetype');font-weight:500;font-style:normal;font-display:block;}
+@font-face{font-family:'Barlow';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow/Barlow-SemiBold.ttf') format('truetype');font-weight:600;font-style:normal;font-display:block;}
+@font-face{font-family:'Barlow';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow/Barlow-Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:block;}
+@font-face{font-family:'IBM Plex Sans';src:url('file:///usr/share/fonts/truetype/sand-box/google/IBM%20Plex%20Sans/IBMPlexSans-VariableFont_wdth%2Cwght.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block;}
+@font-face{font-family:'Figtree';src:url('file:///usr/share/fonts/truetype/sand-box/google/Figtree/Figtree-VariableFont_wght.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block;}
+@font-face{font-family:'Newsreader';src:url('file:///usr/share/fonts/truetype/sand-box/google/Newsreader/Newsreader-VariableFont_opsz%2Cwght.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:block;}
+@font-face{font-family:'Newsreader';src:url('file:///usr/share/fonts/truetype/sand-box/google/Newsreader/Newsreader-Italic-VariableFont_opsz%2Cwght.ttf') format('truetype');font-weight:100 900;font-style:italic;font-display:block;}
+
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{width:100%;height:100%;overflow:hidden;background:#000;}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
+
+/* ----- Phone frame ----- */
+.phone{width:1080px;height:1920px;background:#121212;position:relative;border-radius:86px;overflow:hidden;}
+.phone-bezel{position:absolute;inset:0;border-radius:86px;box-shadow:inset 0 0 0 3px #2a2a2a, inset 0 0 0 18px #121212;pointer-events:none;z-index:20;}
+.phone-screen{position:absolute;inset:18px;border-radius:70px;overflow:hidden;background:#fff;}
+.island{position:absolute;top:28px;left:50%;transform:translateX(-50%);width:210px;height:36px;background:#000;border-radius:20px;z-index:30;}
+.status{position:absolute;top:0;left:0;right:0;height:78px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 56px 10px;z-index:25;font-family:'Geist',sans-serif;font-weight:600;font-size:26px;letter-spacing:0.02em;}
+.status.light{color:#fff;}
+.status.dark{color:#111;}
+.status-icons{display:flex;align-items:center;gap:8px;}
+.safari{position:absolute;top:78px;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:center;padding:0 36px;z-index:24;}
+.safari-pill{height:44px;border-radius:22px;padding:0 28px;display:flex;align-items:center;justify-content:center;font-family:'Geist',sans-serif;font-size:20px;font-weight:500;letter-spacing:0.01em;max-width:820px;width:100%;white-space:nowrap;overflow:hidden;}
+.safari.light .safari-pill{background:rgba(255,255,255,0.18);color:#fff;}
+.safari.dark .safari-pill{background:rgba(0,0,0,0.07);color:#222;}
+.home-bar{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);width:180px;height:8px;border-radius:4px;z-index:30;}
+.home-bar.light{background:rgba(255,255,255,0.85);}
+.home-bar.dark{background:rgba(0,0,0,0.45);}
+.page-mobile{position:absolute;inset:0;padding:0;overflow:hidden;}
+
+/* ----- Desktop browser ----- */
+.browser{width:1920px;height:1200px;background:#d8d8dc;display:flex;flex-direction:column;overflow:hidden;}
+.tb{height:52px;background:linear-gradient(#ececee,#e2e2e6);display:flex;align-items:flex-end;padding:0 16px;gap:10px;flex-shrink:0;}
+.dots{display:flex;gap:8px;padding:0 10px 14px;align-items:center;}
+.dot{width:14px;height:14px;border-radius:50%;}
+.dot.r{background:#ee6a5f;}
+.dot.y{background:#f5be4f;}
+.dot.g{background:#62c554;}
+.tab{height:40px;background:#fff;border-radius:10px 10px 0 0;padding:0 22px;display:flex;align-items:center;min-width:220px;max-width:420px;font-family:'Geist',sans-serif;font-size:16px;color:#222;font-weight:500;box-shadow:0 -1px 0 #d0d0d4;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+.toolbar{height:56px;background:#fff;display:flex;align-items:center;gap:14px;padding:0 18px;border-bottom:1px solid #e2e2e6;flex-shrink:0;}
+.navbtns{display:flex;gap:4px;color:#666;}
+.navbtns svg{display:block;}
+.omni{flex:1;height:36px;background:#f1f1f4;border-radius:18px;display:flex;align-items:center;justify-content:center;font-family:'Geist',sans-serif;font-size:15px;color:#444;font-weight:500;letter-spacing:0.01em;}
+.page-desktop{flex:1;overflow:hidden;position:relative;background:#fff;}
+
+.tag{position:absolute;z-index:40;background:#fff;color:#111;border:1.5px solid #111;box-shadow:0 2px 8px rgba(0,0,0,0.18);font-family:'Geist',sans-serif;font-weight:650;letter-spacing:0.02em;white-space:nowrap;border-radius:6px;}
+.tag.m{top:auto;bottom:48px;right:40px;font-size:18px;padding:8px 12px;}
+.tag.d{top:16px;right:24px;font-size:14px;padding:6px 10px;}
+</style></head>
+<body>
+<div class="browser">
+  <div class="tb">
+    <div class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></div>
+    <div class="tab">Top Stop Automotive</div>
+  </div>
+  <div class="toolbar">
+    
+<div class="navbtns" aria-hidden="true">
+  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l-7 6 7 6"/></svg>
+  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l7 6-7 6"/></svg>
+  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a7 7 0 1 0 2-5"/><path d="M4 4v4h4"/></svg>
+</div>
+
+    <div class="omni">Preview by PatchWork, not live</div>
+  </div>
+  <div class="page-desktop">
+<style>
+.ts{--ink:#111111;--yellow:#F0C000;--paper:#F4F5F7;--card:#fff;--muted:#3A3F45;--line:#D8DBE0;
+  font-family:'Geist',sans-serif;color:var(--ink);background:var(--paper);height:100%;}
+.ts h1,.ts h2,.ts .word{font-family:'Syne',sans-serif;font-weight:800;}
+.ts-nav{display:flex;align-items:center;justify-content:space-between;background:var(--ink);color:#fff;padding:0 64px;height:80px;}
+.ts-nav .word{font-size:28px;letter-spacing:-0.03em;}
+.ts-nav .trade{font-size:13px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:var(--yellow);font-family:'Geist',sans-serif;}
+.ts-hero{position:relative;padding:44px 64px 32px;overflow:hidden;}
+.ts-stripe{position:absolute;left:0;top:0;width:12px;height:100%;background:var(--yellow);}
+.ts-hero .kicker{font-size:14px;letter-spacing:0.18em;text-transform:uppercase;font-weight:700;margin-bottom:10px;}
+.ts-hero h1{font-size:80px;line-height:0.92;letter-spacing:-0.04em;}
+.ts-hero .addr{margin-top:20px;font-size:24px;color:var(--muted);}
+.ts-cta{display:inline-flex;align-items:center;justify-content:center;margin-top:26px;background:var(--yellow);color:var(--ink);font-family:'Syne',sans-serif;font-weight:800;letter-spacing:-0.02em;border-radius:4px;}
+.ts-art{position:absolute;right:48px;bottom:24px;}
+.ts-mid{display:grid;gap:18px;padding:0 64px;}
+.ts-card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:24px 28px;border-left:6px solid var(--yellow);}
+.ts-card h2{font-size:24px;letter-spacing:-0.03em;margin-bottom:6px;}
+.ts-card p{font-size:20px;color:var(--muted);font-weight:500;}
+.ts-svc{padding:20px 64px 0;}
+.ts-svc h2{font-size:24px;margin-bottom:14px;letter-spacing:-0.03em;}
+.ts-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.ts-pill{background:var(--ink);color:#fff;padding:20px 22px;font-family:'Syne',sans-serif;font-weight:700;letter-spacing:-0.02em;border-radius:4px;}
+.ts-foot{padding:18px 64px 0;color:var(--muted);font-size:18px;font-weight:500;}
+
+.m .ts-nav{height:auto;padding:142px 48px 28px;}
+.m .ts-nav .word{font-size:30px;}
+.m .ts-nav .trade,.d .ts-nav .trade{display:none;}
+.m .ts-hero{padding:40px 48px 32px;}
+.m .ts-hero h1{font-size:96px;}
+.m .ts-hero .addr{font-size:28px;}
+.m .ts-cta{width:100%;height:84px;font-size:36px;margin-top:32px;}
+.m .ts-mid{padding:0 48px;grid-template-columns:1fr;}
+.m .ts-card h2{font-size:30px;}
+.m .ts-card p{font-size:26px;}
+.m .ts-svc{padding:22px 48px 0;}
+.m .ts-svc h2{font-size:30px;}
+.m .ts-pill{font-size:28px;padding:26px 24px;}
+.m .ts-art{display:none;}
+.m .ts-foot{padding:22px 48px 56px;font-size:22px;}
+
+.d .ts-nav{height:60px;padding:0 72px;}
+.d .ts-nav .word{font-size:26px;}
+.d .ts-hero{padding:36px 72px 24px;min-height:360px;}
+.d .ts-hero h1{font-size:86px;}
+.d .ts-hero .addr{font-size:20px;}
+.d .ts-cta{height:60px;padding:0 32px;font-size:24px;}
+.d .ts-mid{grid-template-columns:1fr 1fr;padding:0 72px;}
+.d .ts-card h2{font-size:22px;}
+.d .ts-card p{font-size:18px;}
+.d .ts-svc{padding:18px 72px 0;}
+.d .ts-svc h2{font-size:22px;}
+.d .ts-grid{grid-template-columns:repeat(4,1fr);}
+.d .ts-pill{font-size:20px;padding:18px 18px;}
+.d .ts-art{width:360px;right:80px;bottom:28px;}
+.d .ts-foot{padding:14px 72px 0;font-size:16px;}
+</style>
+<div class="ts d">
+  <div class="ts-nav">
+    <div class="word">Top Stop Automotive</div>
+    <div class="trade">Auto repair</div>
+  </div>
+  <div class="ts-hero">
+    <div class="ts-stripe"></div>
+    
+<svg class="ts-art" viewBox="0 0 360 160" fill="none" aria-hidden="true">
+  <rect x="0" y="36" width="360" height="10" fill="#F0C000"/>
+  <rect x="40" y="56" width="280" height="6" fill="#111" opacity="0.15"/>
+  <rect x="80" y="72" width="200" height="6" fill="#111" opacity="0.10"/>
+  <g fill="#111" opacity="0.85">
+    <path d="M70 118h220c8 0 14-6 14-12v-10c0-8-4-18-18-26l-28-12H120l-24 16H70c-8 0-14 6-14 14v16c0 8 6 14 14 14z"/>
+    <circle cx="120" cy="130" r="18"/>
+    <circle cx="250" cy="130" r="18"/>
+  </g>
+  <circle cx="120" cy="130" r="8" fill="#F4F5F7"/>
+  <circle cx="250" cy="130" r="8" fill="#F4F5F7"/>
+</svg>
+
+    <div class="kicker">Auto repair</div>
+    <h1>Top Stop<br>Automotive</h1>
+    <div class="addr">2729 W 9000 S, West Jordan, UT 84088</div>
+    <div class="ts-cta">Call (801) 567-1401</div>
+  </div>
+  <div class="ts-mid">
+    <div class="ts-card"><h2>Your hours here</h2></div>
+    <div class="ts-card"><h2>Find us</h2><p>2729 W 9000 S, West Jordan, UT 84088</p></div>
+  </div>
+  <div class="ts-svc">
+    <h2>Services</h2>
+    <div class="ts-grid">
+      <div class="ts-pill">Engine repair</div>
+      <div class="ts-pill">Brakes &amp; suspension</div>
+      <div class="ts-pill">Routine maintenance</div>
+      <div class="ts-pill">Inspections</div>
+    </div>
+  </div>
+  <div class="ts-foot">2729 W 9000 S, West Jordan, UT 84088 · (801) 567-1401</div>
+</div>
+<div class="tag d">Preview by PatchWork, not live</div></div>
+</div>
+</body></html>

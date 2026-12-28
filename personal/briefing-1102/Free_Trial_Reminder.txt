@@ -1,0 +1,41 @@
+Free Trial Reminder
+
+[10-26 13:38 assistant] Hi Kelly! I'm getting a couple of things set up, so hang on a moment.
+
+[10-26 13:38 assistant] You're all set: Gmail (all four of your accounts) and Outlook are already connected. I'm starting with a sweep of those inboxes for active free trials and when each one turns into a charge, and I'll come back with the list.
+
+[10-26 13:38 assistant] I also set up a daily check every morning around 8 AM MT, weekends included since charges can land any day. It'll look for new trials and warn you here 3 days before any of them charges, and it stays quiet when there's nothing new. I'll send the first sweep's results as soon as they're in.
+
+[10-26 13:39 assistant] I swept all your inboxes, and only one active trial will actually charge you: Freelancer Plus, $9.99/month, starting Nov 22. You can cancel it for free by downgrading in your Freelancer account settings. The more urgent one isn't a trial. Your CapCut subscription through Google Play renews Wednesday, Oct 28 at $9.99 ($10.83 with tax) on your Visa ending 7378. You'd stop it under Manage subscriptions in Google Play. A few other trials are ending soon, but their emails say none of them will charge you: Buffer on your work Gmail ends around Oct 27. After that it drops to the Free plan and locks 6 of your 9 channels. Crustdata ends around Oct 29, and its bonus credits expire then. Jira switches to its free plan around Nov 7. Google Cloud is running on a $300 credit, and the email says usage during the trial isn't charged. FullEnrich started around Oct 23, but I couldn't find its end date or price, so that one still needs checking.
+
+[10-27 10:22 assistant] On it. I'm opening your Google Play subscriptions to get CapCut to its cancel screen, and I'll check with you before the final click.
+
+[10-27 10:22 assistant] I'm working through it now. I'll stop on CapCut's last cancel screen and show you exactly what it says before anything is final, since it renews tomorrow, Oct 28.
+
+[10-27 10:23 assistant] You don't need to do anything about CapCut, because it's already canceled. Google Play shows it as "Canceled. Your subscription will end on Oct 28, 2026," so tomorrow it just stops and doesn't renew. I didn't click anything on the page.
+
+[10-28 08:02 assistant] An Audible trial started this morning on kelly.f.tatum@gmail.com. Audible Standard is $0 today, and after the trial it renews at $8.99 a month plus tax on your card on file. The confirmation email doesn't say when the trial ends, so I still need to find that date. To avoid the charge it has to be canceled before then, either under Account Details on audible.com or by calling 1-888-283-5051. Your monday.com trial also ends today. Their email doesn't mention a charge, so it should just stop unless you pick a plan.
+
+[10-28 12:40 assistant] I'm on it. First I'll open Audible's cancel flow and get to the last screen, then I'll show you exactly what it says before I confirm anything.
+
+[10-28 12:40 assistant] I'm working on it now, and it'll take a few minutes. If Audible makes an offer to get you to stay, or asks for a final confirmation, I'll stop and check with you.
+
+[10-28 12:40 assistant] Audible wants you to sign in with your Amazon account first. Your password is stored encrypted and only filled into the page when it's needed, so I never see it.
+
+[10-28 20:55 user] I have free trials ending in the next few days, I need to cancel them.
+
+[10-28 20:55 assistant] Audible is the only one in the next few days that would actually charge you. It's $8.99 a month plus tax once the trial ends, and its emails don't give the end date. To cancel it I need you to sign in to Amazon using the form I sent earlier. Then I'll take it to Audible's last cancel screen and check with you before confirming. Crustdata's trial ends around Oct 29 and won't charge you, so you don't need to do anything there. monday.com already ended today without a charge. Freelancer Plus is $9.99 a month starting Nov 22, which isn't for a few weeks yet. I can cancel that one now too if you'd like.
+
+[10-30 08:05 assistant] There's a new free trial in your work Gmail (kelly@bec1.com). FastField, a mobile forms app, started a 14-day trial on Oct 29. Counting from that day it ends around Nov 12, but that's my math, not a date from the email. The welcome email doesn't say what it costs after the trial, whether a card is on file, whether it turns into a paid plan on its own, or how to cancel. Your FastField account's billing settings should show all of that. Separately, Rocket Money flagged a $23.63 "subscription increase" from Amazon Digital Services on Oct 28. Nothing marks it as a trial, but it may be worth a look. For Audible, I'm still waiting on the Amazon sign-in. If you'd like FastField canceled too, just say so and I'll add it to the list. Either way I'll show you the final screen before confirming anything.
+
+[10-30 09:37 assistant] Sure, I'll cancel FastField. First I'm opening your FastField account to see the plan, the price, and the date it would charge. I'll stop before the final confirm and check with you.
+
+[10-30 09:37 assistant] This will take a few minutes. Audible still needs you to sign in to Amazon with the form I sent earlier.
+
+[10-30 09:38 assistant] FastField wants you to sign in before I can see its billing page. The kelly@bec1.com Google account isn't signed in on my computer, so the "Log in with Google" button won't work for it. If you have a FastField password, enter it in this form. It's stored encrypted and only filled into the page when it's needed, so I never see it. If you signed up with Google instead, tell me and I'll hand you the screen so you can sign in yourself.
+
+[10-30 13:44 assistant] Thanks, your FastField login is saved in your vault. I'm signing in now and will stop at the final cancel screen.
+
+[10-30 13:44 assistant] FastField rejected the saved login with "Email or Password is incorrect." I stopped after one try so the account doesn't get locked. If you made the trial with Google, the password login won't work at all.
+
+[10-30 13:46 assistant] Okay, I've stopped working on FastField. I'll still watch it, and if I find the trial's end date or price before it charges, I'll warn you.

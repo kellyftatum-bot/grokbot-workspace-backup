@@ -1,0 +1,27 @@
+
+> test
+> tsx --test tests/*.test.ts
+
+✔ unknown tool and county slugs return 404 and known slugs return 200 (5795.793661ms)
+✔ /api/health and /county-prices.csv return 200 without a trailing-slash redirect (36.200377ms)
+✔ canonical host redirects to apex https and keeps the path (1.514106ms)
+✔ calculator matches published contract math (0.717229ms)
+✔ county price csv keeps source urls, verification, and the public-record note (0.875596ms)
+✔ indexable descriptions are unique and self-canonical paths are apex-relative (2.192427ms)
+✔ Nov 9 contract file is merged without dropping older primary rows (1.528637ms)
+✔ canonical metadata, sitemap, and robots use the apex https origin (1.830386ms)
+✔ published source has no grok.me or non-apex site origin (2.6415ms)
+✔ missing pages stay out of the sitemap and do not get a canonical (0.45976ms)
+✔ dynamic routes reject unknown params and the not-found page stays out of the index (0.720712ms)
+✔ site copy avoids the banned descriptor (1.63377ms)
+✔ Dec 7 weekly data: three new tools, Cortland Axon contract, Passim and Briefpoint notes, list-vs-net, lastmod (0.955895ms)
+✔ Dec 14 weekly data: two new tools, Bay County, Jacksonville, Allegany and Schoharie contracts, Deliberately.ai price, Passim AI correction, lastmod (2.04727ms)
+✔ Dec 21 weekly data: three new tools, Allegany PDCMS Pro and Humboldt eDefender contracts, pricing updates, Deliberately.ai SOC 2, lastmod (1.132329ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6049.400235

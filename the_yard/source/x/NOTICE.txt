@@ -1,0 +1,9 @@
+The Yard
+Bonneville Equipment desk
+
+Source export, 29 October 2026.
+Prepared for Kelly Ferguson.
+
+This archive is the application source: the yard desk, rentals, reports, logins, and the host that opens Bonneville's desk.
+The FastField sign-in is blank in this copy. Live customer slips are not included.
+Third-party packages are listed in package.json and are not part of this source.

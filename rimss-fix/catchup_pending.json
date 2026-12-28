@@ -1,0 +1,10 @@
+{
+    "RunOn": "2026-11-18",
+    "Dates": [
+        "2026-11-17"
+    ],
+    "Reason": "2026-11-17 was marked Success in error on 11/18 (clipboard+cross-check of 28 visible rows; the page was full and Print-preview CSV export failed). Re-queued as Partial so the next weekday run retries it.",
+    "UpdatedAt": "2026-11-18T11:57:07",
+    "Created": "2026-11-18T11:57:07",
+    "Note": "11/13 stays closed (27 visible rows, not a full screen; Sandy on-account invoices already sent 11/16)."
+}

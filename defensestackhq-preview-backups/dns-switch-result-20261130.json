@@ -1,0 +1,126 @@
+{
+  "aborted": false,
+  "rolledBack": false,
+  "attachError": null,
+  "deleted": [
+    {
+      "id": "c95f4773d592b58f2bc1ca2541c9ab67",
+      "name": "defensestackhq.com",
+      "result": {
+        "id": "c95f4773d592b58f2bc1ca2541c9ab67"
+      }
+    },
+    {
+      "id": "b394ba8a01ce25c751dc723ac7631d4d",
+      "name": "www.defensestackhq.com",
+      "result": {
+        "id": "b394ba8a01ce25c751dc723ac7631d4d"
+      }
+    }
+  ],
+  "apex_domain": {
+    "id": "3aa3d3dd8c50572e60de34c16c3066a7496280cd",
+    "zone_id": "ac7a8e37e21314c5c44d89a994e2fde5",
+    "zone_name": "defensestackhq.com",
+    "hostname": "defensestackhq.com",
+    "service": "defensestackhq",
+    "environment": "",
+    "cert_id": "1578a27f-7906-453e-bfb5-669057363f7b",
+    "previews_enabled": false,
+    "enabled": true
+  },
+  "www_domain": {
+    "id": "b1684e5dfa6c04a3ee7729894c449540b10e9845",
+    "zone_id": "ac7a8e37e21314c5c44d89a994e2fde5",
+    "zone_name": "defensestackhq.com",
+    "hostname": "www.defensestackhq.com",
+    "service": "defensestackhq",
+    "environment": "",
+    "cert_id": "57666021-5b4e-4d37-9d0b-e07c461befeb",
+    "previews_enabled": false,
+    "enabled": true
+  },
+  "always_use_https": {
+    "id": "always_use_https",
+    "value": "on",
+    "modified_on": "2026-11-30T17:43:25.080138Z",
+    "editable": true
+  },
+  "always_use_https_now": {
+    "id": "always_use_https",
+    "value": "on",
+    "modified_on": "2026-11-30T17:43:25.080138Z",
+    "editable": true
+  },
+  "dns_after": [
+    {
+      "id": "0a58639ad9809bbb0beff6238a65b84e",
+      "type": "TXT",
+      "name": "defensestackhq.com",
+      "content": "\"google-site-verification=2rGgSHZ4IU5-0HHAPupKG3dU62dkO-vu3BIv4uT5dy4\"",
+      "proxied": false,
+      "ttl": 1,
+      "comment": null
+    },
+    {
+      "id": "0c02065cc254ab6eef31188d65a80208",
+      "type": "AAAA",
+      "name": "defensestackhq.com",
+      "content": "100::",
+      "proxied": true,
+      "ttl": 1,
+      "comment": null
+    },
+    {
+      "id": "9ad717083f7d390143c3d8f33f463c75",
+      "type": "AAAA",
+      "name": "www.defensestackhq.com",
+      "content": "100::",
+      "proxied": true,
+      "ttl": 1,
+      "comment": null
+    }
+  ],
+  "domains_after": [
+    {
+      "id": "6f8f2fd9e4af78f04c4c1924df7d5adbf184330c",
+      "hostname": "patchworkslc.com",
+      "service": "patchwork",
+      "zone_name": "patchworkslc.com",
+      "enabled": true,
+      "previews_enabled": false
+    },
+    {
+      "id": "afbed1af7001e1a12d08715a6219f5d452169560",
+      "hostname": "www.patchworkslc.com",
+      "service": "patchwork",
+      "zone_name": "patchworkslc.com",
+      "enabled": true,
+      "previews_enabled": false
+    },
+    {
+      "id": "3aa3d3dd8c50572e60de34c16c3066a7496280cd",
+      "hostname": "defensestackhq.com",
+      "service": "defensestackhq",
+      "zone_name": "defensestackhq.com",
+      "enabled": true,
+      "previews_enabled": false
+    },
+    {
+      "id": "b1684e5dfa6c04a3ee7729894c449540b10e9845",
+      "hostname": "www.defensestackhq.com",
+      "service": "defensestackhq",
+      "zone_name": "defensestackhq.com",
+      "enabled": true,
+      "previews_enabled": false
+    }
+  ],
+  "scriptNames": [
+    "alexa-relay",
+    "defensestack",
+    "defensestackhq",
+    "defensestackhq-preview",
+    "patchwork",
+    "stripe-n8n-ghl-demo"
+  ]
+}

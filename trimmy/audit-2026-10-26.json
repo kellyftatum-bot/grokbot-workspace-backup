@@ -1,0 +1,511 @@
+{
+ "date": "2026-10-26",
+ "size_table": [
+  {
+   "bot": "Jeffrey Dean",
+   "id": "02a83e6d-c9d4-4262-8100-636b6582a8c0",
+   "description_words": 27,
+   "routines": "lead routines (count unk.)",
+   "over_1000": false
+  },
+  {
+   "bot": "Orwell",
+   "id": "083c1e3f-2b5c-4530-90a8-e5ae99be7c72",
+   "description_words": 196,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Jared",
+   "id": "155052c6-5c58-49d8-9dc3-380ea0cd769e",
+   "description_words": 0,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Penny",
+   "id": "22395a08-59ac-4eb8-9ac7-5acf99c136d7",
+   "description_words": 339,
+   "routines": 2,
+   "over_1000": false
+  },
+  {
+   "bot": "Gerard",
+   "id": "258e4b71-374b-4c1e-b4e2-62b9c235126e",
+   "description_words": 43,
+   "routines": 1,
+   "over_1000": false
+  },
+  {
+   "bot": "Meet My Bot",
+   "id": "275b335d-9b39-4027-849b-4b9f88b5e239",
+   "description_words": 56,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Cookie",
+   "id": "28316875-fe81-409c-ac26-b89830ddd513",
+   "description_words": 26,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Mack",
+   "id": "2ef8400b-51ac-45fb-b0bf-80736338bf63",
+   "description_words": 0,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "One Thing",
+   "id": "31ba0faa-0e2e-4e04-9e81-9dd55eef8cc1",
+   "description_words": 40,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Kilo",
+   "id": "37700653-13a9-4f11-ad4d-68a5c7c6fb91",
+   "description_words": 46,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Privacy Shield",
+   "id": "38cd5cea-d89d-4836-b4a8-652b05d92d42",
+   "description_words": 33,
+   "routines": "2 paused",
+   "over_1000": false
+  },
+  {
+   "bot": "dr eggbot",
+   "id": "43a55220-b401-4abf-920e-63c5b12985dd",
+   "description_words": 59,
+   "routines": 2,
+   "over_1000": false
+  },
+  {
+   "bot": "Nora",
+   "id": "4451aa80-98bb-4999-9130-82ff35c3e1e3",
+   "description_words": 110,
+   "routines": "? (refill routine deleted 10-23)",
+   "over_1000": false
+  },
+  {
+   "bot": "Dr. Judy",
+   "id": "4e041e79-c1c1-41ec-b558-ec20f050759f",
+   "description_words": 0,
+   "routines": 0,
+   "over_1000": false
+  },
+  {
+   "bot": "Odin",
+   "id": "520823a0-117a-46d0-9b58-e8800a0688f4",
+   "description_words": 173,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Jason",
+   "id": "5bf1314a-3ea7-422e-b673-8dadf1a34492",
+   "description_words": 145,
+   "routines": "1 paused",
+   "over_1000": false
+  },
+  {
+   "bot": "Gigs",
+   "id": "5eac80cb-c0ee-4148-bddd-1b0ecbb5bf25",
+   "description_words": 305,
+   "routines": 1,
+   "over_1000": false
+  },
+  {
+   "bot": "Henry",
+   "id": "60e16eb4-3ba9-4b8a-abe8-8335fe60e459",
+   "description_words": 121,
+   "routines": "weekly posting",
+   "over_1000": false
+  },
+  {
+   "bot": "Lead Scout",
+   "id": "6176819d-e22c-4caa-be68-3879b5d29a4e",
+   "description_words": 513,
+   "routines": "2 (1 on, 1 paused?)",
+   "over_1000": false
+  },
+  {
+   "bot": "Penny Pincher",
+   "id": "690fdd41-4a1f-4971-83e2-baca87ffb34a",
+   "description_words": 174,
+   "routines": "1 paused",
+   "over_1000": false
+  },
+  {
+   "bot": "Sherlock",
+   "id": "6ca3080b-a6bc-48e0-8b70-63f3ccb40046",
+   "description_words": 110,
+   "routines": 0,
+   "over_1000": false
+  },
+  {
+   "bot": "Stephanie",
+   "id": "7b3d5fd1-e5e7-4016-b8b9-d60682ad871b",
+   "description_words": 89,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Patricia",
+   "id": "7c3b06c0-886e-4ec9-9f62-52187671ec2f",
+   "description_words": 244,
+   "routines": 0,
+   "over_1000": false
+  },
+  {
+   "bot": "Vera",
+   "id": "819ae508-0cf4-4bee-b70b-908c3cff443e",
+   "description_words": 283,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Jake",
+   "id": "88c98645-8b45-4bf5-9679-d8c85778686c",
+   "description_words": 0,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Bot Auditor",
+   "id": "8efc3005-b90f-40f2-bae2-92a82dd8aaab",
+   "description_words": 43,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Celeste",
+   "id": "9e14c894-2ee4-4f5e-8be4-edfffc1ac6d1",
+   "description_words": 32,
+   "routines": "1+ (outreach, ends Oct 28)",
+   "over_1000": false
+  },
+  {
+   "bot": "Money Finder",
+   "id": "9f1ded0f-0ed0-4090-8f12-419a95309eb2",
+   "description_words": 37,
+   "routines": 1,
+   "over_1000": false
+  },
+  {
+   "bot": "Hagglebot",
+   "id": "9fc73ec8-1569-415e-ac19-2dec0ace6319",
+   "description_words": 39,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Barry",
+   "id": "bf5e2b6a-ef2a-41dc-b191-1126caeddb32",
+   "description_words": 172,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Medical Bill Auditor",
+   "id": "cae49800-97b1-40f5-9e91-4107f5cff752",
+   "description_words": 33,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Leonidas",
+   "id": "cd84cca1-902f-497c-8a34-4bfac3cb427b",
+   "description_words": 0,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "TikTok",
+   "id": "d19cde86-a425-424e-a89a-8733ab52e2a6",
+   "description_words": 117,
+   "routines": 0,
+   "over_1000": false
+  },
+  {
+   "bot": "Hedwig",
+   "id": "d2179bd5-c33e-43df-96aa-6a14072ef132",
+   "description_words": 122,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Copy Humanizer",
+   "id": "d2dd907b-a55e-41ee-93e0-2f8bd3ef35ee",
+   "description_words": 28,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Usage Watch",
+   "id": "d41907b8-8991-4be6-8c67-2b8b1893bb2e",
+   "description_words": 27,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Grok VM maintenance",
+   "id": "d69de4d8-a340-484d-9105-204f906817da",
+   "description_words": 30,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Blake",
+   "id": "d6ea73c7-60ac-4f82-b3d3-e8fc47c68aa6",
+   "description_words": 271,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Clean Slate",
+   "id": "d9d1f9a0-11fe-4330-b8f7-c530a3367a5d",
+   "description_words": 39,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Email Bot",
+   "id": "da88c2c9-e0fb-4880-b7b0-cff5afad0bf6",
+   "description_words": 22,
+   "routines": 1,
+   "over_1000": false
+  },
+  {
+   "bot": "Marley",
+   "id": "debb314d-ebee-4f14-8957-ca54a94658d6",
+   "description_words": 55,
+   "routines": 2,
+   "over_1000": false
+  },
+  {
+   "bot": "Dennis",
+   "id": "e8cf69c6-e947-445b-a57a-09f543e48fef",
+   "description_words": 148,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Ryan",
+   "id": "e8e731d7-e588-4218-91cd-1809a8f053b4",
+   "description_words": 0,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Chief of Staff",
+   "id": "ef98a142-f4f5-46ab-94a8-34df5dca33bb",
+   "description_words": 27,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Nurse Nora",
+   "id": "f0640c5e-00be-43aa-a780-bb96934aee68",
+   "description_words": 412,
+   "routines": 0,
+   "over_1000": false
+  },
+  {
+   "bot": "Site Coach",
+   "id": "f359824c-1405-4de0-8436-c9a801cd7106",
+   "description_words": 34,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Cillian",
+   "id": "f5ccc6f7-c8c5-4f42-9873-431a427a9341",
+   "description_words": 119,
+   "routines": "unknown",
+   "over_1000": false
+  },
+  {
+   "bot": "Summer",
+   "id": "f8ae2799-1599-4a31-a129-115973659364",
+   "description_words": 0,
+   "routines": "unknown",
+   "over_1000": false
+  }
+ ],
+ "safe": [
+  {
+   "bot": "Shared memory (via Nora)",
+   "type": "memory",
+   "text": "Kelly's pharmacy for Alex's prescriptions is the CVS at 7777 S Redwood Rd",
+   "fix": "delete",
+   "reason": "superseded Oct 23"
+  },
+  {
+   "bot": "Shared memory (via Odin)",
+   "type": "memory",
+   "text": "new pharmacy is unknown",
+   "fix": "update: refills now at Walmart (Nora 10-23)",
+   "reason": "contradicts Nora 10-23 message"
+  },
+  {
+   "bot": "Nurse Nora",
+   "type": "description",
+   "text": "prescriptions filled at the CVS at 7777 S Redwood Rd",
+   "fix": "remove clause",
+   "reason": "stale pharmacy"
+  },
+  {
+   "bot": "Shared memory (via Odin)",
+   "type": "memory",
+   "text": "Kelly's Walmart account is signed in ... any bot can pull purchase history",
+   "fix": "merge with \"Kelly uses her Walmart account access for order history...\"",
+   "reason": "near-duplicate pair"
+  },
+  {
+   "bot": "Shared memory (via Odin)",
+   "type": "memory",
+   "text": "Odin created Sponsy (id d6ea73c7...)",
+   "fix": "update name to Blake or delete",
+   "reason": "Sponsy renamed Blake"
+  },
+  {
+   "bot": "Shared memory (via Odin)",
+   "type": "memory",
+   "text": "Personal assistant owns schedule (Oct 1) + Grok Bot delegates to Personal assistant (Oct 8)",
+   "fix": "merge into one fact naming Nora/Odin",
+   "reason": "duplicate, outdated bot names"
+  },
+  {
+   "bot": "TikTok",
+   "type": "description",
+   "text": "Schedule videos for posting to your TikTok account",
+   "fix": "shorten: drafts only until Kelly asks",
+   "reason": "Kelly said no scheduling (10-09); 0 routines"
+  }
+ ],
+ "risky": [
+  {
+   "bot": "Bot Auditor / Kilo / Usage Watch / dr eggbot / trimmy",
+   "type": "routine",
+   "text": "weekly bot-audit, cleanup, routine-map, friction-scan routines",
+   "fix": "keep one auditor; pause others",
+   "reason": "5 overlapping meta-bots; dr eggbot routines run weekdays 8:44am"
+  },
+  {
+   "bot": "Chief of Staff",
+   "type": "description/routine",
+   "text": "routes requests ... sends a short daily review",
+   "fix": "pause/retire or merge into Odin",
+   "reason": "duplicates Odin front-door role (set up 10-26)"
+  },
+  {
+   "bot": "Celeste",
+   "type": "description",
+   "text": "Drafts client replies ... for local website/app jobs",
+   "fix": "rewrite: all micro-business email (PatchWork, DefenseStack)",
+   "reason": "conflicts with Oct 16 rule"
+  },
+  {
+   "bot": "Gerard",
+   "type": "description",
+   "text": "An autonomous CEO that finds, builds, and runs a small website business",
+   "fix": "rewrite as micro-business approver (with Jared)",
+   "reason": "template text, conflicts with hierarchy; asks to pitch new ideas"
+  },
+  {
+   "bot": "Jared, Mack, Ryan, Dr. Judy, Leonidas, Jake, Summer",
+   "type": "description",
+   "text": "(empty)",
+   "fix": "add 1-line role or retire idle ones (Summer 5 msgs 10-19, Jake 12 msgs)",
+   "reason": "no role text; Jared is a hierarchy approver"
+  },
+  {
+   "bot": "Celeste",
+   "type": "routine",
+   "text": "outreach routine (fires Oct 20-23, 26-28)",
+   "fix": "pause/delete after Oct 28",
+   "reason": "no runs after Oct 28 (Celeste 10-23)"
+  },
+  {
+   "bot": "Jason",
+   "type": "routine",
+   "text": "Thursday 7:51am lead list",
+   "fix": "delete or resume per Kelly",
+   "reason": "paused; last run Oct 8 failed; decision pending since 10-19"
+  },
+  {
+   "bot": "Penny Pincher",
+   "type": "routine",
+   "text": "weekly Monday OKLO/CIFR premium check",
+   "fix": "delete if not resuming",
+   "reason": "paused since <=10-09"
+  },
+  {
+   "bot": "Lead Scout",
+   "type": "routine+description",
+   "text": "2 routines; 513-word description",
+   "fix": "remove paused duplicate routine; shorten description",
+   "reason": "weekday + Friday routines overlap; last delivery Oct 9"
+  },
+  {
+   "bot": "Marley",
+   "type": "routine",
+   "text": "DefenseStack posts / PatchWork posts, twice weekly, handed to Blake",
+   "fix": "verify output; merge into one",
+   "reason": "overlap Gerard weekly DefenseStack routine"
+  },
+  {
+   "bot": "Gigs",
+   "type": "description",
+   "text": "Celeste web/app jobs, Henry/TikTok social",
+   "fix": "shorten 305w; drop Reddit (blocked network)",
+   "reason": "Reddit unreachable (10-21)"
+  },
+  {
+   "bot": "Workflow skill getting-started",
+   "type": "skill",
+   "text": "first conversation with a new owner of the car-expert bot",
+   "fix": "delete or rename car-expert-onboarding",
+   "reason": "bot-specific, no car bot exists, generic trigger may misfire on every bot"
+  },
+  {
+   "bot": "Penny",
+   "type": "description",
+   "text": "339w with full EXPORT/RULES/SENDING ops manual",
+   "fix": "move ops detail to a skill",
+   "reason": "bloat; active routines OK"
+  },
+  {
+   "bot": "Nurse Nora / Blake",
+   "type": "description",
+   "text": "Personal assistant ... Odin is Kelly's main bot",
+   "fix": "name Nora directly",
+   "reason": "outdated \"Personal assistant\" label"
+  },
+  {
+   "bot": "Penny / Medical Bill Auditor / Hagglebot / Money Finder / Clean Slate",
+   "type": "description",
+   "text": "overlapping money bots",
+   "fix": "clarify owner = Penny Pincher",
+   "reason": "role overlap"
+  },
+  {
+   "bot": "Email Bot",
+   "type": "routine",
+   "text": "daily 7am Gmail triage + unsubscribe",
+   "fix": "confirm no overlap with Nora/Celeste",
+   "reason": "new 10-26; touches personal Gmail"
+  }
+ ],
+ "could_not_read": [
+  "Per-bot private memory and routine lists: not stored on box (store.db kv only has metadata; transcripts empty locally). Only shared memory (27 facts) via RecallMemory and message index were readable. Word counts are description-only; no bot exceeds 1,000 (max Lead Scout 513).",
+  "Routine run history: inferred from chat messages, not routine logs.",
+  "ReadTranscript of other bots not used."
+ ]
+}

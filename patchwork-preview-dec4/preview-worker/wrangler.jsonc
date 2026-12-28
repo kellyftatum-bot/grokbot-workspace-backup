@@ -1,0 +1,9 @@
+{
+  // PREVIEW ONLY. workers.dev, no routes, no custom domains.
+  "name": "patchwork-preview",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./public", "binding": "ASSETS", "html_handling": "drop-trailing-slash", "not_found_handling": "none", "run_worker_first": true }
+}

@@ -1,0 +1,27 @@
+https://bellesfurnituredesign.com || host=bellesfurnituredesign.com || DoH=NXDOMAIN (no A) || RDAP 200 status= client hold exp= 2027-08-21 reg= 2026-08-21 || https: none TLS: connection closed (unexpected EOF)
+https://waynesservicecenter.com || host=waynesservicecenter.com || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://vlautorepairredwood.com || host=vlautorepairredwood.com || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://www.goodfoodglutenfree.com || host=www.goodfoodglutenfree.com || DoH=NOERROR 172.66.0.67,162.159.140.67 || RDAP 200 status=  exp= 2027-05-02 reg= 2009-05-02 || https: HTTP/1.1 404 Not Found 
+https://www.hellobulkmarkets.com || host=www.hellobulkmarkets.com || DoH=NOERROR 172.66.3.8,162.159.143.12 || RDAP 200 status= active exp= 2026-12-21 reg= 2017-12-21 || https: HTTP/2 404  
+https://artisticframingco.com || host=artisticframingco.com || DoH=NOERROR 76.223.105.230,13.248.243.5 || RDAP 200 status=  exp= 2027-02-04 reg= 2009-02-04 || https: none TLS: connection closed (unexpected EOF)
+https://homewoodcreations.com || host=homewoodcreations.com || DoH=NOERROR 52.52.204.96 || RDAP 200 status=  exp= 2027-05-26 reg= 2016-05-26 || https: none curl: (60) SSL certificate problem: certificate has expired
+https://www.ontoppaintingllc.com || host=www.ontoppaintingllc.com || DoH=NOERROR 162.159.143.12,172.66.3.8 || RDAP 200 status=  exp= 2027-01-21 reg= 2025-01-21 || https: HTTP/2 404  
+https://www.abmotorworks.com || host=www.abmotorworks.com || DoH=NOERROR 203.161.32.252,104.219.250.37 || RDAP 200 status=  exp= 2027-11-29 reg= 2011-11-29 || https: none TLS: connection closed (unexpected EOF)
+https://www.nextlevelrvauto.com || host=www.nextlevelrvauto.com || DoH=NOERROR 99.83.169.22,75.2.0.180 || RDAP 200 status=  exp= 2027-01-31 reg= 2018-01-31 || https: HTTP/2 404  
+https://thewindowcleanersutah.com || host=thewindowcleanersutah.com || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://wadeauto.com || host=wadeauto.com || DoH=NOERROR 23.227.38.32 || RDAP 200 status=  exp= 2027-02-26 reg= 1999-02-26 || https: none curl: (35) TLS connect error: error:0A000410:SSL routines::ssl/tls alert handshake failure
+https://www.greenfieldlandscapingutah.com || host=www.greenfieldlandscapingutah.com || DoH=SERVFAIL (no A) || RDAP 200 status=  exp= 2027-05-23 reg= 2025-05-23 || https: none TLS: connection closed (unexpected EOF)
+https://www.summitsidingandfencing.com || host=www.summitsidingandfencing.com || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://www.ccmcarpetcleaning.com || host=www.ccmcarpetcleaning.com || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://haynesappliance.com || host=haynesappliance.com || DoH=NOERROR 208.109.42.163 || RDAP 200 status=  exp= 2027-07-26 reg= 2013-07-26 || https: none curl: (60) SSL certificate problem: self-signed certificate
+https://jetcleancarpetcleaning.com || host=jetcleancarpetcleaning.com || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://imageupholsteryslc.com || host=imageupholsteryslc.com || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://saltlakecityhvacsystems.com || host=saltlakecityhvacsystems.com || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://artisanwoodworks1996.com || host=artisanwoodworks1996.com || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://www.jscapehandyman.com || host=www.jscapehandyman.com || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://thedesignbuildgroup.net || host=thedesignbuildgroup.net || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://okalaniconstruction.com || host=okalaniconstruction.com || DoH=NXDOMAIN (no A) || RDAP 404 (not registered) || https: none TLS: connection closed (unexpected EOF)
+https://www.larryslawns.com || host=www.larryslawns.com || DoH=NOERROR 199.180.140.11,199.180.140.12 || RDAP 200 status=  exp= 2027-08-14 reg= 2010-08-14 || https: HTTP/2 404  
+https://www.qualityindustrialutahremodeling.com || host=www.qualityindustrialutahremodeling.com || DoH=NOERROR 149.248.15.58 || RDAP 200 status=  exp= 2026-12-08 reg= 2013-12-08 || https: HTTP/2 200  
+https://dojedallc.business.site || host=dojedallc.business.site || DoH=NOERROR 192.178.142.100,192.178.142.113,192.178.142.101,192.178.142.139,192.178.142.138,192.178.142.102 || RDAP 200 status=  exp= 2027-04-17 reg= 2017-04-17 || https: HTTP/2 404  
+https://autorepairmenow.com || host=autorepairmenow.com || DoH=SERVFAIL (no A) || RDAP 200 status=  exp= 2027-04-07 reg= 2011-04-07 || https: none TLS: connection closed (unexpected EOF)

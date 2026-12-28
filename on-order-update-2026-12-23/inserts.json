@@ -1,0 +1,1598 @@
+[
+ {
+  "pos": 894,
+  "count": 1,
+  "final_start": 988,
+  "vals": [
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "RCR1272",
+    "Land Pride RCR1272 (config 11 31 82 92 NO)",
+    2,
+    "SO 03415817-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-02-03",
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 893,
+  "count": 11,
+  "final_start": 976,
+  "vals": [
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "AP-SRB1566",
+    "Land Pride AP-SRB1566",
+    2,
+    "SO 03415816-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-03-30",
+    null
+   ],
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "BB1248",
+    "Land Pride BB1248 (config 82 NO)",
+    2,
+    "SO 03415811-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-15",
+    null
+   ],
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "BB1248",
+    "Land Pride BB1248 (config 82 NO)",
+    2,
+    "SO 03416874-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-11",
+    "2026-12-16",
+    null
+   ],
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "BB1260",
+    "Land Pride BB1260 (config 82 NO)",
+    2,
+    "SO 03415811-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-15",
+    null
+   ],
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "BB1260",
+    "Land Pride BB1260 (config 82 NO)",
+    2,
+    "SO 03415811-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-15",
+    null
+   ],
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "BB1560",
+    "Land Pride BB1560 (config NO NO 82 NO NO)",
+    2,
+    "SO 03415810-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-05-11",
+    null
+   ],
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "BB1572",
+    "Land Pride BB1572 (config NO NO 82 NO NO)",
+    2,
+    "SO 03415810-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-05-11",
+    null
+   ],
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "BB2572",
+    "Land Pride BB2572 (config NO NO 82 NO NO)",
+    1,
+    "SO 03415810-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-03-11",
+    null
+   ],
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "BB2572",
+    "Land Pride BB2572 (config NO NO 82 NO NO)",
+    1,
+    "SO 03415810-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-03-11",
+    null
+   ],
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "PFL1242",
+    "Land Pride PFL1242",
+    3,
+    "SO 03415808-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-14",
+    null
+   ],
+   [
+    "St. George",
+    "Land Pride",
+    "Attachment",
+    "PFL2042",
+    "Land Pride PFL2042 (config 93 LP)",
+    3,
+    "SO 03415808-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-01-25",
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 892,
+  "count": 1,
+  "final_start": 974,
+  "vals": [
+   [
+    "St. George",
+    "Kubota",
+    "Other",
+    "DCU6770",
+    "AT&T TIER 3 TELEMATICS MODEM",
+    1,
+    "1001550993",
+    "20-26-169 Conn",
+    "Credit Review",
+    "2026-12-16",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 811,
+  "count": 1,
+  "final_start": 892,
+  "vals": [
+   [
+    "St. George",
+    "Kubota",
+    "Tire",
+    "ABR8764A",
+    "RT TITN 12-16.5 R4 STL 6BLT",
+    2,
+    "1001558680",
+    "20-26-174",
+    "Credit Review",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 808,
+  "count": 1,
+  "final_start": 888,
+  "vals": [
+   [
+    "St. George",
+    "Kubota",
+    "Tire",
+    "ABR8763A",
+    "FT TITN 23X8.50-12 R4 STL 6BLT",
+    2,
+    "1001558680",
+    "20-26-174",
+    "Credit Review",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 671,
+  "count": 1,
+  "final_start": 750,
+  "vals": [
+   [
+    "St. George",
+    "Kubota",
+    "Attachment",
+    "B2372",
+    "60\" QA LIGHT MATERIAL BUCKET",
+    1,
+    "1001558680",
+    "20-26-174",
+    "Credit Review",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 659,
+  "count": 1,
+  "final_start": 737,
+  "vals": [
+   [
+    "St. George",
+    "Kubota",
+    "Attachment",
+    "B1673",
+    "MECH 2 LVR QUICK COUPLER",
+    1,
+    "1001558680",
+    "20-26-174",
+    "Credit Review",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 635,
+  "count": 1,
+  "final_start": 712,
+  "vals": [
+   [
+    "St. George",
+    "Kubota",
+    "Implement",
+    "LA435",
+    "FRT LOADER W/GRILL GUARD/B-01 SERIES",
+    1,
+    "1001558680",
+    "20-26-174",
+    "Credit Review",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 551,
+  "count": 1,
+  "final_start": 627,
+  "vals": [
+   [
+    "St. George",
+    "Kubota",
+    "Machine",
+    "KX018-5R1",
+    "EXCAVATOR/RUBBERTRACKS/CANOPY",
+    1,
+    "1001550993",
+    "20-26-169 Conn",
+    "Credit Review",
+    "2026-12-16",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 531,
+  "count": 1,
+  "final_start": 606,
+  "vals": [
+   [
+    "St. George",
+    "Kubota",
+    "Machine",
+    "B2301HSD-1",
+    "4WD TRA W/FOLDABLE ROPS",
+    1,
+    "1001558680",
+    "20-26-174",
+    "Credit Review",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 529,
+  "count": 2,
+  "final_start": 602,
+  "vals": [
+   [
+    "Springville",
+    "Kubota",
+    "Other",
+    "DCU6770",
+    "AT&T TIER 3 TELEMATICS MODEM",
+    1,
+    "1001550977",
+    "20-26-168 Conn",
+    "Order Received",
+    "2026-12-16",
+    null,
+    null
+   ],
+   [
+    "Springville",
+    "Kubota",
+    "Other",
+    "DCU6770",
+    "AT&T TIER 3 TELEMATICS MODEM",
+    1,
+    "1001550978",
+    "20-26-168 Conn",
+    "Order Received",
+    "2026-12-16",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 449,
+  "count": 2,
+  "final_start": 520,
+  "vals": [
+   [
+    "Springville",
+    "Kubota",
+    "Machine",
+    "KX018-5R1",
+    "EXCAVATOR/RUBBERTRACKS/CANOPY",
+    1,
+    "1001550977",
+    "20-26-168 Conn",
+    "Order Received",
+    "2026-12-16",
+    null,
+    null
+   ],
+   [
+    "Springville",
+    "Kubota",
+    "Machine",
+    "KX018-5R1",
+    "EXCAVATOR/RUBBERTRACKS/CANOPY",
+    1,
+    "1001550978",
+    "20-26-168 Conn",
+    "Order Received",
+    "2026-12-16",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 435,
+  "count": 8,
+  "final_start": 498,
+  "vals": [
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "RCR1242",
+    "Land Pride RCR1242 (config 11 31 82 92 NO)",
+    2,
+    "SO 03415843-00",
+    "20-26-162 CARSON/EM",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-03-24",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "RCR1248",
+    "Land Pride RCR1248 (config 11 31 82 92 NO)",
+    2,
+    "SO 03415802-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2027-01-05",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "RCR1248",
+    "Land Pride RCR1248 (config 11 31 82 92 NO)",
+    2,
+    "SO 03415802-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2027-01-05",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "RCR1260",
+    "Land Pride RCR1260 (config 11 31 82 96 NO)",
+    6,
+    "SO 03415802-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2027-01-05",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "RCR1260",
+    "Land Pride RCR1260 (config 11 31 82 92 NO)",
+    2,
+    "SO 03415843-00",
+    "20-26-162 CARSON/EM",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2027-01-05",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "RCR1260",
+    "Land Pride RCR1260 (config 11 31 82 92 NO)",
+    2,
+    "SO 03415843-00",
+    "20-26-162 CARSON/EM",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2027-01-05",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "RCR1272",
+    "Land Pride RCR1272 (config 11 31 82 92 NO)",
+    2,
+    "SO 03415805-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-02-03",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "RCR1272",
+    "Land Pride RCR1272 (config 11 31 82 92 NO)",
+    2,
+    "SO 03415843-00",
+    "20-26-162 CARSON/EM",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-02-10",
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 434,
+  "count": 27,
+  "final_start": 470,
+  "vals": [
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "AP-PFL4648",
+    "Land Pride AP-PFL4648 (config 93 KB)",
+    3,
+    "SO 03415839-00",
+    "20-26-162 CARSON/EM",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-14",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "AP-PFL4648",
+    "Land Pride AP-PFL4648 (config 93 KB)",
+    3,
+    "SO 03415839-00",
+    "20-26-162 CARSON/EM",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-14",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "AP-PFL4648",
+    "Land Pride AP-PFL4648 (config 93 KB)",
+    3,
+    "SO 03415839-00",
+    "20-26-162 CARSON/EM",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-14",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1248",
+    "Land Pride BB1248 (config 82 NO)",
+    2,
+    "SO 03416870-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-11",
+    "2026-12-16",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1248",
+    "Land Pride BB1248 (config 82 NO)",
+    2,
+    "SO 03416879-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-11",
+    "2026-12-16",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1248",
+    "Land Pride BB1248 (config 82 NO)",
+    2,
+    "SO 03416879-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-11",
+    "2026-12-16",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1260",
+    "Land Pride BB1260 (config 82 NO)",
+    2,
+    "SO 03415804-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-15",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1260",
+    "Land Pride BB1260 (config 82 NO)",
+    2,
+    "SO 03415804-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-15",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1260",
+    "Land Pride BB1260 (config 82 NO)",
+    2,
+    "SO 03415842-00",
+    "20-26-162 CARSON/EM",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-15",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1560",
+    "Land Pride BB1560 (config NO NO 82 NO NO)",
+    2,
+    "SO 03415783-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-05-11",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1560",
+    "Land Pride BB1560 (config NO NO 82 NO NO)",
+    2,
+    "SO 03415783-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-05-11",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1560",
+    "Land Pride BB1560 (config NO NO 82 NO NO)",
+    2,
+    "SO 03415840-00",
+    "20-26-162 CARSON/EM",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-05-11",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1572",
+    "Land Pride BB1572 (config NO NO 82 NO NO)",
+    2,
+    "SO 03415783-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-05-11",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1572",
+    "Land Pride BB1572 (config NO NO 82 NO NO)",
+    2,
+    "SO 03415783-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-05-11",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB1572",
+    "Land Pride BB1572 (config NO NO 82 NO NO)",
+    2,
+    "SO 03415840-00",
+    "20-26-162 CARSON/EM",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-05-11",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "BB2584",
+    "Land Pride BB2584 (config NO NO 82 NO NO)",
+    1,
+    "SO 03415840-00",
+    "20-26-162 CARSON/EM",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-04-13",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "PD15",
+    "Land Pride PD15 (config 09 NO NO NO NO 82 NO)",
+    2,
+    "SO 03415845-00",
+    "20-26-162 CARSON/EM",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-02-25",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "PFL1242",
+    "Land Pride PFL1242",
+    3,
+    "SO 03415781-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-14",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "PFL1242",
+    "Land Pride PFL1242",
+    3,
+    "SO 03415781-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-14",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "PFL1242",
+    "Land Pride PFL1242",
+    3,
+    "SO 03415781-00",
+    "20-26-162 / EMAIL",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-14",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "PFL1242",
+    "Land Pride PFL1242",
+    3,
+    "SO 03415824-00",
+    "20-26-162-CARSON/EM",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2026-12-14",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "PFL2042",
+    "Land Pride PFL2042 (config 93 LP)",
+    3,
+    "SO 03415781-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-01-25",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "PFL2042",
+    "Land Pride PFL2042 (config 93 LP)",
+    3,
+    "SO 03415781-00",
+    "20-26-162 / EMAIL",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-01-25",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "PFL2042",
+    "Land Pride PFL2042 (config 93 LP)",
+    3,
+    "SO 03415824-00",
+    "20-26-162-CARSON/EM",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-01-25",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "QH05",
+    "Land Pride QH05 (config NO 96 82)",
+    6,
+    "SO 03415844-00",
+    "20-26-162 CARSON/EM",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-05-11",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "QH16",
+    "Land Pride QH16 (config NO 82 96)",
+    6,
+    "SO 03415844-00",
+    "20-26-162 CARSON/EM",
+    "On hand at vendor (ONH)",
+    "2026-12-10",
+    "2027-01-05",
+    null
+   ],
+   [
+    "Sandy",
+    "Land Pride",
+    "Attachment",
+    "RB1672",
+    "Land Pride RB1672 (config NO NO 82)",
+    2,
+    "SO 03415845-00",
+    "20-26-162 CARSON/EM",
+    "Planned (PLN)",
+    "2026-12-10",
+    "2027-04-13",
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 427,
+  "count": 3,
+  "final_start": 460,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Other",
+    "DCU6770",
+    "AT&T TIER 3 TELEMATICS MODEM",
+    1,
+    "1001550963",
+    "20-26-167 Conn",
+    "Order Received",
+    "2026-12-16",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Other",
+    "DCU6770",
+    "AT&T TIER 3 TELEMATICS MODEM",
+    1,
+    "1001550964",
+    "20-26-167 Conn",
+    "Order Received",
+    "2026-12-16",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Other",
+    "DCU6770",
+    "AT&T TIER 3 TELEMATICS MODEM",
+    1,
+    "1001550965",
+    "20-26-167 Conn",
+    "Order Received",
+    "2026-12-16",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 385,
+  "count": 1,
+  "final_start": 417,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Tire",
+    "AMR8977B",
+    "FT TITN 27X8.50-15 R4 STL 6 BLT",
+    2,
+    "1001558650",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 382,
+  "count": 1,
+  "final_start": 413,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Tire",
+    "ALR8869B",
+    "FT TITN 10-16.5 R4 STL 6BLT TL2",
+    2,
+    "1001558648",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 374,
+  "count": 1,
+  "final_start": 404,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Tire",
+    "ALR8809A",
+    "RT TITN 15-19.5 R4 STL 6BLT",
+    2,
+    "1001558650",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 372,
+  "count": 1,
+  "final_start": 401,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Tire",
+    "ALR6887",
+    "RT TITN 17.5L-24 R4 STL 6BLT TL2",
+    2,
+    "1001558648",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 335,
+  "count": 1,
+  "final_start": 363,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Tire",
+    "ABR8764A",
+    "RT TITN 12-16.5 R4 STL 6BLT",
+    2,
+    "1001558638",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 333,
+  "count": 3,
+  "final_start": 358,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Tire",
+    "ABR8763A",
+    "FT TITN 23X8.50-12 R4 STL 6BLT",
+    2,
+    "1001558638",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Tire",
+    "ABR8763A",
+    "FT TITN 23X8.50-12 R4 STL 6BLT",
+    2,
+    "1001558642",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Tire",
+    "ABR8763A",
+    "FT TITN 23X8.50-12 R4 STL 6BLT",
+    2,
+    "1001558643",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 329,
+  "count": 2,
+  "final_start": 352,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Tire",
+    "ABR8750",
+    "RT TITN 14-17.5 R4 STL 6BLT",
+    2,
+    "1001558642",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Tire",
+    "ABR8750",
+    "RT TITN 14-17.5 R4 STL 6BLT",
+    2,
+    "1001558643",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 261,
+  "count": 1,
+  "final_start": 283,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Attachment",
+    "L2291",
+    "72\" Q.A. SQUARE BACK BUCKET",
+    1,
+    "1001558648",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 257,
+  "count": 1,
+  "final_start": 278,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Attachment",
+    "L2248",
+    "66\" QUICK ATTACH BUCKET",
+    1,
+    "1001558650",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 245,
+  "count": 1,
+  "final_start": 265,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Attachment",
+    "K7479",
+    "MIRROR KIT CAB/KX040/KX057/KX033/U35/U55",
+    1,
+    "1001541753",
+    "20-26-165",
+    "Order Received",
+    "2026-12-11",
+    "2026-12-22",
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 178,
+  "count": 1,
+  "final_start": 197,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Attachment",
+    "B2373",
+    "BOLT ON CUTTING EDGE",
+    1,
+    "1001558638",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 176,
+  "count": 2,
+  "final_start": 193,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Attachment",
+    "B2372",
+    "60\" QA LIGHT MATERIAL BUCKET",
+    1,
+    "1001558642",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Attachment",
+    "B2372",
+    "60\" QA LIGHT MATERIAL BUCKET",
+    1,
+    "1001558643",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 174,
+  "count": 1,
+  "final_start": 190,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Attachment",
+    "B2371",
+    "54\" QA BUCKET",
+    1,
+    "1001558638",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 172,
+  "count": 1,
+  "final_start": 187,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Attachment",
+    "B1673",
+    "MECH 2 LVR QUICK COUPLER",
+    1,
+    "1001558638",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 162,
+  "count": 1,
+  "final_start": 176,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Implement",
+    "LA766",
+    "FRONT LDR W/GRILL GUARD/QC",
+    1,
+    "1001558648",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 161,
+  "count": 1,
+  "final_start": 174,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Implement",
+    "LA627",
+    "FRONT LOADER W/GRILL GUARD/QC",
+    1,
+    "1001558650",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 157,
+  "count": 3,
+  "final_start": 167,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Implement",
+    "LA435",
+    "FRT LOADER W/GRILL GUARD/B-01 SERIES",
+    1,
+    "1001558638",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Implement",
+    "LA535",
+    "LDR W/GRILL GUARD & 2LVR QC",
+    1,
+    "1001558642",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Implement",
+    "LA535",
+    "LDR W/GRILL GUARD & 2LVR QC",
+    1,
+    "1001558643",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 55,
+  "count": 2,
+  "final_start": 63,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Machine",
+    "RTV520-H",
+    "UV ORANGE W/HDWS",
+    1,
+    "1001558651",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Machine",
+    "RTV520-H",
+    "UV ORANGE W/HDWS",
+    1,
+    "1001558652",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 46,
+  "count": 2,
+  "final_start": 52,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Machine",
+    "LX2620HSD",
+    "4WD TRACTOR W/FOLDABLE ROPS",
+    1,
+    "1001558642",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Machine",
+    "LX2620HSD",
+    "4WD TRACTOR W/FOLDABLE ROPS",
+    1,
+    "1001558643",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 43,
+  "count": 1,
+  "final_start": 48,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Machine",
+    "L4802HST",
+    "4WD HST TRACTOR W/FOLDABLE ROPS",
+    1,
+    "1001558648",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 36,
+  "count": 1,
+  "final_start": 40,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Machine",
+    "L2502HST-1",
+    "4WD HST TRACTOR W/FOLDABLE ROPS",
+    1,
+    "1001558650",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 31,
+  "count": 3,
+  "final_start": 32,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Machine",
+    "KX018-5R1",
+    "EXCAVATOR/RUBBERTRACKS/CANOPY",
+    1,
+    "1001550963",
+    "20-26-167 Conn",
+    "Order Received",
+    "2026-12-16",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Machine",
+    "KX018-5R1",
+    "EXCAVATOR/RUBBERTRACKS/CANOPY",
+    1,
+    "1001550964",
+    "20-26-167 Conn",
+    "Order Received",
+    "2026-12-16",
+    null,
+    null
+   ],
+   [
+    "Sandy",
+    "Kubota",
+    "Machine",
+    "KX018-5R1",
+    "EXCAVATOR/RUBBERTRACKS/CANOPY",
+    1,
+    "1001550965",
+    "20-26-167 Conn",
+    "Order Received",
+    "2026-12-16",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "pos": 5,
+  "count": 1,
+  "final_start": 5,
+  "vals": [
+   [
+    "Sandy",
+    "Kubota",
+    "Machine",
+    "B2301HSD-1",
+    "4WD TRA W/FOLDABLE ROPS",
+    1,
+    "1001558638",
+    "20-26-173",
+    "Order Received",
+    "2026-12-21",
+    null,
+    null
+   ]
+  ]
+ }
+]

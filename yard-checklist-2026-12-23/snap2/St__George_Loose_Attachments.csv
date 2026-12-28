@@ -1,0 +1,290 @@
+Inventoried Date,Status,Part Number,Description,Owned,Serial,Qty,Branch,Location,Fits (Machine Group),Inventory History,QOO,Status Group,Salesman,Customer / Sales Order,Notes,Highlight in Source,Row Type,Source Row,Original Status Text,Other Data (unlabeled columns)
+,,,,,,,,,K008 / U10,,,,,,,,Fits Group
+,,ST01-2,Amulet Thumb Kit,,,,St. George,,K008 / U10,,,,,,,,Part,3
+2026-12-12,On Hand,ST01-2,Amulet Thumb Kit,,ST01-2-31900,,St. George,,K008 / U10,2026-07-15: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,4
+,,K7759,8'' Pin on Bucket,,,,St. George,,K008 / U10,,,,,,,,Part,5
+,,K7760,10'' Pin on Bucket,,,,St. George,,K008 / U10,,,,,,,,Part,7
+,,K7768,12'' Pin on Bucket,,,,St. George,,K008 / U10,,,,,,,,Part,9
+,,K9776,"14"" Pin on Bucket",,,,St. George,,K008 / U10,,,,,,,,Part,10
+,,K7769,16'' Pin on Bucket,,,,St. George,,K008 / U10,,,,,,,,Part,12
+,,BT1950A,"10"" Backhoe Bucket",,,,St. George,,K008 / U10,,,,,,,,Part,13
+,,BT1951,"12"" Backhoe Bucket",,,,St. George,,K008 / U10,,,,,,,,Part,15
+2026-12-12,On Hand,BT1952,"16"" Backhoe Bucket",,1001,,St. George,,K008 / U10,2026-07-15: x; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,17
+,,BT2931,"12"" BackHoe Bucket",,,,St. George,,K008 / U10,,,,,,,,Part,19
+,,BT2937,,,,,St. George,,K008 / U10,,,,,,,,Part,20
+,,BT4554,"18"" Backhoe bucket",,,,St. George,,K008 / U10,,,,,,,,Part,21
+,,BT4555,"24"" QUICK ATTACH BUCKET",,,,St. George,,K008 / U10,,,,,,,,Part,22
+,,,,,,,,,KX018 / U17,,,,,,,,Fits Group
+,,K7911,Hyd. Thumb,,,,St. George,,KX018 / U17,,,,,,,,Part,24
+2026-12-12,On Hand,HK01-3,Amulet Thumb Kit,,31893,,St. George,,KX018 / U17,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,,,,,,Part,25
+2026-12-12,On Hand,HK01-3,Amulet Thumb Kit,,HK01-3-32079,1,St. George,,KX018 / U17,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,26
+2026-12-12,On Hand,HK01-3,Amulet Thumb Kit,,HK01-3-32077,1,St. George,,KX018 / U17,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,27
+,,K7966,"KX41, KX18, U17 Quick Attach Coupler",,,,St. George,,KX018 / U17,,,,,,,,Part,30
+2026-11-11,On Hand,K7966,"KX41, KX18, U17 Quick Attach Coupler",,K7966-1000STG,,St. George,,KX018 / U17,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,2026-06-25,,Unit,31
+2026-12-12,On Hand,K7966,"KX41, KX18, U17 Quick Attach Coupler",,K7966-1001STG,,St. George,,KX018 / U17,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,2026-06-25,,Unit,32
+2026-11-11,On Hand,K7966,"KX41, KX18, U17 Quick Attach Coupler",,K7966-1002STG,,St. George,,KX018 / U17,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,2026-06-25,,Unit,33
+,,K7967,"9"" Trenching Bucket",,,,St. George,,KX018 / U17,,,,,,,,Part,34
+,,K7968,12'' Trenching Bucket,,,,St. George,,KX018 / U17,,,,,,,,Part,35
+,,K7969,16'' Trenching Bucket,,,,St. George,,KX018 / U17,,,,,,,,Part,36
+,,K7970,18'' Trenching Bucket,,,,St. George,,KX018 / U17,,,,,,,,Part,37
+2026-11-11,On Hand,K7970,18'' Trenching Bucket,,K7970-2004,,St. George,,KX018 / U17,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,38
+2026-12-12,On Hand,K7970,18'' Trenching Bucket,,K7970-2005,,St. George,,KX018 / U17,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,39
+2026-12-12,On Hand,K7970,18'' Trenching Bucket,,K7970-2006,,St. George,,KX018 / U17,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,40
+2026-11-11,On Hand,K7970,18'' Trenching Bucket,,K7970-2007,,St. George,,KX018 / U17,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,41
+,,K7779,"9"" Pin on Bucket",,,,St. George,,KX018 / U17,,,,,,,,Part,43
+,,K7780,"12"" Pin on Bucket",,,,St. George,,KX018 / U17,,,,,,,,Part,45
+,,K7785,"18"" Pin on Bucket",,,,St. George,,KX018 / U17,,,,,,,,Part,46
+,,,,,,,,,U27,,,,,,,,Fits Group
+,,K7131,Thumb Kit U25,,,,St. George,,U27,,,,,,,,Part,49
+,,K7130,U27 Coupler,,,,St. George,,U27,,,,,,,,Part,50
+2026-11-11,Needs Review / Missing,K7130,U27 Coupler,,K7130-108,,St. George,,U27,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,RIMSS shows sold 2026-03-30,,Unit,51
+,,K7975,9'',,,,St. George,,U27,,,,,,,,Part,52
+,On Hand,K7976,"12""",,,,St. George,,U27,,,On Hand,,C,,,Single-Line Item,54
+,,K7977,K7977,,,,St. George,,U27,,,,,,,,Part,55
+,,K7978,18'' Trenching U27,,,,St. George,,U27,,,,,,,,Part,57
+2026-12-12,On Hand,K7979,24'' Grading Bucket. Needs Control #,,,,St. George,,U27,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,No SN From Eberhard,,,Single-Line Item,58
+,,K7428,"36"" Trenching Bucket Tooth",,,,St. George,,U27,,,,,,,,Part,60
+,,,,,,,,,KX033 / KX040 / U35,,,,,,,,Fits Group
+,,K7910B,"Thumb Kit KX033, KX040, U35",,,,St. George,,KX033 / KX040 / U35,,,,,,,,Part,63
+2026-07-15,On Hand,K7910,,,1000stg,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes,,On Hand,,On U35 sn: 27791,,,Single-Line Item,64
+2026-07-15,On Hand,K7910,,,1102,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes,,On Hand,,On KX040 sn: 12147,,,Single-Line Item,65
+2026-08-27,On Hand,K7910,,,1013,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,Trans from Sandy 1/27/2026,,,Single-Line Item,66
+2026-12-12,On Hand,K7910,,,1014,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,Trans from Sandy 1/27/2026,,,Single-Line Item,67
+2026-08-27,On Hand,K7910,,,1002,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,68
+,,K7870,"Quick Attach Coupler KX033, KX040, U35",,,,St. George,,KX033 / KX040 / U35,,,,,,,,Part,69
+2026-07-15,On Hand,K7870,,,2000STG,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes,,On Hand,,ON U35 sn: 27846,,,Single-Line Item,70
+2026-07-15,On Hand,K7870,,,2001STG,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes,,On Hand,,On U35 sn: 27791,,,Single-Line Item,71
+2026-08-27,On Hand,K7870,,,2002STG,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,72
+2026-08-27,On Hand,K7870,,,2003STG,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,73
+,,K7872A,"12"" Trenching Bu KX033, KX040, U35",,,,St. George,,KX033 / KX040 / U35,,,,,,,,Part,74
+2026-12-12,On Hand,K7872A,,,2494281,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,75
+2026-12-12,On Hand,K7872A,,,2494282,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,76
+2026-07-15,On Hand,K7872A,,,2494284,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes,,On Hand,,On U35 sn 27846,,,Single-Line Item,77
+2026-12-12,On Hand,K7872A,,,2494283,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,,,,,,Part,78
+
+2026-12-12,On Hand,K7872A,,,K7872A-2494073,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,80
+,Unclear - Date in Status Column,K7872A,,,K7872A-2494074,,St. George,,KX033 / KX040 / U35,,,Review,David,RS Restoration,,,Unit,81,2026-06-24
+,,K7873,16'' Trenching Bucket,,,,St. George,,KX033 / KX040 / U35,,,,,,,,Part,82
+2026-12-12,On Hand,K7873,16'' Trenching Bucket,,K7873A-24231,,St. George,,KX033 / KX040 / U35,2026-08-27: x; 2026-11-11: Yes,,On Hand,,This is a take off from one of Chris's deals,,,Unit,83
+,,K7874,18'' Trenching Bucket,,,,St. George,,KX033 / KX040 / U35,,,,,,,,Part,84
+,On Hand,K7874,18'' Trenching Bucket,,K7874-4000,1,St. George,,KX033 / KX040 / U35,,,On Hand,,TRANSFER,,,Unit,85
+,,K7875A,"24"" Bucket for KX033, KX040, U35",,,,St. George,,KX033 / KX040 / U35,,,,,,,,Part,87
+2026-08-27,On Hand,K7875A,"24"" Bucket for KX033, KX040, U35",,K7875A-2493752,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Unit,88
+2026-08-27,On Hand,K7875A,"24"" Bucket for KX033, KX040, U35",,K7875A-2493690,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Unit,89
+2026-07-15,On Hand,K7875A,"24"" Bucket for KX033, KX040, U35",,K7875A-2493691,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes,,On Hand,,On U35-27791,,,Unit,90
+2026-12-12,On Hand,K7875A,"24"" Bucket for KX033, KX040, U35",,K7855A-2493605,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,91
+2026-08-27,On Hand,K7875A,"24"" Bucket for KX033, KX040, U35",,K7875A-2493604,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Unit,92
+2026-12-12,On Hand,K7875A,"24"" Bucket for KX033, KX040, U35",,K7875A-2493753,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,93
+2026-12-12,On Hand,K7875A,"24"" Bucket for KX033, KX040, U35",,K7875A-2493752,,St. George,,KX033 / KX040 / U35,2026-11-11: Yes,,On Hand,,,,,Unit,94
+,,K7876,30'' KX040,,,,St. George,,KX033 / KX040 / U35,,,,,,,,Part,95
+2026-12-12,On Hand,K7876,30'' KX040,Y,K7876-1002,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,96
+2026-08-27,On Hand,K7876,30'' KX040,,K7876-1003,,St. George,,KX033 / KX040 / U35,2026-08-27: Yes,,On Hand,,,,,Unit,97
+,,K7877,"36"" Grading Bucket",,,,St. George,,KX033 / KX040 / U35,,,,,,,,Part,98
+,On Hand,K7877,"36"" Grading Bucket",,k7877-1000STG,,St. George,,KX033 / KX040 / U35,,,On Hand,,,,,Unit,100
+2026-08-27,On Hand,K7877,"36"" Grading Bucket",,K7877-1003STG,,St. George,,KX033 / KX040 / U35,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Unit,101
+,,,,,,,,,U48,,,,,,,,Fits Group
+,On Hand,,,,Thumb Kit U48,,St. George,,U48,,,On Hand,,,,,Unit,103
+,,K7915,"Quick Attach Coupler U48, U55, KX057",,,,St. George,,U48,,,,,,See 57 inventory,,Part,105
+2026-12-12,On Hand,K7915,"Quick Attach Coupler U48, U55, KX057",,K7915-2003,,St. George,,U48,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,106
+2026-11-11,On Hand,K7915,"Quick Attach Coupler U48, U55, KX057",,K7915-2004,,St. George,,U48,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,107
+2026-08-27,On Hand,K7915,"Quick Attach Coupler U48, U55, KX057",,K7915-1000STG,,St. George,,U48,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Unit,108
+2026-11-11,On Hand,K7915,"Quick Attach Coupler U48, U55, KX057",,K7915-1001STG,,St. George,,U48,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,109
+2026-12-12,On Hand,K7915,"Quick Attach Coupler U48, U55, KX057",,K7915-1002STG,,St. George,,U48,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,110
+2026-12-12,On Hand,K7252,12'' Trenching U48 Needs Control #,,,,St. George,,U48,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,NO SN:,,,Single-Line Item,111
+,,K7253,18'' Bucket U48,,,,St. George,,U48,,,,,,,,Part,112
+,,K7254,24'' Bucket U48,,,,St. George,,U48,,,,,,,,Part,113
+,,K7255,30'' Bucket U48,,,,St. George,,U48,,,,,,,,Part,114
+,,K7256,36'' Bucket U48,,,,St. George,,U48,,,,,,,,Part,115
+,,,,,,,,,"U55, KX057",,,,,,,,Fits Group
+,On Hand,K7915,"Quick Attach Coupler U48, U55, KX057",,,,St. George,,"U55, KX057",,,On Hand,,SEE U48 INVENTORY,,,Single-Line Item,118
+,,K6124,Hydraulic Thumb Pin Grabber,,,,St. George,,"U55, KX057",,,,,,,,Part,119
+,,K6131,Pin Grabber Coupler,,,,St. George,,"U55, KX057",,,,,,,,Part,121
+,On Hand,K6131,Pin Grabber Coupler,,K7917 12'' Trenching Bucket,,St. George,,"U55, KX057",,,On Hand,,,,,Unit,123
+2026-12-12,On Hand,K7917A,4358 15787,,,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,124
+2026-12-12,On Hand,K7917A,,,2522127,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,125
+2026-12-12,On Hand,K7917A,,,2522128,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,126
+2026-12-12,On Hand,K7917A,,,2522130,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,127
+2026-12-12,On Hand,K7917A,,,2522129,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,128
+,,K7918,"18"" Trenching Bucket U55, KX057",,,,St. George,,"U55, KX057",,,,,,,,Part,129
+,On Hand,K7918,"18"" Trenching Bucket U55, KX057",,"K7919A 24"" Trenching Bucket",,St. George,,"U55, KX057",,,On Hand,,,,,Unit,130
+2026-11-11,On Hand,K7919A,,,2522195,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,131
+2026-11-11,,K7919A,,,2522196,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,,,,,,Part,132
+,On Hand,K7919A,,,"K7920A 30"" Trenching Bucket",,St. George,,"U55, KX057",,,On Hand,,,,,Unit,133
+2026-11-11,On Hand,K7920A,,,2520824,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,134
+2026-12-12,,K7920A,,,2520823,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,,,,,,Part,135
+,On Hand,K7920A,,,"K7921A 36"" Trenching Bucket",,St. George,,"U55, KX057",,,On Hand,,,,,Unit,136
+2026-12-12,On Hand,K7921A,,,2522215,,St. George,,"U55, KX057",2026-07-15: Yes,,On Hand,,,,,Single-Line Item,137
+2026-12-12,On Hand,K7921A,,,2522220,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,138
+,,K7924,48'' grading Bucket w K7878 cutting,,,,St. George,,"U55, KX057",,,,,,,,Part,139
+,,K7937B,"Curved Thumb Kit U55, KX057, KX161",,,,St. George,,"U55, KX057",,,,,,,,Part,141
+2026-08-27,On Hand,K7937B,"Curved Thumb Kit U55, KX057, KX161",,K7937-1000STG,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Unit,142
+2026-11-11,On Hand,K7937B,"Curved Thumb Kit U55, KX057, KX161",,K7937-1001STG,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,143
+2026-11-11,On Hand,K7937B,"Curved Thumb Kit U55, KX057, KX161",,K7937-1002STG,,St. George,,"U55, KX057",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,144
+,,,,,,,,,KX080,,,,,,,,Fits Group
+,,K7405B,Hydraulic Thumb,,,,St. George,,KX080,,,,,,,,Part,146
+2026-07-15,On Hand,K7405B,Hydraulic Thumb,,K7405-1000STG,,St. George,,KX080,2026-07-15: Yes,,On Hand,,On KX080 sn 13828,,,Unit,147
+
+,,K7402,Quick Attach Coupler KX080,,,,St. George,,KX080,,,,,,,,Part,149
+2026-12-12,On Hand,K7402,Quick Attach Coupler KX080,,K7402-4000STG,,St. George,,KX080,2026-07-15: No; 2026-11-11: Yes,,On Hand,,Transfered from Sandy to replace bent unit,,,Unit,150
+2026-12-12,On Hand,K7402,Quick Attach Coupler KX080,,K7402-3004STG / 4003STG,,St. George,,KX080,2026-07-15: No; 2026-08-27: No; 2026-11-11: Yes,,On Hand,,Transfered from Sandy to replace bent unit,,,Unit,151
+,,K7426A,18'' Trenching Bucket KX080,,,,St. George,,KX080,,,,,,2026-05-13,,Part,152
+2026-11-11,On Hand,K7426A,18'' Trenching Bucket KX080,,K7425-2522262,,St. George,,KX080,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,153
+2026-12-12,On Hand,K7426A,18'' Trenching Bucket KX080,,K7426-2522261,,St. George,,KX080,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Unit,154
+2026-12-12,On Hand,K7426A,18'' Trenching Bucket KX080,,K7426-WC-155,,St. George,,KX080,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,155
+,,K7427,"24"" Trenching Bucket KX080",,,,St. George,,KX080,,,,,,,,Part,156
+,,K7429,36'' trenching Bucket KX080,,,,St. George,,KX080,,,,,,,,Part,158
+2026-12-12,On Hand,K7429,36'' trenching Bucket KX080,,K74293A-2522431,,St. George,,KX080,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Unit,159,2026-07-28
+2026-12-12,On Hand,K7429,36'' trenching Bucket KX080,,K7429A-2522422,,St. George,,KX080,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Unit,160,2026-07-28
+,,K7428A,"30"" Trenching Bucket",,,,St. George,,KX080,,,,,,,,Part,161
+2026-12-12,On Hand,K7428A,,,2522371,,St. George,,KX080,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,,,,,,Part,162
+,On Hand,K7428A,,,K7426-2000,,St. George,,KX080,,,On Hand,,,,,Unit,163
+,,K7441,48'' Grading Bucket KX080,,,,St. George,,KX080,,,,,,,,Part,164
+,On Hand,K7441,48'' Grading Bucket KX080,,K7441-100,,St. George,,KX080,,,On Hand,,MISSING??,,Yellow,Unit,165
+,,K7422,52'',,,,St. George,,KX080,,,,,,,,Part,166
+,,K7433,60'' Grading Bucket,,,,St. George,,KX080,,,,,,,,Part,168
+,On Hand,K7433,60'' Grading Bucket,,"K7433-no sn,",,St. George,,KX080,,,On Hand,Chris,"WE Owe,- Red Hills Aluminum",2026-05-08,,Unit,169
+,On Hand,K7433,60'' Grading Bucket,,k7491 Counter Weight,,St. George,,KX080,,,On Hand,Chris,"WE Owe,- Red Hills Aluminum",2026-05-08,,Unit,170
+,,,,,,,,,R640,,,,,,,,Fits Group
+,,K7164,Hydraulic Thumb,,,,St. George,,R640,,,,,,,,Part,172
+2026-12-12,On Hand,K7175,Bucket R640-50000-5,,50000-5,1,St. George,,R640,2026-07-15: Yes; 2026-08-27: Yes,,,,,,,Part,173
+,,,,,,,,,SCL1000,,,,,,,,Fits Group
+,Unclear - Date in Status Column,AP-CL142LC,"42"" SCL-Series Blade Bucket",,,1,St. George,,SCL1000,2026-08-27: X,,Review,David,G&R Body  Corporation and Modern Utah Landscape,(2) Two buckets Deliver to Sandy store,,Single-Line Item,177,2026-10-02
+2026-11-11,On Hand,AP-CL136LC,"36"" SCL-Series Blade Bucket",,,10,St. George,,SCL1000,2026-08-27: X; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,178
+,,AP-CL148HC,"48"" High Capacity SCL Bucket",,,,St. George,,SCL1000,,,,,,,,Part,179
+,Needs Review / Missing,AP-CPF1242,,,1189587K,,St. George,,SCL1000,,,Review,Kenny,SOLD Ramirez Brother,Cory to TJ in Fillmore to delivery 6/17,,Single-Line Item,180
+,On Hand,AP-CPF1242,,,1189588K,,St. George,,SCL1000,,,On Hand,Cory,WILLIMA FISHER,,,Single-Line Item,181
+,On Hand,AP-CPF-1236,,,1220971K,1,St. George,,SCL1000,,,On Hand,,Transfer to STG for SO- 30641 Complete pools - TL 10-28-26,,,Single-Line Item,182
+2026-12-12,On Hand,C6720,SCL-Series Coupling Plate,,,7,St. George,,SCL1000,2026-07-15: Yes; 2026-08-27: X; 2026-11-11: Yes,,On Hand,,No SN,,,Single-Line Item,183
+,,,,,,,,,"Tractor B, BX, L, LX Series",,,,,,,,Fits Group
+,On Hand,BX2414,,,,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: No,,On Hand,,,2026-08-18,,Single-Line Item,185
+2026-08-27,On Hand,BX2506,BX 3-PT Hitch,,,1,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: No; 2026-08-27: Yes,,On Hand,,System ID # 24234,2026-08-19,,Single-Line Item,186
+2026-12-12,On Hand,BX6316,BX Thumb,,,1,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,2026-07-16,,Single-Line Item,187
+2026-12-12,On Hand,LA1065A,,,G6632,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: No; 2026-08-27: No; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,189
+2026-08-27,On Hand,AMXR6896,TIRES,,22997,1 set,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,Take off from MX6000,,,Single-Line Item,190
+2026-08-27,On Hand,AMXR6897,TIRES,,22998,1set,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,Take off from MX6000,,,Single-Line Item,191
+2026-12-12,On Hand,BS20,Bale Spear,,2479384,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,192,2026-02-26
+2026-12-12,On Hand,BS30,Bale Spear,,2487368,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,193
+2026-08-27,On Hand,BS30,,,2435178,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,194
+2026-12-12,On Hand,QH05,,,2363991,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,BX Quick Hitch,,,Single-Line Item,195
+2026-12-12,On Hand,QH05,,,2363992,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,BX Quick Hitch,,,Single-Line Item,196
+2026-12-12,On Hand,QH05,,,2363989,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,transferred from sandy,,,Single-Line Item,197
+2026-08-27,Needs Review / Missing,QH16,,,2019143,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,Review,Cory,Sold: Floyd Walch,,,Single-Line Item,198
+2026-11-11,On Hand,QH20,Cat II QA,,2430054,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,199
+2026-08-27,On Hand,BB1248,,,2478347,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,200
+2026-07-15,Needs Review / Missing,BB1248,,,2478346,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes,,Review,Cory,Sold to: Fred and Kathy Sorensen,,,Single-Line Item,201
+2026-07-15,Needs Review / Missing,BB1248,,,2378486,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes,,Review,,Sold to: Greg McCallon,,,Single-Line Item,202
+2026-08-27,On Hand,BB1254,,,2505378,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,203
+2026-12-12,On Hand,BB1254,"54"" Box Scaper",,2505379,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,204
+2026-08-27,On Hand,BB1260,,,2394519,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,Trans From Sandy 6/3/2026,,,Single-Line Item,205
+2026-08-27,Unclear - Date in Status Column,BB1260,,,2456061,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,Review,,,,,Single-Line Item,206,2026-02-26
+2026-08-27,Unclear - Date in Status Column,BB1260,,,2456062,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,Review,,,,,Single-Line Item,207,2026-02-26
+2026-07-15,Unclear - Date in Status Column,BB1260,,,2032134,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes,,Review,,Sold to Brandon Stiles,SEND TO ST GEORGE NEXT TRUCK,,Single-Line Item,208,2026-08-13
+2026-08-27,On Hand,BB1266,,,2489261,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,209
+2026-08-27,On Hand,BB1266,,,2489262,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,210
+2026-12-12,On Hand,BB1272,,,2566820,,St. George,,"Tractor B, BX, L, LX Series"
+2026-12-12,On Hand,RB0548,"48"" Box Scaper",,2553014,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: No; 2026-08-27: No; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,211
+2026-12-12,On Hand,RB0548,"48"" Box Scraper",,2553013,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: No; 2026-08-27: No; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,212
+2026-12-12,On Hand,RB0560,"Rear Blade 60""",,2450045,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,213
+2026-11-11,On Hand,RB0560,,,2514491,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,214
+2026-12-12,On Hand,RB0560,"Rear Blade 60""",,2514492,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,215
+2026-12-12,On Hand,RB0560,"Rear Blade 60""",,2457324,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,Trans from Sandy 6/3/2026,,,Single-Line Item,216
+
+2026-12-12,On Hand,GS0548,"48"" Grading Scraper",,2531934,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,218,2026-06-26
+,Unclear - Date in Status Column,GS0548,,,2531935,,St. George,,"Tractor B, BX, L, LX Series",,,Review,Cory,Sold to: Steve Biggs,2026-07-13,,Single-Line Item,219,2026-06-26
+2026-08-27,Unclear - Date in Status Column,STB1596,,,2516676,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,Review,,Snow Blade,,,Single-Line Item,220,2026-08-19
+2026-12-12,On Hand,sA10,Hyd PHD,,2497299,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: No; 2026-08-27: x; 2026-11-11: Yes,,Review,,,,,Single-Line Item,221,2026-09-23
+2026-12-12,On Hand,SA10,Hyd PHD,,2438595,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,222
+,,RCR1248,,,2379185,,St. George,,"Tractor B, BX, L, LX Series",,,,,,,,Part,224
+2026-08-27,On Hand,RCR1248,,,2379186,,St. George,,"Tractor B, BX, L, LX Series",2026-08-27: Yes,,On Hand,,,,,Unit,225
+2026-08-27,On Hand,RCR1260,,,2373843,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,226
+2026-12-12,On Hand,RCR1272,"72"" Rotory Mower",,2224368,,St. George,,"Tractor B, BX, L, LX Series",2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,227,Trans from Sandy
+2026-11-11,On Hand,RGR1274,,,2553927,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: No; 2026-08-27: No; 2026-11-11: Yes,,On Hand,Cory,On Sales Order for: Garren Fulmer,,,Single-Line Item,228
+2026-12-12,On Hand,RTA1258,"58"" Roto Tiller",,2461665,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,Trans from Sandy 6/3/2026,,,Single-Line Item,229
+2026-12-12,On Hand,RB1672,Rear Blade,,2338112,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,Trans from Sandy 6/3/2026,,,Single-Line Item,230
+2026-12-12,On Hand,RB2684,Rear Blade,,2552464,,St. George,,"Tractor B, BX, L, LX Series",2026-08-27: x; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,231,,N: 2026-10-05
+2026-12-12,On Hand,RB2684,Rear Blade,,2552463,,St. George,,"Tractor B, BX, L, LX Series",2026-08-27: x; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,232,,N: 2026-10-05
+,,TL2381,B0279-3rd Ldr Remote L47,,,,St. George,,"Tractor B, BX, L, LX Series",,,,,,,,Part,233
+2026-12-12,On Hand,L2236,"72"" MX Loader BU",,NA,,St. George,,"Tractor B, BX, L, LX Series",2026-11-11: Yes,,On Hand,,Extra,,,Single-Line Item,234
+2026-12-12,On Hand,L2236,"72"" MX Loader BU",,NA,,St. George,,"Tractor B, BX, L, LX Series",2026-11-11: Yes,,On Hand,,Extra,,,Single-Line Item,235
+2026-12-12,On Hand,PD10-09,PHD,,2514327,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,236
+2026-12-12,On Hand,PD10-09,PHD,,2514328,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,237
+2026-12-12,On Hand,PD15,PHD,,2489899,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,239
+2026-12-12,On Hand,PD15,PHD,,2011747,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,240
+2026-12-12,On Hand,HD25,HD Hyd PHD,,2505177,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,241
+2026-08-27,On Hand,BH70,,,B5709,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,"BH1627 Mount, BT1951A BU, BH1976 Thumb, BX9468 Flip Pads",,Single-Line Item,242,,N: 2025-07-15
+2026-11-11,On Hand,BH77,,,G0473,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,Cory,Aaron Vazquez-Waiting for sub frame,BT1952A Bucket,,Single-Line Item,243,,N: 2026-01-17
+2026-08-27,On Hand,BH77,,,F8991,,St. George,,"Tractor B, BX, L, LX Series",2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,BT1951A & BT1952A Bu,,Single-Line Item,244,,N: 2026-01-22
+2026-12-12,On Hand,BH92,,,C6077,,St. George,,"Tractor B, BX, L, LX Series",2026-08-27: No; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,246,,N: 2026-10-05
+2026-08-27,Pending - Sales Order,BH92,,,C5185,,St. George,,"Tractor B, BX, L, LX Series",2026-08-27: Yes,,On Hand,,BD BULLOCK PROPERTY,"BH4982, BT300A",,Single-Line Item,247,,N: 2026-10-16
+2026-11-11,On Hand,Ell34&1136,NA,,,,St. George,,"Tractor B, BX, L, LX Series",2026-11-11: Yes,,On Hand,Cory,Sales Order for: Garren Fulmer,,,Single-Line Item,248
+,On Hand,BH4988,subframe-E1891,,,,St. George,,"Tractor B, BX, L, LX Series",2026-08-27: x,,On Hand,,,,,Single-Line Item,249,,N: 2026-09-25
+,,,,,,,,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Fits Group
+2026-08-27,Unclear - Date in Status Column,AP-HD80LC,,,2382276,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes,,Review,Chris,Sold to Hurricane City,On Used SVL95 sn 33351,,Single-Line Item,251,2026-09-01
+2026-08-27,On Hand,AP-HD80LC,,,2382275,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,254
+,,AP-HD80LC,"80"" Bucket",,2166288,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,257
+,,AP-HD80LC,,,23811039,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,258
+,,AP-HD80LC,,,2381038,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,259
+,Unclear - Date in Status Column,AP-HD80LC,,,,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,Review,,Trans for Sandy 6/3/2026,Installed on SVL110-10609,,Single-Line Item,260,2026-06-25
+,On Hand,AP-HD80LC,,,2381039,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,On Hand,,Moved onto SVL110 sn 10116,,,Single-Line Item,262
+2026-08-27,On Hand,AP-HD74LC,,,2495541,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,266
+2026-08-27,On Hand,AP-HD74LC,,,2396789,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,268
+2026-08-27,On Hand,AP-HD74LC,,,2495542,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,270
+
+2026-07-15,On Hand,AP-HD74LC,,,2396933,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes,,On Hand,,,,,Single-Line Item,272
+,On Hand,AP-HD74LC,,,2398588,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,On Hand,,TRANSFERRED FROM SANDY,,,Single-Line Item,273
+,On Hand,AP-HD74LC,,,2398596,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,On Hand,,Trans from Sandy 6/3/2026 (Wrong sn 2358596),Moved to SVL75-3HC-45509,,Single-Line Item,275
+,,AP-HD74LC,,,2441832,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,278
+,,AP-HD74LT,"74"" Heavy Duty Toothed Bucket",,,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,279
+,On Hand,AP-HD74LT,"74"" Heavy Duty Toothed Bucket",,"74"" Heavy Duty Large Capacity Bucket",,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,On Hand,,,,,Unit,280
+,Unclear - See Original Status,AP-HD74LLC,,,2380371,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,Review,,,,,Part,281,REC 9/4/2025
+,On Hand,AP-HD74LLC,,,"68"" Heavy Duty Large Capacity Bucket",,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,On Hand,,,,,Unit,282
+,Unclear - See Original Status,AP-HD68LC,,,2381597,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-08-27: x,,Review,,INTERMOUNTAIN HEALTHCARE,,,Single-Line Item,285,REC 9/4/2025
+,Unclear - See Original Status,AP-HD68LC,,,2397470,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,Review,,SOLD WAYNE MULLEN,,,Part,286,REC 9/4/2025
+,On Hand,AP-HD68LC,,,2394502,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,On Hand,,GARYN MCANALLY,,,Unit,287
+,On Hand,AP-HD68LC,,,2460091,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,On Hand,,Trans from Sandy 6/3/2026,Installed onto  SSV65-28720,,Single-Line Item,289
+,Unclear - Date in Status Column,AP-CL142LC,"42"" SCL-Series Blade Bucket",,,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,Review,,SUMMERHAYS LANDSCAPE & FARMS,PLEASE TRANSFER TO SANDY - JORDAN,,Single-Line Item,290,2026-09-21
+2026-12-12,On Hand,AP-CL136LC,"36"" SCL-Series Blade Bucket",,NA,6,St. George,,SVL1000,,,,,,,,Part,291
+,Unclear - Date in Status Column,AP-CL236LC,No SN,,,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,Review,,SS Coupler,,,Single-Line Item,292,2026-05-13
+2026-12-12,On Hand,PFL1242,,,2515434,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,293
+2026-12-12,On Hand,PFL1242,,,2515433,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,294
+2026-12-12,On Hand,PFL1242,,,2515435,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,295
+2026-12-12,On Hand,PFL1242,,,2474616,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,296,2026-02-26
+2026-12-12,On Hand,PFL1242,,,2449972,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,297
+2026-12-12,On Hand,PFL1242,,,2474617,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,298,2026-02-26
+2026-12-12,On Hand,PFL1242,,,2474618,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,299,2026-02-26
+2026-12-12,On Hand,PFL1242,,,2449973,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,300
+2026-12-12,On Hand,PFL1242,,,2449974,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,,,,Single-Line Item,301
+2026-07-15,Unclear - Date in Status Column,PFL2042,,,2455268,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes,,Review,Cory,Sold to Brandon stiles,,,Single-Line Item,302,2026-08-13
+2026-08-27,On Hand,PFL2042,,,2455269,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,,,Single-Line Item,303
+2026-12-12,On Hand,PFL3048,,,2450076,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,304,2026-02-26
+2026-11-11,Unclear - Date in Status Column,PFL3048,,,2450077,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,305,2026-02-26
+,Unclear - Date in Status Column,PFL3048,,,2450078,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,Review,,Sold to Tripple L Ranch,,,Single-Line Item,306,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1190638K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,Trans from Sandy 6/3/2026,,,Single-Line Item,307
+2026-12-12,On Hand,AP-PFL4648,,,1190640K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,Trans from Sandy 6/3/2026,,,Single-Line Item,308
+2026-12-12,On Hand,AP-PFL4648,,,1190656K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: No,,On Hand,,Trans from Sandy 6/3/2026,,,Single-Line Item,309
+2026-08-27,On Hand,AP-PFL4648,,,1190657K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,Trans from Sandy 6/3/2026,,,Single-Line Item,310
+
+2026-12-12,On Hand,AP-PFL4648,,,1190639K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,On Hand,,Trans from Sandy 6/3/2026,,,Single-Line Item,312
+2026-08-27,Unclear - Date in Status Column,AP-PFL4648,,,1189547K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes,,Review,Chris,Sold to Hurricane City,,,Single-Line Item,313,2026-09-01
+2026-08-27,On Hand,AP-PFL4648,,,1189546K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,,On Display in Showroom,,Single-Line Item,314
+2026-12-12,On Hand,AP-PFL4648,,,1201700K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,315,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1201701K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,316,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1201702K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,317,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1201697K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,318,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1201698K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,319,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1201699K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,320,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1201688K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,321,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1201689K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,322,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1201690K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,323,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1201577K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,324,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1201578K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,325,2026-02-26
+2026-12-12,On Hand,AP-PFL4648,,,1201579K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes; 2026-11-11: Yes,,Review,,,,,Single-Line Item,326,2026-02-26
+,Unclear - Date in Status Column,AP-SC6072,,,1208409K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,Review,,Sale Pending: Kolob Canyon,,,Single-Line Item,327,2026-02-26
+,Unclear - Date in Status Column,AP-SRB1574,Rock Bucket,,1139758K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,Review,,"Provident Agriculture, LLC",Transferred to Sandy,,Single-Line Item,328,2026-05-07
+2026-12-12,On Hand,AP-SRB1572,,,1140541K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-08-27: x; 2026-11-11: Yes,,Review,,,,,Single-Line Item,329,2026-09-23
+2026-12-12,On Hand,AP-SRB1572,,,1140542K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-08-27: x; 2026-11-11: Yes,,Review,,,,,Single-Line Item,330,2026-09-23
+,,15MHD18,"18"" HD BUCKET",,,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,331
+2026-08-27,On Hand,SB60,"60"" SNOW BLOWER",,40949,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-07-15: Yes; 2026-08-27: Yes,,On Hand,,"Consign, Randy Fields",,,Single-Line Item,332
+,On Hand,AP-TH35,Tilt Hitch,,1213172K,,St. George,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,On Hand,Cory,SO Ryan Southwell,Sent E-Mail to let him know that it is here,,Single-Line Item,333
+,,,,,,,,,BOCE,,,,,,,,Fits Group
+2026-08-27,On Hand,B2372,,,24151,,St. George,,BOCE,2026-08-27: Yes,,On Hand,,Bolt on Cutting Edge for B-series,Take off of Invoice # 9001438733,,Single-Line Item,335

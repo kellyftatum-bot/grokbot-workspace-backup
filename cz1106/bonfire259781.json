@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Error - Something went wrong</title>
+    <link rel='stylesheet' type='text/css' href="https://assets.bonfirehub.com/100741/css/reset.css" />
+<style type="text/css">
+
+html, body {
+    height: 100%;
+}
+
+body{
+    background-color: #F6F8FA;
+    color:#333;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.blue{color:#2A6DB7}
+.orange{color:#f79533}
+.yellow{color:#ecda37}
+.gray{color:#828282;}
+.lightgray{color:#A0A09E;}
+.size13{font-size:13px;}
+.size16{font-size:16px;}
+
+.floatLeft{float:left}
+.floatRight{float:right}
+
+.bold{font-weight:bold;}
+.notBold{font-weight:normal;}
+
+.alignMiddle{vertical-align: middle;}
+.alignCenter{text-align:center;}
+.alignRight{text-align:right;}
+
+a{
+    color:#6145F7
+}
+
+br.clear{
+    clear:both;
+}
+
+.btn {
+    cursor: pointer;
+    display: inline-block;
+    background-color: #FFF;
+    padding: 8px 7px 9px;
+    text-shadow: 0 1px 1px rgba(255, 255, 255, 0.75);
+    color: #6145F7;
+    font-size: 13px;
+    text-decoration: none;
+    line-height: normal;
+    border: 1px solid #6145F7;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 1px 2px rgba(0, 0, 0, 0.05);
+    -moz-box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 1px 2px rgba(0, 0, 0, 0.05);
+    -webkit-transition: 0.1s linear all;
+    -moz-transition: 0.1s linear all;
+    -ms-transition: 0.1s linear all;
+    -o-transition: 0.1s linear all;
+    transition: 0.1s linear all;
+}
+
+.btn:hover, .btn:focus {
+    background-position: 0 -15px;
+    color: #6145F7;
+    border-color: #6145F7;
+    background-color: #F7F6FF;
+    text-decoration: none;
+}
+
+#portalBox{
+    position:relative;
+    width:750px;
+    margin:0 auto;
+    top:30px;
+    background-color: #FFFFFF;
+    border: 0px solid #EEE;
+    border-bottom-color: #EEE;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    border-radius: 6px;
+    -webkit-box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25), inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+    -moz-box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25), inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25), inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+#portalContent{
+    padding:20px;
+}
+    #portalContent p{
+        line-height:1.4em;
+    }
+
+    #portalHeader #portalTitle{
+        float:left;
+    }
+
+    #portalHeader #portalTitle h1{
+        font-size:24px;
+        font-weight:bold;
+        color:#2A6DB7;
+        line-height:1.2em;
+    }
+
+    #portalHeader #portalTitle p{
+        font-size:18px;
+    }
+
+    #portalHeader img{
+        float:left;
+        padding-right:5px;
+    }
+
+    #portalHeader{
+        clear:both;
+        margin-bottom:10px;
+    }
+
+#portalFooter{
+    padding-top:20px;
+    width:100%;
+}
+
+.portalFooterItem{
+    padding:0 0;
+    font-size:12px;
+    width:300px;
+}
+
+.portalFooterItem img{
+    width:80px;
+    height:auto;
+    float:right;
+}
+
+.portalFooterItem #publicFooterPoweredBy{
+    float:right;
+    padding-right:5px;
+    padding-top:2px;
+    color:#bababa;
+    font-size:10px;
+}
+
+#portalList div.content{
+    border-left:1px solid #dddddd;
+    border-right:1px solid #dddddd;
+    font-size: 14px;
+    padding:20px;
+    line-height:1.5em;
+    display:none;
+}
+
+
+div.title{
+    float:left;
+
+}
+
+#portalList .badgeDaysLeft{
+    padding:3px;
+}
+
+
+/* Always at end of file */
+strong, b, strong *, b * { font-weight: bold !important; }
+em, i, em *, i * { font-style: italic !important; }
+.clear { clear: both !important; }
+</style>
+</head>
+<body>
+<div id="container">
+    <div id="portalBox">
+        <div id="portalContent">
+            <div id="portalHeader">
+                <div id="portalTitle">
+                    <h1><img src="/img/warning.gif" alt="Warning!">404: Page Not Found</h1>
+                </div>
+                <br class="clear">
+            </div>
+            <p>
+                There was an error on the page you requested            </p>
+      <br />
+      <strong><a href="/">Return to the main page</a></strong>
+            <div id="portalFooter">
+                <div class="portalFooterItem floatLeft">
+                    <strong>Need help?</strong> <a href="https://procurement-help.eunasolutions.com/hc/en-us" target="_blank" rel="noopener noreferrer">Contact technical support here &raquo;</a>
+                </div>
+                <br class="clear">
+            </div>
+        </div><!-- portalContent -->
+    </div><!-- portalBox -->
+</body>
+</html>

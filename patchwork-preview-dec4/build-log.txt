@@ -1,0 +1,128 @@
+index.js GA sms: 1x
+index.js title /plumbers: 1x
+index.js title /electricians: 1x
+index.js title /landscapers: 1x
+index.js title /auto-repair: 1x
+index.js title /shops: 1x
+index.js areaServed: 1x
+shell header: 1x
+shell footer: 1x
+routes hero: 1x
+routes form submit (preview: no delivery): 1x
+routes form website field: 1x
+routes form enable submit: 1x
+routes form coming-soon line: 1x
+auto-repair/index.html GA sms: 1x
+auto-repair/index.html remove platform-injected og/twitter (old og.jpg): 1x
+auto-repair/index.html title: 1x
+auto-repair/index.html og block: 1x
+auto-repair/index.html twitter:card position: 1x
+auto-repair/index.html twitter title/desc/image: 1x
+auto-repair/index.html areaServed: 1x
+auto-repair/index.html header: 1x
+auto-repair/index.html footer: 1x
+electricians/index.html GA sms: 1x
+electricians/index.html remove platform-injected og/twitter (old og.jpg): 1x
+electricians/index.html title: 1x
+electricians/index.html og block: 1x
+electricians/index.html twitter:card position: 1x
+electricians/index.html twitter title/desc/image: 1x
+electricians/index.html areaServed: 1x
+electricians/index.html header: 1x
+electricians/index.html footer: 1x
+help/get-found-on-google-maps/index.html GA sms: 1x
+help/get-found-on-google-maps/index.html remove platform-injected og/twitter (old og.jpg): 1x
+help/get-found-on-google-maps/index.html og block: 1x
+help/get-found-on-google-maps/index.html twitter:card position: 1x
+help/get-found-on-google-maps/index.html twitter title/desc/image: 1x
+help/get-found-on-google-maps/index.html areaServed: 1x
+help/get-found-on-google-maps/index.html header: 1x
+help/get-found-on-google-maps/index.html footer: 1x
+help/index.html GA sms: 1x
+help/index.html remove platform-injected og/twitter (old og.jpg): 1x
+help/index.html og block: 1x
+help/index.html twitter:card position: 1x
+help/index.html twitter title/desc/image: 1x
+help/index.html areaServed: 1x
+help/index.html header: 1x
+help/index.html footer: 1x
+help/missed-calls-after-hours/index.html GA sms: 1x
+help/missed-calls-after-hours/index.html remove platform-injected og/twitter (old og.jpg): 1x
+help/missed-calls-after-hours/index.html og block: 1x
+help/missed-calls-after-hours/index.html twitter:card position: 1x
+help/missed-calls-after-hours/index.html twitter title/desc/image: 1x
+help/missed-calls-after-hours/index.html areaServed: 1x
+help/missed-calls-after-hours/index.html header: 1x
+help/missed-calls-after-hours/index.html footer: 1x
+help/no-website-yet/index.html GA sms: 1x
+help/no-website-yet/index.html remove platform-injected og/twitter (old og.jpg): 1x
+help/no-website-yet/index.html og block: 1x
+help/no-website-yet/index.html twitter:card position: 1x
+help/no-website-yet/index.html twitter title/desc/image: 1x
+help/no-website-yet/index.html areaServed: 1x
+help/no-website-yet/index.html header: 1x
+help/no-website-yet/index.html footer: 1x
+help/not-secure-warning/index.html GA sms: 1x
+help/not-secure-warning/index.html remove platform-injected og/twitter (old og.jpg): 1x
+help/not-secure-warning/index.html og block: 1x
+help/not-secure-warning/index.html twitter:card position: 1x
+help/not-secure-warning/index.html twitter title/desc/image: 1x
+help/not-secure-warning/index.html areaServed: 1x
+help/not-secure-warning/index.html header: 1x
+help/not-secure-warning/index.html footer: 1x
+help/site-broken-on-phone/index.html GA sms: 1x
+help/site-broken-on-phone/index.html remove platform-injected og/twitter (old og.jpg): 1x
+help/site-broken-on-phone/index.html og block: 1x
+help/site-broken-on-phone/index.html twitter:card position: 1x
+help/site-broken-on-phone/index.html twitter title/desc/image: 1x
+help/site-broken-on-phone/index.html areaServed: 1x
+help/site-broken-on-phone/index.html header: 1x
+help/site-broken-on-phone/index.html footer: 1x
+help/what-to-put-on-a-small-business-site/index.html GA sms: 1x
+help/what-to-put-on-a-small-business-site/index.html remove platform-injected og/twitter (old og.jpg): 1x
+help/what-to-put-on-a-small-business-site/index.html og block: 1x
+help/what-to-put-on-a-small-business-site/index.html twitter:card position: 1x
+help/what-to-put-on-a-small-business-site/index.html twitter title/desc/image: 1x
+help/what-to-put-on-a-small-business-site/index.html areaServed: 1x
+help/what-to-put-on-a-small-business-site/index.html header: 1x
+help/what-to-put-on-a-small-business-site/index.html footer: 1x
+index.html GA sms: 1x
+index.html remove platform-injected og/twitter (old og.jpg): 1x
+index.html og block: 1x
+index.html twitter:card position: 1x
+index.html twitter title/desc/image: 1x
+index.html areaServed: 1x
+index.html header: 1x
+index.html footer: 1x
+index.html hero: 1x
+index.html form website: 1x
+index.html form enable: 1x
+index.html form coming-soon line: 1x
+landscapers/index.html GA sms: 1x
+landscapers/index.html remove platform-injected og/twitter (old og.jpg): 1x
+landscapers/index.html title: 1x
+landscapers/index.html og block: 1x
+landscapers/index.html twitter:card position: 1x
+landscapers/index.html twitter title/desc/image: 1x
+landscapers/index.html areaServed: 1x
+landscapers/index.html header: 1x
+landscapers/index.html footer: 1x
+plumbers/index.html GA sms: 1x
+plumbers/index.html remove platform-injected og/twitter (old og.jpg): 1x
+plumbers/index.html title: 1x
+plumbers/index.html og block: 1x
+plumbers/index.html twitter:card position: 1x
+plumbers/index.html twitter title/desc/image: 1x
+plumbers/index.html areaServed: 1x
+plumbers/index.html header: 1x
+plumbers/index.html footer: 1x
+shops/index.html GA sms: 1x
+shops/index.html remove platform-injected og/twitter (old og.jpg): 1x
+shops/index.html title: 1x
+shops/index.html og block: 1x
+shops/index.html twitter:card position: 1x
+shops/index.html twitter title/desc/image: 1x
+shops/index.html areaServed: 1x
+shops/index.html header: 1x
+shops/index.html footer: 1x
+sitemap lastmod: 13x

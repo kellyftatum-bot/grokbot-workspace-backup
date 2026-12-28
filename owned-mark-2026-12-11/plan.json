@@ -1,0 +1,818 @@
+[
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 758,
+  "n": 13,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #13: Sandy, AFS, model BB1248, serial 1170542K. Difference: sheet part is 'AP-BB3096' (PDF model BB1248). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 221,
+  "n": 18,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #18: St. George, Sales Order, model BH92, serial C5185. Difference: PDF shows Sales Order; sheet shows On Hand. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 762,
+  "n": 21,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #21: Sandy, AFS, model R02P, serial 07PA0589. Difference: sheet part is 'R07P Breaker' (PDF model R02P). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 742,
+  "n": 25,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 729,
+  "n": 28,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #28: Sandy, Sales Order, model V5008, serial 246487. Difference: PDF shows Sales Order; sheet shows On Hand. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 769,
+  "n": 35,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #35: Sandy, AFS, model 77765, serial unreadable on the PDF (shown as 2.50717E+16). Difference: sheet line has no serial, so it was matched by part number only; also listed on the Sold Sheet (row 499, 500, 1444 and more). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 744,
+  "n": 37,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 551,
+  "n": 38,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #38: Sandy, Sales Order, model BX2814A, serial 22606529. Difference: PDF shows Sales Order; sheet shows On Hand. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 570,
+  "n": 40,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 743,
+  "n": 42,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 483,
+  "n": 56,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 482,
+  "n": 57,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 362,
+  "n": 62,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #62: Sandy, AFS, model 900338, serial 1185669. Difference: sheet Part Number reads 'Erskine' (brand) instead of PDF model 900338; serial and store match. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 361,
+  "n": 63,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #63: Sandy, AFS, model 900338, serial 1185670. Difference: sheet Part Number reads 'Erskine' (brand) instead of PDF model 900338; serial and store match; Customer column says 'transfer to SPR for show'. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 487,
+  "n": 66,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #66: Sandy, AFS, model 300168, serial 1175229. Difference: sheet Part Number reads 'Erskine' (brand) instead of PDF model 300168; serial and store match. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 204,
+  "n": 75,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #75: Sandy, AFS, model RTA1258, serial 2461665. Difference: PDF lists Sandy but this row is on the St. George tab (Customer column: 'Trans from Sandy 6/3/2026'). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 365,
+  "n": 77,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #77: Sandy, AFS, model 900338, serial 1187494. Difference: sheet Part Number reads 'Erskine' (brand) instead of PDF model 900338; serial and store match. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 366,
+  "n": 78,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #78: Sandy, AFS, model 900338, serial 1187508. Difference: sheet Part Number reads 'Erskine' (brand) instead of PDF model 900338; serial and store match. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 367,
+  "n": 79,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #79: Sandy, AFS, model 900338, serial 1187493. Difference: sheet Part Number reads 'Erskine' (brand) instead of PDF model 900338; serial and store match. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 364,
+  "n": 80,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #80: Sandy, AFS, model 900338, serial 1187507. Difference: sheet Part Number reads 'Erskine' (brand) instead of PDF model 900338; serial and store match. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 363,
+  "n": 81,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #81: Sandy, AFS, model 900338, serial 1187495. Difference: sheet Part Number reads 'Erskine' (brand) instead of PDF model 900338; serial and store match. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 381,
+  "n": 84,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 380,
+  "n": 85,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 519,
+  "n": 86,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 431,
+  "n": 90,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #90: Sandy, AFS, model APHD80LC, serial 2381036. Difference: also listed on the Sold Sheet (row 1846). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 227,
+  "n": 99,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #99: Sandy, AFS, model APHD80LC, serial 2166288. Difference: PDF lists Sandy but this row is on the St. George tab; sheet Status is blank and Row Type is Part. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 464,
+  "n": 101,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 462,
+  "n": 102,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #102: Sandy, Sales Order, model PFL6448, serial 2095071. Difference: PDF shows Sales Order; sheet Status is Sold. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 463,
+  "n": 103,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #103: Sandy, AFS, model PFL6448, serial 2095072. Difference: also listed on the Sold Sheet (row 775). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 387,
+  "n": 104,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 80,
+  "n": 110,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 675,
+  "n": 121,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #121: Sandy, AFS, model LR1672, serial 2455307. Difference: also listed on the Sold Sheet (row 908). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 252,
+  "n": 135,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 403,
+  "n": 141,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #141: Sandy, AFS, model PD15, serial 2012102. Difference: sheet Status is blank and Row Type is Part. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 214,
+  "n": 142,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #142: Sandy, AFS, model PD15, serial 2011747. Difference: PDF lists Sandy but this row is on the St. George tab. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 285,
+  "n": 143,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #143: Springville, AFS, model AP-PFL4648, serial 1201579K. Difference: PDF lists Springville but this row is on the St. George tab; sheet Status is 'Unclear - Date in Status Column'. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 20,
+  "n": 145,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #145: Sandy, AFS, model HK01-3, serial 32079. Difference: sheet serial reads 'HK01-3-32079' (PDF serial 32079); PDF lists Sandy but this row is on the St. George tab. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 21,
+  "n": 146,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #146: Sandy, AFS, model HK01-3, serial 32077. Difference: sheet serial reads 'HK01-3-32077' (PDF serial 32077); PDF lists Sandy but this row is on the St. George tab. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Springville Loose Attachments",
+  "row": 190,
+  "n": 150,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #150: Sandy, AFS, model AP-PFL4648, serial 1194161K. Difference: sheet part is 'AP-PFL4648 48\"' (PDF model AP-PFL4648); PDF lists Sandy but this row is on the Springville tab. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Springville Loose Attachments",
+  "row": 189,
+  "n": 151,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #151: Sandy, AFS, model AP-PFL4648, serial 1194160K. Difference: sheet part is 'AP-PFL4648 48\"' (PDF model AP-PFL4648); PDF lists Sandy but this row is on the Springville tab. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Springville Loose Attachments",
+  "row": 188,
+  "n": 152,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #152: Sandy, AFS, model AP-PFL4648, serial 1194159K. Difference: sheet part is 'AP-PFL4648 48\"' (PDF model AP-PFL4648); PDF lists Sandy but this row is on the Springville tab. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 406,
+  "n": 153,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 400,
+  "n": 160,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #160: Sandy, AFS, model PD10, serial 2252788. Difference: sheet Status is blank and Row Type is Part. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 401,
+  "n": 161,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 415,
+  "n": 162,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 5,
+  "n": 167,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 4,
+  "n": 168,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 243,
+  "n": 171,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 242,
+  "n": 172,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 241,
+  "n": 173,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 240,
+  "n": 175,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 407,
+  "n": 177,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #177: Sandy, AFS, model FSP500, serial 2446969. Difference: sheet Status is blank and Row Type is Part. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 205,
+  "n": 178,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #178: Sandy, AFS, model RB1672, serial 2338112. Difference: PDF lists Sandy but this row is on the St. George tab (Customer column: 'Trans from Sandy 6/3/2026'). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 467,
+  "n": 179,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 466,
+  "n": 180,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #180: Sandy, AFS, model PFL2042, serial 2451100. Difference: also listed on the Sold Sheet (row 1975). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 7,
+  "n": 183,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 6,
+  "n": 185,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 4,
+  "n": 186,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #186: Sandy, AFS, model ST01-2, serial 31900. Difference: sheet serial reads 'ST01-2-31900' (PDF serial 31900); PDF lists Sandy but this row is on the St. George tab; also listed on the Sold Sheet (row 1639). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 410,
+  "n": 187,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 409,
+  "n": 188,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 408,
+  "n": 189,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 180,
+  "n": 191,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #191: Sandy, AFS, model BB1254, serial 2505379. Difference: PDF lists Sandy but this row is on the St. George tab. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 378,
+  "n": 193,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 168,
+  "n": 199,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #199: Springville, AFS, model BS20, serial 2479384. Difference: PDF lists Springville but this row is on the St. George tab; sheet Status is 'Unclear - Date in Status Column'. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 514,
+  "n": 200,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 189,
+  "n": 202,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #202: Sandy, AFS, model RB0560, serial 2450045. Difference: PDF lists Sandy but this row is on the St. George tab. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 158,
+  "n": 203,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #203: Sandy, Sales Order, model AP-CPF1236, serial 1220971K. Difference: PDF lists Sandy but this row is on the St. George tab (Customer column: 'Transfer to STG for SO- 30641 Complete pools - TL 10-28-26'); PDF shows Sales Order; sheet shows On Hand; also listed on the Sold Sheet (row 2097). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 192,
+  "n": 205,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #205: Sandy, AFS, model RB0560, serial 2457324. Difference: PDF lists Sandy but this row is on the St. George tab (Customer column: 'Trans from Sandy 6/3/2026'). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 260,
+  "n": 217,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #217: Sandy, AFS, model PFL1242, serial 2449974. Difference: PDF lists Sandy but this row is on the St. George tab. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 259,
+  "n": 218,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #218: Sandy, AFS, model PFL1242, serial 2449973. Difference: PDF lists Sandy but this row is on the St. George tab. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 256,
+  "n": 219,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #219: Sandy, AFS, model PFL1242, serial 2449972. Difference: PDF lists Sandy but this row is on the St. George tab. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 756,
+  "n": 222,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 757,
+  "n": 223,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 421,
+  "n": 227,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #227: Sandy, AFS, model RB1672, serial 2475033. Difference: sheet part is 'RB0560' (PDF model RB1672). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 774,
+  "n": 233,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #233: Sandy, AFS, model 85219, serial 85219. Difference: sheet line has no serial, so it was matched by part number only. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 399,
+  "n": 236,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 398,
+  "n": 237,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 397,
+  "n": 238,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #238: Sandy, AFS, model QH16, serial 2019142. Difference: sheet Status is blank and Row Type is Part. Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 173,
+  "n": 261,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #261: Sandy, AFS, model QH05, serial 2363989. Difference: PDF lists Sandy but this row is on the St. George tab (Customer column: 'transferred from sandy'). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 391,
+  "n": 262,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 395,
+  "n": 263,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 393,
+  "n": 264,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 392,
+  "n": 265,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 394,
+  "n": 266,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "Sandy Loose Attachments",
+  "row": 390,
+  "n": 267,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 171,
+  "n": 268,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #268: Sandy, AFS, model QH05, serial 2363991. Difference: PDF lists Sandy but this row is on the St. George tab (Customer column: 'BX Quick Hitch'). Owned left blank for review."
+ },
+ {
+  "kind": "loose",
+  "tab": "St. George Loose Attachments",
+  "row": 172,
+  "n": 269,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #269: Sandy, AFS, model QH05, serial 2363992. Difference: PDF lists Sandy but this row is on the St. George tab (Customer column: 'BX Quick Hitch'). Owned left blank for review."
+ },
+ {
+  "kind": "equip",
+  "sid": 1548844889,
+  "row": 88,
+  "n": 5,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "equip",
+  "sid": 1548844889,
+  "row": 266,
+  "n": 6,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "equip",
+  "sid": 1548844889,
+  "row": 279,
+  "n": 10,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "equip",
+  "sid": 1548844889,
+  "row": 191,
+  "n": 14,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "equip",
+  "sid": 1548844889,
+  "row": 137,
+  "n": 16,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "equip",
+  "sid": 1548844889,
+  "row": 212,
+  "n": 19,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "equip",
+  "sid": 1548844889,
+  "row": 251,
+  "n": 4,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #4: Sandy, AFS, model L6060HSTC, serial KBUL5FHCJR8B55669. Difference: sheet model reads L6060HSTC-1 (PDF L6060HSTC). Owned left blank for review."
+ },
+ {
+  "kind": "equip",
+  "sid": 1548844889,
+  "row": 237,
+  "n": 15,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #15: Sandy, Sales Order, model L2502HST, serial KBULMDHRLSGJ28997. Difference: PDF shows Sales Order; sheet status is On Hand. Owned left blank for review."
+ },
+ {
+  "kind": "equip",
+  "sid": 1610182319,
+  "row": 137,
+  "n": 11,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #11: Sandy, Sales Order, model L3902HST, serial KBULM8HRTTGD29328. Difference: sheet serial is the short form 29328; sheet model L3902HST-1; unit is on the St. George tab (PDF lists Sandy); sheet status is Pending - Waiting on Attachments. Owned left blank for review."
+ },
+ {
+  "kind": "equip",
+  "sid": 1610182319,
+  "row": 98,
+  "n": 280,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #280: Sandy, AFS, model RTVX2-SKLH-1, serial A5KP1HDBKTG026174. Difference: unit is on the St. George tab (PDF lists Sandy). Owned left blank for review."
+ },
+ {
+  "kind": "equip",
+  "sid": 1548844889,
+  "row": 138,
+  "n": 17,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #17: Sandy, AFS, model RTVXG850RLA24, serial A5KH1RGNERG054737. Difference: sheet model reads RTV-XG850RLA23 (PDF RTVXG850RLA24); same serial is also on the Sold Sheet (row 1941). Owned left blank for review."
+ },
+ {
+  "kind": "equip",
+  "sid": 1548844889,
+  "row": 288,
+  "n": 22,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #22: Sandy, AFS, model Z452KWTI-60, serial KBGHGCN0HSGC11219. Difference: sheet model reads Z452KWI-60 (PDF Z452KWTI-60); same serial is also on the Sold Sheet (row 6, listed as 11219). Owned left blank for review."
+ },
+ {
+  "kind": "used",
+  "sid": 1604219384,
+  "row": 4,
+  "n": 8,
+  "y": true,
+  "note": null
+ },
+ {
+  "kind": "used",
+  "sid": 1604219384,
+  "row": 3,
+  "n": 7,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #7: Springville, AFS, model SVL75-2HC, serial KBCZ052CEN1H70184. Difference: sheet serial is 70184 (last 5 characters of the PDF serial only) and this tab shows no store (PDF lists Springville). Owned left blank for review."
+ },
+ {
+  "kind": "used",
+  "sid": 1604219384,
+  "row": 5,
+  "n": 12,
+  "y": false,
+  "note": "RIMSS Paid Inventory report 2026-12-11, item #12: Sandy, AFS, model L3302 HST, serial KBULMAHRAPJKC7810. Difference: sheet serial is C7810 (last 5 characters of the PDF serial only) and this tab shows no store (PDF lists Sandy). Owned left blank for review."
+ }
+]

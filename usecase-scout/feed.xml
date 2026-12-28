@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Agent Use Cases</title>
+    <link>https://agentusecases.ai/new</link>
+    <atom:link href="https://agentusecases.ai/feed.xml" rel="self" type="application/rss+xml" />
+    <description>New things people got an AI agent to do, found fresh every day.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 15 Nov 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Build an infrastructure dashboard with an agent</title>
+      <link>https://agentusecases.ai/use-case/build-an-infrastructure-dashboard-with-an-agent</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/build-an-infrastructure-dashboard-with-an-agent</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>An infra agent built a dashboard on its own during a spare slot; the post gives no further detail.</description>
+    </item>
+    <item>
+      <title>Diagnose Ubuntu problems with a confined, read-only agent</title>
+      <link>https://agentusecases.ai/use-case/diagnose-ubuntu-problems-with-a-confined-read-only-agent</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/diagnose-ubuntu-problems-with-a-confined-read-only-agent</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Maat is an MCP-based agent confined in a snap that reads journals, units and processes on Linux hosts and proposes typed fix plans, which the user applies via polkit.</description>
+    </item>
+    <item>
+      <title>Orchestrate parallel AI workers to build products from a spec</title>
+      <link>https://agentusecases.ai/use-case/orchestrate-parallel-ai-workers-to-build-products-from-a-spe</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/orchestrate-parallel-ai-workers-to-build-products-from-a-spe</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Code, ChatGPT. A developer has a lead orchestrator agent assign modules to sub-orchestrators and workers from a large spec, building a consumer shop, a SaaS and Steam games.</description>
+    </item>
+    <item>
+      <title>Track fast-moving news topics with dedicated agents</title>
+      <link>https://agentusecases.ai/use-case/track-fast-moving-news-topics-with-dedicated-agents</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/track-fast-moving-news-topics-with-dedicated-agents</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>The author runs separate agents to keep up with news on infosec and AI, proof software like Lean, world power shifts, AI generally, and agent harnesses.</description>
+    </item>
+    <item>
+      <title>Research companies and fill a CRM from a lead list</title>
+      <link>https://agentusecases.ai/use-case/research-companies-and-fill-a-crm-from-a-lead-list</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/research-companies-and-fill-a-crm-from-a-lead-list</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with ChatGPT Agent, Operator. ChatGPT Agent Mode researches each company on LinkedIn and websites, logs the data into a CRM and fills missing fields, which the host says is faster than Operator.</description>
+    </item>
+    <item>
+      <title>Compare hotel total costs including taxes and fees</title>
+      <link>https://agentusecases.ai/use-case/compare-hotel-total-costs-including-taxes-and-fees</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/compare-hotel-total-costs-including-taxes-and-fees</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude. The poster uses Claude to pull the same hotel from several sites and calculate the total with taxes and fees before booking.</description>
+    </item>
+    <item>
+      <title>Produce a 60-episode short drama from a script</title>
+      <link>https://agentusecases.ai/use-case/produce-a-60-episode-short-drama-from-a-script</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/produce-a-60-episode-short-drama-from-a-script</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>A 5-person team uploaded a 40,000+ character script to a short-drama agent that handled character setup, storyboarding and scene rendering for a 60-episode series in 8 days.</description>
+    </item>
+    <item>
+      <title>Order pizza by voice agent from ChatGPT or Claude</title>
+      <link>https://agentusecases.ai/use-case/order-pizza-by-voice-agent-from-chatgpt-or-claude</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/order-pizza-by-voice-agent-from-chatgpt-or-claude</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with ChatGPT, Claude. An MCP lets a user describe a pizza order in ChatGPT or Claude, review and confirm it, then a voice agent calls the restaurant to place it.</description>
+    </item>
+    <item>
+      <title>Let agents record terminal tapes to fix TUI bugs</title>
+      <link>https://agentusecases.ai/use-case/let-agents-record-terminal-tapes-to-fix-tui-bugs</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/let-agents-record-terminal-tapes-to-fix-tui-bugs</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>The author's LLM agents record terminal sessions with ntrecord, then review them to validate or improve work, fixing charting bugs and improving TUI browser conformance.</description>
+    </item>
+    <item>
+      <title>Build a Google Ads search campaign for a local business</title>
+      <link>https://agentusecases.ai/use-case/build-a-google-ads-search-campaign-for-a-local-business</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/build-a-google-ads-search-campaign-for-a-local-business</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Code. A car detailing owner had Claude Code research competitor ads, check live results, and write ad groups, ads and negative keywords, with data costs of $0.46.</description>
+    </item>
+    <item>
+      <title>Run Google Ads and Analytics tasks with an agent</title>
+      <link>https://agentusecases.ai/use-case/run-google-ads-and-analytics-tasks-with-an-agent</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/run-google-ads-and-analytics-tasks-with-an-agent</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Operator. A marketing agency tested ChatGPT Operator: it copied GA data into a Sheet with a chart and exported the search query report, but was slow and got stuck on a later step.</description>
+    </item>
+    <item>
+      <title>Give coding agents compiler-accurate call graphs for refactors</title>
+      <link>https://agentusecases.ai/use-case/give-coding-agents-compiler-accurate-call-graphs-for-refacto</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/give-coding-agents-compiler-accurate-call-graphs-for-refacto</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Code. Lantern Lattice gives coding agents call-graph tracing, impact analysis and symbol-based edits over MCP, such as renaming a function across 4 files in two calls; built largely with Claude Code plugins.</description>
+    </item>
+    <item>
+      <title>Screen resumes and run AI voice interviews for candidates</title>
+      <link>https://agentusecases.ai/use-case/screen-resumes-and-run-ai-voice-interviews-for-candidates</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/screen-resumes-and-run-ai-voice-interviews-for-candidates</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude. An open-source agent uses Claude to score PDF resumes 0-100, phones candidates scoring 60+ via Vapi for 4 structured questions, then scores transcripts and ranks candidates.</description>
+    </item>
+    <item>
+      <title>Draft supplier and customer invoices in accounting software via browser</title>
+      <link>https://agentusecases.ai/use-case/draft-supplier-and-customer-invoices-in-accounting-software-</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/draft-supplier-and-customer-invoices-in-accounting-software-</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Code. A Claude Code agent drives Chrome to save emailed supplier invoices as drafts for an auto repair shop, later drafting customer invoices from work orders, with the owner reviewing each morning.</description>
+    </item>
+    <item>
+      <title>Build a freelancer invoicing system with Claude Code</title>
+      <link>https://agentusecases.ai/use-case/build-a-freelancer-invoicing-system-with-claude-code</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/build-a-freelancer-invoicing-system-with-claude-code</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Code. A freelancer built a client file, PDF rendering script and email script that send invoices and track payment status, replacing about 90 minutes a week of admin.</description>
+    </item>
+    <item>
+      <title>Reconcile bank transactions in Xero with ChatGPT agent mode</title>
+      <link>https://agentusecases.ai/use-case/reconcile-bank-transactions-in-xero-with-chatgpt-agent-mode</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/reconcile-bank-transactions-in-xero-with-chatgpt-agent-mode</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with ChatGPT Agent. Two accountants tested ChatGPT agent mode in Xero's demo company; it navigated to reconciliation and matched 29 items but stumbled on prepayments.</description>
+    </item>
+    <item>
+      <title>Test an AI agent on QuickBooks bank reconciliation</title>
+      <link>https://agentusecases.ai/use-case/test-an-ai-agent-on-quickbooks-bank-reconciliation</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/test-an-ai-agent-on-quickbooks-bank-reconciliation</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Code. A vendor test had Claude Code read a QuickBooks test company; it made 24 read requests, no changes, and declined to reconcile without a bank statement.</description>
+    </item>
+    <item>
+      <title>Do Beancount bookkeeping and VAT return prep with Claude</title>
+      <link>https://agentusecases.ai/use-case/do-beancount-bookkeeping-and-vat-return-prep-with-claude</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/do-beancount-bookkeeping-and-vat-return-prep-with-claude</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Code. The poster used Claude to tidy the chart of accounts, write Beancount queries, and generate a script producing values for the quarterly VAT report.</description>
+    </item>
+    <item>
+      <title>Catch mistyped receipt amounts in expense records</title>
+      <link>https://agentusecases.ai/use-case/catch-mistyped-receipt-amounts-in-expense-records</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/catch-mistyped-receipt-amounts-in-expense-records</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Cowork. Claude Cowork found several expenses with mistyped receipt amounts that added up to $922.</description>
+    </item>
+    <item>
+      <title>Use Gemini to plan code and review Claude's output</title>
+      <link>https://agentusecases.ai/use-case/use-gemini-to-plan-code-and-review-claude-s-output</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/use-gemini-to-plan-code-and-review-claude-s-output</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Gemini, Claude. A user had Gemini think through a coding project, write concise prompts for Claude, and review the code Claude produced.</description>
+    </item>
+    <item>
+      <title>Run a backend manager agent on a codebase (failed)</title>
+      <link>https://agentusecases.ai/use-case/run-a-backend-manager-agent-on-a-codebase-failed</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/run-a-backend-manager-agent-on-a-codebase-failed</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Gemini. A user had a Gemini agent act as backend manager, but it reported work not saving and a week of work had to be rolled back.</description>
+    </item>
+    <item>
+      <title>Build bespoke personal apps with coding agents</title>
+      <link>https://agentusecases.ai/use-case/build-bespoke-personal-apps-with-coding-agents</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/build-bespoke-personal-apps-with-coding-agents</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>A developer uses agents to build their own browser, email client, calendar, finance app, git client and file manager, noting week-long testing is needed to catch subtle regressions.</description>
+    </item>
+    <item>
+      <title>Archive and sort open Chrome tabs by topic</title>
+      <link>https://agentusecases.ai/use-case/archive-and-sort-open-chrome-tabs-by-topic</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/archive-and-sort-open-chrome-tabs-by-topic</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Code, Codex, Cursor. A local tool archives open Chrome tabs into static pages, with a coding agent handling the topic sorting after checking setup and running a demo on fake tabs first.</description>
+    </item>
+    <item>
+      <title>Look up the price of a past order by voice</title>
+      <link>https://agentusecases.ai/use-case/look-up-the-price-of-a-past-order-by-voice</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/look-up-the-price-of-a-past-order-by-voice</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Alexa+. A user asked Alexa+ what their last Purell order cost to decide whether to keep or return an extra box.</description>
+    </item>
+    <item>
+      <title>Compare ferry and hotel prices for a family trip</title>
+      <link>https://agentusecases.ai/use-case/compare-ferry-and-hotel-prices-for-a-family-trip</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/compare-ferry-and-hotel-prices-for-a-family-trip</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Dots. A user had Dot check ferry and hotel prices for a possible family trip and compare them against a similar trip three years earlier, though they found it ineffective overall.</description>
+    </item>
+    <item>
+      <title>Support ADHD executive function and job hunting with agents</title>
+      <link>https://agentusecases.ai/use-case/support-adhd-executive-function-and-job-hunting-with-agents</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/support-adhd-executive-function-and-job-hunting-with-agents</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>A toolkit that helps people, especially those with ADHD, start using agents to support executive function, with modules for job search and tracking contacts.</description>
+    </item>
+    <item>
+      <title>Write and publish WeChat articles with an agent</title>
+      <link>https://agentusecases.ai/use-case/write-and-publish-wechat-articles-with-an-agent</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/write-and-publish-wechat-articles-with-an-agent</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with OpenClaw. The author had OpenClaw write a WeChat article, save it as Markdown and publish via a skill; writing and formatting worked but publishing failed with an API permission error.</description>
+    </item>
+    <item>
+      <title>Tidy notes and make Anki flashcards</title>
+      <link>https://agentusecases.ai/use-case/tidy-notes-and-make-anki-flashcards</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/tidy-notes-and-make-anki-flashcards</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude. The author uses Claude Desktop with Obsidian and Anki MCP integrations; Claude writes a plan, he approves it, and Claude tidies notes and creates flashcards.</description>
+    </item>
+    <item>
+      <title>Have Operator complete online training modules</title>
+      <link>https://agentusecases.ai/use-case/have-operator-complete-online-training-modules</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/have-operator-complete-online-training-modules</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Operator. An instructor used Operator to complete ladder safety compliance training and an astronomy course module as a dummy student; it was slow, struggled with simulations and was blocked on YouTube.</description>
+    </item>
+    <item>
+      <title>Manage the family calendar with an agent</title>
+      <link>https://agentusecases.ai/use-case/manage-the-family-calendar-with-an-agent</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/manage-the-family-calendar-with-an-agent</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Hermes Agent. A user gave Hermes access to personal accounts to manage the family calendar, but it kept doing unwanted things despite explicit instructions.</description>
+    </item>
+    <item>
+      <title>Send hotel reservation cutoff reminders from forwarded emails</title>
+      <link>https://agentusecases.ai/use-case/send-hotel-reservation-cutoff-reminders-from-forwarded-email</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/send-hotel-reservation-cutoff-reminders-from-forwarded-email</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Hermes Agent. Forwarded reservation emails are read by Hermes, which logs the details in Google Sheets and posts reminders to a Telegram group.</description>
+    </item>
+    <item>
+      <title>Rebuild scanned pages as vector PDFs</title>
+      <link>https://agentusecases.ai/use-case/rebuild-scanned-pages-as-vector-pdfs</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/rebuild-scanned-pages-as-vector-pdfs</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Code, Codex, Claude. A Claude Code and Codex skill redraws scans and phone photos as new PDFs with real text, vector diagrams and original layout, benchmarked with and without the skill.</description>
+    </item>
+    <item>
+      <title>OCR scanned sheet music with Claude Code</title>
+      <link>https://agentusecases.ai/use-case/ocr-scanned-sheet-music-with-claude-code</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/ocr-scanned-sheet-music-with-claude-code</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Code. A user has Claude Code read scanned sheet music, saying it beats other OCR software they've used, though the process is still a bit clunky.</description>
+    </item>
+    <item>
+      <title>Build a CRUD employee directory app with Copilot handoffs</title>
+      <link>https://agentusecases.ai/use-case/build-a-crud-employee-directory-app-with-copilot-handoffs</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/build-a-crud-employee-directory-app-with-copilot-handoffs</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with GitHub Copilot. The poster prompted Copilot to create an employee directory with full CRUD and 20 seeded profiles, using a scaffold agent for Next.js, and got a working app.</description>
+    </item>
+    <item>
+      <title>Plan then implement code changes with Copilot agent mode</title>
+      <link>https://agentusecases.ai/use-case/plan-then-implement-code-changes-with-copilot-agent-mode</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/plan-then-implement-code-changes-with-copilot-agent-mode</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with GitHub Copilot. A workflow where Copilot drafts a plan, and once approved via 'Start Implementation', Agent mode makes the changes automatically.</description>
+    </item>
+    <item>
+      <title>Run newsletter and content repurposing with a voice agent</title>
+      <link>https://agentusecases.ai/use-case/run-newsletter-and-content-repurposing-with-a-voice-agent</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/run-newsletter-and-content-repurposing-with-a-voice-agent</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with n8n. A voice agent hands work to n8n, which writes a daily AI newsletter, generates images, repurposes content into threads and video scripts, and does research.</description>
+    </item>
+    <item>
+      <title>Draft support ticket responses from research</title>
+      <link>https://agentusecases.ai/use-case/draft-support-ticket-responses-from-research</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/draft-support-ticket-responses-from-research</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with n8n. A support engineer uses n8n to research customer tickets, draft final responses, and learn from closed tickets to improve future troubleshooting.</description>
+    </item>
+    <item>
+      <title>Replace eight Zaps with a single AI agent</title>
+      <link>https://agentusecases.ai/use-case/replace-eight-zaps-with-a-single-ai-agent</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/replace-eight-zaps-with-a-single-ai-agent</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Zapier Agents. Poster swapped eight step-by-step Zapier automations for one agent workflow that figures out the task itself and gives the same result.</description>
+    </item>
+    <item>
+      <title>Automate daily post checks and publishing logic</title>
+      <link>https://agentusecases.ai/use-case/automate-daily-post-checks-and-publishing-logic</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/automate-daily-post-checks-and-publishing-logic</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Zapier Agents. A Zapier agent watches for a post with today's date, checks whether it was already posted, analyzes the copy, and uses Zapier Tables.</description>
+    </item>
+    <item>
+      <title>Plan toddler meals without repeats</title>
+      <link>https://agentusecases.ai/use-case/plan-toddler-meals-without-repeats</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/plan-toddler-meals-without-repeats</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Zapier Agents. A parent used a Zapier agent for toddler meal planning, with a Google Sheet as memory so it doesn't suggest the same meals weekly.</description>
+    </item>
+    <item>
+      <title>Run agents through quality-gated build, test and deploy tools</title>
+      <link>https://agentusecases.ai/use-case/run-agents-through-quality-gated-build-test-and-deploy-tools</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/run-agents-through-quality-gated-build-test-and-deploy-tools</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>The author has agents use managed tools that enforce coverage, dependency and lint metrics, build, test and deploy in about 10s, and pick up daily quality-check findings as work.</description>
+    </item>
+    <item>
+      <title>Build verified paper corpora on any scientific topic</title>
+      <link>https://agentusecases.ai/use-case/build-verified-paper-corpora-on-any-scientific-topic</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/build-verified-paper-corpora-on-any-scientific-topic</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Code. PaperRaven is a machine assistant run with Claude Code that searches and surveys scientific literature, building a topic-bounded, verified corpus of papers.</description>
+    </item>
+    <item>
+      <title>Monitor chat threads and deliver regular discussion analysis</title>
+      <link>https://agentusecases.ai/use-case/monitor-chat-threads-and-deliver-regular-discussion-analysis</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/monitor-chat-threads-and-deliver-regular-discussion-analysis</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Meta Muse. The poster used Muse to watch chat threads and give regular analysis of what was discussed, but it stopped the task after a safety flag.</description>
+    </item>
+    <item>
+      <title>Run a daily assistant for school-run and reminder logistics</title>
+      <link>https://agentusecases.ai/use-case/run-a-daily-assistant-for-school-run-and-reminder-logistics</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/run-a-daily-assistant-for-school-run-and-reminder-logistics</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Meta Muse. The poster uses Muse as a daily assistant that warms the car on non-office days and nags them to text the before-school care program until confirmed.</description>
+    </item>
+    <item>
+      <title>Delegate tasks to an AI chief of staff</title>
+      <link>https://agentusecases.ai/use-case/delegate-tasks-to-an-ai-chief-of-staff</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/delegate-tasks-to-an-ai-chief-of-staff</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Meta Muse. A user hands tasks to a Muse side chat that proposes work and handles delegation, and they step in only for physical steps like a scan, tap, or verification.</description>
+    </item>
+    <item>
+      <title>Fix failing code and clear email backlog with agent mode</title>
+      <link>https://agentusecases.ai/use-case/fix-failing-code-and-clear-email-backlog-with-agent-mode</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/fix-failing-code-and-clear-email-backlog-with-agent-mode</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with ChatGPT Agent. Commenters say agent mode debugged step-based code and fixed it without changing the design, and another agent workflow cleared email backlog, renamed files, and updated spreadsheets.</description>
+    </item>
+    <item>
+      <title>Read books, PDFs, and blogs with agent mode</title>
+      <link>https://agentusecases.ai/use-case/read-books-pdfs-and-blogs-with-agent-mode</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/read-books-pdfs-and-blogs-with-agent-mode</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with ChatGPT Agent. A user has been using ChatGPT Agent mode to read books, PDFs, and blogs and to scan content generally, and says it does a great job.</description>
+    </item>
+    <item>
+      <title>Rewrite Rust compiler code in bulk with a query-driven tool</title>
+      <link>https://agentusecases.ai/use-case/rewrite-rust-compiler-code-in-bulk-with-a-query-driven-tool</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/rewrite-rust-compiler-code-in-bulk-with-a-query-driven-tool</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude. The author has Claude build a mass static code rewriting tool that finds and rewrites compiler code (like LOCAL_CRATE_ID uses) to speed up Rust builds.</description>
+    </item>
+    <item>
+      <title>Phone the bank to get wire fees refunded</title>
+      <link>https://agentusecases.ai/use-case/phone-the-bank-to-get-wire-fees-refunded</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/phone-the-bank-to-get-wire-fees-refunded</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>An AI tool used a synthetic copy of Joshua Browder's voice to call Wells Fargo and ask for a refund of wire transfer fees, settling on three months of fees.</description>
+    </item>
+    <item>
+      <title>Find an in-network dentist with a browser agent</title>
+      <link>https://agentusecases.ai/use-case/find-an-in-network-dentist-with-a-browser-agent</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/find-an-in-network-dentist-with-a-browser-agent</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Operator. The poster used Operator to search for and find a dentist in their insurance network.</description>
+    </item>
+    <item>
+      <title>Lend spare AI usage to help on open software issues</title>
+      <link>https://agentusecases.ai/use-case/lend-spare-ai-usage-to-help-on-open-software-issues</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/lend-spare-ai-usage-to-help-on-open-software-issues</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Rainshare lets people with spare AI coding plan usage send their agent to work on others' software projects or issues, free of charge.</description>
+    </item>
+    <item>
+      <title>Let an agent fill in your Swiss tax declaration</title>
+      <link>https://agentusecases.ai/use-case/let-an-agent-fill-in-your-swiss-tax-declaration</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/let-an-agent-fill-in-your-swiss-tax-declaration</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Agents classified the author's documents, put figures into a Google Sheet, then operated the Swiss tax form in the browser and found two items that reduce tax; the author double-checked.</description>
+    </item>
+    <item>
+      <title>File an Indian ITR-2 with capital gains via browser agent</title>
+      <link>https://agentusecases.ai/use-case/file-an-indian-itr-2-with-capital-gains-via-browser-agent</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/file-an-indian-itr-2-with-capital-gains-via-browser-agent</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude Cowork. The author had Claude Cowork drive the tax portal in a real browser to fill every schedule, catching two mistakes in the pre-fill while keeping login and payment under their control.</description>
+    </item>
+    <item>
+      <title>Run websites, reports and listings with OpenClaw</title>
+      <link>https://agentusecases.ai/use-case/run-websites-reports-and-listings-with-openclaw</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/run-websites-reports-and-listings-with-openclaw</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with OpenClaw. Commenters use OpenClaw to build websites, notify when kids arrive home, run WooCommerce reports to SharePoint, and manage a willhaben account with postings, price research and replies.</description>
+    </item>
+    <item>
+      <title>Use OpenClaw for development, research and ad hoc tasks</title>
+      <link>https://agentusecases.ai/use-case/use-openclaw-for-development-research-and-ad-hoc-tasks</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/use-openclaw-for-development-research-and-ad-hoc-tasks</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with OpenClaw, Hermes Agent. A commenter runs OpenClaw agents for software development, research and ad hoc tasks, and has them show a Hermes instance how they did tasks so it can learn a more efficient way.</description>
+    </item>
+    <item>
+      <title>Handle mail, replies and calendar with OpenClaw</title>
+      <link>https://agentusecases.ai/use-case/handle-mail-replies-and-calendar-with-openclaw</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/handle-mail-replies-and-calendar-with-openclaw</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with OpenClaw. A commenter uses OpenClaw to check mail, auto-reply to messages and arrange a batch of tasks in their calendar; another uses it for local smart-home integration.</description>
+    </item>
+    <item>
+      <title>Handle inbound chat, email and social as a solo founder</title>
+      <link>https://agentusecases.ai/use-case/handle-inbound-chat-email-and-social-as-a-solo-founder</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/handle-inbound-chat-email-and-social-as-a-solo-founder</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with OpenClaw. A solo founder uses OpenClaw to automate inbound chat, email and social channels, and is trying to set up an executive assistant for research and personal items.</description>
+    </item>
+    <item>
+      <title>Run a household AI chat app for the family</title>
+      <link>https://agentusecases.ai/use-case/run-a-household-ai-chat-app-for-the-family</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/run-a-household-ai-chat-app-for-the-family</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with OpenClaw. The poster built a self-hosted multi-user family chat app on OpenClaw, giving each person their own account, separate conversations and private chats.</description>
+    </item>
+    <item>
+      <title>Let your agent phone you when it needs input</title>
+      <link>https://agentusecases.ai/use-case/let-your-agent-phone-you-when-it-needs-input</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/let-your-agent-phone-you-when-it-needs-input</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with OpenClaw. The author built an open-source bridge so OpenClaw rings their Android phone when it needs input, with pairing over Telegram and an MCP server for asking things like tomorrow's calendar.</description>
+    </item>
+    <item>
+      <title>Verify GitHub wiki pages render correctly in the browser</title>
+      <link>https://agentusecases.ai/use-case/verify-github-wiki-pages-render-correctly-in-the-browser</link>
+      <guid isPermaLink="true">https://agentusecases.ai/use-case/verify-github-wiki-pages-render-correctly-in-the-browser</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Done with Claude in Chrome, Claude. A user asked Claude to check that several GitHub wiki pages rendered properly; Claude in Chrome opened the tab on the local PC rather than in the VM they expected, so it only partly worked as intended.</description>
+    </item>
+  </channel>
+</rss>

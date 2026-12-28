@@ -1,0 +1,24 @@
+import json,csv,re
+d=json.load(open('ours.json'))
+def norm(s): return re.sub(r'[^A-Z0-9]','',str(s).upper())
+sold=d['sold']
+def find(serial):
+    s=norm(serial)
+    hits=[]
+    for r in sold+d['used']:
+        for j,v in enumerate(r['vals']):
+            n=norm(v)
+            if not n: continue
+            if s==n or (len(s)>=4 and s.isdigit() and len(n)>len(s) and n.endswith(s)) or (len(s)>=5 and s in n):
+                hits.append((r['tab'],r['row'],j+1,' | '.join(x for x in r['vals'][:11] if x)[:220]))
+                break
+    return hits
+lst={
+'Sandy':['KBCZ053CVS1L48918','KBCZ065CCT1B20853','A5KA1DGATTG032555','A5KA1DGAKTG032557','A5KC2HDBKSG014617','A5KC2HDBVTG022917','A5KC2HDBCTG022916','A5KD2HDBJSG014364','KBUC1AHRLS6CH5946','KBULMDHRLSGJ28997','KBUL3CHCKS8B29193','KBUL3CHCPT8C32145','KBGKDCD0PS6K20088'],
+'Springville':['KBCDZ18CLT3B16607','KBCDZ57CHR3E14576','KBCZ141CLSGH44148','KBCZ141CCSGJ44375','KBCZ022CCTLE51711','KBCZ021CKSLJ39891','KBCZ053CKS1L48798','KBCZ053CTS1K47810','KBCZ053CLS1M50920','KBCZ053CET1B52178','KBCZ053CCT1D54665'],
+'St. George':['12147','54458','54696','27791','KBCDZ37CJT3F25942','KBCDZ37CET3F25982','21577','21782','KBCZ131CJTGB28777','KBCZ131CVTGB28720','45383','45396','KBCZ141CCSGF43894','KBCZ053CKS1M50859','KBCZ053CJS1M49972','KBCZ053CHT1D54663','KBCZ053CES1H45246','KBCZ065CHT1H25209','c3606','C3671','KBUC1CHRVS6AH9563','KBUC1CHRHT6CJ1649','KBUBFAHRCT1H21878','KBUBFAHCTT1B19679','KBUBFAHCVT1C20034','KBUBFAHCPS1H17366','KBUBDAHCCT1C13203','KBULVAHRPTGHF0342','29328','KBUL5BHCVR8L54651','KBULMCHRJTGD16475','KBUL3BHCCT8C39930','KBUL3BHCES8B36780','KBUL3BHRPR8F35014','74432'],
+}
+for st,l in lst.items():
+    for s in l:
+        h=find(s)
+        print(st,s,'->',h if h else 'NOT on Sold/Used')

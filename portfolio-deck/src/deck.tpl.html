@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelly Ferguson · Builder Portfolio</title>
+<style>
+@font-face{font-family:"DeckSans";src:url({{FONT:inter}}) format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"DeckSerif";src:url({{FONT:serif}}) format("woff2");font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:"DeckSerif";src:url({{FONT:serif-i}}) format("woff2");font-weight:400;font-style:italic;font-display:block}
+@font-face{font-family:"DeckMono";src:url({{FONT:mono}}) format("woff2");font-weight:100 800;font-display:block}
+:root{
+  --ink:#16181d;--ink2:#22252c;--ink3:#2e323a;--paper:#f4f0e8;--paper2:#ebe5da;--line:#d9d1c3;--muted:#6d695f;
+  --accent:#e0592a;--accent-soft:#fbe3d8;--green:#2f6b55;--green-soft:#dcebe3;--on-dark:#efe9de;--dim:#9a968d;
+  --sans:"DeckSans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--serif:"DeckSerif",Georgia,"Times New Roman",serif;--mono:"DeckMono",ui-monospace,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#0d0e11;color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow:hidden}
+a{color:inherit}
+#viewport{position:fixed;inset:0 0 56px 0;display:flex;align-items:center;justify-content:center}
+body.preview #viewport{inset:0}
+#stage{width:1280px;height:720px;position:relative;flex:none;transform-origin:center center;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+body.preview #stage{box-shadow:none}
+.slide{position:absolute;inset:0;width:1280px;height:720px;overflow:hidden;background:var(--paper);padding:52px 64px 48px;display:none;flex-direction:column}
+.slide.active{display:flex}
+.slide.dark{background:var(--ink);color:var(--on-dark)}
+/* header */
+.hd{display:flex;align-items:baseline;justify-content:space-between;margin-block-end:22px;gap:24px}
+.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.pg{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em}
+.dark .pg{color:var(--dim)}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.02}
+h2{font-size:46px;margin-block-end:6px}
+h2 em,h1 em{font-style:italic;color:var(--accent)}
+.lede{font-size:17px;line-height:1.45;color:var(--muted);max-width:760px}
+.dark .lede{color:#b9b4a9}
+.row{display:flex;gap:28px;min-height:0}
+.col{display:flex;flex-direction:column;gap:14px;min-width:0}
+.grow{flex:1}
+.label{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.dark .label{color:var(--dim)}
+ul.ticks{list-style:none;display:flex;flex-direction:column;gap:8px}
+ul.ticks li{position:relative;padding-inline-start:20px;font-size:15px;line-height:1.38}
+ul.ticks li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;border-radius:2px;background:var(--accent)}
+.card{background:#fffdf9;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.dark .card{background:var(--ink2);border-color:#353943}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--mono);font-size:11.5px;padding:5px 9px;border-radius:999px;background:var(--paper2);border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
+.dark .chip{background:var(--ink3);border-color:#3d424c;color:#ddd7cb}
+.chip.acc{background:var(--accent-soft);border-color:#f0c2ad;color:#9a3510}
+.linkbtn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;text-decoration:none;padding:9px 14px;border-radius:10px;background:var(--ink);color:#fff;white-space:nowrap}
+.linkbtn::after{content:"\2197";font-size:13px}
+.dark .linkbtn{background:var(--accent)}
+.note{font-size:12px;color:var(--muted);line-height:1.4}
+.dark .note{color:var(--dim)}
+/* browser frame */
+.frame{border-radius:12px;overflow:hidden;border:1px solid #cfc7b8;background:#fff;box-shadow:0 18px 40px -18px rgba(30,25,15,.35);display:flex;flex-direction:column;min-height:0}
+.frame .bar{height:26px;flex:none;background:#ece6db;display:flex;align-items:center;gap:6px;padding:0 10px;border-block-end:1px solid #d9d1c3}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:#cbc2b2;display:block}
+.frame .bar span{margin-inline-start:10px;font-family:var(--mono);font-size:10.5px;color:#6d695f;background:#fbf8f2;padding:2px 10px;border-radius:6px}
+.frame img{display:block;width:100%;height:auto}
+.dark .frame{border-color:#3a3e47}
+.dark .frame .bar{background:#262a31;border-color:#3a3e47}
+.dark .frame .bar i{background:#4a4f59}
+.dark .frame .bar span{background:#1b1e23;color:#a8a399}
+img.zoom{cursor:zoom-in}
+.flow{display:flex;align-items:stretch;gap:0}
+.flow .step{flex:1 1 0;min-width:0;background:#fffdf9;border:1px solid var(--line);padding:10px 12px;border-radius:10px;font-size:13px;line-height:1.3}
+.flow .step b{display:block;font-size:13.5px;margin-block-end:2px}
+.flow .arr{flex:none;width:22px;display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700}
+.dark .flow .step{background:var(--ink2);border-color:#353943}
+.stat{display:flex;flex-direction:column}
+.stat b{font-family:var(--serif);font-weight:400;font-size:60px;line-height:.95;color:var(--ink)}
+.stat span{font-size:13px;color:var(--muted);margin-block-start:4px}
+.foot{margin-block-start:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block-start:14px}
+
+/* --- cover --- */
+.s-cover{padding:56px 64px}
+.s-cover .name{font-family:var(--mono);font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.s-cover h1{font-size:82px;line-height:.98;margin-block-start:26px;max-width:800px;color:#f6f1e7}
+.s-cover .roleline{margin-block-start:26px;font-size:17px;color:#bdb8ad;max-width:680px;line-height:1.5}
+.s-cover .quote{margin-block-start:auto;border-inline-start:3px solid var(--accent);padding-inline-start:18px;max-width:700px}
+.s-cover .quote p{font-family:var(--serif);font-style:italic;font-size:27px;line-height:1.2;color:#f1ebdf}
+.s-cover .quote span{display:block;margin-block-start:8px;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase}
+.s-cover .side{position:absolute;right:64px;top:56px;width:330px;display:flex;flex-direction:column;gap:9px}
+.s-cover .side .it{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 14px;border:1px solid #31353e;border-radius:10px;background:#1c1f25;text-decoration:none;color:#efe9de;cursor:pointer}
+.s-cover .side .it:hover{border-color:var(--accent)}
+.s-cover .side .it b{font-weight:600;font-size:14.5px}
+.s-cover .side .it span{font-family:var(--mono);font-size:10.5px;color:var(--dim);text-align:right;white-space:nowrap}
+.s-cover .grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:40px 40px;pointer-events:none}
+.s-cover .loc{position:absolute;right:64px;inset-block-end:56px;font-family:var(--mono);font-size:11.5px;color:var(--dim);letter-spacing:.1em;text-transform:uppercase}
+
+/* --- map --- */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;flex:1;min-height:0;margin-block-start:8px}
+.pillar{background:#fffdf9;border:1px solid var(--line);border-radius:16px;padding:20px 18px;display:flex;flex-direction:column;gap:12px;cursor:pointer;transition:transform .15s,box-shadow .15s,border-color .15s;text-align:left;font:inherit;color:inherit}
+.pillar:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 14px 30px -16px rgba(0,0,0,.3)}
+.pillar .num{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:700}
+.pillar h3{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.02}
+.pillar p{font-size:13.5px;line-height:1.4;color:var(--muted)}
+.pillar .jumps{margin-block-start:auto;display:flex;flex-direction:column;gap:6px}
+.jump{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 11px;border-radius:9px;background:var(--paper);border:1px solid var(--line);font-size:13px;font-weight:600;cursor:pointer;color:var(--ink);text-decoration:none}
+.jump:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.jump span{font-family:var(--mono);font-size:10.5px;font-weight:500;opacity:.75;white-space:nowrap}
+.pillar.p1{border-block-start:5px solid var(--accent)}
+.pillar.p2{border-block-start:5px solid #3d5a80}
+.pillar.p3{border-block-start:5px solid var(--green)}
+.pillar.p4{border-block-start:5px solid #7a4fc2}
+
+/* --- yard desk mock --- */
+.desk{background:#1b1e24;border-radius:12px;border:1px solid #333842;color:#e9e4d9;font-size:12px;overflow:hidden}
+.desk .top{display:flex;align-items:center;gap:10px;padding:10px 12px;border-block-end:1px solid #2f343d}
+.desk .logo{width:22px;height:22px;border-radius:5px;background:#3a3f48;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;border-block-end:3px solid var(--accent)}
+.desk .search{flex:1;background:#262a31;border-radius:7px;padding:6px 10px;color:#8f8a80;font-family:var(--mono);font-size:11px}
+.desk .tab{font-size:11px;padding:4px 9px;border-radius:6px;color:#b5afa3}
+.desk .tab.on{background:var(--accent);color:#fff;font-weight:600}
+.desk table{width:100%;border-collapse:collapse}
+.desk td,.desk th{padding:7px 12px;text-align:left;border-block-end:1px solid #2a2e36;white-space:nowrap}
+.desk th{font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:#8f8a80;font-weight:500;text-transform:uppercase}
+.pill{font-size:10.5px;padding:2px 8px;border-radius:999px;font-weight:600}
+.pill.r{background:#4b2a1d;color:#ffb291}.pill.a{background:#1f3d31;color:#9fdcbf}
+.pill.in{background:#1f3d31;color:#9fdcbf}.pill.out{background:#4b2a1d;color:#ffb291}.pill.tr{background:#2b3550;color:#a9bdf0}
+.illus{font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+
+.lockbox{flex:1;border:1.5px dashed #c4bba9;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:repeating-linear-gradient(135deg,#f7f3ec 0 12px,#f1ece2 12px 24px);text-align:center;padding:18px}
+.lockbox .lk{width:46px;height:46px;border-radius:12px;background:var(--ink);display:flex;align-items:center;justify-content:center}
+
+/* alder */
+.roles{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.role{background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:18px 16px;display:flex;flex-direction:column;gap:6px}
+.role b{font-family:var(--serif);font-weight:400;font-size:27px;line-height:1}
+.role span{font-size:12px;color:var(--muted)}
+.mods{display:flex;flex-wrap:wrap;gap:8px}
+.mod{font-size:14.5px;font-weight:600;padding:10px 15px;border-radius:9px;background:var(--ink);color:#f3eee5}
+.mod.hl{background:var(--accent)}
+.feat3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.feat3 .card h4,.card h4{font-size:17px;font-weight:700;margin-block-end:6px;letter-spacing:-.005em}
+.card p{font-size:14.5px;line-height:1.42;color:var(--muted)}
+.dark .card p{color:#b9b4a9}
+.restore{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:#fff;font-weight:700;font-size:15px;padding:12px 18px;border-radius:10px}
+.restore::before{content:"\21BA";font-size:18px}
+
+/* trade demos */
+.trades{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;flex:1;min-height:0}
+.trade{grid-column:span 2;display:flex;flex-direction:column;gap:7px;min-height:0}
+.trade.wide{grid-column:span 3}
+.trade .frame img{aspect-ratio:1600/960;object-fit:cover;object-position:top left}
+.trade .cap{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.trade .cap b{font-size:14px}
+.trade .cap span{font-family:var(--mono);font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+
+/* results */
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.res .r{border-radius:11px;padding:11px 13px;background:var(--ink2);border:1px solid #353943}
+.res .r b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1;color:#fff}
+.res .r span{font-size:12px;color:#b9b4a9;line-height:1.35;display:block;margin-block-start:5px}
+.res .r.ok b{color:#9fdcbf}.res .r.no b{color:#ff9f78}
+
+/* matrix */
+table.mx{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px}
+table.mx th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;padding:0 14px 10px;font-weight:600}
+table.mx td{padding:15px 14px;border-block-start:1px solid var(--line);vertical-align:top;line-height:1.4}
+table.mx td:first-child{font-family:var(--serif);font-size:24px;line-height:1.05;width:210px}
+table.mx td:first-child small{display:block;font-family:var(--mono);font-size:10px;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;margin-block-start:4px}
+table.mx td.tools{width:300px}
+table.mx b{font-weight:650}
+
+/* directory */
+.dir{display:flex;flex-direction:column;gap:8px}
+.dir a,.dir div.d{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;padding:11px 14px;border-radius:11px;background:var(--ink2);border:1px solid #353943;text-decoration:none;color:#efe9de}
+.dir a:hover{border-color:var(--accent)}
+.dir b{font-size:14.5px;font-weight:650}
+.dir small{display:block;font-size:12px;color:var(--dim);margin-block-start:2px}
+.dir em{font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--accent);white-space:nowrap}
+.dir .d em{color:var(--dim)}
+.offer{display:flex;gap:14px;align-items:flex-start}
+.offer .n{flex:none;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+.offer h4{font-size:16px;font-weight:700;color:#f6f1e7;margin-block-end:3px}
+.offer p{font-size:13.5px;line-height:1.4;color:#b9b4a9}
+
+/* chrome */
+#bar{position:fixed;left:0;right:0;inset-block-end:0;height:56px;display:flex;align-items:center;gap:14px;padding:0 18px;background:#0d0e11;color:#cfc9bd;font-family:var(--mono);font-size:12px;z-index:20}
+body.preview #bar{display:none}
+#bar button{background:#1d2026;color:#eee8dc;border:1px solid #30343c;border-radius:8px;height:34px;min-width:38px;padding:0 12px;font:inherit;cursor:pointer}
+#bar button:hover{border-color:var(--accent);color:#fff}
+#progress{flex:1;display:flex;gap:4px;height:34px;align-items:center;cursor:pointer}
+#progress div{flex:1;height:6px;border-radius:3px;background:#2a2e35;transition:background .2s}
+#progress div.done{background:#6b4a3c}#progress div.cur{background:var(--accent)}
+#progress div:hover{background:#8a8378}
+#counter{min-width:62px;text-align:center}
+.overlay{position:fixed;inset:0;background:rgba(10,11,14,.985);z-index:40;display:none}
+.overlay.on{display:block}
+#grid{overflow:auto;padding:36px}
+#grid .gwrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;max-width:1500px;margin:0 auto}
+#grid .th{cursor:pointer;border-radius:8px;overflow:hidden;outline:2px solid transparent;position:relative;background:#222}
+#grid .th:hover{outline-color:var(--accent)}
+#grid .th.cur{outline-color:#f6f1e7}
+#grid .th .sc{width:1280px;height:720px;transform-origin:0 0;pointer-events:none;position:absolute;top:0;left:0}
+#grid .th .sc .slide{display:flex}
+#grid .th .t{position:absolute;left:0;right:0;inset-block-end:0;padding:6px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#eee;font-family:var(--mono);font-size:11px}
+#grid h5{color:#ddd;font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-align:center;margin-block-end:22px}
+#lb{display:none;align-items:center;justify-content:center;cursor:zoom-out;padding:40px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.6);background:#fff}
+#lb p{position:absolute;top:12px;left:0;right:0;text-align:center;color:#bbb;font-family:var(--mono);font-size:12px}
+
+@media print{
+  @page{size:1280px 720px;margin:0}
+  html,body{overflow:visible;height:auto;background:#fff}
+  #bar,.overlay{display:none!important}
+  #viewport{position:static;display:block}
+  #stage{transform:none!important;width:1280px;height:auto;box-shadow:none}
+  .slide{position:relative;display:flex!important;page-break-after:always;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .slide:last-child{page-break-after:auto;break-after:auto}
+}
+</style>
+</head>
+<body>
+<div id="viewport"><div id="stage">
+
+<!-- 1 COVER -->
+<section class="slide dark s-cover" data-title="Cover">
+  <div class="grid-bg"></div>
+  <div class="name">Kelly Ferguson</div>
+  <h1>I identify operational friction and <em>ship working software</em> to fix it.</h1>
+  <p class="roleline">Solutions Builder · Operations &amp; Systems Engineer · Product Builder · Automation Engineer</p>
+  <div class="quote">
+    <p>“Identify issues and fix them, build custom sites, apps, and desks to fix issues.”</p>
+    <span>Kelly Ferguson · Utah</span>
+  </div>
+  <div class="side">
+    <div class="label" style="margin-block-end:4px">Shipped work in this deck</div>
+    <a class="it" data-go="3"><b>The Yard</b><span>Ops desk + PWA</span></a>
+    <a class="it" data-go="4"><b>Wholegoods Inventory Desk</b><span>Internal web app</span></a>
+    <a class="it" data-go="5"><b>DefenseStack</b><span>Public data platform</span></a>
+    <a class="it" data-go="6"><b>Alder</b><span>Clinic workflow app</span></a>
+    <a class="it" data-go="8"><b>PatchWork</b><span>Studio + 5 trade demos</span></a>
+    <a class="it" data-go="10"><b>Stripe → n8n → GoHighLevel</b><span>Webhook automation</span></a>
+    <a class="it" data-go="10"><b>Alexa-to-Webhook Relay</b><span>Edge worker</span></a>
+  </div>
+</section>
+
+<!-- 2 MAP -->
+<section class="slide" data-title="Portfolio map">
+  <div class="hd"><span class="kicker">Portfolio map</span><span class="pg">02</span></div>
+  <h2>Four kinds of problems. <em>One way of working.</em></h2>
+  <p class="lede" style="max-width:900px">Find where work is getting stuck, then build the tool that un-sticks it. Click any card to jump to the case study.</p>
+  <div class="pillars" style="margin-block-start:22px">
+    <div class="pillar p1" data-go="3">
+      <span class="num">01</span><h3>Internal Ops Desks</h3>
+      <p>Shared desks that replace inbox hunting and manual spreadsheet reports for a 3-location dealership.</p>
+      <div class="chips"><span class="chip">PWA</span><span class="chip">Auth</span><span class="chip">Reports</span></div>
+      <div class="jumps"><a class="jump" data-go="3">The Yard <span>→ 03</span></a><a class="jump" data-go="4">Rentals + Wholegoods <span>→ 04</span></a></div>
+    </div>
+    <div class="pillar p2" data-go="5">
+      <span class="num">02</span><h3>Public Data Platforms</h3>
+      <p>Public-record pricing turned into a searchable, downloadable tool for public defender offices.</p>
+      <div class="chips"><span class="chip">Next.js</span><span class="chip">Workers</span><span class="chip">CSV</span></div>
+      <div class="jumps"><a class="jump" data-go="5">DefenseStack <span>→ 05</span></a></div>
+    </div>
+    <div class="pillar p3" data-go="6">
+      <span class="num">03</span><h3>Vertical Workflow Apps</h3>
+      <p>A role-based chart desk that files paperwork, routes orders and blocks unsafe prescriptions.</p>
+      <div class="chips"><span class="chip">Roles</span><span class="chip">Audit log</span><span class="chip">Demo mode</span></div>
+      <div class="jumps"><a class="jump" data-go="6">Alder · Chart desk <span>→ 06</span></a><a class="jump" data-go="7">Alder · Roles &amp; demo <span>→ 07</span></a></div>
+    </div>
+    <div class="pillar p4" data-go="8">
+      <span class="num">04</span><h3>Client Web &amp; Backend Automations</h3>
+      <p>Local business sites, after-hours lead capture, and signed webhook pipelines.</p>
+      <div class="chips"><span class="chip">Vercel</span><span class="chip">Workers</span><span class="chip">n8n</span></div>
+      <div class="jumps"><a class="jump" data-go="8">PatchWork <span>→ 08</span></a><a class="jump" data-go="9">5 trade demos <span>→ 09</span></a><a class="jump" data-go="10">Webhooks &amp; relay <span>→ 10</span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 THE YARD -->
+<section class="slide" data-title="The Yard">
+  <div class="hd"><span class="kicker">Case study · Internal ops desk · Part 1</span><span class="pg">03</span></div>
+  <div class="row" style="flex:1">
+    <div class="col" style="width:560px">
+      <h2>The Yard: every machine movement, <em>one searchable desk</em></h2>
+      <p class="lede" style="font-size:15.5px">3-Location Equipment Dealership · Sandy, Springville &amp; St. George, UT</p>
+      <div class="card" style="border-inline-start:4px solid var(--accent)">
+        <div class="label" style="margin-block-end:5px">The friction</div>
+        <p style="font-size:14.5px;color:var(--ink)">Every machine coming in, leaving, or transferring between yards gets a FastField “Machine Movement” slip, and those slips landed as scattered individual emails and PDFs. Finding one meant digging through inboxes.</p>
+      </div>
+      <div class="label">The fix · how it flows</div>
+      <div class="flow">
+        <div class="step"><b>Filed</b>Yard staff submit the slip in FastField</div><div class="arr">→</div>
+        <div class="step"><b>Pulled</b>Desk syncs new slips about every 25 s</div><div class="arr">→</div>
+        <div class="step"><b>Deduped</b>Each slip saved once</div><div class="arr">→</div>
+        <div class="step"><b>Found</b>Searchable by everyone</div>
+      </div>
+      <ul class="ticks" style="margin-block-start:2px">
+        <li>Search by <b>stock or serial number</b> across every saved slip</li>
+        <li>Open a slip <b>full-screen with its photos</b>; print it or export a PDF</li>
+        <li><b>Movement reports</b> filtered by date, model, yard, and in / out / transfer</li>
+      </ul>
+    </div>
+    <div class="col grow">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>theyardnow.com</span></div><img class="zoom" src="{{IMG:yardOg}}" alt="The Yard share card: equipment yard with a movement slip on a clipboard"></div>
+      <div class="card" style="padding:14px 16px">
+        <div class="label" style="margin-block-end:8px">Architecture</div>
+        <div class="chips"><span class="chip acc">React 19</span><span class="chip">TanStack Start / Router</span><span class="chip">Tailwind 4</span><span class="chip">better-auth</span><span class="chip">Postgres / PGlite</span><span class="chip">pdf-lib</span><span class="chip">xlsx</span><span class="chip acc">Installable PWA</span></div>
+      </div>
+      <div class="foot" style="padding-block-start:0"><span class="note">Live desk is behind company sign-in.</span><a class="linkbtn" href="https://theyardnow.com" target="_blank" rel="noopener">theyardnow.com</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 INTERNAL OPS DESKS -->
+<section class="slide" data-title="Internal ops desks">
+  <div class="hd"><span class="kicker">Case study · Internal ops desks · Part 2</span><span class="pg">04</span></div>
+  <h2>From slip search to <em>fleet and inventory control</em></h2>
+  <div class="row" style="flex:1;margin-block-start:18px">
+    <div class="col" style="width:640px">
+      <div class="label">The Yard · Rentals desk</div>
+      <div class="desk">
+        <div class="top"><div class="logo">Y</div><div class="search">Search stock or serial…</div><span class="tab">Desk</span><span class="tab on">Rentals</span><span class="tab">Reports</span></div>
+        <table>
+          <tr><th>Model</th><th>Stock</th><th>Location</th><th>Status</th></tr>
+          <tr><td>Compact track loader</td><td>#0000-A</td><td>Sandy</td><td><span class="pill r">Rented</span></td></tr>
+          <tr><td>Mini excavator</td><td>#0000-B</td><td>Springville</td><td><span class="pill a">Available</span></td></tr>
+          <tr><td>Skid steer</td><td>#0000-C</td><td>St. George</td><td><span class="pill a">Available</span></td></tr>
+          <tr><td>Wheel loader</td><td>#0000-D</td><td>Sandy</td><td><span class="pill r">Rented</span></td></tr>
+        </table>
+      </div>
+      <div class="illus">Illustrative layout with placeholder rows · real fleet data stays private</div>
+      <div class="row" style="gap:16px">
+        <ul class="ticks grow">
+          <li>Live list: each machine shows <b>Rented or Available</b> and its location; tap to switch status or edit specs</li>
+          <li><b>Excel import</b>; a matching serial updates the existing machine instead of duplicating it</li>
+          <li><b>Rental fleet report</b> filtered by status, location, or model; print or save PDF</li>
+        </ul>
+        <ul class="ticks grow">
+          <li><b>Phone PWA</b>: add to home screen, notifications ping for new slips</li>
+          <li><b>3-tier auth</b>: dev / manager / user logins</li>
+          <li><b>Hashed passwords</b> and account <b>lockout</b> after repeated failed sign-ins</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col grow">
+      <div class="label">Wholegoods Inventory Desk</div>
+      <div class="card" style="display:flex;flex-direction:column;gap:12px;flex:1">
+        <h4 style="font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.02">Multi-store wholegoods tracking, without the manual tracker reports</h4>
+        <p style="font-size:14.5px">An internal web desk built alongside a multi-store inventory sheet, replacing hand-assembled spreadsheet tracker reports.</p>
+        <div class="lockbox">
+          <div class="lk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+          <b style="font-size:15px">Authenticated internal deployment</b>
+          <span class="note" style="max-width:280px">Behind company sign-in, so no public screenshot. Live walkthrough available on request.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 DEFENSESTACK -->
+<section class="slide" data-title="DefenseStack">
+  <div class="hd"><span class="kicker">Case study · Public data platform</span><span class="pg">05</span></div>
+  <div class="row" style="flex:1">
+    <div class="col" style="width:500px">
+      <h2>DefenseStack: what counties <em>actually pay</em> for legal-tech</h2>
+      <p class="lede" style="font-size:15.5px">Public defender offices had no easy way to compare legal-tech tools or know a fair price. DefenseStack pulls real county contract pricing from public records into one directory.</p>
+      <div class="row" style="gap:26px;margin-block:6px">
+        <div class="stat"><b>55</b><span>tools listed</span></div>
+        <div class="stat"><b>49</b><span>county contracts</span></div>
+        <div class="stat"><b style="color:var(--accent)">45</b><span>verified vs. records</span></div>
+      </div>
+      <span class="note">Data as of Dec 7, 2026.</span>
+      <ul class="ticks">
+        <li><b>“What should my office pay?”</b> calculator built on comparable contracts</li>
+        <li>Downloadable <b>/county-prices.csv</b>, category filters, free-tools directory</li>
+        <li>PWA install, <b>/api/health</b> endpoint, newsletter signup</li>
+      </ul>
+      <div class="chips"><span class="chip acc">Next.js</span><span class="chip">TypeScript</span><span class="chip acc">Cloudflare Workers</span><span class="chip">OpenNext</span></div>
+    </div>
+    <div class="col grow">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>defensestackhq.com/calculator</span></div><img class="zoom" src="{{IMG:dsCalcHead}}" alt="DefenseStack calculator header"><img class="zoom" src="{{IMG:dsCalc}}" alt="DefenseStack calculator results for a 25-attorney office"></div>
+      <div class="foot" style="padding-block-start:0"><span class="note">Live capture: calculator run for “Case management”, 25 attorneys.</span><a class="linkbtn" href="https://defensestackhq.com" target="_blank" rel="noopener">defensestackhq.com</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 ALDER 1 -->
+<section class="slide" data-title="Alder · Chart desk">
+  <div class="hd"><span class="kicker">Case study · Vertical workflow app · Part 1</span><span class="pg">06</span></div>
+  <h2>Alder: the chart desk for <em>small medical clinics</em></h2>
+  <p class="lede" style="max-width:900px">Clinic paperwork piles up at the front desk. Alder files it, routes it, and catches conflicts early.</p>
+  <div class="row" style="flex:1;margin-block-start:20px">
+    <div class="col" style="width:700px">
+      <div class="label">Incoming fax → patient chart</div>
+      <div class="flow">
+        <div class="step"><b>Fax arrives</b>Read and matched against patient charts</div><div class="arr">→</div>
+        <div class="step" style="border-color:#9cc9b3;background:var(--green-soft)"><b>≥ 92% match</b>Auto-filed into the chart</div><div class="arr">→</div>
+        <div class="step" style="border-color:#f0c2ad;background:var(--accent-soft)"><b>Below 92%</b>Queued for human review</div>
+      </div>
+      <div class="feat3" style="margin-block-start:6px">
+        <div class="card"><h4>Charts with history</h4><p>Open a patient chart and see its history in one place.</p></div>
+        <div class="card"><h4>Order routing</h4><p>Orders route to the clinician who has to sign them.</p></div>
+        <div class="card" style="border-color:#f0c2ad"><h4>Allergy guard</h4><p>Prescriptions that conflict with a recorded allergy are flagged and blocked.</p></div>
+      </div>
+      <div class="card" style="margin-block-start:auto;background:var(--ink);border-color:var(--ink);display:flex;gap:18px;align-items:center;padding:18px 20px">
+        <span style="font-family:var(--serif);font-size:44px;line-height:1;color:var(--accent)">92%</span>
+        <p style="color:#d9d3c7;font-size:15px;line-height:1.45">The design rule: automate the confident matches, and send everything below the threshold to a person instead of guessing.</p>
+      </div>
+    </div>
+    <div class="col grow">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>alderchart.com</span></div><img class="zoom" src="{{IMG:alder}}" alt="Alder first-run screen: You are the clinic admin, Open the desk"></div>
+      <div class="foot" style="padding-block-start:0"><span class="note">Live first-run screen. The demo starts as clinic admin.</span><a class="linkbtn" href="https://alderchart.com" target="_blank" rel="noopener">alderchart.com</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 ALDER 2 -->
+<section class="slide" data-title="Alder · Roles & demo">
+  <div class="hd"><span class="kicker">Case study · Vertical workflow app · Part 2</span><span class="pg">07</span></div>
+  <h2>Five roles, one desk, <em>every action on the record</em></h2>
+  <p class="lede" style="max-width:900px">Each login sees the work that belongs to it, and the sensitive steps stay with the clinician.</p>
+  <div class="col" style="margin-block-start:20px;gap:12px">
+    <div class="label">Role-based views</div>
+    <div class="roles">
+      <div class="role"><b>Admin</b><span>Opens the desk, creates logins</span></div>
+      <div class="role"><b>Desk</b><span>Front-desk view</span></div>
+      <div class="role"><b>Medical assistant</b><span>Clinical support view</span></div>
+      <div class="role" style="border-color:var(--accent)"><b>Clinician</b><span>Signs orders, can override</span></div>
+      <div class="role"><b>Patient</b><span>Patient view</span></div>
+    </div>
+    <div class="label" style="margin-block-start:6px">Workspaces</div>
+    <div class="mods"><span class="mod">Faxes</span><span class="mod">Charts</span><span class="mod">Orders</span><span class="mod">Medications</span><span class="mod">Documents</span><span class="mod">Logins</span><span class="mod hl">“Who did what”</span></div>
+  </div>
+  <div class="row" style="margin-block-start:24px;height:170px">
+    <div class="feat3 grow" style="grid-template-columns:repeat(3,1fr)">
+      <div class="card"><h4>“Who did what” audit log</h4><p>A running record of who did what on the desk, by login.</p></div>
+      <div class="card"><h4>Clinician-only override &amp; signing</h4><p>Only a clinician can sign orders or override a flagged conflict.</p></div>
+      <div class="card"><h4>Patient list import</h4><p>Bring an existing patient list in instead of retyping it.</p></div>
+    </div>
+    <div class="card" style="width:330px;background:var(--ink);border-color:var(--ink);color:#efe9de;display:flex;flex-direction:column;gap:12px">
+      <div class="label" style="color:var(--dim)">Built for live demos</div>
+      <span class="restore">Restore Monday morning</span>
+      <p style="color:#b9b4a9">Built-in sample-data mode resets the desk to a fresh sample day, so every live demo starts clean.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8 PATCHWORK -->
+<section class="slide" data-title="PatchWork">
+  <div class="hd"><span class="kicker">Case study · Client web &amp; systems studio</span><span class="pg">08</span></div>
+  <div class="row" style="flex:1">
+    <div class="col" style="width:470px">
+      <h2>PatchWork: websites that <em>pick up when you can’t</em></h2>
+      <p class="lede" style="font-size:15.5px">A Salt Lake City / West Jordan studio for trades and local shops: fix the site they have, build the one they don’t, and capture the lead that calls at 2 a.m.</p>
+      <div class="label">Services</div>
+      <div class="chips"><span class="chip acc">Site Repair</span><span class="chip acc">New Site</span><span class="chip acc">Custom Systems</span><span class="chip acc">After-hours lead capture</span></div>
+      <ul class="ticks">
+        <li>Trade pages for <b>plumbers, electricians, landscapers, auto repair, and shops</b></li>
+        <li>A plain-language <b>/help library</b> for busy owners</li>
+        <li>Contact form backed by a <b>Cloudflare Worker</b> (patchwork-form)</li>
+      </ul>
+      <div class="label">Stack</div>
+      <div class="chips"><span class="chip">TanStack Start</span><span class="chip">React</span><span class="chip">Vercel</span><span class="chip">Cloudflare DNS</span><span class="chip">Cloudflare Worker</span></div>
+    </div>
+    <div class="col grow">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>patchworkhelp.com</span></div><img class="zoom" src="{{IMG:pwHome}}" alt="PatchWork homepage"></div>
+      <div class="row" style="gap:14px;align-items:center"><div class="frame" style="width:300px;flex:none"><div class="bar"><i></i><i></i><i></i><span>/help</span></div><img class="zoom" src="{{IMG:pwHelp}}" alt="PatchWork help library" style="height:96px;object-fit:cover;object-position:top"></div><p class="note" style="font-size:13px">The /help library answers owners’ common questions in plain language: “not secure” warnings, phone layouts, missed after-hours calls, showing up on Google Maps.</p></div>
+      <div class="foot" style="padding-block-start:0"><span class="note">Live homepage capture, December 2026.</span><a class="linkbtn" href="https://patchworkhelp.com" target="_blank" rel="noopener">patchworkhelp.com</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 TRADE DEMOS -->
+<section class="slide" data-title="PatchWork trade demos">
+  <div class="hd"><span class="kicker">PatchWork · Trade demos</span><span class="pg">09</span></div>
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-block-end:16px">
+    <h2 style="margin:0">Five sample client sites, <em>one per trade</em></h2>
+    <p class="note" style="max-width:330px;text-align:right">Example designs, each with desktop and phone layouts. Business names and (555) numbers are placeholders. Click to zoom.</p>
+  </div>
+  <div class="trades">
+    <div class="trade"><div class="frame"><img class="zoom" src="{{IMG:mock_plumbers}}" alt="Clearline Plumbing Co. sample site"></div><div class="cap"><b>Clearline Plumbing Co.</b><span>Plumbing</span></div></div>
+    <div class="trade"><div class="frame"><img class="zoom" src="{{IMG:mock_electricians}}" alt="Brightwire Electric sample site"></div><div class="cap"><b>Brightwire Electric</b><span>Electrical</span></div></div>
+    <div class="trade"><div class="frame"><img class="zoom" src="{{IMG:mock_landscapers}}" alt="Fernhollow Landscapes sample site"></div><div class="cap"><b>Fernhollow Landscapes</b><span>Landscaping</span></div></div>
+    <div class="trade wide" style="grid-column:2 / span 2"><div class="frame"><img class="zoom" src="{{IMG:mock_auto-repair}}" alt="Ironbridge Auto Service sample site"></div><div class="cap"><b>Ironbridge Auto Service</b><span>Auto repair</span></div></div>
+    <div class="trade wide" style="grid-column:4 / span 2"><div class="frame"><img class="zoom" src="{{IMG:mock_shops}}" alt="Willow &amp; Thread Goods sample site"></div><div class="cap"><b>Willow &amp; Thread Goods</b><span>Retail shop</span></div></div>
+  </div>
+</section>
+
+<!-- 10 AUTOMATIONS -->
+<section class="slide dark" data-title="Backend automations">
+  <div class="hd"><span class="kicker">Backend &amp; security-first automations</span><span class="pg">10</span></div>
+  <h2 style="color:#f6f1e7">Payments to CRM, <em>with forged events rejected</em></h2>
+  <div class="row" style="flex:1;margin-block-start:18px">
+    <div class="col" style="width:560px">
+      <div class="label">Stripe → n8n → GoHighLevel</div>
+      <div class="flow">
+        <div class="step"><b>Stripe webhook</b><span style="font-family:var(--mono);font-size:10px">checkout.session<br>.completed</span></div><div class="arr">→</div>
+        <div class="step"><b>Verify HMAC</b>Timing-safe signature check</div><div class="arr">→</div>
+        <div class="step"><b>Upsert contact</b>Tag + payment note</div><div class="arr">→</div>
+        <div class="step"><b>Move to Paid</b>Pipeline stage update</div>
+      </div>
+      <div class="label" style="margin-block-start:4px">Tested scenarios</div>
+      <div class="res">
+        <div class="r ok"><b>$499</b><span>Existing lead moved from Checkout Started to Paid</span></div>
+        <div class="r ok"><b>$1,299</b><span>New buyer created directly in Paid</span></div>
+        <div class="r no"><b>HTTP 400</b><span>Forged signature rejected</span></div>
+      </div>
+      <div class="card" style="margin-block-start:auto;padding:14px 16px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><h4 style="color:#f6f1e7">Alexa-to-Webhook Relay</h4><span class="chip">Cloudflare Worker</span></div>
+        <p>Verifies Amazon’s certificate chain, request signature, timestamp, and skill ID, then relays the request to a webhook. Any failed check <b style="color:#ff9f78">fails closed</b> with HTTP 400. Built and tested; code walkthrough on request.</p>
+      </div>
+    </div>
+    <div class="col grow">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>Live demo dashboard</span></div><img class="zoom" src="{{IMG:ghlDash}}" alt="Automation demo dashboard: Stripe events, contacts, pipeline and API calls"></div>
+      <div class="frame"><img class="zoom" src="{{IMG:n8nCanvas}}" alt="n8n workflow canvas from Stripe webhook to GoHighLevel"></div>
+      <div class="foot" style="padding-block-start:0"><span class="note">CRM side runs against a sandbox of the LeadConnector v2 endpoints; test data only.</span><a class="linkbtn" href="https://stripe-n8n-ghl-demo.kelly-f-tatum.workers.dev" target="_blank" rel="noopener">Live Automation Demo</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 TOOLKIT -->
+<section class="slide" data-title="Builder toolkit">
+  <div class="hd"><span class="kicker">Architecture &amp; builder toolkit</span><span class="pg">11</span></div>
+  <h2>Full-stack, <em>proven in shipped work</em></h2>
+  <table class="mx" style="margin-block-start:18px">
+    <tr><th>Capability</th><th>Where it shipped</th><th>Tools</th></tr>
+    <tr><td>UX &amp; PWA<small>Front end</small></td><td>Installable phone desk with notifications (<b>The Yard</b>); PWA install (<b>DefenseStack</b>); five role-based views (<b>Alder</b>); trade-specific pages (<b>PatchWork</b>)</td><td class="tools"><div class="chips"><span class="chip">React 19</span><span class="chip">Tailwind 4</span><span class="chip">Next.js</span><span class="chip">TanStack</span></div></td></tr>
+    <tr><td>Auth &amp; Security<small>Trust</small></td><td>3-tier logins, hashed passwords, lockout (<b>The Yard</b>); clinician-only signing + audit log (<b>Alder</b>); timing-safe HMAC (<b>Stripe flow</b>); fail-closed signature checks (<b>Alexa relay</b>)</td><td class="tools"><div class="chips"><span class="chip">better-auth</span><span class="chip">HMAC-SHA256</span><span class="chip">WebCrypto</span></div></td></tr>
+    <tr><td>Data &amp; Reporting<small>Ops</small></td><td>Filtered movement + rental reports, PDF export, Excel import (<b>The Yard</b>); tracker-report replacement (<b>Wholegoods</b>); CSV export + price calculator (<b>DefenseStack</b>); patient list import (<b>Alder</b>)</td><td class="tools"><div class="chips"><span class="chip">Postgres / PGlite</span><span class="chip">pdf-lib</span><span class="chip">xlsx</span><span class="chip">CSV</span></div></td></tr>
+    <tr><td>Edge &amp; Cloud<small>Deploys</small></td><td>Next.js on Workers via OpenNext (<b>DefenseStack</b>); Vercel + Worker form backend (<b>PatchWork</b>); Worker-hosted demo (<b>Stripe flow</b>); signature-verifying Worker (<b>Alexa relay</b>)</td><td class="tools"><div class="chips"><span class="chip">Cloudflare Workers</span><span class="chip">OpenNext</span><span class="chip">Vercel</span><span class="chip">Cloudflare DNS</span></div></td></tr>
+    <tr><td>Webhooks &amp; Integrations<small>Glue</small></td><td>FastField auto-sync with dedupe (<b>The Yard</b>); Stripe → n8n → GoHighLevel (<b>payments to CRM</b>); Alexa → webhook relay; contact-form Worker (<b>PatchWork</b>)</td><td class="tools"><div class="chips"><span class="chip">n8n</span><span class="chip">Stripe</span><span class="chip">GoHighLevel API</span><span class="chip">FastField</span></div></td></tr>
+  </table>
+</section>
+
+<!-- 12 CLOSE -->
+<section class="slide dark" data-title="What I can build">
+  <div class="hd"><span class="kicker">What I can build for your team</span><span class="pg">12</span></div>
+  <div class="row" style="flex:1;gap:48px">
+    <div class="col" style="width:560px;gap:18px">
+      <h2 style="color:#f6f1e7;font-size:50px">Point me at the friction. <em>I’ll ship the fix.</em></h2>
+      <div class="offer"><span class="n">1</span><div><h4>Internal desks &amp; dashboards</h4><p>Replace inbox hunting and hand-built spreadsheet reports with one searchable, permissioned tool.</p></div></div>
+      <div class="offer"><span class="n">2</span><div><h4>Workflow apps with roles &amp; audit trails</h4><p>Route work to the right person, block mistakes, and record who did what.</p></div></div>
+      <div class="offer"><span class="n">3</span><div><h4>Public data tools</h4><p>Turn scattered public records into something people can search, compare, and download.</p></div></div>
+      <div class="offer"><span class="n">4</span><div><h4>Sites &amp; secure automations</h4><p>Websites that capture leads, plus signed webhooks that connect payments, forms, and CRM.</p></div></div>
+      <div class="flow" style="margin-block-start:auto">
+        <div class="step"><b>Spot the friction</b>Where work gets stuck</div><div class="arr">→</div>
+        <div class="step"><b>Build the tool</b>End to end, deployed</div><div class="arr">→</div>
+        <div class="step"><b>Hand it over</b>In the hands of the people using it</div>
+      </div>
+    </div>
+    <div class="col grow" style="gap:10px">
+      <div class="label">Live demo directory</div>
+      <div class="dir">
+        <a href="https://defensestackhq.com" target="_blank" rel="noopener"><div><b>DefenseStack</b><small>Public legal-tech pricing platform</small></div><em>defensestackhq.com ↗</em></a>
+        <a href="https://alderchart.com" target="_blank" rel="noopener"><div><b>Alder</b><small>Clinic chart desk · sample-data demo</small></div><em>alderchart.com ↗</em></a>
+        <a href="https://patchworkhelp.com" target="_blank" rel="noopener"><div><b>PatchWork</b><small>Local web &amp; systems studio</small></div><em>patchworkhelp.com ↗</em></a>
+        <a href="https://stripe-n8n-ghl-demo.kelly-f-tatum.workers.dev" target="_blank" rel="noopener"><div><b>Stripe → n8n → GoHighLevel</b><small>Webhook pipeline + dashboard</small></div><em>Live Automation Demo ↗</em></a>
+        <a href="https://theyardnow.com" target="_blank" rel="noopener"><div><b>The Yard</b><small>Equipment movement &amp; rental desk · sign-in</small></div><em>theyardnow.com ↗</em></a>
+        <div class="d"><div><b>Wholegoods Inventory Desk</b><small>Internal, behind company sign-in</small></div><em>Walkthrough on request</em></div>
+        <div class="d"><div><b>Alexa-to-Webhook Relay</b><small>Cloudflare Worker</small></div><em>Code walkthrough on request</em></div>
+      </div>
+      <div class="note" style="margin-block-start:auto;font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase">Kelly Ferguson · Utah</div>
+    </div>
+  </div>
+</section>
+
+</div></div>
+
+<nav id="bar" aria-label="Deck controls">
+  <button id="prev" title="Previous (←)">←</button>
+  <span id="counter">1 / 12</span>
+  <button id="next" title="Next (→ / Space)">→</button>
+  <div id="progress" title="Jump to slide"></div>
+  <button id="gridBtn" title="Overview (G)">▦ Overview</button>
+  <button id="fsBtn" title="Fullscreen (F)">⤢</button>
+</nav>
+<div id="grid" class="overlay"><h5>Overview · click a slide · Esc to close</h5><div class="gwrap"></div></div>
+<div id="lb" class="overlay"><p>Click or press Esc to close</p><img alt=""></div>
+
+<script>
+(function(){
+  var slides=[].slice.call(document.querySelectorAll('#stage > .slide'));
+  var N=slides.length, cur=0, stage=document.getElementById('stage');
+  if(/[?&]preview/.test(location.search)) document.body.classList.add('preview');
+  function fit(){
+    var vp=document.getElementById('viewport'); var w=vp.clientWidth, h=vp.clientHeight;
+    var s=Math.min(w/1280,h/720); stage.style.transform='scale('+s+')';
+  }
+  var prog=document.getElementById('progress');
+  slides.forEach(function(s,i){var d=document.createElement('div');d.title=(i+1)+' · '+(s.dataset.title||'');d.onclick=function(){go(i)};prog.appendChild(d);});
+  function go(i){
+    cur=Math.max(0,Math.min(N-1,i));
+    slides.forEach(function(s,k){s.classList.toggle('active',k===cur)});
+    [].forEach.call(prog.children,function(d,k){d.className=k<cur?'done':(k===cur?'cur':'')});
+    document.getElementById('counter').textContent=(cur+1)+' / '+N;
+    if(location.hash!=='#'+(cur+1)) history.replaceState(null,'','#'+(cur+1));
+  }
+  window.goToSlide=function(n){go(n-1)};
+  document.getElementById('prev').onclick=function(){go(cur-1)};
+  document.getElementById('next').onclick=function(){go(cur+1)};
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-go]'); if(t && !e.target.closest('#grid')){e.preventDefault();e.stopPropagation();go(+t.dataset.go-1);closeAll();}
+  },true);
+  // grid
+  var grid=document.getElementById('grid'), gw=grid.querySelector('.gwrap'), built=false;
+  function buildGrid(){
+    if(built) return; built=true;
+    slides.forEach(function(s,i){
+      var th=document.createElement('div');th.className='th';
+      var sc=document.createElement('div');sc.className='sc';var c=s.cloneNode(true);c.classList.add('active');
+      sc.appendChild(c);th.appendChild(sc);
+      var t=document.createElement('div');t.className='t';t.textContent=(i+1)+' · '+(s.dataset.title||'');th.appendChild(t);
+      th.onclick=function(){go(i);closeAll()};gw.appendChild(th);
+    });
+  }
+  function sizeGrid(){[].forEach.call(gw.children,function(th,i){var w=th.clientWidth;th.style.height=(w*720/1280)+'px';th.firstChild.style.transform='scale('+(w/1280)+')';th.classList.toggle('cur',i===cur)})}
+  function openGrid(){buildGrid();grid.classList.add('on');sizeGrid();}
+  function closeAll(){grid.classList.remove('on');lb.classList.remove('on');}
+  document.getElementById('gridBtn').onclick=function(){grid.classList.contains('on')?closeAll():openGrid()};
+  // lightbox
+  var lb=document.getElementById('lb'), lbi=lb.querySelector('img');
+  stage.addEventListener('click',function(e){var im=e.target.closest('img.zoom'); if(im){lbi.src=im.src;lbi.alt=im.alt;lb.classList.add('on');}});
+  lb.onclick=closeAll;
+  function fs(){ if(!document.fullscreenElement){(document.documentElement.requestFullscreen||function(){}).call(document.documentElement)} else {document.exitFullscreen()} }
+  document.getElementById('fsBtn').onclick=fs;
+  document.addEventListener('keydown',function(e){
+    if(e.metaKey||e.ctrlKey||e.altKey) return;
+    var k=e.key;
+    if(k==='Escape'){closeAll();return}
+    if(k==='g'||k==='G'){grid.classList.contains('on')?closeAll():openGrid();return}
+    if(k==='f'||k==='F'){fs();return}
+    if(lb.classList.contains('on')||grid.classList.contains('on')) return;
+    if(k==='ArrowRight'||k===' '||k==='PageDown'){e.preventDefault();go(cur+1)}
+    else if(k==='ArrowLeft'||k==='PageUp'){e.preventDefault();go(cur-1)}
+    else if(k==='Home'){go(0)} else if(k==='End'){go(N-1)}
+  });
+  window.addEventListener('resize',function(){fit();if(grid.classList.contains('on'))sizeGrid()});
+  window.addEventListener('hashchange',function(){var n=parseInt(location.hash.slice(1),10);if(n)go(n-1)});
+  fit(); var h=parseInt(location.hash.slice(1),10); go(h?h-1:0);
+})();
+</script>
+</body>
+</html>

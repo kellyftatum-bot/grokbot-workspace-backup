@@ -1,0 +1,123 @@
+{
+  "raw_totals": {
+    "SANDY": 38,
+    "SPRINGVILLE": 42
+  },
+  "eligible": {
+    "SANDY": 36
+  },
+  "excluded": [
+    {
+      "row": 15,
+      "order": "190324",
+      "part": "K7910B-WB",
+      "qty": 6,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 16,
+      "order": "190324",
+      "part": "K7937B-WB",
+      "qty": 2,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 17,
+      "order": "190324",
+      "part": "K7917-WB",
+      "qty": 3,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 18,
+      "order": "190324",
+      "part": "K7918-WB",
+      "qty": 4,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 19,
+      "order": "190324",
+      "part": "K7922-WB",
+      "qty": 3,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 20,
+      "order": "190324",
+      "part": "K7474-WB",
+      "qty": 5,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 21,
+      "order": "190324",
+      "part": "K7875-WB",
+      "qty": 4,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 22,
+      "order": "190324",
+      "part": "K7872-WB",
+      "qty": 6,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 23,
+      "order": "190324",
+      "part": "K7870-WB",
+      "qty": 6,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 24,
+      "order": "190324",
+      "part": "K7427-WB",
+      "qty": 1,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 25,
+      "order": "190324",
+      "part": "K7874-WB",
+      "qty": 1,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 26,
+      "order": "190324",
+      "part": "K7978-WB",
+      "qty": 1,
+      "reason": "past-due 11/5",
+      "PO": "SV | ST.G STOCK ORDER"
+    },
+    {
+      "row": 27,
+      "order": "192119",
+      "part": "K6167-WB",
+      "qty": 1,
+      "reason": "non-stock PO",
+      "PO": "ESP EXC."
+    },
+    {
+      "row": 28,
+      "order": "192119",
+      "part": "K6136-WB",
+      "qty": 1,
+      "reason": "non-stock PO",
+      "PO": "ESP EXC."
+    }
+  ]
+}

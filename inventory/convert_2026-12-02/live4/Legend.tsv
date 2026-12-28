@@ -1,0 +1,77 @@
+ABOUT THIS LAYOUT		
+Made	2026-12-02: the store tabs were converted to this layout. A full copy of the file as it stood just before the change was saved as 'BEC Wholegoods - Backup before new layout 2026-12-02'.	
+Updates	All Inventory, All Attachments and Counts are values taken from the cleaned store tabs on 2026-12-02 and do not recalculate when store tabs are edited.	
+Store tabs	Sandy / Springville / St. George Equipment and Loose Attachments tabs were rebuilt with one column set per tab type. Every inventory row from the old layout is kept; only completely empty rows were left out (listed on Review). Source Row = the row number on the old-layout tab.	
+Old layout	The old-layout store tabs are kept at the end of this file (hidden, named '... (old layout)') for reference.	
+Dates	All dates are YYYY-MM-DD. Inventory headers without a year (e.g. 'Inventoried 11/16') are read as 2026.	
+		
+EQUIPMENT TAB COLUMN MAPPING		
+Clean column	Sandy Equipment (old layout)	Springville / St. George Equipment (old layout)
+Branch	F Branch	G Location (store name)
+Location	G Location	H (unlabeled lot spot)
+Machine Model	D Machine Model	E Model
+Serial Number	E Serial Number	F Serial #
+Status / Status Group	J Status (standardized)	K Sale Status (standardized)
+Wholegood Attachments	K Wholegood Attachments	L Mounted Attachments (St. George header read '2522422')
+Salesman	H Salesman	I Salesman
+Customer / Sales Order	I Purchasing Customer	J Customer and Sale Order Number
+Notes	M Notes	N Notes
+KEY	L (unlabeled)	M KEY
+Intake Date	N Intake Date	O Date-In
+Out Date	O Date out	P Date-Out
+PDI Done	P PDI	Q PDI'd
+Hours at Last Inventory	(none)	Springville D Hours at last Inventory; St. George (none)
+Last Inventory Check / Inventory Check History	A-C Inventoried 11/16, 11/20, 12/4	Springville A-C Date Inventoried 11/10/26, 11/19/26, 10/16/26; St. George A-D 2026-09-29, 2026-07-15, 2026-08-14, 2026-10-26
+Highlight in Source	Red / green / yellow row fill in the old layout	same
+Model Group	Gray model header rows	same
+Other Data (unlabeled columns)	Q-AH unlabeled checkboxes (only checked values kept)	(none)
+Original Status Text	J as entered	K as entered
+		
+LOOSE ATTACHMENT TAB COLUMN MAPPING		
+Clean column	Sandy (old layout)	Springville / St. George (old layout)
+Fits (Machine Group)	A group heading (e.g. 'K008 / U10')	A group heading
+Location	(none)	Springville A LOCATION (e.g. TENT); St. George (none)
+Attachment Part Number	E Attachments	E Attachments
+Description	F on part rows	F on part rows
+Serial / ID	F on serial lines	F on serial lines
+QTY / QOO	H QTY / G QOO	Springville G QTY; St. George H QTY / G QOO
+Salesman / Customer / Status / Notes	I / J / K / L	Springville H / I / J / K; St. George I / J / K / L
+Inventory checks	B-D Inventoried 11/13, 11/18, 12/3	Springville B-D 9/17/26, 10/5/26, 11/11/26; St. George B-D 2026-07-15, 2026-08-27, 2026-11-11
+Row Type	Fits Group = machine heading; Part = part-number heading line (its serial/count lines follow); Single-Line Item = part-number line with no lines under it that carries its own QTY, check marks or sale info (the line is the item); Unit = serial/ID line; Count Line = QTY line without a serial	same
+		
+STATUS MAPPING		
+Original value	Status (clean)	Status Group
+(blank)	On Hand	On Hand
+Quoted	Quoted	On Hand
+Doc sent to Customer	Pending - Docs Sent to Customer	Pending
+Final Signature	Pending - Final Signature	Pending
+SALES ORDER	Pending - Sales Order	Pending
+Submitted to KTC	Pending - Submitted to KTC	Pending
+Waiting on Attachments	Pending - Waiting on Attachments	Pending
+Waiting Cust Docs	Pending - Waiting on Customer Docs	Pending
+Waiting on Customer Docs	Pending - Waiting on Customer Docs	Pending
+Waiting items to complete sale	Pending - Waiting on Items to Complete Sale	Pending
+SOLD	Sold	Sold
+Sold	Sold	Sold
+1 SOLD	Sold	Sold
+Sold Not delivered	Sold - Not Delivered	Sold
+(blank) with QTY 0	QTY 0 - Not On Hand	Not On Hand
+(blank, but 'SOLD' written in Salesman/Customer)	Needs Review	Review
+(a date)	Unclear - Date in Status Column	Review
+SHIPPED	Unclear - See Original Status	Review
+n x	Unclear - See Original Status	Review
+springville	Unclear - See Original Status	Review
+Trans from Sandy	Unclear - See Original Status	Review
+REC 9/4/2025	Unclear - See Original Status	Review
+		
+ROW TYPES		
+Model Group	Gray heading row for a machine family; attachments listed on it are the family's attachment part numbers	
+Unit	One machine (equipment tabs) or one serial/ID line (attachment tabs)	
+Single-Line Item	Attachment part-number line with nothing listed under it but with its own QTY, check marks or sale info; counted as one line in All Attachments and Counts	
+Incomplete Row	Row with some data but no model/serial; kept and listed on Review	
+		
+DROPDOWNS AND DATE PICKERS (added 2026-12-02)		
+Dropdowns	Branch, Location, Machine Model, Status, Status Group, Salesman, Model Group and PDI Done have dropdowns on rows 2-1000 of the store tabs and All Inventory (where the column exists). Options are kept on the Dropdown Lists tab; add a new option there to make it available everywhere. All of these dropdowns are strict: a cell accepts only a value from its list, and anything else is rejected.	
+Date pickers	Intake Date, Out Date and Last Inventory Check accept dates; double-click a cell to open the calendar. Dates show as YYYY-MM-DD. Existing entries in these columns that are not dates were left as entered and show a warning marker; they are listed on Review.	
+PDI Done	Checked PDI boxes from the old layout are Yes; unchecked boxes are left blank.	
+Strict lists and required fields	All dropdowns and date columns accept only values from their list or a valid date; to allow a new spot, model, salesperson or other option, add it on the Dropdown Lists tab first. A light red cell means a required field is blank on an inventory row (equipment: Branch, Location, Machine Model, Serial Number, Status Group; loose attachments: Branch, Attachment Part Number, Status Group).	

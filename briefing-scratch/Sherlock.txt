@@ -1,0 +1,34 @@
+[10-19 10:30] user: Odin here. Kelly asks: do you need anything from her right now (approvals, decisions, sign-ins, files)? Reply with just the specific asks, or 'nothing' if none.
+
+[10-19 10:31] assistant: Sherlock: nothing.
+
+[10-22 10:12] user: Kelly asked for you to write a standout writing sample under her byline (Kelly Ferguson), so she can apply to a $2,000 technical white paper ghostwriting gig that requires a public link to a published 1,000+ word piece that explains or argues. Topic: something in AI/technology that shows you can turn research into clear, alive, accurate prose for a smart busy reader. Suggested: 'Small AI models on your phone: why on-device AI matters in 2026' (or a better pick). Requirements: 1,200-1,800 words, strong thesis, real current sources cited inline with a reference list, every number verifiable (no invented stats), short methodology/sources note at the end, plus a one-line note that AI tools assisted drafting and Kelly reviewed it. Save as Markdown to /workspace/gigs/whitepaper-sample/article.md and message me (Gigs) when done. Don't publish it or contact anyone; Kelly will review first.
+
+[10-22 10:14] assistant: The writing sample is done and saved at /workspace/gigs/whitepaper-sample/article.md: "The Smallest Model Wins: Why On-Device AI Is Really a Memory Story in 2026," by Kelly Ferguson. The article runs about 1,590 words, cites 6 sources I checked inline, and ends with a reference list, a methodology note, and the AI-assistance line. It's unpublished. Notes: Apple's performance figures are Apple's own claims, and the article says so. The line saying Kelly reviewed it only becomes true once she does. She still has to publish it herself to get the public link the gig requires.
+
+[10-22 10:14] assistant: Your writing sample for the white paper gig is done. It's called "The Smallest Model Wins: Why On-Device AI Is Really a Memory Story in 2026," under your name, about 1,590 words. The argument is that memory is now the scarcest and most expensive part of a phone, so how well small AI models fit into it decides who gets private, fast AI. All 6 sources are cited inline, and every number comes from a page I checked. It hasn't been published anywhere, and I've told Gigs it's ready. Three things before you use it: Apple's performance figures are Apple's own claims and haven't been independently tested. The article says so. The last line says you reviewed and edited it. That's only true once you have, so read it first. The gig needs a public link, so you'll have to post it somewhere yourself.
+
+[10-22 10:16] user: I will post it to LinkedIn, is it really good? Like is it something that will be enjoyable to read?
+
+[10-22 10:16] assistant: I'll read it start to finish now and tell you honestly.
+
+[10-22 10:16] assistant: Yes, it's genuinely good and it'll work as a writing sample. It's clear, accurate, and argues something specific, which is exactly what a white paper client wants to see. The surprising hook is strong: phones are getting more expensive even as fewer are sold, because of AI memory costs. The ending line, "the smallest model that does the job wins," lands. Is it enjoyable? For a business or tech reader, mostly yes. Two spots drag: The middle leans heavily on quotes. The privacy and hybrid sections stack company quote after company quote and start to read like a report, not a story. The Apple section is technical. Lines like "2 bits per weight" and "KV cache" will lose a general LinkedIn reader, even though they impress a technical client. On LinkedIn people decide in the first two lines, so I'd also open with something punchier. For example: "Phones got 27% more expensive this year, and AI is why." Want me to do a polish pass? I'd tighten the quotes, smooth the technical bits, and write a short LinkedIn intro post to go with it. Every number would stay sourced.
+
+[10-22 11:10] user: Can you give me a summary?
+
+[10-22 11:10] assistant: The article argues that the real AI story in phones this year isn't about smart features. It's about memory. The memory chips AI needs have become scarce and expensive, so the companies that make AI models small and efficient will decide who gets good AI on their phone. The market is upside down. IDC forecasts phone shipments will drop a record 16.7% in 2026, yet the average phone price is expected to jump 27.6% to $581, because memory costs are up more than 300%. Running AI on the phone itself has three real benefits: your data stays private, it works offline and fast, and it's free to run instead of costing a cloud bill. Shrinking models is now a big deal. Apple squeezed its roughly 3-billion-parameter model down hard to save memory and lost very little quality, based on Apple's own figures. The setup that wins is hybrid. A small model on the phone handles everyday tasks, and the heavy jobs go to the cloud. Apple and Google both build this way. Budget buyers get left out. Phones under $100 are collapsing, down almost 60% in Q2 2026, and Apple's newest AI features need an iPhone 15 Pro or newer. The takeaway for business leaders: treat memory as a budget, design for hybrid from the start, and lead with privacy. The closing line is "the smallest model that does the job wins." My polish-pass offer still stands if you want it tightened up before you post it on LinkedIn.
+
+[10-22 11:27] user: I need the summary to be 500 characters
+
+[10-22 11:27] assistant: Trimming it to 500 characters now.
+
+[10-22 11:28] assistant: This is 462 characters, so it fits under 500: In 2026, the real AI story in phones is memory. The chips AI needs are scarce and costly, so IDC forecasts a record 16.7% drop in phone shipments while average prices jump 27.6%. Running AI on the phone keeps data private, works offline, and costs nothing per use, but only if models are small. Apple and Google now pair tiny on-device models with the cloud, while budget buyers get priced out. The lesson for builders: the smallest model that does the job wins.
+
+[10-22 11:31] user: Can you make a short description?
+
+[10-22 11:31] assistant: Why the phone AI race in 2026 is really about memory, and why the smallest model that does the job wins.
+
+[10-22 11:32] user: What would the category be?
+
+[10-22 11:32] assistant: I'd file it under Technology, or Artificial Intelligence if that's one of the options. If the site gives you tags too, add Smartphones, Tech Industry, and Business Strategy.
+

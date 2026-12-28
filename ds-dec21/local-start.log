@@ -1,0 +1,12 @@
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3121
+   - Network:      http://172.30.0.2:3121
+
+ ✓ Starting...
+ ✓ Ready in 735ms
+Error: Internal: NoFallbackError
+    at n (.next/server/app/tools/[slug]/page.js:2:1062)
+    at responseGenerator (.next/server/app/tools/[slug]/page.js:2:1919)
+Error: Internal: NoFallbackError
+    at n (.next/server/app/categories/[slug]/page.js:2:1062)
+    at responseGenerator (.next/server/app/categories/[slug]/page.js:2:1919)

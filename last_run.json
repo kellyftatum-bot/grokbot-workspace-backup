@@ -1,0 +1,17 @@
+﻿{
+    "RunStart":  "2026-10-08T12:42:16",
+    "RunEnd":  "2026-10-08T12:43:42",
+    "InvoiceDate":  "2026-10-05",
+    "Result":  "Success",
+    "Message":  "1 invoice(s) exported, 4 skipped, 0 error(s) for Mon 10/5.",
+    "Candidates":  5,
+    "Exported":  1,
+    "Skipped":  4,
+    "Errors":  0,
+    "DryRun":  false,
+    "Manifest":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\2026-10-05\\manifest.csv",
+    "Log":  "C:\\Users\\Kelly\\OneDrive\\Grok Bot\\Invoices\\_automation\\logs\\run_20261008_124216.log",
+    "MissedDays":  [
+
+                   ]
+}

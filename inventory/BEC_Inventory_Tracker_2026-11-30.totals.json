@@ -1,0 +1,42 @@
+{
+ "built_at": "2026-11-30T08:36:28",
+ "source": "/workspace/onhand.xlsx",
+ "file": "/workspace/inventory/BEC_Inventory_Tracker_2026-11-30.xlsx",
+ "bytes": 788329,
+ "machines": {
+  "Sandy": {
+   "on_hand": 198,
+   "on_order": 117
+  },
+  "Springville": {
+   "on_hand": 100,
+   "on_order": 38
+  },
+  "St. George": {
+   "on_hand": 98,
+   "on_order": 76
+  }
+ },
+ "attachments": {
+  "Sandy": {
+   "on_hand": 661,
+   "on_order": 147
+  },
+  "Springville": {
+   "on_hand": 105,
+   "on_order": 27
+  },
+  "St. George": {
+   "on_hand": 201,
+   "on_order": 153
+  }
+ },
+ "rows": {
+  "equipment": 396,
+  "attachments": 1002,
+  "on_order": 1142,
+  "used": 18,
+  "sold_still_listed": 81,
+  "issues": 691
+ }
+}

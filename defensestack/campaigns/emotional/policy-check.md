@@ -1,0 +1,21 @@
+# Paid-ad policy check: DefenseStack emotional campaign
+Live sources checked **Mon Oct 19, 2026 (MT)**. Not legal advice. Current plan is **organic only**; this applies only if a paid proposal is made later. Re-check before any spend.
+
+**Bottom line:** keep the copy on being equipped and prepared, with no advocacy on laws, policy, funding or reform (rev 2 of the copy does this). Then none of the platforms below should treat these as political or issue ads. Exclude the EU on every platform.
+
+| Platform | What the live policy says | Impact | Source (checked Oct 19, 2026) |
+|---|---|---|---|
+| **TikTok** | Page "last updated July 2026": no paid political ads on any monetization feature (ads, paid branded content, Promote). Bans "advocacy for or against... legislative, judicial, or executive outcomes, processes, or policy proposals, including ads that promote or oppose government policies". | Any copy about public-defense funding or court reform would be rejected. Preparation-focused product ads are fine. Organic posts are allowed under the Community Guidelines. | https://ads.tiktok.com/help/article/tiktok-ads-policy-politics-government-and-elections |
+| **LinkedIn** | Ads policy "last revised November 18, 2025": political ads are prohibited, including those advocating for or against a law or regulation, and "**ads exploiting a sensitive political issue even if the advertiser has no explicit political agenda**." No EU political ads (Reg. 2024/900). You may not target on sensitive data, including "data relating to a criminal record or alleged or actual commission of a crime". Claims need factual support. | The strictest on tone, since even implied issue-exploitation is out. Target by job title or industry (public defenders, defense attorneys), never by crime-related data. | https://www.linkedin.com/legal/ads-policy |
+| **X** | Political Content policy: "political content" ads (which reference legislation, judicial outcomes and similar) and "political campaigning" ads (which advocate for or against them) are allowed in the US. Campaigning ads need pre-approval **certification**, must be bought by a US-based person or entity, are limited to certain formats and targeting, and appear in X's disclosure report. | Rev 2 copy references no laws or judicial outcomes, so no certification is needed. Any reform or funding angle would trigger it. | https://business.x.com/en/help/ads-policies/ads-content-policies/political-content.html (403 to fetch tools and a Cloudflare challenge to curl; summary taken from https://www.campaignnow.com/blog/four-platforms-two-doors-where-political-ads-can-run-in-2026, needs a manual look) |
+| **Google/YouTube** | Political content policy: in the US, verification and "Paid for by" disclosure apply only to **election ads** (candidates, officeholders, parties, qualified ballot measures). Election-ad targeting is limited to geography, age, gender and context. Washington state and Seattle restrict state/local election and local-political-matter ads. The EU restricts ads designed to influence a legislative or regulatory process. Synthetic or altered realistic content in election ads must be disclosed. Other political content may run if it meets all other policies. | Low risk. Not election ads, so no election verification; standard advertiser verification still applies. Keep the EU excluded. | https://support.google.com/adspolicy/answer/6014595 |
+| **Meta** (from the earlier check) | "Crime" is a social-issue topic. Issue ads need authorization, ID, a "Paid for by" disclaimer and Ad Library archiving. No social-issue, electoral or political ads in the EU since Oct 2025. | Rev 2 copy should read as commercial, but Meta classifies by context, so expect manual review. | https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/ |
+
+## Before any paid proposal
+1. Keep rev 2 framing: preparation, not policy.
+2. Target the US only and exclude the EU.
+3. Keep the "Dramatization, actor portrayal" label and "Not legal advice", with no outcome claims.
+4. LinkedIn: no crime or criminal-record targeting.
+5. Any spend goes to Jared or Gerard, then Kelly.
+
+**Note (Oct 19, 2026):** Before paid: read X policy page directly; LinkedIn targeting by job title only.

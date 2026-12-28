@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelly's Projects</title>
+<style>
+  :root{
+    --bg:#f7f5f1; --card:#ffffff; --ink:#2f2d2a; --soft:#7a756d; --line:#e9e5de;
+    --red:#d08f86; --amber:#d6b46f; --green:#93b48e; --blue:#93abc4;
+    --t-bon:#e8eef4; --t-mic:#efeaf4; --t-per:#f1ede4;
+  }
+  *{box-sizing:border-box}
+  html{font-size:18px}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1240px;margin:0 auto;padding:48px 28px 64px}
+  header{margin-bottom:36px}
+  h1{font-size:2rem;font-weight:600;margin:0 0 4px;letter-spacing:-.01em}
+  .updated{color:var(--soft);font-size:.9rem;margin:0}
+  h2{font-size:1.05rem;font-weight:600;margin:0 0 16px}
+  .card-lg{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 32px;margin-bottom:44px}
+  ul.needs{list-style:none;margin:0;padding:0}
+  ul.needs li{padding:9px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:baseline}
+  ul.needs li:last-child{border-bottom:0}
+  .when{margin-left:auto;color:var(--soft);font-size:.85rem;white-space:nowrap;padding-left:12px}
+  details>summary{cursor:pointer;color:var(--soft);font-size:.9rem;list-style:none;margin-top:12px}
+  details>summary::-webkit-details-marker{display:none}
+  details>summary::before{content:"+ ";}
+  details[open]>summary::before{content:"– ";}
+  .board{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-bottom:44px}
+  .col h2{font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);font-weight:600;margin-bottom:14px}
+  .col h2 span{font-weight:400}
+  .p{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:14px}
+  .p .name{font-weight:600;font-size:.98rem;margin:0 0 2px;display:flex;align-items:baseline;gap:8px}
+  .p .name .dot{transform:translateY(-1px)}
+  .p .status{margin:4px 0 0;font-size:.9rem}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:.78rem;color:var(--soft)}
+  .tag{padding:2px 9px;border-radius:999px;color:#5b5750}
+  .bon{background:var(--t-bon)} .mic{background:var(--t-mic)} .per{background:var(--t-per)}
+  .date{margin-left:auto;font-weight:400;font-size:.78rem;color:var(--soft);white-space:nowrap;padding-left:8px}
+  .p details>summary{font-size:.8rem;margin-top:8px}
+  .p details p{font-size:.85rem;color:var(--soft);margin:6px 0 0}
+  .dot{width:9px;height:9px;border-radius:50%;flex:none;display:inline-block}
+  .d-red{background:var(--red)} .d-amber{background:var(--amber)} .d-green{background:var(--green)} .d-blue{background:var(--blue)}
+  .strip{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 28px}
+  .days{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0;padding:0;list-style:none;font-size:.9rem}
+  .days b{font-weight:600;margin-right:6px}
+  .days li{color:var(--soft)} .days li b{color:var(--ink)}
+  .legend{display:flex;gap:18px;color:var(--soft);font-size:.78rem;margin:-26px 0 30px;flex-wrap:wrap}
+  .legend span{display:flex;align-items:center;gap:6px}
+  @media (max-width:980px){.board{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:620px){html{font-size:17px}.wrap{padding:28px 16px 40px}.board{grid-template-columns:1fr}
+    .card-lg{padding:22px 20px} ul.needs li{flex-wrap:wrap}.when{margin-left:21px;padding-left:0;width:100%}}
+  @page{size:letter landscape;margin:10mm}
+  @media print{html{font-size:13px}body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{padding:0;max-width:none}.board{grid-template-columns:repeat(4,1fr);break-before:page}.legend{margin:0 0 18px}.p{padding:10px 14px;margin-bottom:8px}.p details{display:none}.meta{margin-top:6px}header{margin-bottom:18px}.card-lg,.board{margin-bottom:24px}.p,.card-lg,.strip{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<header>
+  <h1>Kelly's Projects</h1>
+  <p class="updated">Updated Mon, Nov 16, 2026 · from each bot's chat this week</p>
+</header>
+
+<section class="card-lg">
+  <h2>Needs you</h2>
+  <ul class="needs">
+    <li><span class="dot d-red"></span>DefenseStack: OK PR #3 in Jake's chat, publish, fix domain setting<span class="when">site stuck</span></li>
+    <li><span class="dot d-amber"></span>Blake: OK the webinar post (or confirm Oct 30 rule)<span class="when">by Tue AM</span></li>
+    <li><span class="dot d-red"></span>Sign box TikTok into @thegrumpyecogirl and @defensestackhq<span class="when">posts stuck</span></li>
+    <li><span class="dot d-amber"></span>Sign in to Adobe so Kara gets the Nov invoice</li>
+    <li><span class="dot d-amber"></span>Proofread and send the cupcake invite draft<span class="when">for Nov 27</span></li>
+    <li><span class="dot d-amber"></span>AT&amp;T letter: add your dates and mail it</li>
+  </ul>
+  <details>
+    <summary>More (10)</summary>
+    <ul class="needs">
+    <li><span class="dot d-amber"></span>Penny: Vermeer AP email, Delta address, 2 short voicemails</li>
+    <li><span class="dot d-amber"></span>Free Trial: Ring sign-in; cancel Gemini trial?</li>
+    <li><span class="dot d-amber"></span>X Super renewed $108.45; cancel by Dec 14 if unwanted</li>
+    <li><span class="dot d-amber"></span>Check T-Mobile $198.93 (Nov 21) and Quantum $45 credit</li>
+    <li><span class="dot d-amber"></span>Cillian: count past-due Werk Brau buckets as on order?</li>
+    <li><span class="dot d-amber"></span>Chef Ramsey: Walmart cart ($16.26) ready</li>
+    <li><span class="dot d-amber"></span>Summer: email to Ms. Kitchens drafted</li>
+    <li><span class="dot d-amber"></span>Workspace Assistant: which email is Bonneville's?</li>
+    <li><span class="dot d-amber"></span>Carried: Yard Dog hub, shirt drafts, Bronco bill call</li>
+    <li><span class="dot d-amber"></span>Personal: a few private follow-ups</li>
+    </ul>
+  </details>
+</section>
+
+<div class="legend">
+  <span><span class="dot d-red"></span>Blocked</span>
+  <span><span class="dot d-amber"></span>Waiting on you</span>
+  <span><span class="dot d-blue"></span>Running</span>
+  <span><span class="dot d-green"></span>Done</span>
+</div>
+
+<main class="board">
+
+  <section class="col">
+    <h2>Needs you <span>· 6</span></h2>
+    <div class="p">
+      <p class="name"><span class="dot d-red"></span>DefenseStack site</p>
+      <p class="status">PR #3 approved by Gerard. Needs your OK, publish, domain fix.</p>
+      <div class="meta"><span>Jake · Gerard</span><span class="tag mic">Micro business</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-amber"></span>Post go-lives<span class="date">Tue AM</span></p>
+      <p class="status">Webinar post, recap, 2 PatchWork posts.</p>
+      <div class="meta"><span>Blake</span><span class="tag mic">Micro business</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-red"></span>TikTok sign-ins</p>
+      <p class="status">Made Here Ep3 missed 4 slots.</p>
+      <div class="meta"><span>Ryan · Blake</span><span class="tag mic">Micro business</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-amber"></span>Adobe invoice</p>
+      <p class="status">Sign in so it goes to Kara.</p>
+      <div class="meta"><span>Nora</span><span class="tag bon">Bonneville</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-amber"></span>Invoice holds</p>
+      <p class="status">Vermeer email, Delta address.</p>
+      <div class="meta"><span>Penny</span><span class="tag bon">Bonneville</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-amber"></span>Phone dispute</p>
+      <p class="status">Letter ready to finish and mail.</p>
+      <div class="meta"><span>Dispute Desk</span><span class="tag per">Personal</span></div>
+    </div>
+  </section>
+
+  <section class="col">
+    <h2>In progress <span>· 5</span></h2>
+    <div class="p">
+      <p class="name"><span class="dot d-blue"></span>PatchWork outreach<span class="date">to Nov 25</span></p>
+      <p class="status">Daily emails, 186 scheduled.</p>
+      <div class="meta"><span>Celeste · Jeffrey</span><span class="tag mic">Micro business</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-blue"></span>Utah leads<span class="date">Nov 17–19</span></p>
+      <p class="status">Hospital, Dixie, Sullivan Park.</p>
+      <div class="meta"><span>Lead Scout</span><span class="tag bon">Bonneville</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-blue"></span>Invoice emails</p>
+      <p class="status">Back on daily after catch-up.</p>
+      <div class="meta"><span>Penny</span><span class="tag bon">Bonneville</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-blue"></span>DefenseStack data</p>
+      <p class="status">47 tools; content queued.</p>
+      <div class="meta"><span>Gerard · Marley</span><span class="tag mic">Micro business</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-blue"></span>Freelance gigs<span class="date">Plus ends Nov 20</span></p>
+      <p class="status">93 pitched, none won yet.</p>
+      <div class="meta"><span>Gigs</span><span class="tag mic">Micro business</span></div>
+    </div>
+  </section>
+
+  <section class="col">
+    <h2>Coming up <span>· 5</span></h2>
+    <div class="p">
+      <p class="name"><span class="dot d-blue"></span>Fiber install<span class="date">Nov 17</span></p>
+      <p class="status">UTOPIA, 8 AM to noon.</p>
+      <div class="meta"><span>Calendar</span><span class="tag per">Personal</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-blue"></span>Kubota Z200 Reel<span class="date">Nov 17</span></p>
+      <p class="status">Facebook and TikTok, 9:30 AM.</p>
+      <div class="meta"><span>Henry</span><span class="tag bon">Bonneville</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-blue"></span>Thanksgiving party<span class="date">Nov 20</span></p>
+      <p class="status">Work party on the calendar.</p>
+      <div class="meta"><span>Calendar</span><span class="tag bon">Bonneville</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-blue"></span>Birthday cupcakes<span class="date">Nov 27</span></p>
+      <p class="status">1:30 PM in the Lobby.</p>
+      <div class="meta"><span>Nora</span><span class="tag bon">Bonneville</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-blue"></span>Bills due<span class="date">Nov 17–22</span></p>
+      <p class="status">Electric, AT&amp;T, truck, water.</p>
+      <div class="meta"><span>Calendar · Bills</span><span class="tag per">Personal</span></div>
+    </div>
+  </section>
+
+  <section class="col">
+    <h2>Done this week <span>· 5</span></h2>
+    <div class="p">
+      <p class="name"><span class="dot d-green"></span>School application<span class="date">Nov 15</span></p>
+      <p class="status">Submitted; decision by Mar 31.</p>
+      <div class="meta"><span>Summer</span><span class="tag per">Personal</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-green"></span>Catch-up invoices<span class="date">Nov 13</span></p>
+      <p class="status">7 sent; gov't skip rule added.</p>
+      <div class="meta"><span>Penny · Odin</span><span class="tag bon">Bonneville</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-green"></span>Two posts live<span class="date">Nov 9, 13</span></p>
+      <p class="status">"Bad on a phone," "Priced per user."</p>
+      <div class="meta"><span>Blake</span><span class="tag mic">Micro business</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-green"></span>Inventory tracker<span class="date">Nov 13</span></p>
+      <p class="status">Werk Brau orders added.</p>
+      <div class="meta"><span>Cillian</span><span class="tag bon">Bonneville</span></div>
+    </div>
+    <div class="p">
+      <p class="name"><span class="dot d-green"></span>Cupcake invite<span class="date">Nov 15</span></p>
+      <p class="status">Draft in your work Gmail.</p>
+      <div class="meta"><span>Nora</span><span class="tag bon">Bonneville</span></div>
+    </div>
+  </section>
+
+</main>
+
+<section class="strip">
+  <h2>Next 2 weeks</h2>
+  <ul class="days">
+    <li><b>Nov 17</b>Fiber install · Reel · electric</li>
+    <li><b>Nov 18</b>Haircut · Dixie meeting</li>
+    <li><b>Nov 19</b>Sullivan Park bids</li>
+    <li><b>Nov 20</b>Thanksgiving party · AT&amp;T bill</li>
+    <li><b>Nov 21</b>Truck payment</li>
+    <li><b>Nov 22</b>Water</li>
+    <li><b>Nov 24</b>I-15 Cedar bids</li>
+    <li><b>Nov 25</b>Outreach batch ends</li>
+    <li><b>Nov 27</b>Cupcakes · trash · phone</li>
+    <li><b>Nov 28</b>Alex haircut · Vivant</li>
+    <li><b>Nov 30</b>Life insurance</li>
+  </ul>
+</section>
+
+</div>
+</body>
+</html>

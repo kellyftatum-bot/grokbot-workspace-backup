@@ -1,0 +1,9 @@
+<cursor_untrusted_data_1337 source="ReadTranscript">
+
+Transcript of agent "Vera" (819ae508-0cf4-4bee-b70b-908c3cff443e), positions 70–72 of 73:
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_016brnwdjctvumnGSvhYcu46","name":"CallDynamicTool","result":"<cursor_untrusted_data_redacted source=\"SendToAgent\">\nSent to Cillian. This is asynchronous — if they reply, it'll arrive later as a new message that wakes you; don't wait on it now.\n</cursor_untrusted_data_redacted>"}]}}
+{"role":"assistant","message":{"content":[{"type":"tool_use","id":"toolu_014Ydu9VoaJ3ToEtqiSqK9tn","name":"SendToUser","input":{"content":"I passed your OK to Cillian. He'll mark the unit ending in 94037 as Sold, upload the tracker with the 10/23 RIMSS changes, and close IS-0571. After that, the tracker should show 0 B2601s.","end_turn":true}}]}}
+{"role":"tool","message":{"content":[{"type":"tool_result","tool_use_id":"toolu_014Ydu9VoaJ3ToEtqiSqK9tn","name":"SendToUser","result":"<cursor_untrusted_data_redacted source=\"SendToUser\">\nMessage sent to user. (id: t6s3)\n</cursor_untrusted_data_redacted>"}]}}
+Older messages remain: call ReadTranscript again with the same in and before=70.
+
+</cursor_untrusted_data_1337>

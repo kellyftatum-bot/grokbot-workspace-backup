@@ -1,0 +1,223 @@
+Inventoried Date,Status,Part Number,Description,Owned,Serial,Qty,Branch,Location,Fits (Machine Group),Inventory History,QOO,Status Group,Salesman,Customer / Sales Order,Notes,Highlight in Source,Row Type,Source Row,Original Status Text,Other Data (unlabeled columns)
+,,,,,,,,,K008,,,,,,,,Fits Group
+,,ST01-2,Amulet Thumb Kit,,,0,Springville,TENT,K008,,,Not On Hand,,,,,Single-Line Item,4
+,,K7759,8'' Pin on bucket,,,0,Springville,TENT,K008,,,Not On Hand,,,,,Single-Line Item,5
+,,K7760,10'' Pin on bucket,,,0,Springville,TENT,K008,,,Not On Hand,,,,,Single-Line Item,6
+,,K7768,12'' Pin on bucket,,,0,Springville,TENT,K008,,,,,,,,Part,7
+2026-12-10,On Hand,K7768,12'' Pin on bucket,,K7768-1000SPR,1,Springville,TENT,K008,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1000SPR,,,Unit,9
+,,K7769,16'' Pin on bucket,,,0,Springville,TENT,K008,,,Not On Hand,,,,,Single-Line Item,10
+,,,,,,,,,KX018 / U17,,,,,,,,Fits Group
+,,HK01-3,Amulet Thumb Kit,,,0,Springville,TENT,KX018 / U17,,,Not On Hand,,,,,Single-Line Item,12
+,,K7966,"KX41, KX18, U17 quick attach coupler",,,,Springville,TENT,KX018 / U17,,,,,,,,Part,13
+,,K7967,"9'' trenching KX18, U27",,,,Springville,TENT,KX018 / U17,,,,,,,,Part,20
+,,K7968,12'' Bucket,,,,Springville,TENT,KX018 / U17,,,,,,,,Part,21
+2026-12-10,On Hand,K7968,12'' Bucket,,K7968-2003SP,1,Springville,TENT,KX018 / U17,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:2003SP,,,Unit,24
+2026-12-10,On Hand,K7968,12'' Bucket,,K7968-2004SP,1,Springville,TENT,KX018 / U17,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:2004SP,,,Unit,25
+2026-12-10,On Hand,K7968,12'' Bucket,,K7968-2006SP,1,Springville,TENT,KX018 / U17,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:2006SP,,,Unit,27
+2026-12-10,On Hand,K7968,12'' Bucket,,K7968-2007SP,1,Springville,TENT,KX018 / U17,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:2007SP,,,Unit,28
+,,K7969,"16"" trenching KX018 , U17",,,,Springville,TENT,KX018 / U17,,,,,,,,Part,30
+,,K7970,18'' Bucket,,,,Springville,TENT,KX018 / U17,,,,,,,,Part,31
+,,K7911,THUMB KIT,,,,Springville,TENT,KX018 / U17,,,,,,,,Part,34
+,,,,,,,,,U27,,,,,,,,Fits Group
+,,K7926,"36"" Bucket",,,,Springville,,U27,,,,,,,,Part,38
+2026-12-10,On Hand,K7926,"36"" Bucket",,K7926-???,1,Springville,,U27,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,39
+2026-12-10,On Hand,K7926,"36"" Bucket",,K7926-???,1,Springville,,U27,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,40
+,,K7131,Thumb kit U25,,,,Springville,TENT,U27,,,Not On Hand,,,,,Single-Line Item,41
+,,K7130,U27 COUPLER,,,,Springville,TENT,U27,,,,,,,,Part,42
+,,K7975,9'' Bucket,,,0,Springville,TENT,U27,,,Not On Hand,,,,,Single-Line Item,44
+,,K7976,12'' Bucket,,,0,Springville,TENT,U27,,,Not On Hand,,,,,Single-Line Item,45
+,,K7977,16'' Bucket,,,0,Springville,TENT,U27,,,Not On Hand,,,,,Single-Line Item,46
+,,K7978,18'' trenching U27,,,0,Springville,TENT,U27,,,Not On Hand,,,,,Single-Line Item,47
+2026-12-10,On Hand,K7978,18'' trenching U27,,K7978-1000SP,1,Springville,TENT,U27
+,,K7979,24'' Bucket,,,0,Springville,TENT,U27,,,Not On Hand,,,,,Single-Line Item,48
+,,K7428,"36"" trenching bucket tooth",,,0,Springville,TENT,U27,,,Not On Hand,,,,,Single-Line Item,49
+,,,,,,,,,KX033 / KX040 / U35,,,,,,,,Fits Group
+,,K7910,THUMB KIT,,,,Springville,TENT,KX033 / KX040 / U35,,,,,,,,Part,51
+2026-12-10,On Hand,K7910,THUMB KIT,,K7910-1101,1,Springville,TENT,KX033 / KX040 / U35,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1003SP,,,Unit,52
+2026-12-10,On Hand,K7910,THUMB KIT,,K7910-1102,1,Springville,TENT,KX033 / KX040 / U35,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1004SP,,,Unit,53
+2026-12-10,On Hand,K7910,THUMB KIT,,K7910-9002,1,Springville,TENT,KX033 / KX040 / U35,2026-11-11: Yes,,On Hand,,,,,Unit,54
+2026-12-10,On Hand,K7910,THUMB KIT,,K7910-9000,1,Springville,TENT,KX033 / KX040 / U35,2026-11-11: Yes,,On Hand,,,,,Unit,55
+2026-12-10,On Hand,K7910,THUMB KIT,,K7910-9001,1,Springville,TENT,KX033 / KX040 / U35,2026-11-11: Yes,,On Hand,,,,,Unit,56
+2026-12-10,On Hand,K7910,THUMB KIT,,K7910-1100,1,Springville,TENT,KX033 / KX040 / U35,2026-11-11: No,,On Hand,,,,,Unit,57
+2026-12-10,On Hand,K7910,THUMB KIT,,K7910-9004,1,Springville,TENT,KX033 / KX040 / U35,2026-11-11: Yes,,On Hand,,,,,Unit,58
+2026-12-10,On Hand,K7910,THUMB KIT,,K7910-1103,1,Springville,,KX033 / KX040 / U35
+2026-12-10,On Hand,K7910,THUMB KIT,,K7910-1104,1,Springville,,KX033 / KX040 / U35
+2026-12-10,On Hand,K7910,THUMB KIT,,K7910-1003SP,1,Springville,,KX033 / KX040 / U35
+2026-12-10,On Hand,K7910,THUMB KIT,,K7910-1004SP,1,Springville,,KX033 / KX040 / U35
+,,K7870,QUICK COUPLER,,,,Springville,TENT,KX033 / KX040 / U35,,,,,,,,Part,59
+2026-12-10,On Hand,K7870,QUICK COUPLER,,K7870-6000,1,Springville,TENT,KX033 / KX040 / U35,2026-09-17: No; 2026-10-05: No; 2026-11-11: No,,On Hand,,,,,Unit,60
+2026-12-10,On Hand,K7870,QUICK COUPLER,,K7870-6002,1,Springville,TENT,KX033 / KX040 / U35,2026-09-17: No; 2026-10-05: No; 2026-11-11: No,,On Hand,,,,,Unit,61
+2026-12-10,On Hand,K7870,QUICK COUPLER,,K7870-6008,1,Springville,TENT,KX033 / KX040 / U35,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,62
+2026-12-10,On Hand,K7870,QUICK COUPLER,,K7870-7000,1,Springville,TENT,KX033 / KX040 / U35,2026-09-17: No; 2026-10-05: No; 2026-11-11: No,,On Hand,,,,,Unit,63
+2026-12-10,On Hand,K7870,QUICK COUPLER,,K7870-7002,1,Springville,TENT,KX033 / KX040 / U35,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,64
+2026-12-10,On Hand,K7870,QUICK COUPLER,,K7870-7005,1,Springville,TENT,KX033 / KX040 / U35,2026-09-17: No; 2026-10-05: No; 2026-11-11: No,,On Hand,,,,,Unit,65
+2026-12-10,On Hand,K7870,QUICK COUPLER,,K7870-7006,1,Springville,TENT,KX033 / KX040 / U35,2026-09-17: No; 2026-10-05: No; 2026-11-11: No,,On Hand,,,,,Unit,66
+2026-12-10,On Hand,K7870,QUICK COUPLER,,K7870-????,1,Springville,TENT
+2026-12-10,On Hand,K7870,QUICK COUPLER,,K7870-????,1,Springville,TENT
+,,K7872,"12"" trenching bucket KX033, KX040, U35",,,,Springville,,KX033 / KX040 / U35,2026-10-05:,,,,,,,Part,67
+2026-12-10,On Hand,K7872,"12"" trenching bucket KX033, KX040, U35",,K7872A-2494799,1,Springville,TENT,KX033 / KX040 / U35,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,69
+2026-12-10,On Hand,K7872,"12"" trenching bucket KX033, KX040, U35",,K7872A-2494801,1,Springville,TENT,KX033 / KX040 / U35,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,70
+2026-12-10,On Hand,K7872,"12"" trenching bucket KX033, KX040, U35",,K7872-????,1,Springville,TENT,KX033 / KX040 / U35
+2026-12-10,On Hand,K7872,"12"" trenching bucket KX033, KX040, U35",,K7872-????,1,Springville,TENT,KX033 / KX040 / U35
+2026-12-10,On Hand,K7872,"12"" trenching bucket KX033, KX040, U35",,K7872-????,1,Springville,TENT,KX033 / KX040 / U35
+2026-12-10,On Hand,K7872,"12"" trenching bucket KX033, KX040, U35",,K7872-????,1,Springville,TENT,KX033 / KX040 / U35
+2026-12-10,On Hand,K7872,"12"" trenching bucket KX033, KX040, U35",,K7872-????,1,Springville,TENT,KX033 / KX040 / U35
+,,K7873,16'' Trenching Bucket,,,,Springville,,KX033 / KX040 / U35,,,Not On Hand,,,,,Single-Line Item,72
+,,K7874,18'' Trenching Bucket,,,,Springville,,KX033 / KX040 / U35,,,,,,,,Part,74
+2026-12-10,On Hand,K7874,18'' Trenching Bucket,,K7874-1000SP,1,Springville,,KX033 / KX040 / U35
+,,K7875,"24"" bucket for KX033, KX040, U35",,,,Springville,,KX033 / KX040 / U35,,,,,,,,Part,74
+2026-12-10,On Hand,K7875,"24"" bucket for KX033, KX040, U35",,K7875-1000SP,1,Springville,TENT,KX033 / KX040 / U35
+2026-12-10,On Hand,K7875,"24"" bucket for KX033, KX040, U35",,K7875-1001SP,1,Springville,TENT,KX033 / KX040 / U35
+2026-12-10,On Hand,K7875,"24"" bucket for KX033, KX040, U35",,K7875-1002SP,1,Springville,TENT,KX033 / KX040 / U35
+2026-12-10,On Hand,K7875,"24"" bucket for KX033, KX040, U35",,K7875-1003SP,1,Springville,TENT,KX033 / KX040 / U35
+,,K7876,30'' BUCKET,,,,Springville,,KX033 / KX040 / U35,,,Not On Hand,,,,,Single-Line Item,81
+,,K7877,"36"" GRADING BUCKET",,,,Springville,,KX033 / KX040 / U35,,,,,,,,Part,82
+,,,,,,,,,U48,,,,,,,,Fits Group
+,,K7262,Thumb Kit U48,,,,Springville,,U48,,,,,,,,Part,85
+2026-12-10,On Hand,K7262,Thumb Kit U48,,K7262-80290-1,1,Springville,TENT,U48,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,88
+2026-12-10,On Hand,K7262,Thumb Kit U48,,K7262-80290-2,1,Springville,TENT,U48,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,89
+,,K7253,18'' Bucket U48,,,,Springville,,U48,,,,,,,,Part,91
+2026-12-10,On Hand,K7253,18'' Bucket U48,,K7253-????,1,Springville,TENT,U48,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,92
+2026-12-10,On Hand,K7253,18'' Bucket U48,,K7253-????,1,Springville,TENT,U48,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,93
+,,K7254,24'' Bucket U48,,,,Springville,,U48,,,,,,,,Part,94
+2026-12-10,On Hand,K7254,24'' Bucket U48,,K7254-????,1,Springville,TENT,U48,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,95
+2026-12-10,On Hand,K7254,24'' Bucket U48,,K7254-????,1,Springville,TENT,U48,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,96
+,,K7255,30'' Bucket U48,,,,Springville,,U48,,,,,,,,Part,97
+,,K7256,36'' Bucket U48,,,,Springville,,U48,,,,,,,,Part,98
+,,,,,,,,,KX057 / U55,,,,,,,,Fits Group
+,,K7915,"Quick Attach coupler  U55, KX057",,,,Springville,,KX057 / U55,,,,,,,,Part,100
+2026-12-10,On Hand,K7915,"Quick Attach coupler  U55, KX057",,K7915-1006SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,no pins,,Unit,101
+2026-12-10,On Hand,K7915,"Quick Attach coupler  U55, KX057",,K7915-1005SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,102
+2026-12-10,On Hand,K7915,"Quick Attach coupler  U55, KX057",,K7915-1004SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,103
+2026-12-10,On Hand,K7915,"Quick Attach coupler  U55, KX057",,K7915-1003SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,104
+2026-12-10,On Hand,K7915,"Quick Attach coupler  U55, KX057",,K7915-1002SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,105
+2026-12-10,On Hand,K7915,"Quick Attach coupler  U55, KX057",,K7915-1015SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,106
+2026-12-10,On Hand,K7915,"Quick Attach coupler  U55, KX057",,K7915-1016SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,107
+2026-12-10,On Hand,K7915,"Quick Attach coupler  U55, KX057",,K7915-2000SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,108
+2026-12-10,On Hand,K7915,"Quick Attach coupler  U55, KX057",,K7915-????,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,108
+,,K7917,"12"" BUCKET",,,,Springville,,KX057 / U55,,,,,,,,Part,109
+2026-12-10,On Hand,K7917,"12"" BUCKET",,K7917-1004SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,111
+2026-12-10,On Hand,K7917,"12"" BUCKET",,K7917-1003SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,112
+2026-12-10,On Hand,K7917,"12"" BUCKET",,K7917-1002SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,113
+2026-12-10,On Hand,K7917,"12"" BUCKET",,K7917-2000SP,1,Springville,TENT,KX057 / U55
+2026-12-10,On Hand,K7917,"12"" BUCKET",,K7917-2001SP,1,Springville,TENT,KX057 / U55
+2026-12-10,On Hand,K7917,"12"" BUCKET",,K7917-2002SP,1,Springville,TENT,KX057 / U55
+,,K7918,"18"" QA TRENCHING BUCKET",,,,Springville,,KX057 / U55,,,,,,,,Part,114
+2026-12-10,On Hand,K7918,"18"" QA TRENCHING BUCKET",,K7918-2000SP,1,Springville,TENT
+2026-12-10,On Hand,K7918,"18"" QA TRENCHING BUCKET",,K7918-2001SP,1,Springville,TENT
+2026-12-10,On Hand,K7918,"18"" QA TRENCHING BUCKET",,K7918-2002SP,1,Springville,TENT
+2026-12-10,On Hand,K7918,"18"" QA TRENCHING BUCKET",,K7918-2003SP,1,Springville,TENT
+,,K7919,"24"" BUCKET",,,,Springville,,KX057 / U55,,,,,,,,Part,114
+2026-12-10,On Hand,K7919,"24"" BUCKET",,K7919-1001SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1001SP,,,Unit,115
+2026-12-10,On Hand,K7919,"24"" BUCKET",,K7919-1000SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1000SP,,,Unit,116
+2026-12-10,On Hand,K7919,"24"" BUCKET",,K7919-1006SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1006SP,,,Unit,117
+2026-12-10,On Hand,K7919,"24"" BUCKET",,K7919-1005SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1005SP,,,Unit,118
+2026-12-10,On Hand,K7919,"24"" BUCKET",,K7919-1003SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1003SP,,,Unit,119
+2026-12-10,On Hand,K7919,"24"" BUCKET",,K7919-200-100-R76,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1002SP,,,Unit,120
+2026-12-10,On Hand,K7919,"24"" BUCKET",,K7919-3000,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,121
+2026-12-10,On Hand,K7919,"24"" BUCKET",,K7919-1004SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,123
+2026-12-10,On Hand,K7919,"24"" BUCKET",,K7919-????,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,123
+,,K7920,30'' Bucket,,,,Springville,,KX057 / U55,,,,,,,,Part,124
+,,K7921,"36'' KX057, U55",,,,Springville,,KX057 / U55,,,,,,,,Part,125
+,,K7922,"36"" Grading KX057, U55",,,,Springville,,KX057 / U55,,,,,,,,Part,126
+2026-12-10,On Hand,K7922,"36"" Grading KX057, U55",,K7922-1000SP,1,Springville,TENT,KX057 / U55
+2026-12-10,On Hand,K7922,"36"" Grading KX057, U55",,K7922-1001SP,1,Springville,TENT,KX057 / U55
+2026-12-10,On Hand,K7922,"36"" Grading KX057, U55",,K7922-1002SP,1,Springville,TENT,KX057 / U55
+,,K7924,48'' grading Bucket w k7878 cutting,,,,Springville,,KX057 / U55,,,,,,,,Part,127
+,,K7937,"curved Thumb U55, KX057, KX161",,,,Springville,,KX057 / U55,,,,,,,,Part,130
+2026-12-10,On Hand,K7937,"curved Thumb U55, KX057, KX161",,K7937B-1001SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1001SP,,,Unit,131
+2026-12-10,On Hand,K7937,"curved Thumb U55, KX057, KX161",,K7937B-1002SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1002SP,,,Unit,132
+2026-12-10,On Hand,K7937,"curved Thumb U55, KX057, KX161",,K7937B-1003SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1003SP,,,Unit,133
+2026-12-10,On Hand,K7937,"curved Thumb U55, KX057, KX161",,K7937B-1004SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1004SP,,,Unit,134
+2026-12-10,On Hand,K7937,"curved Thumb U55, KX057, KX161",,K7937B-1005SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1005SP,,,Unit,135
+2026-12-10,On Hand,K7937,"curved Thumb U55, KX057, KX161",,K7937B-1006SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,SN:1006SP,,,Unit,136
+2026-12-10,On Hand,K7937,"curved Thumb U55, KX057, KX161",,K7937-2000SP,1,Springville,TENT,KX057 / U55
+2026-12-10,On Hand,K7937,"curved Thumb U55, KX057, KX161",,K7937-2001SP,1,Springville,TENT,KX057 / U55
+2026-12-10,On Hand,K7937,"curved Thumb U55, KX057, KX161",,K7937-????,1,Springville,TENT,KX057 / U55
+,,K7426,"18"" BUCKET",,,,Springville,,KX057 / U55,,,,,,,,Part,138
+2026-12-10,On Hand,K7426,"18"" BUCKET",,K7426-1001SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: No,,On Hand,,SN:1001SP,,,Unit,139
+2026-12-10,On Hand,K7426,"18"" BUCKET",,K7426-1000SP,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,140
+2026-12-10,On Hand,K7426,"18"" BUCKET",,K7426-2000,1,Springville,TENT,KX057 / U55,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,141
+,,K7429,36'' BUCKET,,,,Springville,,KX057 / U55,,,,,,,,Part,142
+,,K7441,48'' BUCKET,,,,Springville,,KX057 / U55,,,,,,,,Part,143
+,,K7422,54'' BUCKET,,,,Springville,,KX057 / U55,,,,,,,,Part,144
+,,K7433,60'' BUCKET,,,,Springville,,KX057 / U55,,,,,,,,Part,145
+,,AD24176,COMPACTOR WHEEL(KX080),,,,Springville,,KX057 / U55,,,,,,,,Part,146
+,,,,,,,,,KX080
+,,K7402,QUICK COUPLER KX080,,,,Springville,,KX080,,,,,,,,Part,212
+2026-12-10,On Hand,K7402,QUICK COUPLER KX080,,K7402 - 1000SP,1,Springville,TENT,KX080,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,213
+2026-12-10,On Hand,K7402,QUICK COUPLER KX080,,K7402 - 1001SP,1,Springville,TENT,KX080,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,214
+,,K7405,THUMB KIT KX080,,,,Springville,,KX080,,,,,,,,Part,215
+2026-12-10,On Hand,K7405,THUMB KIT KX080,,K7405 - ????,1,Springville,TENT,KX080,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,216
+2026-12-10,On Hand,K7405,THUMB KIT KX080,,K7405 - ????,1,Springville,TENT,KX080,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,217
+,,K7427,"K7427 24"" TRENCHING BUCKET",,,,Springville,,KX080,,,,,,,,Part,215
+2026-12-10,On Hand,K7427,"K7427 24"" TRENCHING BUCKET",,K7427-1000SP,1,Springville
+,,,,,,,,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Fits Group
+,,AP-HD74LC,"74"" Skid Steer blade Bucket",,,,Springville,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,148
+2026-12-10,On Hand,AP-HD74LC,"74"" Skid Steer blade Bucket",,2441592,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,149
+2026-12-10,On Hand,AP-HD74LC,"74"" Skid Steer blade Bucket",,2396796,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,150
+2026-12-10,On Hand,AP-HD74LC,"74"" Skid Steer blade Bucket",,2495559,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,151
+2026-12-10,On Hand,AP-HD74LC,"74"" Skid Steer blade Bucket",,2396795,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,152
+2026-12-10,On Hand,AP-HD74LC,"74"" Skid Steer blade Bucket",,2495557,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,153
+2026-12-10,On Hand,AP-HD74LC,"74"" Skid Steer blade Bucket",,2495552,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL98,,,On Hand
+2026-12-10,On Hand,AP-HD74LC,"74"" Skid Steer blade Bucket",,2442223,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,155
+2026-12-10,On Hand,AP-HD74LC,"74"" Skid Steer blade Bucket",,2442225,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,155
+2026-12-10,On Hand,AP-HD74LC,"74"" Skid Steer blade Bucket",,2498726,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,155
+2026-12-10,Pending - Sales Order,AP-HD74LC,"74"" Skid Steer blade Bucket",,2441589,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,155
+,On Hand,AP-HD74LC,"74"" Skid Steer blade Bucket",,2495551,,Springville,TENT
+,,AP-HD74LLC,"74"" Skid Steer blade Bucket",,,,Springville,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,156
+,,S6606,"80"" Skid Steer blade Bucket",,,,Springville,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,157
+2026-12-10,On Hand,S6606,"80"" Skid Steer blade Bucket",,J000177629-11,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,158
+,,AP-HD80LC,"80"" Skid Steer blade Bucket",,,,Springville,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,159
+2026-12-10,On Hand,AP-HD80LC,"80"" Skid Steer blade Bucket",,2381573,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,161
+2026-12-10,On Hand,AP-HD80LC,"80"" Skid Steer blade Bucket",,2382269,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,162
+2026-12-10,On Hand,AP-HD80LC,"80"" Skid Steer blade Bucket",,2381574,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,163
+2026-12-10,On Hand,AP-HD80LC,"80"" Skid Steer blade Bucket",,2382270,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,164
+2026-12-10,On Hand,AP-HD80LC,"80"" Skid Steer blade Bucket",,2381587,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,165
+2026-12-10,On Hand,AP-HD80LC,"80"" Skid Steer blade Bucket",,2381588,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,166
+,,AP-HD80HC,"80"" Skid Steer blade Bucket",,,,Springville,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,167
+,,AP-HD80LT,"80"" Skid Steer blade Bucket",,,,Springville,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,169
+,,AP-HD68LC,"68"" Heavy Duty Large Capacity Bucket",,,,Springville,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,170
+2026-12-10,On Hand,AP-HD68LC,"68"" Heavy Duty Large Capacity Bucket",,2529969,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,171
+,,"AP-PFL4648 48""","48"" FORKS",,,,Springville,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,173
+2026-12-10,On Hand,"AP-PFL4648 48""","48"" FORKS",,1190665K,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,174
+2026-12-10,Pending - Sales Order,"AP-PFL4648 48""","48"" FORKS",,1190666K,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,176
+2026-12-10,On Hand,"AP-PFL4648 48""","48"" FORKS",,1190635K,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,177
+2026-12-10,On Hand,"AP-PFL4648 48""","48"" FORKS",,1190636K,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,178
+2026-12-10,On Hand,"AP-PFL4648 48""","48"" FORKS",,1190637K,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,179
+2026-12-10,On Hand,"AP-PFL4648 48""","48"" FORKS",,1194159K,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,180
+2026-12-10,On Hand,"AP-PFL4648 48""","48"" FORKS",,1194160K,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,181
+2026-12-10,On Hand,"AP-PFL4648 48""","48"" FORKS",,1194161K,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,182
+2026-12-10,On Hand,"AP-PFL4648 48""","48"" FORKS",,1190659K,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,183
+2026-12-10,On Hand,"AP-PFL4648 48""","48"" FORKS",,1190660K,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,184
+2026-12-10,On Hand,"AP-PFL4648 48""","48"" FORKS",,1190661K,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,185
+,,ERSKIN,SNOW BOX,,,,Springville,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,186
+,,ERSKINE,SCL PLOW,,,,Springville,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,188
+2026-12-10,On Hand,ERSKINE,SCL PLOW,,SN 1187506,1,Springville,TENT,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,189
+,,K7474,"K7474 36"" BOLT ON CUTTING EDGE",,,,Springville,,SSV65 / SSV75 / SVL65 / SVL75 / SVL97,,,,,,,,Part,188
+2026-12-10,On Hand,K7474,"K7474 36"" BOLT ON CUTTING EDGE",,K7474-1000SP,1,Springville,TENT
+2026-12-10,On Hand,K7474,"K7474 36"" BOLT ON CUTTING EDGE",,K7474-1001SP,1,Springville,TENT
+2026-12-10,On Hand,K7474,"K7474 36"" BOLT ON CUTTING EDGE",,K7474-1002SP,1,Springville,TENT
+2026-12-10,On Hand,K7474,"K7474 36"" BOLT ON CUTTING EDGE",,K7474-1003SP,1,Springville,TENT
+2026-12-10,On Hand,K7474,"K7474 36"" BOLT ON CUTTING EDGE",,K7474-1004SP,1,Springville,TENT
+,,,,,,,,,SCL1000,,,,,,,,Fits Group
+2026-11-11,,AP-CL136LC,"36"" SCL BLADE BUCKET",,,,Springville,,SCL1000,,,,,,,,Part,192
+2026-12-10,On Hand,AP-CL136LC,"36"" SCL BLADE BUCKET",,AP-CL136LC,1,Springville,TENT,SCL1000,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,193
+2026-12-10,On Hand,AP-CL136LC,"36"" SCL BLADE BUCKET",,AP-CL136LC,1,Springville,TENT,SCL1000,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,194
+2026-12-10,On Hand,AP-CL136LC,"36"" SCL BLADE BUCKET",,AP-CL136LC,1,Springville,TENT,SCL1000,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,195
+2026-12-10,On Hand,AP-CL136LC,"36"" SCL BLADE BUCKET",,AP-CL136LC,1,Springville,TENT,SCL1000,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,196
+2026-12-10,On Hand,AP-CL136LC,"36"" SCL BLADE BUCKET",,AP-CL136LC,1,Springville,TENT,SCL1000,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,197
+2026-12-10,On Hand,AP-CL136LC,"36"" SCL BLADE BUCKET",,AP-CL136LC,1,Springville,TENT,SCL1000,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,198
+2026-12-10,On Hand,AP-CL136LC,"36"" SCL BLADE BUCKET",,AP-CL136LC,1,Springville,TENT,SCL1000,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,199
+2026-12-10,On Hand,AP-CL136LC,"36"" SCL BLADE BUCKET",,AP-CL136LC,1,Springville,TENT,SCL1000,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,200
+,On Hand,AP-CL136LC,"36"" SCL BLADE BUCKET",,AP-CL136LC,1,Springville,TENT,SCL1000,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,200
+,,CPFL1242,"36"" FORKS",,,,Springville,,SCL1000,,,,,,,,Part,201
+,,,,,,,,,MISC,,,,,,,,Fits Group
+2026-12-10,On Hand,BT2416,"16"" BUCKET",,B3082,1,Springville,TENT,MISC,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,"BENT MOUNT , Can you get this warrantied.",Yellow,Single-Line Item,203
+,,K7545A,Thumb KitTLB,,,,Springville,,MISC,,,,,,,,Part,204
+2026-12-10,On Hand,K7545A,Thumb KitTLB,,K7545A-????,1,Springville,TENT,MISC,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,205
+2026-12-10,On Hand,K7545A,Thumb KitTLB,,K7545A-????,1,Springville,TENT,MISC,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,206
+,,K7164,R640 Hitch,,,,Springville,,MISC,,,,,,,,Part,208
+2026-12-10,On Hand,K7164,R640 Hitch,,K7164-729749,1,Springville,TENT,MISC,2026-09-17: No; 2026-10-05: No; 2026-11-11: Yes,,On Hand,,,,,Unit,209
+,,K7175,R640 Bucket,,,,Springville,,MISC,,,,,,,,Part,210
+2026-12-10,On Hand,"UNLABELED 16"" BUCKET","UNLABELED 16"" BUCKET",,,1,Springville,TENT,MISC,2026-09-17: No; 2026-10-05: Yes; 2026-11-11: Yes,,On Hand,,,,,Unit,207

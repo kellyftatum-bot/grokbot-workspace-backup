@@ -1,0 +1,215 @@
+2: A2='Model' | B2=datetime.datetime(2025, 12, 12, 0, 0) | C2=datetime.datetime(2026, 1, 5, 0, 0) | D2='Attachments' | E2='Description' | F2='QTY' | G2='Salesman' | H2='Customer and Sale Order Number' | I2='Sale Status ' | J2='Notes'
+3: A3='K008 / U10'
+4: B4=True | C4=True | D4='ST01-2' | E4='Amulet Thumb Kit - 31900'
+5: B5=False | C5=False | D5='K7759' | E5="8'' Pin on Bucket "
+7: B7=False | C7=False | D7='K7760' | E7="10'' Pin on Bucket"
+9: B9=False | C9=False | D9='K7768' | E9="12'' Pin on Bucket "
+11: B11=False | C11=False | D11='K9776' | E11='14" Pin on Bucket'
+13: B13=False | C13=False | D13='K7769' | E13="16'' Pin on Bucket"
+14: B14=False | C14=False | D14='BT1951' | E14='12" Backhoe Bucket'
+15: B15=False | C15=False | D15='BT1952' | E15='16" Backhoe Bucket '
+16: B16=False | C16=False | D16='BT2931' | E16='12" BackHoe Bucket '
+17: B17=False | C17=False | D17='BT4554' | E17='18" Backhoe bucket'
+18: A18='KX018 / U17'
+19: D19='HK01-3' | E19='Amulet Thumb Kit '
+20: B20=False | C20=True | E20=31991.0 | J20='Rec. Dec 2025'
+21: B21=False | C21=True | E21=31977.0 | J21='Rec. Dec 2025'
+22: B22=False | C22=True | E22=31947.0 | J22='Rec. Dec 2025'
+23: B23=True | C23=False | E23=31891.0 | F23=1.0 | G23='Chris' | H23='Red Rock Rental' | J23='Sent to Sandy to install onto KX018 sn 48472'
+24: B24=True | C24=False | E24=31892.0 | G24='Chris' | H24='ACZ and Associates' | J24='Mounted on KX018 sn 48578'
+25: B25=True | C25=True | E25=31893.0
+26: E26='U17 Kx18 hydr. thumb'
+27: B27=False | C27=True | D27='K7911' | E27='K7911-1002' | F27=1.0
+28: B28=False | C28=False | D28='K7966' | E28='KX41, KX18, U17 Quick Attach Coupler'
+29: B29=False | C29=False
+30: B30=False | C30=False | D30='K7967' | E30="9'' Trenching Bucket"
+31: B31=False | C31=False | E31="12'' Trenching  Bucket"
+32: B32=True | C32=True | D32='K7968' | E32='K7968-1009' | F32=1.0
+33: D33='K7969' | E33='16" Trenching Bucket'
+34: B34=True | C34=False | E34='K7969-2002' | F34=1.0
+35: B35=False | C35=False | D35='K7970' | E35="18'' Trenching Bucket"
+36: B36=True | C36=True | E36='K7970-2004' | F36=1.0
+37: B37=True | C37=True | E37='K7970-2005' | F37=1.0
+38: B38=True | C38=True | E38='K7970-2006' | F38=1.0
+39: B39=True | C39=True | E39='K7970-2007' | F39=1.0
+40: B40=True | C40=True | E40='K7970-2008' | F40=1.0
+41: B41=False | C41=False | D41='K7779' | E41='9" Pin on Bucket'
+42: B42=False | C42=False | F42=0.0
+43: B43=False | C43=False | D43='K7780' | E43='12" Pin on Bucket'
+44: B44=False | C44=False | D44='K7969' | E44='16" Pin on Bucket'
+45: F45=0.0
+46: B46=False | C46=False | D46='K7785' | E46='18" Pin on Bucket'
+47: F47=0.0
+48: A48='U27'
+49: D49='K7131' | E49='Thumb Kit U25'
+50: B50=False | D50='K7130' | E50='U27 Coupler'
+51: B51=False | D51='K7975' | E51="9''"
+52: B52=False | F52=0.0
+53: B53=False | D53='K7976' | E53='12"'
+54: B54=False | D54='K7977' | E54='K7977'
+55: B55=False | F55=0.0
+56: B56=False | D56='K7978' | E56="18'' Trenching U27"
+57: B57=False | D57='K7979' | E57="24''"
+58: B58=False | F58=0.0
+59: B59=False | D59='K7428' | E59='36" Trenching Bucket Tooth'
+60: F60=0.0
+61: A61='KX033 / KX040 '
+62: A62='U35'
+63: D63='K7910B' | E63='Thumb Kit KX033, KX040, U35'
+64: B64=False | C64=False | E64='K7910-1031' | F64=1.0 | J64='RO #300076 KX040 sn 13107'
+65: B65=False | C65=False | E65='K7910-1012' | F65=1.0 | J65='RO # 300077 KX040 sn 13000'
+66: B66=False | C66=False | E66='K7910-1010' | F66=1.0 | J66='KX040 sn 12785'
+67: B67=True | C67=True | E67='K7910-1013' | F67=1.0
+68: B68=True | C68=False | E68='K7910-1030' | F68=1.0 | G68='Chris' | H68='Sold: Scott Overman'
+69: B69=True | C69=True | E69='K7910-1011' | F69=1.0
+70: B70=True | C70=True | E70='K7910-1014' | F70=1.0
+71: D71='K7870' | E71='Quick Attach Coupler KX033, KX040, U35'
+72: B72=False | C72=False | E72='K7870-1001' | F72=1.0 | J72='RO #300076 KX040 sn 13107'
+73: B73=False | C73=False | E73='K7870-1002' | F73=1.0 | J73='RO # 300077 KX040 sn 13000'
+74: B74=False | C74=False | E74='K7870-1012' | F74=1.0 | J74='KX040 sn 12785'
+75: B75=True | C75=False | E75='K7870-1000' | F75=1.0
+76: D76='K7872' | E76='12" Trenching Bucket KX033, KX040, U35'
+77: E77='K7872-1018' | F77=1.0
+78: E78='K7872-1016' | F78=1.0
+79: B79=False | E79='K7872-3001' | F79=1.0
+80: B80=False | C80=True | E80='K7872-3002' | F80=1.0
+81: D81='K7873' | E81="16'' Trenching Bucket"
+83: D83='K7874' | E83="18'' Trenching Bucket"
+84: E84='K7874-1000'
+85: E85='K7874-2001' | F85=1.0 | J85='TRANSFER FROM SANDY'
+86: D86='K7875' | E86='24" Bucket for KX033, KX040, U35'
+87: B87=False | C87=False | E87='K7875-2000' | F87=1.0 | J87='RO #300076 KX040 sn 13107'
+88: B88=False | C88=False | E88='K7875-1003' | F88=1.0 | J88='RO # 300077 KX040 sn 13000'
+89: B89=False | C89=False | E89='K7875-1049' | F89=1.0 | J89='REC 9/4/2025 KX040 sn 12785'
+90: B90=True | C90=False
+91: B91=True | C91=True | E91='K7875-1050' | F91=1.0 | J91='REC 9/4/2025'
+92: B92=True | C92=False | E92='K7875-1001STG' | F92=1.0 | H92='SOLD: FX Construction' | J92='REC 9/4/2025'
+93: B93=True | C93=True | E93='K7875-1047' | F93=1.0 | J93='REC 9/4/2025'
+94: B94=False | C94=False | D94='K7876' | E94="30'' KX040 "
+95: B95=False | C95=False | E95='K7876-1000'
+96: D96='K7877' | E96='36" Grading Bucket                       '
+97: B97=True | C97=True | E97='K7877-1004' | F97=1.0
+98: B98=True | C98=True | E98='k7877-1000' | F98=1.0
+99: B99=False | C99=False | E99='K7877-1001STG' | F99=1.0 | J99='REC 9/4/2025'
+100: B100=True | C100=True | E100='K7877-1002STG' | F100=1.0 | J100='REC 9/4/2025'
+101: B101=True | C101=True | E101='K7877-1003STG' | F101=1.0 | J101='REC 9/4/2025'
+102: B102=False | C102=False | E102='NEXT SHIPMENT START AT 1001'
+103: B103=False | C103=False | D103='K7473' | E103="36'' Bucket "
+104: B104=False | C104=False
+105: A105='U48 '
+106: D106='K7262' | E106='Thumb Kit U48'
+107: A107='Outer Shelves'
+108: E108='Quick Attach Coupler U48, U55, KX057' | J108='See 57 inventory'
+109: B109=False | C109=True | D109='K7915' | E109='K7915-2003' | F109=1.0
+110: B110=False | C110=True | D110='K7915' | E110='K7915-2004' | F110=1.0
+111: B111=False
+112: B112=True | C112=False | D112='K7252' | E112="12'' Trenching U48-3002"
+113: B113=True | C113=True | D113='K7252' | E113='12" Trenching (No SN)'
+115: B115=False | D115='K7253' | E115="18'' Bucket U48"
+116: B116=False
+117: B117=False | D117='K7254' | E117="24'' Bucket U48 "
+118: B118=False | D118='K7255' | E118="30'' Bucket U48"
+119: B119=False | D119='K7256' | E119="36'' Bucket U48"
+120: A120='KX057 / U55'
+122: E122='Quick Attach Coupler U48, U55, KX057'
+123: B123=False | D123='K7937' | E123='Curved Thumb Kit U55, KX057, KX161'
+124: B124=False
+125: B125=False | D125='K7917' | E125="12'' KX057, U55"
+126: D126='K7918' | E126='18" Trenching Bucket U55, KX057'
+127: D127='K7919' | E127="24'' KX057, U55"
+128: B128=False | C128=False | D128='K6163' | E128='12" pin on trenching bucket'
+129: B129=False | C129=False
+130: B130=False | C130=False | D130='K6164' | E130='18" Pin on Trenching Bucket '
+131: B131=False | C131=False | D131='K6165' | E131='24" Pin on Trenching Bucket'
+132: B132=False | C132=False
+133: B133=False | C133=False | D133='K7920' | E133="30'' Bucket"
+134: B134=False | C134=False
+135: B135=False | C135=False | D135='K7921' | E135="36'' KX057, U55 "
+136: B136=False | C136=False
+137: B137=False | D137='K7922' | E137='36" Grading KX057, U55'
+138: B138=False | D138='K6134' | E138='36" Pin On Grading Bucket'
+139: B139=False | D139='K7924' | E139="48'' grading Bucket w K7878 cutting "
+140: B140=False | D140='K6124' | E140='Hydraulic Thumb Pin Grabber '
+141: B141=False | D141='K6131' | E141='Pin Grabber Coupler'
+142: A142='KX080'
+143: B143=False | D143='K7405' | E143='Hydraulic Thumb'
+144: B144=False | D144='K7402 ' | E144='Quick Attach Coupler KX080'
+145: B145=False
+146: B146=False | D146='K7426' | E146="18''"
+147: B147=False | D147='K7427' | E147='24" Trenching Bucket KX080'
+148: B148=False
+149: B149=False | D149='K7429' | E149="36'' trenching Bucket KX080"
+150: B150=False | E150='K7426-2000' | G150=1.0 | K150='transferred to st george'
+151: B151=False | D151='K7441' | E151="48'' Grading Bucket KX080"
+152: B152=False | E152='K7441-100'
+153: B153=False | D153='K7422' | E153="54''"
+154: B154=False
+155: B155=False | D155='K7433' | E155="60''"
+158: A158='SSV/SVL' | D158='Attachments' | E158='Description: SS Buckets' | F158='QTY' | J158='Notes'
+159: B159=True | D159='AP-HD80LC' | E159='80"  Bucket sn 2166287' | G159='Chris' | H159='Sold : Scott Overman' | J159='REC 12/17/2025'
+160: B160=True | D160='AP-HD80LC' | E160='80"  Bucket sn 2381050' | G160='Chris' | H160='Sold to Danny Button with SVL97' | J160='REC 12/17/2025  Delivered12/18/2025'
+161: B161=True | C161=True | D161='AP-HD80LC' | E161='80"  Bucket sn 2166288' | H161='Mounted on SVL97-13595' | J161='REC 12/17/2025'
+162: B162=True | C162=True | D162='AP-HD80LC' | E162='80"  Bucket sn 2381051' | J162='REC 12/17/2025'
+163: B163=False
+164: B164=False | D164='AP-HD74LC' | E164='74" Heavy Duty Large Capacity Bucket'
+165: B165=False | D165='AP-HD74LT ' | E165='74" Heavy Duty Toothed Bucket'
+166: B166=False | E166='74" Heavy Duty Large Capacity Bucket '
+167: B167=False | D167='AP-HD74LLC' | E167=2380371.0 | F167=1.0 | J167='REC 9/4/2025'
+168: B168=False | E168='68" Heavy Duty Large Capacity Bucket '
+169: B169=False | D169='AP-HD68LC' | E169=2381597.0 | F169=1.0 | J169='REC 9/4/2025'
+170: B170=False | D170='AP-HD68LC' | E170=2397470.0 | F170=1.0 | J170='REC 9/4/2025'
+171: B171=False | E171=2394502.0 | F171=1.0
+172: B172=False | D172='AP-CL142LC' | E172='42" SCL-Series Blade Bucket'
+173: B173=False | D173='AP-CL136LC' | E173='36" SCL-Series Blade Bucket'
+174: B174=False | D174='AP-CL236LC'
+175: E175='Land Pride Attachments'
+176: B176=False | E176='Pallet Fork CII' | F176=1.0
+177: B177=True | C177=True | D177='AP-CPF1242 ' | E177='1189587K' | F177=1.0 | J177='REC 9/4/2025'
+178: B178=True | C178=True | D178='AP-CPF1242 ' | E178='1189588K' | F178=1.0 | J178='REC 9/4/2025'
+179: B179=False | D179='AP-CPF1242 ' | E179='1189589K' | F179=1.0 | H179='Sold: Red Rock Rental' | J179='REC 9/4/2025'
+180: B180=False | E180=' Pallet Forks SS'
+181: B181=False | C181=False | D181='PFL1242' | E181=2449971.0 | F181=1.0 | J181='REC 1/27/2026'
+182: B182=False | C182=False | D182='PFL1242' | E182=2449970.0 | F182=1.0 | G182='Cory' | H182='Sold: David Johnson' | J182='REC 1/27/2026'
+183: B183=False | C183=False | D183='PFL1242' | E183=2449969.0 | F183=1.0 | G183='Cory' | H183='Sold Carlos Marino ' | J183='REC 1/27/2026' | K183='on Inv# 30280'
+184: B184=False | D184='PFL1242' | E184=2199064.0
+185: B185=False | D185='PFL2042 ' | E185=2366545.0
+186: B186=False | D186='PFL3048' | E186=2390796.0 | F186=1.0
+187: B187=False | D187='PFL3048' | E187=2390797.0 | F187=1.0
+188: B188=False | D188='AP-PFL4648 ' | E188='1191223K' | F188=1.0 | J188='REC 9/4/2025'
+189: B189=True | C189=True | D189='AP-PFL4648 ' | E189='11912241K' | F189=1.0 | H189='On SLV75' | J189='REC 9/4/2025'
+190: B190=True | D190='AP-PFL4648 ' | E190='1191224K' | G190='Chris' | H190='Sold: ACZ & Associates'
+191: B191=False | D191='AP-PFL4648 ' | E191='1191225K' | F191=1.0 | J191='REC 9/4/2025'
+192: B192=True | C192=True | D192='AP-PFL4648 ' | E192='1189990K'
+193: B193=True | C193=True | D193='AP-PFL4648 ' | E193='1189991K'
+194: B194=False | D194='AP-PFL4648 ' | E194='1189992K' | G194='Chris' | H194='Sold: Calahoon' | K194='Chris Delivered'
+195: B195=True | C195=True | D195='AP-PFL4648 ' | E195='1189547K'
+196: B196=True | C196=True | D196='AP-PFL4648 ' | E196='1189546K'
+197: B197=True | C197=True | D197='AP-PFL4648 ' | E197='1189545K'
+198: B198=False | D198='PFL6448' | E198='Pallet Fork' | G198='Chris' | H198='Sold:'
+199: B199=False | C199=True | D199='BS30' | E199=2435177.0
+200: B200=False | C200=True | D200='BS30' | E200=2435178.0
+201: B201=False | C201=True | D201='PD15-09'
+202: B202=False | C202=True | D202='PD15-09' | E202=2011748.0
+203: B203=True | C203=True | D203='QH20' | E203='2430054 Cat II QA'
+204: B204=False | C204=False | D204='AP-CL148HC' | E204='48" High Capacity SCL Bucket'
+205: B205=False | D205='SA20' | E205='2204896 Post Hole Digger' | F205=1.0 | J205='Sale Pending: Michael Irving with Purchase of L6060HSTC'
+206: B206=False | C206=True | D206='BB1260' | E206=2394501.0 | J206='Trans from Sandy, Lost sale'
+207: B207=True | C207=True | D207='RB0560' | E207=2450045.0 | F207=1.0
+208: B208=False | C208=False | D208='AP-CSA10'
+209: B209=True | C209=True | D209='GS050' | E209='2382763-Grading Scraper '
+210: B210=False | D210='LR1660' | E210='2391099 Land Scape Rake'
+211: B211=False | D211='RCR1248' | E211=2379124.0 | F211=1.0 | J211='TRANSFERRED TO ST GEORGE'
+212: B212=False | D212='RCR1260' | E212=2263878.0
+213: E213='Kubota Attachments'
+214: B214=True | C214=True | D214='K7175' | E214='13185-20000-8 Bucket For R640' | J214='Take off from Wasatch Trailers'
+215: B215=False | D215='TL2381' | E215='B0279-3rd Ldr Remote L47' | F215=1.0
+216: B216=False | D216='BX6316' | E216='54794 BX Thumb Kit' | F216=1.0
+217: B217=False | D217='BX6316' | E217='54612 BX Thumb Kit' | F217=1.0
+218: B218=True | C218=True | D218='L2236' | E218='G9971-72" Loader Bucket' | J218='Take off from L6060HSTC sold to Trinity Ranch'
+219: B219=False | D219='36" Bale Spears' | E219=2435176.0 | F219=1.0
+220: B220=False | D220='BB1260' | E220=2394502.0 | F220=1.0 | G220='Cory' | H220='Sold: Garyn McNally'
+221: B221=False | D221='BS50' | E221=2435424.0 | F221=1.0
+222: B222=True | C222=True | D222='RCR54-23BX' | E222='Mid-Mont Mower sn  77086' | J222='Transfered from Sandy on BX2380'
+223: D223='PD15'
+224: E224=2011748.0 | F224=1.0
+225: E225=2011747.0 | F225=1.0

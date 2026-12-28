@@ -1,0 +1,39 @@
+sitemap 200 urls 80 with lastmod 2026-12-14 75 other lastmod []
+non-200 sitemap urls []
+missing noindex header []
+'neutral' pages []
+404 check /tools/nope-xyz/ 404 noindex, nofollow
+404 check /categories/nope/ 404 noindex, nofollow
+404 check /nope/ 404 noindex, nofollow
+home: AI Tools for Public Defenders & Criminal Defense Lawyers — Prices | DefenseStack Skip to content DefenseStack Download Tools Categories Coun
+home: Made by DefenseStack Open the calculator Browse 57 tools
+tools page count mentions: []
+county-prices stats 48 of 53 entries
+newest rows checked: ['Newest rows checked Dec 14, 2026']
+ county-prices has Bay County, MI True
+ county-prices has Jacksonville True
+ county-prices has Allegany County, NY True
+ county-prices has Schoharie County, NY True
+ county-prices has St. Clair False
+ county-prices has Jefferson County, NY False
+ jax ctx: Jacksonville / Duval County, FL JusticeText AI transcription / digital evidence $60,000 (annual site-license renewal) Caveat: Price and date are from the city's own procurement record. The PO does not
+ jax note: e are from the city's own procurement record. The PO does not name the agency. Only the vendor says it is the 4th Judicial Circuit Public Defender (80 attorneys, per vendor): https://justicetext.substack.com/p/justicetext-update-112124-a-massive Annual renewal (PO dated Nov 16, 2026); prior identical $60,000 
+ sch ctx: Schoharie County, NY JusticeText AI transcription / digital evidence Price not stated; minutes say "No County cost" Renewal; term not stated Not stated Nov 20, 2026 Board of Supervisors 11th Regular Meeting minutes, Nov 20, 2026, Motion #305 (Leavitt/Youmans), voice vote carried (approval only; no price) (opens in a new tab) Not primary-verified New-contract alerts Alerts go out through the weekly newsletter first. P
+ allegany ctx: Allegany County, NY LexisNexis Protégé Legal research Max $14,832 per year ($1,236/month) From execution through Jun 30, 2027 (2-year access) 5 attorney + 5 support licenses Jul 17, 2025 Resolution No. 306-25, adopted by roll call 14 ayes, 0 noes, 1 absent at the Jul 17, 2025 Board of Legislators re
+ bay ctx: Bay County, MI JusticeText AI transcription / digital evidence $7,600 per year (attorneys and support staff in both offices) Agreement approved Oct 20, 2026; Chairman may execute renewals for up to 5 years if funded in each year's budget Not stated (
+crimson-blaze-texas-trial-strategist 200 noindex, nofollow
+   Public pricing: Trial tier (case analysis where available, Motion Library, statute/case-law search, AI Secretary): $399/mo in Potter/Randall counties, $249/mo elsewhere; Appellate tier (Rule 38.1 Brie
+exculpata 200 noindex, nofollow
+  caveat: Community beta (v0.1.0-beta.1): the project says to evaluate with synthetic material only and that it is not production-certified for confidential casework. Includes Brady/Giglio disclosure review and
+passim-ai 200 noindex, nofollow
+  46 states: True | 494,000+: True | old 48: False | old 489: False | library link: True
+deliberately-ai 200 noindex, nofollow
+   Public pricing: Usage-based, billed per active matter: from $45/mo per active matter, capped at $135/mo per matter; quiet matters (no AI activity that month) $5/mo; first matter free for its first month; unlimited users; month to month, no minimum Pricing sour
+discorev 200 noindex, nofollow
+  packs: True
+csv 200 data rows 53 verified 48 {'Bay County': True, 'Jacksonville': True, 'Allegany': True, 'Schoharie': True, 'St. Clair': False, 'Jefferson County, NY': False} noindex, nofollow
+extra /tools/justicetext/ 200 noindex, nofollow
+extra /tools/lexis-ai/ 200 noindex, nofollow
+extra /categories/ai-drafting/ 200 noindex, nofollow
+extra /categories/ediscovery/ 200 noindex, nofollow
+extra /calculator/ 200 noindex, nofollow

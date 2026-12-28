@@ -1,0 +1,16 @@
+HTTP/2 403 
+server: AkamaiGHost
+mime-version: 1.0
+content-type: text/html
+content-length: 400
+expires: Fri, 11 Dec 2026 02:32:47 GMT
+date: Fri, 11 Dec 2026 02:32:47 GMT
+set-cookie: 12160=ad; expires=Fri, 18-Dec-2026 02:32:47 GMT; path=/; domain=.att.com; secure
+server-timing: cdn-cache; desc=HIT
+server-timing: edge; dur=1
+aka-global-request-id-uxtime: 0.22933617.1796956367.2a624151
+strict-transport-security: max-age=15768000 ; preload
+set-cookie: akaalb_prod_onprem=~op=prod_onprem_alb:prod-idp-aldc2|~rv=20~m=prod-idp-aldc2:0|~os=c2e53dcabb81922a188c759e7de57e2b~id=84565d0b187c5835c8c4cb5ec75f4619; path=/; HttpOnly; Secure; SameSite=None
+link: </ai-instructions/shopping-assistant.md>; rel="service-doc", </llms.txt>; rel="describedby"; type="text/plain", </.well-known/agent-card.json>; rel="service-desc"; type="application/json"
+server-timing: ak_p; desc="1796956367045_389452578_711082321_18_17124_121_283_15";dur=1
+

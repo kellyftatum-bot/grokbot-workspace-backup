@@ -1,0 +1,71 @@
+ABOUT THIS COPY		
+Made	2026-12-02 as a copy of 'BEC wholegoods inventory'. The original file was not changed.	
+Updates	This copy does not update from the original. All Inventory, All Attachments and Counts are values taken from this copy's cleaned store tabs on 2026-12-02 and do not recalculate when store tabs are edited.	
+Store tabs	Sandy / Springville / St. George Equipment and Loose Attachments tabs were rebuilt with one column set per tab type. Every inventory row from the original is kept; only completely empty rows were left out (listed on Review). Source Row = the row number on the original tab.	
+Original layout	The original-layout store tabs are kept at the end of this file (hidden, named '... (original layout)') for reference.	
+Dates	All dates are YYYY-MM-DD. Inventory headers without a year (e.g. 'Inventoried 11/5') are read as 2026.	
+		
+EQUIPMENT TAB COLUMN MAPPING		
+Clean column	Sandy Equipment (original)	Springville / St. George Equipment (original)
+Branch	F Branch	G Location (store name)
+Location	G Location	H (unlabeled lot spot)
+Machine Model	D Machine Model	E Model
+Serial Number	E Serial Number	F Serial #
+Status / Status Group	J Status (standardized)	K Sale Status (standardized)
+Wholegood Attachments	K Wholegood Attachments	L Mounted Attachments (St. George header read '2522422')
+Salesman	H Salesman	I Salesman
+Customer / Sales Order	I Purchasing Customer	J Customer and Sale Order Number
+Notes	M Notes	N Notes
+KEY	L (unlabeled)	M KEY
+Intake Date	N Intake Date	O Date-In
+Out Date	O (unlabeled Date-Out)	P Date-Out
+PDI Done	P PDI	Q PDI'd
+Hours at Last Inventory	(none)	Springville D Hours at last Inventory; St. George (none)
+Last Inventory Check / Inventory Check History	A-C Inventoried 11/5, 11/16, 11/20	Springville A-C Date Inventoried 11/10/26, 11/19/26, 10/16/26; St. George A-D 2026-09-29, 2026-07-15, 2026-08-14, 2026-10-26
+Highlight in Source	Red / green / yellow row fill in the original	same
+Model Group	Gray model header rows	same
+Other Data (unlabeled columns)	Q-AH unlabeled checkboxes (only checked values kept)	(none)
+Original Status Text	J as entered	K as entered
+		
+LOOSE ATTACHMENT TAB COLUMN MAPPING		
+Clean column	Sandy (original)	Springville / St. George (original)
+Fits (Machine Group)	A group heading (e.g. 'K008 / U10')	A group heading
+Location	(none)	Springville A LOCATION (e.g. TENT); St. George (none)
+Attachment Part Number	D Attachments	E Attachments
+Description	E on part rows	F on part rows
+Serial / ID	E on serial lines	F on serial lines
+QTY / QOO	G QTY / F QOO	Springville G QTY; St. George H QTY / G QOO
+Salesman / Customer / Status / Notes	H / I / J / K	Springville H / I / J / K; St. George I / J / K / L
+Inventory checks	B-C Inventoried 11/13, 11/18	Springville B-D 9/17/26, 10/5/26, 11/11/26; St. George B-D 2026-07-15, 2026-08-27, 2026-11-11
+Row Type	Fits Group = machine heading; Part = part-number heading line (its serial/count lines follow); Single-Line Item = part-number line with no lines under it that carries its own QTY, check marks or sale info (the line is the item); Unit = serial/ID line; Count Line = QTY line without a serial	same
+		
+STATUS MAPPING		
+Original value	Status (clean)	Status Group
+(blank)	On Hand	On Hand
+Quoted	Quoted	On Hand
+Doc sent to Customer	Pending - Docs Sent to Customer	Pending
+Final Signature	Pending - Final Signature	Pending
+SALES ORDER	Pending - Sales Order	Pending
+Submitted to KTC	Pending - Submitted to KTC	Pending
+Waiting on Attachments	Pending - Waiting on Attachments	Pending
+Waiting Cust Docs	Pending - Waiting on Customer Docs	Pending
+Waiting on Customer Docs	Pending - Waiting on Customer Docs	Pending
+Waiting items to complete sale	Pending - Waiting on Items to Complete Sale	Pending
+SOLD	Sold	Sold
+Sold	Sold	Sold
+1 SOLD	Sold	Sold
+Sold Not delivered	Sold - Not Delivered	Sold
+(blank) with QTY 0	QTY 0 - Not On Hand	Not On Hand
+(blank, but 'SOLD' written in Salesman/Customer)	Needs Review	Review
+(a date)	Unclear - Date in Status Column	Review
+SHIPPED	Unclear - See Original Status	Review
+n x	Unclear - See Original Status	Review
+springville	Unclear - See Original Status	Review
+Trans from Sandy	Unclear - See Original Status	Review
+REC 9/4/2025	Unclear - See Original Status	Review
+		
+ROW TYPES		
+Model Group	Gray heading row for a machine family; attachments listed on it are the family's attachment part numbers	
+Unit	One machine (equipment tabs) or one serial/ID line (attachment tabs)	
+Single-Line Item	Attachment part-number line with nothing listed under it but with its own QTY, check marks or sale info; counted as one line in All Attachments and Counts	
+Incomplete Row	Row with some data but no model/serial; kept and listed on Review	

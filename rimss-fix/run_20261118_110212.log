@@ -1,0 +1,78 @@
+﻿2026-11-18 11:02:12.554 [INFO] ==== Odin RIMSS invoices start  DryRun=False MaxInvoices=0 RowSource=Auto Scheduled=False Force=False PreflightOnly=False
+2026-11-18 11:02:12.583 [INFO] Invoice date overridden: 2026-11-17
+2026-11-18 11:02:12.586 [INFO] Target invoice date: Tuesday 2026-11-17 (typed into RIMSS as 11/17/2026). Output folder: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-17
+2026-11-18 11:02:12.886 [INFO] RIMSS pid 18816: 'RIMSS.WinNetStar v8.0.0.1819     Enterprise:The Enterprise  Company:Sandy K LLC (2)  Location:Sandy (3)'
+2026-11-18 11:02:12.969 [INFO] Open RIMSS tabs: Customer Sales Report | RIMSS WinNetStar | Telephony
+2026-11-18 11:02:12.986 [INFO] Primary screen 1920x1080 (calibrated for 1920x1080 at 100% scaling). Idle for 9 s.
+2026-11-18 11:02:12.986 [INFO] RIMSS window: rect=(-8,-8)-(1928,1040) monitor=\\.\DISPLAY1 primary=True maximized=True minimized=False
+2026-11-18 11:02:13.001 [INFO] RIMSS window before run: rect=(-8,-8)-(1928,1040) monitor=\\.\DISPLAY1 primary=True maximized=True minimized=False
+2026-11-18 11:02:14.151 [INFO] Customer Sales Report is active (hwnd 460956).
+2026-11-18 11:02:14.828 [INFO] Grid already shows all needed columns (layout 'Odin' or equivalent is active) - skipping the Layouts menu.
+2026-11-18 11:02:14.997 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261118_110214_838_report_before.png
+2026-11-18 11:02:15.065 [INFO] Period is already Custom.
+2026-11-18 11:02:15.087 [INFO] Click at 202,198 From date box
+2026-11-18 11:02:15.347 [INFO] Keys: ^a select From date
+2026-11-18 11:02:15.475 [INFO] Keys: 11/17/2026 From date
+2026-11-18 11:02:15.803 [INFO] Keys: {TAB} leave date box
+2026-11-18 11:02:16.412 [INFO] From date = 11/17/2026 (verified from the control)
+2026-11-18 11:02:16.418 [INFO] Click at 327,198 To date box
+2026-11-18 11:02:16.651 [INFO] Keys: ^a select To date
+2026-11-18 11:02:16.790 [INFO] Keys: 11/17/2026 To date
+2026-11-18 11:02:17.163 [INFO] Keys: {TAB} leave date box
+2026-11-18 11:02:17.771 [INFO] To date = 11/17/2026 (verified from the control)
+2026-11-18 11:02:17.780 [INFO] Click at 431,199 Fetch
+2026-11-18 11:02:23.178 [INFO] Fetch complete.
+2026-11-18 11:02:23.883 [INFO] Reading every grid row via the report Print preview (RowSource=Auto).
+2026-11-18 11:02:23.948 [INFO] Report toolbar Print found at 80,83 (OCR band top=0 height=26).
+2026-11-18 11:02:23.953 [INFO] Click at 80,83 report Print (grid preview)
+2026-11-18 11:02:24.226 [INFO] Window appeared: 'Print Now' [WindowsForms10.Window.208.app.0.3b93019_r7_ad1] 511x149 at 704,441
+2026-11-18 11:02:24.226 [INFO] Report Print asked 'Print Now' - answering No (preview, never paper).
+2026-11-18 11:02:24.242 [INFO] Click at 1000,564 'No' button in 'Print Now'
+2026-11-18 11:02:26.148 [INFO] Window appeared: 'Customer Sales Report' [WindowsForms10.Window.8.app.0.3b93019_r7_ad1] 1936x1048 at -8,-8
+2026-11-18 11:02:26.837 [INFO] Click at 1242,97 Export To
+2026-11-18 11:02:38.161 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261118_110238_003_export_menu.png
+2026-11-18 11:02:38.177 [INFO] Keys: {ESC} close export menu
+2026-11-18 11:02:38.689 [WARN] Grid export failed: 'CSV File' not found in the Export menu.
+2026-11-18 11:02:38.888 [INFO] Screenshot saved: C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\logs\screenshots\20261118_110238_689_grid_export_failed.png
+2026-11-18 11:02:38.891 [WARN] Unwinding: closing dialogs/previews/tabs this run opened.
+2026-11-18 11:02:48.074 [INFO] Reading every grid row via Select All + copy (RowSource=Auto).
+2026-11-18 11:02:49.025 [INFO] Click at 269,901 focus a grid data cell
+2026-11-18 11:02:49.532 [INFO] Keys: ^a select all grid rows
+2026-11-18 11:02:50.161 [INFO] Keys: ^c copy grid rows to clipboard
+2026-11-18 11:02:51.005 [INFO] Grid clipboard: 1 rows
+2026-11-18 11:02:51.059 [INFO] Rows read: 1 via clipboard (saved to C:\Users\Kelly\OneDrive\Grok Bot\Invoices\_automation\work\rows_2026-11-17.csv; copy C:\Users\Kelly\OneDrive\Grok Bot\Invoices\2026-11-17\rows_2026-11-17.csv)
+2026-11-18 11:02:51.873 [WARN] Cross-check: adding row 1050878 (Sandy, Invoice, 'ARROW ROCK Ato STONE') that the page reads missed.
+2026-11-18 11:02:51.873 [WARN] Cross-check: adding row 1050885 (Sandy, Invoice, 'SAMARA COMPANY, LLC') that the page reads missed.
+2026-11-18 11:02:51.873 [WARN] Cross-check: adding row 1050882 (Sandy, Invoice, 'THRIVE LANDSCAPE') that the page reads missed.
+2026-11-18 11:02:51.873 [WARN] Cross-check: adding row 1050876 (Sandy, Invoice, 'MATRIXX EXCAVATION') that the page reads missed.
+2026-11-18 11:02:51.873 [WARN] Cross-check: adding row 1050898 (Sandy, Invoice, 'BROE GRASTEIT') that the page reads missed.
+2026-11-18 11:02:51.873 [WARN] Cross-check: adding row 1050887 (Sandy, Invoice, 'VLADIMIR SCHWARTSMAN') that the page reads missed.
+2026-11-18 11:02:51.873 [WARN] Cross-check: adding row 1050892 (Sandy, Invoice, 'JONATHAN BILL') that the page reads missed.
+2026-11-18 11:02:51.889 [WARN] Cross-check: adding row 1050893 (Sandy, Invoice, 'JONATHAN BILL') that the page reads missed.
+2026-11-18 11:02:51.889 [WARN] Cross-check: adding row 1050895 (Sandy, Invoice, 'ARCADIA BUILDERS') that the page reads missed.
+2026-11-18 11:02:51.889 [WARN] Cross-check: adding row 1050889 (Sandy, Invoice, 'Pinnade Landscape and Maintenance') that the page reads missed.
+2026-11-18 11:02:51.889 [WARN] Cross-check: adding row 1050897 (Sandy, Invoice, 'Pinnade Landscape and Maintenance') that the page reads missed.
+2026-11-18 11:02:51.889 [WARN] Cross-check: adding row 1050881 (Sandy, Invoice, 'Petrolan Instalation Spedahsts') that the page reads missed.
+2026-11-18 11:02:51.889 [WARN] Cross-check: adding row 1050891 (Sandy, Invoice, 'ADAIRS LANDSCAPE & MAINTENANCE CORP.') that the page reads missed.
+2026-11-18 11:02:51.889 [WARN] Cross-check: adding row 1050880 (Sandy, Invoice, 'GAILEY PLI-rv1BING LLC') that the page reads missed.
+2026-11-18 11:02:51.889 [WARN] Cross-check: adding row 1050896 (Sandy, Invoice, 'GARRY JOHNSON') that the page reads missed.
+2026-11-18 11:02:51.905 [WARN] Cross-check: adding row 1050890 (Sandy, Invoice, 'LEVIS, JIM') that the page reads missed.
+2026-11-18 11:02:51.905 [WARN] Cross-check: adding row 1050883 (Sandy, Invoice, 'MELLCO LANDSCAPING') that the page reads missed.
+2026-11-18 11:02:51.905 [WARN] Cross-check: adding row 1050877 (Sandy, Invoice, 'PEAK JCB') that the page reads missed.
+2026-11-18 11:02:51.905 [WARN] Cross-check: adding row 1050874 (Sandy, Invoice, 'PRIMARY CHILDRENS HOSPITAL') that the page reads missed.
+2026-11-18 11:02:51.905 [WARN] Cross-check: adding row 1050884 (Sandy, Invoice, 'VIEW LANDSCAPE') that the page reads missed.
+2026-11-18 11:02:51.905 [WARN] Cross-check: adding row 2008373 (Springville, Invoice, 'HEDGEHOG ELECTRIC') that the page reads missed.
+2026-11-18 11:02:51.921 [WARN] Cross-check: adding row 2008369 (Springvile, Invoice, 'AF LANDSCAPE ( ADAM FREDRICO )') that the page reads missed.
+2026-11-18 11:02:51.921 [WARN] Cross-check: adding row 2008372 (Springville, Invoice, 'WALLS MOBILE REPAIR') that the page reads missed.
+2026-11-18 11:02:51.921 [WARN] Cross-check: adding row 2008371 (Springville, Invoice, 'TOIANOLA FRAMERS') that the page reads missed.
+2026-11-18 11:02:51.921 [WARN] Cross-check: adding row 3001765 (St George, Invoice, 'A SORENSEN PLI-rv1BING') that the page reads missed.
+2026-11-18 11:02:51.921 [WARN] Cross-check: adding row 3001762 (St George, Invoice, 'HENRIE EXCAVATION') that the page reads missed.
+2026-11-18 11:02:51.921 [WARN] Cross-check: adding row 3001763 (St George, Invoice, 'BONEVILLE EQUIPMENT SHOP') that the page reads missed.
+2026-11-18 11:02:51.936 [INFO] Cross-check OK (28 visible invoice numbers all in the list).
+2026-11-18 11:02:51.952 [INFO] 0 Sandy on-account rows for 11/17/2026 (28 other rows ignored: other stores, paid at the counter, zero/negative).
+2026-11-18 11:02:51.984 [INFO] Invoices to process now: 0
+2026-11-18 11:02:52.658 [INFO] Customer Sales Report is active (hwnd 460956).
+2026-11-18 11:02:53.406 [INFO] Click at 269,331 Invoice # auto-filter cell (clear)
+2026-11-18 11:02:53.648 [INFO] Keys: ^a select filter text
+2026-11-18 11:02:53.774 [INFO] Keys: {DEL}{ENTER} clear invoice filter
+2026-11-18 11:02:53.908 [INFO] ==== DONE (Success): 0 invoice(s) exported, 0 skipped, 0 error(s) for Tue 11/17.

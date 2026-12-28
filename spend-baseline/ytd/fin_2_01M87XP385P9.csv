@@ -1,0 +1,3 @@
+id,liability_id,date,amount,direction,currency,name,merchant_name,description,pending,category
+16a2cd7d-ec28-40e9-a205-8d75c8c37bfb,3fab00cf-ff35-43d9-90fc-947128d942f2,2026-10-30,-286.7900,out,USD,Card purchase WM SUPERCENTER #3568 WEST VALLEY C UT 10-29-2026,Walmart,,false,"{""primary"":""GENERAL_MERCHANDISE"",""version"":""v2"",""detailed"":""GENERAL_MERCHANDISE_SUPERSTORES"",""confidence_level"":""VERY_HIGH""}"
+fe91e8ed-3d8d-4717-a901-780a28d27a11,3fab00cf-ff35-43d9-90fc-947128d942f2,2026-10-26,-73.4800,out,USD,Walmart,Walmart,,false,"{""primary"":""GENERAL_MERCHANDISE"",""version"":""v2"",""detailed"":""GENERAL_MERCHANDISE_SUPERSTORES"",""confidence_level"":""VERY_HIGH""}"

@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><title>
+	Security Verification
+</title><meta name="robots" content="noindex" />
+<meta charset="utf-8">
+<meta http-equiv="Content-Language" content="en_US">
+<meta http-equiv="Pragma" content="no-cache">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="/favicon.ico" as="image" fetchpriority="low">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="stylesheet" href="/styles/site-2019.min.css?ver=382024" fetchpriority="high">
+
+<link rel="preload" href="/styles/process.css?v=639316389762295367" as="style">
+<link rel="stylesheet" href="/styles/process.css?v=639316389762295367" media="print" onload="this.media='all'">
+
+<script src="/js/preload.js" defer></script>
+
+    <style>
+        #slideCaptchaRange {
+            height: 36px;
+            background: transparent;
+            -webkit-appearance: none;
+        }
+
+        #slideCaptchaRange::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 30px;
+            height: 30px;
+            background: #ff260d;
+            border: 2px solid #ffffff;
+            border-radius: 50%;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, .35);
+            margin-top: -10px;
+        }
+
+        #slideCaptchaRange::-moz-range-thumb {
+            width: 30px;
+            height: 30px;
+            background: #ff260d;
+            border: 2px solid #ffffff;
+            border-radius: 50%;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, .35);
+        }
+
+        #slideCaptchaRange::-webkit-slider-runnable-track {
+            height: 10px;
+            background: #dee2e6;
+            border-radius: 5px;
+        }
+
+        #slideCaptchaRange::-moz-range-track {
+            height: 10px;
+            background: #dee2e6;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <form method="post" action="./norobots.aspx?a=639316389761065346&amp;src=%2fut%2fwest-jordan%2fplumbers" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="eQazxixAov8fjD6l6DmxlTHephuT9rKY6ItxoNI1T6BKfQK1kP/5LuAIcJtYmQkJFSuOlOZCcr0vdBc3ElhWpcAK/aKUfrc1xsCXIdcTE5PWBe65O49c6cpM6RugF3sq" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="3551C6F5" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="J3uUDNGOJRJW7ifR9nILB9BZ/9kTD9VoFNvJajCt4n2x2Ybf2YX5RmOTqjneRVR35b2/9AaWKWY2wMtkB7PaaiEOMwnA8LxIeQfksgkVIb517tTu6XLIBBUW+C86OLLI" />
+</div>
+        <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
+            <input type="text" id="captcha_verification_code" name="captcha_verification_code" value="" tabindex="-1" autocomplete="off" />
+            <button type="submit" name="captcha_verify_button" value="1" tabindex="-1"></button>
+            <a href="/norobots.aspx?captcha_continue=1" tabindex="-1" rel="nofollow">Continue</a>
+        </div>
+        <main class="container bg-white py-5">
+            <section aria-labelledby="verificationTitle">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-sm-10 col-md-7 col-lg-5 text-center">
+                        <div id="divLogoSpin" class="text-danger mb-3">
+                            <img src="/images/brand/showmelocal/showmelocal-logo-mark-primary-128.png" alt="" width="56" height="56" />
+                            <div id="iSpinner" class="spinner-border text-danger mt-3" role="status" aria-hidden="true"></div>
+                        </div>
+
+                        <h1 id="verificationTitle" class="h4 mb-2">Complete this quick check</h1>
+                        <p class="text-muted mb-4">This protects ShowMeLocal from automated traffic</p>
+
+                        <div id="divInfo" class="text-muted mb-4" aria-live="polite">
+                            <div>
+                                <span class="spinner-border spinner-border-sm mr-2" role="status" aria-hidden="true"></span>
+                                Checking your browser...
+                            </div>
+                            <div class="progress mt-3 mx-auto" style="height:3px;max-width:180px;">
+                                <div class="progress-bar progress-bar-striped progress-bar-animated bg-danger" style="width:100%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex justify-content-center">
+                            <canvas id="captchaCanvas" width="300" height="200" class="rounded bg-light border hidden" style="max-width:100%;height:auto;touch-action:none;"></canvas>
+                            <div id="slideCaptchaPanel" class="hidden text-center w-100" style="max-width:300px;user-select:none;-webkit-user-select:none;">
+                                <canvas id="slideCaptchaCanvas" width="300" height="160" class="rounded bg-light border" style="width:100%;height:auto;touch-action:none;"></canvas>
+                                <input id="slideCaptchaRange" type="range" min="0" max="266" value="0" class="form-control-range mt-3" />
+                            </div>
+                            <div id="divCaptcha2" class="hidden">
+                                <div id="turnstileWidget" class="d-inline-block"></div>
+                                <input type="hidden" id="turnstileToken" name="turnstileToken" value="" />
+                                <div class="mt-3 d-none">
+                                    <input type="submit" name="cmdGO" value="Continue" id="cmdGO" class="btn btn-lg btn-primary" />
+                                </div>
+                                <div class="mt-3 text-danger font-weight-bold">
+                                    <span id="lblMessages"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <div class="text-center text-sm text-muted mt-3">Copyright © 2026 SHOWMELOCAL Inc - All Rights Reserved</div>
+    </form>
+    <a href="/all-premium-listings" class="hidden" rel="nofollow"></a>    
+    
+    <script src="/js/process.js?v=639316389762295367"></script>
+    
+     <script src='/js/fp.js'></script>      
+   
+
+    
+        <script>
+            const v_btn = 'cmdGO';
+            const v_mdt = 'False';
+            const v_src = '%2fut%2fwest-jordan%2fplumbers';
+            const v_clean = '0';
+            const cheapCaptchaProvider = 'slide';
+            const requireFinalCaptcha = 'true' === 'true';
+            const browserCheckDelayEnabled = 'true' === 'true';
+            const browserCheckDelayMs = 3000;
+            let turnstileLoadLogged = false;
+            let turnstileSubmitting = false;
+            let checaptchaSolved = false;
+            let clickyLoadedAfterCheapCaptcha = false;
+            function submitPaidCaptcha(token) {
+                if (turnstileSubmitting || !token) return;
+                turnstileSubmitting = true;
+                document.getElementById('turnstileToken').value = token;
+                document.getElementById(v_btn).click();
+            }
+
+            function logTurnstileLoad() {
+                if (turnstileLoadLogged) return;
+                turnstileLoadLogged = true;
+                fetch('/functions/log-recaptcha-load.aspx', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: 'v=turnstile'
+                        + '&src=' + encodeURIComponent(v_src)
+                        + '&url=' + encodeURIComponent(window.location.href)
+                        + '&ref=' + encodeURIComponent(document.referrer || '')
+                        + '&che=' + (checaptchaSolved ? '1' : '0')
+                        + '&clean=' + encodeURIComponent(v_clean)
+                }).catch(function () { });
+            }
+
+            function loadClickyAfterCheapCaptcha() {
+                if (clickyLoadedAfterCheapCaptcha) return;
+                clickyLoadedAfterCheapCaptcha = true;
+
+                var script = document.createElement('script');
+                script.src = '//static.getclicky.com/101378034.js';
+                script.type = 'text/javascript';
+                script.async = true;
+                document.head.appendChild(script);
+            }
+
+            function loadTurnstile() {
+                logTurnstileLoad();
+                document.getElementById('iSpinner').className = "invisible"
+                document.getElementById('divCaptcha2').className = ""
+                document.getElementById('captchaCanvas').className = "hidden"
+                document.getElementById('slideCaptchaPanel').className = "hidden text-center"
+                document.getElementById('divInfo').innerHTML = "Complete the verification below to continue"
+                var script = document.createElement('script');
+                script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?onload=renderTurnstile&render=explicit';
+                script.async = true;
+                script.defer = true;
+                document.head.appendChild(script);
+            }
+
+            function renderTurnstile() {
+                turnstile.render('#turnstileWidget', {
+                    sitekey: '0x4AAAAAAD1CjF77rUt_HTKf',
+                    callback: submitPaidCaptcha,
+                    retry: 'never'
+                });
+            }
+
+            function showTurnstileFailure() {
+                document.getElementById('iSpinner').className = "invisible"
+                document.getElementById('divCaptcha2').className = ""
+                document.getElementById('divInfo').innerHTML = "Verification failed. Refresh this page to try again"
+            }
+
+
+            const canvas = document.getElementById('captchaCanvas');
+            const ctx = canvas.getContext('2d');
+            const radius = 10;
+            const slidePanel = document.getElementById('slideCaptchaPanel');
+            const slideCanvas = document.getElementById('slideCaptchaCanvas');
+            const slideCtx = slideCanvas.getContext('2d');
+            const slideRange = document.getElementById('slideCaptchaRange');
+            let slideCaptcha = null;
+            let slideBaseImage = null;
+            let slidePieceImage = new Image();
+            let slideStartedAt = 0;
+            let slideMoves = 0;
+            let slideVerifying = false;
+            slidePieceImage.src = '/images/brand/showmelocal/showmelocal-logo-mark-white-bg-128.png';
+            slidePieceImage.onload = drawSlideCaptcha;
+
+            function drawDot(x, y) {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                ctx.beginPath();
+                ctx.fillStyle = 'red';
+                ctx.arc(x, y, radius, 0, Math.PI * 2, true);
+                ctx.fill();
+            }
+
+            function loadChecaptcha() {
+                loadCheapCaptcha();
+            }
+
+            function loadDotChecaptcha() {
+                fetch('/functions/get-checaptcha.aspx?v=1')
+                    .then(response => response.json())
+                    .then(data => {
+                        document.getElementById('iSpinner').className = "invisible"
+                        document.getElementById('divCaptcha2').className = "hidden"
+                        slidePanel.className = "hidden text-center"
+                        document.getElementById('captchaCanvas').className = "rounded bg-light border"
+                        document.getElementById('captchaCanvas').style.cursor = "pointer"
+                        document.getElementById('divInfo').innerHTML = "Select the moving dot to continue"
+
+                        drawDot(data.X, data.Y);
+                        console.log(`Clicks needed to complete CAPTCHA: ${data.ClicksNeeded}`);
+                    });
+            }
+
+            function loadCheapCaptcha() {
+                if (cheapCaptchaProvider === 'dot') {
+                    loadDotChecaptcha();
+                } else {
+                    loadSlideCaptcha();
+                }
+            }
+
+            function completeCheapCaptcha(data) {
+                checaptchaSolved = true;
+                loadClickyAfterCheapCaptcha();
+                if (data.requiresFinalCaptcha || requireFinalCaptcha) {
+                    document.getElementById('divInfo').innerHTML = 'Initial check complete Loading final verification';
+                    loadTurnstile();
+                } else {
+                    document.getElementById('divInfo').innerHTML = 'Verification complete';
+                    window.location.href = data.redirectUrl || '/';
+                }
+            }
+
+            function loadSlideCaptcha() {
+                fetch('/functions/get-slidecaptcha.aspx?v=1')
+                    .then(response => response.json())
+                    .then(data => {
+                        slideCaptcha = data;
+                        slideBaseImage = new Image();
+                        slideStartedAt = Date.now();
+                        slideMoves = 0;
+                        slideVerifying = false;
+                        slideRange.min = 0;
+                        slideRange.max = data.Width - data.PieceSize;
+                        slideRange.value = data.StartX;
+                        document.getElementById('iSpinner').className = "invisible";
+                        document.getElementById('divCaptcha2').className = "hidden";
+                        document.getElementById('captchaCanvas').className = "hidden";
+                        slidePanel.className = "text-center";
+                        slideCanvas.style.cursor = "pointer";
+                        document.getElementById('divInfo').innerHTML = "Slide the white pin into the empty space";
+                        slideBaseImage.onload = drawSlideCaptcha;
+                        slideBaseImage.src = data.ImageUrl;
+                    });
+            }
+
+            function drawSlideCaptcha() {
+                if (!slideCaptcha || !slideBaseImage) return;
+                const x = parseInt(slideRange.value, 10);
+                const y = slideCaptcha.PieceY;
+                const size = slideCaptcha.PieceSize;
+                const rotation = parseFloat(slideCaptcha.Rotation || 0);
+                slideCtx.clearRect(0, 0, slideCanvas.width, slideCanvas.height);
+                slideCtx.drawImage(slideBaseImage, 0, 0, slideCanvas.width, slideCanvas.height);
+                drawTransparentSlideBrandMark(slideCtx, x, y, size, rotation);
+            }
+
+            function drawTransparentSlideBrandMark(context, x, y, size, rotation) {
+                const scale = size / 1024;
+                context.save();
+                context.translate(x, y);
+                context.scale(scale, scale);
+                context.translate(512, 512);
+                context.rotate(rotation * Math.PI / 180);
+                context.scale(1.08, 1.08);
+                context.translate(-512, -512);
+                context.fillStyle = '#ffffff';
+                context.beginPath();
+                context.moveTo(512, 227);
+                context.bezierCurveTo(404, 227, 316, 315, 316, 423);
+                context.bezierCurveTo(316, 470, 333, 510, 356, 549);
+                context.lineTo(488, 778);
+                context.bezierCurveTo(499, 798, 525, 798, 536, 778);
+                context.lineTo(668, 549);
+                context.bezierCurveTo(691, 510, 708, 470, 708, 423);
+                context.bezierCurveTo(708, 315, 620, 227, 512, 227);
+                context.closePath();
+                context.fill();
+                context.fillStyle = '#ff260d';
+                context.beginPath();
+                context.arc(512, 423, 140, 0, Math.PI * 2, true);
+                context.fill();
+                context.fillStyle = '#ffffff';
+                context.beginPath();
+                context.arc(512, 423, 92, 0, Math.PI * 2, true);
+                context.fill();
+                context.fillStyle = '#ff260d';
+                context.beginPath();
+                context.arc(512, 423, 50, 0, Math.PI * 2, true);
+                context.fill();
+                context.restore();
+            }
+
+            function verifySlideCaptcha() {
+                if (!slideCaptcha || slideVerifying) return;
+                slideVerifying = true;
+                const elapsed = Date.now() - slideStartedAt;
+                fetch('/functions/set-slidecaptcha.aspx?v=1', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: 'x=' + encodeURIComponent(slideRange.value)
+                        + '&n=' + encodeURIComponent(slideCaptcha.Nonce)
+                        + '&elapsed=' + encodeURIComponent(elapsed)
+                        + '&moves=' + encodeURIComponent(slideMoves)
+                })
+                    .then(response => response.json())
+                    .then(data => {
+                        slideVerifying = false;
+                        if (data.isValid) {
+                            completeCheapCaptcha(data);
+                        } else {
+                            document.getElementById('divInfo').innerHTML = 'Try again with the new image';
+                            setTimeout(loadSlideCaptcha, 450);
+                        }
+                    })
+                    .catch(function () {
+                        slideVerifying = false;
+                        document.getElementById('divInfo').innerHTML = 'Cannot validate Try again';
+                        setTimeout(loadSlideCaptcha, 450);
+                    });
+            }
+
+            slideRange.addEventListener('input', function () {
+                slideMoves += 1;
+                drawSlideCaptcha();
+            });
+
+            slideRange.addEventListener('change', verifySlideCaptcha);
+            slideCanvas.addEventListener('touchmove', function (event) {
+                event.preventDefault();
+            }, { passive: false });
+
+            canvas.addEventListener('click', function (event) {
+                const rect = canvas.getBoundingClientRect();
+                const x = event.clientX - rect.left;
+                const y = event.clientY - rect.top;
+                fetch('/functions/set-checaptcha.aspx?v=1', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: `x=${x}&y=${y}`
+                })
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.isValid) {
+                            if (data.isCompleted) {
+                                completeCheapCaptcha(data);
+                            } else {
+                                document.getElementById('divInfo').innerHTML = 'Continue selecting the moving dot';
+                                drawDot(data.nextX, data.nextY);
+                            }
+                        } else {
+                            document.getElementById('divInfo').innerHTML = 'That selection missed the dot Try again';
+                        }
+                    });
+            });
+
+            function startVerificationCheck() {
+                loadTurnstile()
+            }
+
+            if (browserCheckDelayEnabled) {
+                setTimeout(startVerificationCheck, browserCheckDelayMs);
+            } else {
+                startVerificationCheck();
+            }
+        </script>
+      
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T3FW1KHJNV"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-T3FW1KHJNV');
+</script>
+    
+</body>
+</html>
