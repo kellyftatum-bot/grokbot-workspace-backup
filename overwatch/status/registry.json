@@ -1,0 +1,2051 @@
+{
+  "directories": {
+    ".audvenv": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 785559165,
+      "files": 6653,
+      "latest_modified": "2026-12-18T13:39:16-07:00",
+      "nested_git_repos": []
+    },
+    ".playwright-mcp": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 3167111,
+      "files": 80,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    ".venv-art": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 10801659,
+      "files": 460,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    ".venv-cv": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 230224226,
+      "files": 1472,
+      "latest_modified": "2026-12-18T13:39:14-07:00",
+      "nested_git_repos": []
+    },
+    ".venv-rembg": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 660400490,
+      "files": 5913,
+      "latest_modified": "2026-12-18T13:39:12-07:00",
+      "nested_git_repos": []
+    },
+    "CleanSlate": {
+      "backup_bytes": 2556027,
+      "backup_files": 7,
+      "bytes": 2556027,
+      "files": 7,
+      "latest_modified": "2026-12-18T13:35:43-07:00",
+      "nested_git_repos": []
+    },
+    "abbey-ad": {
+      "backup_bytes": 3907,
+      "backup_files": 1,
+      "bytes": 82047667,
+      "files": 187,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "adam-ad": {
+      "backup_bytes": 3897,
+      "backup_files": 1,
+      "bytes": 134252659,
+      "files": 187,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "ai-compare": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 1195626,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:35:02-07:00",
+      "nested_git_repos": []
+    },
+    "ai-jobs": {
+      "backup_bytes": 16064214,
+      "backup_files": 23,
+      "bytes": 19479682,
+      "files": 44,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "alex-briefing": {
+      "backup_bytes": 6269923,
+      "backup_files": 4,
+      "bytes": 6498625,
+      "files": 6,
+      "latest_modified": "2026-12-18T13:35:34-07:00",
+      "nested_git_repos": []
+    },
+    "alex-coat": {
+      "backup_bytes": 3880476,
+      "backup_files": 165,
+      "bytes": 26926479,
+      "files": 190,
+      "latest_modified": "2026-12-22T09:11:38-07:00",
+      "nested_git_repos": []
+    },
+    "alex-mma": {
+      "backup_bytes": 31300,
+      "backup_files": 3,
+      "bytes": 241106065,
+      "files": 187,
+      "latest_modified": "2026-12-18T13:38:28-07:00",
+      "nested_git_repos": []
+    },
+    "alex-tracker": {
+      "backup_bytes": 18613,
+      "backup_files": 1,
+      "bytes": 298325,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:35:43-07:00",
+      "nested_git_repos": []
+    },
+    "alexa-relay": {
+      "backup_bytes": 36351,
+      "backup_files": 9,
+      "bytes": 36351,
+      "files": 9,
+      "latest_modified": "2026-12-18T13:35:43-07:00",
+      "nested_git_repos": []
+    },
+    "amazon-camper-cover": {
+      "backup_bytes": 376404,
+      "backup_files": 9,
+      "bytes": 244024870,
+      "files": 20,
+      "latest_modified": "2026-12-18T13:38:14-07:00",
+      "nested_git_repos": []
+    },
+    "amazon-tablet": {
+      "backup_bytes": 37450,
+      "backup_files": 1,
+      "bytes": 226967279,
+      "files": 7,
+      "latest_modified": "2026-12-18T13:38:26-07:00",
+      "nested_git_repos": []
+    },
+    "amazon_disputes": {
+      "backup_bytes": 9306787,
+      "backup_files": 46,
+      "bytes": 9708351,
+      "files": 50,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "amazon_order_114-8106360-4145802": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 17424001,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:36:11-07:00",
+      "nested_git_repos": []
+    },
+    "andy-ad": {
+      "backup_bytes": 3942,
+      "backup_files": 2,
+      "bytes": 74537118,
+      "files": 189,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "att-chargeback-rebuttal": {
+      "backup_bytes": 14750276,
+      "backup_files": 11,
+      "bytes": 54304957,
+      "files": 71,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "att-contract-search": {
+      "backup_bytes": 1763940,
+      "backup_files": 17,
+      "bytes": 2408654,
+      "files": 18,
+      "latest_modified": "2026-12-18T13:35:36-07:00",
+      "nested_git_repos": []
+    },
+    "att-dispute": {
+      "backup_bytes": 237788,
+      "backup_files": 14,
+      "bytes": 16116037,
+      "files": 24,
+      "latest_modified": "2026-12-18T13:36:15-07:00",
+      "nested_git_repos": []
+    },
+    "att-refund-video": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 125678984,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:38:42-07:00",
+      "nested_git_repos": []
+    },
+    "att_dispute_packet": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 34839174,
+      "files": 16,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "att_standing": {
+      "backup_bytes": 377324,
+      "backup_files": 26,
+      "bytes": 459183,
+      "files": 28,
+      "latest_modified": "2026-12-18T13:35:44-07:00",
+      "nested_git_repos": []
+    },
+    "attachments": {
+      "backup_bytes": 53954,
+      "backup_files": 1,
+      "bytes": 53954,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:35:02-07:00",
+      "nested_git_repos": []
+    },
+    "avatar": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 525924,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:35:49-07:00",
+      "nested_git_repos": []
+    },
+    "backups": {
+      "backup_bytes": 2773524,
+      "backup_files": 84,
+      "bytes": 121201683,
+      "files": 313,
+      "latest_modified": "2026-12-18T13:36:10-07:00",
+      "nested_git_repos": []
+    },
+    "barry-research": {
+      "backup_bytes": 23832,
+      "backup_files": 1,
+      "bytes": 23832,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:33:30-07:00",
+      "nested_git_repos": []
+    },
+    "bday": {
+      "backup_bytes": 179074,
+      "backup_files": 14,
+      "bytes": 1787720,
+      "files": 23,
+      "latest_modified": "2026-12-18T13:35:45-07:00",
+      "nested_git_repos": []
+    },
+    "beauty": {
+      "backup_bytes": 602714,
+      "backup_files": 3,
+      "bytes": 602714,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:35:44-07:00",
+      "nested_git_repos": []
+    },
+    "bec": {
+      "backup_bytes": 2653279,
+      "backup_files": 64,
+      "bytes": 22412736,
+      "files": 72,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "bec-ai-policy-prep": {
+      "backup_bytes": 19203,
+      "backup_files": 1,
+      "bytes": 19203,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:34:39-07:00",
+      "nested_git_repos": []
+    },
+    "bec-contact-card": {
+      "backup_bytes": 81410,
+      "backup_files": 6,
+      "bytes": 1660857,
+      "files": 12,
+      "latest_modified": "2026-12-24T08:01:29-07:00",
+      "nested_git_repos": []
+    },
+    "bec-deck": {
+      "backup_bytes": 6992713,
+      "backup_files": 66,
+      "bytes": 14710760,
+      "files": 136,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "bec-policy-2026": {
+      "backup_bytes": 911403,
+      "backup_files": 3,
+      "bytes": 911403,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:35:42-07:00",
+      "nested_git_repos": []
+    },
+    "bec-review-2026-12-03": {
+      "backup_bytes": 232246,
+      "backup_files": 5,
+      "bytes": 5273818,
+      "files": 28,
+      "latest_modified": "2026-12-18T13:35:42-07:00",
+      "nested_git_repos": []
+    },
+    "bec_handbook_review": {
+      "backup_bytes": 2833310,
+      "backup_files": 39,
+      "bytes": 3094199,
+      "files": 87,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "bids": {
+      "backup_bytes": 57564,
+      "backup_files": 8,
+      "bytes": 57564,
+      "files": 8,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "bills": {
+      "backup_bytes": 2741835,
+      "backup_files": 53,
+      "bytes": 121650349,
+      "files": 108,
+      "latest_modified": "2026-12-18T13:38:58-07:00",
+      "nested_git_repos": []
+    },
+    "birthday-song": {
+      "backup_bytes": 2463,
+      "backup_files": 1,
+      "bytes": 16700193,
+      "files": 7,
+      "latest_modified": "2026-12-18T13:35:36-07:00",
+      "nested_git_repos": []
+    },
+    "blame-it-on-cody": {
+      "backup_bytes": 15355854,
+      "backup_files": 40,
+      "bytes": 78624729,
+      "files": 111,
+      "latest_modified": "2026-12-18T13:36:10-07:00",
+      "nested_git_repos": []
+    },
+    "bnw": {
+      "backup_bytes": 209035,
+      "backup_files": 2,
+      "bytes": 209035,
+      "files": 2,
+      "latest_modified": "2026-12-18T13:33:53-07:00",
+      "nested_git_repos": []
+    },
+    "bot-audit-dec17": {
+      "backup_bytes": 56176,
+      "backup_files": 2,
+      "bytes": 56176,
+      "files": 2,
+      "latest_modified": "2026-12-18T13:34:55-07:00",
+      "nested_git_repos": []
+    },
+    "brand-deals": {
+      "backup_bytes": 5084,
+      "backup_files": 1,
+      "bytes": 5084,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:35:26-07:00",
+      "nested_git_repos": []
+    },
+    "brands": {
+      "backup_bytes": 47934,
+      "backup_files": 4,
+      "bytes": 5219136,
+      "files": 15,
+      "latest_modified": "2026-12-18T13:35:27-07:00",
+      "nested_git_repos": []
+    },
+    "briefing-scratch": {
+      "backup_bytes": 709376,
+      "backup_files": 50,
+      "bytes": 709788,
+      "files": 51,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "briefs": {
+      "backup_bytes": 114025,
+      "backup_files": 5,
+      "bytes": 66904434,
+      "files": 7,
+      "latest_modified": "2026-12-18T13:36:02-07:00",
+      "nested_git_repos": []
+    },
+    "browser-pdfs": {
+      "backup_bytes": 2068088,
+      "backup_files": 1,
+      "bytes": 2068088,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:34:08-07:00",
+      "nested_git_repos": []
+    },
+    "builder-test": {
+      "backup_bytes": 5371727,
+      "backup_files": 18,
+      "bytes": 5371727,
+      "files": 18,
+      "latest_modified": "2026-12-18T13:35:43-07:00",
+      "nested_git_repos": []
+    },
+    "bulletin": {
+      "backup_bytes": 13575021,
+      "backup_files": 4,
+      "bytes": 26861314,
+      "files": 42,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "carr-check": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 1804968,
+      "files": 4,
+      "latest_modified": "2026-12-18T13:35:44-07:00",
+      "nested_git_repos": []
+    },
+    "cart_cmp": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 3546426,
+      "files": 17,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "cart_cmp2": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 193901,
+      "files": 2,
+      "latest_modified": "2026-12-18T13:35:01-07:00",
+      "nested_git_repos": []
+    },
+    "changelog-watch": {
+      "backup_bytes": 122623,
+      "backup_files": 3,
+      "bytes": 122623,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:35:34-07:00",
+      "nested_git_repos": []
+    },
+    "characters": {
+      "backup_bytes": 15705,
+      "backup_files": 3,
+      "bytes": 21893808,
+      "files": 36,
+      "latest_modified": "2026-12-18T13:35:45-07:00",
+      "nested_git_repos": []
+    },
+    "checklist": {
+      "backup_bytes": 36945,
+      "backup_files": 3,
+      "bytes": 36945,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:35:20-07:00",
+      "nested_git_repos": []
+    },
+    "chris-ad": {
+      "backup_bytes": 3928,
+      "backup_files": 1,
+      "bytes": 101355365,
+      "files": 188,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "clonidine": {
+      "backup_bytes": 2454,
+      "backup_files": 1,
+      "bytes": 747820151,
+      "files": 316,
+      "latest_modified": "2026-12-18T13:36:04-07:00",
+      "nested_git_repos": []
+    },
+    "cody-book-2": {
+      "backup_bytes": 10815367,
+      "backup_files": 36,
+      "bytes": 48913922,
+      "files": 79,
+      "latest_modified": "2026-12-18T13:35:43-07:00",
+      "nested_git_repos": []
+    },
+    "cody-book-3": {
+      "backup_bytes": 21743315,
+      "backup_files": 213,
+      "bytes": 104156599,
+      "files": 322,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "cody-book-4": {
+      "backup_bytes": 8557257,
+      "backup_files": 47,
+      "bytes": 50547753,
+      "files": 92,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "comfrt": {
+      "backup_bytes": 29493354,
+      "backup_files": 232,
+      "bytes": 683228948,
+      "files": 697,
+      "latest_modified": "2026-12-18T13:37:48-07:00",
+      "nested_git_repos": []
+    },
+    "comfrt-evidence": {
+      "backup_bytes": 1277715,
+      "backup_files": 15,
+      "bytes": 97285937,
+      "files": 115,
+      "latest_modified": "2026-12-18T13:36:23-07:00",
+      "nested_git_repos": []
+    },
+    "compare-2026-12-23": {
+      "backup_bytes": 3425995,
+      "backup_files": 35,
+      "bytes": 15652574,
+      "files": 90,
+      "latest_modified": "2026-12-23T10:07:16-07:00",
+      "nested_git_repos": []
+    },
+    "consent": {
+      "backup_bytes": 166701,
+      "backup_files": 5,
+      "bytes": 458319,
+      "files": 7,
+      "latest_modified": "2026-12-18T13:35:01-07:00",
+      "nested_git_repos": []
+    },
+    "contacts": {
+      "backup_bytes": 56486,
+      "backup_files": 4,
+      "bytes": 56486,
+      "files": 4,
+      "latest_modified": "2026-12-18T13:34:25-07:00",
+      "nested_git_repos": []
+    },
+    "cornhole-pricing": {
+      "backup_bytes": 1416,
+      "backup_files": 2,
+      "bytes": 829352,
+      "files": 4,
+      "latest_modified": "2026-12-18T13:35:09-07:00",
+      "nested_git_repos": []
+    },
+    "cory-ad": {
+      "backup_bytes": 3929,
+      "backup_files": 1,
+      "bytes": 111991675,
+      "files": 187,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "cz1005": {
+      "backup_bytes": 1395917,
+      "backup_files": 33,
+      "bytes": 1395917,
+      "files": 33,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "cz1023": {
+      "backup_bytes": 409116,
+      "backup_files": 41,
+      "bytes": 409116,
+      "files": 41,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "cz1030": {
+      "backup_bytes": 52355,
+      "backup_files": 16,
+      "bytes": 105584,
+      "files": 23,
+      "latest_modified": "2026-12-18T13:35:44-07:00",
+      "nested_git_repos": []
+    },
+    "cz1106": {
+      "backup_bytes": 1527812,
+      "backup_files": 72,
+      "bytes": 1864958,
+      "files": 81,
+      "latest_modified": "2026-12-18T13:35:49-07:00",
+      "nested_git_repos": []
+    },
+    "cz1113": {
+      "backup_bytes": 1664724,
+      "backup_files": 80,
+      "bytes": 7702752,
+      "files": 84,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "dave-ad": {
+      "backup_bytes": 3944,
+      "backup_files": 2,
+      "bytes": 69045954,
+      "files": 190,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "dec-rest-menu": {
+      "backup_bytes": 3399,
+      "backup_files": 1,
+      "bytes": 3399,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:35:43-07:00",
+      "nested_git_repos": []
+    },
+    "defensestack": {
+      "backup_bytes": 84920280,
+      "backup_files": 1138,
+      "bytes": 800529877,
+      "files": 1787,
+      "latest_modified": "2026-12-28T09:38:55-07:00",
+      "nested_git_repos": []
+    },
+    "defensestack-audit": {
+      "backup_bytes": 176621,
+      "backup_files": 20,
+      "bytes": 176621,
+      "files": 20,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "defensestackhq-preview": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 18149084,
+      "files": 337,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": [
+        "defensestackhq-preview"
+      ]
+    },
+    "defensestackhq-preview-backups": {
+      "backup_bytes": 404754,
+      "backup_files": 20,
+      "bytes": 468347,
+      "files": 26,
+      "latest_modified": "2026-12-18T13:35:36-07:00",
+      "nested_git_repos": []
+    },
+    "defensestackhq-production": {
+      "backup_bytes": 624009,
+      "backup_files": 63,
+      "bytes": 18151462,
+      "files": 338,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "defensestackhq-sync": {
+      "backup_bytes": 157450,
+      "backup_files": 1,
+      "bytes": 157450,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:34:26-07:00",
+      "nested_git_repos": []
+    },
+    "delilah-book": {
+      "backup_bytes": 9733,
+      "backup_files": 5,
+      "bytes": 19187890,
+      "files": 49,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "delivered-missing-2026-12-16": {
+      "backup_bytes": 2216792,
+      "backup_files": 19,
+      "bytes": 53861394,
+      "files": 85,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "dennis-research": {
+      "backup_bytes": 20019,
+      "backup_files": 1,
+      "bytes": 20019,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:35:34-07:00",
+      "nested_git_repos": []
+    },
+    "desk": {
+      "backup_bytes": 4686,
+      "backup_files": 3,
+      "bytes": 37914442,
+      "files": 19,
+      "latest_modified": "2026-12-23T15:50:19-07:00",
+      "nested_git_repos": []
+    },
+    "dessert-review": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 4547625,
+      "files": 7,
+      "latest_modified": "2026-12-18T13:35:27-07:00",
+      "nested_git_repos": []
+    },
+    "dog-advent-cleanup": {
+      "backup_bytes": 9093,
+      "backup_files": 2,
+      "bytes": 89316220,
+      "files": 124,
+      "latest_modified": "2026-12-18T13:36:15-07:00",
+      "nested_git_repos": []
+    },
+    "door-knock": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 15465921,
+      "files": 72,
+      "latest_modified": "2026-12-18T13:35:48-07:00",
+      "nested_git_repos": []
+    },
+    "drive": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 25775293,
+      "files": 12,
+      "latest_modified": "2026-12-18T13:35:44-07:00",
+      "nested_git_repos": []
+    },
+    "ds-angle-s-merge": {
+      "backup_bytes": 3569,
+      "backup_files": 1,
+      "bytes": 481451,
+      "files": 5,
+      "latest_modified": "2026-12-24T09:29:56-07:00",
+      "nested_git_repos": []
+    },
+    "ds-angle-s-rev": {
+      "backup_bytes": 30132,
+      "backup_files": 5,
+      "bytes": 1035223,
+      "files": 13,
+      "latest_modified": "2026-12-24T09:30:48-07:00",
+      "nested_git_repos": []
+    },
+    "ds-angles-check": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 0,
+      "files": 0,
+      "latest_modified": null,
+      "nested_git_repos": []
+    },
+    "ds-dec14": {
+      "backup_bytes": 14460902,
+      "backup_files": 58,
+      "bytes": 60796443,
+      "files": 614,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": [
+        "ds-dec14/verify-followup",
+        "ds-dec14/verify-apply",
+        "ds-dec14/verify-full",
+        "ds-dec14/repo"
+      ]
+    },
+    "ds-dec21": {
+      "backup_bytes": 11165749,
+      "backup_files": 45,
+      "bytes": 1358243715,
+      "files": 51237,
+      "latest_modified": "2026-12-22T08:40:50-07:00",
+      "nested_git_repos": [
+        "ds-dec21/verify-incr",
+        "ds-dec21/verify-prompt",
+        "ds-dec21/verify-full",
+        "ds-dec21/repo",
+        "ds-dec21/pr8-head"
+      ]
+    },
+    "ds-dec7": {
+      "backup_bytes": 13993975,
+      "backup_files": 19,
+      "bytes": 62031093,
+      "files": 348,
+      "latest_modified": "2026-12-18T13:36:19-07:00",
+      "nested_git_repos": [
+        "ds-dec7/repo"
+      ]
+    },
+    "ds-weekly-1102": {
+      "backup_bytes": 256805,
+      "backup_files": 4,
+      "bytes": 399960,
+      "files": 5,
+      "latest_modified": "2026-12-18T13:35:43-07:00",
+      "nested_git_repos": []
+    },
+    "eggs": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 13895077,
+      "files": 22,
+      "latest_modified": "2026-12-23T14:04:05-07:00",
+      "nested_git_repos": []
+    },
+    "enchilada-card": {
+      "backup_bytes": 119257,
+      "backup_files": 2,
+      "bytes": 489609,
+      "files": 4,
+      "latest_modified": "2026-12-22T17:26:00-07:00",
+      "nested_git_repos": []
+    },
+    "eyezy_evidence": {
+      "backup_bytes": 261907,
+      "backup_files": 17,
+      "bytes": 261907,
+      "files": 17,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "family-stack": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 12527858,
+      "files": 6,
+      "latest_modified": "2026-12-24T10:58:58-07:00",
+      "nested_git_repos": []
+    },
+    "fastfield": {
+      "backup_bytes": 10584322,
+      "backup_files": 252,
+      "bytes": 10590803,
+      "files": 254,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "fastfield-auto": {
+      "backup_bytes": 69356385,
+      "backup_files": 150,
+      "bytes": 80747902,
+      "files": 168,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "finances": {
+      "backup_bytes": 298680,
+      "backup_files": 3,
+      "bytes": 298680,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "fl": {
+      "backup_bytes": 23179580,
+      "backup_files": 26,
+      "bytes": 23179580,
+      "files": 26,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "freelancer-cancel": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 79171,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:34:10-07:00",
+      "nested_git_repos": []
+    },
+    "friday-fix": {
+      "backup_bytes": 2805624,
+      "backup_files": 8,
+      "bytes": 2805624,
+      "files": 8,
+      "latest_modified": "2026-12-18T13:35:44-07:00",
+      "nested_git_repos": []
+    },
+    "funding-desk": {
+      "backup_bytes": 30004,
+      "backup_files": 7,
+      "bytes": 30004,
+      "files": 7,
+      "latest_modified": "2026-12-18T13:35:24-07:00",
+      "nested_git_repos": []
+    },
+    "gig-scan": {
+      "backup_bytes": 3555099,
+      "backup_files": 5,
+      "bytes": 3555099,
+      "files": 5,
+      "latest_modified": "2026-12-18T13:35:36-07:00",
+      "nested_git_repos": []
+    },
+    "gigs": {
+      "backup_bytes": 414581,
+      "backup_files": 6,
+      "bytes": 595769,
+      "files": 9,
+      "latest_modified": "2026-12-18T13:35:36-07:00",
+      "nested_git_repos": []
+    },
+    "gigs-scan": {
+      "backup_bytes": 2134972,
+      "backup_files": 5,
+      "bytes": 2134972,
+      "files": 5,
+      "latest_modified": "2026-12-18T13:34:26-07:00",
+      "nested_git_repos": []
+    },
+    "gigscan": {
+      "backup_bytes": 3662145,
+      "backup_files": 2,
+      "bytes": 3662145,
+      "files": 2,
+      "latest_modified": "2026-12-18T13:34:08-07:00",
+      "nested_git_repos": []
+    },
+    "handoff": {
+      "backup_bytes": 6932,
+      "backup_files": 1,
+      "bytes": 6932,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:33:31-07:00",
+      "nested_git_repos": []
+    },
+    "health": {
+      "backup_bytes": 1065,
+      "backup_files": 1,
+      "bytes": 81132,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:35:43-07:00",
+      "nested_git_repos": []
+    },
+    "hens": {
+      "backup_bytes": 52680,
+      "backup_files": 73,
+      "bytes": 1115975912,
+      "files": 1454,
+      "latest_modified": "2026-12-23T15:33:50-07:00",
+      "nested_git_repos": []
+    },
+    "imgs": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 288126238,
+      "files": 128,
+      "latest_modified": "2026-12-18T13:36:05-07:00",
+      "nested_git_repos": []
+    },
+    "inv": {
+      "backup_bytes": 4141548,
+      "backup_files": 31,
+      "bytes": 13587932,
+      "files": 79,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "inv-checklist": {
+      "backup_bytes": 4288287,
+      "backup_files": 11,
+      "bytes": 6786612,
+      "files": 16,
+      "latest_modified": "2026-12-18T13:35:49-07:00",
+      "nested_git_repos": []
+    },
+    "inv1020": {
+      "backup_bytes": 448621,
+      "backup_files": 3,
+      "bytes": 1046785,
+      "files": 6,
+      "latest_modified": "2026-12-18T13:35:27-07:00",
+      "nested_git_repos": []
+    },
+    "inv1021": {
+      "backup_bytes": 293548,
+      "backup_files": 2,
+      "bytes": 684948,
+      "files": 4,
+      "latest_modified": "2026-12-18T13:34:25-07:00",
+      "nested_git_repos": []
+    },
+    "inv1023": {
+      "backup_bytes": 302510,
+      "backup_files": 4,
+      "bytes": 703406,
+      "files": 6,
+      "latest_modified": "2026-12-18T13:35:35-07:00",
+      "nested_git_repos": []
+    },
+    "inv1028": {
+      "backup_bytes": 1032971,
+      "backup_files": 9,
+      "bytes": 2407823,
+      "files": 16,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "inv1029": {
+      "backup_bytes": 299276,
+      "backup_files": 2,
+      "bytes": 698312,
+      "files": 4,
+      "latest_modified": "2026-12-18T13:34:10-07:00",
+      "nested_git_repos": []
+    },
+    "inv2": {
+      "backup_bytes": 738406,
+      "backup_files": 5,
+      "bytes": 738406,
+      "files": 5,
+      "latest_modified": "2026-12-18T13:35:44-07:00",
+      "nested_git_repos": []
+    },
+    "inventory": {
+      "backup_bytes": 84841950,
+      "backup_files": 355,
+      "bytes": 85858574,
+      "files": 359,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "inventory-qc": {
+      "backup_bytes": 39342829,
+      "backup_files": 173,
+      "bytes": 53891481,
+      "files": 188,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "invoices": {
+      "backup_bytes": 3267108,
+      "backup_files": 32,
+      "bytes": 6181614,
+      "files": 47,
+      "latest_modified": "2026-12-18T13:35:48-07:00",
+      "nested_git_repos": []
+    },
+    "invoices-send": {
+      "backup_bytes": 884448,
+      "backup_files": 6,
+      "bytes": 884448,
+      "files": 6,
+      "latest_modified": "2026-12-18T13:35:43-07:00",
+      "nested_git_repos": []
+    },
+    "invoices-teach": {
+      "backup_bytes": 296420,
+      "backup_files": 2,
+      "bytes": 171175805,
+      "files": 5,
+      "latest_modified": "2026-12-18T13:38:41-07:00",
+      "nested_git_repos": []
+    },
+    "jason-ad": {
+      "backup_bytes": 3930,
+      "backup_files": 2,
+      "bytes": 67777531,
+      "files": 189,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "jessica-ad": {
+      "backup_bytes": 12134,
+      "backup_files": 6,
+      "bytes": 137297825,
+      "files": 394,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "jessica-headshot": {
+      "backup_bytes": 11196,
+      "backup_files": 5,
+      "bytes": 33479100,
+      "files": 49,
+      "latest_modified": "2026-12-18T13:35:49-07:00",
+      "nested_git_repos": []
+    },
+    "john-ad": {
+      "backup_bytes": 3906,
+      "backup_files": 1,
+      "bytes": 97385722,
+      "files": 187,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "jordan-ad": {
+      "backup_bytes": 3943,
+      "backup_files": 1,
+      "bytes": 89446679,
+      "files": 189,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "judy": {
+      "backup_bytes": 3714078,
+      "backup_files": 6,
+      "bytes": 450775295,
+      "files": 48,
+      "latest_modified": "2026-12-18T13:39:27-07:00",
+      "nested_git_repos": []
+    },
+    "k7872-note": {
+      "backup_bytes": 25840123,
+      "backup_files": 209,
+      "bytes": 37617073,
+      "files": 211,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "kaden-ad": {
+      "backup_bytes": 11438,
+      "backup_files": 3,
+      "bytes": 344803104,
+      "files": 525,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "kara-ad": {
+      "backup_bytes": 3893,
+      "backup_files": 1,
+      "bytes": 114759917,
+      "files": 158,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "kb": {
+      "backup_bytes": 9364,
+      "backup_files": 3,
+      "bytes": 680941,
+      "files": 5,
+      "latest_modified": "2026-12-18T13:34:26-07:00",
+      "nested_git_repos": []
+    },
+    "kelly-ad": {
+      "backup_bytes": 3916,
+      "backup_files": 1,
+      "bytes": 137908476,
+      "files": 191,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "kelly-zoomout": {
+      "backup_bytes": 4630,
+      "backup_files": 4,
+      "bytes": 8574025,
+      "files": 19,
+      "latest_modified": "2026-12-18T13:35:49-07:00",
+      "nested_git_repos": []
+    },
+    "kenny-ad": {
+      "backup_bytes": 7580,
+      "backup_files": 2,
+      "bytes": 117676618,
+      "files": 209,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "kid-zoom": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 1127095,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:35:43-07:00",
+      "nested_git_repos": []
+    },
+    "kiki": {
+      "backup_bytes": 4815,
+      "backup_files": 1,
+      "bytes": 4815,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:35:15-07:00",
+      "nested_git_repos": []
+    },
+    "kubota-orders": {
+      "backup_bytes": 1416677,
+      "backup_files": 5,
+      "bytes": 1418659,
+      "files": 6,
+      "latest_modified": "2026-12-23T08:05:30-07:00",
+      "nested_git_repos": []
+    },
+    "laura-ad": {
+      "backup_bytes": 11176,
+      "backup_files": 5,
+      "bytes": 103334837,
+      "files": 183,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "lookup-44408": {
+      "backup_bytes": 11703106,
+      "backup_files": 102,
+      "bytes": 17591560,
+      "files": 103,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "loose-status-col-2026-12-09": {
+      "backup_bytes": 5243339,
+      "backup_files": 14,
+      "bytes": 5243339,
+      "files": 14,
+      "latest_modified": "2026-12-18T13:35:44-07:00",
+      "nested_git_repos": []
+    },
+    "mark-ad": {
+      "backup_bytes": 3921,
+      "backup_files": 2,
+      "bytes": 122330042,
+      "files": 189,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "marketing": {
+      "backup_bytes": 186157,
+      "backup_files": 18,
+      "bytes": 47662383,
+      "files": 52,
+      "latest_modified": "2026-12-25T09:20:44-07:00",
+      "nested_git_repos": []
+    },
+    "marketplace_robe": {
+      "backup_bytes": 6663812,
+      "backup_files": 90,
+      "bytes": 278752539,
+      "files": 213,
+      "latest_modified": "2026-12-18T13:36:08-07:00",
+      "nested_git_repos": []
+    },
+    "marley": {
+      "backup_bytes": 13538,
+      "backup_files": 2,
+      "bytes": 13538,
+      "files": 2,
+      "latest_modified": "2026-12-18T13:34:52-07:00",
+      "nested_git_repos": []
+    },
+    "maxdone": {
+      "backup_bytes": 4784566,
+      "backup_files": 27,
+      "bytes": 5656964,
+      "files": 50,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "metal-art": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 1356036,
+      "files": 9,
+      "latest_modified": "2026-12-18T13:34:56-07:00",
+      "nested_git_repos": []
+    },
+    "minky": {
+      "backup_bytes": 17722,
+      "backup_files": 2,
+      "bytes": 15164682,
+      "files": 59,
+      "latest_modified": "2026-12-18T13:35:48-07:00",
+      "nested_git_repos": []
+    },
+    "mock": {
+      "backup_bytes": 68976,
+      "backup_files": 6,
+      "bytes": 68976,
+      "files": 6,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "monika-ad": {
+      "backup_bytes": 3905,
+      "backup_files": 2,
+      "bytes": 128806521,
+      "files": 189,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "n8n-ghl-demo": {
+      "backup_bytes": 56559,
+      "backup_files": 15,
+      "bytes": 1272564,
+      "files": 23,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "n8n-runtime": {
+      "backup_bytes": 894271,
+      "backup_files": 3,
+      "bytes": 894271,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:35:27-07:00",
+      "nested_git_repos": []
+    },
+    "ocr-venv": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 372370496,
+      "files": 2245,
+      "latest_modified": "2026-12-18T13:39:10-07:00",
+      "nested_git_repos": []
+    },
+    "odin-profile-edits": {
+      "backup_bytes": 14090,
+      "backup_files": 5,
+      "bytes": 14090,
+      "files": 5,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "old": {
+      "backup_bytes": 9824432,
+      "backup_files": 264,
+      "bytes": 10104971,
+      "files": 278,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "on-order-tab": {
+      "backup_bytes": 26751535,
+      "backup_files": 217,
+      "bytes": 38528423,
+      "files": 219,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "on-order-update-2026-12-23": {
+      "backup_bytes": 9989366,
+      "backup_files": 21,
+      "bytes": 9989366,
+      "files": 21,
+      "latest_modified": "2026-12-23T09:58:20-07:00",
+      "nested_git_repos": []
+    },
+    "onorder-received-2026-12-16": {
+      "backup_bytes": 3336,
+      "backup_files": 1,
+      "bytes": 3336,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:34:09-07:00",
+      "nested_git_repos": []
+    },
+    "orwell-research": {
+      "backup_bytes": 1985077,
+      "backup_files": 108,
+      "bytes": 3796918,
+      "files": 118,
+      "latest_modified": "2026-12-18T13:35:49-07:00",
+      "nested_git_repos": []
+    },
+    "overwatch": {
+      "backup_bytes": 29349,
+      "backup_files": 7,
+      "bytes": 29349,
+      "files": 7,
+      "latest_modified": "2026-12-28T09:39:09-07:00",
+      "nested_git_repos": []
+    },
+    "owned-aged-cols-2026-12-11": {
+      "backup_bytes": 28400739,
+      "backup_files": 215,
+      "bytes": 40179877,
+      "files": 217,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "owned-mark-2026-12-11": {
+      "backup_bytes": 11452218,
+      "backup_files": 120,
+      "bytes": 27072870,
+      "files": 195,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "pages": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 4035034,
+      "files": 13,
+      "latest_modified": "2026-12-18T13:35:36-07:00",
+      "nested_git_repos": []
+    },
+    "patchwork": {
+      "backup_bytes": 118237804,
+      "backup_files": 913,
+      "bytes": 763724574,
+      "files": 1923,
+      "latest_modified": "2026-12-25T09:22:02-07:00",
+      "nested_git_repos": []
+    },
+    "patchwork-live-dec4": {
+      "backup_bytes": 491651,
+      "backup_files": 24,
+      "bytes": 1782077,
+      "files": 31,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "patchwork-preview-dec4": {
+      "backup_bytes": 8075477,
+      "backup_files": 214,
+      "bytes": 24994920,
+      "files": 296,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "pdf_preview": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 2627822,
+      "files": 21,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "personal": {
+      "backup_bytes": 8341872,
+      "backup_files": 177,
+      "bytes": 16334773,
+      "files": 225,
+      "latest_modified": "2026-12-27T08:42:50-07:00",
+      "nested_git_repos": []
+    },
+    "photo-upscale": {
+      "backup_bytes": 15488,
+      "backup_files": 11,
+      "bytes": 561213999,
+      "files": 84,
+      "latest_modified": "2026-12-18T13:37:40-07:00",
+      "nested_git_repos": []
+    },
+    "pii-removal": {
+      "backup_bytes": 784097,
+      "backup_files": 15,
+      "bytes": 1309584,
+      "files": 16,
+      "latest_modified": "2026-12-18T13:35:42-07:00",
+      "nested_git_repos": []
+    },
+    "pocket-book-1": {
+      "backup_bytes": 2075759,
+      "backup_files": 5,
+      "bytes": 39719434,
+      "files": 49,
+      "latest_modified": "2026-12-18T13:36:15-07:00",
+      "nested_git_repos": []
+    },
+    "pocket-book-2": {
+      "backup_bytes": 2262856,
+      "backup_files": 6,
+      "bytes": 55268962,
+      "files": 64,
+      "latest_modified": "2026-12-18T13:36:10-07:00",
+      "nested_git_repos": []
+    },
+    "portfolio-deck": {
+      "backup_bytes": 6013479,
+      "backup_files": 29,
+      "bytes": 17957438,
+      "files": 73,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "product_locator": {
+      "backup_bytes": 4065372,
+      "backup_files": 31,
+      "bytes": 4065372,
+      "files": 31,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "randy-ad": {
+      "backup_bytes": 3793,
+      "backup_files": 1,
+      "bytes": 119680954,
+      "files": 191,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "re": {
+      "backup_bytes": 15940232,
+      "backup_files": 208,
+      "bytes": 24585607,
+      "files": 230,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "rea-tools": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 3087054902,
+      "files": 6773,
+      "latest_modified": "2026-12-18T13:39:14-07:00",
+      "nested_git_repos": []
+    },
+    "recall-26s84": {
+      "backup_bytes": 552081,
+      "backup_files": 4,
+      "bytes": 552081,
+      "files": 4,
+      "latest_modified": "2026-12-18T13:35:13-07:00",
+      "nested_git_repos": []
+    },
+    "reel": {
+      "backup_bytes": 2058,
+      "backup_files": 2,
+      "bytes": 2058,
+      "files": 2,
+      "latest_modified": "2026-12-18T13:35:02-07:00",
+      "nested_git_repos": []
+    },
+    "review-live": {
+      "backup_bytes": 571208,
+      "backup_files": 24,
+      "bytes": 571208,
+      "files": 24,
+      "latest_modified": "2026-12-18T13:35:45-07:00",
+      "nested_git_repos": []
+    },
+    "review-metrics": {
+      "backup_bytes": 141712,
+      "backup_files": 2,
+      "bytes": 141712,
+      "files": 2,
+      "latest_modified": "2026-12-18T13:35:01-07:00",
+      "nested_git_repos": []
+    },
+    "review-tab-2026-12-09": {
+      "backup_bytes": 5198312,
+      "backup_files": 16,
+      "bytes": 5198312,
+      "files": 16,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "review-tab-2026-12-10": {
+      "backup_bytes": 29113943,
+      "backup_files": 217,
+      "bytes": 40892288,
+      "files": 219,
+      "latest_modified": "2026-12-18T13:35:49-07:00",
+      "nested_git_repos": []
+    },
+    "rimss": {
+      "backup_bytes": 428140,
+      "backup_files": 9,
+      "bytes": 60462711,
+      "files": 219,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "rimss-fix": {
+      "backup_bytes": 731006,
+      "backup_files": 22,
+      "bytes": 8447300,
+      "files": 65,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "ring": {
+      "backup_bytes": 927,
+      "backup_files": 1,
+      "bytes": 148742204,
+      "files": 278,
+      "latest_modified": "2026-12-18T13:36:06-07:00",
+      "nested_git_repos": []
+    },
+    "ring-enhance": {
+      "backup_bytes": 29214,
+      "backup_files": 7,
+      "bytes": 1470983476,
+      "files": 1043,
+      "latest_modified": "2026-12-18T13:38:08-07:00",
+      "nested_git_repos": []
+    },
+    "ringtone": {
+      "backup_bytes": 19774,
+      "backup_files": 8,
+      "bytes": 102400726,
+      "files": 29,
+      "latest_modified": "2026-12-18T13:36:05-07:00",
+      "nested_git_repos": []
+    },
+    "ryley-ad": {
+      "backup_bytes": 3900,
+      "backup_files": 1,
+      "bytes": 103572628,
+      "files": 187,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "sandbox_cmp": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 1341796,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:34:41-07:00",
+      "nested_git_repos": []
+    },
+    "school": {
+      "backup_bytes": 3654980,
+      "backup_files": 21,
+      "bytes": 12461575,
+      "files": 78,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "scout-leads": {
+      "backup_bytes": 18324368,
+      "backup_files": 623,
+      "bytes": 905788592,
+      "files": 2581,
+      "latest_modified": "2026-12-28T08:17:07-07:00",
+      "nested_git_repos": []
+    },
+    "scratch": {
+      "backup_bytes": 122849186,
+      "backup_files": 493,
+      "bytes": 183173354,
+      "files": 640,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "scripts": {
+      "backup_bytes": 62844,
+      "backup_files": 6,
+      "bytes": 62844,
+      "files": 6,
+      "latest_modified": "2026-12-18T13:35:20-07:00",
+      "nested_git_repos": []
+    },
+    "seaver-ad": {
+      "backup_bytes": 3921,
+      "backup_files": 2,
+      "bytes": 103679904,
+      "files": 191,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "section-rows": {
+      "backup_bytes": 47465634,
+      "backup_files": 415,
+      "bytes": 71795943,
+      "files": 420,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "selecthealth": {
+      "backup_bytes": 8995309,
+      "backup_files": 32,
+      "bytes": 10367809,
+      "files": 36,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "sendq": {
+      "backup_bytes": 11698,
+      "backup_files": 23,
+      "bytes": 11698,
+      "files": 23,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "sephora-sampler": {
+      "backup_bytes": 532978,
+      "backup_files": 3,
+      "bytes": 61778090,
+      "files": 24,
+      "latest_modified": "2026-12-18T13:36:15-07:00",
+      "nested_git_repos": []
+    },
+    "shop": {
+      "backup_bytes": 288171,
+      "backup_files": 2,
+      "bytes": 288171,
+      "files": 2,
+      "latest_modified": "2026-12-18T13:35:26-07:00",
+      "nested_git_repos": []
+    },
+    "shopping": {
+      "backup_bytes": 1608319,
+      "backup_files": 24,
+      "bytes": 1608319,
+      "files": 24,
+      "latest_modified": "2026-12-18T13:35:44-07:00",
+      "nested_git_repos": []
+    },
+    "showcase": {
+      "backup_bytes": 27607,
+      "backup_files": 4,
+      "bytes": 605359,
+      "files": 9,
+      "latest_modified": "2026-12-18T13:35:48-07:00",
+      "nested_git_repos": []
+    },
+    "shr": {
+      "backup_bytes": 4587559,
+      "backup_files": 14,
+      "bytes": 533250649,
+      "files": 75,
+      "latest_modified": "2026-12-18T13:37:36-07:00",
+      "nested_git_repos": []
+    },
+    "shr-analysis": {
+      "backup_bytes": 28865487,
+      "backup_files": 51,
+      "bytes": 225253162,
+      "files": 113,
+      "latest_modified": "2026-12-18T13:36:06-07:00",
+      "nested_git_repos": []
+    },
+    "site": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 101844,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "skip-ad": {
+      "backup_bytes": 3933,
+      "backup_files": 1,
+      "bytes": 142862048,
+      "files": 188,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "sop": {
+      "backup_bytes": 10089881,
+      "backup_files": 37,
+      "bytes": 11331060,
+      "files": 49,
+      "latest_modified": "2026-12-18T13:35:44-07:00",
+      "nested_git_repos": []
+    },
+    "spend-baseline": {
+      "backup_bytes": 1097930,
+      "backup_files": 40,
+      "bytes": 1098110,
+      "files": 49,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "stephanies-shirts": {
+      "backup_bytes": 8490722,
+      "backup_files": 102,
+      "bytes": 366815085,
+      "files": 280,
+      "latest_modified": "2026-12-18T13:36:10-07:00",
+      "nested_git_repos": []
+    },
+    "storytime-upload": {
+      "backup_bytes": 24592511,
+      "backup_files": 12,
+      "bytes": 206835216,
+      "files": 153,
+      "latest_modified": "2026-12-18T13:36:15-07:00",
+      "nested_git_repos": []
+    },
+    "subscriptions": {
+      "backup_bytes": 23344,
+      "backup_files": 3,
+      "bytes": 23344,
+      "files": 3,
+      "latest_modified": "2026-12-18T13:35:42-07:00",
+      "nested_git_repos": []
+    },
+    "teach-sessions": {
+      "backup_bytes": 797,
+      "backup_files": 6,
+      "bytes": 797,
+      "files": 6,
+      "latest_modified": "2026-12-18T13:35:13-07:00",
+      "nested_git_repos": []
+    },
+    "territory-map": {
+      "backup_bytes": 704134,
+      "backup_files": 4,
+      "bytes": 19312399,
+      "files": 7,
+      "latest_modified": "2026-12-18T13:36:02-07:00",
+      "nested_git_repos": []
+    },
+    "the_yard": {
+      "backup_bytes": 3579198,
+      "backup_files": 246,
+      "bytes": 3967555,
+      "files": 257,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "theyard": {
+      "backup_bytes": 134594,
+      "backup_files": 5,
+      "bytes": 134594,
+      "files": 5,
+      "latest_modified": "2026-12-18T13:35:36-07:00",
+      "nested_git_repos": []
+    },
+    "thumbs": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 5362730,
+      "files": 111,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "tiktok": {
+      "backup_bytes": 785349,
+      "backup_files": 172,
+      "bytes": 6386943096,
+      "files": 18889,
+      "latest_modified": "2026-12-18T13:39:16-07:00",
+      "nested_git_repos": []
+    },
+    "tj-ad": {
+      "backup_bytes": 3916,
+      "backup_files": 1,
+      "bytes": 92450644,
+      "files": 187,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "tools": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 105214640,
+      "files": 18,
+      "latest_modified": "2026-12-18T13:36:05-07:00",
+      "nested_git_repos": []
+    },
+    "tracker-rebuild-2026-12-08": {
+      "backup_bytes": 8718565,
+      "backup_files": 15,
+      "bytes": 8718565,
+      "files": 15,
+      "latest_modified": "2026-12-18T13:35:45-07:00",
+      "nested_git_repos": []
+    },
+    "treats": {
+      "backup_bytes": 1528,
+      "backup_files": 1,
+      "bytes": 1528,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:34:01-07:00",
+      "nested_git_repos": []
+    },
+    "trim-log": {
+      "backup_bytes": 86,
+      "backup_files": 2,
+      "bytes": 86,
+      "files": 2,
+      "latest_modified": "2026-12-28T09:34:34-07:00",
+      "nested_git_repos": []
+    },
+    "trimmy": {
+      "backup_bytes": 17349,
+      "backup_files": 3,
+      "bytes": 1910530,
+      "files": 91,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "unlock": {
+      "backup_bytes": 11688962,
+      "backup_files": 101,
+      "bytes": 17577805,
+      "files": 102,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "uploads": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 2930139,
+      "files": 4,
+      "latest_modified": "2026-12-18T13:35:01-07:00",
+      "nested_git_repos": []
+    },
+    "usecase-scout": {
+      "backup_bytes": 1623272,
+      "backup_files": 14,
+      "bytes": 1623272,
+      "files": 14,
+      "latest_modified": "2026-12-18T13:35:42-07:00",
+      "nested_git_repos": []
+    },
+    "utah": {
+      "backup_bytes": 2870643,
+      "backup_files": 96,
+      "bytes": 5637822,
+      "files": 115,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "utah-signals-2026-10-09": {
+      "backup_bytes": 31086,
+      "backup_files": 3,
+      "bytes": 335905,
+      "files": 7,
+      "latest_modified": "2026-12-18T13:35:14-07:00",
+      "nested_git_repos": []
+    },
+    "utah-signals-2026-10-23": {
+      "backup_bytes": 87120,
+      "backup_files": 3,
+      "bytes": 1611777,
+      "files": 15,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "utah-signals-2026-10-30": {
+      "backup_bytes": 50968,
+      "backup_files": 3,
+      "bytes": 497761,
+      "files": 9,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "utah-signals-2026-11-06": {
+      "backup_bytes": 134962,
+      "backup_files": 5,
+      "bytes": 2412435,
+      "files": 15,
+      "latest_modified": "2026-12-18T13:35:45-07:00",
+      "nested_git_repos": []
+    },
+    "utah-signals-2026-11-13": {
+      "backup_bytes": 90730,
+      "backup_files": 3,
+      "bytes": 1299864,
+      "files": 14,
+      "latest_modified": "2026-12-18T13:35:35-07:00",
+      "nested_git_repos": []
+    },
+    "victor-ad": {
+      "backup_bytes": 3801,
+      "backup_files": 1,
+      "bytes": 174117651,
+      "files": 205,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "video-cleanup": {
+      "backup_bytes": 531686,
+      "backup_files": 15,
+      "bytes": 8397760049,
+      "files": 53,
+      "latest_modified": "2026-12-18T13:39:02-07:00",
+      "nested_git_repos": []
+    },
+    "videos": {
+      "backup_bytes": 662,
+      "backup_files": 1,
+      "bytes": 1055562508,
+      "files": 66,
+      "latest_modified": "2026-12-24T09:42:07-07:00",
+      "nested_git_repos": []
+    },
+    "website-leads": {
+      "backup_bytes": 632,
+      "backup_files": 1,
+      "bytes": 632,
+      "files": 1,
+      "latest_modified": "2026-12-18T13:35:02-07:00",
+      "nested_git_repos": []
+    },
+    "weekly-numbers-1218": {
+      "backup_bytes": 967762,
+      "backup_files": 8,
+      "bytes": 8740434,
+      "files": 19,
+      "latest_modified": "2026-12-18T14:47:45-07:00",
+      "nested_git_repos": []
+    },
+    "welding": {
+      "backup_bytes": 115972,
+      "backup_files": 4,
+      "bytes": 115972,
+      "files": 4,
+      "latest_modified": "2026-12-28T09:27:23-07:00",
+      "nested_git_repos": []
+    },
+    "wendell-ad": {
+      "backup_bytes": 3911,
+      "backup_files": 1,
+      "bytes": 99188026,
+      "files": 187,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "westbrook-pricing": {
+      "backup_bytes": 81958,
+      "backup_files": 2,
+      "bytes": 81958,
+      "files": 2,
+      "latest_modified": "2026-12-18T13:35:11-07:00",
+      "nested_git_repos": []
+    },
+    "wj-7000s": {
+      "backup_bytes": 25667,
+      "backup_files": 6,
+      "bytes": 25667,
+      "files": 6,
+      "latest_modified": "2026-12-18T13:35:51-07:00",
+      "nested_git_repos": []
+    },
+    "woman-enhance": {
+      "backup_bytes": 5067,
+      "backup_files": 4,
+      "bytes": 806570182,
+      "files": 32,
+      "latest_modified": "2026-12-18T13:39:14-07:00",
+      "nested_git_repos": []
+    },
+    "woman2-enhance": {
+      "backup_bytes": 8301,
+      "backup_files": 5,
+      "bytes": 90828803,
+      "files": 30,
+      "latest_modified": "2026-12-18T13:35:58-07:00",
+      "nested_git_repos": []
+    },
+    "x-updates": {
+      "backup_bytes": 0,
+      "backup_files": 0,
+      "bytes": 2761979,
+      "files": 26,
+      "latest_modified": "2026-12-18T13:35:50-07:00",
+      "nested_git_repos": []
+    },
+    "yard-checklist-2026-12-23": {
+      "backup_bytes": 4933174,
+      "backup_files": 53,
+      "bytes": 9436009,
+      "files": 161,
+      "latest_modified": "2026-12-23T10:51:57-07:00",
+      "nested_git_repos": []
+    }
+  },
+  "generated_at": "2026-12-28T09:43:24-07:00",
+  "loose_root_files": {
+    "backup_bytes": 48004720,
+    "backup_files": 273,
+    "bytes": 139197813,
+    "files": 427
+  },
+  "workspace": "/workspace"
+}
