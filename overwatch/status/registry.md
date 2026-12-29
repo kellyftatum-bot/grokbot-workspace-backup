@@ -1,6 +1,6 @@
 # Workspace registry
 
-Updated: 2026-12-28T09:43:24-07:00
+Updated: 2026-12-28T20:18:57-07:00
 
 Loose root files: 427 (139.2 MB)
 
@@ -13,7 +13,7 @@ Loose root files: 427 (139.2 MB)
 | ds-dec21 | 51237 | 1358.2 | 45 | 11.2 | ds-dec21/verify-incr, ds-dec21/verify-prompt, ds-dec21/verify-full, ds-dec21/repo, ds-dec21/pr8-head |
 | hens | 1454 | 1116.0 | 73 | 0.1 |  |
 | videos | 66 | 1055.6 | 1 | 0.0 |  |
-| scout-leads | 2581 | 905.8 | 623 | 18.3 |  |
+| scout-leads | 2582 | 905.8 | 624 | 18.3 |  |
 | woman-enhance | 32 | 806.6 | 4 | 0.0 |  |
 | defensestack | 1787 | 800.5 | 1138 | 84.9 |  |
 | .audvenv | 6653 | 785.6 | 0 | 0.0 |  |
@@ -113,7 +113,7 @@ Loose root files: 427 (139.2 MB)
 | unlock | 102 | 17.6 | 101 | 11.7 |  |
 | amazon_order_114-8106360-4145802 | 3 | 17.4 | 0 | 0.0 |  |
 | birthday-song | 7 | 16.7 | 1 | 0.0 |  |
-| personal | 225 | 16.3 | 177 | 8.3 |  |
+| personal | 226 | 16.4 | 178 | 8.4 |  |
 | att-dispute | 24 | 16.1 | 14 | 0.2 |  |
 | compare-2026-12-23 | 90 | 15.7 | 35 | 3.4 |  |
 | door-knock | 72 | 15.5 | 0 | 0.0 |  |
@@ -239,7 +239,7 @@ Loose root files: 427 (139.2 MB)
 | checklist | 3 | 0.0 | 3 | 0.0 |  |
 | alexa-relay | 9 | 0.0 | 9 | 0.0 |  |
 | funding-desk | 7 | 0.0 | 7 | 0.0 |  |
-| overwatch | 7 | 0.0 | 7 | 0.0 |  |
+| overwatch | 8 | 0.0 | 7 | 0.0 |  |
 | wj-7000s | 6 | 0.0 | 6 | 0.0 |  |
 | barry-research | 1 | 0.0 | 1 | 0.0 |  |
 | subscriptions | 3 | 0.0 | 3 | 0.0 |  |

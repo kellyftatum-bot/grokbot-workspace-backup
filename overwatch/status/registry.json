@@ -1355,8 +1355,8 @@
       "backup_bytes": 29349,
       "backup_files": 7,
       "bytes": 29349,
-      "files": 7,
-      "latest_modified": "2026-12-28T09:39:09-07:00",
+      "files": 8,
+      "latest_modified": "2026-12-28T09:43:24-07:00",
       "nested_git_repos": []
     },
     "owned-aged-cols-2026-12-11": {
@@ -1416,11 +1416,11 @@
       "nested_git_repos": []
     },
     "personal": {
-      "backup_bytes": 8341872,
-      "backup_files": 177,
-      "bytes": 16334773,
-      "files": 225,
-      "latest_modified": "2026-12-27T08:42:50-07:00",
+      "backup_bytes": 8358309,
+      "backup_files": 178,
+      "bytes": 16351210,
+      "files": 226,
+      "latest_modified": "2026-12-28T09:50:28-07:00",
       "nested_git_repos": []
     },
     "photo-upscale": {
@@ -1608,11 +1608,11 @@
       "nested_git_repos": []
     },
     "scout-leads": {
-      "backup_bytes": 18324368,
-      "backup_files": 623,
-      "bytes": 905788592,
-      "files": 2581,
-      "latest_modified": "2026-12-28T08:17:07-07:00",
+      "backup_bytes": 18327642,
+      "backup_files": 624,
+      "bytes": 905791866,
+      "files": 2582,
+      "latest_modified": "2026-12-28T10:48:08-07:00",
       "nested_git_repos": []
     },
     "scratch": {
@@ -2040,7 +2040,7 @@
       "nested_git_repos": []
     }
   },
-  "generated_at": "2026-12-28T09:43:24-07:00",
+  "generated_at": "2026-12-28T20:18:57-07:00",
   "loose_root_files": {
     "backup_bytes": 48004720,
     "backup_files": 273,
