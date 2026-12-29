@@ -1,9 +1,0 @@
-HTTP/2 200 
-content-disposition: attachment; filename=F-0126(56)15.pdf
-content-type: application/pdf
-access-control-allow-origin: https://contractorzone.udot.utah.gov
-date: Fri, 02 Oct 2026 15:58:29 GMT
-server: Google Frontend
-via: 1.1 google
-alt-svc: h3=":443"; ma=2592000
-
